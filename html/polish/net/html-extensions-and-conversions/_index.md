@@ -45,7 +45,7 @@ Konwertuj HTML do PDF bez wysiłku dzięki Aspose.HTML dla .NET. Postępuj zgodn
 ### [Utwórz PDF z URL – Kompletny przewodnik C#](./create-pdf-from-url-complete-c-guide/)
 Pełny przewodnik w C#, jak wygenerować PDF z adresu URL przy użyciu Aspose.HTML.
 ### [Konwertuj HTML do PDF w C# – Pełny przewodnik Aspose](./convert-html-to-pdf-in-c-full-aspose-guide/)
-Kompletny przewodnik, jak w C# konwertować HTML do PDF przy użyciu Aspose.HTML, krok po kroku.
+Kompletny przewodnik, jak w C# konwertować HTML do PDF przy użyciu Aspose.HTML, krok po kroku z przykładami kodu.
 ### [Utwórz PDF z HTML przy użyciu Aspose w C# – Pełny przewodnik](./create-pdf-from-html-with-aspose-in-c-full-guide/)
 Dowiedz się, jak w C# wygenerować plik PDF z kodu HTML przy użyciu Aspose – kompletny przewodnik krok po kroku.
 ### [Konwertuj URL do PDF w C# – Jednolinijkowe rozwiązanie Aspose HTML](./convert-url-to-pdf-in-c-one-line-aspose-html-solution/)
@@ -109,7 +109,7 @@ Odkryj moc Aspose.HTML dla .NET: Konwertuj HTML na GIF. Wymagania wstępne, prze
 ### [Konwertuj HTML na obraz w C# – Kompletny przewodnik](./convert-html-to-image-in-c-complete-guide/)
 Dowiedz się, jak konwertować HTML na obrazy w C# przy użyciu Aspose.HTML – kompletny przewodnik krok po kroku.
 ### [Konwersja HTML do JPEG w .NET za pomocą Aspose.HTML](./convert-html-to-jpeg/)
-Dowiedz się, jak konwertować HTML na JPEG w .NET za pomocą Aspose.HTML dla .NET. Przewodnik krok po kroku, jak wykorzystać moc Aspose.HTML dla .NET. Zoptymalizuj swoje zadania związane z tworzeniem stron internetowych bez wysiłku.
+Dowiedz się, jak konwertować HTML na JPEG w .NET przy użyciu Aspose.HTML dla .NET. Przewodnik krok po kroku, jak wykorzystać moc Aspose.HTML dla .NET. Zoptymalizuj swoje zadania związane z tworzeniem stron internetowych bez wysiłku.
 
 ### [Konwersja HTML do Markdown w .NET za pomocą Aspose.HTML](./convert-html-to-markdown/)
 Dowiedz się, jak konwertować HTML na Markdown w .NET przy użyciu Aspose.HTML w celu wydajnej manipulacji treścią. Uzyskaj wskazówki krok po kroku dotyczące płynnego procesu konwersji.
@@ -249,7 +249,7 @@ Dowiedz się, jak przy użyciu ZipHandler spakować stronę internetową do arch
 Pełny przewodnik, jak zapisać dokument HTML jako archiwum ZIP przy użyciu biblioteki Aspose.HTML w .NET.
 ### [Konwertuj HTML do ZIP w C# – Kompletny przewodnik krok po kroku](./convert-html-to-zip-in-c-complete-step-by-step-guide/)
 Zapisz plik HTML jako archiwum ZIP w C# przy użyciu Aspose.HTML – kompletny przewodnik krok po kroku.
-### [Niestandardowy obsługiwacz zasobów w C# – Konwertuj HTML do strumienia](./custom-resource-handler-in-c-convert-html-to-stream/)
+### [Niestandardowy obsługiwacz zasobów w C# – konwertuj HTML do strumienia](./custom-resource-handler-in-c-convert-html-to-stream/)
 Dowiedz się, jak używać własnego obsługiwacza zasobów w C# do konwersji HTML bezpośrednio do strumienia przy pomocy Aspose.HTML.
 ### [Zapisz HTML jako ZIP w C# – Kompletny przewodnik po niestandardowym przechowywaniu](./save-html-as-zip-in-c-complete-guide-to-custom-storage/)
 Zapisz dokument HTML jako archiwum ZIP w C# z niestandardowym przechowywaniem – kompletny przewodnik krok po kroku.
@@ -281,6 +281,9 @@ Zobacz, jak spakować plik HTML do archiwum ZIP w C# przy użyciu Aspose.HTML.
 ### [Jak zapisać HTML jako pakiet ZIP przy użyciu Aspose.HTML w C#](./how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/)
 ### [Jak zapisać HTML jako archiwum ZIP przy użyciu Aspose.HTML w C#](./how-to-save-html-as-zip-archive-using-aspose-html-in-c/)
 Dowiedz się, jak w C# zapisać dokument HTML jako archiwum ZIP przy użyciu Aspose.HTML.
+
+### [Konwertuj HTML do PDF w C# przy użyciu Aspose.HTML – kompletny przewodnik](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
+Kompletny przewodnik krok po kroku, jak w C# konwertować HTML do PDF przy użyciu Aspose.HTML.
 
 ## Wniosek
 

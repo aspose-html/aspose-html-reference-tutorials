@@ -39,6 +39,9 @@ Aspose.HTML สำหรับ .NET ไม่ใช่แค่ไลบรา�
 ## บทช่วยสอนเกี่ยวกับส่วนขยายและการแปลง HTML
 
 
+### [Convert HTML to PDF in C# using Aspose.HTML – complete guide](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
+
+
 ### [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](./convert-html-to-pdf/)
 แปลง HTML เป็น PDF ได้อย่างง่ายดายด้วย Aspose.HTML สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราและปลดปล่อยพลังแห่งการแปลง HTML เป็น PDF
 ### [แปลง HTML เป็น PDF ใน C# ด้วย Aspose.HTML](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)

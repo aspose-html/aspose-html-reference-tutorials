@@ -196,8 +196,7 @@ Aspose.HTML for .NET 不只是一個函式庫；它還是一個函式庫。它�
 使用 Aspose.HTML for .NET 在 C# 中將整個網頁壓縮為 ZIP 檔案，示範完整步驟與程式碼範例。
 ### [從 DOCX 建立 HTML 存檔 – 完整步驟指南](./create-html-archive-from-docx-step-by-step-guide/)
 使用 Aspose.HTML for .NET，將 DOCX 檔案轉換為 HTML 存檔的完整步驟說明與範例。
-### [使用 Aspose.HTML 將 HTML 儲存為 ZIP – 完整指南與自訂儲存](./save-html-as-zip-in-c-complete-guide-with-custom-storage/)
-說明如何在 C# 中使用 Aspose.HTML 將 HTML 壓縮為 ZIP，並自訂儲存位置與方式。
+### [使用 Aspose.HTML 將 HTML 儲存為 ZIP – 完整 C# 教學](./save-html-as-zip-complete-c-tutorial/)
 ### [使用 Aspose.HTML 將 HTML 壓縮為 ZIP – 完整指南](./how-to-zip-html-with-aspose-html-complete-guide/)
 使用 Aspose.HTML for .NET 在 C# 中將 HTML 壓縮為 ZIP，提供完整步驟與範例說明。
 ### [如何在 C# 中儲存 HTML 並寫入檔案](./how-to-save-html-and-write-html-to-file-with-c/)
@@ -262,10 +261,12 @@ Aspose.HTML for .NET 不只是一個函式庫；它還是一個函式庫。它�
 示範如何在 C# 使用 Aspose.HTML 將 HTML 內容轉換為位元組陣列，以便於儲存或傳輸。
 ### [使用 Aspose.HTML 在 C# 中將 HTML 儲存為 ZIP](./save-html-as-zip-with-aspose-html-in-c/)
 說明如何使用 Aspose.HTML for .NET 在 C# 中將 HTML 檔案儲存為 ZIP 壓縮檔的完整步驟與範例。
-### [如何使用 Aspose.HTML 在 C# 中將 HTML 保存為 ZIP 壓縮檔](./how-to-save-html-as-zip-archive-using-aspose-html-in-c/)
+### [如何使用 Aspose.HTML 在 C# 中將 HTML 儲存為 ZIP](./how-to-save-html-as-zip-with-aspose-html-in-c/)
 使用 Aspose.HTML for .NET 在 C# 中將 HTML 壓縮為 ZIP 檔案的完整步驟指南。
 ### [如何在 C# 中使用 Aspose.HTML 將 HTML 轉換為 PDF](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)
 ### [如何使用 Aspose.HTML 在 C# 中將 HTML 儲存為 ZIP](./how-to-save-html-as-zip-with-aspose-html-in-c/)
+
+### [使用 Aspose.HTML 在 C# 中將 HTML 轉換為 PDF – 完整指南](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
 
 ## 結論
 

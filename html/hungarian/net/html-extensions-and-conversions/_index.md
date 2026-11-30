@@ -42,7 +42,7 @@ Az Aspose.HTML for .NET nem csak egy könyvtár; ez egy változás a webfejleszt
 ### [PDF létrehozása URL-ből – Teljes C# útmutató](./create-pdf-from-url-complete-c-guide/)
 ### [Konvertálja a HTML-t PDF-be .NET-ben az Aspose.HTML-lel](./convert-html-to-pdf/)
 ### [HTML konvertálása PDF-be C#-ban – Teljes Aspose útmutató](./convert-html-to-pdf-in-c-full-aspose-guide/)
-Részletes lépésről‑lépésre útmutató a HTML PDF-be konvertálásához C#-ban az Aspose.HTML for .NET segítségével.
+Részletes útmutató a HTML PDF-be konvertálásához C#-ban az Aspose.HTML for .NET segítségével.
 
 ### [HTML konvertálása PDF-be C#‑ban az Aspose.HTML‑lel](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)
 ### [Aspose HTML PDF-re C#‑ban – Teljes útmutató ZIP-archívummal](./aspose-html-to-pdf-in-c-complete-guide-with-zip-archive/)
@@ -51,7 +51,7 @@ Lépésről‑lépésre útmutató a HTML PDF‑re konvertálásához C#‑ban, 
 ### [HTML PDF oktatóanyag – HTML konvertálása PDF-be C#-ban](./html-to-pdf-tutorial-convert-html-to-pdf-in-c/)
 Fedezze fel, hogyan konvertálhatja a HTML-t PDF-be C#‑ban az Aspose.HTML segítségével – részletes útmutató és tippek.
 ### [HTML konvertálása PDF-be C#-ban az Aspose.HTML-lel – Teljes útmutató](./convert-html-to-pdf-in-c-with-aspose-complete-guide/)
-Lépésről‑lépésre útmutató a HTML PDF-be konvertálásához C#-ban az Aspose.HTML használatával.
+Lépésről‑lépésre útmutató a HTML PDF-be konvertálásához C#‑ban az Aspose.HTML használatával.
 ### [HTML konvertálása PDF-be Aspose‑szal – Lépésről‑lépésre útmutató](./convert-html-to-pdf-with-aspose-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhatja a HTML-t PDF-be az Aspose használatával, részletes, lépésről‑lépésre útmutatóval.
 ### [HTML PDF oktatóanyag – HTML konvertálása PDF-be az Aspose segítségével](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/)
@@ -63,10 +63,10 @@ Részletes útmutató a HTML PDF‑be konvertálásához C#‑ban az Aspose.HTML
 ### [HTML konvertálása PDF-be C#‑ban – HTML oldal mentése PDF‑ként](./convert-html-to-pdf-in-c-save-html-page-as-pdf/)
 ### [HTML konvertálása PDF-be C#‑ban – Teljes útmutató szövegtisztasági tippekkel](./convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/)
 ### [Hogyan engedélyezze az antialiasingot az Aspose HTML PDF konverzióban (C#)](./how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/)
-Ismerje meg, hogyan kapcsolhatja be az antialiasingot az Aspose.HTML PDF konverzió során C#-ban a jobb minőségű kimenetért.
+Ismerje meg, hogyan kapcsolhatja be az antialiasingot az Aspose.HTML PDF konverzió során C#‑ban a jobb minőségű kimenetért.
 ### [Helyi HTML-fájl PDF-be konvertálása C#‑val – lépésről‑lépésre útmutató](./convert-local-html-file-to-pdf-with-c-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhat helyi HTML-fájlt PDF formátumba C#‑ban az Aspose.HTML for .NET segítségével.
-### [HTML renderelése PDF-be C#-ban – Teljes Aspose.HTML útmutató](./render-html-to-pdf-in-c-full-aspose-html-guide/)
+### [HTML renderelése PDF-be C#‑ban – Teljes Aspose.HTML útmutató](./render-html-to-pdf-in-c-full-aspose-html-guide/)
 Lépésről‑lépésre bemutatjuk, hogyan renderelhet HTML‑t PDF‑be C#‑ban az Aspose.HTML segítségével.
 ### [HTML konvertálása PDF-be C#‑ban – Teljes Aspose útmutató](./convert-html-to-pdf-in-c-complete-aspose-guide/)
 Részletes útmutató a HTML PDF‑be konvertálásához C#‑ban az Aspose.HTML segítségével.
@@ -88,7 +88,7 @@ Lépésről‑lépésre bemutatjuk, hogyan konvertáljon HTML‑t PDF‑be C#‑
 ### [HTML konvertálása képre C#‑ban – Teljes útmutató](./convert-html-to-image-in-c-complete-guide/)
 Ismerje meg, hogyan konvertálhatja a HTML-t különböző képformátumokba C#‑ban az Aspose.HTML for .NET segítségével.
 ### [HTML mentése ZIP-be és HTML renderelése PNG-be – Teljes C# útmutató](./save-html-to-zip-and-render-html-to-png-complete-c-guide/)
-### [HTML konvertálása képpé C#‑ban – lépésről‑lépésre útmutató](./convert-html-to-image-in-c-step-by-step-guide/)
+### [HTML konvertálása képre C#‑ban – lépésről‑lépésre útmutató](./convert-html-to-image-in-c-step-by-step-guide/)
 ### [Konvertálja a HTML-t TIFF-re .NET-ben az Aspose.HTML-lel](./convert-html-to-tiff/)
 ### [Konvertálja a HTML-t XPS-re .NET-ben az Aspose.HTML-lel](./convert-html-to-xps/)
 ### [HTML zip-elése C#-ban – HTML mentése zip-be](./how-to-zip-html-in-c-save-html-to-zip/)
@@ -128,7 +128,7 @@ Lépésről‑lépésre útmutató a HTML-ből PDF létrehozásához C#‑ban az
 ### [PDF létrehozása HTML‑ből – Lépésről‑lépésre útmutató fejlesztőknek](./create-pdf-from-html-step-by-step-guide-for-developers/)
 Ismerje meg, hogyan hozhat PDF-et HTML‑ből C#‑ban az Aspose.HTML for .NET segítségével, részletes fejlesztői útmutatóval.
 ### [HTML-dokumentum létrehozása C# – Lépésről‑lépésre útmutató](./create-html-document-c-step-by-step-guide/)
-Ismerje meg, hogyan hozhat létre HTML-dokumentumot C#‑ban az Aspose.HTML for .NET segítségével, részletes lépésről‑lépésre útmutatóval.
+Ismerje meg, hogyan hozhat létre HTML-dokumentumot C#‑ban az Aspose.HTML for .NET segítségével, részletes lépésről‑lépésről útmutatóval.
 ### [PDF létrehozása HTML-ből az Aspose‑szal – Lépésről‑lépésre útmutató](./create-pdf-from-html-with-aspose-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre PDF-et HTML-ből az Aspose.HTML segítségével, részletes lépésről‑lépésre útmutatóval.
 ### [PDF létrehozása HTML-ből – Teljes útmutató az Aspose.Html segítségével](./create-pdf-from-html-complete-guide-with-aspose-html/)
@@ -154,18 +154,18 @@ Ismerje meg, hogyan használhat egyéni erőforráskezelőt C#‑ban a HTML mem�
 ### [HTML zip-elése C#-ban – HTML betöltése és egyéni kezelő használata](./how-to-zip-html-in-c-load-html-use-custom-handler/)
 ### [HTML mentése ZIP csomagként az Aspose.HTML használatával C#-ban](./how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/)
 Ismerje meg, hogyan mentheti a HTML-t ZIP csomagként az Aspose.HTML segítségével C#-ban.
-### [Egyéni erőforráskezelő C#‑ban – HTML ZIP-be konvertálása oktatóanyag](./custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-Ismerje meg, hogyan használhat egyéni erőforráskezelőt a HTML ZIP-archívumba konvertálásához C#-ban az Aspose.HTML for .NET segítségével.
+### [Egyéni erőforráskezelő C#‑ban – HTML ZIP-be konvertálás oktatóanyag](./custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+Ismerje meg, hogyan használhat egyéni erőforráskezelőt a HTML ZIP‑archívumba konvertálásához C#-ban az Aspose.HTML for .NET segítségével.
 ### [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes lépésről‑lépésre útmutató](./convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 Részletes útmutató a HTML PDF-be konvertálásához az Aspose.HTML for .NET használatával, lépésről‑lépésre példákkal.
 ### [Zip fájl létrehozása C# – Lépésről‑lépésre útmutató a HTML memóriában történő tömörítéséhez](./create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/)
 ### [HTML konvertálása ZIP-be C#-ban – Teljes útmutató](./convert-html-to-zip-in-c-complete-guide/)
 ### [HTML ZIP-elése C#-ban – Teljes lépésről‑lépésre útmutató](./how-to-zip-html-in-c-complete-step-by-step-guide/)
-Ismerje meg, hogyan lehet HTML-fájlokat ZIP-archívumba csomagolni C#-ban az Aspose.HTML for .NET segítségével.
+Ismerje meg, hogyan lehet HTML-fájlokat ZIP-archívumba csomagolni C#‑ban az Aspose.HTML for .NET segítségével.
 ### [PDF létrehozása HTML-ből C#-ban – Teljes lépésről‑lépésre útmutató](./create-pdf-from-html-in-c-complete-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre PDF-et HTML-ből C#‑ban az Aspose.HTML for .NET használatával. Részletes, lépésről‑lépésre útmutató.
-### [HTML mentése ZIP-be C#-ban – Teljes lépésről‑lépésre útmutató](./save-html-as-zip-in-c-complete-step-by-step-guide/)
-Ismerje meg, hogyan menthet HTML-fájlt ZIP-archívumba C#-ban az Aspose.HTML for .NET segítségével.
+### [HTML mentése ZIP-be C#‑ban – Teljes lépésről‑lépésre útmutató](./save-html-as-zip-in-c-complete-step-by-step-guide/)
+Ismerje meg, hogyan menthet HTML-fájlt ZIP-archívumba C#‑ban az Aspose.HTML for .NET segítségével.
 ### [HTML zip-elése C#-ban – Egyéni erőforráskezelő oktatóanyag](./how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 Ismerje meg, hogyan használhat egyéni erőforráskezelőt a HTML zip-eléséhez C#-ban az Aspose.HTML for .NET segítségével.
 ### [Hogyan használjon handlert az Aspose.HTML-ben – HTML betöltése, mentés ZIP-be](./how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
@@ -189,16 +189,16 @@ Ismerje meg, hogyan menthet és írhat HTML-t fájlba C#-ban az Aspose.HTML for 
 Ismerje meg, hogyan konvertálhatja a HTML-t ZIP-archívumba C#‑ban az Aspose.HTML for .NET segítségével, részletes útmutatóval.
 ### [HTML zip-elése C#-ban – Teljes útmutató a HTML ZIP-be mentéshez](./how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/)
 ### [Egyéni erőforráskezelő – Weboldal ZIP-be konvertálása C#-ban](./custom-resource-handler-convert-webpage-to-zip-in-c/)
-Ismerje meg, hogyan használhat egyéni erőforráskezelőt a weboldalak ZIP-archívumba konvertálásához C#-ban az Aspose.HTML for .NET segítségével.
+Ismerje meg, hogyan használhat egyéni erőforráskezelőt a weboldalak ZIP‑archívumba konvertálásához C#‑ban az Aspose.HTML for .NET segítségével.
 ### [HTML mentése ZIP-be C#‑ban – Teljes útmutató](./save-html-to-zip-with-c-complete-guide/)
-### [HTML zip-elése C#‑ban – Lépésről‑lépésre útmutató](./how-to-zip-html-in-c-step-by-step-guide/)
+### [HTML zip-elése C#-ban – Lépésről‑lépésre útmutató](./how-to-zip-html-in-c-step-by-step-guide/)
 Részletes lépésről‑lépésre útmutató a HTML fájlok ZIP‑archívumba csomagolásához C#‑ban az Aspose.HTML for .NET használatával.
 ### [HTML renderelése PDF‑be C#‑ban – Teljes útmutató oldalmérettel és anti‑aliasinggal](./render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/)
 Lépésről‑lépésre bemutatjuk, hogyan rendereljünk HTML‑t PDF‑be C#‑ban, testreszabható oldalmérettel és anti‑aliasinggal.
 ### [ZIP archívum létrehozása C#‑ban – HTML konvertálása ZIP‑be beágyazott képekkel](./create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/)
 Ismerje meg, hogyan hozhat létre ZIP‑archívumot C#‑ban, amely a HTML‑fájlokat és beágyazott képeket tartalmazza az Aspose.HTML for .NET segítségével.
 ### [HTML mentése ZIP-be C#‑ban – Teljes lépésről‑lépésre útmutató](./save-html-to-zip-in-c-complete-step-by-step-guide/)
-Lépésről‑lépésre útmutató a HTML ZIP-be mentéséhez C#‑ban az Aspose.HTML for .NET használatával.
+Lépésről‑lépésre útmutató a HTML ZIP-be mentéshez C#‑ban az Aspose.HTML for .NET használatával.
 ### [HTML mentése ZIP-be C#‑ban – Teljes Aspose.HTML útmutató](./how-to-save-html-as-zip-in-c-complete-aspose-html-guide/)
 Ismerje meg, hogyan mentheti a HTML-fájlokat ZIP-archívumba C#‑ban az Aspose.HTML segítségével, részletes lépésről‑lépésre útmutatóval.
 ### [HTML konvertálása PNG-be C#-ban – HTML megjelenítése képként](./convert-html-to-png-in-c-render-html-as-image/)
@@ -238,6 +238,9 @@ Mentse a HTML-t közvetlenül memóriában ZIP-archívumba az Aspose.HTML for .N
 ### [HTML mentése ZIP-archívumba C#-ban az Aspose.HTML segítségével](./how-to-save-html-as-zip-archive-using-aspose-html-in-c/)
 Ismerje meg, hogyan menthet HTML-fájlt ZIP-archívumba C#-ban az Aspose.HTML for .NET segítségével.
 ### [HTML mentése ZIP-be Aspose.HTML segítségével C#-ban](./how-to-save-html-as-zip-with-aspose-html-in-c/)
+
+### [HTML konvertálása PDF-be C#‑ban – Teljes Aspose.HTML útmutató](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
+Részletes útmutató a HTML PDF‑be konvertálásához az Aspose.HTML for .NET használatával.
 
 ## Következtetés
 

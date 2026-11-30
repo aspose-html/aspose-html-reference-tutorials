@@ -36,7 +36,10 @@ Webbutveckling innebär ofta att HTML-dokument konverteras till olika format. As
 
 Aspose.HTML för .NET är inte bara ett bibliotek; det är en spelomvandlare i webbutvecklingsvärlden. Den erbjuder ett omfattande utbud av funktioner och verktyg som effektiviserar dina HTML-relaterade uppgifter. I slutet av dessa tutorials kommer du att vara utrustad med kunskaper och färdigheter för att maximera potentialen hos Aspose.HTML för .NET.
 
-## Tutorials för HTML-tillägg och omvandlingar
+## Tutorials
+### [Convert HTML to PDF in C# using Aspose.HTML – complete guide](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
+
+ för HTML-tillägg och omvandlingar
 
 
 ### [Konvertera HTML till PDF i .NET med Aspose.HTML](./convert-html-to-pdf/)
