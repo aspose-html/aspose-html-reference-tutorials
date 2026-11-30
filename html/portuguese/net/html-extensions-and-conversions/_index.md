@@ -100,7 +100,7 @@ Aprenda a criar PDF a partir de HTML usando Aspose em um guia passo a passo comp
 Aprenda a criar PDFs a partir de HTML usando Aspose.HTML em um guia completo passo a passo.
 ### [Criar PDF a partir de HTML – Guia completo em C# com antialiasing](./create-pdf-from-html-full-c-guide-with-antialiasing/)
 Aprenda a gerar PDFs de alta qualidade a partir de HTML usando C# e Aspose.HTML, com suporte a antialiasing para renderização suave.
-### [Criar PDF a partir de HTML com Aspose – Guia passo a passo em C#](./create-pdf-from-html-with-aspose-step-by-step-c-guide/)
+### [Criar PDF a partir de HTML – Guia passo a passo em C#](./create-pdf-from-html-with-aspose-step-by-step-c-guide/)
 Aprenda a criar um PDF a partir de HTML usando Aspose em C# com um guia passo a passo.
 ### [Criar PDF a partir de HTML em C# – Incorporar fontes e converter para PDF](./create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/)
 Aprenda a gerar PDFs a partir de HTML em C#, incorporando fontes para garantir renderização correta.
@@ -334,6 +334,9 @@ Aprenda a criar um arquivo zip em memória usando C# e Aspose.HTML, compactando 
 Aprenda a converter conteúdo HTML em um array de bytes em C# com Aspose.HTML, ideal para armazenamento ou transmissão.
 ### [Como salvar HTML como arquivo ZIP usando Aspose.HTML em C#](./how-to-save-html-as-zip-archive-using-aspose-html-in-c/)
 Aprenda a salvar arquivos HTML como ZIP usando Aspose.HTML em C# com um guia passo a passo.
+
+### [Converter HTML para PDF em C# usando Aspose.HTML – guia completo](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
+Aprenda passo a passo como converter HTML para PDF em C# usando Aspose.HTML com um guia completo.
 
 ## Conclusão
 

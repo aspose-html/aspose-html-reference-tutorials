@@ -48,10 +48,10 @@ url: /el/net/html-extensions-and-conversions/
 ### [Μετατροπή HTML σε PDF με Aspose – Οδηγός βήμα‑βήμα](./convert-html-to-pdf-with-aspose-step-by-step-guide/)
 Μετατρέψτε HTML σε PDF εύκολα με το Aspose. Ακολουθήστε τον οδηγό βήμα‑βήμα και αξιοποιήστε τη δύναμη της μετατροπής HTML σε PDF.
 ### [Μετατροπή HTML σε PDF με C# – Πλήρης Οδηγός](./convert-html-to-pdf-with-c-complete-guide/)
-Μάθετε πώς να μετατρέψετε HTML σε PDF χρησιμοποιώντας C# με έναν πλήρη οδηγό βήμα‑βήμα.
+Μάθετε πώς να μετατρέψετε HTML σε PDF χρησιμοποιώντας C# με έναν πλήρη οδηγό βήμα‑προς‑βήμα.
 
 ### [Απόδοση HTML ως PDF σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](./render-html-as-pdf-in-c-full-step-by-step-guide/)
-Μάθετε πώς να αποδίδετε HTML σε PDF χρησιμοποιώντας C# με έναν πλήρη οδηγό βήμα‑βήμα.
+Μάθετε πώς να αποδίδετε HTML σε PDF χρησιμοποιώντας C# με έναν πλήρη οδηγό βήμα‑προς‑βήμα.
 ### [Μετατροπή HTML σε PDF σε C# – Αποθήκευση σελίδας HTML ως PDF](./convert-html-to-pdf-in-c-save-html-page-as-pdf/)
 Μάθετε πώς να αποθηκεύετε μια σελίδα HTML ως PDF χρησιμοποιώντας C# και Aspose.HTML.
 
@@ -105,7 +105,7 @@ url: /el/net/html-extensions-and-conversions/
 ### [Μετατροπή HTML σε DOC και DOCX στο .NET με το Aspose.HTML](./convert-html-to-doc-docx/)
 Μάθετε πώς να αξιοποιήσετε τη δύναμη του Aspose.HTML για .NET σε αυτόν τον αναλυτικό οδηγό. Μετατρέψτε HTML σε DOCX χωρίς κόπο και αναβαθμίστε τα έργα σας .NET. Ξεκινήστε σήμερα!
 
-### [Μετατροπή HTML σε GIF στο .NET με το Aspose.HTML](./convert-html-to-gif/)
+### [Μετατροπή HTML σε GIF στο .NET με Aspose.HTML](./convert-html-to-gif/)
 Ανακαλύψτε τη δύναμη του Aspose.HTML για .NET: Ένας βήμα προς βήμα οδηγός για τη μετατροπή HTML σε GIF. Προαπαιτούμενα, παραδείγματα κώδικα, συχνές ερωτήσεις και πολλά άλλα! Βελτιστοποιήστε τον χειρισμό HTML με το Aspose.HTML.
 
 ### [Μετατροπή HTML σε JPEG σε .NET με Aspose.HTML](./convert-html-to-jpeg/)
@@ -167,7 +167,7 @@ url: /el/net/html-extensions-and-conversions/
 ### [Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Μετατροπή HTML σε Αρχείο ZIP από Μνήμη](./custom-resource-handler-in-c-convert-html-to-zip-archive-fro/)
 Μάθετε πώς να δημιουργήσετε προσαρμοσμένο διαχειριστή πόρων σε C# για μετατροπή HTML σε αρχείο ZIP απευθείας από τη μνήμη.
 ### [Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Οδηγός Μετατροπής HTML σε ZIP](./custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-Μάθετε πώς να δημιουργήσετε έναν προσαρμοσμένο διαχειριστή πόρων σε C# για μετατροπή HTML σε αρχείο ZIP.
+Μάθετε πώς να δημιουργήσετε έναν προσαρμοσμένο διαχειριστή πόρων σε C# για μετατροπή HTML σε ZIP.
 ### [Δημιουργία αρχείου zip C# – Οδηγός βήμα‑βήμα για συμπίεση HTML στη μνήμη](./create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/)
 Μάθετε πώς να δημιουργήσετε αρχείο zip σε C# και να συμπιέσετε HTML απευθείας στη μνήμη με το Aspose.HTML.
 ### [Μετατροπή HTML σε ZIP σε C# – Πλήρης Οδηγός](./convert-html-to-zip-in-c-complete-guide/)
@@ -179,7 +179,7 @@ url: /el/net/html-extensions-and-conversions/
 ### [single file html – Αποθήκευση ιστοσελίδας ως ένα αρχείο HTML σε C#](./single-file-html-save-a-web-page-as-one-html-file-in-c/)
 Μάθετε πώς να αποθηκεύσετε μια ιστοσελίδα ως ένα ενιαίο αρχείο HTML χρησιμοποιώντας C# και Aspose.HTML.
 ### [Πώς να χρησιμοποιήσετε το handler στο Aspose.HTML – Φόρτωση HTML, αποθήκευση ως ZIP](./how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-Μάθετε πώς να φορτώνετε HTML με handler και να το αποθηκεύετε σε αρχείο ZIP χρησιμοποιώντας το Aspose.HTML για .NET.
+Μάθετε πώς να φορτώνετε HTML με handler και να το αποθηκεύετε σε ZIP χρησιμοποιώντας το Aspose.HTML για .NET.
 ### [Αποθήκευση HTML σε PDF σε C# – Πλήρης Οδηγός με Γραμματοσειρές](./save-html-as-pdf-in-c-complete-guide-with-fonts/)
 Μάθετε πώς να αποθηκεύετε HTML ως PDF σε C# με πλήρη υποστήριξη γραμματοσειρών, βήμα‑βήμα οδηγίες και παραδείγματα κώδικα.
 ### [Δημιουργία εγγράφου HTML C# – Οδηγός βήμα‑βήμα](./create-html-document-c-step-by-step-guide/)
@@ -199,7 +199,7 @@ url: /el/net/html-extensions-and-conversions/
 ### [Αποθήκευση HTML σε ZIP – Πλήρης Οδηγός Aspose.HTML](./save-html-to-zip-complete-aspose-html-guide/)
 Μάθετε πώς να αποθηκεύετε HTML σε αρχείο ZIP με Aspose.HTML για .NET, βήμα‑βήμα οδηγός σε C#.
 ### [Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Φόρτωση HTML και Αποθήκευση ως ZIP](./custom-resource-handler-in-c-load-html-and-save-as-zip/)
-Μάθετε πώς να δημιουργήσετε έναν προσαρμοσμένο διαχειριστή πόρων σε C# για φόρτωση αρχείων HTML και αποθήκευση τους σε αρχείο ZIP.
+Μάθετε πώς να δημιουργήσετε προσαρμοσμένο διαχειριστή πόρων σε C# για φόρτωση αρχείων HTML και αποθήκευση τους σε αρχείο ZIP.
 ### [Μετατροπή HTML σε συμβολοσειρά σε C# με Aspose.HTML – Πλήρης Οδηγός](./convert-html-to-string-in-c-with-aspose-html-complete-guide/)
 Μάθετε πώς να μετατρέψετε HTML σε συμβολοσειρά σε C# χρησιμοποιώντας το Aspose.HTML με πλήρη βήμα‑βήμα οδηγίες.
 ### [Δημιουργία αρχείου HTML από DOCX – Οδηγός βήμα‑βήμα](./create-html-archive-from-docx-step-by-step-guide/)
@@ -211,7 +211,7 @@ url: /el/net/html-extensions-and-conversions/
 ### [Αποθήκευση HTML ως ZIP σε C# – Πλήρης Οδηγός για Προσαρμοσμένη Αποθήκευση](./save-html-as-zip-in-c-complete-guide-to-custom-storage/)
 Μάθετε πώς να αποθηκεύετε HTML σε αρχείο ZIP με C# χρησιμοποιώντας Aspose.HTML, με πλήρη παραδείγματα προσαρμοσμένης αποθήκευσης.
 ### [Αποθήκευση HTML ως ZIP με Aspose.HTML – Πλήρης Οδηγός C#](./save-html-as-zip-with-aspose-html-complete-c-guide/)
-Μάθετε πώς να αποθηκεύετε HTML ως αρχείο ZIP χρησιμοποιώντας Aspose.HTML σε πλήρη οδηγό C#.
+Μάθετε πώς να αποθηκεύσετε HTML ως αρχείο ZIP χρησιμοποιώντας Aspose.HTML σε πλήρη οδηγό C#.
 ### [Πώς να ενεργοποιήσετε το Antialiasing στη μετατροπή Aspose HTML σε PDF (C#)](./how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/)
 Μάθετε πώς να ενεργοποιήσετε το antialiasing κατά τη μετατροπή HTML σε PDF με Aspose.HTML σε C# για ομαλότερη απόδοση.
 ### [Αποθήκευση HTML σε ZIP με Aspose – Πλήρης Οδηγός](./save-html-to-zip-with-aspose-complete-guide/)
@@ -239,7 +239,7 @@ url: /el/net/html-extensions-and-conversions/
 ### [Δημιουργία PDF από HTML σε C# – Ενσωμάτωση Γραμματοσειρών & Μετατροπή σε PDF](./create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/)
 Μάθετε πώς να δημιουργήσετε PDF από HTML σε C#, ενσωματώνοντας γραμματοσειρές για ακριβή απόδοση.
 ### [Πώς να συμπιέσετε HTML σε C# – Πλήρης Οδηγός για την Αποθήκευση HTML ως ZIP](./how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/)
-Μάθετε πώς να συμπιέσετε αρχεία HTML σε αρχείο ZIP χρησιμοποιώντας το Aspose.HTML για .NET σε C#.
+Μάθετε πώς να συμπιέσετε αρχεία HTML σε ZIP χρησιμοποιώντας το Aspose.HTML για .NET σε C#.
 ### [Προσαρμοσμένος διαχειριστής πόρων – Μετατροπή ιστοσελίδας σε ZIP με C#](./custom-resource-handler-convert-webpage-to-zip-in-c/)
 Μάθετε πώς να δημιουργήσετε έναν προσαρμοσμένο διαχειριστή πόρων για να μετατρέψετε μια ιστοσελίδα σε αρχείο ZIP με C#.
 ### [Αποθήκευση HTML σε ZIP με C# – Πλήρης Οδηγός](./save-html-to-zip-with-c-complete-guide/)
@@ -273,8 +273,10 @@ url: /el/net/html-extensions-and-conversions/
 Συμπερασματικά, οι επεκτάσεις και οι μετατροπές HTML είναι βασικά στοιχεία της σύγχρονης ανάπτυξης ιστού. Το Aspose.HTML για .NET απλοποιεί τη διαδικασία και το καθιστά προσβάσιμο σε προγραμματιστές όλων των επιπέδων. Ακολουθώντας τα σεμινάρια μας, θα είστε σε καλό δρόμο για να γίνετε ικανός προγραμματιστής ιστού με ευρύ σύνολο δεξιοτήτων.
 
 Λοιπόν, τι περιμένετε; Ας ξεκινήσουμε αυτό το συναρπαστικό ταξίδι για να εξερευνήσουμε επεκτάσεις και μετατροπές HTML χρησιμοποιώντας το Aspose.HTML για .NET. Τα έργα ανάπτυξης Ιστού σας δεν θα είναι ποτέ τα ίδια!
+### [Μετατροπή HTML σε PDF σε C# χρησιμοποιώντας Aspose.HTML – Πλήρης Οδηγός](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
+Μάθετε πώς να μετατρέψετε HTML σε PDF σε C# με το Aspose.HTML, ακολουθώντας έναν πλήρη βήμα‑προς‑βήμα οδηγό.
 ### [Μετατροπή HTML σε PDF σε C# – Πλήρης Οδηγός Aspose](./convert-html-to-pdf-in-c-full-aspose-guide/)
-Μάθετε πώς να μετατρέπετε HTML σε PDF χρησιμοποιώντας C# με τον πλήρη οδηγό Aspose.
+Μάθετε πώς να μετατρέψετε HTML σε PDF χρησιμοποιώντας C# με τον πλήρη οδηγό Aspose.
 ### [Δημιουργία PDF από HTML με Aspose σε C# – Πλήρης Οδηγός](./create-pdf-from-html-with-aspose-in-c-full-guide/)
 Μάθετε πώς να δημιουργήσετε PDF από HTML χρησιμοποιώντας Aspose σε C# με αυτόν τον πλήρη οδηγό.
 ### [Aspose HTML Επιλογές Αποθήκευσης: Αποθήκευση HTML σε Ροή σε C#](./aspose-html-save-options-save-html-to-stream-in-c/)

@@ -235,13 +235,15 @@ url: /ar/net/html-extensions-and-conversions/
 ### [تحويل HTML إلى PDF في C# – تعيين نمط الخط برمجيًا](./convert-html-to-pdf-in-c-set-font-style-programmatically/)
 ### [حفظ HTML إلى ZIP باستخدام Aspose.HTML – دليل كامل](./save-html-to-zip-with-aspose-html-complete-guide/)
 دليل شامل لحفظ ملفات HTML كملفات ZIP باستخدام Aspose.HTML في .NET.
-### [حفظ HTML كملف ZIP في C# – دليل خطوة بخطوة](./save-html-as-zip-in-c-step-by-step-guide/)
+### [حفظ HTML إلى ZIP في C# – دليل خطوة بخطوة](./save-html-as-zip-in-c-step-by-step-guide/)
 تعلم كيفية حفظ مستند HTML كملف ZIP باستخدام C# ومكتبة Aspose.HTML خطوة بخطوة.
 
 ### [كيفية حفظ HTML كحزمة ZIP باستخدام Aspose.HTML في C#](./how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/)
 تعلم خطوة بخطوة كيفية حفظ مستند HTML كحزمة ZIP باستخدام مكتبة Aspose.HTML في C#.
 ### [كيفية تحويل HTML إلى بايتات في C# باستخدام Aspose.HTML](./how-to-convert-html-to-bytes-in-c-using-aspose-html/)
 تعلم كيفية تحويل مستند HTML إلى مصفوفة بايتات في C# باستخدام مكتبة Aspose.HTML.
+
+### [تحويل HTML إلى PDF في C# باستخدام Aspose.HTML – دليل كامل](./convert-html-to-pdf-in-c-using-aspose-html-complete-guide/)
 
 ## خاتمة
 
