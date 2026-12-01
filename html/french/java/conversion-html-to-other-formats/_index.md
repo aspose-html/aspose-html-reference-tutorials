@@ -508,6 +508,8 @@ R : La bibliothèque est optimisée pour les documents volumineux ; cependant, l
 
 **Q : Est‑il possible de personnaliser les métadonnées PDF lors de la conversion ?**  
 R : Oui. Vous pouvez définir le titre, l’auteur, le sujet et les mots‑clés via l’objet `PdfSaveOptions` avant l’enregistrement.
+### [Comment convertir HTML en PDF en C# – guide étape par étape](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Apprenez à convertir HTML en PDF en C# avec Aspose.HTML, étape par étape.
 
 ---
 

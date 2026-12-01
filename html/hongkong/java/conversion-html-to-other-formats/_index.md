@@ -347,6 +347,24 @@ Aspose.HTML for Java 簡化了 HTML‑to‑PDF 工作流程。請參考專屬教
 了解如何使用 Aspose.HTML 在 Java 中將 HTML 模板轉換為所需格式，提供完整的步驟說明。
 ### [如何在 Java 中使用 Aspose.HTML 跟隨 HTML PDF 教學](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 了解如何在 Java 中使用 Aspose.HTML 進行 HTML PDF 教學的步驟與技巧。
+### [如何在 C# 中將 HTML 轉換為 PDF – 逐步指南與字型嵌入](./convert-html-to-pdf-in-c-with-font-embeddi/)
+說明在 C# 使用 Aspose.HTML 轉換 HTML 為 PDF，並嵌入自訂字型以確保文件顯示正確。
+### [如何在 C# 中將 HTML 轉換為 PDF – 完整指南](./convert-html-to-pdf-in-c-complete-guide/)
+提供在 C# 中使用 Aspose.HTML 完整的 HTML 轉 PDF 教學，涵蓋設定與最佳實踐。
+### [如何在 C# 中將 HTML 轉換為 PDF – 非同步範例](./convert-html-to-pdf-async-c-guide/)
+說明在 C# 中使用 Aspose.HTML 以非同步方式將 HTML 轉換為 PDF 的步驟與範例。
+### [如何在 C# 中將 HTML 轉換為 PDF – 壓縮 PDF 範例](./compress-pdf-in-c-with-aspose-html/)
+展示如何在 C# 中使用 Aspose.HTML 壓縮 PDF，減少檔案大小並保持品質。
+### [如何在 C# 中將 HTML 轉換為 PDF – 批次處理指南](./batch-convert-html-to-pdf-c-guide/)
+說明在 C# 中使用 Aspose.HTML 進行批次 HTML 轉 PDF 的最佳實踐與效能優化。
+### [如何在 C# 中將 HTML 轉換為 PDF – 使用執行緒池](./convert-html-to-pdf-with-thread-pool-c/)
+說明在 C# 中使用執行緒池將 HTML 轉換為 PDF，以提升轉換效能。
+### [如何在 C# 中將 HTML 轉換為 PDF – 設定頁面大小](./set-pdf-page-size-in-c/)
+說明在 C# 中使用 Aspose.HTML 設定 PDF 頁面尺寸的完整步驟與範例。
+### [如何在 C# 中將 HTML 轉換為 PDF – 完整範例代碼](./full-sample-code-convert-html-to-pdf-c/)
+提供完整的 C# 範例代碼，示範如何使用 Aspose.HTML 將 HTML 轉換為 PDF。
+### [如何在 C# 中將 HTML 轉換為 PDF – 逐步指南](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+使用 Aspose.HTML 在 C# 中逐步將 HTML 轉換為 PDF，提供完整教學與範例代碼。
 
 ## 常見問題
 

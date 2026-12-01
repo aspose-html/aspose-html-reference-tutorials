@@ -462,6 +462,8 @@ Erfahren Sie, wie Sie eine lokale HTML‑Datei mit Aspose.HTML für Java vollst�
 Erfahren Sie, wie Sie mit dem Aspose HTML Converter HTML in Java vollständig zu PDF konvertieren – Schritt für Schritt erklärt.
 ### [Wie man ein HTML‑PDF‑Tutorial in Java mit Aspose.HTML befolgt](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 Erfahren Sie, wie Sie Schritt für Schritt ein HTML‑PDF‑Tutorial in Java mit Aspose.HTML umsetzen.
+### [HTML zu PDF in C# – Schritt‑für‑Schritt‑Anleitung](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Erfahren Sie, wie Sie mit Aspose.HTML HTML in C# zu PDF konvertieren – detaillierte Schritt‑für‑Schritt‑Anleitung.
 
 ## Häufig gestellte Fragen
 

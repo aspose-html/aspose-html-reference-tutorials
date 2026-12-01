@@ -441,6 +441,9 @@ Panduan langkah‑demi‑langkah untuk mengikuti tutorial HTML ke PDF di Java de
 ### [Mengonversi file HTML ke PDF di Java – Panduan Langkah‑demi‑Langkah](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
 Panduan langkah demi langkah mengonversi file HTML ke PDF di Java menggunakan Aspose.HTML.
 
+### [Cara mengonversi HTML ke PDF di C# – panduan langkah‑demi‑langkah](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Pelajari cara mengonversi HTML ke PDF di C# menggunakan Aspose.HTML dengan panduan langkah demi langkah yang mudah diikuti.
+
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Bisakah saya menggunakan Aspose.HTML untuk Java dalam aplikasi komersial?**  

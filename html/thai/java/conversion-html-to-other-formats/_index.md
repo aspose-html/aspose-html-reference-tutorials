@@ -356,6 +356,8 @@ Aspose.HTML for Java ทำให้กระบวนการแปลง HTML
 เรียนรู้วิธีแปลงเทมเพลต HTML ด้วย Aspose อย่างละเอียดตามขั้นตอน
 ### [วิธีแปลง HTML เป็น PDF ใน Java ด้วย Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 เรียนรู้วิธีแปลงไฟล์ HTML เป็น PDF ใน Java อย่างง่ายด้วย Aspose.HTML
+### [วิธีแปลง HTML เป็น PDF ใน C# – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+เรียนรู้วิธีแปลง HTML เป็น PDF ใน C# อย่างเป็นขั้นตอนด้วย Aspose.HTML
 
 ## คำถามที่พบบ่อย
 

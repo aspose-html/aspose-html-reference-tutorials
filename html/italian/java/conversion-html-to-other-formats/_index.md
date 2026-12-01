@@ -240,6 +240,8 @@ Imposta le dimensioni della pagina PDF durante la conversione da HTML a PDF in J
 ### [Come convertire HTML in PDF in Java usando Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 Guida rapida per convertire HTML in PDF con Aspose.HTML in Java.
 
+### [Come convertire HTML in PDF in C# – guida passo‑passo](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+
 ## Domande frequenti
 
 **Q: Posso usare Aspose.HTML for Java in un'applicazione commerciale?**  

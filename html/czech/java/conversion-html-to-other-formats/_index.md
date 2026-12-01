@@ -198,6 +198,8 @@ Naučte se nastavit velikost stránky PDF v Javě pomocí Aspose.HTML s podrobn�
 Naučte se, jak pomocí pevného thread poolu zrychlit paralelní konverzi více HTML souborů do PDF v Javě.
 ### [Převod HTML do Markdown – Kompletní průvodce pro C#](./convert-html-to-markdown-complete-c-guide/)
 Naučte se převádět HTML do Markdown v C# pomocí Aspose.HTML. Kompletní průvodce pro snadnou konverzi.
+### [Jak převést HTML do PDF v C# – krok‑za‑krokem průvodce](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Naučte se převést HTML do PDF v C# pomocí Aspose.HTML s podrobným krok‑za‑krokem návodem.
 ### [html to pdf tutoriál: Převod HTML do PDF v Javě jedním řádkem](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
 Jednoduchý jednorázový kód, který převádí HTML na PDF v Javě během jediného řádku.
 ### [Vytvořte PDF vlastní velikosti z HTML v Javě – Kompletní průvodce](./create-pdf-custom-size-from-html-in-java-full-guide/)

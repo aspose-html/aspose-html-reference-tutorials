@@ -312,7 +312,7 @@ Lär dig hur du anger sidstorlek och upplösning samt sparar HTML som PDF med As
 ### [Hur du genererar PDF från Markdown i Java – Steg‑för‑steg‑guide](./how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 Lär dig att omvandla Markdown‑dokument till PDF i Java med Aspose.HTML i en tydlig steg‑för‑steg‑guide.
 ### [Hur man anger förskjutning vid konvertering av HTML till Markdown i Java](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
-Lär dig hur du justerar offset‑värdet när du konverterar HTML till Markdown med Aspose.HTML för Java.
+Lär dig hur du justerar offset‑värdet när du konverterar HTML till Markdown med Aspose.HTML for Java.
 ### [Konvertera markdown till HTML – Java‑guide med PDF‑utdata](./convert-markdown-to-html-java-guide-with-pdf-output/)
 Lär dig hur du konverterar markdown till HTML i Java och sparar resultatet som PDF med Aspose.HTML.
 ### [Spara HTML som PDF med Java – Komplett guide med trådpool och mallar](./save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
@@ -346,6 +346,8 @@ Lär dig hur du konverterar HTML till PDF i Java med en detaljerad steg‑för�
 ### [Hur man följer en HTML‑PDF‑handledning i Java med Aspose.HTML](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 ### [Hur man konverterar HTML till PDF i Java med Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 Lär dig hur du konverterar HTML till PDF i Java med Aspose.HTML i en enkel steg‑för‑steg‑guide.
+### [Hur du konverterar HTML till PDF i C# – steg‑för‑steg‑guide](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Lär dig konvertera HTML till PDF i C# med en detaljerad steg‑för‑steg‑guide.
 
 ## Vanliga frågor
 
