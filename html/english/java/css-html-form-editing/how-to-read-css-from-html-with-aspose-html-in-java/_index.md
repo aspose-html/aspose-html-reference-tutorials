@@ -58,7 +58,7 @@ tags:
 - Java
 - CSS extraction
 - HTML parsing
-title: How to read CSS from HTML with Aspose.HTML in Java
+title: How to extract and read CSS from HTML using Aspose.HTML for Java
 url: /java/css-html-form-editing/how-to-read-css-from-html-with-aspose-html-in-java/
 ---
 
@@ -263,15 +263,13 @@ From here you can expand the solution to extract other CSS attributes, handle mu
 
 Happy coding, and feel free to experiment with different selectors and style properties to suit your project's needs!
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [how to read css in Java – Complete Guide with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- {{< relref "how-to-get-css-in-java-retrieve-computed-style-with-aspose-h" >}} – Retrieve Computed Style with Aspose.HTML
+- {{< relref "how-to-read-css-in-java-complete-guide-with-aspose-html" >}} – Complete Guide with Aspose.HTML
+- {{< relref "get-computed-style-java-extract-background-color-from-html" >}} – Extract Background Color from HTML
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

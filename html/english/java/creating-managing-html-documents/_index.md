@@ -1,5 +1,5 @@
 ---
-title: Create and Manage HTML Documents with Aspose.HTML for Java API
+title: Create and Manage HTML Documents with Aspose.HTML for Java
 linktitle: Create and Manage HTML Documents with Aspose.HTML for Java
 second_title: Java HTML Processing with Aspose.HTML
 description: Explore step‑by‑step tutorials for creating, loading, and managing HTML documents using the Aspose.HTML for Java API. Perfect for Java developers seeking detailed guidance.
@@ -45,11 +45,11 @@ Load HTML documents from local files or streams for greater flexibility.
 
 ## Creating HTML documents from strings and URLs
 
-When it comes to generating new HTML documents, Aspose.HTML for Java offers a robust solution that enables you to build rich web content from scratch. Whether you're working on a content management system or need to generate reports in HTML format, understanding how to create and manage new HTML documents is crucial. Additionally, advanced file loading techniques allow you to work with complex HTML documents, ensuring that you can handle large‑scale projects with ease. These tutorials guide you through every step, ensuring you're equipped to tackle any HTML‑related challenge. [Read more](./generate-new-html-documents/)
+When it comes to generating new HTML documents, Aspose.HTML for Java offers a robust solution that enables you to build rich web content from scratch. Whether you're working on a content management system or need to generate reports in HTML format, understanding how to create and manage new HTML documents is crucial. Additionally, advanced file loading techniques allow you to work with complex HTML documents, ensuring that you can handle large‑scale projects with ease. These tutorials guide you through every step, ensuring you're equipped to tackle any HTML‑related challenge. [Generate new HTML documents tutorial](./generate-new-html-documents/)
 
 ## Generating new HTML documents and handling advanced file loading
 
-Finally, for those looking to push their skills even further, there’s a wealth of advanced topics to explore. Learn how to manage SVG documents or handle document load events to create responsive and dynamic web applications. These tutorials take you beyond HTML, diving into the intricacies of Scalable Vector Graphics (SVG) and event‑driven programming. [Read more](./create-manage-svg-documents/)
+Finally, for those looking to push their skills even further, there’s a wealth of advanced topics to explore. Learn how to manage SVG documents or handle document load events to create responsive and dynamic web applications. These tutorials take you beyond HTML, diving into the intricacies of Scalable Vector Graphics (SVG) and event‑driven programming. [Manage SVG documents tutorial](./create-manage-svg-documents/)
 
 ## Managing SVG documents and handling events
 
@@ -77,9 +77,9 @@ Learn how to create HTML elements in Java using Aspose.HTML with a step-by-step 
 Learn how to fetch JSON in Java and generate HTML content using Aspose.HTML with this step-by-step guide.
 ### [Create HTML from Markdown in Java – Full Step‑by‑Step Guide](./create-html-from-markdown-in-java-full-step-by-step-guide/)
 Learn how to convert Markdown to HTML in Java using Aspose.HTML with a comprehensive step‑by‑step tutorial.
-### [Create HTML Element with Java ExecutorService – Thread‑Safe Demo](./create-html-element-with-java-executorservice-thread-safe-de/)
+### [Create HTML element with java executorService – thread‑Safe demo](./create-html-element-with-java-executorservice-thread-safe-de/)
 Demonstrates thread‑safe creation of HTML elements using Java ExecutorService with Aspose.HTML.
-### [HTML Table Data Binding Tutorial – Create a Dynamic HTML Table](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+### [HTML table data binding tutorial – create a dynamic HTML table](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 Learn how to bind data to HTML tables dynamically in Java with Aspose.HTML, enabling interactive table generation.
 ### [How to Query HTML in Java – Complete Tutorial](./how-to-query-html-in-java-complete-tutorial/)
 Learn how to query HTML in Java using Aspose.HTML with this comprehensive step-by-step guide.
@@ -99,15 +99,15 @@ Learn how to search HTML content in Java using Aspose.HTML, with step-by-step ex
 Learn how to filter HTML elements by class using querySelectorAll in Aspose.HTML for Java with a clear step-by-step guide.
 ### [how to query html with Aspose.HTML – Complete Java Guide](./how-to-query-html-with-aspose-html-complete-java-guide/)
 Master querying HTML in Java using Aspose.HTML with this complete, step-by-step guide.
-### [Extract Page Title with Java – Full Guide Using Aspose.HTML](./extract-page-title-with-java-full-guide-using-aspose-html/)
+### [Extract page title with java – full guide using Aspose.HTML](./extract-page-title-with-java-full-guide-using-aspose-html/)
 Learn how to extract page titles in Java using Aspose.HTML with this comprehensive step-by-step guide.
-### [Create HTML Document with Aspose.HTML - Complete Java Guide](./create-html-document-with-aspose-html-complete-java-guide/)
+### [Create HTML document with Aspose.HTML - complete java guide](./create-html-document-with-aspose-html-complete-java-guide/)
 Learn how to create an HTML document using Aspose.HTML in Java with this comprehensive step‑by‑step guide.
 
-### [Get Computed Style Java – Complete Programming Guide](./get-computed-style-java-complete-programming-guide/)
+### [Get computed style java – complete programming guide](./get-computed-style-java-complete-programming-guide/)
 Learn how to retrieve computed CSS styles in Java using Aspose.HTML with this complete programming guide.
 
-### [Load HTML Document Java – Complete Guide with CSS & XPath Queries](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+### [Load HTML document java – complete guide with CSS & xPath queries](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 Comprehensive guide to loading HTML documents in Java with Aspose.HTML, covering CSS selectors and XPath queries for effective data extraction.
 ### [Create sandbox for HTML in Java – Step‑by‑Step Guide](./create-sandbox-for-html-in-java-step-by-step-guide/)
 Learn how to set up a secure HTML sandbox in Java using Aspose.HTML with this detailed step-by-step guide.
@@ -155,12 +155,6 @@ Learn how to count HTML characters in Java using Aspose.HTML with this comprehen
 Learn how to extract text from HTML using Aspose.HTML for Java with this comprehensive step‑by‑step programming guide.
 ### [How to select elements by class in Java using querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 Learn how to select HTML elements by class in Java using Aspose.HTML's querySelectorAll method.
-
-
-
-
-
-
 
 ### [Create HTML Documents Asynchronously]({{< relref "create-html-documents-async" >}})
 Master asynchronous HTML document creation with step‑by‑step guidance.
@@ -222,26 +216,18 @@ Comprehensive guide to NodeList iteration.
 ### [Extract Text from HTML with Java – Complete Guide]({{< relref "extract-text-from-html-with-java-complete-step-by-step-guide" >}})
 Extract textual content from HTML documents.
 
-
-
 ### [Iterate NodeList Java – Read HTML & Get Image src](./iterate-nodelist-java-read-html-get-image-src/)
 Learn how to iterate a NodeList in Java to read HTML and extract image src attributes using Aspose.HTML.
 
-
-
-
-
-
-
 ### [Iterate over NodeList Java – Complete Guide](./iterate-over-nodelist-java-complete-guide/)
 Learn how to iterate over a NodeList in Java using Aspose.HTML with this comprehensive step-by-step guide.
-### [Extract text from HTML with Java – Complete Step‑by‑Step Guide](./extract-text-from-html-with-java-complete-step-by-step-guide/)
+### [Extract text from HTML with Java – Complete Step‑by‑Step Guide](./extract-text-with-java-complete-step-by-step-guide/)
 Learn how to extract text from HTML using Aspose.HTML for Java with this comprehensive step-by-step tutorial.
 ### [javascript settimeout async: Run JavaScript in Java and Update HTML](./javascript-settimeout-async-run-javascript-in-java-and-updat/)
 Learn how to execute JavaScript with setTimeout asynchronously in Java using Aspose.HTML and dynamically update HTML content.
 ### [load html document aspose – Quick Java Guide to Retrieve Page Title](./load-html-document-aspose-quick-java-guide-to-retrieve-page/)
 Quick Java guide to load an HTML document with Aspose.HTML and retrieve its page title efficiently.
-### [Execute JavaScript Java – Run JS on HTML & Append Elements](./execute-javascript-java-run-js-on-html-append-elements/)
+### [Execute javaScript java – run JS on HTML & append elements](./execute-javascript-java-run-js-on-html-append-elements/)
 Learn how to execute JavaScript in Java using Aspose.HTML, run scripts on HTML pages and dynamically append elements.
 ### [run multiple threads java – use try with resources java](./run-multiple-threads-java-use-try-with-resources-java/)
 Learn how to run multiple Java threads while safely managing resources using try‑with‑resources. Step-by-step guide with examples.
@@ -254,16 +240,16 @@ Learn how to read an XHTML file in Java using XPath with namespace handling, ste
 ### [Create HTML Document Java – Step‑by‑Step Guide with Aspose.HTML](./create-html-document-java-step-by-step-guide-with-aspose-htm/)
 Learn how to create an HTML document in Java using Aspose.HTML with a clear step‑by‑step guide.
 ### [fetch json javascript – Complete Java Guide to Create HTML Document](./fetch-json-javascript-complete-java-guide-to-create-html-doc/)
-Learn how to fetch JSON using JavaScript and create HTML documents in Java with Aspose.HTML – a complete step-by-step guide.
+Learn how to fetch JSON using JavaScript within Java applications with Aspose.HTML – a complete step-by-step guide.
 ### [How to search HTML with Aspose Java – Complete Programming Guide](./how-to-search-html-with-aspose-java-complete-programming-gui/)
 Learn how to search HTML content using Aspose.HTML for Java in this comprehensive programming guide.
-### [Create HTML Document with Embedded JavaScript – Java Example](./create-html-document-with-embedded-javascript-java-example/)
+### [Create HTML document with embedded javaScript – java example](./create-html-document-with-embedded-javascript-java-example/)
 Learn how to embed JavaScript into an HTML document using Aspose.HTML for Java with a clear, step-by-step example.
 ### [Create div with class java – Full Example Using Aspose.HTML](./create-div-with-class-java-full-example-using-aspose-html/)
 Learn how to create a DIV element with a CSS class in Java using Aspose.HTML in a complete step-by-step example.
 ### [How to start thread in Java – Complete Guide](./how-to-start-thread-in-java-complete-guide/)
 Learn how to start threads in Java with this complete step‑by‑step guide, covering basics, best practices, and common pitfalls.
-### [Read HTML File Java – Complete Guide Using Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
+### [Read HTML file java – complete guide using Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
 Comprehensive guide to reading HTML files in Java with Aspose.HTML, covering loading, parsing, and handling content efficiently.
 ### [Convert html template – step‑by‑step guide for Java developers](./convert-html-template-step-by-step-guide-for-java-developers/)
 Convert an HTML template into a dynamic document using Aspose.HTML for Java. Follow this concise step‑by‑step guide.

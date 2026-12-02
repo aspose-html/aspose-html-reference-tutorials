@@ -32,7 +32,7 @@ tags:
 - HTMLUnit
 - JavaScript
 - HTML manipulation
-title: How to change background color javascript using Java
+title: Change HTML page background color with JavaScript using Java and HTMLUnit
 url: /java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
@@ -40,7 +40,7 @@ url: /java/editing-html-documents/how-to-change-background-color-javascript-usin
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to change background color javascript using Java
+# Change HTML page background color with JavaScript using Java and HTMLUnit
 
 If you need to **change background color javascript** in an existing HTML file, you can do it entirely from Java without opening a browser. This tutorial shows you how to **load html in java**, execute a small JavaScript snippet, and then **modify html with java** so the page’s background is updated.  
 
@@ -232,14 +232,14 @@ You now know how to **change background color javascript** by loading an HTML fi
 Happy coding!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Get Computed Style Java – Extract Background Color from HTML]({{< relref "/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/" >}})
+- [How to Load HTML, Set Device DPI & Read Background Color]({{< relref "/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/" >}})
+- [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide]({{< relref "/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
