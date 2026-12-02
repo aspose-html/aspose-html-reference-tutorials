@@ -1,5 +1,5 @@
 ---
-title: CSS and HTML Form Editing with Aspose.HTML for Java
+title: Edit CSS and HTML Forms with Aspose.HTML for Java
 linktitle: CSS and HTML Form Editing with Aspose.HTML
 second_title: Java HTML Processing with Aspose.HTML
 description: Quickly learn to edit CSS and HTML forms with Aspose.HTML for Java in these insightful tutorials that empower developers with advanced skills.
@@ -17,11 +17,20 @@ url: /java/css-html-form-editing/
 
 When you're diving into web development, mastering CSS and HTML forms is like learning to ride a bicycle; it opens up a world of possibilities! And if you're using Aspose.HTML for Java, you're in for a treat because this library makes editing and submitting forms a breeze. Whether you're a seasoned pro or just getting started, these tutorials will guide you through everything you need to know.
 
-## Advanced CSS Extension Techniques
+```java
+// Example: Load HTML and edit a form element
+HtmlDocument doc = new HtmlDocument();
+doc.load("input.html");
+HtmlForm form = doc.getForms().get(0);
+form.getElementsByName("email").setAttribute("value", "user@example.com");
+doc.save("output.html");
+```
+
+## Advanced CSS extension techniques
 
 First up, let’s talk about advanced CSS extension techniques with Aspose.HTML for Java. Have you ever struggled to get the right margins on your webpage? Or perhaps you wanted to include dynamic content that changes based on user interaction? This tutorial takes you through the nuts and bolts of applying complex CSS rules without breaking a sweat. Using Aspose, you can manipulate styles programmatically, allowing you to create visually appealing layouts that adapt to your viewers. Imagine transforming a static page into a dynamic masterpiece—this guide shows you exactly how to do it! [Read more](./advanced-css-extension/).
 
-## HTML Form Editing and Submission
+## HTML form editing and submission
 
 Now, let’s shift gears and explore how to effectively edit and submit HTML forms using Aspose.HTML for Java. Forms are the heart of user interaction on websites, right? With this tutorial, you’ll learn how to alter the design and functionality of forms with ease. You’ll discover how to pre-fill fields, validate inputs with custom logic, and facilitate seamless data submissions to your backend. Picture this: your users can fill out a form on your site and know their info is safe and sound—because that's the kind of experience you want to create! This step-by-step guide is packed with actionable insights, ensuring you grasp every concept along the way. [Read more](./html-form-editing/). 
 
@@ -49,22 +58,10 @@ Learn how to parse HTML using Aspose.HTML for Java to extract CSS properties and
 ### [How to Query HTML in Java – Load HTML, CSS Selector, and Extract Headings](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Learn how to load HTML, use CSS selectors, and extract heading elements programmatically with Aspose.HTML for Java.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-### [Get Computed Style Java – Extract Background Color from HTML](./get-computed-style-java-extract-background-color-from-html/)
+### [Get computed style java – extract background color from hTML](./get-computed-style-java-extract-background-color-from-html/)
 Learn how to extract the background color of HTML elements using Aspose.HTML for Java's computed style API.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-### [Get Element Computed Style in Java – Full Step‑by‑Step Guide](./get-element-computed-style-in-java-full-step-by-step-guide/)
+### [Get element computed style in java – full step‑by‑Step guide](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Learn how to retrieve an element's computed style using Aspose.HTML for Java in this detailed step‑by‑step guide.
 ### [how to use getcomputedstyle in Java – Extract background color and other CSS properties](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
 Learn how to use Aspose.HTML for Java's GetComputedStyle to extract background color and other CSS properties programmatically.
@@ -81,3 +78,4 @@ Learn how to extract CSS styles from HTML documents using Aspose.HTML for Java i
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+{{< /blocks/products/products-backtop-button >}}
