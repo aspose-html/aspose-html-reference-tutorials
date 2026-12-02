@@ -44,21 +44,9 @@ Aspose.HTML을 사용하여 Java에서 CSS 파일을 읽고 파싱하는 방법�
 Java를 사용해 HTML을 파싱하고 CSS 속성을 추출하여 글꼴 크기를 확인하는 방법을 배웁니다.
 ### [Java에서 HTML 쿼리하는 방법 – HTML 로드, CSS 선택자, 헤딩 추출](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Java에서 계산된 스타일 가져오기 – HTML에서 배경 색상 추출](./get-computed-style-java-extract-background-color-from-html/)
 Java용 Aspose.HTML을 사용해 HTML 요소의 계산된 스타일을 얻고 배경 색상을 추출하는 방법을 단계별로 안내합니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Java에서 요소의 계산된 스타일 가져오기 – 전체 단계별 가이드](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Java용 Aspose.HTML을 사용하여 요소의 계산된 CSS 스타일을 추출하고 활용하는 방법을 단계별로 안내합니다.
 ### [Java에서 getComputedStyle 사용 방법 – 배경색 및 기타 CSS 속성 추출](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
@@ -72,8 +60,8 @@ Aspose.HTML for Java를 사용해 현재 적용된 CSS 스타일을 프로그래
 ### [Java에서 CSS 가져오기 – Aspose.HTML을 사용한 스타일 추출 완전 가이드](./how-to-get-css-in-java-complete-guide-to-extract-styles-with/)
 Aspose.HTML을 활용해 Java에서 웹 페이지의 CSS 스타일을 추출하고 활용하는 방법을 단계별로 안내합니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

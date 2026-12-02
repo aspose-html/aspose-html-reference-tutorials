@@ -81,12 +81,6 @@ Aprenda a contar caracteres em documentos HTML usando Aspose.HTML para Java com 
 ### [Como contar elementos HTML em Java com XPath](./how-to-count-html-elements-in-java-with-xpath/)
 Aprenda a contar elementos HTML usando XPath em Java com Aspose.HTML. Guia passo a passo.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Extrair texto de HTML com Java – Guia completo passo a passo](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Aprenda a extrair texto de documentos HTML em Java usando Aspose.HTML com este guia passo a passo completo.
 ### [Iterar sobre NodeList em Java – Guia Completo](./iterate-over-nodelist-java-complete-guide/)
@@ -98,17 +92,11 @@ Aprenda a analisar, consultar e contar elementos em documentos HTML usando Aspos
 ### [Executar JavaScript assíncrono em Java – Guia completo passo a passo](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Aprenda a executar JavaScript assíncrono em Java usando Aspose.HTML com este guia passo a passo.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Iterar NodeList em Java – Ler HTML e Obter src da Imagem](./iterate-nodelist-java-read-html-get-image-src/)
 Aprenda a percorrer um NodeList em Java para ler HTML e extrair o atributo src das imagens.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

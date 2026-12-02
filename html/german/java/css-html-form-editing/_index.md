@@ -48,21 +48,9 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java HTML laden, CSS‑Selektoren nut
 ### [Wie man CSS aus HTML mit Aspose.HTML in Java liest](./how-to-read-css-from-html-with-aspose-html-in-java/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS aus einer HTML‑Datei auslesen und verarbeiten können – Schritt‑für‑Schritt‑Anleitung.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Ermitteln des berechneten Stils in Java – Hintergrundfarbe aus HTML extrahieren](./get-computed-style-java-extract-background-color-from-html/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten Stil eines Elements auslesen und die Hintergrundfarbe aus HTML extrahieren.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Ermitteln des berechneten Stils eines Elements in Java – Vollständige Schritt‑für‑Schritt‑Anleitung](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Lernen Sie, wie Sie mit Aspose.HTML für Java den berechneten CSS‑Stil eines Elements ermitteln und nutzen – ein vollständiger Leitfaden.
 ### [Wie man getComputedStyle in Java verwendet – Hintergrundfarbe und weitere CSS‑Eigenschaften extrahieren](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
@@ -74,8 +62,8 @@ Lernen Sie, wie Sie mit Aspose.HTML den berechneten CSS‑Stil eines Elements in
 ### [Wie man CSS in Java erhält – Komplett‑Anleitung zum Extrahieren von Stilen mit Aspose.HTML](./how-to-get-css-in-java-complete-guide-to-extract-styles-with/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS‑Stile aus HTML‑Dokumenten extrahieren und weiterverwenden.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

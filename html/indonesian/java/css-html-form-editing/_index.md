@@ -46,21 +46,9 @@ Pelajari cara mem-parsing HTML menggunakan Java untuk mengekstrak properti CSS d
 ### [Cara Menanyakan HTML di Java – Memuat HTML, Selektor CSS, dan Mengekstrak Heading](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Pelajari cara memuat dokumen HTML, menggunakan selektor CSS, dan mengekstrak heading secara programatis dengan Java.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Dapatkan Gaya Terhitung Java – Ekstrak Warna Latar Belakang dari HTML](./get-computed-style-java-extract-background-color-from-html/)
 Pelajari cara menggunakan Aspose.HTML untuk Java guna mengambil gaya terhitung dan mengekstrak warna latar belakang dari elemen HTML.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Dapatkan Gaya Terhitung Elemen di Java – Panduan Langkah‑per‑Langkah Lengkap](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Pelajari cara memperoleh gaya terhitung elemen HTML menggunakan Aspose.HTML untuk Java dalam panduan lengkap langkah demi langkah.
 ### [Cara menggunakan getComputedStyle di Java – Ekstrak warna latar belakang dan properti CSS lainnya](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
@@ -74,8 +62,8 @@ Pelajari cara mengambil CSS terhitung pada elemen HTML di Java menggunakan Aspos
 ### [Cara Mendapatkan CSS di Java – Panduan Lengkap untuk Mengekstrak Gaya dengan Aspose.HTML](./how-to-get-css-in-java-complete-guide-to-extract-styles-with/)
 Pelajari cara mengekstrak CSS dari dokumen HTML di Java menggunakan Aspose.HTML dalam panduan lengkap ini.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

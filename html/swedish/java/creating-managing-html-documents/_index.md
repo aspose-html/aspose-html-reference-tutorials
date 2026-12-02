@@ -81,12 +81,6 @@ Lär dig hur du räknar HTML-element i Java med XPath i en steg‑för‑steg‑
 ### [Hur man väljer element efter klass i Java med querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 Lär dig att välja HTML‑element efter klass i Java med querySelectorAll‑metoden i Aspose.HTML.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Extrahera text från HTML med Java – Komplett steg‑för‑steg‑guide](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Lär dig hur du extraherar text från HTML-dokument i Java med en detaljerad steg‑för‑steg‑guide.
 ### [Hur man parsar HTML i Java – Ladda, fråga & räkna element](./how-to-parse-html-java-load-query-count-elements/)
@@ -96,21 +90,13 @@ Lär dig hur du kör asynkron JavaScript i Java med Aspose.HTML, komplett steg�
 ### [Iterera över NodeList i Java – Komplett guide](./iterate-over-nodelist-java-complete-guide/)
 Lär dig hur du itererar över NodeList i Java med en komplett steg‑för‑steg‑guide.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Generera HTML från JavaScript i Java – Komplett steg‑för‑steg‑guide](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Lär dig hur du kör JavaScript för att generera HTML i Java med vår detaljerade steg‑för‑steg‑guide.
 
+### [Iterera NodeList i Java – Läs HTML och hämta bild‑src](./iterate-nodelist-java-read-html-get-image-src/)
+Lär dig hur du itererar en NodeList i Java för att läsa HTML och extrahera bild‑src‑attributen.
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-### [Iterera NodeList i Java – Läs HTML och hämta bild‑src](./iterate-nodelist-java-read-html-get-image-src/)
-Lär dig hur du itererar en NodeList i Java för att läsa HTML och extrahera bild‑src‑attributen.
-{{< /blocks/products/pf/tutorial-page-section >}}

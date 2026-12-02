@@ -44,20 +44,8 @@ Naučte se načíst HTML, použít CSS selektory a získat nadpisy pomocí Aspos
 ### [Jak číst CSS z HTML pomocí Aspose.HTML v Javě](./how-to-read-css-from-html-with-aspose-html-in-java/)
 Naučte se načíst a analyzovat CSS přímo z HTML souborů pomocí Aspose.HTML v Javě.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Získání vypočítaného stylu Java – Extrakce barvy pozadí z HTML](./get-computed-style-java-extract-background-color-from-html/)
 Naučte se pomocí Aspose.HTML pro Java získat vypočítané styly a extrahovat barvu pozadí z HTML dokumentu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Získání vypočteného stylu prvku v Javě – Kompletní krok‑za‑krokem průvodce](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.HTML pro Javu získat vypočtené CSS styly konkrétního HTML elementu krok po kroku.
 ### [Jak použít getComputedStyle v Javě – Extrahovat barvu pozadí a další CSS vlastnosti](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
@@ -71,8 +59,8 @@ Naučte se, jak pomocí Aspose.HTML v Javě získat vypočtené CSS styly prvků
 ### [Jak získat CSS v Javě – Kompletní průvodce extrakcí stylů pomocí Aspose.HTML](./how-to-get-css-in-java-complete-guide-to-extract-styles-with/)
 Kompletní průvodce, jak v Javě získat CSS a extrahovat styly pomocí Aspose.HTML.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

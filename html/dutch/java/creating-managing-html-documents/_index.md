@@ -87,28 +87,16 @@ Leer hoe u HTML‑elementen kunt tellen in Java met behulp van XPath via Aspose.
 ### [Hoe elementen selecteren op class in Java met querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 Leer hoe u met querySelectorAll elementen op basis van class selecteert in Java met Aspose.HTML.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [NodeList itereren in Java – HTML lezen en afbeeldings‑src ophalen](./iterate-nodelist-java-read-html-get-image-src/)
 Leer hoe u met Aspose.HTML voor Java een NodeList doorloopt, HTML-inhoud leest en de src‑attributen van afbeeldingen extraheert.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Tekst extraheren uit HTML met Java – Complete stap‑voor‑stap gids](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Leer hoe u tekst uit HTML haalt met Java in Aspose.HTML. Volledige stap‑voor‑stap handleiding.
 ### [NodeList itereren in Java – Complete gids](./iterate-over-nodelist-java-complete-guide/)
 Leer hoe u door een NodeList in Java kunt itereren met een stapsgewijze handleiding en praktische voorbeelden.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

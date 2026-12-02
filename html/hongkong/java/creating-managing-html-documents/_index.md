@@ -81,12 +81,6 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 ### [如何使用 XPath 在 Java 中計算 HTML 元素](./how-to-count-html-elements-in-java-with-xpath/)
 使用 Aspose.HTML for Java 透過 XPath 計算 HTML 元素數量的完整步驟指南。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [在 Java 中從 JavaScript 產生 HTML – 完整逐步指南](./generate-html-from-javascript-in-java-complete-step-by-step/)
 使用 Aspose.HTML for Java，從 JavaScript 生成 HTML，提供完整的逐步說明與範例，幫助您快速上手。
 ### [如何在 Java 中解析 HTML – 載入、查詢與計數元素](./how-to-parse-html-java-load-query-count-elements/)
@@ -94,28 +88,16 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 ### [在 Java 中執行非同步 JavaScript – 完整逐步指南](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 了解如何在 Java 中使用 Aspose.HTML 執行非同步 JavaScript，提供完整的逐步說明與實作範例。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [遍歷 NodeList（Java）– 讀取 HTML 並取得圖像 src](./iterate-nodelist-java-read-html-get-image-src/)
 學習如何在 Java 中遍歷 NodeList，讀取 HTML 並提取圖像的 src 屬性，適用於網頁解析與資料抓取。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [在 Java 中遍歷 NodeList – 完整指南](./iterate-over-nodelist-java-complete-guide/)
 透過此完整指南，了解如何在 Aspose.HTML for Java 中遍歷 NodeList，掌握節點操作技巧。
 ### [使用 Java 從 HTML 提取文字 – 完整逐步指南](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 使用 Aspose.HTML for Java 從 HTML 中提取文字的完整逐步指南，涵蓋關鍵技巧與範例。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
