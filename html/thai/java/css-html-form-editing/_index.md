@@ -44,13 +44,6 @@ url: /th/java/css-html-form-editing/
 เรียนรู้วิธีการแยกวิเคราะห์ HTML ด้วย Java เพื่อดึงคุณสมบัติ CSS และรับค่าขนาดฟอนต์
 ### [วิธีสืบค้น HTML ใน Java – โหลด HTML, ตัวเลือก CSS, และดึงหัวเรื่อง](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 เรียนรู้วิธีโหลดไฟล์ HTML, ใช้ตัวเลือก CSS เพื่อดึงหัวข้อใน Java อย่างง่ายดาย
-
-
-
-
-
-
-
 ### [รับ Computed Style ด้วย Java – ดึงสีพื้นหลังจาก HTML](./get-computed-style-java-extract-background-color-from-html/)
 เรียนรู้วิธีดึงสีพื้นหลังจาก HTML ด้วยการใช้ Computed Style ของ Aspose.HTML สำหรับ Java
 
@@ -59,6 +52,9 @@ url: /th/java/css-html-form-editing/
 
 
 
+
+### [วิธีอ่าน CSS จาก HTML ด้วย Aspose.HTML ใน Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+เรียนรู้วิธีอ่านไฟล์ CSS จาก HTML ด้วย Aspose.HTML สำหรับ Java อย่างละเอียด
 
 ### [รับสไตล์ที่คำนวณขององค์ประกอบใน Java – คู่มือเต็มขั้นตอน](./get-element-computed-style-in-java-full-step-by-step-guide/)
 เรียนรู้วิธีดึงสไตล์ที่คำนวณขององค์ประกอบ HTML ด้วย Aspose.HTML สำหรับ Java ผ่านคู่มือขั้นตอนเต็มรูปแบบ
@@ -136,7 +132,6 @@ url: /th/java/css-html-form-editing/
 เรียนรู้วิธีดึงสไตล์ CSS ขององค์ประกอบ HTML ด้วย Aspose.HTML สำหรับ Java อย่างละเอียดในคู่มือฉบับสมบูรณ์นี้
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

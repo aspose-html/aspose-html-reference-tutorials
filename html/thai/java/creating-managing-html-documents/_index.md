@@ -59,6 +59,8 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 เรียนรู้วิธีโหลดเdocument HTML จากสตรีมโดยใช้ Aspose.HTML สำหรับ Java คู่มือนี้ประกอบด้วยบทช่วยสอนทีละขั้นตอนสำหรับการจัดการ HTML ได้อย่างราบรื่น
 ### [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](./create-html-documents-from-string/)
 เรียนรู้วิธีสร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java ด้วยคู่มือทีละขั้นตอนนี้
+### [สร้างองค์ประกอบ HTML ใน Java ด้วย Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+เรียนรู้วิธีสร้างองค์ประกอบ HTML ใน Java ด้วย Aspose.HTML ผ่านคู่มือขั้นตอนเต็มที่เข้าใจง่าย
 ### [สร้าง HTML จาก JavaScript ใน Java – คู่มือเต็มแบบทีละขั้นตอน](./generate-html-from-javascript-in-java-complete-step-by-step/)
 เรียนรู้วิธีสร้าง HTML จากโค้ด JavaScript ใน Java ด้วยคู่มือขั้นตอนเต็มที่อธิบายอย่างละเอียด
 ### [สร้างเอกสาร HTML พร้อม JavaScript ฝังไว้ – ตัวอย่าง Java](./create-html-document-with-embedded-javascript-java-example/)
@@ -87,21 +89,19 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 ### [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือทีละขั้นตอน](./create-sandbox-for-html-in-java-step-by-step-guide/)
 เรียนรู้วิธีสร้าง sandbox สำหรับ HTML ใน Java ด้วย Aspose.HTML ผ่านคู่มือทีละขั้นตอนที่เข้าใจง่าย
 ### [วิธีการสืบค้น HTML ใน Java – คู่มือฉบับสมบูรณ์](./how-to-query-html-in-java-complete-tutorial/)
-เรียนรู้วิธีสืบค้นและดึงข้อมูลจากเอกสาร HTML ใน Java ด้วย Aspose.HTML อย่างละเอียดในคู่มือฉบับสมบูรณ์
+เรียนรู้วิธีโหลดเอกสาร HTML ใน Java พร้อมการใช้ XPath และ CSS อย่างละเอียดในคู่มือฉบับสมบูรณ์
 ### [วิธีสืบค้น HTML ใน Java – โหลด, คิวรีและนับองค์ประกอบ](./how-to-parse-html-java-load-query-count-elements/)
 เรียนรู้วิธีโหลดเอกสาร HTML, คิวรีข้อมูลและนับจำนวนองค์ประกอบใน Java ด้วย Aspose.HTML อย่างละเอียด
+### [วิธีนับองค์ประกอบ HTML ใน Java ด้วย XPath](./how-to-count-html-elements-in-java-with-xpath/)
+เรียนรู้วิธีนับองค์ประกอบ HTML ใน Java ด้วย XPath อย่างละเอียด
+### [วิธีเลือกองค์ประกอบตามคลาสใน Java ด้วย querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+เรียนรู้วิธีใช้ querySelectorAll เพื่อเลือกองค์ประกอบ HTML ตามคลาสใน Java ด้วย Aspose.HTML
 ### [ดำเนินการ JavaScript แบบอะซิงโครนัสใน Java – คู่มือขั้นตอนเต็ม](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 เรียนรู้วิธีดำเนินการ JavaScript แบบอะซิงโครนัสใน Java ด้วย Aspose.HTML ผ่านคู่มือขั้นตอนเต็มที่เข้าใจง่าย
 ### [นับอักขระ HTML ใน Java – คู่มือฉบับสมบูรณ์ด้วย Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 เรียนรู้วิธีนับอักขระทั้งหมดในเอกสาร HTML ด้วย Aspose.HTML สำหรับ Java ผ่านคู่มือฉบับสมบูรณ์
 ### [สกัดข้อความจาก HTML ใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./extract-text-from-html-in-java-complete-programming-guide/)
 เรียนรู้วิธีสกัดข้อความจากเอกสาร HTML ด้วย Aspose.HTML สำหรับ Java อย่างละเอียดในคู่มือฉบับสมบูรณ์
-
-
-
-
-
-
 
 ### [วนซ้ำ NodeList ใน Java – อ่าน HTML และดึงค่า src ของรูปภาพ](./iterate-nodelist-java-read-html-get-image-src/)
 เรียนรู้วิธีวนซ้ำ NodeList ใน Java เพื่ออ่าน HTML และดึงค่า src ของรูปภาพด้วย Aspose.HTML
@@ -190,8 +190,7 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 เรียนรู้วิธีแปลงเทมเพลต HTML เป็นเอกสารที่ปรับแต่งได้สำหรับนักพัฒนา Java ด้วย Aspose.HTML อย่างละเอียด
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

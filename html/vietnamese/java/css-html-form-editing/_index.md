@@ -35,16 +35,12 @@ Khám phá cách lấy các thuộc tính CSS đã tính toán trong Java bằng
 Hướng dẫn chi tiết cách chọn phần tử HTML bằng class trong Java sử dụng Aspose.HTML.
 ### [Cách đọc CSS trong Java – Hướng dẫn đầy đủ với Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Hướng dẫn chi tiết cách đọc CSS trong Java bằng Aspose.HTML.
+### [Cách đọc CSS từ HTML với Aspose.HTML trong Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Hướng dẫn chi tiết cách đọc CSS từ tài liệu HTML trong Java bằng Aspose.HTML.
 ### [Phân tích HTML với Java: Trích xuất thuộc tính CSS và lấy kích thước phông chữ](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Hướng dẫn cách phân tích HTML bằng Java để trích xuất thuộc tính CSS và xác định kích thước phông chữ.
 ### [cách truy vấn HTML trong Java – tải HTML, CSS selector và trích xuất các tiêu đề](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Hướng dẫn cách tải HTML, sử dụng CSS selector và trích xuất các tiêu đề trong Java.
-
-
-
-
-
-
 
 ### [Lấy Kiểu Tính Toán Java – Trích xuất màu nền từ HTML](./get-computed-style-java-extract-background-color-from-html/)
 Hướng dẫn cách sử dụng Aspose.HTML cho Java để lấy kiểu tính toán và trích xuất màu nền từ tài liệu HTML.
@@ -131,8 +127,8 @@ Hướng dẫn cách lấy giá trị thuộc tính display của phần tử HT
 ### [Cách lấy CSS từ một phần tử HTML trong Java – Hướng dẫn đầy đủ](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Hướng dẫn chi tiết cách truy xuất CSS của phần tử HTML trong Java bằng Aspose.HTML.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

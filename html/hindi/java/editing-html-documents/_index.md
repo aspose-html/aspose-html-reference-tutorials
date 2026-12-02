@@ -53,7 +53,7 @@ url: /hi/java/editing-html-documents/
 ### [Java के लिए Aspose.HTML के साथ उन्नत बाह्य CSS संपादन](./advanced-external-css-editing/)
 Aspose.HTML for Java के साथ बाहरी CSS को संपादित करने की कला में महारत हासिल करें। यह विस्तृत, चरण-दर-चरण मार्गदर्शन आपको गतिशील, स्टाइल वाले HTML दस्तावेज़ बनाने में मार्गदर्शन करती है।
 ### [Java के लिए Aspose.HTML में HTML दस्तावेज़ों में इनलाइन CSS जोड़ें](./add-inline-css-html-documents/)
-Java के लिए Aspose.HTML का उपयोग करके HTML दस्तावेज़ों में इनलाइन CSS जोड़ना सीखें। यह चरण-दर-चरण मार्गदर्शिका आपको HTML को स्टाइल करने और इसे आसानी से PDF में बदलने में मदद करती है।
+Java के लिए Aspose.HTML का उपयोग करके HTML दस्तावेज़ों में इनलाइन CSS जोड़ना सीखें। यह चरण-दर-चरण मार्गदर्शन आपको HTML को स्टाइल करने और इसे आसानी से PDF में बदलने में मदद करती है।
 ### [Java के लिए Aspose.HTML में आंतरिक और बाहरी HTML गुण प्रबंधित करें](./manage-inner-outer-html-properties/)
 इस चरण-दर-श... (description)
 ### [Java के लिए Aspose.HTML के साथ HTML दस्तावेज़ों में आंतरिक CSS लागू करें](./implement-internal-css-html-documents/)
@@ -72,7 +72,7 @@ Java के लिए Aspose.HTML का उपयोग करके HTML म�
 Java DOM में नया चाइल्ड नोड जोड़ने की चरण-दर-चरण प्रक्रिया सीखें, Aspose.HTML का उपयोग करके।
 
 ### [Java के साथ नया HTML तत्व बनाएं – पूर्ण Aspose.HTML गाइड](./create-new-html-element-with-java-full-aspose-html-guide/)
-Java के लिए Aspose.HTML का उपयोग करके नया HTML तत्व बनाने की पूरी प्रक्रिया सीखें। चरण-दर-चरण मार्गदर्शिका।
+Java के लिए Aspose.HTML का उपयोग करके नया HTML तत्व बनाने की पूरी प्रक्रिया सीखें। चरण-दर-चरण मार्गदर्शन।
 
 ### [Java के साथ MHTML में h1 टेक्स्ट बदलें – पूर्ण चरण‑दर‑चरण गाइड](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 Java का उपयोग करके MHTML फ़ाइल में h1 टैग का टेक्स्ट बदलने की पूरी चरण‑दर‑चरण प्रक्रिया सीखें।
@@ -88,6 +88,7 @@ Java में Aspose.HTML का उपयोग करके HTML से ट�
 Java में Aspose.HTML का उपयोग करके SVG तत्वों के एट्रिब्यूट प्राप्त करने और XPath चयन करने की पूरी प्रक्रिया सीखें।
 ### [Aspose.HTML for Java के साथ HTML में JavaScript चलाएँ – पूर्ण गाइड](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Aspose.HTML for Java का उपयोग करके HTML में JavaScript को एम्बेड और निष्पादित करने के चरण‑दर‑चरण पूर्ण मार्गदर्शन।
+### [जावा के साथ जावास्क्रिप्ट का उपयोग करके बैकग्राउंड रंग बदलें](./how-to-change-background-color-javascript-using-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

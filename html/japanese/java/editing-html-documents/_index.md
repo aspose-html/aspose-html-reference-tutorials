@@ -79,6 +79,8 @@ Aspose.HTML for Java を使い、HTML ドキュメント内で JavaScript を実
 Aspose.HTML for Java を使用して、HTML ドキュメントの body に子要素を追加する方法をステップバイステップで学びます。
 ### [Java の自動ロック解除 – スレッドセーフ HTML 編集チュートリアル](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
 ### [Java で HTML テンプレートを読み込む – 完全な Aspose.HTML ガイド](./load-html-template-java-complete-aspose-html-guide/)
+### [Java で JavaScript の背景色を変更する方法](./how-to-change-background-color-javascript-using-java/)
+Java を使用して JavaScript の背景色を変更する手順をステップバイステップで解説します。
 
 ### [Javaで要素属性取得 – SVG選択とXPathの完全ガイド](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Javaを使用してSVG要素の属性を取得し、XPathで選択する方法をステップバイステップで解説します。

@@ -67,7 +67,6 @@ url: /el/java/editing-html-documents/
 ### [Αλλαγή κειμένου h1 σε MHTML με Java – Πλήρης Οδηγός Βήμα‑Βήμα](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 Μάθετε πώς να αλλάξετε το κείμενο h1 σε αρχεία MHTML χρησιμοποιώντας το Aspose.HTML για Java με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
 ### [Δημιουργία νέου στοιχείου HTML με Java – Πλήρης οδηγός Aspose.HTML](./create-new-html-element-with-java-full-aspose-html-guide/)
-Μάθετε πώς να δημιουργήσετε ένα νέο στοιχείο HTML χρησιμοποιώντας το Aspose.HTML για Java σε έναν πλήρη βήμα-βήμα οδηγό.
 ### [Πώς να Προσθέσετε Στοιχείο Child στο Java DOM – Πλήρης Οδηγός Aspose.HTML](./how-to-append-child-in-java-dom-complete-aspose-html-guide/)
 Μάθετε πώς να προσθέσετε ένα στοιχείο child σε ένα DOM Java χρησιμοποιώντας το Aspose.HTML σε έναν πλήρη βήμα-προς-βήμα οδηγό.
 ### [Πώς να αφαιρέσετε τα scripts από HTML σε Java – Πλήρης οδηγός](./how-to-remove-scripts-from-html-in-java-complete-guide/)
@@ -83,6 +82,8 @@ url: /el/java/editing-html-documents/
 Μάθετε πώς να ανακτάτε ιδιότητες στοιχείων SVG χρησιμοποιώντας Java, XPath και το Aspose.HTML.
 ### [Φόρτωση προτύπου HTML Java – Πλήρης οδηγός Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
 Μάθετε πώς να φορτώνετε πρότυπο HTML σε Java με το Aspose.HTML, βήμα‑βήμα, για γρήγορη δημιουργία δυναμικών εγγράφων.
+### [Πώς να αλλάξετε το χρώμα φόντου JavaScript χρησιμοποιώντας Java](./how-to-change-background-color-javascript-using-java/)
+Μάθετε πώς να αλλάξετε το χρώμα φόντου σε JavaScript χρησιμοποιώντας Aspose.HTML για Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

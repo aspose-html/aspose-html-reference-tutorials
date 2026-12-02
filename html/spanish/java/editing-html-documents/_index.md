@@ -84,6 +84,8 @@ Descubra cómo extraer texto de documentos HTML y resaltar palabras clave usando
 Aprenda a obtener atributos de elementos SVG usando Java, con selección mediante XPath en esta guía paso a paso.
 ### [Ejecutar JavaScript en HTML con Aspose.HTML para Java – Guía completa](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Aprenda a ejecutar scripts JavaScript dentro de documentos HTML usando Aspose.HTML para Java con esta guía paso a paso.
+### [Cómo cambiar el color de fondo con JavaScript usando Java](./how-to-change-background-color-javascript-using-java/)
+Aprenda a cambiar el color de fondo de una página usando JavaScript dentro de una aplicación Java con Aspose.HTML.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

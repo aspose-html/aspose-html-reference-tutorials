@@ -84,6 +84,8 @@ Fedezze fel, hogyan kérheti le az elem attribútumait Java-ban, SVG kiválaszt�
 Ismerje meg, hogyan futtathat JavaScript kódot HTML-dokumentumokban az Aspose.HTML for Java segítségével, lépésről lépésre útmutató.
 ### [HTML sablon betöltése Java – Teljes Aspose.HTML útmutató](./load-html-template-java-complete-aspose-html-guide/)
 Ismerje meg, hogyan tölthet be HTML sablonokat Java-ban az Aspose.HTML segítségével, lépésről lépésre útmutatóval.
+### [Hogyan változtassuk meg a háttérszínt JavaScript-ben Java-val](./how-to-change-background-color-javascript-using-java/)
+Ismerje meg, hogyan módosíthatja a HTML elemek háttérszínét JavaScript kóddal Java környezetben.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

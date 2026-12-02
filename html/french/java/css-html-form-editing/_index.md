@@ -45,12 +45,6 @@ Apprenez à analyser un document HTML en Java, extraire des propriétés CSS et 
 ### [Comment interroger le HTML en Java – charger le HTML, sélectionner avec CSS et extraire les titres](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Apprenez à charger un document HTML en Java, utiliser des sélecteurs CSS et extraire les titres des sections.
 
-
-
-
-
-
-
 ### [Obtenir le style calculé Java – Extraire la couleur d'arrière-plan du HTML](./get-computed-style-java-extract-background-color-from-html/)
 Apprenez à extraire la couleur d'arrière-plan d'un élément HTML en utilisant la méthode GetComputedStyle en Java avec Aspose.HTML.
 
@@ -137,11 +131,14 @@ Apprenez à récupérer la propriété CSS display d'un élément avec Aspose.HT
 ### [Comment obtenir le CSS d'un élément HTML en Java – Guide complet](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Apprenez à extraire les styles CSS d'un élément HTML en Java avec Aspose.HTML grâce à ce guide complet et pratique.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
 ### [Obtenir la valeur d'une propriété CSS en Java – Guide complet avec Aspose.HTML](./get-css-property-value-in-java-complete-guide-with-aspose-ht/)
 Apprenez à récupérer la valeur d'une propriété CSS en Java à l'aide d'Aspose.HTML dans ce guide complet.
 
+### [Comment lire le CSS à partir du HTML avec Aspose.HTML en Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Apprenez à extraire et lire les feuilles de style CSS d'un document HTML en Java à l'aide d'Aspose.HTML.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

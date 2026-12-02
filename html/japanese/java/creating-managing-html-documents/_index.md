@@ -35,6 +35,9 @@ HTML ドキュメントを非同期的に作成するのは複雑に聞こえる
 
 ユーザー入力や Web から取得したデータに基づいて、HTML コンテンツを即座に生成する必要があるとします。その場合、文字列から HTML ドキュメントを作成したり、URL から直接ロードしたりすることが非常に重要になります。Aspose.HTML for Java を使用すると、生の HTML 文字列を使用して HTML ドキュメントをシームレスに作成したり、任意の Web アドレスからロードしたりできます。これらのチュートリアルでは、Web コンテンツを動的に生成および操作するためのツールが提供され、Java アプリケーションの柔軟性と応答性が向上します。[続きを読む](./create-html-documents-from-string/)
 
+### [Aspose.HTML を使用して Java で HTML 要素を作成する方法](./how-to-create-html-element-in-java-using-aspose-html/)
+Aspose.HTML for Java を使って、Java で HTML 要素を作成する手順をステップバイステップで解説します。
+
 ## 新しい HTML ドキュメントを生成し、高度なファイル読み込みを処理する
 
 新しい HTML ドキュメントを生成する場合、Aspose.HTML for Java は、リッチな Web コンテンツをゼロから構築できる強力なソリューションを提供します。コンテンツ管理システムで作業している場合でも、HTML 形式でレポートを生成する必要がある場合でも、新しい HTML ドキュメントの作成方法と管理方法を理解することは重要です。さらに、高度なファイル読み込みテクニックにより、複雑な HTML ドキュメントを操作できるため、大規模なプロジェクトを簡単に処理できます。これらのチュートリアルでは、すべての手順をガイドし、HTML 関連のあらゆる課題に取り組む準備が整ります。[続きを読む](./generate-new-html-documents/)
@@ -91,19 +94,20 @@ Java で HTML から画像 URL を抽出する手順をステップバイステ�
 ### [Java で HTML を解析する – HTML 記事からテキストを抽出する](./how-to-parse-html-in-java-extract-text-from-html-articles/)
 Java で HTML を解析し、記事からテキストを抽出する手順をステップバイステップで解説します。
 
+### [Java で querySelectorAll を使用してクラスで要素を選択する方法](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Java の Aspose.HTML を使い、querySelectorAll でクラス名で要素を取得する手順をステップバイステップで解説します。
 ### [Java で HTML 文字数をカウントする – Aspose HTML 完全ガイド](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Aspose.HTML for Java を使用し、Java で HTML の文字数を正確にカウントする方法をステップバイステップで解説します。実践的な例とベストプラクティスを提供。
 
+### [Java で XPath を使用して HTML 要素をカウントする方法](./how-to-count-html-elements-in-java-with-xpath/)
+XPath を使用して HTML 要素の数を取得する手順をステップバイステップで解説します。
+
 ### [Java で HTML を解析する方法 – ロード、クエリ、要素のカウント](./how-to-parse-html-java-load-query-count-elements/)
+Java で HTML を解析し、ロード、クエリ、要素のカウントを行う完全ガイドです。
+
 ### [Java で非同期 JavaScript を実行する – 完全ステップバイステップガイド](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 ### [Java で HTML からテキストを抽出する – 完全プログラミングガイド](./extract-text-from-html-in-java-complete-programming-guide/)
 Java を使用して HTML からテキストを抽出する方法をステップバイステップで解説します。完全なプログラミングガイドです。
-
-
-
-
-
-
 
 ### [NodeList を反復処理 (Java) – HTML を読み取り画像 src を取得](./iterate-nodelist-java-read-html-get-image-src/)
 Java で NodeList を走査し、HTML から画像の src 属性を取得する方法を学びます。
@@ -175,8 +179,8 @@ CSS と XPath を活用して、Java で HTML ドキュメントを読み込み�
 ### [HTML テーブル データ バインディング チュートリアル – 動的 HTML テーブルの作成](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 HTML テーブルにデータをバインドし、動的に生成・更新する方法をステップバイステップで解説します。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}

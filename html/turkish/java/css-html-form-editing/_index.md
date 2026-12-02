@@ -41,12 +41,6 @@ Aspose.HTML for Java kullanarak CSS dosyalarını nasıl okuyacağınızı ve an
 Bu eğitimde, Java kullanarak HTML dosyasını yükleyip CSS seçicileriyle başlıkları nasıl çıkaracağınızı öğrenin.
 ### [Java ile HTML Ayrıştırma: CSS Özelliğini Çıkar ve Yazı Boyutunu Al](./parse-html-with-java-extract-css-property-and-get-font-size/)
 
-
-
-
-
-
-
 ### [Get Computed Style Java – HTML'den Arka Plan Rengini Çıkar](./get-computed-style-java-extract-background-color-from-html/)
 Aspose.HTML for Java kullanarak bir HTML öğesinin hesaplanmış stilinden arka plan rengini nasıl alacağınızı öğrenin.
 
@@ -133,8 +127,9 @@ Aspose.HTML for Java kullanarak bir öğenin display (görünürlük) değerini 
 ### [Java’da bir HTML öğesinden CSS nasıl alınır – Tam Kılavuz](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Aspose.HTML for Java kullanarak bir HTML öğesinin CSS stilini programatik olarak nasıl alacağınızı adım adım öğrenin.
 
+### [Java’da Aspose.HTML ile HTML’den CSS Okuma](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Aspose.HTML for Java kullanarak HTML'den CSS stillerini nasıl okuyacağınızı öğrenin.
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

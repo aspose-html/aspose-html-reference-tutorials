@@ -58,6 +58,8 @@ Découvrez comment ajouter du code CSS en ligne à des documents HTML à l'aide 
 Apprenez à gérer les propriétés HTML internes et externes dans Aspose.HTML pour Java avec ce guide étape par étape, parfait pour les développeurs Web et les créateurs de contenu.
 ### [Implémenter du CSS interne dans des documents HTML avec Aspose.HTML pour Java](./implement-internal-css-html-documents/)
 Apprenez à implémenter du CSS interne dans des documents HTML à l'aide d'Aspose.HTML pour Java avec notre didacticiel simple étape par étape.
+### [Comment changer la couleur d'arrière-plan en JavaScript avec Java](./how-to-change-background-color-javascript-using-java/)
+Apprenez à modifier la couleur d'arrière-plan d'une page via JavaScript en utilisant Aspose.HTML pour Java.
 ### [Modifier le texte h1 dans un MHTML avec Java – Guide complet étape par étape](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 Apprenez à modifier le texte h1 d'un fichier MHTML en Java grâce à un guide détaillé étape par étape.
 ### [Exécuter du JavaScript dans HTML avec Aspose.HTML pour Java – Guide complet](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)

@@ -80,6 +80,7 @@ Leer hoe u een HTML-sjabloon laadt met Aspose.HTML voor Java. Een volledige stap
 Leer hoe u een kind-element aan de body van een HTML-document toevoegt met Aspose.HTML voor Java.
 ### [Automatische lockrelease in Java – Thread‑veilige HTML-bewerkingshandleiding](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
 Leer hoe u automatisch lockrelease implementeert in Java voor thread‑veilige HTML-bewerking met Aspose.HTML.
+### [Hoe de achtergrondkleur te wijzigen met JavaScript in Java](./how-to-change-background-color-javascript-using-java/)
 
 ### [Elementattribuut ophalen Java – Complete gids voor SVG-selectie en XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Leer hoe u met Aspose.HTML voor Java SVG-elementen selecteert en attributen ophaalt via XPath in deze volledige handleiding.

@@ -130,6 +130,8 @@ Tìm hiểu cách trích xuất tiêu đề từ tài liệu HTML trong Java và
 ### [Cách thiết lập DPI trong Aspose.HTML Sandbox – Hướng dẫn Java đầy đủ](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
 ### [Cách sử dụng Sandbox – Đặt User Agent và Lấy kích thước Viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 
+### [Thiết lập user agent tùy chỉnh và kích thước màn hình trong Aspose.HTML cho Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+
 ---
 
 **Last Updated:** 2025-12-03  

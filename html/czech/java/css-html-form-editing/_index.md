@@ -41,12 +41,8 @@ Naučte se, jak pomocí Aspose.HTML v Javě načíst a analyzovat CSS soubory.
 Naučte se pomocí Aspose.HTML v Javě extrahovat CSS vlastnosti a zjistit velikost písma z HTML dokumentu.
 ### [Jak dotazovat HTML v Javě – načíst HTML, CSS selektor a extrahovat nadpisy](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Naučte se načíst HTML, použít CSS selektory a získat nadpisy pomocí Aspose.HTML pro Javu.
-
-
-
-
-
-
+### [Jak číst CSS z HTML pomocí Aspose.HTML v Javě](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Naučte se načíst a analyzovat CSS přímo z HTML souborů pomocí Aspose.HTML v Javě.
 
 ### [Získání vypočítaného stylu Java – Extrakce barvy pozadí z HTML](./get-computed-style-java-extract-background-color-from-html/)
 Naučte se pomocí Aspose.HTML pro Java získat vypočítané styly a extrahovat barvu pozadí z HTML dokumentu.
@@ -133,8 +129,8 @@ Naučte se, jak získat hodnotu CSS vlastnosti display pro HTML element v Javě 
 ### [Jak získat CSS z HTML elementu v Javě – kompletní průvodce](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Kompletní průvodce získáním CSS stylů z HTML elementu v Javě pomocí Aspose.HTML.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

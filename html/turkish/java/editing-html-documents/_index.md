@@ -62,6 +62,8 @@ Web geliştiricileri ve içerik oluşturucuları için mükemmel olan bu adım a
 Kolay adım adım eğitimimiz ile Java için Aspose.HTML'i kullanarak HTML belgelerinde dahili CSS'yi uygulamayı öğrenin.
 ### [Java için HTML Şablonu Yükleme – Tam Aspose.HTML Kılavuzu](./load-html-template-java-complete-aspose-html-guide/)
 Java'da Aspose.HTML kullanarak bir HTML şablonunu nasıl yükleyeceğinizi ve dinamik içerik ekleyeceğinizi adım adım öğrenin.
+### [Java kullanarak JavaScript'te arka plan rengini değiştirme](./how-to-change-background-color-javascript-using-java/)
+Java kullanarak JavaScript kodu ile HTML belgesinin arka plan rengini nasıl değiştireceğinizi adım adım öğrenin.
 ### [Sabit iş parçacığı havuzu java – ExecutorService ile Paralel HTML Temizleme](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 ExecutorService kullanarak sabit iş parçacığı havuzu ile HTML belgelerini paralel olarak temizlemeyi öğrenin.
 ### [Java'da gövdeye çocuk ekleme – Tam Aspose.HTML Öğreticisi](./append-child-to-body-in-java-full-aspose-html-tutorial/)

@@ -72,6 +72,8 @@ Lär dig hur du skapar ett HTML-dokument med inbäddad JavaScript i Java med Asp
 Lär dig hur du konverterar HTML‑mallar i Java med Aspose.HTML i en tydlig steg‑för‑steg‑guide.
 ### [Konvertera mall till HTML med en Java‑mallmotor i Aspose.HTML för Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Lär dig att omvandla en mall till HTML med hjälp av en Java‑mallmotor i en steg‑för‑steg‑guide.
+### [Hur man skapar HTML-element i Java med Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Lär dig att skapa HTML-element i Java med Aspose.HTML i en steg‑för‑steg‑guide.
 ### [Ladda HTML-dokument från URL i Aspose.HTML för Java](./load-html-documents-from-url/)
 Upptäck hur du enkelt laddar HTML-dokument från en URL i Java med Aspose.HTML. Steg-för-steg handledning ingår.
 ### [Räkna HTML-tecken i Java – Fullständig guide med Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
@@ -128,6 +130,10 @@ Lär dig att skapa HTML-dokument med Aspose.HTML i Java genom en komplett steg-f
 Lär dig hur du hämtar JSON-data i Java och genererar dynamiskt HTML-innehåll med Aspose.HTML.
 ### [Ladda HTML-dokument i Java – Komplett guide med XPath och CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Lär dig hur du laddar HTML-dokument i Java och använder XPath och CSS för att extrahera och manipulera innehåll.
+### [Räkna HTML-element i Java med XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Lär dig hur du räknar HTML-element i Java med XPath i en steg‑för‑steg‑guide.
+### [Hur man väljer element efter klass i Java med querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Lär dig att välja HTML‑element efter klass i Java med querySelectorAll‑metoden i Aspose.HTML.
 
 ### [Extrahera text från HTML med Java – Komplett steg‑för‑steg‑guide](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Lär dig hur du extraherar text från HTML-dokument i Java med en detaljerad steg‑för‑steg‑guide.
@@ -179,10 +185,8 @@ Lär dig att binda data till HTML-tabeller och skapa dynamiska tabeller i Java m
 
 ### [Iterera NodeList i Java – Läs HTML och hämta bild‑src](./iterate-nodelist-java-read-html-get-image-src/)
 Lär dig hur du itererar en NodeList i Java för att läsa HTML och extrahera bild‑src‑attributen.
-
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

@@ -79,6 +79,8 @@ url: /ar/java/creating-managing-html-documents/
 تعلم كيفية استخراج محتوى HTML من ملفات MHTML باستخدام Aspose.HTML لـ Java من خلال دليل شامل خطوة بخطوة.
 ### [تحميل HTML من URL في Aspose.HTML لـ Java – دليل كامل مع CSS و XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
 اكتشف كيفية تحميل HTML من عنوان URL في Java باستخدام Aspose.HTML، مع شرح شامل لاستخدام CSS و XPath.
+### [عد عناصر HTML في Java باستخدام XPath](./how-to-count-html-elements-in-java-with-xpath/)
+تعلم كيفية عد عناصر HTML في مستندات Java باستخدام XPath من خلال دليل خطوة بخطوة.
 ### [إنشاء مستندات HTML جديدة باستخدام Aspose.HTML لـ Java](./generate-new-html-documents/)
 تعرف على كيفية إنشاء مستندات HTML جديدة باستخدام Aspose.HTML for Java من خلال هذا الدليل السهل خطوة بخطوة. ابدأ في إنشاء محتوى HTML ديناميكي.
 ### [تحويل Markdown إلى HTML في Java – دليل سريع باستخدام Aspose](./convert-markdown-to-html-in-java-quick-guide-with-aspose/)
@@ -106,12 +108,10 @@ url: /ar/java/creating-managing-html-documents/
 تعلم كيفية حساب عدد أحرف HTML في مستندات Java باستخدام Aspose.HTML من خلال دليل شامل خطوة بخطوة.
 ### [استخراج النص من HTML في Java – دليل برمجة كامل](./extract-text-from-html-in-java-complete-programming-guide/)
 تعلم كيفية استخراج النص من مستندات HTML باستخدام Aspose.HTML لـ Java من خلال دليل شامل خطوة بخطوة.
-
-
-
-
-
-
+### [كيفية إنشاء عنصر HTML في Java باستخدام Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+تعلم كيفية إنشاء عنصر HTML في Java باستخدام مكتبة Aspose.HTML خطوة بخطوة.
+### [كيفية اختيار العناصر حسب الفئة في Java باستخدام querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+تعلم كيفية اختيار عناصر HTML حسب الفئة في Java باستخدام querySelectorAll خطوة بخطوة.
 
 ### [إنشاء HTML من JavaScript في Java – دليل شامل خطوة بخطوة](./generate-html-from-javascript-in-java-complete-step-by-step/)
 تعلم كيفية توليد مستندات HTML من كود JavaScript داخل تطبيق Java باستخدام دليل خطوة بخطوة شامل.
@@ -189,8 +189,8 @@ url: /ar/java/creating-managing-html-documents/
 ### [تحميل مستند HTML في Java – دليل كامل مع استعلامات CSS و XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 تعلم كيفية تحميل مستند HTML في Java واستخدام استعلامات CSS و XPath لمعالجة المحتوى بفعالية.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}

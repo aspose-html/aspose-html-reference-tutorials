@@ -66,6 +66,8 @@ Ismerje meg, hogyan tölthet be HTML-dokumentumot és kérdezheti le az oldal c�
 Ismerje meg, hogyan tölthet be HTML-t Java-ban, és hasonlítsa össze az XPath és a CSS szelektorok használatát a hatékony adatkinyeréshez.
 ### [HTML lekérdezése Java-ban – Teljes útmutató](./how-to-query-html-in-java-complete-tutorial/)
 Ismerje meg, hogyan kérdezhet le HTML-t Java használatával, lépésről lépésre útmutató a hatékony adatkinyeréshez.
+### [Hogyan válasszon ki elemeket osztály szerint Java-ban a querySelectorAll használatával](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Ismerje meg, hogyan használhatja a querySelectorAll metódust osztályok alapján elemek kiválasztására Java-ban az Aspose.HTML segítségével.
 ### [HTML elem betöltése, lekérdezése és számlálása Java-ban](./how-to-parse-html-java-load-query-count-elements/)
 Ismerje meg, hogyan tölthet be, kérdezhet le és számolhat meg HTML elemeket Java nyelven az Aspose.HTML segítségével.
 ### [HTML-dokumentum betöltése Java-ban – Teljes útmutató XPath és CSS használatával](./load-html-document-java-complete-guide-with-xpath-css/)
@@ -111,11 +113,11 @@ Ismerje meg, hogyan számolhatja meg a HTML karaktereket Java-ban az Aspose.HTML
 Lépésről‑lépésre bemutató, amely részletesen ismerteti, hogyan hozhat létre HTML-dokumentumot az Aspose.HTML Java könyvtárral.
 ### [HTML sandbox létrehozása Java-ban – Lépésről‑lépésre útmutató](./create-sandbox-for-html-in-java-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre biztonságos sandbox környezetet HTML feldolgozáshoz Java-ban, részletes lépésekkel.
-### [HTML-dokumentum létrehozása Java-val – JSON lekérése és tartalom generálása](./create-html-document-with-java-fetch-json-and-generate-conte/)
+### [HTML-dokumentum létrehozása Java-val – JSON lekérése és tartalom generálása](./create-html-document-with-java-fetch-json-and-conte/)
 Ismerje meg, hogyan hozhat létre HTML-dokumentumot Java-ban JSON adatok lekérésével és dinamikus tartalom generálásával.
-
-
-
+### [HTML elem létrehozása Java-ban az Aspose.HTML használatával](./how-to-create-html-element-in-java-using-aspose-html/)
+### [HTML elemek számlálása Java-ban XPath használatával](./how-to-count-html-elements-in-java-with-xpath/)
+Ismerje meg, hogyan számolhatja meg a HTML elemeket Java-ban XPath használatával.
 
 ### [HTML generálása sablonból az Aspose.HTML for Java-val](./generate-html-from-a-template-with-aspose-html-for-java/)
 Ismerje meg, hogyan hozhat létre HTML-t előre definiált sablonok alapján az Aspose.HTML for Java segítségével.

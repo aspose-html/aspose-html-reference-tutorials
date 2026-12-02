@@ -83,6 +83,9 @@ url: /ru/java/editing-html-documents/
 ### [Загрузка шаблона HTML в Java – Полное руководство Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
 Узнайте, как загрузить шаблон HTML в Java с помощью Aspose.HTML. Полное пошаговое руководство.
 
+### [Как изменить цвет фона JavaScript с помощью Java](./how-to-change-background-color-javascript-using-java/)
+Узнайте, как изменить цвет фона в JavaScript с помощью кода на Java, используя Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

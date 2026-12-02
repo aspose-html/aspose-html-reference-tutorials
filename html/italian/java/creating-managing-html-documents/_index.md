@@ -96,16 +96,16 @@ Scopri come creare un documento HTML con JavaScript incorporato in Java usando A
 Scopri come ottenere gli stili calcolati degli elementi HTML in Java usando Aspose.HTML. Guida passo‑passo completa.
 ### [Come interrogare HTML in Java – Tutorial completo](./how-to-query-html-in-java-complete-tutorial/)
 Impara a eseguire query su documenti HTML in Java usando Aspose.HTML con questa guida passo‑passo completa.
+### [Come contare gli elementi HTML in Java con XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Scopri come contare gli elementi HTML in Java usando XPath con Aspose.HTML.
 ### [Crea documento HTML con Java – Recupera JSON e genera contenuto](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Impara a recuperare dati JSON e generare dinamicamente contenuti HTML in Java usando Aspose.HTML.
 ### [Conta i caratteri HTML in Java – Guida completa con Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Scopri come contare i caratteri HTML in Java usando Aspose.HTML con questa guida passo‑passo completa.
-
-
-
-
-
-
+### [Come creare un elemento HTML in Java usando Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Scopri come creare e manipolare elementi HTML in Java con Aspose.HTML attraverso una guida passo‑passo.
+### [Come selezionare gli elementi per classe in Java usando querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Impara a selezionare elementi HTML per classe in Java con Aspose.HTML usando querySelectorAll.
 
 ### [Iterare NodeList in Java – Leggi HTML e ottieni src immagine](./iterate-nodelist-java-read-html-get-image-src/)
 Scopri come iterare un NodeList in Java per leggere un documento HTML e estrarre gli attributi src delle immagini.
@@ -118,12 +118,6 @@ Scopri come popolare una tabella HTML dinamica con dati di nome e cognome usando
 
 ### [Genera HTML da JavaScript in Java – Guida completa passo‑passo](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Scopri come generare HTML da codice JavaScript in Java usando Aspose.HTML per Java con questa guida dettagliata passo‑passo.
-
-
-
-
-
-
 
 ### [Iterare su NodeList Java – Guida completa](./iterate-over-nodelist-java-complete-guide/)
 Scopri come iterare su NodeList in Java con Aspose.HTML, passo dopo passo, con esempi pratici e consigli utili.
@@ -183,8 +177,8 @@ Impara a collegare dati a una tabella HTML e generare tabelle dinamiche in Java 
 ### [Converti modello HTML – guida passo‑a‑passo per sviluppatori Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Impara a convertire template HTML in Java con Aspose.HTML, seguendo una guida dettagliata passo‑a‑passo.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}

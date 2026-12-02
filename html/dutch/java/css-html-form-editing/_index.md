@@ -41,12 +41,7 @@ Ontdek hoe u CSS-bestanden in Java kunt lezen en verwerken met Aspose.HTML in de
 Leer hoe u HTML kunt parseren met Java, CSS‑eigenschappen kunt extraheren en de lettergrootte van elementen kunt bepalen.
 ### [HTML opvragen in Java – HTML laden, CSS-selectors gebruiken en koppen extraheren](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Leer hoe u HTML kunt laden, CSS-selectors kunt toepassen en kopteksten kunt extraheren met Java.
-
-
-
-
-
-
+### [Hoe CSS lezen vanuit HTML met Aspose.HTML in Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
 
 ### [Computed Style ophalen in Java – Achtergrondkleur uit HTML extraheren](./get-computed-style-java-extract-background-color-from-html/)
 Leer hoe u met Aspose.HTML voor Java de berekende stijl van een element kunt ophalen en de achtergrondkleur uit HTML kunt extraheren.
@@ -132,7 +127,6 @@ Leer hoe u met Aspose.HTML voor Java de weergave‑waarde van een element kunt o
 Leer hoe u met Aspose.HTML voor Java de CSS‑stijlen van een HTML‑element kunt ophalen in deze complete gids.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

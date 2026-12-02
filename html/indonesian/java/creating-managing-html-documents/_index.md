@@ -82,6 +82,8 @@ Pelajari cara memuat dokumen HTML di Java dengan Aspose.HTML, lengkap dengan con
 Pelajari cara memuat HTML di Java dan bandingkan penggunaan XPath dengan CSS Selector dalam tutorial langkah demi langkah.
 ### [Memuat HTML dari URL di Java – Panduan Lengkap dengan CSS & XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
 Panduan lengkap memuat HTML dari URL di Java menggunakan Aspose.HTML, termasuk penggunaan CSS selector dan XPath untuk ekstraksi data.
+### [Cara menghitung elemen HTML di Java dengan XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Pelajari cara menghitung elemen HTML di Java menggunakan XPath dengan Aspose.HTML dalam panduan langkah demi langkah.
 ### [Hasilkan Dokumen HTML Baru menggunakan Aspose.HTML untuk Java](./generate-new-html-documents/)
 Pelajari cara membuat dokumen HTML baru menggunakan Aspose.HTML untuk Java dengan panduan langkah demi langkah yang mudah ini. Mulai buat konten HTML yang dinamis.
 ### [Menangani Peristiwa Pemuatan Dokumen di Aspose.HTML untuk Java](./handle-document-load-events/)
@@ -100,17 +102,13 @@ Pelajari cara membuat elemen HTML secara aman dalam lingkungan multithread mengg
 Pelajari cara menjalankan beberapa thread secara bersamaan di Java sambil mengelola sumber daya dengan try‑with‑resources untuk kode yang bersih dan aman.
 ### [Render HTML di Java – Panduan Lengkap Menunggu Pemuatan Halaman & Query Selector](./render-html-in-java-complete-guide-to-waiting-for-page-load/)
 Pelajari cara merender HTML di Java, menunggu halaman selesai dimuat, dan menggunakan query selector untuk mengekstrak elemen.
+### [Cara membuat elemen HTML di Java menggunakan Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Pelajari cara membuat elemen HTML di Java menggunakan Aspose.HTML dengan panduan langkah demi langkah yang jelas.
 ### [Cara Menanyakan HTML di Java – Tutorial Lengkap](./how-to-query-html-in-java-complete-tutorial/)
 ### [Cara Mengurai HTML di Java – Memuat, Menanyakan & Menghitung Elemen](./how-to-parse-html-java-load-query-count-elements/)
 ### [Jalankan JavaScript Asinkron di Java – Panduan Lengkap Langkah‑per‑Langkah](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 ### [Menghitung Karakter HTML di Java – Panduan Lengkap dengan Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Pelajari cara menghitung jumlah karakter HTML dalam dokumen menggunakan Aspose.HTML untuk Java dengan panduan langkah demi langkah.
-
-
-
-
-
-
 
 ### [Hasilkan HTML dari JavaScript di Java – Panduan Lengkap Langkah demi Langkah](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Pelajari cara menghasilkan HTML dari JavaScript dalam aplikasi Java menggunakan Aspose.HTML dengan panduan langkah demi langkah lengkap.
@@ -130,6 +128,9 @@ Pelajari cara menghasilkan HTML dari JavaScript dalam aplikasi Java menggunakan 
 
 
 ### [Cara mengikat data ke tabel HTML dinamis dengan kolom nama depan dan belakang](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
+
+### [Cara memilih elemen berdasarkan kelas di Java menggunakan querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Pelajari cara memilih elemen HTML berdasarkan kelas di Java menggunakan querySelectorAll dengan Aspose.HTML.
 
 ### [Iterasi NodeList di Java – Panduan Lengkap](./iterate-over-nodelist-java-complete-guide/)
 Pelajari cara mengiterasi NodeList di Java dengan panduan lengkap, termasuk contoh kode dan teknik terbaik.
@@ -184,8 +185,8 @@ Pelajari cara mengikat data ke tabel HTML dan membuat tabel dinamis menggunakan 
 
 ### [Mengonversi templat HTML – panduan langkah‑per‑langkah untuk pengembang Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}

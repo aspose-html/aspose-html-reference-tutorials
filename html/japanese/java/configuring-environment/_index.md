@@ -136,6 +136,9 @@ Aspose.HTML のサンドボックス環境で DPI を設定し、PDF や PNG の
 
 ### [Aspose.HTML for Java でサンドボックスを使用する – ユーザーエージェントの設定とビューポートサイズの取得](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 
+### [Aspose.HTML for Java でカスタムユーザーエージェントと画面サイズを設定する](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Aspose.HTML for Java でカスタムユーザーエージェントと画面寸法を設定し、変換結果を最適化する方法を学びます。
+
 ---
 
 **最終更新日:** 2025-12-03  

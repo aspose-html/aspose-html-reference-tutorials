@@ -59,6 +59,8 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 Узнайте, как загружать HTML документы из потоков с помощью Aspose.HTML для Java. Это руководство содержит пошаговое руководство по бесшовной обработке HTML.
 ### [Создание HTML-документов из строки в Aspose.HTML для Java](./create-html-documents-from-string/)
 Узнайте, как создавать HTML документы из строк в Aspose.HTML для Java с помощью этого пошагового руководства.
+### [Как создать HTML‑элемент в Java с помощью Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Узнайте, как создавать HTML‑элементы в Java с помощью Aspose.HTML, используя пошаговое руководство.
 ### [Создание HTML-документа с Java – получение JSON и генерация контента](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Узнайте, как получать JSON в Java и генерировать HTML‑контент с помощью Aspose.HTML, пошаговое руководство.
 ### [Создание HTML из Markdown в Java – Полное пошаговое руководство](./create-html-from-markdown-in-java-full-step-by-step-guide/)
@@ -106,15 +108,13 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 ### [Как прочитать файл XHTML в Java – пример XPath с пространством имён](./how-to-read-xhtml-file-in-java-xpath-namespace-example/)
 Узнайте, как загрузить XHTML‑файл в Java и выполнить запросы XPath с учётом пространств имён.
 ### [Как выполнять запросы к HTML в Java – полное руководство](./how-to-query-html-in-java-complete-tutorial/)
+Узнайте, как выполнять запросы к HTML в Java с помощью Aspose.HTML, следуя подробному пошаговому руководству.
+### [Как выбрать элементы по классу в Java с помощью querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Узнайте, как использовать querySelectorAll для выбора элементов по классу в HTML‑документах Java с Aspose.HTML.
 ### [Выполнение асинхронного JavaScript в Java – Полное пошаговое руководство](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 ### [Подсчет символов HTML в Java – Полное руководство с Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Узнайте, как подсчитать количество символов HTML в Java с помощью Aspose.HTML, следуя пошаговому полному руководству.
-
-
-
-
-
-
+### [Как подсчитать HTML‑элементы в Java с помощью XPath](./how-to-count-html-elements-in-java-with-xpath/)
 
 ### [Генерация HTML из JavaScript в Java — Полное пошаговое руководство](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Узнайте, как генерировать HTML из JavaScript в Java с помощью Aspose.HTML, следуя полному пошаговому руководству.

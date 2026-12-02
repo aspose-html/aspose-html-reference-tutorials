@@ -48,6 +48,7 @@ Wenn es um die Generierung neuer HTML-Dokumente geht, bietet Aspose.HTML für Ja
 Meistern Sie die asynchrone Erstellung von HTML-Dokumenten mit Aspose.HTML für Java. Schritt‑für‑Schritt‑Anleitung, Tipps und FAQs für schnelles Lernen enthalten.
 
 ### [Erstellen Sie leere HTML-Dokumente in Aspose.HTML für Java](./create-empty-html-documents/)
+Erfahren Sie mit unserem ausführlichen Schritt-für-Schritt‑Tutorial, wie Sie mit Aspose.HTML leere HTML-Dokumente in Java erstellen. Es ist ideal für Entwickler aller Niveaus.
 ### [Laden Sie HTML-Dokumente aus einer Datei in Aspose.HTML für Java](./load-html-documents-from-file/)
 Entfesseln Sie die Möglichkeiten der HTML-Manipulation mit Aspose.HTML für Java. Lernen Sie mit Schritt‑für‑Schritt‑Tutorials, HTML-Dokumente aus Dateien zu laden.
 ### [Erweitertes Laden von Dateien für HTML-Dokumente in Aspose.HTML für Java](./advanced-file-loading-html-documents/)
@@ -121,15 +122,14 @@ Lernen Sie, wie Sie mit Aspose.HTML für Java XPath einsetzen, um HTML zu lesen 
 
 ### [HTML-Dokument in Java laden – Komplett‑Leitfaden mit XPath & CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Lernen Sie, HTML-Dokumente in Java zu laden und mit XPath und CSS zu analysieren – Schritt‑für‑Schritt‑Anleitung.
-
 ### [HTML‑Zeichen in Java zählen – Vollständiger Leitfaden mit Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java die Anzahl von HTML‑Zeichen ermitteln – Schritt‑für‑Schritt‑Anleitung.
-
-
-
-
-
-
+### [HTML‑Element in Java mit Aspose.HTML erstellen](./how-to-create-html-element-in-java-using-aspose-html/)
+Erfahren Sie, wie Sie mit Aspose.HTML für Java HTML‑Elemente programmatisch erzeugen und in Ihre Anwendung integrieren.
+### [HTML-Elemente in Java mit XPath zählen](./how-to-count-html-elements-in-java-with-xpath/)
+Erfahren Sie, wie Sie mit XPath HTML‑Elemente in Java zählen können – kompakte Schritt‑für‑Schritt‑Anleitung.
+### [Wie man Elemente nach Klasse in Java mit querySelectorAll auswählt](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Erfahren Sie, wie Sie mit querySelectorAll Elemente anhand ihrer CSS‑Klasse in Java auswählen.
 
 ### [Ausführen von asynchronem JavaScript in Java – Komplett‑Schritt‑für‑Schritt‑Anleitung](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie asynchronen JavaScript-Code in Java ausführen, inklusive Setup, Code‑Beispiele und Best Practices.
@@ -141,7 +141,6 @@ Erfahren Sie, wie Sie HTML in Java laden, Elemente abfragen und deren Anzahl bes
 Erfahren Sie, wie Sie mit Aspose.HTML für Java HTML aus JavaScript erzeugen. Detaillierte Schritt‑für‑Schritt‑Anleitung inklusive Beispielen.
 ### [NodeList in Java iterieren – HTML lesen & Bild‑src abrufen](./iterate-nodelist-java-read-html-get-image-src/)
 Lernen Sie, wie Sie mit Aspose.HTML für Java eine NodeList durchlaufen, HTML-Inhalte lesen und die src‑Attribute von Bildern extrahieren.
-
 ### [Iterieren über NodeList in Java – Komplett‑Leitfaden](./iterate-over-nodelist-java-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java NodeList‑Objekte durchlaufen und HTML‑Elemente effizient verarbeiten.
 ### [HTML-Text mit Java extrahieren – Komplett‑Leitfaden](./extract-text-from-html-with-java-complete-step-by-step-guide/)
@@ -183,8 +182,7 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten CSS‑Stil von H
 Lernen Sie, HTML‑Dokumente in Java zu laden und mit CSS‑Selektoren sowie XPath‑Abfragen zu durchsuchen – Schritt‑für‑Schritt‑Anleitung.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

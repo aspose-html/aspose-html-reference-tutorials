@@ -63,6 +63,8 @@ Aspose.HTML for Java를 활용해 HTML 문서를 처음부터 완전하게 만�
 Aspose.HTML for Java를 사용하여 스트림에서 HTML 문서를 로드하는 방법을 알아보세요. 이 가이드는 원활한 HTML 조작을 위한 단계별 튜토리얼을 제공합니다.
 ### [Java용 Aspose.HTML에서 문자열로부터 HTML 문서 만들기](./create-html-documents-from-string/)
 이 단계별 가이드를 통해 Java용 Aspose.HTML에서 문자열로 HTML 문서를 만드는 방법을 알아보세요.
+### [Java용 Aspose.HTML에서 HTML 요소 만들기](./how-to-create-html-element-in-java-using-aspose-html/)
+Aspose.HTML for Java를 사용하여 Java에서 HTML 요소를 생성하는 방법을 단계별로 안내합니다.
 ### [Java용 Aspose.HTML에서 NodeList 반복 – HTML 읽고 이미지 src 가져오기](./iterate-nodelist-java-read-html-get-image-src/)
 Aspose.HTML for Java를 사용해 NodeList를 순회하며 HTML을 읽고 이미지 src 속성을 추출하는 방법을 단계별로 안내합니다.
 ### [Java에서 Markdown으로 HTML 만들기 – 전체 단계별 가이드](./create-html-from-markdown-in-java-full-step-by-step-guide/)
@@ -83,6 +85,7 @@ Java에서 Fetch API를 활용해 JSON 데이터를 로드하고 처리하는 �
 CSS 선택자와 XPath를 활용해 URL에서 HTML을 로드하고 분석하는 방법을 단계별로 안내합니다.
 ### [Java에서 HTML을 쿼리하는 방법 – 완전 튜토리얼](./how-to-query-html-in-java-complete-tutorial/)
 Java용 Aspose.HTML을 사용하여 HTML을 효율적으로 쿼리하는 방법을 단계별로 안내합니다.
+### [Java에서 querySelectorAll을 사용해 클래스별 요소 선택하기](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 ### [Java용 HTML 파싱 방법 – 로드, 쿼리 및 요소 개수 세기](./how-to-parse-html-java-load-query-count-elements/)
 Aspose.HTML for Java를 사용하여 HTML을 로드하고, 쿼리하고, 요소 개수를 세는 방법을 단계별로 안내합니다.
 ### [Java용 HTML 문서 로드 – XPath 및 CSS 완전 가이드](./load-html-document-java-complete-guide-with-xpath-css/)
@@ -144,6 +147,8 @@ Aspose.HTML for Java를 사용하여 Java에서 JavaScript를 실행하고 HTML�
 
 
 
+### [Java에서 XPath를 사용해 HTML 요소 개수 세기](./how-to-count-html-elements-in-java-with-xpath/)
+XPath를 활용하여 Java에서 HTML 문서의 요소 수를 정확히 계산하는 방법을 단계별로 안내합니다.
 ### [Java에서 NodeList 반복 – 완전 가이드](./iterate-over-nodelist-java-complete-guide/)
 Aspose.HTML for Java를 사용하여 NodeList를 반복하는 방법을 단계별로 안내합니다. 완전 가이드로 효율적인 HTML 조작을 배우세요.
 ### [Java용 Aspose.HTML에서 HTML 텍스트 추출 – 완전 단계별 가이드](./extract-text-from-html-with-java-complete-step-by-step-guide/)
@@ -178,8 +183,8 @@ Aspose.HTML for Java를 사용하여 Computed Style을 가져오는 방법을 �
 ### [HTML 템플릿 변환 – Java 개발자를 위한 단계별 가이드](./convert-html-template-step-by-step-guide-for-java-developers/)
 Java 개발자를 위한 HTML 템플릿 변환 방법을 단계별로 안내합니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}

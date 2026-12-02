@@ -69,6 +69,9 @@ Scopri come ottenere lo stile calcolato di un elemento e estrarre il colore di s
 
 
 
+### [Come leggere CSS da HTML con Aspose.HTML in Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Scopri come leggere i file CSS da un documento HTML usando Aspose.HTML per Java in questa guida dettagliata.
+
 ### [Recupera lo stile calcolato dell'elemento in Java – Guida completa passo‑passo](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Scopri come ottenere lo stile computato di un elemento HTML usando Aspose.HTML per Java, con esempi pratici e istruzioni dettagliate.
 ### [come usare getcomputedstyle in Java – Estrarre il colore di sfondo e altre proprietà CSS](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
@@ -134,7 +137,6 @@ Scopri come ottenere il valore di visualizzazione di un elemento HTML in Java us
 Scopri come estrarre le regole CSS da un elemento HTML usando Aspose.HTML per Java in questa guida completa passo passo.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

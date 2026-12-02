@@ -80,6 +80,8 @@ Poznaj technikę automatycznego zwalniania blokady w Javie, zapewniającą bezpi
 
 ### [Pobieranie atrybutu elementu w Javie – Kompletny przewodnik po wyborze SVG i XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 ### [Uruchamianie JavaScript w HTML przy użyciu Aspose.HTML dla Java – Pełny przewodnik](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+### [Jak zmienić kolor tła w JavaScript przy użyciu Javy](./how-to-change-background-color-javascript-using-java/)
+Dowiedz się, jak przy użyciu Aspose.HTML dla Java zmienić kolor tła w kodzie JavaScript w dokumencie HTML.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

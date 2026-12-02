@@ -97,20 +97,22 @@ Dowiedz się, jak skonfigurować bezpieczną piaskownicę HTML w Javie, aby test
 Dowiedz się, jak ładować dokumenty HTML w Javie i porównać XPath z selektorami CSS.
 ### [Jak zapytać HTML w Javie – Kompletny samouczek](./how-to-query-html-in-java-complete-tutorial/)
 Dowiedz się, jak efektywnie zapytać i przetwarzać dokumenty HTML w Javie przy użyciu Aspose.HTML.
+### [Jak wybrać elementy po klasie w Javie przy użyciu querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Dowiedz się, jak wybierać elementy HTML po klasie w Javie przy użyciu metody querySelectorAll w Aspose.HTML.
 ### [Jak parsować HTML w Javie – ładowanie, zapytania i liczenie elementów](./how-to-parse-html-java-load-query-count-elements/)
 Dowiedz się, jak ładować dokumenty HTML, wykonywać zapytania i liczyć elementy przy użyciu Aspose.HTML dla Java.
 ### [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Poznaj pełny przewodnik, jak ładować dokumenty HTML w Javie, wykorzystując XPath i selektory CSS w Aspose.HTML.
+
+### [Jak liczyć elementy HTML w Javie przy użyciu XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Dowiedz się, jak liczyć elementy HTML w Javie przy użyciu XPath, korzystając z tego przewodnika krok po kroku.
+
 ### [Policz znaki HTML w Javie – Kompletny przewodnik z Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Dowiedz się, jak liczyć znaki w dokumentach HTML przy użyciu Aspose.HTML w Javie. Praktyczny przewodnik krok po kroku.
 ### [Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik programistyczny](./extract-text-from-html-in-java-complete-programming-guide/)
 Dowiedz się, jak skutecznie wyodrębniać tekst z dokumentów HTML w Javie przy użyciu Aspose.HTML, krok po kroku.
-
-
-
-
-
-
+### [Jak utworzyć element HTML w Javie przy użyciu Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Dowiedz się, jak w Javie tworzyć elementy HTML przy użyciu biblioteki Aspose.HTML.
 
 ### [Generowanie HTML z JavaScript w Javie – Kompletny przewodnik krok po kroku](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Dowiedz się, jak generować HTML z kodu JavaScript w aplikacji Java, korzystając z pełnego przewodnika krok po kroku.
@@ -191,7 +193,6 @@ Dowiedz się, jak powiązać dane z tabelą HTML i dynamicznie generować jej za
 Dowiedz się, jak konwertować szablony HTML w Javie przy użyciu Aspose.HTML, krok po kroku, z praktycznymi przykładami.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 
 {{< /blocks/products/pf/main-wrap-class >}}

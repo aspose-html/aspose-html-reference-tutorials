@@ -80,6 +80,8 @@ Aprenda como liberar bloqueios automaticamente ao editar HTML de forma segura em
 Aprenda a executar scripts JavaScript em documentos HTML usando Aspose.HTML para Java com este guia passo a passo.
 ### [Carregar modelo HTML Java – Guia completo do Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
 Aprenda a carregar e usar modelos HTML em Java com Aspose.HTML, passo a passo, para gerar documentos dinâmicos.
+### [Como mudar a cor de fundo em JavaScript usando Java](./how-to-change-background-color-javascript-using-java/)
+Aprenda a alterar a cor de fundo usando JavaScript em projetos Java com Aspose.HTML.
 
 ### [Obter Atributo de Elemento em Java – Guia Completo para Seleção SVG e XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Aprenda a obter atributos de elementos SVG usando Java, com seleção avançada via XPath neste guia completo.

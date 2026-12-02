@@ -83,6 +83,8 @@ Naučte se získávat atributy prvků SVG pomocí XPath v Aspose.HTML pro Java s
 Naučte se, jak spouštět JavaScript v HTML dokumentech pomocí Aspose.HTML pro Javu v tomto podrobném průvodci.
 ### [Načtení HTML šablony v Javě – kompletní průvodce Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
 Naučte se načíst HTML šablonu v Javě s Aspose.HTML a generovat dynamické dokumenty snadno a rychle.
+### [Jak změnit barvu pozadí JavaScriptu pomocí Javy](./how-to-change-background-color-javascript-using-java/)
+Naučte se, jak pomocí Aspose.HTML pro Javu změnit barvu pozadí v JavaScriptu v HTML dokumentu.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

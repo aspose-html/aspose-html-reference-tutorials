@@ -134,6 +134,8 @@ Java में सैंडबॉक्स सेटअप करने की �
 ### [Aspose.HTML for Java में सैंडबॉक्स का उपयोग – यूज़र एजेंट सेट करें और व्यूपोर्ट आकार प्राप्त करें](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Aspose.HTML for Java में सैंडबॉक्स का उपयोग करके यूज़र एजेंट सेट करना और व्यूपोर्ट आकार प्राप्त करना सीखें।
 
+### [Aspose.HTML for Java में कस्टम उपयोगकर्ता एजेंट और स्क्रीन आयाम सेट करें](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+
 ---
 
 **Last Updated:** 2025-12-03  

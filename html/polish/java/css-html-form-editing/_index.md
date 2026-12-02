@@ -39,16 +39,12 @@ Dowiedz się, jak w Javie pobrać style z dokumentu HTML, używając selektora z
 Dowiedz się, jak w Javie wybrać elementy HTML po klasie, używając Aspose.HTML, krok po kroku.
 ### [Jak odczytać CSS w Javie – Kompletny przewodnik z Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Dowiedz się, jak odczytywać i analizować pliki CSS w Javie przy użyciu Aspose.HTML – kompletny przewodnik krok po kroku.
+### [Jak odczytać CSS z HTML przy użyciu Aspose.HTML w Javie](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Dowiedz się, jak odczytywać i analizować arkusze CSS z dokumentów HTML w Javie przy użyciu Aspose.HTML.
 ### [Parsowanie HTML w Javie: wyodrębnij właściwość CSS i uzyskaj rozmiar czcionki](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Naucz się, jak w Javie analizować HTML, wyciągać właściwości CSS i określać rozmiar czcionki w prosty sposób.
 ### [Jak zapytać HTML w Javie – wczytaj HTML, selektor CSS i wyodrębnij nagłówki](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Dowiedz się, jak w Javie wczytywać dokumenty HTML, używać selektorów CSS i wyciągać nagłówki w prosty sposób.
-
-
-
-
-
-
 
 ### [Pobierz obliczony styl w Javie – wyodrębnij kolor tła z HTML](./get-computed-style-java-extract-background-color-from-html/)
 Dowiedz się, jak w Javie uzyskać obliczone style elementu i wyodrębnić kolor tła z kodu HTML przy użyciu Aspose.HTML.
@@ -133,8 +129,8 @@ Dowiedz się, jak odczytać właściwość display elementu HTML w Javie przy u�
 ### [Jak uzyskać CSS z elementu HTML w Javie – Kompletny przewodnik](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Dowiedz się, jak pobrać style CSS z elementu HTML w Javie, korzystając z Aspose.HTML, w tym kompletnym przewodniku krok po kroku.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

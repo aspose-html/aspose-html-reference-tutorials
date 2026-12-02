@@ -39,16 +39,12 @@ url: /zh/java/css-html-form-editing/
 本指南详细演示如何在 Java 中使用 Aspose.HTML 按 CSS 类选择元素，实现精准元素定位和操作。
 ### [如何在 Java 中读取 CSS – Aspose.HTML 完整指南](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 本指南详细说明如何使用 Aspose.HTML 在 Java 中读取和解析 CSS 文件，实现样式信息的提取。
+### [如何在 Java 中从 HTML 读取 CSS – Aspose.HTML 完整指南](./how-to-read-css-from-html-with-aspose-html-in-java/)
+本指南详细说明如何使用 Aspose.HTML 在 Java 中从 HTML 文档中读取 CSS，实现样式提取。
 ### [使用 Aspose.HTML for Java 解析 HTML：提取 CSS 属性并获取字体大小](./parse-html-with-java-extract-css-property-and-get-font-size/)
 学习如何使用 Aspose.HTML for Java 解析 HTML，提取 CSS 属性并获取字体大小，实现精准的样式分析。
 ### [如何在 Java 中查询 HTML – 加载 HTML、CSS 选择器并提取标题](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 学习如何在 Java 中加载 HTML，使用 CSS 选择器，并提取标题文本的实用指南。
-
-
-
-
-
-
 
 ### [获取计算样式 Java – 从 HTML 中提取背景颜色](./get-computed-style-java-extract-background-color-from-html/)
 学习如何使用 Aspose.HTML for Java 获取计算样式并提取 HTML 中的背景颜色。
@@ -135,8 +131,8 @@ url: /zh/java/css-html-form-editing/
 ### [如何在 Java 中获取 HTML 元素的 CSS – 完整指南](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 本指南详细说明如何使用 Aspose.HTML for Java 从 HTML 元素中提取 CSS 样式，实现精准的样式获取与分析。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
 
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

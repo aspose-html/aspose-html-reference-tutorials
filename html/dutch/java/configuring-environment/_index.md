@@ -126,6 +126,8 @@ Leer hoe je met Aspose.HTML voor Java de titel uit een HTML‑document haalt bin
 Leer hoe je de DPI-instelling in de Aspose.HTML Sandbox configureert voor nauwkeurige PDF- en PNG-conversies in Java.
 ### [Hoe Sandbox te gebruiken – User‑agent instellen en viewport‑grootte ophalen](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Leer hoe je in Aspose.HTML voor Java de sandbox configureert om een user‑agent in te stellen en de viewport‑grootte te verkrijgen.
+### [Aangepaste user‑agent en schermafmetingen instellen in Aspose.HTML voor Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Leer hoe je een aangepaste user‑agent en schermgrootte configureert in Aspose.HTML voor Java voor nauwkeurige conversies.
 
 ---
 

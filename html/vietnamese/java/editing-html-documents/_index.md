@@ -80,6 +80,8 @@ Học cách tự động giải phóng khóa trong Java để chỉnh sửa HTML
 Hướng dẫn cách sử dụng Aspose.HTML cho Java để trích xuất nội dung HTML, lấy văn bản và làm nổi bật các từ khóa.
 ### [Tải mẫu HTML Java – Hướng dẫn đầy đủ Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
 Hướng dẫn chi tiết cách tải và sử dụng mẫu HTML trong Java với Aspose.HTML.
+### [Cách thay đổi màu nền JavaScript bằng Java](./how-to-change-background-color-javascript-using-java/)
+Hướng dẫn chi tiết cách thay đổi màu nền JavaScript trong tài liệu HTML bằng Java.
 
 ### [Lấy Thuộc tính Phần tử Java – Hướng dẫn đầy đủ về Lựa chọn SVG và XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Hướng dẫn chi tiết cách lấy thuộc tính phần tử trong Java, sử dụng SVG selection và XPath để xử lý tài liệu HTML.
