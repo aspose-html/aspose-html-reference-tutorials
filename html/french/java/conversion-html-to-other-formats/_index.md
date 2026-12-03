@@ -492,6 +492,8 @@ Apprenez à convertir un fichier HTML en PDF en C# avec Aspose.HTML, en suivant 
 ### [Convertir un fichier HTML local en PDF – Guide complet Java](./convert-local-html-file-to-pdf-complete-java-guide/)
 Apprenez à convertir un fichier HTML local en PDF avec Aspose.HTML for Java grâce à un guide complet pas à pas.
 
+### [Comment créer un PDF à partir de HTML en Java – guide étape par étape](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+
 ## Foire aux questions
 
 **Q : Puis-je utiliser Aspose.HTML for Java dans une application commerciale ?**  

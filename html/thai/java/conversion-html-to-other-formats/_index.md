@@ -145,6 +145,8 @@ Aspose.HTML for Java ทำให้กระบวนการแปลง HTML
 เรียนรู้วิธีแปลง HTML เป็น PDF ใน Java อย่างละเอียดด้วยคุณภาพสูงและเคล็ดลับการปรับแต่งขั้นสูง
 ### [Aspose HTML to PDF ใน Java – คู่มือขั้นตอน‑โดย‑ขั้นตอนแบบครบถ้วน](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
 เรียนรู้วิธีแปลง HTML เป็น PDF ด้วย Aspose HTML for Java อย่างละเอียดและครบถ้วน
+### [วิธีสร้าง PDF จาก HTML ใน Java – คู่มือขั้นตอน‑โดย‑ขั้นตอน](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+เรียนรู้วิธีสร้าง PDF จาก HTML ใน Java อย่างละเอียดด้วยขั้นตอนที่ชัดเจนและตัวอย่างโค้ด
 ### [Converting HTML to MHTML](./convert-html-to-mhtml/)
 ### [Aspose HTML to PDF in Java – Quick Step‑by‑Step Guide](./aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
 เรียนรู้วิธีแปลง HTML เป็น PDF ใน Java อย่างรวดเร็วด้วยขั้นตอนที่ชัดเจนและตัวอย่างโค้ด
@@ -265,7 +267,7 @@ Aspose.HTML for Java ทำให้กระบวนการแปลง HTML
 ### [บทแนะนำ html to pdf: แปลง HTML เป็น PDF ใน Java ด้วยบรรทัดเดียว](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
 ### [สร้าง PDF ขนาดกำหนดเองจาก HTML ใน Java – คู่มือเต็ม](./create-pdf-custom-size-from-html-in-java-full-guide/)
 เรียนรู้วิธีกำหนดขนาด PDF ที่กำหนดเองจาก HTML ใน Java ด้วย Aspose.HTML อย่างละเอียด
-### [สร้าง PDF จาก HTML ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](./create-pdf-from-html-in-java-step-by-step-guide/)
+### [สร้าง PDF จาก HTML ใน Java – คู่มือขั้นตอน‑โดย‑ขั้นตอน](./create-pdf-from-html-in-java-step-by-step-guide/)
 เรียนรู้วิธีสร้างไฟล์ PDF จาก HTML ใน Java อย่างละเอียดด้วยขั้นตอนที่ชัดเจนและตัวอย่างโค้ด
 ### [แปลง HTML เป็น PDF ใน Java – คู่มือ Parallel Fixed Thread Pool](./convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 เรียนรู้วิธีใช้ Parallel Fixed Thread Pool เพื่อแปลง HTML เป็น PDF อย่างมีประสิทธิภาพใน Java ด้วย Aspose.HTML

@@ -93,7 +93,7 @@ Erfahren Sie, wie Sie mit Aspose.HTML in Java PDFs aus HTML erstellen – eine v
 ### [Wie man HTML in Java mit Aspose.HTML zu PDF konvertiert](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 Erfahren Sie, wie Sie HTML in Java mit Aspose.HTML zu PDF konvertieren.
 ### [PDF aus HTML in Java erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](./create-pdf-from-html-in-java-complete-step-by-step-guide/)
-Erfahren Sie, wie Sie mit Aspose.HTML in Java PDFs aus HTML erstellen – eine umfassende Schritt‑für‑Schritt‑Anleitung.
+Erfahren Sie, wie Sie mit Aspose.HTML in Java PDFs aus HTML Schritt für Schritt erzeugen.
 ### [HTML zu PDF in Java – Schnell‑Aspose.HTML‑Leitfaden](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
 Erfahren Sie, wie Sie HTML in Java schnell und einfach mit Aspose.HTML zu PDF konvertieren.
 
@@ -230,6 +230,8 @@ Erstellen Sie PDFs aus HTML in Java mit einer klaren Schritt‑für‑Schritt‑
 Erfahren Sie, wie Sie HTML‑Vorlagen mit Aspose.HTML in Java in verschiedene Formate konvertieren – detaillierte Schritt‑für‑Schritt‑Anleitung.
 ### [HTML-Datei in PDF konvertieren in Java – Schritt‑für‑Schritt‑Anleitung](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.HTML in Java eine HTML‑Datei Schritt für Schritt in ein PDF umwandeln.
+### [PDF aus HTML in Java erstellen – Schritt‑für‑Schritt‑Anleitung](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Erfahren Sie, wie Sie mit Aspose.HTML in Java PDFs aus HTML Schritt für Schritt erzeugen.
 
 ### [Konvertierung von HTML zu MHTML](./convert-html-to-mhtml/)
 Konvertieren Sie HTML mühelos zu MHTML mit Aspose.HTML für Java. Folgen Sie unserer Schritt‑für‑Schritt‑Anleitung für eine effiziente HTML‑zu‑MHTML‑Konvertierung.

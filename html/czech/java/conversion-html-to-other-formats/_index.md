@@ -155,6 +155,8 @@ Naučte se vytvořit PDF z SVG s vlastní velikostí stránky pomocí Aspose.HTM
 ### [Převod SVG do XPS](./convert-svg-to-xps/)
 ### [Vytvořit PDF z HTML v Javě – Kompletní průvodce hromadnou konverzí](./create-pdf-from-html-in-java-full-batch-conversion-guide/)
 ### [Převod HTML do PDF v Javě – krok‑za‑krokem s nastavením velikosti stránky](./convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+### [Jak vytvořit PDF z HTML v Javě – krok‑za‑krokem průvodce](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Naučte se vytvořit PDF z HTML v Javě pomocí Aspose.HTML s podrobným krok‑za‑krokem návodem.
 ### [Vytvoření PDF z Markdownu v Javě – krok‑za‑krokem](./create-pdf-from-markdown-in-java-step-by-step-guide/)
 Naučte se převést Markdown do PDF v Javě pomocí Aspose.HTML s podrobným nastavením a ukázkami.
 

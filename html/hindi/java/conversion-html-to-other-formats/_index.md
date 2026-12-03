@@ -419,6 +419,9 @@ Aspose का उपयोग करके HTML टेम्पलेट को 
 ### [HTML को PDF में C# में कैसे बदलें – चरण‑दर‑चरण गाइड](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
 Aspose.HTML का उपयोग करके C# में HTML को PDF में बदलने की पूरी प्रक्रिया सीखें।
 
+### [जावा में HTML से PDF बनाना – चरण‑दर‑चरण गाइड](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+जावा में HTML से PDF बनाने की विस्तृत प्रक्रिया, चरण‑दर‑चरण निर्देशों के साथ।
+
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **Q: क्या मैं Aspose.HTML for Java को व्यावसायिक एप्लिकेशन में उपयोग कर सकता हूँ?**  

@@ -325,6 +325,7 @@ weight: 25
 ### [Μετατροπή προτύπου HTML με Aspose – οδηγός βήμα‑βήμα](./convert-html-template-with-aspose-step-by-step-guide/)
 ### [Πώς να ακολουθήσετε ένα μάθημα HTML PDF σε Java χρησιμοποιώντας το Aspose.HTML](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 Μάθετε πώς να ακολουθήσετε ένα πλήρες μάθημα HTML‑PDF σε Java με το Aspose.HTML.
+### [Πώς να δημιουργήσετε PDF από HTML σε Java – βήμα‑βήμα οδηγός](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
 
 ## Συχνές Ερωτήσεις
 

@@ -354,6 +354,8 @@ Leer stap‑voor‑stap hoe u een lokaal HTML‑bestand omzet naar PDF in Java m
 Leer hoe u HTML naar PDF converteert in C# met Aspose.HTML, inclusief geavanceerde instellingen en voorbeelden.
 ### [Hoe HTML naar PDF converteren in C# – stap‑voor‑stap gids](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
 Leer hoe u HTML naar PDF converteert in C# met een gedetailleerde stap‑voor‑stap handleiding.
+### [Hoe PDF maken van HTML in Java – stap‑voor‑stap gids](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Leer stap‑voor‑stap hoe u PDF's maakt van HTML in Java met Aspose.HTML.
 
 ## Veelgestelde Vragen
 

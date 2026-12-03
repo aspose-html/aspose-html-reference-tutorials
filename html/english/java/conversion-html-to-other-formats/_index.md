@@ -294,6 +294,9 @@ Learn how to convert HTML to PDF/A‑2b in Java using Aspose.HTML, ensuring long
 ### [Convert HTML to PDF in Java – Complete Guide with Font Embedding](./convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 Comprehensive guide on converting HTML to PDF in Java with font embedding for accurate text rendering.
 
+### [How to create pdf from html in Java – step‑by‑step guide](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Step‑by‑step tutorial to generate a PDF from HTML in Java using Aspose.HTML, covering setup, options, and best practices.
+
 ### [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](./html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 Learn how to convert web pages to PDF using Aspose.HTML for Java with simple code examples.
 

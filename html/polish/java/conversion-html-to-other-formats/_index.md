@@ -182,6 +182,8 @@ Dowiedz się, jak w prosty sposób konwertować pliki HTML do PDF w Javie przy u
 Kompletny przewodnik, który pokazuje, jak w pełni skonfigurować konwersję HTML do PDF w Javie przy użyciu Aspose.HTML.
 ### [Konwertowanie HTML do PDF w Javie – Przewodnik równoległego przetwarzania wsadowego](./convert-html-to-pdf-in-java-parallel-batch-guide/)
 Dowiedz się, jak konwertować wiele plików HTML do PDF jednocześnie w Javie, wykorzystując przetwarzanie równoległe dla zwiększenia wydajności.
+### [Jak utworzyć PDF z HTML w Javie – przewodnik krok po kroku](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Dowiedz się, jak w prostych krokach wygenerować plik PDF z kodu HTML w Javie przy użyciu Aspose.HTML.
 ### [Converting HTML to MHTML](./convert-html-to-mhtml/)
 Effortlessly convert HTML to MHTML using Aspose.HTML for Java. Follow our step-by-step guide for efficient HTML-to-MHTML conversion.
 ### [Konwertowanie HTML do MHTML przy użyciu Aspose.HTML – Kompletny przewodnik w Javie](./convert-html-to-mhtml-with-aspose-html-complete-java-guide/)

@@ -310,6 +310,9 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 
 ### [كيفية تحويل HTML إلى PDF في C# – دليل خطوة بخطوة](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
 دليل خطوة بخطوة لتحويل HTML إلى PDF باستخدام C# مع Aspose.HTML.
+### [كيفية إنشاء PDF من HTML في Java – دليل خطوة بخطوة](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+كيفية إنشاء PDF من HTML في Java – دليل خطوة بخطوة
+
 ## الأسئلة المتكررة
 
 **س: هل يمكنني استخدام Aspose.HTML for Java في تطبيق تجاري؟**  

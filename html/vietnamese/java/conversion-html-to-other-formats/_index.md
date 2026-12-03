@@ -328,7 +328,7 @@ Hướng dẫn chi tiết cách nhúng phông chữ vào PDF khi chuyển đổi
 ### [Tạo DOCX từ HTML – Hướng dẫn Java chuyển đổi HTML sang DOCX](./create-docx-from-html-java-guide-to-convert-html-to-docx/)
 Hướng dẫn cách chuyển đổi HTML sang DOCX trong Java bằng Aspose.HTML, tạo tài liệu Word chất lượng cao.
 
-### [Tạo PDF từ HTML trong Java – Hướng dẫn một dòng Aspose](./create-pdf-from-html-in-java-one-line-aspose-guide/)
+### [Tạo PDF từ HTML trong Java – Hướng dẫn một dòng Aspose](./create-pdf-from-html-in-java-one-line-aspose/)
 Hướng dẫn nhanh tạo PDF từ HTML chỉ với một dòng mã bằng Aspose.HTML for Java.
 
 ### [Thiết lập tỷ lệ pixel thiết bị trong Java – Chuyển đổi HTML sang di động](./set-device-pixel-ratio-in-java-convert-html-to-mobile/)
@@ -468,6 +468,8 @@ Hướng dẫn chi tiết cách chuyển đổi mẫu HTML sang các định d�
 ### [Aspose HTML sang PDF trong Java – Hướng dẫn chi tiết từng bước](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
 ### [Cách theo dõi một hướng dẫn HTML PDF trong Java bằng Aspose.HTML](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 Hướng dẫn cách thực hiện tutorial HTML‑PDF trong Java bằng Aspose.HTML một cách dễ dàng.
+### [Cách tạo PDF từ HTML trong Java – hướng dẫn từng bước](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Hướng dẫn chi tiết từng bước để tạo PDF từ HTML trong Java bằng Aspose.HTML, bao gồm cấu hình và tối ưu chất lượng.
 
 ## Câu hỏi thường gặp
 
