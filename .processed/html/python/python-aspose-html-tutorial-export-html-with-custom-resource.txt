@@ -1,0 +1,7 @@
+Title: Python Aspose HTML tutorial – export HTML with custom resource handling
+Slug: python-aspose-html-tutorial-export-html-with-custom-resource
+Category: general
+ProcessedDate: 2026-11-30T22:27:21.006452
+SourceRepo: AI Search API
+Keywords: python aspose html tutorial
+PRNumber: 334
