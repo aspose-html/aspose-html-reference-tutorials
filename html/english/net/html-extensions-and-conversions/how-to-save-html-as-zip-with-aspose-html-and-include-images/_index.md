@@ -56,7 +56,7 @@ tags:
 - C#
 - zip
 - HTML export
-title: Save HTML as ZIP with Aspose.HTML for .NET and include images
+title: How to save HTML as a ZIP archive with Aspose.HTML for .NET and include images
 url: /net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-and-include-images/
 ---
 
@@ -366,9 +366,9 @@ File.WriteAllBytes(@"C:\Temp\output.zip", handler.GetZipBytes());
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Render HTML to PNG and Save to ZIP with C# – Complete Guide](/html/english/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/)
+- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP]({{< relref "html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip.md" >}})
+- [How to Save HTML in C# – Custom Resource Handlers & ZIP]({{< relref "html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip.md" >}})
+- [Render HTML to PNG and Save to ZIP with C# – Complete Guide]({{< relref "html/english/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
