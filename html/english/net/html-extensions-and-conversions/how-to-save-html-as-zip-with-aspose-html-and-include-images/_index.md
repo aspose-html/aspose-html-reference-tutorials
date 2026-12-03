@@ -56,7 +56,7 @@ tags:
 - C#
 - zip
 - HTML export
-title: Export HTML as ZIP with Aspose.HTML and include images
+title: Save HTML as ZIP with Aspose.HTML for .NET and include images
 url: /net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-and-include-images/
 ---
 
@@ -326,7 +326,40 @@ using Aspose.Html.Saving;
 class ZipResourceHandler : ResourceHandler, IDisposable
 {
     private readonly MemoryStream _zipStream = new();
+    private readonly ZipArchive _zipArchive;
+
+    public ZipResourceHandler()
+    {
+        _zipArchive = new ZipArchive(_zipStream, ZipArchiveMode.Create, leaveOpen: true);
+    }
+
+    public override Stream HandleResource(Resource resource)
+    {
+        string entryName = resource.Uri.TrimStart('/').Replace('/', Path.DirectorySeparatorChar);
+        var entry = _zipArchive.CreateEntry(entryName, CompressionLevel.Optimal);
+        return entry.Open();
+    }
+
+    public byte[] GetZipBytes()
+    {
+        _zipArchive.Dispose();
+        return _zipStream.ToArray();
+    }
+
+    public void Dispose()
+    {
+        _zipArchive?.Dispose();
+        _zipStream?.Dispose();
+    }
 }
+
+// Usage example
+string html = "<html><body><img src='images/logo.png'></body></html>";
+HTMLDocument doc = new HTMLDocument(html);
+using var handler = new ZipResourceHandler();
+SaveOptions opts = new SaveOptions { OutputStorage = handler, OutputFileName = "output.zip" };
+doc.Save(opts);
+File.WriteAllBytes(@"C:\Temp\output.zip", handler.GetZipBytes());
 ```
 
 ## What should you learn next?
