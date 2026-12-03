@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-10-02
-description: Learn how to save HTML as zip using Aspose.HTML in C#. This guide also
+description: Learn how to export HTML as a ZIP archive using Aspose.HTML in C#. This guide also
   shows how to save HTML with images in a single archive.
 draft: false
 images:
@@ -14,20 +14,20 @@ keywords:
 - HTML to archive
 language: en
 lastmod: 2026-10-02
-og_description: Save HTML as zip using Aspose.HTML in C#. Follow this complete tutorial
+og_description: Export HTML as a ZIP archive using Aspose.HTML in C#. Follow this complete tutorial
   to learn how to save HTML with images into a single archive.
 og_image_alt: Screenshot of C# code that saves HTML as zip using Aspose.HTML
-og_title: Save HTML as zip with Aspose.HTML – step‑by‑step C# guide
+og_title: Export HTML as ZIP with Aspose.HTML – step‑by‑step C# guide
 schemas:
 - author: Aspose
   dateModified: '2026-10-02'
-  description: Learn how to save HTML as zip using Aspose.HTML in C#. This guide also
+  description: Learn how to export HTML as a ZIP archive using Aspose.HTML in C#. This guide also
     shows how to save HTML with images in a single archive.
-  headline: How to save HTML as zip with Aspose.HTML and include images
+  headline: How to export HTML as ZIP with Aspose.HTML and include images
   type: TechArticle
-- description: Learn how to save HTML as zip using Aspose.HTML in C#. This guide also
+- description: Learn how to export HTML as a ZIP archive using Aspose.HTML in C#. This guide also
     shows how to save HTML with images in a single archive.
-  name: How to save HTML as zip with Aspose.HTML and include images
+  name: How to export HTML as ZIP with Aspose.HTML and include images
   steps:
   - name: Why this approach works
     text: '- **In‑memory operation**: No temporary files are created on disk, which
@@ -56,7 +56,7 @@ tags:
 - C#
 - zip
 - HTML export
-title: How to save HTML as zip with Aspose.HTML and include images
+title: Export HTML as ZIP with Aspose.HTML and include images
 url: /net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-and-include-images/
 ---
 
@@ -64,7 +64,7 @@ url: /net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-ht
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to save HTML as zip with Aspose.HTML and include images
+# Export HTML as ZIP with Aspose.HTML and include images
 
 If you need to **save HTML as zip** for easy distribution, this tutorial shows you the exact steps using Aspose.HTML for .NET. Whether you are exporting a static page, an email template, or a report that contains images, you’ll see how to bundle the HTML, CSS, and image files into a single ZIP archive without writing temporary files to disk.
 
@@ -326,10 +326,10 @@ using Aspose.Html.Saving;
 class ZipResourceHandler : ResourceHandler, IDisposable
 {
     private readonly MemoryStream _zipStream = new();
+}
+```
 
-
-## What Should You Learn Next?
-
+## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
