@@ -54,7 +54,7 @@ tags:
 - C#
 - HTML processing
 - streams
-title: How to convert HTML to stream with a custom handler in C# using Aspose.HTML
+title: How to convert HTML to stream with a custom handler in C# using Aspose.HTML for .NET
 url: /net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
@@ -288,9 +288,9 @@ You now have a complete, production‑ready pattern to **convert HTML to stream*
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide]({{< relref "../../advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/_index.md" >}})
+- [Aspose HTML Save Options: Save HTML to Stream in C#]({{< relref "../../html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/_index.md" >}})
+- [How to Save HTML in C# with Custom Resource Handler]({{< relref "../../working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

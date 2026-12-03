@@ -54,7 +54,7 @@ tags:
 - C#
 - PDF generation
 - HTML-to-PDF
-title: Convert HTML to PDF with bold‑italic font using Aspose.HTML for .NET
+title: Aspose.HTML for .NET API – Convert HTML to PDF with Bold‑Italic Font
 url: /net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
@@ -87,6 +87,7 @@ The first step is to load the HTML document and create a `HtmlSaveOptions` insta
 using Aspose.Html;
 using Aspose.Html.Rendering.Image;
 using Aspose.Html.Rendering.Text;
+using Aspose.Html.Drawing;
 
 // Load the HTML document you want to convert
 var document = new Document("YOUR_DIRECTORY/input.html");
@@ -113,7 +114,7 @@ saveOptions.ImageRenderingOptions = imageOptions;
 Text hinting aligns glyphs to pixel boundaries, which makes small fonts easier to read. The `UseHinting` flag supersedes the older `TextRenderingHint`.
 
 ```csharp
-var textOptions = new TextOptions
+var textOptions = new TextRenderingOptions
 {
     UseHinting = true   // clearer text rendering
 };
@@ -126,10 +127,7 @@ saveOptions.TextOptions = textOptions;
 Aspose.HTML represents font styles with the `WebFontStyle` flags. By combining `Bold` and `Italic`, you instruct the renderer to apply both styles to any matching text.
 
 ```csharp
-var fontStyle = new WebFontStyle
-{
-    Style = WebFontStyle.Bold | WebFontStyle.Italic   // set bold italic font
-};
+var fontStyle = WebFontStyle.Bold | WebFontStyle.Italic; // set bold italic font
 
 // Apply the style to the document's default font settings
 document.DefaultFont = new FontSettings
@@ -173,16 +171,13 @@ class Program
         };
 
         // 3️⃣ Configure text rendering (hinting)
-        var textOptions = new TextOptions
+        var textOptions = new TextRenderingOptions
         {
             UseHinting = true
         };
 
         // 4️⃣ Define bold‑italic font style
-        var fontStyle = new WebFontStyle
-        {
-            Style = WebFontStyle.Bold | WebFontStyle.Italic
-        };
+        var fontStyle = WebFontStyle.Bold | WebFontStyle.Italic;
         document.DefaultFont = new FontSettings
         {
             FontStyle = fontStyle
@@ -230,14 +225,12 @@ You now have a complete, production‑ready solution to **convert HTML to PDF** 
 
 From here you can explore additional customizations—like embedding custom fonts, changing page margins, or applying watermarks. Experiment with the various rendering options Aspose.HTML provides to fine‑tune your PDFs for any scenario. Happy coding!
 
-
 ## What should you learn next?
 
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [Convert HTML to PDF in Java – Complete Guide with Font Embedding]({{< relref "../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi.md" >}})
-- [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML]({{< relref "../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and.md" >}})
+- [Convert HTML to PDF in Java – Complete Guide with Font Embedding]({{< relref "../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embedding.md" >}})
+- [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML]({{< relref "../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and-save-html.md" >}})
 - [How to Use Aspose – Batch Convert HTML to PDF in Java]({{< relref "../../java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
