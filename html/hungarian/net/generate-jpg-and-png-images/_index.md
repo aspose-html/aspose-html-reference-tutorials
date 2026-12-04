@@ -18,7 +18,7 @@ Az Aspose.HTML for .NET egy hatékony könyvtár, amely lehetővé teszi a fejle
 
 ## Miért Aspose.HTML for .NET?
 
-Először is beszéljük meg, miért érdemes az Aspose.HTML-t választania a .NET-hez a képalkotáshoz. Ez a könyvtár zökkenőmentes és hatékony módot biztosít a HTML különböző képformátumokká konvertálására, beleértve a JPG-t és a PNG-t. Legyen szó lenyűgöző webhely-előnézetről, miniatűr képekről vagy tetszetős jelentésekről, az Aspose.HTML for .NET mindent megtalál.
+Először is beszéljük meg, miért érdemes az Aspose.HTML-t választania a .NET-hez a képalkotáshoz. Ez a könyvtár zökkenőmentes és hatékony módot biztosít a HTML különböző képformátumoká konvertálására, beleértve a JPG-t és a PNG-t. Legyen szó lenyűgöző webhely-előnézetről, miniatűr képekről vagy tetszetős jelentésekről, az Aspose.HTML for .NET mindent megtalál.
 
 ## Kezdő lépések
 
@@ -82,11 +82,11 @@ Ismerje meg, hogyan renderelhet HTML-t PNG formátumba C#‑ban az Aspose.HTML k
 ### [PNG létrehozása HTML-ből C#‑ban – lépésről‑lépésre útmutató](./create-png-from-html-in-c-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhat HTML-t PNG képpé C#‑ban az Aspose.HTML for .NET segítségével, részletes lépésekkel.
 ### [PNG létrehozása HTML-ből C#-ban – Teljes programozási útmutató](./create-png-from-html-in-c-complete-programming-guide/)
-Ismerje meg, hogyan konvertálhat HTML-t PNG képpé C#-ban az Aspose.HTML segítségével, lépésről lépésre útmutatóval.
+Ismerje meg, hogyan konvertálhat HTML-t PNG képpé C#‑ban az Aspose.HTML segítségével, lépésről lépésre útmutatóval.
 ### [HTML renderelése PNG-be C#‑ban – Teljes lépésről‑lépésre útmutató](./render-html-to-png-in-c-complete-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhat HTML-t PNG képpé C#‑ban az Aspose.HTML for .NET segítségével.
-### [HTML renderelése PNG-be C#-ban – Teljes útmutató](./how-to-render-html-to-png-in-c-complete-guide/)
-Ismerje meg, hogyan konvertálhat HTML-t PNG képpé C#-ban az Aspose.HTML for .NET segítségével, lépésről lépésre útmutató.
+### [HTML renderelése PNG-be C#‑ban – Teljes útmutató](./how-to-render-html-to-png-in-c-complete-guide/)
+Ismerje meg, hogyan konvertálhat HTML-t PNG képpé C#‑ban az Aspose.HTML for .NET segítségével, lépésről lépésre.
 ### [PNG létrehozása SVG-ből C#-ban – Teljes lépésről‑lépésre útmutató](./create-png-from-svg-in-c-full-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhat SVG fájlokat PNG képekké C#-ban az Aspose.HTML for .NET segítségével, részletes lépésekkel.
 ### [HTML kép renderelése C#-ban – Teljes Aspose.Html útmutató](./render-html-image-in-c-complete-aspose-html-guide/)
@@ -122,6 +122,9 @@ Ismerje meg, hogyan konvertálhat HTML-t PNG képpé az Aspose.HTML for .NET seg
 ### [Word dokumentum konvertálása PNG-re – Teljes programozási útmutató](./convert-word-document-to-png-complete-programming-guide/)
 Ismerje meg, hogyan konvertálhat Word dokumentumokat PNG képekké az Aspose.HTML for .NET segítségével, lépésről lépésre útmutató.
 ### [HTML renderelése PNG-be – Teljes útmutató egyedi kezelőkkel és beállításokkal](./render-html-to-png-complete-guide-with-custom-handlers-optio/)
+Ismerje meg, hogyan konvertálhat HTML-t PNG képpé egyedi kezelőkkel és beállításokkal.
+### [HTML renderelése PNG-be egyedi képrenderelési beállításokkal](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+Ismerje meg, hogyan állíthat be egyedi képrenderelési opciókat HTML PNG-be konvertálásakor az Aspose.HTML for .NET segítségével.
 ### [Egyéni erőforráskezelő C#-ban – Weboldal képpé renderelése](./custom-resource-handler-in-c-render-webpage-to-image/)
 Ismerje meg, hogyan hozhat létre egyéni erőforráskezelőt C#-ban, amely HTML oldalt képpé konvertál az Aspose.HTML segítségével.
 ### [PNG létrehozása HTML-ből az Aspose.HTML segítségével – Teljes C# útmutató](./create-png-from-html-with-aspose-html-full-c-guide/)
@@ -135,7 +138,7 @@ Ismerje meg, hogyan renderelhet HTML-t C#-ban az Aspose.HTML segítségével, r�
 ### [HTML renderelése PNG-ként az Aspose.HTML segítségével](./how-to-render-html-as-png-with-aspose-html/)
 Ismerje meg, hogyan konvertálhat HTML-t PNG képpé az Aspose.HTML for .NET használatával.
 ### [PNG létrehozása HTML-ből – Teljes Aspose.HTML útmutató](./create-png-from-html-complete-aspose-html-guide/)
-Ismerje meg, hogyan konvertálhat HTML-t PNG képpé az Aspose.HTML teljes körű útmutatójával.
+Ismerje meg, hogyan konvertálhat HTML-t PNG képpé az Aspose.HTML teljes körű útmutatója segítségével.
 ### [Egyedi erőforráskezelő C#-ban – Word konvertálása PNG-re hatékonyan](./custom-resource-handler-in-c-convert-word-to-png-efficiently/)
 Ismerje meg, hogyan használhat egyedi erőforráskezelőt a Word dokumentumok PNG-re konvertálásához C#-ban, optimalizált teljesítmény mellett.
 ### [JPEG létrehozása Word-ből – Teljes C# útmutató](./create-jpeg-from-word-complete-c-guide/)

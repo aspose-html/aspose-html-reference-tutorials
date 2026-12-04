@@ -152,7 +152,7 @@ C# 사용자 정의 리소스 핸들러를 사용해 Word 문서를 PNG 이미�
 C#을 사용해 Word 문서를 JPEG 이미지로 변환하는 전체 단계별 가이드를 제공합니다.
 ### [HTML을 PNG로 렌더링 – 완전 단계별 가이드](./render-html-to-png-complete-step-by-step-guide/)
 HTML을 PNG 이미지로 변환하는 전체 과정을 단계별로 안내합니다.
-### [Aspose.HTML을 사용하여 HTML에서 PNG 생성 – .NET 가이드](./create-png-from-html-with-aspose-html-net-guide/)
+### [Aspose.HTML을 사용하여 HTML에서 PNG 만들기 – .NET 가이드](./create-png-from-html-with-aspose-html-net-guide/)
 Aspose.HTML for .NET을 사용해 HTML을 PNG 이미지로 변환하는 방법을 단계별로 안내합니다.
 ### [Aspose.Html으로 HTML에서 PNG 생성 – 완전한 C# 가이드](./create-png-from-html-with-aspose-html-complete-c-guide/)
 Aspose.Html을 사용해 HTML을 PNG 이미지로 변환하는 전체 C# 가이드를 단계별로 안내합니다.
@@ -167,6 +167,10 @@ C#에서 Aspose.HTML을 활용해 HTML을 PNG 이미지로 변환하는 단계�
 
 ### [C#에서 Aspose.HTML을 사용해 HTML에서 이미지 만들기](./how-to-create-image-from-html-using-aspose-html-in-c/)
 Aspose.HTML을 활용해 C#에서 HTML을 이미지로 변환하는 방법을 단계별로 안내합니다.
+
+### [맞춤 이미지 렌더링 옵션으로 HTML을 PNG로 렌더링하는 방법](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+맞춤 이미지 렌더링 옵션을 사용해 HTML을 PNG로 변환하는 단계별 가이드를 제공합니다.
+
 ## 결론
 
 결론적으로, Aspose.HTML for .NET은 HTML 콘텐츠에서 JPG 및 PNG 이미지를 생성하기 위한 사용자 친화적이고 강력한 솔루션을 제공합니다. 숙련된 개발자이든 방금 시작한 개발자이든, 이 튜토리얼은 프로세스를 안내해 줄 것입니다. Aspose.HTML for .NET으로 눈에 띄고 프로젝트를 격상시키는 시각적으로 매력적인 이미지를 만드세요.

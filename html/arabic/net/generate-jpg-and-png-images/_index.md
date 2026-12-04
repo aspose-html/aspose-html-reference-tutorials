@@ -161,6 +161,9 @@ Aspose.HTML for .NET هي مكتبة قوية تتيح للمطورين إنشا
 تعلم خطوة بخطوة كيفية تحويل ملفات HTML إلى صورة باستخدام C# ومكتبة Aspose.HTML.
 ### [كيفية تحويل HTML إلى PNG باستخدام Aspose.HTML في C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 
+### [كيفية تحويل HTML إلى PNG مع خيارات تصيير الصورة المخصصة](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+تعلم كيفية تحويل HTML إلى PNG باستخدام خيارات تصيير مخصصة للصور.
+
 ## خاتمة
 
 في الختام، يوفر Aspose.HTML for .NET حلاً سهل الاستخدام وقويًا لإنشاء صور JPG وPNG من محتوى HTML. سواء كنت مطورًا متمرسًا أو مبتدئًا، فسترشدك هذه البرامج التعليمية خلال العملية. أنشئ صورًا جذابة بصريًا تبرز وترفع من مستوى مشاريعك باستخدام Aspose.HTML for .NET.

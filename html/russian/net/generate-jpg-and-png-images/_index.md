@@ -101,6 +101,8 @@ Aspose.HTML для .NET предлагает простой метод прео�
 Узнайте, как отключить сглаживание при преобразовании HTML‑страниц в PNG с помощью Aspose.HTML для .NET.
 ### [Как отобразить HTML в PNG с помощью Aspose.HTML – пошаговое руководство](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)
 Подробное руководство по конвертации HTML в PNG с использованием Aspose.HTML, включая настройки и примеры кода.
+### [Как отрендерить HTML в PNG с пользовательскими параметрами рендеринга изображения](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+Узнайте, как рендерить HTML в PNG с использованием пользовательских параметров рендеринга изображения в Aspose.HTML для .NET.
 ### [Экспорт DOCX в PNG – Полное руководство на C#](./export-docx-as-png-complete-c-guide/)
 Подробное руководство по экспорту файлов DOCX в PNG с использованием Aspose.HTML для .NET на C#.
 ### [Создание изображения из HTML с Aspose.HTML – Полное пошаговое руководство](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
