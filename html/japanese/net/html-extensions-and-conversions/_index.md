@@ -37,6 +37,9 @@ Web 開発では、HTML ドキュメントをさまざまな形式に変換す�
 Aspose.HTML for .NET は単なるライブラリではありません。Web 開発の世界に革命をもたらすものです。HTML 関連のタスクを効率化する幅広い機能とツールを提供します。これらのチュートリアルを完了すると、Aspose.HTML for .NET の可能性を最大限に引き出すための知識とスキルが身に付きます。
 
 ## HTML 拡張と変換のチュートリアル
+### [Convert HTML to PDF with bold‑italic font using Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
+
+
 ### [Aspose.HTML を使用して .NET で HTML を PDF に変換する](./convert-html-to-pdf/)
 ### [C# で HTML を PDF に変換する – 完全 Aspose ガイド](./convert-html-to-pdf-in-c-full-aspose-guide/)
 Aspose.HTML for .NET を使い、C# で HTML を PDF に変換する完全ガイドです。ステップバイステップで手順を解説します。
@@ -322,6 +325,7 @@ Aspose.HTML for .NET を使用して、HTML を ZIP アーカイブとして保�
 ### [Aspose.HTML を使用して C# で HTML を ZIP アーカイブとして保存する方法](./how-to-save-html-as-zip-archive-using-aspose-html-in-c/)
 ### [C# で Aspose.HTML を使用して HTML を ZIP として保存する方法](./how-to-save-html-as-zip-with-aspose-html-in-c/)
 Aspose.HTML for .NET を使用して、C# で HTML を ZIP アーカイブとして保存する手順をステップバイステップで解説します。
+### [C# のカスタム ハンドラで HTML をストリームに変換する方法](./how-to-convert-html-to-stream-with-a-custom-handler-in-c/)
 
 ## 結論
 

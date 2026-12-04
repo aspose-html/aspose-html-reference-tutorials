@@ -197,6 +197,8 @@ Aprenda a generar PDFs a partir de una URL usando Aspose.HTML para .NET con un t
 ### [Convertir HTML a PDF en C# – Guía completa de Aspose](./convert-html-to-pdf-in-c-complete-aspose-guide/)
 Aprenda a convertir HTML a PDF en C# con Aspose siguiendo esta guía completa paso a paso.
 
+### [Convertir HTML a PDF con fuente negrita‑cursiva usando Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
+Aprenda a convertir HTML a PDF aplicando estilos de fuente negrita y cursiva con Aspose.HTML para .NET.
 ### [Cómo comprimir HTML en C# – Guardar HTML en Zip](./how-to-zip-html-in-c-save-html-to-zip/)
 Aprenda a empaquetar archivos HTML en un archivo ZIP usando C# y Aspose.HTML. Guía paso a paso con ejemplos de código.
 ### [Cómo comprimir HTML en C# – Tutorial de controlador de recursos personalizado](./how-to-zip-html-in-c-custom-resource-handler-tutorial/)
@@ -214,7 +216,6 @@ Aprenda a cargar contenido HTML y comprimirlo en un archivo ZIP usando un contro
 
 ### [Controlador de recursos personalizado en C# – Tutorial de conversión de HTML a ZIP](./custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 Aprenda a crear un manejador de recursos personalizado en C# para convertir documentos HTML en archivos ZIP usando Aspose.HTML.
-
 ### [Convierte HTML a PDF con Aspose.HTML – Guía completa paso a paso](./convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 Aprenda a convertir HTML a PDF con Aspose.HTML siguiendo esta guía completa paso a paso.
 
@@ -231,6 +232,8 @@ Aprenda a guardar archivos HTML en un archivo ZIP usando C# y Aspose.HTML con un
 Aprenda a guardar una página web completa en un solo archivo HTML usando Aspose.HTML y C# paso a paso.
 ### [Cómo usar el controlador en Aspose.HTML – Cargar HTML, Guardar como ZIP](./how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 Aprenda a cargar HTML y guardarlo como archivo ZIP usando un handler en Aspose.HTML para .NET.
+### [Cómo convertir HTML a stream con un controlador personalizado en C#](./how-to-convert-html-to-stream-with-a-custom-handler-in-c/)
+Convertir HTML a un flujo (stream) usando un controlador personalizado en C# con Aspose.HTML.
 ### [Crear documento HTML y guardarlo como ZIP – Guía completa en C#](./create-html-document-and-save-as-zip-complete-c-guide/)
 Aprenda a crear un documento HTML y guardarlo como archivo ZIP usando C# y Aspose.HTML paso a paso.
 ### [Cómo comprimir HTML con Aspose.HTML – Guía paso a paso](./how-to-zip-html-with-aspose-html-step-by-step-guide/)

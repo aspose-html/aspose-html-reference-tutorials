@@ -242,6 +242,9 @@ url: /ar/net/html-extensions-and-conversions/
 تعلم خطوة بخطوة كيفية حفظ مستند HTML كحزمة ZIP باستخدام مكتبة Aspose.HTML في C#.
 ### [كيفية تحويل HTML إلى بايتات في C# باستخدام Aspose.HTML](./how-to-convert-html-to-bytes-in-c-using-aspose-html/)
 تعلم كيفية تحويل مستند HTML إلى مصفوفة بايتات في C# باستخدام مكتبة Aspose.HTML.
+### [كيفية تحويل HTML إلى تدفق باستخدام معالج مخصص في C#](./how-to-convert-html-to-stream-with-a-custom-handler-in-c/)
+
+### [تحويل HTML إلى PDF بخط عريض ومائل باستخدام Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 
 ## خاتمة
 

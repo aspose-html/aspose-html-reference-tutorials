@@ -79,6 +79,9 @@ Lär dig konvertera HTML till PDF med Aspose.HTML i en komplett steg‑för‑st
 Lär dig att konvertera HTML till PDF i C# med fullständig guide och anpassad rendering för bästa resultat.
 ### [Konvertera HTML till PDF i C# – ange teckensnittsstil programatiskt](./convert-html-to-pdf-in-c-set-font-style-programmatically/)
 Lär dig hur du programatiskt ställer in teckensnittsstil när du konverterar HTML till PDF i C# med Aspose.HTML.
+### [Konvertera HTML till PDF med fet‑kursiv teckensnitt med Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
+Lär dig hur du konverterar HTML till PDF med fet och kursiv textstil med Aspose.HTML i .NET.
+
 ### [Konvertera EPUB till bild i .NET med Aspose.HTML](./convert-epub-to-image/)
 Lär dig hur du konverterar EPUB till bilder med Aspose.HTML för .NET. Steg-för-steg handledning med kodexempel och anpassningsbara alternativ.
 ### [Konvertera EPUB till PDF i .NET med Aspose.HTML](./convert-epub-to-pdf/)
@@ -140,7 +143,7 @@ Lär dig hur du sparar HTML som ZIP i C# med anpassad lagring i en komplett steg
 ### [Spara HTML som ZIP med Aspose.HTML – Komplett C#‑guide](./save-html-as-zip-with-aspose-html-complete-c-guide/)
 Lär dig hur du sparar HTML som ZIP med Aspose.HTML i en komplett C#‑guide med kodexempel och steg‑för‑steg‑instruktioner.
 ### [Skapa HTML-dokument med formaterad text och exportera till PDF – Fullständig guide](./create-html-document-with-styled-text-and-export-to-pdf-full/)
-Lär dig skapa ett HTML-dokument med stiliserad text och konvertera det till PDF med Aspose.HTML för .NET i en komplett steg-för-steg-guide.
+Lär dig skapa ett HTML-dokument med stiliserad text och konvertera det till PDF med Aspose.HTML för .NET i en komplett steg‑för‑steg‑guide.
 ### [Skapa HTML-dokument C# – Steg‑för‑steg‑guide](./create-html-document-c-step-by-step-guide/)
 Lär dig skapa ett HTML‑dokument med C# i en detaljerad steg‑för‑steg‑guide med Aspose.HTML för .NET.
 ### [Skapa PDF från HTML – C# steg‑för‑steg‑guide](./create-pdf-from-html-c-step-by-step-guide/)
@@ -194,6 +197,8 @@ En komplett steg‑för‑steg‑guide för att konvertera HTML till PDF i C# me
 Lär dig hur du sparar HTML direkt till en ström med Aspose.HTML för .NET i C# med hjälp av sparalternativ.
 ### [Hur man använder handler i Aspose.HTML – Ladda HTML, spara som ZIP](./how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 Lär dig hur du använder en handler i Aspose.HTML för att ladda HTML och spara den som en ZIP-fil med C#.
+### [Hur man konverterar HTML till ström med en anpassad hanterare i C#](./how-to-convert-html-to-stream-with-a-custom-handler-in-c/)
+Lär dig konvertera HTML till en ström med en anpassad handler i C# med Aspose.HTML.
 ### [Spara HTML som ZIP i C# – Komplett guide](./save-html-as-zip-in-c-complete-guide/)
 Lär dig hur du sparar HTML som en ZIP-fil i C# med en komplett steg‑för‑steg‑guide.
 ### [Spara HTML som PDF i C# – Komplett guide med teckensnitt](./save-html-as-pdf-in-c-complete-guide-with-fonts/)

@@ -202,10 +202,10 @@ Pelajari cara menyimpan HTML ke stream menggunakan Aspose.HTML untuk .NET dengan
 Pelajari cara memuat file HTML dengan handler dan menyimpannya sebagai arsip ZIP menggunakan Aspose.HTML di .NET.
 ### [Simpan HTML sebagai PDF di C# – Panduan Lengkap dengan Font](./save-html-as-pdf-in-c-complete-guide-with-fonts/)
 Pelajari cara menyimpan HTML menjadi PDF menggunakan C# dengan dukungan font lengkap dalam panduan langkah demi langkah.
+### [Konversi HTML ke PDF dengan font tebal‑miring menggunakan Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
+Pelajari cara mengonversi HTML ke PDF dengan teks berformat tebal dan miring menggunakan Aspose.HTML dalam C#.
 ### [Atur Ukuran Halaman PDF di C# – Konversi HTML ke PDF](./set-pdf-page-size-in-c-convert-html-to-pdf/)
 Pelajari cara mengatur ukuran halaman PDF saat mengonversi HTML ke PDF menggunakan Aspose.HTML di C#.
-### [Buat dokumen HTML dan simpan sebagai zip – Panduan Lengkap C#](./create-html-document-and-save-as-zip-complete-c-guide/)
-Pelajari cara membuat dokumen HTML dan menyimpannya sebagai arsip ZIP dengan contoh kode lengkap C# menggunakan Aspose.HTML.
 ### [Buat PDF dari HTML – Panduan Lengkap dengan Aspose.Html](./create-pdf-from-html-complete-guide-with-aspose-html/)
 Pelajari cara membuat PDF dari HTML secara lengkap menggunakan Aspose.HTML dengan contoh kode dan langkah‑langkah terperinci.
 ### [Penangan Sumber Daya Kustom di C# – Muat HTML dan Simpan sebagai ZIP](./custom-resource-handler-in-c-load-html-and-save-as-zip/)

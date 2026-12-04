@@ -43,6 +43,8 @@ Aspose.HTML สำหรับ .NET ไม่ใช่แค่ไลบรา�
 แปลง HTML เป็น PDF ได้อย่างง่ายดายด้วย Aspose.HTML สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราและปลดปล่อยพลังแห่งการแปลง HTML เป็น PDF
 ### [แปลง HTML เป็น PDF ใน C# ด้วย Aspose.HTML](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)
 เรียนรู้ขั้นตอนการแปลงไฟล์ HTML เป็น PDF ด้วย C# โดยใช้ Aspose.HTML อย่างละเอียด
+### [แปลง HTML เป็น PDF พร้อมฟอนต์หนา‑เอียงโดยใช้ Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
+แปลง HTML เป็น PDF พร้อมใช้ฟอนต์หนาและเอียงด้วย Aspose.HTML สำหรับ .NET
 ### [สร้าง PDF จาก URL – คู่มือ C# ฉบับสมบูรณ์](./create-pdf-from-url-complete-c-guide/)
 สร้าง PDF จาก URL ด้วย Aspose.HTML สำหรับ .NET ตามขั้นตอนครบถ้วนในคู่มือ C# นี้
 ### [แปลง HTML เป็น PDF ใน C# – คู่มือเต็ม Aspose](./convert-html-to-pdf-in-c-full-aspose-guide/)
@@ -275,6 +277,8 @@ Aspose.HTML สำหรับ .NET ไม่ใช่แค่ไลบรา�
 เรียนรู้วิธีบันทึกไฟล์ HTML เป็นไฟล์ ZIP อย่างปลอดภัยด้วย Aspose.HTML สำหรับ C#
 ### [วิธีบันทึก HTML เป็น ZIP ด้วย Aspose.HTML ใน C#](./how-to-save-html-as-zip-with-aspose-html-in-c/)
 เรียนรู้วิธีบันทึกไฟล์ HTMLเป็นไฟล์ ZIP ด้วย Aspose.HTML ใน C# อย่างละเอียดและง่ายต่อการทำตาม
+
+### [วิธีแปลง HTML เป็นสตรีมด้วยตัวจัดการแบบกำหนดเองใน C#](./how-to-convert-html-to-stream-with-a-custom-handler-in-c/)
 
 ## บทสรุป
 
