@@ -110,6 +110,9 @@ Scopri come usare i gestori di messaggi in Aspose.HTML per Java per gestire imma
 ### [Configura il servizio di rete in Aspose.HTML per Java](./setup-network-service/)
 Scopri come configurare un servizio di rete in Aspose.HTML per Java, gestire le risorse di rete e convertire HTML in PNG con gestione personalizzata degli errori.
 
+### [Imposta user agent personalizzato e dimensioni dello schermo in Aspose.HTML per Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Scopri come impostare un user agent personalizzato e definire le dimensioni dello schermo per le conversioni HTML in PDF con Aspose.HTML per Java.
+
 ### [Configura il servizio di runtime in Aspose.HTML per Java](./configure-runtime-service/)
 Scopri come configurare il Runtime Service in Aspose.HTML per Java per ottimizzare l'esecuzione degli script, prevenire loop infiniti e migliorare le prestazioni dell'applicazione.
 
@@ -121,6 +124,18 @@ Scopri come creare una sandbox Aspose HTML in Java, garantendo esecuzioni sicure
 
 ### [Imposta il foglio di stile utente in Aspose.HTML per Java](./set-user-style-sheet/)
 Scopri come impostare un foglio di stile utente personalizzato in Aspose.HTML per Java, migliorando lo stile dei tuoi documenti e convertendo HTML in PDF con facilità.
+
+### [Ottieni la versione della libreria in Java – Guida rapida per mostrare la versione della libreria](./get-library-version-in-java-quick-guide-to-show-library-vers/)
+Scopri come recuperare e visualizzare la versione corrente di Aspose.HTML per Java con una semplice chiamata API.
+### [Come creare un sandbox in Java – Guida completa](./how-to-create-sandbox-in-java-full-guide/)
+Scopri come creare un sandbox in Java con questa guida completa passo‑passo, garantendo esecuzioni sicure dei tuoi script HTML.
+### [Imposta l'User Agent per il Rendering HTML Headless – Guida Completa](./set-user-agent-for-headless-html-rendering-complete-guide/)
+Scopri come impostare l'User Agent per il rendering HTML headless in Aspose.HTML per Java, garantendo il corretto caricamento delle risorse.
+### [Estrai il titolo da HTML in Java – Guida completa al sandbox](./extract-title-from-html-in-java-complete-sandbox-guide/)
+Scopri come estrarre il titolo da un documento HTML in Java utilizzando il sandbox di Aspose.HTML per garantire sicurezza e precisione.
+### [Come impostare DPI in Aspose.HTML Sandbox – Guida completa Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+Scopri come impostare la risoluzione DPI nel sandbox di Aspose.HTML per Java, garantendo rendering di alta qualità per PDF e PNG.
+### [Come utilizzare il sandbox – Imposta User Agent e ottieni la dimensione della viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 
 ---
 

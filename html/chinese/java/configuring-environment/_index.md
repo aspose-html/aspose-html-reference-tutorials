@@ -53,6 +53,9 @@ weight: 29
 
 [了解如何在 Aspose.HTML for Java 中设置网络服务。](./setup-network-service/)
 
+### [在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+了解如何在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸，以控制渲染行为。
+
 ## 如何配置运行时服务
 
 动态 HTML 通常包含在渲染前必须运行的脚本。运行时服务控制脚本执行，允许您限制 CPU 使用率、设置超时并防止无限循环——这对于实现稳定、高性能的转换至关重要。
@@ -108,6 +111,9 @@ A: 沙箱会限制某些 API（例如 `window.open`），但普通的 DOM 操作
 ### [在 Aspose.HTML for Java 中设置网络服务](./setup-network-service/)
 了解如何在 Aspose.HTML for Java 中设置网络服务，管理网络资源，并使用自定义错误处理将 HTML 转换为 PNG。
 
+### [在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+了解如何在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸，以控制渲染行为。
+
 ### [在 Aspose.HTML for Java 中配置运行时服务](./configure-runtime-service/)
 了解如何在 Aspose.HTML for Java 中配置 Runtime Service，以优化脚本执行，防止无限循环并提升应用性能。
 
@@ -119,6 +125,18 @@ A: 沙箱会限制某些 API（例如 `window.open`），但普通的 DOM 操作
 
 ### [在 Aspose.HTML for Java 中设置用户样式表](./set-user-style-sheet/)
 了解如何在 Aspose.HTML for Java 中设置自定义用户样式表，提升文档样式并轻松将 HTML 转换为 PDF。
+
+### [在 Java 中获取库版本 – 快速指南展示库版本](./get-library-version-in-java-quick-guide-to-show-library-vers/)
+了解如何在 Aspose.HTML for Java 中获取库的版本信息，快速显示当前使用的版本号。
+### [在 Java 中创建沙箱 – 完整指南](./how-to-create-sandbox-in-java-full-guide/)
+本完整指南详细说明了在 Java 环境中使用 Aspose.HTML 创建沙箱的步骤，确保安全可靠的 HTML 转 PDF 转换。
+### [在 Aspose.HTML for Java 中设置无头 HTML 渲染的用户代理 – 完整指南](./set-user-agent-for-headless-html-rendering-complete-guide/)
+了解如何在 Aspose.HTML for Java 的无头渲染环境中自定义 User Agent，以确保正确加载网页资源并提升转换成功率。
+### [在 Java 中从 HTML 提取标题 – 完整沙箱指南](./extract-title-from-html-in-java-complete-sandbox-guide/)
+了解如何在 Aspose.HTML for Java 的沙箱环境中安全提取 HTML 标题，避免脚本风险并确保正确解析。
+### [在 Aspose.HTML Sandbox 中设置 DPI – 完整 Java 指南](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+### [在 Aspose.HTML for Java 中使用沙箱 – 设置用户代理并获取视口大小](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
+了解如何在 Aspose.HTML for Java 的沙箱环境中设置自定义用户代理并获取页面视口尺寸，以实现更精准的渲染控制。
 
 ---
 

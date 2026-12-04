@@ -55,6 +55,9 @@ weight: 29
 
 [تعلم كيفية إعداد خدمة شبكة في Aspose.HTML for Java.](./setup-network-service/)
 
+### [ضبط وكيل المستخدم المخصص وأبعاد الشاشة في Aspose.HTML for Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+تعلم كيفية تعيين وكيل المستخدم المخصص وأبعاد الشاشة في Aspose.HTML for Java لتحسين عمليات التحويل.
+
 ## كيفية تكوين خدمة وقت التشغيل
 
 HTML الديناميكي غالبًا ما يحتوي على سكريبتات يجب تشغيلها قبل العرض. خدمة وقت التشغيل تتحكم في تنفيذ السكريبتات، مما يتيح لك تحديد استهلاك المعالج، ضبط مهلات الوقت، ومنع الحلقات اللانهائية—وهو أمر حاسم لتحويلات مستقرة وعالية الأداء.
@@ -110,6 +113,9 @@ HTML الديناميكي غالبًا ما يحتوي على سكريبتات �
 ### [إعداد خدمة الشبكة في Aspose.HTML for Java](./setup-network-service/)
 تعلم كيفية إعداد خدمة شبكة في Aspose.HTML for Java، إدارة موارد الشبكة، وتحويل HTML إلى PNG مع معالجة الأخطاء المخصصة.
 
+### [ضبط وكيل المستخدم المخصص وأبعاد الشاشة في Aspose.HTML for Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+تعلم كيفية تعيين وكيل المستخدم المخصص وأبعاد الشاشة في Aspose.HTML for Java لتحسين عمليات التحويل.
+
 ### [تكوين خدمة وقت التشغيل في Aspose.HTML for Java](./configure-runtime-service/)
 تعلم كيفية تكوين خدمة وقت التشغيل في Aspose.HTML for Java لتحسين تنفيذ السكريبتات، منع الحلقات اللانهائية، وتحسين أداء التطبيق.
 
@@ -121,6 +127,16 @@ HTML الديناميكي غالبًا ما يحتوي على سكريبتات �
 
 ### [إنشاء رملية Aspose HTML – دليل Java كامل](./create-aspose-html-sandbox-complete-java-guide/)
 تعلم خطوة بخطوة كيفية إنشاء رملية Aspose HTML في Java لضمان تحويلات آمنة ومحمية.
+### [الحصول على إصدار المكتبة في Java – دليل سريع لإظهار إصدار المكتبة](./get-library-version-in-java-quick-guide-to-show-library-vers/)
+### [كيفية إنشاء بيئة عزل في Java – دليل كامل](./how-to-create-sandbox-in-java-full-guide/)
+تعلم خطوة بخطوة كيفية إنشاء بيئة عزل (Sandbox) في Java لضمان أمان تنفيذ الكود أثناء تحويل HTML إلى PDF.
+### [ضبط وكيل المستخدم لتص rendering HTML بدون رأس – دليل شامل](./set-user-agent-for-headless-html-rendering-complete-guide/)
+تعلم كيفية تعيين وكيل المستخدم عند تشغيل Aspose.HTML في وضع headless لضمان تحميل الموارد بشكل صحيح.
+### [استخراج العنوان من HTML في Java – دليل العزل الكامل](./extract-title-from-html-in-java-complete-sandbox-guide/)
+تعلم كيفية استخراج عنوان الصفحة من مستند HTML باستخدام Aspose.HTML for Java ضمن بيئة عزل آمنة خطوة بخطوة.
+### [كيفية تعيين DPI في Aspose.HTML Sandbox – دليل Java كامل](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+### [كيفية استخدام العزل – تعيين وكيل المستخدم والحصول على حجم نافذة العرض](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
+تعلم كيفية تعيين وكيل المستخدم والحصول على حجم نافذة العرض عند استخدام العزل في Aspose.HTML for Java.
 
 ---
 

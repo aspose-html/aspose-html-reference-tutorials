@@ -53,6 +53,18 @@ Aspose.HTML для .NET — это мощный инструмент, позво
 Узнайте, как создать пользовательский обработчик ресурсов в Aspose HTML и сохранять данные напрямую в поток.
 ### [Как заархивировать HTML с помощью Aspose HTML – Полное руководство](./how-to-zip-html-with-aspose-html-complete-guide/)
 Узнайте, как упаковать HTML‑файлы в ZIP‑архивы с помощью Aspose.HTML, используя пошаговые примеры и рекомендации.
+### [Сохранение документа как PDF в C# – Полное руководство с поддержкой ZIP](./save-document-as-pdf-in-c-complete-guide-with-zip-support/)
+Узнайте, как сохранять HTML‑документы в PDF в C# с поддержкой архивов ZIP, используя Aspose.HTML.
+### [Как включить Clear Type – включить режим сглаживания в .NET](./how-to-enable-clear-type-enable-smoothing-mode-in-net/)
+Узнайте, как активировать Clear Type и режим сглаживания в .NET с помощью Aspose.HTML для улучшения качества отображения текста.
+### [Конвертация документа Word в PDF – Руководство с чистым текстом (C#)](./convert-word-document-to-pdf-clear-text-guide-c/)
+Узнайте, как преобразовать документ Word в PDF с помощью Aspose.HTML в C#, используя простой и понятный подход.
+### [Сохранить HTML в ZIP с C# — создание ZIP‑архива C# с помощью Aspose](./save-html-to-zip-with-c-create-zip-archive-c-using-aspose/)
+Узнайте, как сохранить HTML‑документ в ZIP‑архив с помощью Aspose.HTML в C#, включая создание и запись файлов в архив.
+### [Создание полужирного курсивного шрифта в C# – пошаговое руководство](./create-bold-italic-font-in-c-step-by-step-guide/)
+Узнайте, как создать полужирный курсивный шрифт в C# с пошаговыми инструкциями.
+### [Сохранить HTML в ZIP с пользовательским обработчиком ресурсов в C#](./save-html-as-zip-with-a-custom-resource-handler-in-c/)
+Сохраните HTML как ZIP-архив, используя пользовательский обработчик ресурсов в C# с Aspose.HTML.
 
 ## Заключение
 

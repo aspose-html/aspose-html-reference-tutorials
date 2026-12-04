@@ -55,9 +55,12 @@ Si votre HTML fait référence à des ressources externes (CSS, JavaScript, imag
 
 [Apprenez comment configurer un service réseau dans Aspose.HTML for Java.](./setup-network-service/)
 
+### [Définir un agent utilisateur personnalisé et les dimensions d'écran dans Aspose.HTML for Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Apprenez comment définir un agent utilisateur personnalisé et spécifier les dimensions d'écran pour les rendus HTML avec Aspose.HTML for Java.
+
 ## Comment configurer le service d'exécution
 
-Le HTML dynamique contient souvent des scripts qui doivent s’exécuter avant le rendu. Le service d’exécution contrôle l’exécution des scripts, vous permettant de limiter l’utilisation du CPU, de définir des délais d’attente et d’éviter les boucles infinies—crucial pour des conversions stables et performantes.
+Le HTML dynamique contient souvent des scripts qui doivent s’exécuter avant le rendu. Le service d'exécution contrôle l'exécution des scripts, vous permettant de limiter l’utilisation du CPU, de définir des délais d’attente et d’éviter les boucles infinies—crucial pour des conversions stables et performantes.
 
 [Apprenez comment configurer le Runtime Service dans Aspose.HTML for Java.](./configure-runtime-service/)
 
@@ -111,17 +114,33 @@ Apprenez comment utiliser les gestionnaires de messages dans Aspose.HTML for Jav
 ### [Configurer le service réseau dans Aspose.HTML for Java](./setup-network-service/)
 Apprenez comment configurer un service réseau dans Aspose.HTML for Java, gérer les ressources réseau et convertir HTML en PNG avec une gestion d’erreurs personnalisée.
 
+### [Définir un agent utilisateur personnalisé et les dimensions d'écran dans Aspose.HTML for Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Apprenez comment définir un agent utilisateur personnalisé et spécifier les dimensions d'écran pour les rendus HTML avec Aspose.HTML for Java.
+
 ### [Configurer le Runtime Service dans Aspose.HTML for Java](./configure-runtime-service/)
 Apprenez comment configurer le Runtime Service dans Aspose.HTML for Java pour optimiser l’exécution des scripts, prévenir les boucles infinies et améliorer les performances de l’application.
 
 ### [Mettre en œuvre le sandboxing dans Aspose.HTML for Java](./implement-sandboxing/)
 Apprenez comment mettre en œuvre le sandboxing dans Aspose.HTML for Java pour contrôler en toute sécurité l’exécution des scripts dans vos documents HTML et les convertir en PDF.
 
+### [Comment utiliser le sandbox – définir l'agent utilisateur et obtenir la taille du viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
+Apprenez à configurer l'agent utilisateur et à récupérer la taille du viewport dans le sandbox d'Aspose.HTML for Java.
+
 ### [Définir une feuille de style utilisateur dans Aspose.HTML for Java](./set-user-style-sheet/)
 Apprenez comment définir une feuille de style utilisateur personnalisée dans Aspose.HTML for Java, améliorant le style de vos documents et convertissant HTML en PDF avec facilité.
 
 ### [Créer un bac à sable Aspose HTML – Guide complet Java](./create-aspose-html-sandbox-complete-java-guide/)
 Apprenez comment créer un bac à sable Aspose HTML en Java, sécuriser l'exécution des scripts et convertir HTML en PDF en toute sécurité.
+### [Obtenir la version de la bibliothèque en Java – Guide rapide pour afficher la version de la bibliothèque](./get-library-version-in-java-quick-guide-to-show-library-vers/)
+Apprenez comment récupérer et afficher la version d'Aspose.HTML for Java rapidement.
+### [Comment créer un bac à sable en Java – Guide complet](./how-to-create-sandbox-in-java-full-guide/)
+Apprenez comment créer un bac à sable en Java avec ce guide complet, assurant une exécution sécurisée des scripts lors de la conversion HTML en PDF.
+### [Définir l'agent utilisateur pour le rendu HTML sans tête – Guide complet](./set-user-agent-for-headless-html-rendering-complete-guide/)
+Apprenez à configurer l'agent utilisateur dans Aspose.HTML for Java pour le rendu HTML sans tête, garantissant un chargement correct des ressources.
+### [Extraire le titre d'un HTML en Java – Guide complet du sandbox](./extract-title-from-html-in-java-complete-sandbox-guide/)
+Apprenez comment extraire le titre d'un document HTML en Java en utilisant le sandbox d'Aspose.HTML, avec un guide complet pas à pas.
+### [Comment définir le DPI dans le bac à sable Aspose.HTML – Guide complet Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+Apprenez à configurer la résolution DPI dans le sandbox Aspose.HTML pour Java afin d’obtenir des rendus PDF et PNG de haute qualité.
 
 ---
 
