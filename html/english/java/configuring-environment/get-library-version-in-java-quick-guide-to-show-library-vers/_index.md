@@ -50,8 +50,7 @@ tags:
 - Java versioning
 - read version from manifest
 - log library version java
-title: How to java get jar version – quick guide
-url: /java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
+title: How to retrieve Aspose.HTML library version in Java – quick guide
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
@@ -260,9 +259,9 @@ if (!"23.9.0".equals(Version.getVersion())) {
 
 ## Related Tutorials
 
-- [Get Library Version In Java Quick Guide To Show Library Vers](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
-- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
-- [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
+- [Get Library Version In Java Quick Guide To Show Library Vers]({{< relref "html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/" >}})
+- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial]({{< relref "html/java/handling-zip-files/zip-archive-message-handler/" >}})
+- [Read ZIP Entry Java – ZIP Handler in Aspose.HTML]({{< relref "html/java/handling-zip-files/zip-file-schema-handler/" >}})
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}

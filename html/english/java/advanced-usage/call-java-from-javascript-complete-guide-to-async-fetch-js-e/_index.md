@@ -3,6 +3,7 @@ category: general
 date: 2026-10-09
 description: Learn how to call Java from JavaScript using Aspose.HTML, run async JavaScript,
   and fetch JSON in Java with a complete example and practical tips.
+title: "Call Java from JavaScript using Aspose.HTML async fetch – Complete guide"
 images:
 - /java/advanced-usage/call-java-from-javascript-complete-guide-to-async-fetch-js-e/og-image.png
 keywords:

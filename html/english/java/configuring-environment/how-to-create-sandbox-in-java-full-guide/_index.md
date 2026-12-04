@@ -46,10 +46,8 @@ tags:
 - Java
 - Aspose.HTML
 - Security
-title: How to create sandbox java – full guide
-url: /java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
+title: How to create a sandbox in Aspose.HTML for Java – full guide
 ---
-
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
@@ -80,7 +78,7 @@ Aspose.HTML supports **30+** input and output formats—including HTML, CSS, SVG
 - Internet access **only** for downloading the library; the sandbox itself will be offline  
 
 ![How to create sandbox diagram](sandbox-diagram.png){alt="How to create sandbox in Java diagram"}
-[How to create sandbox diagram](sandbox-diagram.png)
+[How to create sandbox diagram]({{< relref "sandbox-diagram.png" >}})
 
 ## How do you set screen size java?
 Set the viewport dimensions by configuring `SandboxConfiguration`. This tells the rendering engine what screen size to emulate, ensuring CSS media queries behave as expected. Use `setScreenWidth(int)` and `setScreenHeight(int)` to match the target device resolution, such as 1024 × 768 for a typical desktop view. **`SandboxConfiguration` is Aspose.HTML’s container for sandbox‑related settings such as viewport size and network access.**
@@ -242,10 +240,9 @@ A: Yes—Aspose.HTML requires a valid license for production deployments; a free
 
 ## Related Tutorials
 
-- [How To Use Sandbox For Html To Pdf Java Step By Step Guide](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-- [Create Aspose Html Sandbox Complete Java Guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [How To Create Sandbox In Java Full Guide](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
+- [How To Use Sandbox For Html To Pdf Java Step By Step Guide]({{< relref "html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/" >}})
+- [Create Aspose Html Sandbox Complete Java Guide]({{< relref "html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/" >}})
+- [How To Create Sandbox In Java Full Guide]({{< relref "html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
