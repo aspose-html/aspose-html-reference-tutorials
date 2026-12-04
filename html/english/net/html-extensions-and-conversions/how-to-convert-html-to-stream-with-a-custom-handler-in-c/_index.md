@@ -18,7 +18,7 @@ lastmod: 2026-10-05
 og_description: Convert HTML to stream in C# quickly. This tutorial shows a custom
   ResourceHandler, HtmlSaveOptions, and memory stream usage.
 og_image_alt: Code example that converts HTML to a memory stream using C#
-og_title: Convert HTML to stream in C# – step‑by‑step guide
+og_title: Generate a Memory Stream from HTML using Aspose.HTML for .NET (C#)
 schemas:
 - author: Aspose
   dateModified: '2026-10-05'
@@ -54,7 +54,7 @@ tags:
 - C#
 - HTML processing
 - streams
-title: How to convert HTML to stream with a custom handler in C# using Aspose.HTML for .NET
+title: Generate a Memory Stream from HTML using Aspose.HTML for .NET in C#
 url: /net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 

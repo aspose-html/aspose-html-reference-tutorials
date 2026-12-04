@@ -43,7 +43,7 @@ schemas:
       text.
   - name: Combine options and **save HTML as PDF**
     text: Now that image, text, and font options are configured, you can invoke `Document.Save`
-      with the `HtmlSaveOptions` instance. The output file will be a PDF that reflects
+      with the `PdfSaveOptions` instance. The output file will be a PDF that reflects
       all of the rendering tweaks.
   - name: Full, runnable example
     text: Putting all of the pieces together gives you a self‑contained program you
@@ -54,7 +54,7 @@ tags:
 - C#
 - PDF generation
 - HTML-to-PDF
-title: Aspose.HTML for .NET API – Convert HTML to PDF with Bold‑Italic Font
+title: Use Aspose.HTML for .NET to Convert HTML to PDF with Bold‑Italic Font
 url: /net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
@@ -81,7 +81,7 @@ Having these ready ensures the code runs without missing dependencies.
 
 ## Convert HTML to PDF with custom rendering options
 
-The first step is to load the HTML document and create a `HtmlSaveOptions` instance that will hold all of our rendering preferences. This object tells Aspose.HTML how to treat images, text, and fonts during the **aspose html pdf conversion**.
+The first step is to load the HTML document and create a `PdfSaveOptions` instance that will hold all of our rendering preferences. This object tells Aspose.HTML how to treat images, text, and fonts during the **aspose html pdf conversion**.
 
 ```csharp
 using Aspose.Html;
@@ -140,7 +140,7 @@ document.DefaultFont = new FontSettings
 
 ### Combine options and **save HTML as PDF**
 
-Now that image, text, and font options are configured, you can invoke `Document.Save` with the `HtmlSaveOptions` instance. The output file will be a PDF that reflects all of the rendering tweaks.
+Now that image, text, and font options are configured, you can invoke `Document.Save` with the `PdfSaveOptions` instance. The output file will be a PDF that reflects all of the rendering tweaks.
 
 ```csharp
 // Save the document as a PDF using the configured options
@@ -217,7 +217,7 @@ class Program
   ```
 * **Path handling:** Use `Path.Combine` to build file paths safely across Windows, Linux, and macOS.  
 * **Logging:** Wrap the conversion in a `try / catch` block and log `HtmlConversionException` for troubleshooting.  
-* **Performance:** Reuse a single `HtmlSaveOptions` instance if you’re converting many files in a batch; creating a new one per file adds overhead.
+* **Performance:** Reuse a single `PdfSaveOptions` instance if you’re converting many files in a batch; creating a new one per file adds overhead.
 
 ## Conclusion
 
