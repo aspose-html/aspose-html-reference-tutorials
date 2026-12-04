@@ -105,7 +105,7 @@ Naučte se, jak při převodu HTML na PNG zakázat antialiasing pro ostrý výst
 Naučte se, jak pomocí Aspose.HTML převést HTML na PNG v podrobném průvodci krok za krokem.
 ### [Export docx jako png – Kompletní průvodce v C#](./export-docx-as-png-complete-c-guide/)
 Naučte se kompletně exportovat soubory DOCX do PNG pomocí C# a Aspose.HTML.
-### [Jak povolit antialiasing – Export dokumentu do obrázku pomocí C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
+### [Jak povolit antialiasing – export dokumentu do obrázku pomocí C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
 Naučte se, jak povolit antialiasing při exportu dokumentu do obrázku pomocí C# pro hladší výstup.
 ### [Vytvořte obrázek z HTML pomocí Aspose.HTML – Kompletní průvodce krok za krokem](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
 Naučte se, jak pomocí Aspose.HTML převést HTML na obrázek v podrobném průvodci krok za krokem.
@@ -162,6 +162,8 @@ Naučte se pomocí Aspose.HTML v C# převést HTML na PNG s podrobným návodem.
 ### [Jak vykreslit HTML do PNG v C# pomocí Aspose.HTML](./how-to-render-html-to-png-in-c-with-aspose-html/)
 ### [Jak vytvořit obrázek z HTML pomocí Aspose.HTML v C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
 Naučte se, jak pomocí Aspose.HTML v C# převést HTML na obrázek.
+### [Jak renderovat HTML do PNG s vlastními možnostmi vykreslování obrázku](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+Naučte se, jak pomocí Aspose.HTML přizpůsobit nastavení vykreslování při konverzi HTML do PNG.
 
 ## Závěr
 
