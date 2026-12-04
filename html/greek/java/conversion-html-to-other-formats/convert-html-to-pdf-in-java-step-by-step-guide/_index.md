@@ -1,26 +1,57 @@
 ---
 category: general
-date: 2026-04-23
-description: Μετατρέψτε γρήγορα HTML σε PDF χρησιμοποιώντας το Aspose. Μάθετε πώς
-  να δημιουργείτε PDF από HTML, να αποθηκεύετε HTML ως PDF και να διαχειρίζεστε σενάρια
-  HTML‑to‑PDF Java σε λίγα λεπτά.
+date: 2026-12-03
+description: Μετατρέψτε HTML σε PDF σε Java χρησιμοποιώντας το Aspose.HTML. Μάθετε
+  πώς να μετατρέψετε αρχείο HTML σε PDF, να δημιουργήσετε PDF από αρχείο HTML και
+  να διαχειρίζεστε σελίδες HTML αποδοτικά.
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
 - convert html to pdf
-- generate pdf from html
-- save html as pdf
-- html to pdf java
-- aspose html to pdf
+- how to convert html file to pdf
+- java convert html to pdf
+- convert html page to pdf
+- generate pdf from html file
 language: el
-og_description: Μετατρέψτε HTML σε PDF με το Aspose HTML για Java. Αυτός ο οδηγός
-  δείχνει πώς να δημιουργήσετε PDF από HTML, να αποθηκεύσετε HTML ως PDF και να κυριαρχήσετε
-  στις εργασίες μετατροπής HTML σε PDF με Java.
-og_title: Μετατροπή HTML σε PDF σε Java – Πλήρης οδηγός
+lastmod: 2026-12-03
+og_description: Μετατρέψτε HTML σε PDF σε Java με το Aspose.HTML. Ακολουθήστε αυτόν
+  τον οδηγό για να μάθετε πώς να μετατρέψετε ένα αρχείο HTML σε PDF και να δημιουργήσετε
+  PDF από αρχείο HTML με λίγες μόνο γραμμές.
+og_image_alt: Screenshot of Java code that converts an HTML file into a PDF document
+og_title: Μετατροπή HTML σε PDF σε Java – πλήρης οδηγός προγραμματισμού
+schemas:
+- author: Aspose
+  dateModified: '2026-12-03'
+  description: Convert HTML to PDF in Java using Aspose.HTML. Learn how to convert
+    HTML file to PDF, generate PDF from HTML file, and handle HTML pages efficiently.
+  headline: Convert HTML to PDF in Java – step‑by‑step guide
+  type: TechArticle
+- description: Convert HTML to PDF in Java using Aspose.HTML. Learn how to convert
+    HTML file to PDF, generate PDF from HTML file, and handle HTML pages efficiently.
+  name: Convert HTML to PDF in Java – step‑by‑step guide
+  steps:
+  - name: Explanation of each line
+    text: '* `import com.aspose.html.Converters;` – Imports the static conversion
+      helper. * `String sourceHtml = "...";` – Points to the HTML file you want to
+      convert. Use an absolute path if the file resides outside the project directory.
+      * `String targetPdf = "...";` – Specifies where the generated PDF will '
+  - name: Converting an HTML page from a URL
+    text: 'If you need to **convert HTML page to PDF** directly from the web, replace
+      the file path with the page URL:'
+  - name: Controlling page size and margins
+    text: 'You can customize the output by passing a `PdfSaveOptions` object:'
+  - name: Dealing with large HTML files
+    text: For very large documents, allocate more heap memory to the JVM (`-Xmx2g`)
+      and consider streaming the HTML content instead of loading it all at once. Aspose.HTML
+      internally streams resources, but the Java heap must be sufficient for the rendering
+      engine.
+  type: HowTo
 tags:
-- Aspose
 - Java
 - PDF generation
-title: Μετατροπή HTML σε PDF σε Java – Οδηγός βήμα‑προς‑βήμα
+- Aspose.HTML
+title: Μετατροπή HTML σε PDF σε Java – οδηγός βήμα‑προς‑βήμα
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide/
 ---
 
@@ -28,229 +59,183 @@ url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Μετατροπή HTML σε PDF σε Java – Πλήρης Οδηγός
+# Μετατροπή HTML σε PDF σε Java – οδηγός βήμα‑βήμα
 
-Έχετε χρειαστεί ποτέ να **μετατρέψετε HTML σε PDF** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αξιόπιστα αποτελέσματα; Ίσως χτίζετε μια μηχανή αναφορών, ένα σύστημα τιμολόγησης ή απλώς θέλετε έναν γρήγορο τρόπο να αρχειοθετήσετε ιστοσελίδες. Όποια και αν είναι η περίπτωση, ο πόνος του rendering CSS, η διαχείριση εικόνων και η διατήρηση της διάταξης μπορεί να μοιάζει με μάχη με έναν επίμονο εκτυπωτή.  
+Αν χρειάζεστε **convert HTML to PDF** σε μια εφαρμογή Java, αυτό το tutorial σας παρουσιάζει μια σύντομη, production‑ready λύση. Θα δείτε πώς να μετατρέψετε ένα αρχείο HTML σε PDF, να δημιουργήσετε PDF από αρχείο HTML, και να αντιμετωπίσετε κοινά προβλήματα χωρίς να αφήσετε το IDE.
 
-Καλά νέα: με **Aspose.HTML for Java** μπορείτε να *δημιουργήσετε PDF από HTML* με λίγες μόνο γραμμές κώδικα. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — πώς να **αποθηκεύσετε HTML ως PDF**, να ρυθμίσετε τις επιλογές μετατροπής και ακόμη να αντιμετωπίσετε ειδικές περιπτώσεις όπως απομακρυσμένοι πόροι. Στο τέλος θα έχετε ένα αυτόνομο, έτοιμο για παραγωγή snippet που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Java.
-
-## Τι Θα Μάθετε
-
-- Την ακριβή εξάρτηση Maven που χρειάζεστε για να προσθέσετε το Aspose.HTML στο build σας.  
-- Πώς να κατευθύνετε τον μετατροπέα σε τοπικό αρχείο **ή** σε ζωντανό URL.  
-- Τρόπους προσαρμογής μεγέθους σελίδας, περιθωρίων και διαχείρισης εικόνων χωρίς επιπλέον κώδικα.  
-- Συνηθισμένα προβλήματα (λείπουν γραμματοσειρές, σχετικές διαδρομές εικόνων) και πώς να τα αποφύγετε.  
-- Πώς να επαληθεύσετε ότι η μετατροπή πέτυχε και πού αποθηκεύεται το PDF.
-
-Καμία εξωτερική τεκμηρίωση δεν απαιτείται — όλα όσα χρειάζεστε είναι εδώ.
-
----
+Ο οδηγός καλύπτει όλα όσα χρειάζεστε: ρύθμιση Maven, πλήρες πηγαίο κώδικα, σημειώσεις αδειοδότησης, και συμβουλές για τη μετατροπή σελίδων HTML που περιέχουν εξωτερικούς πόρους. Στο τέλος, θα μπορείτε να ενσωματώσετε τη δημιουργία PDF σε οποιαδήποτε υπηρεσία Java.
 
 ## Προαπαιτούμενα
 
-Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε:
+* JDK 17 ή νεότερο εγκατεστημένο.
+* Maven 3.6+ για διαχείριση εξαρτήσεων.
+* Ένα αρχείο HTML (`input.html`) που θέλετε να μετατρέψετε σε PDF.
+* Ένα έγκυρο άδεια Aspose.HTML for Java (η δωρεάν αξιολόγηση λειτουργεί για δοκιμές).
 
-| Απαίτηση | Γιατί είναι σημαντική |
-|----------|------------------------|
-| Java 17 ή νεότερη | Το Aspose.HTML 23.10+ στοχεύει σε σύγχρονα JDK. |
-| Maven ή Gradle | Απλοποιεί την προσθήκη της βιβλιοθήκης Aspose. |
-| Ένα αρχείο HTML (`input.html`) που θέλετε να μετατρέψετε | Μπορεί να είναι ένα στατικό πρότυπο ή μια δυναμική σελίδα αποθηκευμένη τοπικά. |
-| Δικαίωμα εγγραφής στον φάκελο εξόδου | Ο μετατροπέας γράφει το αρχείο PDF εκεί. |
+Αυτές οι απαιτήσεις είναι ελάχιστες· τα ίδια βήματα λειτουργούν σε Spring Boot, απλό Java SE, ή οποιοδήποτε σύστημα κατασκευής που μπορεί να επιλύσει Maven artifacts.
 
-Αν έχετε καλύψει αυτά τα βασικά, είμαστε έτοιμοι να προχωρήσουμε.
+## Βήμα 1: Προσθέστε το Aspose.HTML for Java στο έργο σας
 
----
-
-## Βήμα 1 – Προσθέστε το Aspose.HTML for Java στο Έργο σας
-
-Το πρώτο που κάνετε είναι να πείτε στο Maven (ή Gradle) να κατεβάσει το πακέτο Aspose. Επικολλήστε το παρακάτω απόσπασμα στο `pom.xml` σας:
+Το Aspose.HTML παρέχει την κλάση `Converters` που χρησιμοποιείται στην κύρια κλήση μετατροπής. Προσθέστε την ακόλουθη εξάρτηση στο `pom.xml` σας:
 
 ```xml
-<!-- Aspose.HTML for Java – core library -->
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-html</artifactId>
-    <version>23.10</version> <!-- Use the latest stable version -->
+    <version>23.12</version> <!-- Use the latest stable version -->
 </dependency>
 ```
 
-> **Pro tip:** Αν χρησιμοποιείτε Gradle, το ισοδύναμο είναι `implementation 'com.aspose:aspose-html:23.10'`.  
->  
-> Η προσθήκη της εξάρτησης κατεβάζει αυτόματα όλες τις μεταβατικές βιβλιοθήκες (όπως `aspose-words` για σύνθετη διαχείριση διάταξης), ώστε να μην χρειάζεται να ψάχνετε για επιπλέον JARs.
+> **Γιατί αυτό το βήμα είναι σημαντικό** – Η βιβλιοθήκη υλοποιεί μια πλήρη μηχανή απόδοσης HTML, έτσι το παραγόμενο PDF ταιριάζει με τη διάταξη που βλέπετε σε έναν περιηγητή. Χωρίς την εξάρτηση, η κλάση `Converters` δεν θα είναι διαθέσιμη και ο κώδικας δεν θα μεταγλωττιστεί.
 
----
+## Βήμα 2: Προετοιμάστε μια απλή κλάση Java
 
-## Βήμα 2 – Προετοιμάστε τις Διαδρομές Πηγής HTML και Προορισμού PDF
-
-Μπορείτε να μετατρέψετε ένα αρχείο στο δίσκο **ή** ένα απομακρυσμένο URL. Σε αυτό το παράδειγμα θα χρησιμοποιήσουμε τοπικό αρχείο, αλλά η ίδια μέθοδος λειτουργεί και για `http://example.com/report.html`.
+Δημιουργήστε μια κλάση με όνομα `HtmlToPdfDemo`. Η κλάση περιέχει μια μοναδική μέθοδο `main` που εκτελεί τη μετατροπή.
 
 ```java
-// Path to the HTML you want to convert
-String sourceHtml = "C:/myproject/resources/input.html";
+import com.aspose.html.Converters;
 
-// Where the resulting PDF should be saved
-String targetPdf = "C:/myproject/output/report.pdf";
-```
+public class HtmlToPdfDemo {
+    public static void main(String[] args) {
+        // Define the source HTML file and the target PDF file
+        String sourceHtml = "YOUR_DIRECTORY/input.html";
+        String targetPdf = "YOUR_DIRECTORY/output.pdf";
 
-> **Γιατί είναι σημαντικό:** Η χρήση απόλυτων διαδρομών εξαλείφει την αμφιβολία όταν η εφαρμογή εκτελείται από διαφορετικό φάκελο εργασίας. Αν προτιμάτε σχετικές διαδρομές, απλώς προσθέστε `System.getProperty("user.dir")`.
-
----
-
-## Βήμα 3 – Εκτελέστε τη Μετατροπή με Προεπιλεγμένες Ρυθμίσεις
-
-Το Aspose κάνει το βαρέως έργο απλό. Η μέθοδος `Converter.convert` διαβάζει το HTML, εφαρμόζει προεπιλεγμένο μέγεθος σελίδας (A4), προεπιλεγμένα περιθώρια (1 cm) και γράφει το PDF.
-
-```java
-import com.aspose.html.converters.Converter;
-
-public class ConvertHtmlToPdfTutorial {
-    public static void main(String[] args) throws Exception {
-        // Step 1: specify source HTML
-        String sourceHtml = "C:/myproject/resources/input.html";
-
-        // Step 2: specify target PDF
-        String targetPdf = "C:/myproject/output/report.pdf";
-
-        // Step 3: convert – this line does all the work
-        Converter.convert(sourceHtml, targetPdf);
-
-        System.out.println("Conversion complete! PDF saved to: " + targetPdf);
+        // Convert the HTML document to PDF in a single call
+        Converters.convert(sourceHtml, targetPdf);
     }
 }
 ```
 
-Όταν τρέξετε το πρόγραμμα, το Aspose αναλύει το HTML, επιλύει το CSS, ενσωματώνει τις εικόνες και παράγει ένα καθαρό PDF που αντικατοπτρίζει την αρχική διάταξη. Η έξοδος στην κονσόλα επιβεβαιώνει την επιτυχία.
+### Εξήγηση κάθε γραμμής
 
-### Αναμενόμενο Αποτέλεσμα
+* `import com.aspose.html.Converters;` – Εισάγει τον στατικό βοηθό μετατροπής.
+* `String sourceHtml = "...";` – Δείχνει στο αρχείο HTML που θέλετε να μετατρέψετε. Χρησιμοποιήστε απόλυτη διαδρομή αν το αρχείο βρίσκεται εκτός του καταλόγου του έργου.
+* `String targetPdf = "...";` – Καθορίζει πού θα αποθηκευτεί το παραγόμενο PDF.
+* `Converters.convert(sourceHtml, targetPdf);` – Εκτελεί τη μετατροπή. Η μέθοδος διαβάζει το HTML, το αποδίδει και γράφει ένα αρχείο PDF σε μια ατομική λειτουργία.
 
-- **Δημιουργημένο αρχείο:** `report.pdf` στον φάκελο `output`.  
-- **Περιεχόμενο:** Το PDF πρέπει να εμφανίζει τις ίδιες επικεφαλίδες, παραγράφους και εικόνες με το `input.html`.  
-- **Μέγεθος αρχείου:** Συνήθως μερικές εκατοντάδες kilobytes, ανάλογα με τα περιεχόμενα εικόνων.
+> **Συμβουλή:** Αν το HTML σας αναφέρει CSS, εικόνες ή γραμματοσειρές, τοποθετήστε αυτούς τους πόρους στον ίδιο φάκελο με το `input.html` ή παρέχετε μια κατάλληλη base URL. Το Aspose.HTML επιλύει τις σχετικές συνδέσεις σε σχέση με τη θέση του αρχείου προέλευσης.
 
-Ανοίξτε το PDF με οποιονδήποτε προβολέα (Adobe Reader, Chrome κ.λπ.) για να επαληθεύσετε ότι η μετατροπή διατήρησε τις γραμματοσειρές και το διάστημα.
+## Βήμα 3: Εκτελέστε το πρόγραμμα και επαληθεύστε το αποτέλεσμα
 
----
+Συγκεντρώστε (compile) και εκτελέστε την κλάση με Maven:
 
-## Βήμα 4 – Ρυθμίστε Λεπτομερώς τις Επιλογές Μετατροπής (Προαιρετικό)
-
-Μερικές φορές η προεπιλεγμένη σελίδα A4 δεν είναι αυτό που χρειάζεστε. Ίσως θέλετε **χαρτί μεγέθους letter**, προσαρμοσμένα περιθώρια ή να ενσωματώσετε μια συγκεκριμένη γραμματοσειρά. Εδώ έρχεται το `PdfConversionOptions`.
-
-```java
-import com.aspose.html.converters.Converter;
-import com.aspose.html.converters.PdfConversionOptions;
-import com.aspose.html.converters.PdfDocumentOptions;
-import com.aspose.html.rendering.pdf.PageSize;
-
-public class ConvertHtmlToPdfWithOptions {
-    public static void main(String[] args) throws Exception {
-        String sourceHtml = "C:/myproject/resources/input.html";
-        String targetPdf = "C:/myproject/output/custom_report.pdf";
-
-        // Create PDF options object
-        PdfConversionOptions options = new PdfConversionOptions();
-
-        // Example: set page size to Letter and margins to 0.5 inch
-        options.getDocumentOptions().setPageSize(PageSize.LETTER);
-        options.getDocumentOptions().setMarginTop(36);    // 36 points = 0.5 inch
-        options.getDocumentOptions().setMarginBottom(36);
-        options.getDocumentOptions().setMarginLeft(36);
-        options.getDocumentOptions().setMarginRight(36);
-
-        // Perform conversion with custom settings
-        Converter.convert(sourceHtml, targetPdf, options);
-
-        System.out.println("Custom conversion finished – check custom_report.pdf");
-    }
-}
+```bash
+mvn compile exec:java -Dexec.mainClass=HtmlToPdfDemo
 ```
 
-**Γιατί να το κάνετε;**  
-- **Νομικά έγγραφα** συχνά απαιτούν μέγεθος Letter.  
-- **Τιμολόγια** μπορεί να χρειάζονται στενότερα περιθώρια για να χωρέσουν περισσότερες γραμμές.  
-- **Οδηγίες brand** μερικές φορές ορίζουν συγκεκριμένο μέγεθος σελίδας.
+Μετά την εκτέλεση, ελέγξτε το `YOUR_DIRECTORY/output.pdf`. Το άνοιγμα του αρχείου θα πρέπει να εμφανίζει την ίδια διάταξη, γραμματοσειρές και χρώματα με το αρχικό `input.html`.
 
----
+**Αναμενόμενο αποτέλεσμα:** ένα έγγραφο PDF που αντικατοπτρίζει τη σελίδα HTML, συμπεριλαμβανομένων των επικεφαλίδων, πινάκων και εικόνων. Αν το HTML περιέχει πολλαπλές σελίδες (π.χ., μακροσκελή άρθρα), το PDF θα περιέχει αντίστοιχο αριθμό σελίδων.
 
-## Βήμα 5 – Διαχείριση Απομακρυσμένων Πόρων και Σχετικών Διαδρομών
+## Βήμα 4: Διαχείριση προχωρημένων σεναρίων
 
-Αν το HTML σας αναφέρει εικόνες όπως `<img src="images/logo.png">` και τρέχετε τον μετατροπέα από διαφορετικό φάκελο, αυτοί οι σύνδεσμοι μπορεί να σπάσουν. Το Aspose επιλύει σχετικές URL βάσει του **base URI** που παρέχετε.
+### Μετατροπή σελίδας HTML από URL
+
+Αν χρειάζεστε **convert HTML page to PDF** απευθείας από το web, αντικαταστήστε τη διαδρομή αρχείου με το URL της σελίδας:
 
 ```java
-import com.aspose.html.converters.Converter;
-import com.aspose.html.converters.PdfConversionOptions;
-import java.nio.file.Paths;
+String sourceUrl = "https://example.com/report.html";
+String targetPdf = "report.pdf";
 
-public class ConvertWithBaseUri {
-    public static void main(String[] args) throws Exception {
-        // Base folder where the HTML and its assets live
-        String baseFolder = "C:/myproject/resources/";
-        String sourceHtml = Paths.get(baseFolder, "input.html").toString();
-        String targetPdf = "C:/myproject/output/base_uri_report.pdf";
-
-        PdfConversionOptions options = new PdfConversionOptions();
-        options.setBaseUri(Paths.get(baseFolder).toUri().toString());
-
-        Converter.convert(sourceHtml, targetPdf, options);
-        System.out.println("Conversion with base URI succeeded.");
-    }
-}
+Converters.convert(sourceUrl, targetPdf);
 ```
 
-Με το `options.setBaseUri(...)`, κάθε σχετική διαδρομή επιλύεται σωστά, εξασφαλίζοντας ότι το παραγόμενο PDF περιλαμβάνει όλες τις εικόνες, το CSS και τις γραμματοσειρές.
+### Έλεγχος μεγέθους σελίδας και περιθωρίων
 
----
+Μπορείτε να προσαρμόσετε το αποτέλεσμα περνώντας ένα αντικείμενο `PdfSaveOptions`:
 
-## Βήμα 6 – Συνηθισμένα Προβλήματα & Πώς να Τα Διορθώσετε
+```java
+import com.aspose.html.saving.PdfSaveOptions;
+import com.aspose.html.converters.Converter;
 
-| Συμπτωμα | Πιθανή Αιτία | Διόρθωση |
+PdfSaveOptions options = new PdfSaveOptions();
+options.setPageSize(PdfSaveOptions.PageSize.A4);
+options.setMarginTop(20);
+options.setMarginBottom(20);
+options.setMarginLeft(15);
+options.setMarginRight(15);
+
+Converter.convert(sourceHtml, targetPdf, options);
+```
+
+### Αντιμετώπιση μεγάλων αρχείων HTML
+
+Για πολύ μεγάλα έγγραφα, εκχωρήστε περισσότερη μνήμη heap στη JVM (`-Xmx2g`) και σκεφτείτε τη ροή (streaming) του περιεχομένου HTML αντί να το φορτώσετε ολόκληρο ταυτόχρονα. Το Aspose.HTML εσωτερικά κάνει streaming πόρων, αλλά η μνήμη heap της Java πρέπει να είναι επαρκής για τη μηχανή απόδοσης.
+
+## Βήμα 5: Εφαρμόστε άδεια για αφαίρεση υδατογραφιών αξιολόγησης
+
+Κατά την αξιολόγηση, τα παραγόμενα PDF περιέχουν υδατογράφημα “Evaluation”. Για να αποκτήσετε PDF έτοιμα για παραγωγή, ορίστε την άδεια πριν από τη μετατροπή:
+
+```java
+import com.aspose.html.License;
+
+License license = new License();
+license.setLicense("path/to/Aspose.HTML.lic");
+```
+
+Τοποθετήστε τον κώδικα αδειοδότησης στην αρχή του `main`. Το αρχείο άδειας μπορεί να ενσωματωθεί ως πόρος ή να φορτωθεί από το σύστημα αρχείων.
+
+## Συνηθισμένα προβλήματα και πώς να τα αποφύγετε
+
+| Σύμπτωμα | Πιθανή αιτία | Διόρθωση |
 |----------|--------------|----------|
-| Εικόνες λείπουν στο PDF | Σχετικές διαδρομές δεν επιλύθηκαν | Χρησιμοποιήστε `setBaseUri` όπως στο Βήμα 5. |
-| Το κείμενο φαίνεται διαφορετικό | Η γραμματοσειρά δεν είναι ενσωματωμένη ή λείπει | Εγκαταστήστε τη γραμματοσειρά στον server ή ενσωματώστε τη μέσω `PdfFontOptions`. |
-| Το PDF είναι κενό | Λάθος διαδρομή HTML ή το αρχείο δεν μπορεί να διαβαστεί | Επαληθεύστε τη διαδρομή με `new File(sourceHtml).exists()`. |
-| Η μετατροπή πετάει `OutOfMemoryError` | Πολύ μεγάλο HTML (π.χ. εικόνες υψηλής ανάλυσης) | Αυξήστε το heap του JVM (`-Xmx2g`) ή μειώστε τις εικόνες πριν τη μετατροπή. |
+| Εικόνες που λείπουν στο PDF | Οι σχετικές διαδρομές δείχνουν εκτός του φακέλου προέλευσης | Χρησιμοποιήστε απόλυτα URLs ή ορίστε `baseUrl` στο `HtmlLoadOptions`. |
+| CSS δεν εφαρμόζεται | Εξωτερικό φύλλο στυλ αποκλείεται από το τείχος προστασίας | Βεβαιωθείτε ότι η JVM μπορεί να φτάσει στο URL του φύλλου στυλ ή ενσωματώστε το CSS ενσωματωμένα. |
+| Οι γραμματοσειρές φαίνονται διαφορετικές | Προσαρμοσμένες γραμματοσειρές δεν είναι διαθέσιμες στον διακομιστή | Αντιγράψτε τα αρχεία γραμματοσειρών στον ίδιο φάκελο και αναφερθείτε σε αυτά μέσω `@font-face` στο HTML. |
+| Η μετατροπή προκαλεί `OutOfMemoryError` | Πολύ μεγάλο HTML ή πολλές εικόνες υψηλής ανάλυσης | Αυξήστε τη μνήμη heap της JVM (`-Xmx`) και σκεφτείτε τη μείωση ανάλυσης των εικόνων πριν τη μετατροπή. |
 
-Η αντιμετώπιση αυτών των ζητημάτων νωρίς εξοικονομεί ώρες εντοπισμού σφαλμάτων αργότερα.
+Η αντιμετώπιση αυτών των ζητημάτων νωρίς εξοικονομεί χρόνο εντοπισμού σφαλμάτων όταν **java convert html to pdf** σε μια μεγαλύτερη εφαρμογή.
 
----
-
-## Βήμα 7 – Επαληθεύστε το Αποτέλεσμα Προγραμματιστικά (Προαιρετικό)
-
-Αν χρειάζεται να βεβαιωθείτε ότι το PDF περιέχει τουλάχιστον μία σελίδα (χρήσιμο σε αυτοματοποιημένες pipelines), μπορείτε να ελέγξετε το μέγεθος αρχείου ή τον αριθμό σελίδων χρησιμοποιώντας το Aspose.PDF.
+## Πλήρης πηγαίος κώδικας για αναφορά
 
 ```java
-import com.aspose.pdf.Document;
+import com.aspose.html.Converters;
+import com.aspose.html.License;
 
-public class VerifyPdf {
-    public static void main(String[] args) throws Exception {
-        String pdfPath = "C:/myproject/output/report.pdf";
+public class HtmlToPdfDemo {
+    public static void main(String[] args) {
+        // Apply license (optional for evaluation)
+        try {
+            License license = new License();
+            license.setLicense("YOUR_DIRECTORY/Aspose.HTML.lic");
+        } catch (Exception e) {
+            System.out.println("License not found – evaluation mode active.");
+        }
 
-        Document pdfDoc = new Document(pdfPath);
-        if (pdfDoc.getPages().size() > 0) {
-            System.out.println("PDF verification passed – pages: " + pdfDoc.getPages().size());
-        } else {
-            System.err.println("PDF appears empty!");
+        // Define source and target paths
+        String sourceHtml = "YOUR_DIRECTORY/input.html";
+        String targetPdf = "YOUR_DIRECTORY/output.pdf";
+
+        // Perform conversion
+        try {
+            Converters.convert(sourceHtml, targetPdf);
+            System.out.println("Conversion successful: " + targetPdf);
+        } catch (Exception ex) {
+            System.err.println("Conversion failed: " + ex.getMessage());
+            ex.printStackTrace();
         }
     }
 }
 ```
 
-Αυτό το επιπλέον βήμα είναι χρήσιμο όταν αλυσίδετε μετατροπές σε μια CI/CD pipeline.
-
----
+Η εκτέλεση αυτής της κλάσης παράγει ένα PDF που μπορείτε να ανοίξετε με οποιονδήποτε προβολέα PDF. Η κονσόλα εκτυπώνει ένα μήνυμα επιτυχίας ή λεπτομερείς πληροφορίες σφάλματος, κάτι που βοηθά όταν **generate pdf from html file** σε αυτοματοποιημένες γραμμές παραγωγής.
 
 ## Συμπέρασμα
 
-Καλύψαμε όλα όσα χρειάζεστε για να **μετατρέψετε HTML σε PDF** χρησιμοποιώντας το Aspose.HTML for Java — από την προσθήκη της εξάρτησης Maven μέχρι τη λεπτομερή ρύθμιση σελίδας, τη διαχείριση απομακρυσμένων πόρων και ακόμη την προγραμματιστική επαλήθευση του αποτελέσματος. Με λίγες μόνο γραμμές κώδικα μπορείτε να **δημιουργήσετε PDF από HTML**, **αποθηκεύσετε HTML ως PDF**, και να αντιμετωπίσετε οποιαδήποτε απαίτηση **html to pdf java** που προκύπτει σε πραγματικά έργα.
+Τώρα ξέρετε πώς να **convert HTML to PDF** σε Java χρησιμοποιώντας το Aspose.HTML. Το tutorial κάλυψε την προσθήκη της βιβλιοθήκης, τη δημιουργία ενός σύντομου προγράμματος μετατροπής, τη διαχείριση URLs, την προσαρμογή της διάταξης σελίδας και την εφαρμογή άδειας. Με αυτή τη βάση, μπορείτε να ενσωματώσετε τη δημιουργία PDF σε web services, εργασίες batch ή εργαλεία επιφάνειας εργασίας.
 
-Επόμενα βήματα που μπορείτε να εξερευνήσετε:
+Στη συνέχεια, εξερευνήστε σχετικές θεματικές όπως **how to convert HTML file to PDF** με προσαρμοσμένες κεφαλίδες/υποσέλιδα, ή **java convert html to pdf** ενώ συγχωνεύετε πολλαπλές πηγές HTML σε ένα ενιαίο έγγραφο. Πειραματιστείτε με ερωτήματα μέσων CSS για εκτύπωση, και σκεφτείτε τη χρήση του Aspose.PDF για μετα-επεξεργασία των παραγόμενων αρχείων.
 
-- **Μαζική μετατροπή** πολλαπλών HTML αναφορών σε βρόχο.  
-- **Ενσωμάτωση προσαρμοσμένων γραμματοσειρών** για να ταιριάζουν με την εταιρική ταυτότητα.  
-- **Συγχώνευση πολλαπλών PDF** χρησιμοποιώντας το Aspose.PDF για ένα ενιαίο παραδοτέο.  
+Καλή προγραμματιστική!
 
-Δοκιμάστε τα και θα δείτε γρήγορα γιατί το Aspose είναι η προτιμώμενη επιλογή για αξιόπιστες **aspose html to pdf** μετατροπές.
+## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-*Καλό προγραμματισμό! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα φόρουμ του Aspose για βοήθεια από την κοινότητα.*
+Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
+
+- [Πώς να Μετατρέψετε HTML σε PDF σε Java – Πλήρης Οδηγός](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/)
+- [Πώς να Μετατρέψετε HTML σε PDF με Aspose HTML – Async Java Οδηγός](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Πώς να Χρησιμοποιήσετε το Aspose – Batch Μετατροπή HTML σε PDF σε Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
