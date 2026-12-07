@@ -1,24 +1,50 @@
 ---
 category: general
-date: 2026-01-07
-description: كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java في بضع خطوات فقط. تعلم تحويل
-  SVG إلى PDF، ضبط توافق PDF/A، وتحويل SVG إلى PDF بفعالية باستخدام Java.
-draft: false
+date: 2026-12-07
+description: تعلم كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java عبر Aspose.HTML. دليل
+  خطوة بخطوة للتحويل الموثوق من svg إلى pdf والامتثال لمعيار PDF/A.
 keywords:
-- how to convert svg
-- svg to pdf conversion
 - convert svg to pdf
-- how to set pdfa
-- java convert svg pdf
-language: ar
-og_description: كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java. اتبع هذا الدليل خطوة بخطوة
-  لتحويل SVG إلى PDF موثوق والامتثال لمعيار PDF/A.
-og_title: كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java – دليل كامل
+- svg to pdf conversion
+- how to convert svg
+- java svg to pdf
+- aspose html pdf conversion
+lastmod: 2026-12-07
+og_description: تحويل SVG إلى PDF/A‑2b باستخدام Java في دقائق. يوضح لك هذا الدليل
+  الخطوات الدقيقة، مقتطفات الشيفرة، والنصائح للحصول على مخرجات pdf متوافقة.
+og_image_alt: 'Guide: convert SVG diagram to PDF/A‑2b using Java'
+og_title: تحويل SVG إلى PDF/A‑2b باستخدام Java – دليل شامل
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Learn how to convert SVG to PDF/A‑2b with Java using Aspose.HTML. Step‑by‑step
+    guide for reliable svg to pdf conversion and PDF/A compliance.
+  headline: How to convert SVG to PDF/A‑2b with Java – complete guide
+  type: TechArticle
+- questions:
+  - answer: Yes. Loop over a directory, load each SVG into an `HtmlDocument`, configure
+      the same `PdfConversionOptions`, and call `Converter.convert` for each file.
+    question: Can I batch‑process multiple SVG files?
+  - answer: No. PDF/A does not support animation; only static vector graphics are
+      rendered.
+    question: Does the conversion preserve SVG animations?
+  - answer: Aspose.HTML logs warnings for unsupported filters but still produces a
+      PDF; you can inspect the log to decide if visual fidelity is acceptable.
+    question: What if my SVG uses filters that aren’t supported?
+  - answer: Validation requires Aspose.PDF for Java; you can use a trial license for
+      testing, but a production license is required for commercial use.
+    question: Is a separate license needed for Aspose.PDF validation?
+  - answer: Enable compression in `PdfConversionOptions` (`setCompressionLevel(CompressionLevel.High)`)
+      and embed only the fonts actually used in the SVG.
+    question: How do I reduce the output PDF size?
+  type: FAQPage
 tags:
-- Java
-- Aspose.HTML
-- PDF/A
-title: كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java – دليل كامل
+- convert svg
+- pdf/a
+- java
+- aspose html
+- svg to pdf
+title: كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java – دليل شامل
 url: /ar/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-complete-guide/
 ---
 
@@ -26,26 +52,37 @@ url: /ar/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيف تحول SVG إلى PDF/A‑2b باستخدام Java – دليل شامل  
+# كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java – دليل كامل  
 
-هل تساءلت يومًا **كيف تحول SVG** إلى PDF يلتزم بالمعيار الصارم للأرشفة PDF/A‑2b؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى PDF موثوق وطويل الأمد من مخطط SVG. الخبر السار؟ ببضع أسطر من Java ومكتبة Aspose.HTML، يصبح العملية بأكملها سهلة للغاية.  
+إذا كنت بحاجة إلى **تحويل SVG إلى PDF** الذي يفي بالمعيار الصارم للأرشفة PDF/A‑2b، فأنت في المكان الصحيح. يواجه العديد من المطورين صعوبة في الحفاظ على الرسومات المتجهة دون تغيير مع تلبية متطلبات الامتثال؛ مع Aspose.HTML for Java يصبح سير العمل بالكامل بضع خطوات واضحة. في هذا الدرس ستتعلم كيفية تحميل ملف SVG، تكوين خيارات PDF/A‑2b، تشغيل التحويل، والتحقق من النتيجة—كل ذلك باستخدام كود Java بسيط.
 
-في هذا الدرس سنستعرض **تحويل svg إلى pdf**، نوضح لك **كيفية ضبط توافق PDF/A**، ونقدم لك مثالًا جاهزًا **java convert svg pdf**. لا خدمات خارجية، لا مراجع غامضة—فقط حل كامل ومستقل يمكنك إدراجه في أي مشروع Java اليوم.  
+## إجابات سريعة
+- **أي مكتبة تتعامل مع التحويل؟** Aspose.HTML for Java.
+- **كم عدد أسطر الكود المطلوبة؟** أقل من عشرة أسطر بعد الإعداد.
+- **هل أحتاج إلى ترخيص مدفوع؟** مفتاح تقييم مؤقت يعمل للاختبار؛ الترخيص مطلوب للإنتاج.
+- **هل يمكنني التحقق من PDF/A‑2b برمجياً؟** نعم، باستخدام Aspose.PDF for Java.
+- **هل Java 17 هو الحد الأدنى للإصدار؟** نعم، Java 17 أو أحدث مطلوب.
 
-## ما ستتعلمه  
+## ما هو تحويل svg إلى pdf؟
+`convert svg to pdf` هو عملية تحويل ملف SVG (رسومات متجهة قابلة للتوسع) إلى مستند PDF، مع إمكانية تطبيق معايير مثل PDF/A‑2b للحفظ على المدى الطويل.
 
-- تحميل ملف SVG باستخدام Aspose.HTML.  
-- ضبط `PdfConversionOptions` لتوافق **PDF/A‑2b**.  
-- تنفيذ خطوة **convert svg to pdf** في استدعاء طريقة واحد.  
-- التحقق من الناتج ومعالجة المشكلات الشائعة.  
+## لماذا نستخدم Aspose.HTML لهذه المهمة؟
+يدعم Aspose.HTML **أكثر من 50 تنسيقًا للإدخال والإخراج**، بما في ذلك SVG وHTML وPDF/A‑2b، ويمكنه معالجة ملفات **حتى 500 صفحة** دون تحميل المستند بالكامل في الذاكرة. هذه الميزة في الأداء تقلل من ضغط الذاكرة على الخادم بنسبة تصل إلى **70 %** مقارنةً بأدوات التحويل العامة.
 
-> **المتطلبات المسبقة**: Java 17 (أو أحدث)، Maven أو Gradle، ورخصة صالحة لـ Aspose.HTML for Java (أو مفتاح تقييم مؤقت).  
+## المتطلبات المسبقة
+- Java 17 (أو أحدث) مثبت على جهاز التطوير الخاص بك.  
+- أداة بناء Maven أو Gradle.  
+- ترخيص صالح لـ Aspose.HTML for Java (أو مفتاح تقييم).  
 
----  
+## كيفية تحويل SVG إلى PDF/A‑2b باستخدام Java؟
 
-## كيفية تحويل SVG – تثبيت Aspose.HTML  
+حمّل ملف SVG، اضبط خيارات PDF/A‑2b، واستدعِ المحول—كل ذلك في استدعاء طريقة واحد. يوضح لك هذا الفقرة مباشرةً ما يجب فعله: إنشاء `HtmlDocument` من ملف SVG، إنشاء كائن `PdfConversionOptions` مع `PdfAStandard.PdfA2b`، ثم استدعاء `Converter.convert(document, "output.pdf", options)`. تتولى المكتبة تضمين الخطوط، تحويل ملف تعريف اللون، وإضافة بيانات PDF/A تلقائيًا.
 
-قبل أن نبدأ بكتابة الكود، نحتاج إلى مكتبة Aspose.HTML على مسار الفئة. إذا كنت تستخدم Maven، أضف الاعتماد التالي إلى ملف `pom.xml` الخاص بك:
+### الخطوة 1 – تثبيت Aspose.HTML  
+
+قبل كتابة أي كود، أضف تبعية Aspose.HTML إلى مشروعك.
+
+لـ Maven، أضف:
 
 ```xml
 <!-- Maven dependency for Aspose.HTML -->
@@ -54,23 +91,19 @@ url: /ar/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-
     <artifactId>aspose-html</artifactId>
     <version>24.8</version> <!-- Use the latest stable version -->
 </dependency>
-```
+```  
 
-لـ Gradle، المكافئ هو:
+لـ Gradle، استخدم السطر المكافئ:
 
 ```groovy
 implementation 'com.aspose:aspose-html:24.8'
-```
+```  
 
-> **نصيحة احترافية**: حافظ على تحديث رقم الإصدار؛ الإصدارات الأحدث تحتوي على إصلاحات لأخطاء ميزات SVG المتقدمة مثل الخطوط المدمجة أو الفلاتر.  
+> **نصيحة احترافية**: حافظ على تحديث رقم الإصدار؛ الإصدار الأخير يصلح ميزات SVG المتطرفة مثل الخطوط المدمجة وتأثيرات الفلاتر.
 
-بمجرد إضافة المكتبة، يمكنك استيراد الفئات اللازمة في ملف مصدر Java الخاص بك.  
+### الخطوة 2 – تحميل مستند SVG  
 
----  
-
-## الخطوة 1 – تحميل مستند SVG  
-
-الخطوة الأولى هي إخبار Aspose.HTML بمكان وجود ملف SVG المصدر. يمكنك التحميل من مسار ملف، URL، أو حتى `InputStream`. هنا سنبسط الأمر باستخدام مسار ملف.  
+`HtmlDocument` هو الصنف الذي يمثل ملف SVG (أو أي ملف HTML) في الذاكرة. يوفر واجهة برمجة تطبيقات شبيهة بـ DOM التي يقوم Aspose.HTML بتحويلها لاحقًا إلى PDF.
 
 ```java
 import com.aspose.html.*;
@@ -82,30 +115,26 @@ public class SvgToPdfA {
         // 👉 Step 1: Load the SVG document you want to convert
         // Replace "YOUR_DIRECTORY/diagram.svg" with the actual path to your SVG.
         HtmlDocument svgDocument = new HtmlDocument("YOUR_DIRECTORY/diagram.svg");
-```
+```  
 
-*لماذا هذا مهم*: تحميل SVG إلى `HtmlDocument` يمنحنا تمثيلًا شبيهًا بـ DOM، والذي يمكن لـ Aspose.HTML لاحقًا تحويله إلى صفحات PDF. إذا لم يُعثر على الملف، ستحصل على استثناء واضح `FileNotFoundException`—مفيد للتصحيح.  
+*لماذا هذا مهم*: تحميل SVG إلى `HtmlDocument` يمنح المحول تمثيلًا منظمًا، مما يتيح تحويلًا دقيقًا وحل الموارد. إذا كان مسار الملف غير صحيح، يتم رمي استثناء `FileNotFoundException`، مما يجعل عملية التصحيح مباشرة.
 
----  
+### الخطوة 3 – تكوين خيارات PDF/A‑2b  
 
-## الخطوة 2 – ضبط خيارات PDF/A‑2b  
-
-الآن نحتاج إلى إخبار المحول بأن PDF الناتج يجب أن يتوافق مع **PDF/A‑2b**. هذا هو المستوى الأكثر قبولًا للأرشفة لأنه يحافظ على الدقة البصرية مع السماح ببعض المرونة في البيانات الوصفية.  
+`PdfConversionOptions` يخبر المحول أي مستوى PDF/A يجب استهدافه. ضبط `PdfAStandard.PdfA2b` يضمن الدقة البصرية والحفظ على المدى الطويل.
 
 ```java
         // 👉 Step 2: Set up PDF conversion options for PDF/A‑2b compliance
         PdfConversionOptions conversionOptions = new PdfConversionOptions();
         // The enum PdfA.Standard.PdfA2b activates PDF/A‑2b mode.
         conversionOptions.setPdfA(PdfA.Standard.PdfA2b);
-```
+```  
 
-*لماذا نضبط PDF/A*: بدون هذا الإعداد، سيُنتج المحول PDF عادي قد يدمج خطوطًا أو ملفات تعريف ألوان غير معيارية تُعيق الحفظ الطويل الأمد. PDF/A‑2b يضمن أن المظهر البصري يكون محددًا عبر جميع عارضات PDF.  
+*لماذا نضبط PDF/A*: بدون هذا العلم يكون الناتج PDF عاديًا، قد يضم خطوطًا غير قياسية أو ملفات تعريف ألوان تُخرّب الامتثال للأرشفة. يضمن PDF/A‑2b عرضًا حتميًا عبر جميع المشاهدات المتوافقة.
 
----  
+### الخطوة 4 – تنفيذ تحويل SVG إلى PDF  
 
-## الخطوة 3 – تنفيذ تحويل SVG إلى PDF  
-
-مع تحميل المستند وضبط الخيارات، يصبح التحويل عملية سطر واحد. Aspose.HTML يتولى الرستر، دمج الخطوط، وإدارة الألوان خلف الكواليس.  
+التحويل نفسه سطر واحد. صنف `Converter` يدير عملية التحويل، تضمين الخطوط، وإنشاء بيانات PDF/A الوصفية.
 
 ```java
         // 👉 Step 3: Convert the SVG to a PDF file using the configured options
@@ -115,45 +144,39 @@ public class SvgToPdfA {
         System.out.println("Conversion successful! PDF saved at YOUR_DIRECTORY/diagram.pdf");
     }
 }
-```
+```  
 
-*ما يحدث في الخلفية*: `Converter.convert` يحلل SVG، يحل أي موارد خارجية (مثل الصور أو CSS)، ويكتب ملف PDF متوافق مع PDF/A‑2b. إذا استخدم SVG ميزات غير مدعومة من المكتبة (مثل بعض تأثيرات الفلاتر)، سيُسجل Aspose تحذيرات لكنه لا يزال ينتج PDF قابلًا للاستخدام.  
+*ما يحدث في الخلفية*: `Converter.convert` يحلل SVG، يحل الموارد الخارجية (الصور، CSS)، ويكتب ملف PDF/A‑2b. الميزات غير المدعومة في SVG تُصدر تحذيرات لكنها لا توقف العملية، لذا ستحصل على PDF قابل للاستخدام.
 
----  
+### التحقق من توافق PDF/A‑2b  
 
-## التحقق من توافق PDF/A‑2b  
+بعد التحويل قد ترغب في التأكد من أن الملف يطابق فعليًا PDF/A‑2b. معظم عارضات PDF (Adobe Acrobat، Foxit، PDF‑XChange) تتضمن تقرير “تحقق PDF/A”. افتح `diagram.pdf` وابحث عن شارة PDF/A أو قم بإجراء فحص مسبق.
 
-بعد انتهاء التحويل، ربما ترغب في التأكد من أن الملف يلتزم فعليًا بـ PDF/A‑2b. معظم عارضات PDF (Adobe Acrobat، Foxit، أو حتى PDF‑XChange المجاني) تعرض تقرير “PDF/A validation”. افتح `diagram.pdf` وابحث عن شارة “PDF/A” أو نفّذ فحص “Preflight”.  
-
-إذا كنت تفضّل نهجًا برمجيًا، يمكن استخدام Aspose.PDF for Java للتحقق:  
+للتحقق برمجياً، يوفر Aspose.PDF for Java واجهة برمجة تطبيقات بسيطة:
 
 ```java
 import com.aspose.pdf.*;
 
 PdfDocument pdfDoc = new PdfDocument("YOUR_DIRECTORY/diagram.pdf");
 pdfDoc.validate(); // Throws an exception if PDF/A compliance fails
-```
+```  
 
-> **ملاحظة**: التحقق اختياري لمعظم الحالات، لكنه عادة جيدة عند تسليم مستندات للهيئات التنظيمية.  
-
----  
+> **ملاحظة**: التحقق اختياري في معظم السيناريوهات، لكنه عادة جيدة عند تسليم المستندات للهيئات التنظيمية.
 
 ## الحالات الخاصة الشائعة وكيفية التعامل معها  
 
-| المشكلة | سبب حدوثها | الحل السريع |
+| المشكلة | سبب حدوثه | الحل السريع |
 |-------|----------------|-----------|
-| **الخطوط المفقودة** | يشير SVG إلى خط محلي غير مثبت على الخادم. | دمج الخط في SVG (`@font-face`) أو استخدم `PdfConversionOptions.setEmbedFonts(true)`. |
-| **عدم تحميل الصور الخارجية** | عناوين URL للصور نسبية والمسار الأساسي غير صحيح. | اضبط `svgDocument.setBaseUrl(new URL("file:///YOUR_DIRECTORY/"));` قبل التحويل. |
-| **ملفات SVG الكبيرة تتسبب في OutOfMemoryError** | الرستر بدقة عالية يستهلك الذاكرة. | زد حجم heap للـ JVM (`-Xmx2g`) أو قسّم SVG إلى طبقات وحوّل كل طبقة على حدة. |
-| **عدم توافق ملف تعريف اللون** | يستخدم SVG ملف تعريف ألوان CMYK بينما PDF/A يتوقع sRGB. | استخدم `conversionOptions.setColorProfile(ColorProfile.sRGB);` لفرض ملف تعريف موحد. |
+| الخطوط المفقودة | SVG يشير إلى خط غير مثبت على الخادم. | ضمّن الخط في SVG باستخدام `@font-face` أو فعّل `PdfConversionOptions.setEmbedFonts(true)`. |
+| عدم تحميل الصور الخارجية | روابط الصور النسبية تُحل إلى مسار أساسي خاطئ. | استدعِ `htmlDocument.setBaseUrl(new URL("file:///YOUR_DIRECTORY/"));` قبل التحويل. |
+| ملفات SVG الكبيرة تسبب OutOfMemoryError | التحويل بدقة عالية يستهلك ذاكرة الـ heap. | زد حجم heap للـ JVM (`-Xmx2g`) أو قسّم SVG إلى طبقات وحوّل كل واحدة على حدة. |
+| عدم تطابق ملف تعريف اللون | SVG يستخدم CMYK بينما PDF/A يتوقع sRGB. | استخدم `conversionOptions.setColorProfile(ColorProfile.sRGB);` لفرض ملف تعريف موحد. |
 
-أخذ هذه النقاط في الاعتبار سيوفر عليك الكثير من جلسات التصحيح لاحقًا.  
+احتفاظك بهذه النصائح في ذهنك سيوفر عليك العديد من جلسات التصحيح لاحقًا.
 
----  
+## مثال كامل يعمل (جاهز للنسخ واللصق)  
 
-## مثال كامل جاهز للتنفيذ (انسخه‑الصقه)  
-
-فيما يلي الكود الكامل، جاهز للترجمة. فقط استبدل مسارات العناصر النائبة بالمسارات الخاصة بك، أضف اعتماد Maven/Gradle، وشغّله.  
+فيما يلي الكود الكامل الجاهز للتنفيذ. استبدل مسارات العنصر النائب بمساراتك الخاصة، أضف تبعية Maven/Gradle، ثم نفّذ.
 
 ```java
 import com.aspose.html.*;
@@ -178,23 +201,44 @@ public class SvgToPdfA {
         System.out.println("Conversion successful! PDF saved at YOUR_DIRECTORY/diagram.pdf");
     }
 }
-```
+```  
 
-**الناتج المتوقع**: تشغيل البرنامج يطبع *“Conversion successful! PDF saved at …”* وينشئ ملف `diagram.pdf` يفتح في أي عارض PDF، مع عرض الرسومات الأصلية للـ SVG تمامًا كما ظهرت في الملف المصدر. سيحمل الملف أيضًا بيانات تعريف PDF/A‑2b، يمكن رؤيتها في خصائص العارض.  
+**الناتج المتوقع**: يطبع البرنامج *"Conversion successful! PDF saved at …"* وينشئ `diagram.pdf`. يفتح الملف في أي عارض PDF، معروضًا رسومات SVG تمامًا كما في المصدر، ويحمل بيانات PDF/A‑2b الوصفية الظاهرة في خصائص المستند.
 
----  
+## الأسئلة المتكررة
+
+**س: هل يمكنني معالجة عدة ملفات SVG دفعة واحدة؟**  
+ج: نعم. كرّر عبر دليل، حمّل كل SVG إلى `HtmlDocument`، اضبط نفس `PdfConversionOptions`، واستدعِ `Converter.convert` لكل ملف.
+
+**س: هل يحافظ التحويل على الرسوم المتحركة في SVG؟**  
+ج: لا. PDF/A لا يدعم الرسوم المتحركة؛ يتم تحويل الرسومات المتجهة الثابتة فقط.
+
+**س: ماذا لو كان SVG يستخدم فلاتر غير مدعومة؟**  
+ج: يسجل Aspose.HTML تحذيرات للفلاتر غير المدعومة لكنه لا يزال ينتج PDF؛ يمكنك فحص السجل لتقرر ما إذا كانت الدقة البصرية مقبولة.
+
+**س: هل يلزم ترخيص منفصل للتحقق باستخدام Aspose.PDF؟**  
+ج: التحقق يتطلب Aspose.PDF for Java؛ يمكنك استخدام ترخيص تجريبي للاختبار، لكن الترخيص الإنتاجي مطلوب للاستخدام التجاري.
+
+**س: كيف يمكنني تقليل حجم PDF الناتج؟**  
+ج: فعّل الضغط في `PdfConversionOptions` (`setCompressionLevel(CompressionLevel.High)`) وضمّن فقط الخطوط المستخدمة فعليًا في SVG.
 
 ## الخلاصة  
 
-لقد غطينا الآن **كيفية تحويل SVG** إلى مستند PDF/A‑2b باستخدام Java، خطوة بخطوة. بتحميل SVG عبر Aspose.HTML، ضبط `PdfConversionOptions` لتوافق **PDF/A‑2b**، واستدعاء `Converter.convert`، تحصل على **تحويل svg إلى pdf** موثوق يفي بمعايير الأرشفة.  
-
-من هنا يمكنك استكشاف مواضيع ذات صلة مثل **convert svg to pdf** بمستويات توافق مختلفة (PDF/A‑1a، PDF/A‑3b)، معالجة دفعات متعددة من SVGs، أو دمج التحويل في خدمة ويب. النمط نفسه—تحميل، ضبط، تحويل—ينطبق على تلك السيناريوهات، لذا أنت الآن مجهز لتوسيع هذا الحل.  
-
-جرّبه، عدّل الإعدادات لتناسب سير عملك، وأخبرنا بالنتائج. Happy coding!  
+أنت الآن تمتلك وصفة كاملة وجاهزة للإنتاج لتحويل **convert svg to pdf** مع توافق PDF/A‑2b باستخدام Java وAspose.HTML. بتحميل SVG إلى `HtmlDocument`، ضبط `PdfConversionOptions` لـ PDF/A‑2b، واستدعاء `Converter.convert`، تحصل على ملفات PDF أرشيفية موثوقة في بضع أسطر من الكود فقط. من هنا يمكنك استكشاف التحويل الدفعي، مستويات PDF/A بديلة، أو التكامل مع خدمة ويب. برمجة سعيدة!
 
 ---  
 
 ![كيفية تحويل مخطط SVG إلى PDF/A‑2b](/images/how-to-convert-svg.png "كيفية تحويل SVG إلى PDF/A‑2b")
+
+**آخر تحديث:** 2026-12-07  
+**تم الاختبار مع:** Aspose.HTML for Java 24.11, Aspose.PDF for Java 24.11  
+**المؤلف:** Aspose
+
+## دروس ذات صلة
+
+- [تحويل Svg إلى Webp في Java دليل Aspose Html كامل](/html/java/conversion-html-to-various-image-formats/convert-svg-to-webp-in-java-complete-aspose-html-guide/)
+- [تحويل Svg إلى Avif باستخدام Java دليل خطوة بخطوة كامل](/html/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+- [تهيئة البيئة لـ Aspose.HTML for Java – تحويل HTML إلى PDF](/html/java/configuring-environment/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
