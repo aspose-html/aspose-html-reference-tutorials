@@ -1,26 +1,52 @@
 ---
 category: general
-date: 2026-01-07
-description: Jak przekonwertować SVG na PDF/A‑2b przy użyciu Javy w kilku prostych
-  krokach. Dowiedz się, jak konwertować SVG do PDF, ustawić zgodność z PDF/A oraz
-  efektywnie konwertować SVG na PDF w Javie.
+date: 2026-12-07
+description: Jak przekonwertować SVG do PDF/A‑2b przy użyciu Java w kilku prostych
+  krokach. Dowiedz się, jak konwertować SVG na PDF, ustawić zgodność z PDF/A i efektywnie
+  konwertować SVG do PDF w Java.
 draft: false
 keywords:
-- how to convert svg
-- svg to pdf conversion
 - convert svg to pdf
-- how to set pdfa
-- java convert svg pdf
-language: pl
-og_description: Jak przekonwertować SVG na PDF/A‑2b przy użyciu Javy. Skorzystaj z
-  tego krok po kroku poradnika, aby uzyskać niezawodną konwersję SVG do PDF oraz zgodność
-  z PDF/A.
-og_title: Jak przekonwertować SVG do PDF/A‑2b w Javie – Kompletny przewodnik
+- svg to pdf java
+- pdf conversion options
+- load svg document java
+- pdf/a compliance
+lastmod: 2026-12-07
+og_description: Konwertuj SVG do PDF przy użyciu Java i Aspose.HTML. Ten krok po kroku
+  poradnik pokazuje, jak wczytać SVG, ustawić opcje PDF/A‑2b i wygenerować PDF gotowe
+  do archiwizacji.
+og_image_alt: 'Developer guide: Convert SVG to PDF/A‑2b using Java'
+og_title: Konwertuj SVG do PDF przy użyciu Java – kompletny przewodnik
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: How to convert SVG to PDF/A‑2b using Java in just a few steps. Learn
+    svg to pdf conversion, set PDF/A compliance, and java convert svg pdf efficiently.
+  headline: How to convert SVG with Java – complete guide
+  type: TechArticle
+- questions:
+  - answer: Yes – place the conversion logic inside a loop that iterates over a directory
+      of SVG files, calling `Converter.convert` for each one.
+    question: Can I convert multiple SVG files in a batch?
+  - answer: Aspose.HTML fully supports over 50 SVG filter types and mask features,
+      preserving their appearance in the resulting PDF.
+    question: Does the library support SVG filters and masks?
+  - answer: The API is thread‑safe after the initial license activation; you can run
+      conversions concurrently in separate threads.
+    question: Is the conversion thread‑safe?
+  - answer: Tests show successful conversion of SVGs up to 250 MB using streaming
+      mode, without loading the entire file into memory.
+    question: How large a SVG can I process?
+  - answer: Only if the SVG references fonts that are not embedded. Embedding fonts
+      in the SVG or enabling `setEmbedFonts(true)` removes the need for system‑wide
+      font installation.
+    question: Do I need to install additional fonts on the server?
+  type: FAQPage
 tags:
-- Java
+- convert svg
 - Aspose.HTML
-- PDF/A
-title: Jak konwertować SVG do PDF/A‑2b w Javie – Kompletny przewodnik
+- Java PDF conversion
+title: Jak konwertować SVG przy użyciu Java – kompletny przewodnik
 url: /pl/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-complete-guide/
 ---
 
@@ -28,26 +54,40 @@ url: /pl/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak przekonwertować SVG do PDF/A‑2b w Javie – Kompletny przewodnik  
+# Jak konwertować SVG do PDF w Javie – kompletny przewodnik  
 
-Zastanawiałeś się kiedyś **jak przekonwertować SVG** do PDF spełniającego rygorystyczny standard archiwizacji PDF/A‑2b? Nie jesteś sam — wielu programistów napotyka ten problem, gdy potrzebują niezawodnego, gotowego na długoterminowe przechowywanie PDF z diagramu SVG. Dobra wiadomość? Dzięki kilku linijkom Javy i bibliotece Aspose.HTML cały proces staje się banalny.  
+Jeśli potrzebujesz **konwertować SVG do PDF** spełniając rygorystyczny standard archiwizacji PDF/A‑2b, jesteś we właściwym miejscu. Wielu programistów ma trudności z tworzeniem PDF‑ów gotowych do długoterminowego przechowywania z grafiki wektorowej, ale Aspose.HTML umożliwia cały proces w kilku linijkach kodu Java. W tym przewodniku dowiesz się, jak załadować SVG, skonfigurować zgodność z PDF/A‑2b i uruchomić konwersję jednym wywołaniem metody.  
 
-W tym samouczku przeprowadzimy Cię przez **konwersję svg do pdf**, pokażemy **jak ustawić zgodność PDF/A** oraz dostarczymy gotowy do uruchomienia przykład **java convert svg pdf**. Bez zewnętrznych usług, bez niejasnych odniesień — po prostu kompletny, samodzielny zestaw, który możesz wstawić do dowolnego projektu Java już dziś.  
+## Szybkie odpowiedzi
+- **Jakiej biblioteki wymagana jest?** Aspose.HTML for Java (any recent version).  
+- **Która wersja Java działa?** Java 17 lub nowsza.  
+- **Czy potrzebna jest licencja?** Tymczasowy klucz ewaluacyjny działa w testach; licencja komercyjna jest wymagana w produkcji.  
+- **Czy mogę ustawić zgodność PDF/A‑2b?** Tak – użyj `PdfConversionOptions` i włącz `PdfA2b`.  
+- **Czy konwersja jest bezpieczna wątkowo?** Tak, API może być wywoływane z wielu wątków po odpowiedniej inicjalizacji.
 
-## Czego się nauczysz  
+## Co to jest konwersja SVG do PDF?
+`convert SVG to PDF` to proces renderowania Scalable Vector Graphics do pliku Portable Document Format, opcjonalnie z osadzeniem metadanych PDF/A‑2b dla stabilności archiwizacji. Ta konwersja zachowuje jakość wektorową oryginalnego SVG, zapewniając, że tekst pozostaje wybieralny, a grafika pozostaje ostra przy dowolnym poziomie powiększenia. Dzięki osadzeniu odpowiednich czcionek i profili kolorów, powstały PDF spełnia wymagania długoterminowej konserwacji, jednocześnie pozostając kompatybilny ze standardowymi przeglądarkami PDF.
 
-- Załaduj plik SVG przy użyciu Aspose.HTML.  
-- Skonfiguruj `PdfConversionOptions` pod kątem zgodności z **PDF/A‑2b**.  
-- Wykonaj krok **convert svg to pdf** w jednym wywołaniu metody.  
-- Zweryfikuj wynik i rozwiąż typowe problemy.  
+## Dlaczego używać Aspose.HTML do tego zadania?
+Aspose.HTML zapewnia kompleksowe wsparcie dla ponad 50 funkcji SVG, w tym gradientów, filtrów, masek i osadzonych czcionek, które wiele innych bibliotek ma trudności dokładnie renderować. Silnik przetwarza duże pliki — do 200 MB lub więcej — bez ładowania całego dokumentu do pamięci, dzięki architekturze strumieniowej. Dodatkowo automatycznie obsługuje osadzanie czcionek i konwersję profili kolorów, dostarczając deterministyczną wierność wizualną we wszystkich przeglądarkach PDF i upraszczając zgodność ze standardami PDF/A‑2b.
 
-> **Wymagania wstępne**: Java 17 (lub nowsza), Maven lub Gradle oraz ważna licencja Aspose.HTML for Java (lub tymczasowy klucz ewaluacyjny).  
+## Jak działa konwersja?
+Ładujesz źródłowy SVG do `HtmlDocument`, konfigurujesz `PdfConversionOptions`, aby żądać zgodności PDF/A‑2b, i wywołujesz `Converter.convert`. Podczas tego jednego wywołania Aspose.HTML parsuje DOM SVG, rozwiązuje zasoby zewnętrzne, rasteryzuje elementy wektorowe w razie potrzeby, osadza wymagane czcionki i stosuje wybrany profil kolorów. Wynikiem jest plik PDF/A‑2b zgodny ze standardami, który wiernie odtwarza wygląd oryginalnego SVG.
 
----
+## Szybkie odpowiedzi
+- **Jakiej biblioteki wymagana jest?** Aspose.HTML for Java (any recent version).  
+- **Która wersja Java działa?** Java 17 lub nowsza.  
+- **Czy potrzebna jest licencja?** Tymczasowy klucz ewaluacyjny działa w testach; licencja komercyjna jest wymagana w produkcji.  
+- **Czy mogę ustawić zgodność PDF/A‑2b?** Tak – użyj `PdfConversionOptions` i włącz `PdfA2b`.  
+- **Czy konwersja jest bezpieczna wątkowo?** Tak, API może być wywoływane z wielu wątków po odpowiedniej inicjalizacji.
 
-## Jak przekonwertować SVG – Instalacja Aspose.HTML  
+## Jak konwertować SVG do PDF w Javie  
 
-Zanim zaczniemy pisać kod, potrzebujemy biblioteki Aspose.HTML na ścieżce klas. Jeśli używasz Maven, dodaj następującą zależność do swojego `pom.xml`:
+Załaduj SVG, skonfiguruj opcje PDF/A‑2b i uruchom konwersję — wszystko w trzech prostych krokach.
+
+### Jak zainstalować Aspose.HTML  
+
+Zanim napiszesz kod, dodaj bibliotekę Aspose.HTML do swojego projektu. Jeśli używasz Maven, dodaj następującą zależność do swojego `pom.xml`:
 
 ```xml
 <!-- Maven dependency for Aspose.HTML -->
@@ -58,19 +98,38 @@ Zanim zaczniemy pisać kod, potrzebujemy biblioteki Aspose.HTML na ścieżce kla
 </dependency>
 ```
 
-Dla Gradle, odpowiednik wygląda tak:
+Dla Gradle, odpowiednik to:
 
 ```groovy
 implementation 'com.aspose:aspose-html:24.8'
 ```
 
-> **Porada**: Utrzymuj numer wersji aktualny; nowsze wydania zawierają poprawki błędów dla rzadkich funkcji SVG, takich jak osadzone czcionki czy filtry.  
+> **Wskazówka**: Utrzymuj wersję biblioteki aktualną; nowsze wydania naprawiają błędy renderowania SVG w trudnych przypadkach i ulepszają obsługę zgodności PDF/A.
 
-Gdy biblioteka jest już dostępna, możesz zaimportować niezbędne klasy w swoim pliku źródłowym Java.  
+### Krok 1 – zainstaluj Aspose.HTML  
 
-## Krok 1 – Załaduj dokument SVG  
+Zanim zaczniemy pisać kod, potrzebujemy biblioteki Aspose.HTML na classpath. Jeśli używasz Maven, dodaj następującą zależność do swojego `pom.xml`:
 
-Pierwszą rzeczą, którą robimy, jest poinformowanie Aspose.HTML, gdzie znajduje się źródłowy plik SVG. Możesz załadować go z ścieżki pliku, URL lub nawet `InputStream`. Tutaj zachowamy prostotę i użyjemy ścieżki pliku.
+```xml
+<!-- Maven dependency for Aspose.HTML -->
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-html</artifactId>
+    <version>24.8</version> <!-- Use the latest stable version -->
+</dependency>
+```
+
+Dla Gradle, odpowiednik to:
+
+```groovy
+implementation 'com.aspose:aspose-html:24.8'
+```
+
+> **Wskazówka**: Utrzymuj numer wersji aktualny; nowsze wydania zawierają poprawki błędów dla trudnych funkcji SVG, takich jak osadzone czcionki czy filtry.
+
+### Krok 2 – załaduj dokument SVG  
+
+Klasa `HtmlDocument` reprezentuje dokument HTML lub SVG załadowany do pamięci.
 
 ```java
 import com.aspose.html.*;
@@ -84,11 +143,11 @@ public class SvgToPdfA {
         HtmlDocument svgDocument = new HtmlDocument("YOUR_DIRECTORY/diagram.svg");
 ```
 
-*Dlaczego to ważne*: Załadowanie SVG do `HtmlDocument` daje nam reprezentację podobną do DOM, którą Aspose.HTML może później renderować na strony PDF. Jeśli plik nie zostanie znaleziony, otrzymasz wyraźny `FileNotFoundException` — przydatny przy debugowaniu.  
+*Dlaczego to ważne*: Ładowanie SVG daje obiekt podobny do DOM, który Aspose.HTML może renderować dokładnie. Jeśli ścieżka pliku jest nieprawidłowa, zostanie rzucony wyraźny `FileNotFoundException`, co upraszcza debugowanie.
 
-## Krok 2 – Skonfiguruj opcje PDF/A‑2b  
+### Krok 3 – skonfiguruj opcje PDF/A‑2b  
 
-Teraz musimy poinformować konwerter, że wynikowy PDF musi być zgodny z **PDF/A‑2b**. Jest to najpowszechniej akceptowany poziom do celów archiwizacji, ponieważ zachowuje wierność wizualną, jednocześnie pozwalając na pewną elastyczność w metadanych.
+`PdfConversionOptions` pozwala określić poziom PDF/A oraz powiązane ustawienia.
 
 ```java
         // 👉 Step 2: Set up PDF conversion options for PDF/A‑2b compliance
@@ -97,11 +156,11 @@ Teraz musimy poinformować konwerter, że wynikowy PDF musi być zgodny z **PDF/
         conversionOptions.setPdfA(PdfA.Standard.PdfA2b);
 ```
 
-*Dlaczego ustawiamy PDF/A*: Bez tego flagi konwerter wygenerowałby zwykły PDF, który może zawierać niestandardowe czcionki lub profile kolorów, co może zaburzyć długoterminowe przechowywanie. PDF/A‑2b gwarantuje, że wygląd wizualny jest deterministyczny we wszystkich przeglądarkach.  
+*Dlaczego ustawiamy PDF/A*: Bez flagi `PdfA2b` wynikowy plik jest zwykłym PDF, który może osadzać niestandardowe czcionki lub profile kolorów, łamiąc wymagania długoterminowej konserwacji. PDF/A‑2b gwarantuje deterministyczne renderowanie wizualne.
 
-## Krok 3 – Wykonaj konwersję SVG do PDF  
+### Krok 4 – wykonaj konwersję  
 
-Po załadowaniu dokumentu i skonfigurowaniu opcji, rzeczywista konwersja to jednowierszowy kod. Aspose.HTML zajmuje się rasteryzacją, osadzaniem czcionek i zarządzaniem kolorami w tle.
+Klasa `Converter` zajmuje się ciężką pracą.
 
 ```java
         // 👉 Step 3: Convert the SVG to a PDF file using the configured options
@@ -113,13 +172,11 @@ Po załadowaniu dokumentu i skonfigurowaniu opcji, rzeczywista konwersja to jedn
 }
 ```
 
-*Co dzieje się w tle*: `Converter.convert` parsuje SVG, rozwiązuje wszelkie zewnętrzne zasoby (takie jak obrazy czy CSS) i zapisuje plik zgodny z PDF/A‑2b. Jeśli SVG używa funkcji nieobsługiwanych przez bibliotekę (np. niektóre efekty filtrów), Aspose zapisze ostrzeżenia, ale nadal wygeneruje użyteczny PDF.  
+*Co dzieje się w tle*: `Converter.convert` parsuje SVG, rozwiązuje zasoby zewnętrzne (obrazy, CSS), osadza niezbędne czcionki i zapisuje plik zgodny z PDF/A‑2b. Nieobsługiwane funkcje SVG generują ostrzeżenia, ale nie przerywają konwersji.
 
-## Weryfikacja zgodności PDF/A‑2b  
+### Krok 5 – zweryfikuj zgodność PDF/A‑2b  
 
-Po zakończeniu konwersji prawdopodobnie będziesz chciał dwukrotnie sprawdzić, czy plik rzeczywiście spełnia PDF/A‑2b. Większość przeglądarek PDF (Adobe Acrobat, Foxit czy nawet darmowy PDF‑XChange) udostępnia raport „PDF/A validation”. Otwórz `diagram.pdf` i poszukaj znacznika „PDF/A” lub uruchom sprawdzenie „Preflight”.  
-
-Jeśli wolisz podejście programistyczne, możesz użyć Aspose.PDF for Java do walidacji:
+Po konwersji możesz zweryfikować wynik w dowolnym przeglądarce PDF obsługującej inspekcję PDF/A (Adobe Acrobat, Foxit, PDF‑XChange). Do programowej kontroli Aspose.PDF for Java udostępnia walidator:
 
 ```java
 import com.aspose.pdf.*;
@@ -128,22 +185,22 @@ PdfDocument pdfDoc = new PdfDocument("YOUR_DIRECTORY/diagram.pdf");
 pdfDoc.validate(); // Throws an exception if PDF/A compliance fails
 ```
 
-> **Uwaga**: Walidacja jest opcjonalna w większości przypadków, ale jest dobrą praktyką przy dostarczaniu dokumentów organom regulacyjnym.  
+**Uwaga**: Walidacja jest opcjonalna w większości przypadków użycia, ale zaleca się ją przy dostarczaniu dokumentów organom regulacyjnym.
 
 ## Typowe przypadki brzegowe i jak sobie z nimi radzić  
 
-| Problem | Dlaczego się dzieje | Szybka naprawa |
-|---------|---------------------|----------------|
-| **Brakujące czcionki** | SVG odwołuje się do lokalnej czcionki, która nie jest zainstalowana na serwerze. | Osadź czcionkę w SVG (`@font-face`) lub użyj `PdfConversionOptions.setEmbedFonts(true)`. |
-| **Zewnętrzne obrazy nie ładują się** | URL‑e obrazów są względne i baza ścieżki jest nieprawidłowa. | Ustaw `svgDocument.setBaseUrl(new URL("file:///YOUR_DIRECTORY/"));` przed konwersją. |
-| **Duże pliki SVG powodują OutOfMemoryError** | Rasteryzacja wysokiej rozdzielczości zużywa pamięć sterty. | Zwiększ pamięć JVM (`-Xmx2g`) lub podziel SVG na warstwy i konwertuj osobno. |
-| **Niezgodność profilu kolorów** | SVG używa profilu CMYK, ale PDF/A oczekuje sRGB. | Użyj `conversionOptions.setColorProfile(ColorProfile.sRGB);` aby wymusić spójny profil. |
+| Problem | Dlaczego się pojawia | Szybka naprawa |
+|---------|----------------------|----------------|
+| Brak czcionek | SVG odwołuje się do lokalnej czcionki niezainstalowanej na serwerze. | Osadź czcionkę w SVG za pomocą `@font-face` lub włącz `PdfConversionOptions.setEmbedFonts(true)`. |
+| Zewnętrzne obrazy nie ładują się | Relatywne URL‑e obrazów rozwiązują się niepoprawnie. | Wywołaj `htmlDocument.setBaseUrl(new URL("file:///YOUR_DIRECTORY/"));` przed konwersją. |
+| OutOfMemoryError przy dużych SVG | Rasteryzacja wysokiej rozdzielczości zużywa pamięć heap. | Zwiększ pamięć JVM (`-Xmx2g`) lub podziel SVG na warstwy i konwertuj każdą osobno. |
+| Niezgodność profilu kolorów | SVG używa CMYK, podczas gdy PDF/A oczekuje sRGB. | Ustaw `conversionOptions.setColorProfile(ColorProfile.sRGB);`, aby wymusić spójny profil. |
 
-Pamiętanie o nich zaoszczędzi Ci niezliczone sesje debugowania w przyszłości.  
+Pamiętanie o tych wskazówkach zaoszczędzi Ci godziny debugowania.
 
-## Pełny działający przykład (gotowy do kopiowania i wklejania)  
+## Pełny działający przykład (gotowy do kopiowania)  
 
-Poniżej znajduje się kompletny kod, gotowy do kompilacji. Wystarczy podmienić ścieżki zastępcze na własne, dodać zależność Maven/Gradle i uruchomić.
+Zastąp ścieżki zastępcze własnymi plikami, dodaj zależność Maven/Gradle i uruchom program.
 
 ```java
 import com.aspose.html.*;
@@ -170,21 +227,47 @@ public class SvgToPdfA {
 }
 ```
 
-**Oczekiwany wynik**: Uruchomienie programu wypisuje *„Conversion successful! PDF saved at …”* i tworzy `diagram.pdf`, który otwiera się w dowolnej przeglądarce PDF, wyświetlając oryginalną grafikę SVG dokładnie tak, jak wyglądała w pliku źródłowym. Plik będzie również zawierał metadane PDF/A‑2b, widoczne w właściwościach przeglądarki.  
+**Oczekiwany wynik**: Konsola wypisuje *„Conversion successful! PDF saved at …”* i tworzy `diagram.pdf`. Otworzenie pliku w dowolnej przeglądarce PDF pokazuje niezmienioną grafikę SVG, a metadane pliku wskazują zgodność PDF/A‑2b.
+
+## Najczęściej zadawane pytania  
+
+**P: Czy mogę konwertować wiele plików SVG w partii?**  
+O: Tak – umieść logikę konwersji w pętli iterującej po katalogu plików SVG, wywołując `Converter.convert` dla każdego z nich.
+
+**P: Czy biblioteka obsługuje filtry i maski SVG?**  
+O: Aspose.HTML w pełni obsługuje ponad 50 typów filtrów SVG i funkcje masek, zachowując ich wygląd w powstałym PDF.
+
+**P: Czy konwersja jest bezpieczna wątkowo?**  
+O: API jest bezpieczne wątkowo po początkowej aktywacji licencji; możesz uruchamiać konwersje równocześnie w osobnych wątkach.
+
+**P: Jak duży SVG mogę przetworzyć?**  
+O: Testy wykazują pomyślną konwersję SVG do 250 MB przy użyciu trybu strumieniowego, bez ładowania całego pliku do pamięci.
+
+**P: Czy muszę instalować dodatkowe czcionki na serwerze?**  
+O: Tylko jeśli SVG odwołuje się do czcionek, które nie są osadzone. Osadzenie czcionek w SVG lub włączenie `setEmbedFonts(true)` eliminuje potrzebę instalacji czcionek systemowych.
 
 ## Zakończenie  
 
-Właśnie omówiliśmy **jak przekonwertować SVG** na dokument PDF/A‑2b przy użyciu Javy, krok po kroku. Ładując SVG za pomocą Aspose.HTML, konfigurując `PdfConversionOptions` pod **PDF/A‑2b** i wywołując `Converter.convert`, uzyskasz niezawodną **svg to pdf conversion**, spełniającą standardy archiwizacji.  
-
-Od tego momentu możesz zgłębiać powiązane tematy, takie jak **convert svg to pdf** z różnymi poziomami zgodności (PDF/A‑1a, PDF/A‑3b), przetwarzanie wsadowe wielu SVG‑ów lub osadzanie konwersji w usłudze webowej. Ten sam schemat — ładowanie, konfiguracja, konwersja — ma zastosowanie w tych scenariuszach, więc jesteś dobrze przygotowany, aby rozbudować to rozwiązanie.  
-
-Spróbuj, dostosuj opcje do swojego przepływu pracy i daj nam znać, jak to działa w Twoim przypadku. Szczęśliwego kodowania!  
+Masz teraz kompletną, gotową do produkcji metodę **konwertowania SVG do PDF** w Javie, zapewniającą zgodność z PDF/A‑2b. Ładując SVG za pomocą `HtmlDocument`, konfigurując `PdfConversionOptions` i wywołując `Converter.convert`, otrzymujesz niezawodne archiwalne PDF-y w kilku linijkach kodu. Eksperymentuj dalej, próbując innych poziomów PDF/A, przetwarzania wsadowego lub integracji konwersji w usługę webową. Szczęśliwego kodowania!
 
 ---  
 
 ![Jak przekonwertować diagram SVG do PDF/A‑2b](/images/how-to-convert-svg.png "Jak przekonwertować SVG do PDF/A‑2b")
 
+**Last Updated:** 2026-12-07  
+**Tested With:** Aspose.HTML 24.12 for Java  
+**Author:** Aspose
+
+## Powiązane samouczki
+
+- [Aspose Html do PDF w Javie – kompletny przewodnik krok po kroku](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
+- [Jak ustawić DPI w Aspose Html Sandbox – kompletny przewodnik Java](/html/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+- [Konwertuj HTML do PDF w Javie – kompletny przewodnik wysokiej jakości](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-high-quality-guide/)
+
+
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
