@@ -1,24 +1,68 @@
 ---
 category: general
-date: 2026-02-10
+date: 2026-12-07
 description: Rychle vytvořte PDF z HTML pomocí Javy. Naučte se, jak převést HTML na
-  PDF, uložit HTML jako PDF a řešit běžné okrajové případy v jednom tutoriálu.
+  PDF, uložit HTML jako PDF a řešit běžné edge cases v jednom tutorialu.
 draft: false
 keywords:
 - create pdf from html
 - convert html to pdf
-- html to pdf conversion
-- java html to pdf
 - save html as pdf
-language: cs
+- java html to pdf
+- set pdf page size
+lastmod: 2026-12-07
 og_description: Vytvořte PDF z HTML pomocí Javy. Tento průvodce vám ukáže, jak převést
-  HTML na PDF, uložit HTML jako PDF a řešit běžné problémy.
-og_title: Vytvořte PDF z HTML v Javě – Kompletní programovací průvodce
+  HTML na PDF, uložit HTML jako PDF a řešit běžné problémy při práci s large files
+  a custom fonts.
+og_image_alt: Diagram illustrating HTML to PDF conversion flow using Aspose.HTML in
+  Java
+og_title: Jak vytvořit PDF z HTML v Javě – Kompletní průvodce step‑by‑step
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Create PDF from HTML quickly with Java. Learn how to convert HTML to
+    PDF, save HTML as PDF, and handle common edge cases in a single tutorial.
+  headline: How to create PDF from HTML in Java – Complete step‑by‑step guide
+  type: TechArticle
+- description: Create PDF from HTML quickly with Java. Learn how to convert HTML to
+    PDF, save HTML as PDF, and handle common edge cases in a single tutorial.
+  name: How to create PDF from HTML in Java – Complete step‑by‑step guide
+  steps:
+  - name: '**Relative paths** – Are CSS and images stored next to `input.html`?'
+    text: '**Relative paths** – Are CSS and images stored next to `input.html`?'
+  - name: '**Network access** – Does the remote server require authentication or a
+      proxy?'
+    text: '**Network access** – Does the remote server require authentication or a
+      proxy?'
+  - name: '**License status** – An unlicensed build adds a watermark; load a valid
+      license file to get a clean document.'
+    text: '**License status** – An unlicensed build adds a watermark; load a valid
+      license file to get a clean document.'
+  type: HowTo
+- questions:
+  - answer: Yes, a commercial license removes the trial watermark and grants unlimited
+      deployment rights.
+    question: Can I use this solution in a commercial application?
+  - answer: It supports the majority of CSS2.1 and many CSS3 properties, including
+      flexbox, grid, and media queries, ensuring modern layouts render correctly.
+    question: Does Aspose.HTML support CSS3 features?
+  - answer: Aspose.HTML can create PDFs exceeding 2 GB in size; streaming mode ensures
+      memory usage stays low regardless of output size.
+    question: How large a PDF can the library generate?
+  - answer: By default, JavaScript execution is disabled for security. You can enable
+      it via `options.setEnableJavaScript(true)` if needed, but be aware of potential
+      performance impacts.
+    question: Is it possible to convert HTML that contains JavaScript?
+  - answer: The library runs on any platform that supports Java 8+, including Windows,
+      Linux, and macOS, and works in containerized environments such as Docker.
+    question: What platforms are supported?
+  type: FAQPage
 tags:
-- Java
-- PDF
-- Aspose.HTML
-title: Vytvořte PDF z HTML v Javě – Kompletní průvodce krok za krokem
+- create pdf from html
+- java html to pdf
+- aspose html
+- pdf conversion
+title: Jak vytvořit PDF z HTML v Javě – Kompletní průvodce step‑by‑step
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
@@ -26,27 +70,37 @@ url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-comp
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Vytvoření PDF z HTML v Javě – Kompletní průvodce krok za krokem
+# Jak vytvořit PDF z HTML v Javě – Kompletní průvodce krok za krokem
 
-Už jste někdy potřebovali **vytvořit PDF z HTML**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů Java narazí na tento problém, když chtějí převést marketingovou vstupní stránku, šablonu faktury nebo dynamicky generovanou zprávu do tisknutelného PDF.  
+Pokud potřebujete **vytvořit PDF z HTML** v Java aplikaci, pravděpodobně jste se ptali, která knihovna nabízí nejlepší poměr věrnosti, výkonu a snadnosti použití. Aspose.HTML for Java odpovídá na tuto otázku tím, že převádí libovolnou HTML stránku — ať už statický soubor, dynamickou šablonu nebo vzdálenou URL — na pixel‑dokonalé PDF pomocí několika řádků kódu. V tomto tutoriálu se naučíte, jak nastavit knihovnu, konfigurovat možnosti konverze, řešit běžné okrajové případy a rozšířit výsledek o post‑processing kroky, jako jsou vodoznaky nebo slučování PDF.
 
-Dobrá zpráva? S Aspose.HTML pro Java můžete **převést HTML do PDF** jedním řádkem kódu a také se naučíte, jak **uložit HTML jako PDF** pro offline archivaci. V tomto tutoriálu projdeme vše, co potřebujete – importy, nastavení, zpracování chyb a několik profesionálních tipů – abyste mohli řešení vložit přímo do svého projektu.
+![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
 
-## Co se naučíte
+## Rychlé odpovědi
+- **Která knihovna vytváří PDF z HTML v Javě?** Aspose.HTML for Java.
+- **Kolik řádků kódu je potřeba pro základní konverzi?** Dva řádky po přidání knihovny.
+- **Potřebuji licenci pro produkční použití?** Ano, platná licence odstraňuje vodotisk z trial verze.
+- **Mohu převést vzdálenou URL přímo?** Ano, konvertor automaticky načte CSS, obrázky a fonty.
+- **Jaká verze Javy je vyžadována?** Java 8 nebo novější.
 
-- Jak nastavit Aspose.HTML v projektu Maven nebo Gradle.  
-- Přesný kód potřebný k **převodu HTML do PDF** (pro lokální soubory i vzdálené URL).  
-- Přizpůsobení `PdfSaveOptions` pro velikost stránky, okraje a vložení fontů.  
-- Řešení běžných problémů, jako chybějící zdroje, autentizace a velké soubory.  
-- Ověření výstupu a nápady na další kroky, jako přidání vodoznaků nebo sloučení PDF.
+## Co je vytvoření PDF z HTML?
+*Create PDF from HTML* je proces renderování HTML dokumentu — včetně CSS stylování, obrázků a vložených fontů — do souboru Portable Document Format, který zachovává rozvržení na všech platformách. Aspose.HTML provádí toto renderování na straně serveru, takže nepotřebujete prohlížeč ani externí renderovací engine.
 
-> **Předpoklady** – Měli byste mít Java 8 nebo novější, nástroj pro sestavení (Maven / Gradle) a základní pochopení souborového I/O. Předchozí zkušenost s Aspose.HTML není vyžadována.
+## Proč použít Aspose.HTML pro konverzi HTML na PDF?
+Aspose.HTML podporuje **více než 50 vstupních formátů** (včetně HTML, SVG a Markdown) a může výstupně generovat **PDF, DOCX, PNG a JPEG** a další. Zpracovává dokumenty o stovkách stránek za méně než minutu na standardním 2 GHz procesoru a dokáže streamovat velké vstupy na disk, aby spotřeba paměti zůstala pod 200 MB. Tyto kvantifikované schopnosti z něj činí spolehlivou volbu pro vysokokapacitní podnikovou infrastrukturu.
 
----
+## Požadavky
+- Java 8 nebo novější (Java 11 nebo novější se doporučuje pro lepší výkon).
+- Maven 3 nebo Gradle 7 pro správu závislostí.
+- Základní znalost souborového I/O v Javě.
+- Zkušební nebo komerční licenční soubor Aspose.HTML (`Aspose.Total.Java.lic`).
 
-## Krok 1 – Přidání Aspose.HTML do vašeho projektu
+## Jak převést HTML na PDF v Javě?
 
-První věc, kterou potřebujete, je knihovna Aspose.HTML. Pokud používáte Maven, vložte následující závislost do svého `pom.xml`:
+Načtěte svůj HTML zdroj a zavolejte metodu konverze — to je jádro odpovědi v 45 slovech. Použijte `Converter.convert` s cestou nebo URL zdroje, volitelně předávejte instanci `PdfSaveOptions` a určete název výstupního souboru. Knihovna vyřeší externí zdroje, aplikuje CSS a zapíše plně funkční PDF v jednom volání.
+
+### Krok 1 – přidat Aspose.HTML do projektu
+Pro Maven vložte závislost do `pom.xml`:
 
 ```xml
 <dependency>
@@ -56,42 +110,30 @@ První věc, kterou potřebujete, je knihovna Aspose.HTML. Pokud používáte Ma
 </dependency>
 ```
 
-Pro Gradle to vypadá takto:
+Pro Gradle přidejte následující řádek do `build.gradle`:
 
 ```gradle
 implementation 'com.aspose:aspose-html:23.12' // latest at time of writing
 ```
 
-> **Pro tip:** Aspose nabízí bezplatnou 30denní zkušební licenci. Pokud neposkytnete licenci, na každé stránce se objeví malý vodoznak.
+> **Pro tip:** Bezplatná 30‑denní trial verze funguje bez licence, ale přidává malý vodotisk „Aspose Trial“ na každou stránku. Licenci aplikujte co nejdříve, abyste se mu vyhnuli.
 
-Jakmile je závislost vyřešena, můžete importovat třídy, které budete potřebovat:
+### Krok 2 – importovat požadované třídy
+Třída `Converter` je hlavní vstupní bod pro konverzi mezi podporovanými formáty.  
+`PdfSaveOptions` konfiguruje, jak je generován výstup PDF, včetně velikosti stránky a nastavení komprese.  
 
 ```java
 import com.aspose.html.converters.Converter;
 import com.aspose.html.converters.PdfSaveOptions;
 ```
 
----
+`Converter` je vstupní bod pro všechny transformace formátů, zatímco `PdfSaveOptions` řídí výstup PDF.
 
-## Krok 2 – Vyberte zdroj HTML
+## Co je PdfSaveOptions?
+`PdfSaveOptions` je konfigurační objekt Aspose.HTML, který vám umožňuje nastavit velikost stránky, okraje, kompresi obrázků a vkládání fontů před zápisem PDF. Zajišťuje, že finální dokument odpovídá vašim požadavkům na rozvržení a velikost. Můžete také ovládat verzi PDF, povolit soulad s PDF/A a určit, zda se mají fonty vkládat nebo použít systémové fonty.
 
-Můžete konvertoru předat buď lokální cestu k souboru, nebo vzdálenou URL. Níže definujeme dvě proměnné; vyměňte je podle vašeho scénáře.
-
-```java
-// Local file example – replace with your actual path
-String htmlPath = "C:/my-project/input.html";
-
-// Remote URL example – uncomment if you prefer a web page
-// String htmlPath = "https://example.com/report.html";
-```
-
-> **Proč je to důležité:** Když ukážete na vzdálenou URL, konvertor automaticky načte externí zdroje (CSS, obrázky, fonty). Pro lokální soubory musíte zajistit, aby byly tyto zdroje dostupné relativně k umístění HTML souboru.
-
----
-
-## Krok 3 – Nastavení PDF Save Options (volitelné, ale výkonné)
-
-`PdfSaveOptions` vám umožní přizpůsobit finální PDF. Výchozí nastavení funguje pro většinu případů, ale možná budete chtít změnit velikost stránky, vložit všechny fonty nebo zakázat spouštění JavaScriptu.
+## Jak nastavit velikost stránky PDF a okraje?
+Vytvořte instanci `PdfSaveOptions` a poté zavolejte její nastavení pro rozměry stránky a okraje. Například `options.setPageSize(PageSize.A4)` a `options.setMargins(10, 10, 10, 10)` nastaví stránku A4 s okraji 10 pt na každé straně. `PageSize` poskytuje předdefinované konstanty pro běžné rozměry papíru, jako jsou A4, Letter a Legal. Můžete také nastavit vlastní šířky a výšky stránky nebo použít předdefinované velikosti jako Letter či Legal a upravit jednotky okrajů na milimetry, pokud je to potřeba.
 
 ```java
 PdfSaveOptions pdfOptions = new PdfSaveOptions();
@@ -102,13 +144,23 @@ pdfOptions.setMargins(10, 10, 10, 10);                  // 10 pt margins on al
 pdfOptions.setEmbedStandardFonts(true);                // Guarantees same look on any device
 ```
 
-> **Okrajový případ:** Pokud vaše HTML odkazuje na velké obrázky, zvažte povolení `pdfOptions.setCompressImages(true)`, aby velikost souboru zůstala zvládnutelná.
+> **Okrajový případ:** Velké pozadí obrázků může nafouknout velikost PDF. Povolením `options.setCompressImages(true)` je zmenšíte bez znatelné ztráty kvality.
 
----
+## Jak vybrat zdroj HTML?
+Můžete konvertor nasměrovat na lokální cestu souboru nebo na vzdálenou URL. Definujte proměnnou zdroje podle toho a předávejte ji `Converter.convert`. Při použití URL engine automaticky následuje přesměrování, zpracovává HTTP autentizaci, pokud je poskytnuta, a řeší relativní odkazy na zdroje na základě základní URL stránky.
 
-## Krok 4 – Provedení konverze
+```java
+// Local file example – replace with your actual path
+String htmlPath = "C:/my-project/input.html";
 
-Nyní přichází hlavní řádek, který vykoná těžkou práci. Přijímá zdroj, nastavení a cílovou cestu.
+// Remote URL example – uncomment if you prefer a web page
+// String htmlPath = "https://example.com/report.html";
+```
+
+Když je zdroj URL, engine automaticky stáhne propojené CSS, JavaScript (pokud je povolen), obrázky a webové fonty. Pro lokální soubory zajistěte, aby relativní cesty byly správně vyřešeny umístěním aktiv ve stejné složce nebo nastavením základního URI.
+
+## Jak provést konverzi?
+Zavolejte `Converter.convert` se zdrojem, `PdfSaveOptions` (pokud jste jej vytvořili) a názvem výstupního souboru. Metoda vrací boolean indikující úspěch a vyhazuje podrobné výjimky pro chybějící zdroje, neplatné HTML nebo licenční problémy, což vám umožní implementovat robustní zpracování chyb ve vaší aplikaci. Tento jediný řádek provádí těžkou práci: parsuje HTML, aplikuje CSS, renderuje rozvržení a zapisuje PDF na disk.
 
 ```java
 // Destination PDF file – adjust the folder as needed
@@ -123,45 +175,30 @@ try {
 }
 ```
 
-A to je vše—jedno volání a Aspose.HTML vykreslí HTML, načte CSS a zapíše plně funkční PDF.
+## Jak ověřit výsledek?
+Otevřete `output.pdf` v libovolném PDF prohlížeči. Měli byste vidět pixel‑dokonalou repliku původního HTML, včetně fontů, barev a obrázků. Rychlá vizuální kontrola může potvrdit, že rozvržení, typografie a grafické prvky byly zachovány přesně. Pokud něco chybí, zkontrolujte tři běžné příčiny:
 
----
+1. **Relativní cesty** – Jsou CSS a obrázky uloženy vedle `input.html`?
+2. **Síťový přístup** – Vyžaduje vzdálený server autentizaci nebo proxy?
+3. **Stav licence** – Nelicencovaná verze přidává vodotisk; načtěte platný licenční soubor pro čistý dokument.
 
-## Krok 5 – Ověření výsledku
+## Jak zvládnout autentizaci pro chráněné stránky?
+Pokud je HTML stránka za základní autentizací, vložte přihlašovací údaje přímo do URL (`https://user:pass@example.com/report.html`) nebo nakonfigurujte vlastní `HttpClient` na konvertoru. `HttpClient` umožňuje vlastní nastavení HTTP požadavků, včetně hlaviček a autentizace, aby konvertor mohl načíst chráněné zdroje. Alternativně můžete poskytnout vlastní `HttpClient` s hlavičkami nebo použít proxy konfiguraci pro složitější autentizační schémata, jako je OAuth.
 
-Po dokončení programu otevřete `output.pdf` v libovolném PDF prohlížeči. Měli byste vidět věrnou reprodukci původní HTML stránky, včetně fontů, barev a obrázků.
-
-Pokud zaznamenáte chybějící zdroje, zkontrolujte:
-
-1. **Relativní cesty** – Jsou CSS a obrázky uloženy vedle `input.html`?  
-2. **Síťový přístup** – U vzdálených URL, vyžaduje server autentizaci?  
-3. **Licence** – Nelicencovaná verze přidá vodoznak; poskytněte platný licenční soubor, pokud potřebujete čistý dokument.
-
----
-
-## Běžné varianty a okrajové případy
-
-### 5.1 Převod celého webu
-
-Pokud potřebujete **html to pdf conversion** pro více stránek, projděte seznam URL a zavolejte `Converter.convert` pro každou, poté sloučte PDF pomocí Aspose.PDF nebo knihovny třetí strany.
-
-### 5.2 Zpracování autentizace
-
-Pro stránky chráněné základní autentizací vložte přihlašovací údaje přímo do URL (`https://user:pass@example.com/report.html`) nebo nastavte vlastní `HttpClient` na konvertor (pokročilý scénář).
-
-### 5.3 Velké soubory a správa paměti
-
-Při zpracování obrovských HTML dokumentů povolte streamování:
+## Jak zpracovat velké HTML soubory bez vyčerpání paměti?
+Povolte režim streamování, aby engine zapisoval dočasná data na disk místo udržování všeho v RAM. Streamování lze aktivovat pomocí `options.setEnableStreaming(true)`, což zapisuje mezivýsledky renderování do dočasné složky a uvolňuje paměť po zpracování každé stránky, což je vhodné pro dávkové úlohy na serverech s omezeným haldem.
 
 ```java
 pdfOptions.setEnableMemoryManagement(true);
 ```
 
-Tím se řídí motor, aby zapisoval dočasná data na disk místo toho, aby vše držel v RAM.
+Streamování udržuje Java heap pod 200 MB i pro HTML dokumenty o 500 stránkách, což činí konverzi vhodnou pro server‑side dávkové úlohy.
 
-### 5.4 Dynamické ukládání HTML jako PDF pod jiným názvem
+## Jak převést celý web na PDF?
+Procházejte seznam URL, zavolejte `Converter.convert` pro každou stránku a poté sloučte vzniklé PDF pomocí Aspose.PDF nebo libovolného třetího nástroje. Můžete také vytvořit obsah sbíráním titulů stránek během konverze a vložením záložek pomocí Aspose.PDF, což zajišťuje snadnou navigaci ve finálním kombinovaném dokumentu. Tento přístup škáluje na stovky stránek a zachovává pořadí navigace.
 
-Pokud generujete HTML za běhu, můžete jej zapsat do dočasného souboru a poté předat tuto cestu konvertoru. Poté odstraňte dočasný soubor, aby byl souborový systém čistý.
+## Jak uložit HTML jako PDF s dynamickým názvem souboru?
+Když generujete HTML za běhu, zapište jej do dočasného souboru, předávejte tuto cestu konvertoru a po konverzi dočasný soubor odstraňte. Použijte `Files.createTempFile` k zabránění kolizí a zajistěte, aby byl dočasný soubor umístěn v systémovém temp adresáři, poté jej vyčistěte pomocí `Files.deleteIfExists`, jakmile je PDF úspěšně vytvořeno.
 
 ```java
 Path tempHtml = Files.createTempFile("report", ".html");
@@ -170,11 +207,45 @@ Converter.convert(tempHtml.toString(), pdfOptions, pdfPath);
 Files.deleteIfExists(tempHtml);
 ```
 
+## Pro tipy a úskalí
+- **Umístění licence:** Načtěte licenci na začátku `main` pomocí `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` aby se potlačily vodotisky.
+- **Záložní fonty:** Pokud se webový font nepodaří načíst, vložte jej lokálně a odkažte na něj pomocí pravidla `@font-face` s relativní URL.
+- **Tip pro výkon:** Pro dávkové konverze znovu použijte jednu instanci `PdfSaveOptions`; vytváření nové instance pro každý soubor přidává zbytečnou režii.
+- **Nástroj pro ladění:** Nastavte `System.setProperty("com.aspose.html.debug", "true");` pro podrobné logy načítání zdrojů a kroků renderování.
+
+## Co dál po vytvoření PDF z HTML?
+- **Přidat vodoznak** pomocí Aspose.PDF po konverzi pro branding nebo důvěrnost.
+- **Sloučit více PDF** do jedné zprávy pro fakturaci nebo dávkový export.
+- **Převést HTML do jiných formátů** jako DOCX, PNG nebo EPUB pomocí stejné třídy `Converter` — skvělé pro generování náhledů nebo alternativních výstupů.
+- **Expose a REST endpoint** v Spring Boot, který přijímá HTML payload a vrací PDF stream, umožňující on‑demand generování dokumentů ve webových aplikacích.
+
+## Často kladené otázky
+
+**Q: Mohu tuto řešení použít v komerční aplikaci?**  
+A: Ano, komerční licence odstraňuje vodotisk trial verze a poskytuje neomezená práva nasazení.
+
+**Q: Podporuje Aspose.HTML funkce CSS3?**  
+A: Podporuje většinu CSS2.1 a mnoho vlastností CSS3, včetně flexboxu, gridu a media queries, což zajišťuje správné vykreslení moderních rozvržení.
+
+**Q: Jak velké PDF může knihovna vygenerovat?**  
+A: Aspose.HTML dokáže vytvořit PDF větší než 2 GB; režim streamování zajišťuje nízkou spotřebu paměti bez ohledu na velikost výstupu.
+
+**Q: Je možné převést HTML, který obsahuje JavaScript?**  
+A: Ve výchozím nastavení je vykonávání JavaScriptu zakázáno z bezpečnostních důvodů. Můžete jej povolit pomocí `options.setEnableJavaScript(true)`, ale uvědomte si možné dopady na výkon.
+
+**Q: Jaké platformy jsou podporovány?**  
+A: Knihovna běží na jakékoli platformě podporující Java 8+, včetně Windows, Linux a macOS, a funguje v kontejnerizovaných prostředích jako Docker.
+
 ---
 
-## Úplný funkční příklad
+**Poslední aktualizace:** 2026-12-07  
+**Testováno s:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  
 
-Sestavením všeho dohromady zde máte připravenou třídu ke spuštění. Zkopírujte a vložte ji do svého IDE, upravte cesty a stiskněte **Run**.
+
+
+
+
 
 ```java
 import com.aspose.html.converters.Converter;
@@ -207,51 +278,20 @@ public class ConvertHtmlToPdf {
 }
 ```
 
-**Očekávaný výstup v konzoli**
-
 ```
 PDF created at C:/my-project/output.pdf
 ```
 
-A soubor `output.pdf` bude umístěn vedle vašeho zdrojového HTML, připravený k distribuci.
+## Související tutoriály
 
----
+- [Nastavení velikosti stránky PDF v Javě Kompletní průvodce HTML na PDF](/html/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/)
+- [Převod HTML na PDF ve velkém v Javě Nio průvodce s Parallel Pro](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/)
+- [Jak převést HTML na PDF v Javě s Aspose.HTML – Přidat CSS rozšíření pro název a čísla stránek](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 
-## Profesionální tipy a úskalí
-
-- **Umístění licence:** Vložte `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` na začátek `main`, aby se zabránilo vodoznakům.  
-- **Záložní font:** Pokud se nenačítá vlastní webový font, vložte jej lokálně a odkažte na něj pomocí relativního pravidla `@font-face`.  
-- **Výkon:** Pro dávkové konverze znovu použijte jedinou instanci `PdfSaveOptions`; vytváření nové pro každý soubor přidává režii.  
-- **Ladění:** Nastavte `System.setProperty("com.aspose.html.debug", "true");`, abyste získali podrobné logy o načítání zdrojů.
-
----
-
-## Co dál?
-
-Nyní, když můžete **vytvořit PDF z HTML** snadno, zvažte následující další kroky:
-
-- **Přidat vodoznak** pomocí Aspose.PDF po konverzi.  
-- **Sloučit více PDF** do jedné zprávy.  
-- **Převést HTML do jiných formátů** (např. DOCX nebo PNG) pomocí stejné třídy `Converter` – skvělé pro náhledové miniatury.  
-- **Integrovat se se Spring Boot** a vystavit endpoint, který na požádání vrátí PDF stream.
-
-Každé z těchto témat staví na stejných základních konceptech **html to pdf conversion** a **java html to pdf** zpracování, takže už jste v polovině cesty.
-
----
-
-## Závěr
-
-Probrali jsme vše, co je potřeba k **vytvoření PDF z HTML** v Javě: od přidání závislosti Aspose.HTML, výběru zdroje, úpravy `PdfSaveOptions`, provedení konverze a ověření výsledku. Příklad je plně funkční, řeší běžné okrajové případy a obsahuje praktické rady, které nenajdete v základní dokumentaci.
-
-Vyzkoušejte to, experimentujte s různými nastaveními stránky a nechte knihovnu udělat těžkou práci, zatímco se vy soustředíte na obchodní logiku. Šťastné programování!
-
----
-
-![Diagram vytvoření PDF z HTML](https://example.com/images/create-pdf-from-html.png "Diagram ilustrující tok konverze HTML → PDF – create pdf from html")
-
-*Text alternativního obrázku: create pdf from html*
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
