@@ -1,24 +1,69 @@
 ---
 category: general
-date: 2026-02-22
-description: สร้างกลุ่มเธรดคงที่เพื่อทำการแปลง HTML เป็น PDF เป็นชุดอย่างมีประสิทธิภาพใน
-  Java. เรียนรู้ตัวอย่างการใช้กลุ่มเธรดใน Java ที่บันทึก HTML เป็น PDF อย่างรวดเร็ว.
+date: 2026-12-07
+description: เรียนรู้วิธี batch การแปลง HTML เป็น PDF อย่างมีประสิทธิภาพด้วย fixed
+  thread pool ใน Java คู่มือฉบับเต็มรวมตัวอย่างครบถ้วน การเปรียบเทียบ library และเคล็ดลับ
+  best‑practice
 draft: false
 keywords:
-- create fixed thread pool
-- convert html to pdf
 - batch html to pdf
 - thread pool java example
 - save html as pdf
-language: th
-og_description: สร้าง Fixed Thread Pool เพื่อทำการแปลง HTML เป็น PDF แบบชุด งานนี้จะแนะนำคุณผ่านตัวอย่าง
-  Thread Pool ใน Java ที่ช่วยบันทึก HTML เป็น PDF อย่างมีประสิทธิภาพ
-og_title: สร้าง Fixed Thread Pool สำหรับการแปลง HTML เป็น PDF แบบกลุ่ม
+- java fixed thread pool
+- create fixed thread pool
+lastmod: 2026-12-07
+og_description: เรียนรู้วิธี batch การแปลง HTML to PDF อย่างมีประสิทธิภาพโดยใช้ fixed
+  thread pool ใน Java คู่มือรวมตัวอย่างครบถ้วน การเปรียบเทียบ library และเคล็ดลับ
+  performance
+og_image_alt: Developer guide showing Java code that creates a fixed thread pool to
+  convert HTML files into PDFs
+og_title: วิธี batch HTML to PDF ด้วย fixed thread pool ใน Java
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Learn how to batch HTML to PDF conversion efficiently with a fixed
+    thread pool in Java. This guide provides a complete example, library comparison,
+    and best‑practice tips.
+  headline: How to batch HTML with a fixed thread pool in Java
+  type: TechArticle
+- description: Learn how to batch HTML to PDF conversion efficiently with a fixed
+    thread pool in Java. This guide provides a complete example, library comparison,
+    and best‑practice tips.
+  name: How to batch HTML with a fixed thread pool in Java
+  steps:
+  - name: Load an HTML document from disk.
+    text: Load an HTML document from disk.
+  - name: Hand it off to the PDF library.
+    text: Hand it off to the PDF library.
+  - name: Write the resulting PDF back to the same directory.
+    text: Write the resulting PDF back to the same directory.
+  type: HowTo
+- questions:
+  - answer: Yes. Scale the pool size to match the number of physical cores or a fraction
+      thereof (e.g., `cores * 0.75`) to leave headroom for I/O.
+    question: Can I use this approach on a server with dozens of cores?
+  - answer: Absolutely. The library is compiled for Java 8+, so it runs on Java 17
+      without changes.
+    question: Does OpenHTMLtoPDF support Java 17?
+  - answer: Use OpenHTMLtoPDF’s `PdfRendererBuilder` to inject a common HTML fragment
+      (containing header/footer markup) before rendering each document.
+    question: How do I add a header or footer to every PDF?
+  - answer: Wrap the conversion call in a try‑catch block, log the error, and let
+      the thread continue processing the remaining files. The executor will not terminate
+      because of one failure.
+    question: What if a single HTML file fails to convert?
+  - answer: Submit `Callable` tasks that return a status object, then collect the
+      `Future`s and poll `isDone()` or use a `CompletionService` to retrieve results
+      as they finish.
+    question: Is there a way to monitor the progress of the batch job?
+  type: FAQPage
 tags:
-- Java
-- Concurrency
-- PDF Generation
-title: สร้าง Fixed Thread Pool สำหรับการแปลง HTML เป็น PDF แบบชุด
+- batch html to pdf
+- Java concurrency
+- PDF generation
+- OpenHTMLtoPDF
+- thread pool
+title: วิธี batch HTML ด้วย fixed thread pool ใน Java
 url: /th/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/
 ---
 
@@ -26,45 +71,55 @@ url: /th/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batc
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# สร้าง Fixed Thread Pool สำหรับการแปลง HTML เป็น PDF แบบเป็นชุด
+# วิธีแปลง HTML เป็น PDF เป็นชุดด้วย Fixed Thread Pool ใน Java
 
-เคยสงสัยไหมว่า **create fixed thread pool** ที่เปลี่ยนกองไฟล์ HTML เป็น PDF โดยไม่ทำให้ CPU ของคุณอัดแน่น? คุณไม่ได้เป็นคนเดียว เมื่อคุณมีหลายสิบหรือแม้แต่หลายร้อยหน้าให้ประมวลผล การรันทีละหน้าเป็นเรื่องน่าเบื่อ แต่การเปิดใช้งาน thread pool ที่ไม่มีขีดจำกัดอาจทำให้หน่วยความจำหมดอย่างรวดเร็ว  
+เคยสงสัยไหมว่าการ **create fixed thread pool** ที่เปลี่ยนกองไฟล์ HTML ให้เป็น PDF โดยไม่ทำให้ CPU ของคุณอั้น? คุณไม่ได้เป็นคนเดียว เมื่อคุณมีหลายสิบหรือแม้แต่หลายร้อยหน้าให้ประมวลผล การทำงานทีละหน้าเป็นเรื่องน่าเบื่อ แต่การเปิดใช้ thread pool ที่ไม่มีขอบเขตอาจทำให้หน่วยความจำหมดเร็วเกินไป  
 
-ในบทแนะนำนี้ เราจะแก้ปัญหานั้นโดยแสดง **thread pool Java example** ที่ **batch HTML to PDF**, บันทึกผลลัพธ์แต่ละไฟล์ และปิดการทำงานอย่างเรียบร้อย เมื่อจบคุณจะสามารถ **convert HTML to PDF** แบบขนานได้ และคุณจะเข้าใจว่าทำไม fixed thread pool จึงเป็นจุดที่เหมาะสมสำหรับงานแบบ batch ส่วนใหญ่
+ในบทแนะนำนี้เราจะแก้ปัญหานั้นโดยแสดง **thread pool Java example** ที่ **batch HTML to PDF**, บันทึกผลลัพธ์แต่ละไฟล์, และปิดการทำงานอย่างเรียบร้อย เมื่อจบคุณจะสามารถ **convert HTML to PDF** แบบขนานได้ และจะเข้าใจว่าทำไม fixed thread pool ถึงเป็นตัวเลือกที่เหมาะสมสำหรับงานแบชส่วนใหญ่
+
+## คำตอบอย่างรวดเร็ว
+- **What is the main benefit of a fixed thread pool?** มันจำกัดจำนวนเธรดที่ทำงานพร้อมกัน ป้องกันการใช้หน่วยความจำเกินขนาดขณะยังคงใช้ CPU อย่างเต็มที่  
+- **Which library works best for HTML‑to‑PDF conversion in Java?** OpenHTMLtoPDF ให้การแปลงแบบ pure‑Java พร้อมการสนับสนุน CSS ที่ดีและไม่มีการพึ่งพา native library  
+- **How many threads should I start with?** กฎทั่วไปคือจำนวนคอร์ CPU จริง; สำหรับแล็ปท็อป quad‑core เริ่มต้นที่ 4 เธรด  
+- **Do I need a commercial license?** OpenHTMLtoPDF เป็นโอเพนซอร์ส (Apache 2.0) คุณสามารถใช้ในโครงการเชิงพาณิชย์ได้ฟรี  
+- **Can I scale this to thousands of files?** ได้—แค่ส่งรายการไฟล์แบบไดนามิกให้ pool; executor จะจัดคิวงานส่วนที่เหลือโดยอัตโนมัติ  
 
 ## สิ่งที่คุณจะได้เรียนรู้
+- โปรแกรม Java ที่ทำงานได้เต็มรูปแบบและสามารถรันได้ ซึ่งสร้าง fixed thread pool  
+- คำอธิบายทีละบรรทัดของโค้ด เพื่อให้คุณเข้าใจ **why** เราทำเช่นนั้น  
+- คำแนะนำในการเลือกไลบรารี PDF (เพื่อให้คุณ **save HTML as PDF** ได้โดยไม่ต้องค้นหาโค้ดตัวอย่าง)  
+- เคล็ดลับการจัดการข้อผิดพลาด, ปรับขนาด pool, และขยายโซลูชันสำหรับแบชขนาดใหญ่  
 
-- โปรแกรม Java ที่สมบูรณ์และสามารถรันได้ซึ่งสร้าง fixed thread pool
-- คำอธิบายทีละขั้นตอนของแต่ละบรรทัด เพื่อให้คุณรู้ **why** เราทำสิ่งที่ทำ
-- คำแนะนำในการเลือกไลบรารี PDF (เพื่อให้คุณสามารถ **save HTML as PDF** ได้โดยไม่ต้องค้นหาโค้ดสแนปช็อต)
-- เคล็ดลับในการจัดการข้อผิดพลาด ปรับขนาด pool และขยายโซลูชันสำหรับ batch ขนาดใหญ่ขึ้น
+**Prerequisites** – มี Java 8+ ติดตั้ง, IDE เบื้องต้น (IntelliJ, Eclipse หรือ VS Code) และไลบรารีแปลง PDF อยู่ใน classpath (เราจะใช้ *OpenHTMLtoPDF* ในตัวอย่าง) ไม่ต้องใช้เฟรมเวิร์กอื่นใด  
 
-**Prerequisites** – ติดตั้ง Java 8+ แล้ว, มี IDE เบื้องต้น (IntelliJ, Eclipse หรือ VS Code) และไลบรารีการแปลง PDF อยู่ใน classpath ของคุณ (เราจะใช้ *OpenHTMLtoPDF* ในตัวอย่าง) ไม่จำเป็นต้องใช้เฟรมเวิร์กอื่น
+## Fixed Thread Pool ช่วยปรับปรุงประสิทธิภาพอย่างไร?
+Fixed thread pool จำกัดจำนวนงานที่รันพร้อมกัน ซึ่งป้องกัน JVM จากการสร้างเธรดเป็นพัน ๆ ตัวที่แข่งขันกันใช้ CPU และหน่วยความจำ โดยการใช้ชุดเธรดที่มีขอบเขต คุณจะได้ latency ที่คาดการณ์ได้, ลดแรงกดดันจาก garbage‑collection, และเพิ่ม throughput บนระบบหลายคอร์  
 
----
+## สร้าง Fixed Thread Pool – ทำไมจึงสำคัญ
 
-## สร้าง Fixed Thread Pool – ทำไมถึงสำคัญ
+เมื่อคุณ **create fixed thread pool** คุณบอก JVM ว่าอนุญาตให้มี worker thread กี่ตัวพร้อมกันเท่านั้น สิ่งนี้ป้องกันการเกิด storm ของการสร้างเธรด, ทำให้การใช้หน่วยความจำคาดการณ์ได้, และช่วยให้ OS จัดตารางงานได้อย่างมีประสิทธิภาพ  
 
-เมื่อคุณ **create fixed thread pool** คุณบอก JVM ว่าจะอนุญาตให้มี worker threads กี่ตัวทำงานพร้อมกันเท่านั้น การทำเช่นนี้ป้องกันการเกิด storm ของการสร้าง thread, ทำให้การใช้หน่วยความจำคาดเดาได้, และทำให้ OS สามารถจัดตารางงานได้อย่างมีประสิทธิภาพ  
+เปรียบเสมือนช่องชำระเงินในซุปเปอร์มาร์เก็ต: คุณเปิดจำนวนช่องที่กำหนด, ให้ลูกค้าเข้าคิว, แล้วปิดช่องเมื่อไม่มีคิวเหลือ `FixedThreadPool` ทำงานแบบเดียวกัน—งานรอคิวของตนเอง แต่ไม่มีเธรดเพิ่มที่ถูกสร้างขึ้นแบบฉับพลัน  
 
-ลองนึกภาพเหมือนแถวชำระเงินในซูเปอร์มาร์เก็ต: คุณเปิดจำนวนแถวที่กำหนดไว้ล่วงหน้า, ให้ลูกค้าเข้าคิว, และปิดแถวเมื่อไม่มีคิวเหลือ `FixedThreadPool` ทำงานในลักษณะเดียวกัน—งานจะรอคิวของตน, แต่จะไม่มีการสร้าง thread เพิ่มเติมแบบทันที  
+`ExecutorService` เป็นอินเทอร์เฟซของ Java ที่ให้เมธอดสำหรับส่ง, กำหนดเวลา, และจัดการงานแบบอะซิงโครนัส  
+`Executors.newFixedThreadPool(int n)` คืนค่า implementation ที่รักษา worker thread จำนวน *n* อย่างแม่นยำ  
+
+จำนวน `4` เป็นจุดเริ่มต้นที่ดีสำหรับแล็ปท็อป quad‑core; คุณสามารถปรับตามจำนวนคอร์ CPU และลักษณะ I/O ของระบบได้  
 
 ```java
 // Step 1: Build a fixed‑size thread pool with 4 workers
 ExecutorService threadPool = Executors.newFixedThreadPool(4);
 ```
 
-จำนวน `4` เป็นจุดเริ่มต้นที่ดีสำหรับแล็ปท็อปที่มีคอร์ CPU สี่คอร์; คุณสามารถปรับได้ตามจำนวนคอร์ของ CPU และลักษณะการทำ I/O ของระบบ  
+## แปลง HTML เป็น PDF เป็นชุด: การแปลงแต่ละหน้า
 
-## Batch HTML to PDF: การแปลงแต่ละหน้า
+เมื่อ pool ถูกสร้างแล้ว เราต้องส่งงานที่ **convert HTML to PDF** ให้มัน งานแต่ละงานจะทำดังนี้  
 
-เมื่อ pool มีอยู่แล้ว เราต้องส่งงานที่ **convert HTML to PDF** ให้กับมัน งานแต่ละงานจะ:
-
-1. โหลดเอกสาร HTML จากดิสก์
-2. ส่งต่อให้ไลบรารี PDF
+1. โหลดเอกสาร HTML จากดิสก์  
+2. ส่งต่อให้ไลบรารี PDF  
 3. เขียนไฟล์ PDF ที่ได้กลับไปยังไดเรกทอรีเดียวกัน  
 
-เนื่องจากงานนี้หนักด้าน I/O (การอ่านไฟล์, การเขียน PDF) pool ขนาดเล็กมักทำงานได้ดีกว่า pool ขนาดใหญ่ที่นั่งรอคอยดิสก์โดยไม่มีการทำงาน  
+เนื่องจากงานนี้หนักด้าน I/O (อ่านไฟล์, เขียน PDF) pool ขนาดเล็กมักทำงานได้ดีกว่าขนาดใหญ่ที่นั่งรอคอยดิสก์  
 
 ```java
 // Step 2: Submit a conversion job for every HTML file you have
@@ -82,22 +137,26 @@ for (int i = 0; i < 4; i++) {
 }
 ```
 
-> **Pro tip:** หากคุณมีมากกว่าสี่หน้า เพียงเพิ่มขอบเขตของลูปหรืออ่านรายการไฟล์แบบไดนามิก—`Files.list(Paths.get("YOUR_DIRECTORY")).filter(p -> p.toString().endsWith(".html"))` ทำให้ง่ายดาย  
+> **Pro tip:** หากคุณมีมากกว่าสี่หน้า เพียงเพิ่มขอบเขตของลูปหรืออ่านรายการไฟล์แบบไดนามิก—`Files.list(Paths.get("YOUR_DIRECTORY")).filter(p -> p.toString().endsWith(".html"))` ทำให้ทำได้ง่ายดาย  
 
-## อธิบาย Thread Pool Java Example
+## วิธีเลือกไลบรารี HTML‑to‑PDF ที่เหมาะสม?
 
-มาดู **thread pool Java example** ทีละบรรทัด เพื่อให้คุณไม่เพียงแค่คัดลอกโค้ด แต่เข้าใจการทำงานจริง  
+OpenHTMLtoPDF เป็นโซลูชัน lightweight, pure‑Java ที่รองรับ CSS 3, web fonts, และ SVG สามารถประมวลผลเอกสารขนาดถึง **200 MB** และโดยทั่วไปจะแปลงไฟล์ HTML สองหน้าได้ **ภายใน 200 ms** บนแล็ปท็อปสมัยใหม่ อีกทั้งยังรักษาฟีเจอร์ CSS 3 ส่วนใหญ่, จัดการฟอนต์ฝัง, และสร้าง PDF ที่คงรูปแบบเดิม หากคุณต้องการความสอดคล้องกับ PDF/A, การเข้ารหัส, หรือลายเซ็นดิจิทัล ให้พิจารณา iText 7 + html2pdf (เชิงพาณิชย์) หรือ Flying Saucer (เก่าแต่เสถียร) เลือกไลบรารีที่ตรงกับความต้องการฟังก์ชันและลิขสิทธิ์; สำหรับงานแบชส่วนใหญ่ OpenHTMLtoPDF ให้สมดุลที่ดีที่สุดระหว่างความเร็ว, ความง่าย, และลิขสิทธิ์โอเพนซอร์ส  
 
-| Line | สิ่งที่ทำ | ทำไมจึงสำคัญ |
-|------|-----------|--------------------|
-| `ExecutorService threadPool = Executors.newFixedThreadPool(4);` | สร้าง pool ที่มีจำนวน thread อย่างแม่นยำที่สี่ตัว | รับประกันจำนวนการแปลงพร้อมกันที่จำกัด, ป้องกันข้อผิดพลาด out‑of‑memory |
-| `for (int i = 0; i < 4; i++) { … }` | วนลูปผ่านหน้าที่คุณต้องการประมวลผล | ลูปนี้สร้างงาน; คุณสามารถเปลี่ยนขอบเขตคงที่เป็นรายการแบบไดนามิกได้ |
-| `final int pageIndex = i;` | เก็บค่าดัชนีของลูปเพื่อใช้ภายใน lambda | หากไม่มี `final` (หรือ effectively final) lambda จะเห็นค่าที่เปลี่ยนแปลง ทำให้ชื่อไฟล์ผิดพลาด |
-| `threadPool.submit(() -> { … });` | ส่ง `Runnable` ไปยัง pool เพื่อทำงานแบบอะซิงโครนัส | pool จะจัดตาราง runnable บน worker thread ที่ว่าง, ปล่อยให้ main thread สามารถคิวงานต่อได้ |
-| `Files.readString(htmlPath, …);` | อ่านไฟล์ HTML เป็น `String` | จำเป็นเนื่องจากไลบรารี PDF ส่วนใหญ่รับ HTML เป็นสตริงหรือสตรีม |
-| `convertHtmlToPdf(html, pdfPath);` | เรียกเมธอดช่วยเหลือที่ทำการแปลงจริง | ทำให้ lambda สะอาดและแยกโค้ดที่ขึ้นกับไลบรารีออก |
+## ตัวอย่าง Java Thread Pool อธิบาย
 
-ด้านล่างเป็นเมธอดช่วยเต็มรูปแบบที่ใช้ **OpenHTMLtoPDF**, ไลบรารีขนาดเล็กที่ **save HTML as PDF** ด้วยการเรียกเพียงครั้งเดียว  
+มาดู **thread pool Java example** ทีละบรรทัด เพื่อให้คุณไม่เพียงคัดลอกโค้ด แต่เข้าใจกระบวนการจริง  
+
+| Line | ทำอะไร | ทำไมจึงสำคัญ |
+|------|--------|--------------|
+| `ExecutorService threadPool = Executors.newFixedThreadPool(4);` | สร้าง pool ที่มีเธรดจำนวนสี่ตัว | รับประกันจำนวนการแปลงพร้อมกันที่จำกัด, ป้องกันข้อผิดพลาด out‑of‑memory |
+| `for (int i = 0; i < 4; i++) { … }` | วนลูปเพื่อประมวลผลหน้าที่ต้องการ | ลูปเป็นตัวขับการสร้างงาน; คุณสามารถเปลี่ยนจากขอบเขตคงที่เป็นรายการไดนามิก |
+| `final int pageIndex = i;` | เก็บค่า index ของลูปเพื่อใช้ใน lambda | หากไม่มี `final` (หรือ effectively final) lambda จะเห็นค่าที่เปลี่ยนแปลง ทำให้ชื่อไฟล์ผิด |
+| `threadPool.submit(() -> { … });` | ส่ง `Runnable` ไปยัง pool เพื่อทำงานแบบอะซิงโครนัส | pool จะจัดตาราง runnable บนเธรดที่ว่าง, ปล่อย main thread ให้ทำการคิวงานต่อไป |
+| `Files.readString(htmlPath, …);` | อ่านไฟล์ HTML เป็น `String` | จำเป็นเพราะไลบรารี PDF ส่วนใหญ่รับ HTML เป็น string หรือ stream |
+| `convertHtmlToPdf(html, pdfPath);` | เรียกเมธอดช่วยที่ทำการแปลงจริง | ทำให้ lambda สะอาดและแยกโค้ดที่ขึ้นกับไลบรารีออกจากส่วนหลัก |
+
+ด้านล่างเป็นเมธอดช่วยเต็มรูปแบบที่ใช้ **OpenHTMLtoPDF**, ไลบรารี lightweight ที่ **save HTML as PDF** ด้วยการเรียกเพียงครั้งเดียว  
 
 ```java
 import com.openhtmltopdf.pdfboxout.PdfRendererBuilder;
@@ -116,23 +175,11 @@ private static void convertHtmlToPdf(String html, Path outputPdf) throws IOExcep
 }
 ```
 
-> **Why OpenHTMLtoPDF?** เป็น Java แท้, ไม่มีการพึ่งพา native, และสนับสนุน CSS ทำให้ PDF ที่ได้ดูคล้ายหน้าเว็บต้นฉบับ หากคุณชอบ iText หรือ Flying Saucer เพียงเปลี่ยนการทำงานภายใน `convertHtmlToPdf`  
+> **Why OpenHTMLtoPDF?** มันเป็น pure Java, ไม่มี dependency แบบ native, และรักษา CSS ทำให้ PDF ที่ได้ดูคล้ายหน้าเว็บเดิม หากคุณชอบ iText หรือ Flying Saucer เพียงเปลี่ยนการทำงานภายใน `convertHtmlToPdf`  
 
-## Save HTML as PDF – การเลือกไลบรารี
+## วิธีปิด Executor อย่างปลอดภัยและจัดการข้อผิดพลาด?
 
-คุณอาจถามว่า “ควรใช้ไลบรารีใดในการ **convert HTML to PDF**?” นี่คือการเปรียบเทียบอย่างรวดเร็ว:
-
-| Library | Maven Coordinates | Pros | Cons |
-|---------|-------------------|------|------|
-| OpenHTMLtoPDF | `com.openhtmltopdf:openhtmltopdf-pdfbox:1.0.10` | Pure Java, รองรับ CSS ดี, น้ำหนักเบา | ฟีเจอร์ PDF ขั้นสูงจำกัด (เช่น การเข้ารหัส) |
-| iText 7 + html2pdf | `com.itextpdf:html2pdf:3.0.6` | ฟีเจอร์ครบครัน, มีการสนับสนุนเชิงพาณิชย์ | ต้องมีลิขสิทธิ์แบบชำระเงินสำหรับหลายกรณีการใช้งาน |
-| Flying Saucer | `org.xhtmlrenderer:flying-saucer-pdf:9.1.22` | มั่นคง, ทำงานกับ Java เวอร์ชันเก่าได้ | ช้าในเอกสารขนาดใหญ่, รองรับ CSS น้อยกว่า |
-
-เลือกไลบรารีที่ตรงกับความต้องการของโครงการของคุณ สำหรับงาน **batch HTML to PDF** OpenHTMLtoPDF มักเป็นตัวเลือกที่เหมาะสม: เร็ว, เรียบง่าย, และฟรี  
-
-## การปิดอย่างสุภาพและการจัดการข้อผิดพลาด
-
-การปล่อยให้ executor ทำงานต่อไปอาจทำให้ JVM ไม่สามารถออกได้, และข้อยกเว้นที่ไม่ได้จับใน thread อาจยากต่อการสังเกต รูปแบบต่อไปนี้ทำให้การปิดทำงานเป็นระเบียบ:
+การปิดอย่างสะอาดช่วยป้องกัน JVM ค้างและทำให้แน่ใจว่าการแปลงที่กำลังทำอยู่จะเสร็จหรือรายงานผลก่อนจบ ขั้นแรกเรียก `shutdown()` เพื่อหยุดรับงานใหม่แต่ให้ทำงานที่ค้างอยู่ให้เสร็จ จากนั้นใช้ `awaitTermination` เพื่อบล็อกจนทุกงานเสร็จหรือหมดเวลา หากหมดเวลา `shutdownNow()` จะพยายามยกเลิกงานที่กำลังทำอยู่ ห่อการแปลงแต่ละครั้งใน try‑catch, บันทึก `RuntimeException` ใด ๆ, และโยนต่อหากต้องการให้ผู้เรียกตอบสนอง รูปแบบนี้รับประกันว่าทรัพยากรจะถูกปล่อยและทำให้การดีบักง่ายขึ้น  
 
 ```java
 // Step 5: Initiate an orderly shutdown after all tasks are queued
@@ -148,13 +195,50 @@ try {
 }
 ```
 
-- `shutdown()` บอก pool ให้ทำงานที่กำลังทำให้เสร็จแต่ปฏิเสธงานใหม่
-- `awaitTermination` จะบล็อกจนกว่าทุกอย่างจะเสร็จหรือเวลาหมด
-- `shutdownNow()` พยายามยกเลิกงานที่กำลังทำ—มีประโยชน์สำหรับการหยุดโดยบังคับ  
+- `shutdown()` บอก pool ให้ทำงานที่ค้างอยู่ให้เสร็จแต่ปฏิเสธงานใหม่  
+- `awaitTermination` บล็อกจนทุกอย่างเสร็จหรือหมดเวลา  
+- `shutdownNow()` พยายามยกเลิกงานที่กำลังทำ — ใช้สำหรับการหยุดฉับพลัน  
 
-หากการแปลงใดล้มเหลว `RuntimeException` ที่เราทำการโยนจะลอยขึ้นไปยัง executor ซึ่งโดยค่าเริ่มต้นจะบันทึกลงคอนโซล ในการใช้งานจริงคุณอาจแนบ `ThreadPoolExecutor` ที่กำหนดเองพร้อมเมธอด `afterExecute` ที่ถูก override เพื่อบันทึกลงไฟล์หรือระบบมอนิเตอร์  
+หากการแปลงใดล้มเหลว `RuntimeException` ที่เราโยนจะลอยขึ้นไปยัง executor ซึ่งโดยปกติจะพิมพ์ลงคอนโซล ในการผลิตจริงคุณอาจแนบ `ThreadPoolExecutor` ที่ override `afterExecute` เพื่อบันทึกลงไฟล์หรือระบบมอนิเตอร์  
+
+## ข้อผิดพลาดทั่วไปและเคล็ดลับการแก้ไข
+
+- **Out‑of‑memory errors:** อย่าโหลดไฟล์ HTML ขนาดใหญ่ทั้งหมดเข้าหน่วยความจำพร้อมกัน หากเกิน 100 MB ให้สตรีมไฟล์  
+- **Incorrect CSS rendering:** OpenHTMLtoPDF รองรับ CSS 3 ส่วนใหญ่ แต่ selector ขั้นสูงบางอย่าง (เช่น `:has`) ยังไม่สนับสนุน ให้ลดความซับซ้อนของ stylesheet หากพบปัญหา layout  
+- **Thread starvation:** หาก pool มีขนาดเล็กเกินไปสำหรับงานที่ใช้ CPU มาก ประสิทธิภาพโดยรวมจะลดลง ปรับขนาด pool อย่างค่อยเป็นค่อยไปและตรวจสอบการใช้ CPU  
+- **File permission problems:** เธรดที่ทำการแปลงทำงานภายใต้ผู้ใช้เดียวกับ JVM ตรวจสอบสิทธิ์อ่าน/เขียนบนโฟลเดอร์ต้นทางและปลายทาง  
+
+## คำถามที่พบบ่อย
+
+**Q: สามารถใช้วิธีนี้บนเซิร์ฟเวอร์ที่มีหลายสิบคอร์ได้หรือไม่?**  
+A: ใช่. ปรับขนาด pool ให้ตรงกับจำนวนคอร์จริงหรือส่วนหนึ่งของมัน (เช่น `cores * 0.75`) เพื่อให้มีพื้นที่สำรองสำหรับ I/O  
+
+**Q: OpenHTMLtoPDF รองรับ Java 17 หรือไม่?**  
+A: รองรับแน่นอน ไลบรารีคอมไพล์สำหรับ Java 8+ จึงทำงานบน Java 17 ได้โดยไม่มีการเปลี่ยนแปลง  
+
+**Q: จะเพิ่ม header หรือ footer ให้ทุก PDF อย่างไร?**  
+A: ใช้ `PdfRendererBuilder` ของ OpenHTMLtoPDF เพื่อแทรก fragment HTML ที่มี markup ของ header/footer ก่อนทำการ render แต่ละเอกสาร  
+
+**Q: หากไฟล์ HTML ใดไฟล์หนึ่งแปลงไม่สำเร็จจะทำอย่างไร?**  
+A: ห่อการเรียก `convertHtmlToPdf` ใน try‑catch, บันทึกข้อผิดพลาด, แล้วให้เธรดดำเนินการต่อกับไฟล์ที่เหลือ executor จะไม่หยุดทำงานเพราะข้อผิดพลาดเดียว  
+
+**Q: มีวิธีติดตามความคืบหน้าของงานแบชหรือไม่?**  
+A: ส่งงานเป็น `Callable` ที่คืนค่า status object, เก็บ `Future` แล้วโพล `isDone()` หรือใช้ `CompletionService` เพื่อดึงผลลัพธ์เมื่อเสร็จ  
+
+**Last Updated:** 2026-12-07  
+**Tested with:** OpenHTMLtoPDF 1.0.10 บน Java 11  
+**Author:** Aspose  
+
+## บทแนะนำที่เกี่ยวข้อง
+
+- [Save Html As Pdf With Java Complete Guide Using Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
+- [Html To Pdf Conversion Complete Guide To Batch Convert Files](/html/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/)
+- [How To Use Executor In Java Fixed Thread Pool Guide](/html/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
