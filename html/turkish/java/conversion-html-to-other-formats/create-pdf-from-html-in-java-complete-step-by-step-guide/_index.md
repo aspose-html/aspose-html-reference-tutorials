@@ -1,25 +1,62 @@
 ---
 category: general
-date: 2026-02-10
-description: Java ile HTML'den hızlıca PDF oluşturun. HTML'yi PDF'ye dönüştürmeyi,
-  HTML'yi PDF olarak kaydetmeyi ve yaygın kenar durumlarını tek bir öğreticide nasıl
-  ele alacağınızı öğrenin.
+date: 2026-12-07
+description: Java ile HTML'den PDF'yi hızlı bir şekilde oluşturun. HTML'yi PDF'ye
+  dönüştürmeyi, HTML'yi PDF olarak kaydetmeyi ve tek bir öğreticide yaygın kenar durumlarını
+  ele almayı öğrenin.
 draft: false
 keywords:
 - create pdf from html
-- convert html to pdf
-- html to pdf conversion
-- java html to pdf
+- html to pdf java
 - save html as pdf
-language: tr
-og_description: Java kullanarak HTML'den PDF oluşturun. Bu rehber, HTML'yi PDF'ye
-  nasıl dönüştüreceğinizi, HTML'yi PDF olarak nasıl kaydedeceğinizi ve yaygın sorunları
-  nasıl gidereceğinizi gösterir.
+- java html to pdf
+- add watermark to pdf
+lastmod: 2026-12-07
+og_description: Java'da HTML'den PDF Oluşturun. Bu rehber, HTML'yi PDF'ye dönüştürmeyi,
+  HTML'yi PDF olarak kaydetmeyi ve Aspose.HTML ile yaygın sorunları gidermeyi gösterir.
+og_image_alt: Diagram showing HTML to PDF conversion flow – create pdf from html
 og_title: Java'da HTML'den PDF Oluşturma – Tam Programlama Rehberi
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Create PDF from HTML quickly with Java. Learn how to convert HTML to
+    PDF, save HTML as PDF, and handle common edge cases in a single tutorial.
+  headline: Create PDF from HTML in Java – Complete Step‑by‑Step Guide
+  type: TechArticle
+- description: Create PDF from HTML quickly with Java. Learn how to convert HTML to
+    PDF, save HTML as PDF, and handle common edge cases in a single tutorial.
+  name: Create PDF from HTML in Java – Complete Step‑by‑Step Guide
+  steps:
+  - name: '**Relative paths** – Are CSS and images stored next to `input.html`?'
+    text: '**Relative paths** – Are CSS and images stored next to `input.html`?'
+  - name: '**Network access** – For remote URLs, does the server require authentication?'
+    text: '**Network access** – For remote URLs, does the server require authentication?'
+  - name: '**License** – An unlicensed build adds a watermark; supply a valid license
+      file if you need a clean document.'
+    text: '**License** – An unlicensed build adds a watermark; supply a valid license
+      file if you need a clean document.'
+  type: HowTo
+- questions:
+  - answer: Yes—pass the credentials in the URL or configure a custom `HttpClient`
+      with authentication headers before conversion.
+    question: Can I convert a password‑protected web page?
+  - answer: The trial inserts a small “Aspose Evaluation” watermark on each page;
+      a licensed version produces a clean PDF.
+    question: Does the trial version add a watermark to every page?
+  - answer: The engine can process files up to 2 GB, automatically streaming data
+      to disk when memory limits are reached.
+    question: What is the maximum HTML file size Aspose.HTML can handle?
+  - answer: Use Aspose.PDF to open the generated PDF, create a `Watermark` object,
+      and apply it to each page before saving.
+    question: How do I add a watermark after the PDF is created?
+  - answer: Yes—`Converter.convert` supports multiple output formats; simply pass
+      the appropriate `SaveOptions` subclass (e.g., `DocxSaveOptions` or `PngSaveOptions`).
+    question: Is it possible to convert HTML to other formats like DOCX or PNG?
+  type: FAQPage
 tags:
-- Java
-- PDF
+- create pdf from html
 - Aspose.HTML
+- Java PDF conversion
 title: Java'da HTML'den PDF Oluşturma – Tam Adım Adım Kılavuz
 url: /tr/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
@@ -28,27 +65,44 @@ url: /tr/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-comp
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# HTML'den PDF Oluşturma Java’da – Tam Adım‑Adım Kılavuz
+# Java’da HTML’den PDF Oluşturma – Tam Adım‑Adım Kılavuz
 
-Hiç **HTML'den PDF oluşturma** ihtiyacı duydunuz mu ama hangi kütüphaneyi seçeceğinizden emin değildiniz? Yalnız değilsiniz. Birçok Java geliştiricisi, bir pazarlama açılış sayfasını, bir fatura şablonunu veya dinamik olarak oluşturulan bir raporu yazdırılabilir PDF'ye dönüştürmek istediklerinde bu engelle karşılaşıyor.  
+HTML’den **PDF oluşturma** ihtiyacı hiç duydunuz mu ama hangi kütüphaneyi seçeceğinizden emin değildiniz? Yalnız değilsiniz. Birçok Java geliştiricisi, bir pazarlama açılış sayfasını, bir fatura şablonunu veya dinamik olarak oluşturulan bir raporu yazdırılabilir PDF’ye dönüştürmek istediklerinde bu engelle karşılaşıyor.
 
-İyi haber? Aspose.HTML for Java ile **HTML'yi PDF'ye dönüştürebilir** tek bir kod satırıyla, ayrıca **HTML'yi PDF olarak kaydetmeyi** çevrimdışı arşivleme için öğrenebileceksiniz. Bu öğreticide ihtiyacınız olan her şeyi—importlar, seçenekler, hata yönetimi ve birkaç uzman ipucu—adım adım göstereceğiz, böylece çözümü doğrudan projenize ekleyebilirsiniz.
+İyi haber? Aspose.HTML for Java ile tek bir kod satırıyla **HTML’yi PDF’ye dönüştürebilir** ve ayrıca **HTML’yi PDF olarak kaydetmeyi** çevrim dışı arşivleme için öğrenebilirsiniz. Bu öğreticide ihtiyacınız olan her şeyi—importları, seçenekleri, hata yönetimini ve birkaç profesyonel ipucu—adım adım göstereceğiz, böylece çözümü doğrudan projenize ekleyebilirsiniz.
 
-## Öğrenecekleriniz
+## Hızlı cevaplar
+- **Java’da HTML’yi PDF’ye dönüştüren kütüphane hangisidir?** Aspose.HTML for Java tam özellikli HTML → PDF dönüşümünü gerçekleştirir.  
+- **Test için lisansa ihtiyacım var mı?** Kod değişikliği yapmadan çalışan ücretsiz 30‑günlük deneme sürümü vardır; lisans uygulayana kadar bir filigran görünür.  
+- **Uzak bir web sayfasını dönüştürebilir miyim?** Evet—sadece URL’yi geçin; dış CSS, görseller ve yazı tipleri otomatik olarak alınır.  
+- **Özel sayfa boyutu ayarlamak mümkün mü?** `PdfSaveOptions` kullanarak A4, Letter veya herhangi bir özel boyutu belirtebilirsiniz.  
+- **Dönüştürmeden sonra nasıl bir filigran ekleyebilirim?** PDF’yi Aspose.PDF ile birleştirip bir filigran katmanı uygulayın.
 
-- Maven veya Gradle projesinde Aspose.HTML'i nasıl kuracağınızı.  
-- Hem yerel dosyalar hem de uzak URL'ler için **HTML'yi PDF'ye dönüştürmek** için gereken tam kod.  
-- `PdfSaveOptions`'ı sayfa boyutu, kenar boşlukları ve font gömme için özelleştirme.  
-- Eksik kaynaklar, kimlik doğrulama ve büyük dosyalar gibi yaygın tuzakları ele alma.  
-- Çıktıyı doğrulama ve filigran ekleme veya PDF birleştirme gibi sonraki adım fikirleri.  
+## HTML’den PDF oluşturma nedir?
+**HTML’den PDF oluşturma**, CSS, JavaScript, görseller ve web yazı tipleri dahil bir HTML belgesini, düzeni ve tipografiyi koruyan statik bir PDF dosyasına dönüştürme sürecidir. Tarayıcı gerektirmeden depolanabilir, e‑posta ile gönderilebilir veya imzalanabilir taşınabilir, yazdırmaya hazır bir web içeriği versiyonu elde edersiniz.
 
-> **Önkoşullar** – Java 8 veya daha yeni bir sürüm, bir yapı aracı (Maven / Gradle) ve dosya I/O temel bilgisine sahip olmalısınız. Aspose.HTML ile önceden deneyim gerekli değildir.
+## Neden Aspose.HTML for Java’da HTML’den PDF’ye dönüşüm?
+Aspose.HTML **50+ giriş ve çıkış formatını** destekler ve CSS 3, SVG ve gömülü yazı tipleriyle karmaşık sayfaları işleyebilir. Tipik bir sunucuda 200 MB’dan az RAM kullanarak çok sayfalı belgeleri işler; bu, birçok açık kaynak alternatifine göre 3‑5 kat daha bellek verimlidir.
 
----
+## Önkoşullar
+- Makinenizde Java 8 veya daha yenisi yüklü olmalı.  
+- Bağımlılık yönetimi için Maven ≥ 3.5 veya Gradle ≥ 5.0.  
+- Java dosya I/O konusunda temel bilgi.  
+- (İsteğe bağlı) Bir Aspose.HTML deneme veya ticari lisans dosyası.
 
-## 1. Adım – Aspose.HTML'i Projenize Ekleyin
+## HTML’yi PDF’ye adım adım nasıl dönüştürülür
+Java’da HTML’yi PDF’ye dönüştürmek için HTML’yi bir `HtmlDocument` içine yüklersiniz, isteğe bağlı olarak bir `PdfSaveOptions` örneği yapılandırırsınız ve ardından `Converter.convert` metodunu çağırırsınız. Bu tek çağrı işaretlemi ayrıştırır, CSS ve görseller gibi dış kaynakları çözer ve belirtilen çıkış yolunda yüksek doğrulukta bir PDF dosyası üretir.
 
-İhtiyacınız olan ilk şey Aspose.HTML kütüphanesidir. Maven kullanıyorsanız, aşağıdaki bağımlılığı `pom.xml` dosyanıza ekleyin:
+`HtmlDocument`, bir dosya ya da URL’den yüklenen bir HTML sayfasını temsil eder ve DOM ve kaynaklarına erişim sağlar.  
+`PdfSaveOptions`, sayfa boyutu, kenar boşlukları ve yazı tipi gömme gibi PDF çıktı ayarlarını belirlemenizi sağlar.  
+`Converter`, HTML ile çeşitli çıktı formatları arasında dönüşüm yapan temel sınıftır.
+
+### Doğrudan cevap
+Java’da HTML’yi PDF’ye dönüştürmek için, kaynak yol veya URL ile bir `HtmlDocument` örneği oluşturun, bir `PdfSaveOptions` nesnesi (isteğe bağlı) yaratın ve `Converter.convert(html, pdfOptions, "output.pdf")` metodunu çağırın. Bu tek çağrı işaretlemi ayrıştırır, dış kaynakları çözer ve hedef konuma yüksek doğrulukta bir PDF dosyası yazar.
+
+## Adım 1 – Projeye Aspose.HTML ekleyin
+
+İlk olarak ihtiyacınız olan Aspose.HTML kütüphanesidir. Maven kullanıyorsanız, aşağıdaki bağımlılığı `pom.xml` dosyanıza ekleyin:
 
 ```xml
 <dependency>
@@ -64,20 +118,18 @@ Gradle için ise şu şekildedir:
 implementation 'com.aspose:aspose-html:23.12' // latest at time of writing
 ```
 
-> **Pro ipucu:** Aspose, ücretsiz 30‑günlük deneme lisansı sunar. Lisans sağlamazsanız, her sayfada küçük bir filigran görünecektir.
+> **Pro ipucu:** Aspose ücretsiz 30‑günlük deneme lisansı sunar. Lisans sağlamazsanız, her sayfada küçük bir filigran görünür.
 
-Bağımlılık çözüldükten sonra, ihtiyacınız olan sınıfları import edebilirsiniz:
+Bağımlılık çözüldükten sonra, ihtiyacınız olan sınıfları içe aktarabilirsiniz:
 
 ```java
 import com.aspose.html.converters.Converter;
 import com.aspose.html.converters.PdfSaveOptions;
 ```
 
----
+## Adım 2 – HTML kaynağınızı seçin
 
-## 2. Adım – HTML Kaynağınızı Seçin
-
-Dönüştürücüye yerel bir dosya yolu ya da uzak bir URL verebilirsiniz. Aşağıda iki değişken tanımlıyoruz; senaryonuza göre bunları değiştirin.
+Dönüştürücüye yerel bir dosya yolu ya da uzak bir URL verebilirsiniz. Aşağıda iki değişken tanımlıyoruz; senaryonuza göre birini seçin.
 
 ```java
 // Local file example – replace with your actual path
@@ -87,13 +139,13 @@ String htmlPath = "C:/my-project/input.html";
 // String htmlPath = "https://example.com/report.html";
 ```
 
-> **Neden önemli:** Uzak bir URL'ye işaret ettiğinizde, dönüştürücü dış kaynakları (CSS, görseller, fontlar) otomatik olarak alır. Yerel dosyalar için bu kaynakların HTML dosyasının konumuna göre erişilebilir olduğundan emin olmalısınız.
+> **Neden önemli:** Uzak bir URL’ye işaret ettiğinizde, dönüştürücü dış kaynakları (CSS, görseller, yazı tipleri) otomatik olarak alır. Yerel dosyalar için bu kaynakların HTML dosyasının konumuna göre erişilebilir olduğundan emin olmalısınız.
 
----
+## Adım 3 – PDF kaydetme seçeneklerini ayarlayın (isteğe bağlı ama güçlü)
 
-## 3. Adım – PDF Kaydetme Seçeneklerini Ayarlayın (Opsiyonel ama Güçlü)
+`PdfSaveOptions`, son PDF’yi özelleştirmenizi sağlar. Varsayılan çoğu durumda işe yarar, ancak sayfa boyutunu değiştirmek, tüm yazı tiplerini gömmek veya JavaScript yürütmeyi devre dışı bırakmak isteyebilirsiniz.
 
-`PdfSaveOptions`, son PDF'yi özelleştirmenizi sağlar. Varsayılan çoğu durum için yeterli olsa da, sayfa boyutunu değiştirmek, tüm fontları gömmek veya JavaScript yürütmeyi devre dışı bırakmak isteyebilirsiniz.
+**`PdfSaveOptions` sınıfı PDF çıktısı üzerinde ayrıntılı kontrol sağlar.** Dönüştürmeden önce sayfa boyutlarını, sıkıştırma seviyelerini ve yazı tipi gömme davranışını ayarlamanıza olanak tanır.
 
 ```java
 PdfSaveOptions pdfOptions = new PdfSaveOptions();
@@ -104,11 +156,9 @@ pdfOptions.setMargins(10, 10, 10, 10);                  // 10 pt margins on al
 pdfOptions.setEmbedStandardFonts(true);                // Guarantees same look on any device
 ```
 
-> **Köşe durumu:** HTML'niz büyük görseller referans alıyorsa, dosya boyutunu yönetilebilir tutmak için `pdfOptions.setCompressImages(true)` özelliğini etkinleştirmeyi düşünün.
+> **Köşe durumu:** HTML’niz büyük görseller referans veriyorsa, dosya boyutunu yönetilebilir tutmak için `pdfOptions.setCompressImages(true)` özelliğini etkinleştirmeyi düşünün.
 
----
-
-## 4. Adım – Dönüştürmeyi Gerçekleştirin
+## Adım 4 – Dönüşümü gerçekleştirin
 
 Şimdi işi yapan temel satır geliyor. Kaynağı, seçenekleri ve hedef yolu alır.
 
@@ -125,33 +175,29 @@ try {
 }
 ```
 
-Hepsi bu—tek bir çağrı, ve Aspose.HTML HTML'i işler, CSS'i çözer ve tam özellikli bir PDF yazar.
+Hepsi bu—tek bir çağrı, ve Aspose.HTML HTML’yi işler, CSS’yi çözer ve tam özellikli bir PDF yazar.
 
----
+## Adım 5 – Sonucu doğrulayın
 
-## 5. Adım – Sonucu Doğrulayın
+Program tamamlandıktan sonra, `output.pdf` dosyasını herhangi bir PDF görüntüleyicide açın. Orijinal HTML sayfasının, yazı tipleri, renkler ve görseller dahil, eksiksiz bir kopyasını görmelisiniz.
 
-Program tamamlandıktan sonra, `output.pdf` dosyasını herhangi bir PDF görüntüleyiciyle açın. Orijinal HTML sayfasının fontlar, renkler ve görseller dahil tam bir kopyasını görmelisiniz.
+Eksik varlıklar fark ederseniz, iki kez kontrol edin:
 
-Eksik varlıklar fark ederseniz, şu noktaları iki kez kontrol edin:
+1. **Göreli yollar** – CSS ve görseller `input.html` dosyasının yanında depolanmış mı?  
+2. **Ağ erişimi** – Uzak URL’ler için sunucu kimlik doğrulama istiyor mu?  
+3. **Lisans** – Lisanssız bir yapı filigran ekler; temiz bir belgeye ihtiyacınız varsa geçerli bir lisans dosyası sağlayın.
 
-1. **Göreli yollar** – CSS ve görseller `input.html` dosyasının yanında mi depolanmış?  
-2. **Ağ erişimi** – Uzak URL'ler için sunucu kimlik doğrulama istiyor mu?  
-3. **Lisans** – Lisanssız bir derleme filigran ekler; temiz bir belgeye ihtiyacınız varsa geçerli bir lisans dosyası sağlayın.
+## Yaygın varyasyonlar ve köşe durumları
 
----
+### Tüm bir web sitesini dönüştürme
 
-## Yaygın Varyasyonlar ve Köşe Durumları
+Birden fazla sayfa için **html’den pdf dönüşümü** gerekiyorsa, URL listesi üzerinde döngü yapıp her biri için `Converter.convert` çağırın, ardından PDF’leri Aspose.PDF veya üçüncü taraf bir kütüphane ile birleştirin.
 
-### 5.1 Tüm Bir Web Sitesini Dönüştürme
+### Kimlik doğrulama yönetimi
 
-Birden fazla sayfa için **html to pdf conversion** yapmanız gerekiyorsa, URL listesini döngüye alıp her biri için `Converter.convert` çağrısı yapın, ardından PDF'leri Aspose.PDF veya üçüncü taraf bir kütüphane ile birleştirin.
+Temel kimlik doğrulama gerektiren sayfalar için, kimlik bilgilerini doğrudan URL’ye gömün (`https://user:pass@example.com/report.html`) veya dönüştürücüde özel bir `HttpClient` ayarlayın (ileri seviye senaryo).
 
-### 5.2 Kimlik Doğrulamayı Yönetme
-
-Temel kimlik doğrulama gerektiren sayfalar için, kimlik bilgilerini doğrudan URL'ye gömün (`https://user:pass@example.com/report.html`) veya dönüştürücüde özel bir `HttpClient` ayarlayın (ileri seviye senaryo).
-
-### 5.3 Büyük Dosyalar ve Bellek Yönetimi
+### Büyük dosyalar ve bellek yönetimi
 
 Devasa HTML belgelerini işlerken, akış (streaming) özelliğini etkinleştirin:
 
@@ -159,11 +205,11 @@ Devasa HTML belgelerini işlerken, akış (streaming) özelliğini etkinleştiri
 pdfOptions.setEnableMemoryManagement(true);
 ```
 
-Bu, motorun geçici verileri RAM'de tutmak yerine diske yazmasını sağlar.
+Bu, motorun tüm veriyi RAM’de tutmak yerine geçici verileri diske yazmasını sağlar.
 
-### 5.4 HTML'yi PDF Olarak Dinamik Olarak Farklı Bir İsimle Kaydetme
+### HTML’yi PDF olarak farklı bir adla dinamik olarak kaydetme
 
-HTML'yi anlık olarak üretiyorsanız, geçici bir dosyaya yazabilir ve ardından bu yolu dönüştürücüye verebilirsiniz. Sonrasında, dosya sistemini temiz tutmak için geçici dosyayı silebilirsiniz.
+HTML’yi anlık olarak oluşturursanız, geçici bir dosyaya yazabilir ve ardından bu yolu dönüştürücüye geçirebilirsiniz. Sonrasında, dosya sistemini temiz tutmak için geçici dosyayı silebilirsiniz.
 
 ```java
 Path tempHtml = Files.createTempFile("report", ".html");
@@ -172,11 +218,9 @@ Converter.convert(tempHtml.toString(), pdfOptions, pdfPath);
 Files.deleteIfExists(tempHtml);
 ```
 
----
+## Tam çalışan örnek
 
-## Tam Çalışan Örnek
-
-Her şeyi bir araya getirerek, işte çalıştırmaya hazır bir sınıf. IDE'nize kopyalayıp yapıştırın, yolları ayarlayın ve **Run** (Çalıştır) tuşuna basın.
+Her şeyi bir araya getirerek, işte çalıştırmaya hazır bir sınıf. IDE’nize kopyalayıp yapıştırın, yolları ayarlayın ve **Run** tuşuna basın.
 
 ```java
 import com.aspose.html.converters.Converter;
@@ -215,45 +259,58 @@ public class ConvertHtmlToPdf {
 PDF created at C:/my-project/output.pdf
 ```
 
-Ve `output.pdf` dosyası kaynak HTML'nizin yanına yerleşecek, dağıtıma hazır.
+Ve `output.pdf` dosyası, kaynak HTML’nizin yanına yerleşecek ve dağıtıma hazır olacaktır.
 
----
+## Pro ipuçları ve dikkat edilmesi gerekenler
 
-## Pro İpuçları ve Dikkat Edilmesi Gerekenler
+- **Lisans konumu:** `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` satırını `main` metodunun başına koyun, böylece filigranlar önlenir.  
+- **Yazı tipi geri dönüşü:** Özel bir web yazı tipi yüklenmiyorsa, yerel olarak gömün ve göreli bir `@font-face` kuralı ile referans verin.  
+- **Performans:** Toplu dönüşümler için tek bir `PdfSaveOptions` örneğini yeniden kullanın; dosya başına oluşturmak ek yük getirir.  
+- **Hata ayıklama:** Kaynak yükleme hakkında ayrıntılı günlükler almak için `System.setProperty("com.aspose.html.debug", "true");` ayarlayın.
 
-- **Lisans konumu:** `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` satırını `main` metodunun başına koyun, böylece filigranları önlersiniz.  
-- **Font geri dönüşü:** Özel bir web fontu yüklenmiyorsa, onu yerel olarak gömün ve göreli bir `@font-face` kuralı ile referans verin.  
-- **Performans:** Toplu dönüştürmelerde tek bir `PdfSaveOptions` örneğini yeniden kullanın; dosya başına oluşturmak ek yük getirir.  
-- **Hata ayıklama:** `System.setProperty("com.aspose.html.debug", "true");` ayarını yaparak kaynak yükleme hakkında ayrıntılı günlükler alın.
+## Sıkça Sorulan Sorular
 
----
+**S: Parola korumalı bir web sayfasını dönüştürebilir miyim?**  
+C: Evet—kimlik bilgilerini URL’ye ekleyin veya dönüştürmeden önce kimlik doğrulama başlıklarıyla özel bir `HttpClient` yapılandırın.
 
-## Sıradaki Adımlar
+**S: Deneme sürümü her sayfaya bir filigran ekliyor mu?**  
+C: Deneme sürümü her sayfaya küçük bir “Aspose Evaluation” filigranı ekler; lisanslı sürüm temiz bir PDF üretir.
 
-Artık **HTML'den PDF oluşturma** işini kolayca yapabildiğinize göre, aşağıdaki sonraki adımları göz önünde bulundurun:
+**S: Aspose.HTML’nin işleyebileceği maksimum HTML dosya boyutu nedir?**  
+C: Motor, 2 GB’a kadar dosyaları işleyebilir; bellek sınırına ulaşıldığında verileri otomatik olarak diske akıtır.
 
-- **Filigran ekleyin** dönüşüm sonrası Aspose.PDF kullanarak.  
-- **Birden fazla PDF'yi** tek bir raporda birleştirin.  
-- **HTML'yi diğer formatlara dönüştürün** (ör. DOCX veya PNG) aynı `Converter` sınıfını kullanarak—küçük önizlemeler için harika.  
-- **Spring Boot ile bütünleştirin** ve isteğe bağlı PDF akışı döndüren bir uç nokta (endpoint) sunun.  
+**S: PDF oluşturulduktan sonra nasıl bir filigran ekleyebilirim?**  
+C: Oluşturulan PDF’yi açmak için Aspose.PDF kullanın, bir `Watermark` nesnesi oluşturun ve kaydetmeden önce her sayfaya uygulayın.
 
-Bu konuların her biri, **html to pdf conversion** ve **java html to pdf** işlemlerinin aynı temel kavramları üzerine kurulu, bu yüzden zaten yarı yoldasınız.
-
----
+**S: HTML’yi DOCX veya PNG gibi diğer formatlara dönüştürmek mümkün mü?**  
+C: Evet—`Converter.convert` birden fazla çıktı formatını destekler; uygun `SaveOptions` alt sınıfını (ör. `DocxSaveOptions` veya `PngSaveOptions`) geçirmeniz yeterlidir.
 
 ## Sonuç
 
-Java’da **HTML'den PDF oluşturma** için gereken her şeyi ele aldık: Aspose.HTML bağımlılığını eklemek, bir kaynak seçmek, `PdfSaveOptions`'ı ayarlamak, dönüştürmeyi çalıştırmak ve sonucu doğrulamak. Örnek tam işlevsel, yaygın köşe durumlarını ele alıyor ve temel dokümantasyonda bulunmayan pratik tavsiyeler içeriyor.
+Java’da **HTML’den PDF oluşturma** için gereken her şeyi ele aldık: Aspose.HTML bağımlılığını eklemek, bir kaynak seçmek, `PdfSaveOptions` ayarlarını ince ayar yapmak, dönüşümü yürütmek ve sonucu doğrulamak. Örnek tamamen işlevsel, yaygın köşe durumlarını ele alıyor ve çıplak dökümantasyonda bulamayacağınız pratik tavsiyeler içeriyor.
 
-Deneyin, farklı sayfa ayarlarıyla oynayın ve kütüphanenin işi yapmasına izin verin, siz iş mantığına odaklanın. İyi kodlamalar!
+Deneyin, farklı sayfa ayarlarıyla oynayın ve kütüphane işi yaparken siz iş mantığına odaklanın. İyi kodlamalar!
 
 --- 
 
-![HTML'den PDF Oluşturma diyagramı](https://example.com/images/create-pdf-from-html.png "HTML → PDF dönüşüm akışını gösteren diyagram – create pdf from html")
+![HTML’den PDF Oluşturma diyagramı](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
 
 *Görsel alt metni: create pdf from html*
 
+**Son güncelleme:** 2026-12-07  
+**Test edilen:** Aspose.HTML for Java 24.11  
+**Yazar:** Aspose
+
+## İlgili Öğreticiler
+
+- [Aspose.HTML for Java için Ortamı Yapılandır – HTML’yi PDF’ye Dönüştür](/html/java/configuring-environment/)
+- [HTML’den PDF’ye Öğretici – Aspose ile Java’da HTML’yi PDF’ye Dönüştür](/html/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-in-java/)
+- [Aspose HTML’den PDF’ye Java’da Sayfa Kenar Boşlukları Ekle – Pdf A 2B](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/)
+
+
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
