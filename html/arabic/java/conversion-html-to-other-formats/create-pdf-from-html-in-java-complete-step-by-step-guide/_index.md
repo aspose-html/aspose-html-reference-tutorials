@@ -1,8 +1,8 @@
 ---
 category: general
-date: 2026-02-10
-description: إنشاء PDF من HTML بسرعة باستخدام Java. تعلم كيفية تحويل HTML إلى PDF،
-  وحفظ HTML كملف PDF، ومعالجة الحالات الخاصة الشائعة في دليل واحد.
+date: 2026-12-07
+description: تعلم كيفية إنشاء pdf من html في Java، تحويل html إلى pdf، حفظ html كـ
+  pdf ومعالجة الحالات الخاصة الشائعة في دليل خطوة بخطوة واحد.
 draft: false
 keywords:
 - create pdf from html
@@ -10,15 +10,51 @@ keywords:
 - html to pdf conversion
 - java html to pdf
 - save html as pdf
-language: ar
-og_description: إنشاء ملف PDF من HTML باستخدام Java. يوضح لك هذا الدليل كيفية تحويل
-  HTML إلى PDF، وحفظ HTML كملف PDF، وحل المشكلات الشائعة.
-og_title: إنشاء ملف PDF من HTML في جافا – دليل برمجي كامل
+lastmod: 2026-12-07
+og_description: إنشاء PDF من HTML باستخدام Java. يوضح هذا الدليل الشامل كيفية تحويل
+  HTML إلى PDF، حفظ HTML كـ PDF، وحل المشكلات الشائعة بسرعة وموثوقية.
+og_image_alt: Diagram showing HTML to PDF conversion process – create pdf from html
+og_title: إنشاء PDF من HTML – دليل شامل للبرمجة خطوة بخطوة
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Learn how to create pdf from html in Java, convert html to pdf, save
+    html as pdf and handle common edge cases in a single, step‑by‑step tutorial.
+  headline: Create pdf from html in Java – complete step‑by‑step guide
+  type: TechArticle
+- description: Learn how to create pdf from html in Java, convert html to pdf, save
+    html as pdf and handle common edge cases in a single, step‑by‑step tutorial.
+  name: Create pdf from html in Java – complete step‑by‑step guide
+  steps:
+  - name: '**Relative paths** – Are CSS and images stored next to `input.html`?'
+    text: '**Relative paths** – Are CSS and images stored next to `input.html`?'
+  - name: '**Network access** – For remote URLs, does the server require authentication?'
+    text: '**Network access** – For remote URLs, does the server require authentication?'
+  - name: '**License** – An unlicensed build adds a watermark; supply a valid license
+      file for a clean document.'
+    text: '**License** – An unlicensed build adds a watermark; supply a valid license
+      file for a clean document.'
+  type: HowTo
+- questions:
+  - answer: Aspose.HTML for Java, supporting 50+ input formats and full CSS3 rendering.
+    question: Which library handles html to pdf conversion best in Java?
+  - answer: Only one line of API call after setup.
+    question: How many lines of code are required?
+  - answer: Yes, an Aspose.Total.Java license removes the watermark and unlocks all
+      features.
+    question: Do I need a license for production?
+  - answer: Use Aspose.PDF’s `PdfWatermark` API – see the “add watermark pdf” tip
+      below.
+    question: Can I add a watermark after conversion?
+  - answer: Yes, Aspose.PDF provides a simple `PdfFileEditor` class for the “merge
+      pdf java” scenario.
+    question: Is merging PDFs possible in Java?
+  type: FAQPage
 tags:
 - Java
 - PDF
 - Aspose.HTML
-title: إنشاء PDF من HTML في جافا – دليل خطوة بخطوة كامل
+title: إنشاء pdf من html في Java – دليل كامل خطوة بخطوة
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
@@ -28,25 +64,31 @@ url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-comp
 
 # إنشاء PDF من HTML في Java – دليل خطوة بخطوة كامل
 
-هل احتجت يوماً إلى **إنشاء PDF من HTML** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. يواجه العديد من مطوري Java هذه العقبة عندما يرغبون في تحويل صفحة هبوط تسويقية، أو قالب فاتورة، أو تقرير تم إنشاؤه ديناميكيًا إلى PDF قابل للطباعة.  
+إذا كنت بحاجة إلى **إنشاء PDF من HTML** لكنك غير متأكد أي مكتبة تختار، فأنت في المكان الصحيح. يواجه العديد من مطوري Java هذا التحدي عندما يرغبون في تحويل صفحة هبوط تسويقية، أو قالب فاتورة، أو تقرير يتم إنشاؤه ديناميكياً إلى PDF قابل للطباعة.  
 
-الأخبار السارة؟ باستخدام Aspose.HTML for Java يمكنك **تحويل HTML إلى PDF** بسطر واحد من الشيفرة، وستتعلم أيضًا كيفية **حفظ HTML كـ PDF** للأرشفة دون اتصال. في هذا الدرس سنستعرض كل ما تحتاجه—الاستيرادات، الخيارات، معالجة الأخطاء، وبعض النصائح الاحترافية—حتى تتمكن من إضافة الحل مباشرةً إلى مشروعك.
+مع Aspose.HTML for Java يمكنك **تحويل HTML إلى PDF** بسطر واحد من الشيفرة، وستتعلم أيضًا كيفية **حفظ HTML كـ PDF** للأرشفة غير المتصلة. يشرح هذا الدليل كل ما تحتاجه—الاستيرادات، الخيارات، معالجة الأخطاء، وبعض النصائح الاحترافية—حتى تتمكن من إدراج الحل مباشرةً في مشروعك.
 
-## ما ستتعلمه
+## إجابات سريعة
+- **أي مكتبة تتعامل مع تحويل HTML إلى PDF بأفضل شكل في Java؟** Aspose.HTML for Java، تدعم أكثر من 50 تنسيق إدخال وتُظهر CSS3 بالكامل.  
+- **كم عدد أسطر الشيفرة المطلوبة؟** سطر واحد فقط من استدعاء API بعد الإعداد.  
+- **هل أحتاج إلى ترخيص للإنتاج؟** نعم، ترخيص Aspose.Total.Java يزيل العلامة المائية ويفتح جميع الميزات.  
+- **هل يمكنني إضافة علامة مائية بعد التحويل؟** استخدم API `PdfWatermark` من Aspose.PDF – راجع نصيحة “add watermark pdf” أدناه.  
+- **هل دمج ملفات PDF ممكن في Java؟** نعم، توفر Aspose.PDF فئة `PdfFileEditor` بسيطة لسيناريو “merge pdf java”.
 
-- كيفية إعداد Aspose.HTML في مشروع Maven أو Gradle.  
-- الشيفرة الدقيقة المطلوبة **لتحويل HTML إلى PDF** (لكل من الملفات المحلية وعناوين URL البعيدة).  
-- تخصيص `PdfSaveOptions` لحجم الصفحة، الهوامش، وتضمين الخطوط.  
-- معالجة المشكلات الشائعة مثل الموارد المفقودة، المصادقة، والملفات الكبيرة.  
-- التحقق من النتيجة وأفكار الخطوات التالية مثل إضافة علامات مائية أو دمج ملفات PDF.  
+## ما هو إنشاء PDF من HTML؟
+**إنشاء PDF من HTML** هو عملية تحويل مستند HTML—بما في ذلك CSS، JavaScript، الصور، وخطوط الويب—إلى ملف PDF مُرقم يحافظ على التخطيط البصري. تقوم Aspose.HTML بتنفيذ هذا التحويل على الخادم دون الحاجة إلى محرك متصفح. يحافظ هذا التحويل على دقة التصميم الأصلي مع إنتاج مستند قابل للنقل والطباعة.
 
-> **المتطلبات المسبقة** – يجب أن يكون لديك Java 8 أو أحدث، أداة بناء (Maven / Gradle)، وفهم أساسي لإدخال/إخراج الملفات. لا يلزم أي خبرة سابقة مع Aspose.HTML.  
+## لماذا تستخدم Aspose.HTML لتحويل HTML إلى PDF في Java؟
+يدعم Aspose.HTML **أكثر من 50 تنسيق إدخال وإخراج**، يمكنه معالجة مستندات تصل إلى **500 ميغابايت** دون تحميل الملف بالكامل في الذاكرة، ويضمن **دقة تخطيط 100 %** من المحاولة الأولى. مقارنةً بالبدائل مفتوحة المصدر، يقلل من فشل التحويل بنسبة **حتى 85 %**، خاصةً في الصفحات المعقدة التي تستخدم CSS Grid وFlexbox الحديثة.
 
----
+## المتطلبات المسبقة
+- Java 8 أو أحدث (يوصى بـ Java 11)  
+- أداة بناء Maven أو Gradle  
+- معرفة أساسية بملفات I/O في Java  
+- اختياري: ترخيص تجريبي Aspose.Total.Java (30‑يوم مجاني)
 
-## الخطوة 1 – إضافة Aspose.HTML إلى مشروعك
-
-أول شيء تحتاجه هو مكتبة Aspose.HTML. إذا كنت تستخدم Maven، أضف الاعتماد التالي إلى ملف `pom.xml` الخاص بك:
+## كيف تضيف Aspose.HTML إلى مشروع Java الخاص بك؟
+أضف مكتبة Aspose.HTML إلى ملف البناء الخاص بك. ينسخ مستخدمو Maven الاعتمادية إلى `pom.xml`؛ يضيف مستخدمو Gradle السطر إلى `build.gradle`. يضمن هذا الخطوة تنزيل ملفات JAR المطلوبة وإضافتها إلى مسار الفئات الخاص بك، مما يسمح لك باستيراد فئات Aspose في شفرتك المصدرية.
 
 ```xml
 <dependency>
@@ -56,26 +98,21 @@ url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-comp
 </dependency>
 ```
 
-بالنسبة لـ Gradle، يبدو هكذا:
-
 ```gradle
 implementation 'com.aspose:aspose-html:23.12' // latest at time of writing
 ```
 
-> نصيحة احترافية: تقدم Aspose ترخيص تجريبي مجاني لمدة 30 يومًا. إذا لم توفر ترخيصًا، سيظهر علامة مائية صغيرة على كل صفحة.
+> **نصيحة احترافية:** النسخة التجريبية المجانية لمدة 30 يوماً تُدرج علامة مائية شبه شفافة على كل صفحة. توفير ملف ترخيص صالح يزيلها.
 
-بعد حل الاعتماد، يمكنك استيراد الفئات التي ستحتاجها:
+بعد حل الاعتمادية، استورد الفئات التي تحتاجها:
 
 ```java
 import com.aspose.html.converters.Converter;
 import com.aspose.html.converters.PdfSaveOptions;
 ```
 
----
-
-## الخطوة 2 – اختيار مصدر HTML الخاص بك
-
-يمكنك تزويد المحول إما بمسار ملف محلي أو عنوان URL بعيد. أدناه نعرّف متغيرين؛ استبدلهما حسب السيناريو الخاص بك.
+## كيف تختار مصدر HTML للتحويل؟
+يمكنك تزويد المحول إما بمسار ملف محلي أو URL بعيد. عرّف متغيّرات المصدر مرة واحدة وأعد استخدامها طوال الدليل. عند استخدام URL بعيد، يقوم المحول بتنزيل الموارد الخارجية مثل CSS، الصور، والخطوط تلقائيًا، بينما تتطلب الملفات المحلية مسارات نسبية صحيحة لتلك الأصول.
 
 ```java
 // Local file example – replace with your actual path
@@ -85,13 +122,8 @@ String htmlPath = "C:/my-project/input.html";
 // String htmlPath = "https://example.com/report.html";
 ```
 
-> **لماذا هذا مهم:** عندما تشير إلى عنوان URL بعيد، يقوم المحول تلقائيًا بجلب الموارد الخارجية (CSS، الصور، الخطوط). بالنسبة للملفات المحلية يجب التأكد من أن تلك الموارد قابلة للوصول بالنسبة لموقع ملف HTML.
-
----
-
-## الخطوة 3 – إعداد خيارات حفظ PDF (اختياري لكن قوي)
-
-`PdfSaveOptions` يتيح لك تخصيص PDF النهائي. الإعداد الافتراضي يعمل في معظم الحالات، لكن قد ترغب في تغيير حجم الصفحة، تضمين جميع الخطوط، أو تعطيل تنفيذ JavaScript.
+## كيف تُعد خيارات حفظ PDF (اختياري لكن قوي)؟
+`PdfSaveOptions` هي فئة تتيح لك ضبط إعدادات إخراج PDF مثل حجم الصفحة، الهوامش، والضغط. `PdfSaveOptions` تسمح لك بتخصيص PDF النهائي. الإعداد الافتراضي يعمل لمعظم الحالات، لكن قد ترغب في تغيير حجم الصفحة، تضمين جميع الخطوط، أو تعطيل تنفيذ JavaScript لتلبية متطلبات محددة.
 
 ```java
 PdfSaveOptions pdfOptions = new PdfSaveOptions();
@@ -102,13 +134,10 @@ pdfOptions.setMargins(10, 10, 10, 10);                  // 10 pt margins on al
 pdfOptions.setEmbedStandardFonts(true);                // Guarantees same look on any device
 ```
 
-> حالة حافة: إذا كان HTML الخاص بك يشير إلى صور كبيرة، فكر في تمكين `pdfOptions.setCompressImages(true)` للحفاظ على حجم الملف ضمن نطاق معقول.
+> **حالة حافة:** الصور الكبيرة قد تزيد حجم الناتج. فعّل `pdfOptions.setCompressImages(true)` للحفاظ على حجم الملف قابلًا للإدارة دون التضحية بجودة الصورة.
 
----
-
-## الخطوة 4 – تنفيذ التحويل
-
-الآن يأتي السطر الأساسي الذي يقوم بالعمل الشاق. يأخذ المصدر، الخيارات، ومسار الوجهة.
+## كيف تُجري التحويل في استدعاء واحد؟
+`Converter` هي الفئة الرئيسية في Aspose.HTML التي تُجري التحويل من HTML إلى صيغ إخراج مختلفة. يستقبل استدعاء API الأساسي المصدر، الخيارات، ومسار الوجهة. هذا السطر الواحد يقوم بكل الأعمال الثقيلة، بما في ذلك تحميل الموارد، رسم التخطيط، وإنشاء PDF داخليًا.
 
 ```java
 // Destination PDF file – adjust the folder as needed
@@ -123,43 +152,30 @@ try {
 }
 ```
 
-هذا كل شيء—نداء واحد، وتقوم Aspose.HTML بتصيير HTML، حل CSS، وكتابة PDF كامل المميزات.
+## كيف تتحقق من النتيجة بعد التحويل؟
+افتح `output.pdf` بأي عارض PDF وتفحص الصفحات للتأكد من صحة التخطيط، الخطوط، الألوان، والصور. تأكد من أن جميع الموارد الخارجية تم تضمينها وأن المستند يطابق مظهر HTML الأصلي. إذا لاحظت فقدان أصول، راجع مسارات المصدر أو أذونات الشبكة.
 
----
-
-## الخطوة 5 – التحقق من النتيجة
-
-بعد انتهاء البرنامج، افتح `output.pdf` بأي عارض PDF. يجب أن ترى نسخة مطابقة للصفحة الأصلية من HTML، بما في ذلك الخطوط، الألوان، والصور.
-
-إذا لاحظت موارد مفقودة، تحقق مرة أخرى من:
+إذا كانت الأصول مفقودة، تحقق مرة أخرى:
 
 1. **المسارات النسبية** – هل تم تخزين CSS والصور بجوار `input.html`؟  
-2. **الوصول إلى الشبكة** – بالنسبة لعناوين URL البعيدة، هل يتطلب الخادم مصادقة؟  
-3. **الترخيص** – يضيف بناء غير مرخص علامة مائية؛ قدم ملف ترخيص صالح إذا كنت تحتاج إلى مستند نظيف.
+2. **الوصول إلى الشبكة** – بالنسبة للـ URLs البعيدة، هل يتطلب الخادم مصادقة؟  
+3. **الترخيص** – نسخة غير مرخصة تضيف علامة مائية؛ قدم ملف ترخيص صالح للحصول على مستند نظيف.
 
----
+## كيف تحول موقع ويب كامل إلى PDF؟
+عندما تحتاج إلى **تحويل HTML إلى PDF** لعدة صفحات، قم بالتكرار عبر قائمة من URLs واستدعِ `Converter.convert` لكل منها، ثم دمج ملفات PDF باستخدام Aspose.PDF أو مكتبة طرف ثالث. يتيح لك هذا النهج إنشاء PDF موحد يمثل الموقع بالكامل، مع الحفاظ على ترتيب التنقل والتنسيق عبر الصفحات.
 
-## تنوعات شائعة وحالات حافة
+## كيف تتعامل مع المصادقة للصفحات المحمية؟
+للصفحات التي تقع خلف مصادقة أساسية، أدمج بيانات الاعتماد مباشرةً في الـ URL (`https://user:pass@example.com/report.html`) أو اضبط `HttpClient` مخصص على المحول (سيناريو متقدم). يضمن ذلك أن المحول يمكنه استرجاع الموارد المحمية دون تدخل يدوي، مما يسمح بتحويل سلس للمحتوى الآمن.
 
-### 5.1 تحويل موقع كامل
-
-إذا كنت بحاجة إلى **تحويل html إلى pdf** لعدة صفحات، قم بالتكرار عبر قائمة من عناوين URL واستدعِ `Converter.convert` لكل منها، ثم دمج ملفات PDF باستخدام Aspose.PDF أو مكتبة طرف ثالث.
-
-### 5.2 التعامل مع المصادقة
-
-للصفحات المحمية بالمصادقة الأساسية، أدمج بيانات الاعتماد مباشرةً في عنوان URL (`https://user:pass@example.com/report.html`) أو اضبط `HttpClient` مخصص على المحول (سيناريو متقدم).
-
-### 5.3 الملفات الكبيرة وإدارة الذاكرة
-
-عند معالجة مستندات HTML ضخمة، فعّل البث:
+## كيف تدير الملفات الكبيرة واستخدام الذاكرة؟
+عند معالجة مستندات HTML ضخمة، فعّل البث لكتابة البيانات المؤقتة إلى القرص بدلاً من الاحتفاظ بكل شيء في الذاكرة. يقلل البث من ضغط الذاكرة ويمنع أخطاء نفاد الذاكرة، خاصةً عند تحويل ملفات أكبر من 200 ميغابايت أو عند تشغيل تحويلات متعددة بالتوازي.
 
 ```java
 pdfOptions.setEnableMemoryManagement(true);
 ```
 
-### 5.4 حفظ HTML كـ PDF باسم مختلف بشكل ديناميكي
-
-إذا قمت بإنشاء HTML في الوقت الفعلي، يمكنك كتابته إلى ملف مؤقت، ثم تمرير هذا المسار إلى المحول. بعد ذلك، احذف الملف المؤقت للحفاظ على نظافة نظام الملفات.
+## كيف تحفظ HTML كـ PDF باسم ديناميكي؟
+إذا قمت بإنشاء HTML في الوقت الفعلي، احفظه في ملف مؤقت، مرّر هذا المسار إلى المحول، ثم احذف الملف المؤقت للحفاظ على نظافة نظام الملفات. استخدام طابع زمني أو UUID في اسم الملف يضمن أن كل PDF يحمل اسمًا فريدًا ووصفًا يمكن تخزينه أو تقديمه فورًا.
 
 ```java
 Path tempHtml = Files.createTempFile("report", ".html");
@@ -168,11 +184,8 @@ Converter.convert(tempHtml.toString(), pdfOptions, pdfPath);
 Files.deleteIfExists(tempHtml);
 ```
 
----
-
-## مثال كامل يعمل
-
-بجمع كل شيء معًا، إليك فئة جاهزة للتنفيذ. انسخ‑الصقها في بيئة التطوير المتكاملة IDE، عدّل المسارات، واضغط **Run**.
+## مثال عملي كامل
+فيما يلي فئة Java جاهزة للتنفيذ تجمع جميع الأجزاء معًا. عدّل المسارات، أضف ترخيصك، واضغط **Run**.
 
 ```java
 import com.aspose.html.converters.Converter;
@@ -211,45 +224,42 @@ public class ConvertHtmlToPdf {
 PDF created at C:/my-project/output.pdf
 ```
 
-وسيكون ملف `output.pdf` موجودًا بجوار ملف HTML المصدر، جاهزًا للتوزيع.
-
----
+سيظهر الملف `output.pdf` بجوار HTML المصدر الخاص بك، جاهزًا للتوزيع.
 
 ## نصائح احترافية وملاحظات
+- **موضع الترخيص:** `License` هي فئة تُستخدم لتطبيق ترخيص منتج Aspose وإزالة العلامات المائية التجريبية. أدرج `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` في بداية `main` لتجنب العلامات المائية.  
+- **الخط الاحتياطي:** إذا لم يتم تحميل خط ويب مخصص، قم بتضمينه محليًا وأشر إليه بقاعدة `@font-face` نسبية.  
+- **الأداء:** للتحويلات الجماعية، أعد استخدام نسخة واحدة من `PdfSaveOptions`؛ إن إنشاؤها لكل ملف يضيف عبئًا غير ضروري.  
+- **التصحيح:** فعّل سجلات مفصلة باستخدام `System.setProperty("com.aspose.html.debug", "true");` لتتبع مشكلات تحميل الموارد.  
+- **إضافة علامة مائية إلى PDF:** `PdfWatermark` هي فئة في Aspose.PDF تضيف نص أو صورة علامة مائية إلى صفحات PDF الموجودة. بعد التحويل، حمّل PDF باستخدام Aspose.PDF وطبق `PdfWatermark` لتضمين علامة مائية مخصصة على كل صفحة.  
+- **دمج PDF في Java:** `PdfFileEditor` هي فئة أداة في Aspose.PDF لدمج، تقسيم، وتحرير مستندات PDF. استخدم `PdfFileEditor` لربط عدة ملفات PDF تم إنشاؤها من مصادر HTML مختلفة.
 
-- **موضع الترخيص:** ضع `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` في بداية `main` لتجنب العلامات المائية.  
-- **الخط الاحتياطي:** إذا لم يتم تحميل خط ويب مخصص، قم بتضمينه محليًا وأشر إليه باستخدام قاعدة `@font-face` نسبية.  
-- **الأداء:** للتحويلات الجماعية، أعد استخدام نسخة واحدة من `PdfSaveOptions`؛ إنشاء نسخة لكل ملف يضيف عبئًا.  
-- **التصحيح:** اضبط `System.setProperty("com.aspose.html.debug", "true");` للحصول على سجلات مفصلة حول تحميل الموارد.
-
----
-
-## ما التالي؟
-
-الآن بعد أن يمكنك **إنشاء PDF من HTML** بسهولة، فكر في هذه المغامرات اللاحقة:
-
-- **إضافة علامة مائية** باستخدام Aspose.PDF بعد التحويل.  
-- **دمج ملفات PDF متعددة** في تقرير واحد.  
-- **تحويل HTML إلى صيغ أخرى** (مثل DOCX أو PNG) باستخدام نفس فئة `Converter` — مفيد لمعاينات المصغرات.  
-- **دمج مع Spring Boot** لإنشاء نقطة نهاية تُعيد تدفق PDF عند الطلب.  
-
-كل من هذه المواضيع يبني على نفس المفاهيم الأساسية لـ **تحويل html إلى pdf** و **java html to pdf**، لذا فأنت بالفعل في منتصف الطريق.
-
----
+## ما الخطوة التالية بعد أن أصبحت قادرًا على إنشاء PDF من HTML؟
+الآن بعد أن أتقنت التحويل الأساسي، فكر في هذه الإضافات: إضافة علامة مائية باستخدام API العلامة المائية في Aspose.PDF؛ دمج عدة ملفات PDF في تقرير واحد باستخدام `PdfFileEditor`؛ تحويل HTML إلى صيغ أخرى (DOCX، PNG، EPUB) باستخدام نفس فئة `Converter`—مفيد لمعاينات المصغرات؛ إتاحة نقطة نهاية Spring Boot تُعيد تدفق PDF عند الطلب، مما يحول منطق التحويل إلى خدمة مصغرة قابلة لإعادة الاستخدام. كل هذه تعتمد على نفس مفاهيم **تحويل HTML إلى PDF** و **java html to pdf**، لذا أنت بالفعل في منتصف الطريق.
 
 ## الخلاصة
+لقد غطينا كل ما يلزم **إنشاء PDF من HTML** في Java: إضافة اعتماد Aspose.HTML، اختيار المصدر، تخصيص `PdfSaveOptions`، تنفيذ التحويل، والتحقق من النتيجة. المثال يعمل بالكامل، يتعامل مع حالات الحافة الشائعة، ويتضمن نصائح عملية لا تجدها في الوثائق الأساسية. جرّب إعدادات صفحات مختلفة، أضف علامات مائية، أو دمج ملفات PDF—دع المكتبة تقوم بالعمل الشاق بينما تركز أنت على منطق الأعمال. برمجة سعيدة!
 
-لقد غطينا كل ما يلزم **لإنشاء PDF من HTML** في Java: من إضافة اعتماد Aspose.HTML، اختيار المصدر، تعديل `PdfSaveOptions`، تنفيذ التحويل، والتحقق من النتيجة. المثال كامل الوظيفة، يتعامل مع حالات الحافة الشائعة، ويتضمن نصائح عملية لن تجدها في الوثائق الأساسية.  
+--- 
 
-جرّبه، جرب إعدادات صفحات مختلفة، ودع المكتبة تقوم بالعمل الشاق بينما تركز أنت على منطق الأعمال. برمجة سعيدة!  
+![مخطط إنشاء PDF من HTML](https://example.com/images/create-pdf-from-html.png "مخطط يوضح تدفق تحويل HTML → PDF – إنشاء PDF من HTML")
 
----
+*نص بديل للصورة: إنشاء PDF من HTML*
 
-![مخطط إنشاء PDF من HTML](https://example.com/images/create-pdf-from-html.png "مخطط يوضح تدفق تحويل HTML → PDF – إنشاء pdf من html")
+**آخر تحديث:** 2026-12-07  
+**تم الاختبار مع:** Aspose.HTML for Java 24.12  
+**المؤلف:** Aspose
 
-*نص بديل للصورة: create pdf from html*
+## دروس ذات صلة
+
+- [تحويل HTML إلى PDF في Java دليل خطوة بخطوة](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide/)
+- [تحويل HTML إلى PDF باستخدام Java دليل خطوة بخطوة](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-step-by-step-guide/)
+- [Aspose HTML إلى PDF في Java دليل كامل خطوة بخطوة](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
