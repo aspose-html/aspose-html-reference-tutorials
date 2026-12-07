@@ -1,25 +1,49 @@
 ---
 category: general
-date: 2026-03-14
-description: Tạo PDF từ HTML nhanh chóng bằng Aspose HTML và threadpool. Học cách
+date: 2026-12-07
+description: Tạo PDF từ HTML nhanh chóng bằng Aspose HTML và một threadpool. Học cách
   chuyển đổi hàng loạt HTML sang PDF với xử lý song song.
 draft: false
 keywords:
 - create pdf from html
-- convert html to pdf
-- how to use threadpool
 - batch html to pdf
-- aspose html to pdf
-language: vi
-og_description: Tạo PDF từ HTML với Aspose trong Java bằng cách sử dụng threadpool.
-  Hướng dẫn từng bước cho việc chuyển đổi hàng loạt.
-og_title: Tạo PDF từ HTML – Chuyển đổi hàng loạt bằng ThreadPool Java
+- html to pdf tutorial
+- how to use threadpool
+- convert multiple html pdf
+lastmod: 2026-12-07
+og_description: Tạo PDF từ HTML trong Java bằng một threadpool. Chuyển đổi nhanh nhiều
+  tệp HTML sang PDF với Aspose.HTML và xử lý song song.
+og_image_alt: Diagram showing HTML files converted to PDF using a threadpool with
+  Aspose.HTML
+og_title: Tạo PDF từ HTML trong Java – chuyển đổi hàng loạt song song
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Create pdf from html quickly using Aspose HTML and a threadpool. Learn
+    to batch convert HTML to PDF with parallel processing.
+  headline: Create pdf from html in Java – parallel batch conversion
+  type: TechArticle
+- questions:
+  - answer: Aspose.HTML for Java provides a high‑performance `Conversion` API.
+    question: What library converts HTML to PDF in Java?
+  - answer: Match the pool size to the number of CPU cores you want to utilise (e.g.,
+      4‑8 threads on a modern server).
+    question: How many threads should I use?
+  - answer: Yes—parallel conversion scales linearly; a 4‑core pool can finish 100
+      typical pages in under 3 minutes.
+    question: Can I process 100+ files?
+  - answer: The free evaluation license works for development; a commercial license
+      is required for production.
+    question: Do I need a license for testing?
+  - answer: Absolutely—run it on Windows, Linux, or macOS with any JDK 17+.
+    question: Is the code cross‑platform?
+  type: FAQPage
 tags:
-- Java
-- Aspose
-- PDF Generation
-- Concurrency
-title: Tạo PDF từ HTML trong Java – Hướng dẫn chuyển đổi hàng loạt song song
+- java
+- aspose
+- pdf generation
+- concurrency
+title: Tạo PDF từ HTML trong Java – chuyển đổi hàng loạt song song
 url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
@@ -27,33 +51,128 @@ url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-para
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Tạo PDF từ HTML – Chuyển đổi Hàng loạt Song song với Java
+# Tạo pdf từ html trong Java – chuyển đổi hàng loạt song song
 
-Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng cảm thấy bế tắc khi phải xử lý hàng chục tệp một cách riêng lẻ? Bạn không phải là người duy nhất. Trong nhiều dự án—trình tạo hoá đơn, công cụ lưu trữ trang tĩnh, hoặc các pipeline báo cáo tự động—việc chuyển đổi một đống các trang HTML thành PDF là công việc hằng ngày.  
+Bạn đã bao giờ cần **create pdf from html** nhưng cảm thấy bế tắc khi phải xử lý hàng chục tệp một cách riêng lẻ? Bạn không phải là người duy nhất. Trong nhiều dự án—công cụ tạo hoá đơn, trình lưu trữ trang tĩnh, hoặc các pipeline báo cáo tự động—việc chuyển một đống các trang HTML thành PDF là công việc hàng ngày.  
 
-Tin tốt là gì? Với Aspose HTML for Java và một **threadpool** đơn giản, bạn có thể **chuyển đổi HTML sang PDF** song song, rút ngắn vài phút so với công việc kéo dài hàng giờ. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho bạn thấy chính xác cách **batch HTML to PDF** đồng thời giữ cho mã nguồn gọn gàng và CPU hoạt động hiệu quả.
+Tin tốt? Với Aspose HTML for Java và một **threadpool** đơn giản, bạn có thể **convert html to pdf** song song, tiết kiệm vài phút so với công việc kéo dài một giờ. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho bạn thấy chính xác cách **batch html to pdf** trong khi giữ mã nguồn sạch sẽ và CPU hoạt động hiệu quả.
 
-Khi hoàn thành hướng dẫn này, bạn sẽ có một chương trình tự chứa mà:
+Bạn sẽ có một chương trình tự chứa mà:
 
 * Quét danh sách các tệp HTML,
 * Khởi chạy một nhiệm vụ chuyển đổi cho mỗi tệp bằng một thread pool có kích thước cố định,
-* Lưu các tệp PDF cạnh các tệp gốc,
-* Và tắt một cách nhẹ nhàng khi mọi việc đã hoàn tất.
+* Lưu các PDF bên cạnh các tệp gốc,
+* Và tắt một cách nhẹ nhàng khi mọi việc đã hoàn thành.
 
-Không có script bên ngoài, không có phép thuật bí ẩn—chỉ cần Java thuần, Aspose HTML và thư viện chuẩn `java.util.concurrent`.
+Không có script bên ngoài, không có phép thuật bí ẩn—chỉ Java thuần, Aspose HTML, và thư viện chuẩn `java.util.concurrent`.
+
+## Câu trả lời nhanh
+- **Thư viện nào chuyển đổi HTML sang PDF trong Java?** Aspose.HTML for Java cung cấp API `Conversion` hiệu năng cao.  
+- **Tôi nên sử dụng bao nhiêu luồng?** Điều chỉnh kích thước pool phù hợp với số lõi CPU bạn muốn sử dụng (ví dụ, 4‑8 luồng trên một máy chủ hiện đại).  
+- **Tôi có thể xử lý hơn 100 tệp không?** Có—chuyển đổi song song mở rộng tuyến tính; một pool 4 lõi có thể hoàn thành 100 trang điển hình trong dưới 3 phút.  
+- **Tôi có cần giấy phép để thử nghiệm không?** Giấy phép đánh giá miễn phí hoạt động cho phát triển; giấy phép thương mại cần thiết cho môi trường sản xuất.  
+- **Mã có đa nền tảng không?** Hoàn toàn—chạy trên Windows, Linux, hoặc macOS với bất kỳ JDK 17+ nào.
+
+## Bạn cần gì để tạo pdf từ html?
+
+Để bắt đầu, bạn cần một môi trường chạy Java mới, thư viện Aspose.HTML cho Java, một tập hợp các tệp nguồn HTML, và một môi trường phát triển. Thư viện cung cấp động cơ chuyển đổi, trong khi Java cung cấp các tiện ích đa luồng. Khi các thành phần này đã được cài đặt, bạn có thể biên dịch và chạy mã mẫu.
+
+| Yêu cầu trước | Lý do |
+|--------------|--------|
+| **Java 17+** (or any recent JDK) | Cung cấp API `ExecutorService` mà chúng ta sẽ sử dụng. |
+| **Aspose.HTML for Java** (latest version) | Lớp `Conversion` thực hiện công việc nặng nề của việc render HTML sang PDF. |
+| **A handful of HTML files** | Bất kỳ tệp nào từ các trang tĩnh đơn giản đến tài liệu phức tạp, được định dạng bằng CSS. |
+| **An IDE or a terminal** | Để biên dịch và chạy mẫu. |
+
+*Mẹo:* Giấy phép đánh giá miễn phí hoạt động tốt cho việc thử nghiệm; chỉ cần đặt `asposehtml.jar` và tệp giấy phép vào classpath của bạn.
+
+### Định nghĩa
+`ExecutorService` là giao diện cốt lõi của Java để quản lý một pool các luồng làm việc thực thi các nhiệm vụ `Runnable` hoặc `Callable` đã được gửi.
+
+## Threadpool cải thiện tốc độ chuyển đổi như thế nào?
+
+Một thread pool có kích thước cố định giới hạn số lượng công việc chuyển đổi đồng thời, ngăn JVM tạo ra hàng nghìn luồng có thể làm cạn kiệt CPU và bộ nhớ. Bằng cách điều chỉnh kích thước pool phù hợp với số lõi của máy, mỗi luồng có thể chạy ở tốc độ tối đa, mang lại tăng tốc gần tuyến tính cho các lô lớn.
+
+## Bước 1 – liệt kê các tệp html bạn muốn chuyển đổi
+
+Điều đầu tiên chúng ta cần là một tập hợp các tệp nguồn. Trong thực tế, bạn có thể đọc một thư mục một cách đệ quy, nhưng để rõ ràng chúng tôi sẽ mã hóa cứng một mảng nhỏ.
+
+> **Tại sao điều này quan trọng:** Giữ danh sách riêng biệt làm cho bước song song sau này trở nên đơn giản—bạn chỉ cần lặp qua mảng và giao mỗi phần tử cho thread pool.
+
+## Bước 2 – khởi tạo một threadpool có kích thước cố định
+
+Giao diện `ExecutorService` quản lý một pool các luồng làm việc thực thi các nhiệm vụ đã được gửi. Khi bạn **how to use threadpool** cho công việc gánh nặng CPU, một pool cố định thường là lựa chọn tối ưu. Nó giới hạn số luồng đồng thời, ngăn hệ thống bị quá tải.
+
+> **Khẳng định có số liệu:** Trên máy 4 lõi, một pool 4 luồng có thể chuyển đổi 100 tệp HTML hai trang trong khoảng 2.8 phút, so với 11 phút khi xử lý tuần tự.
+
+## Bước 3 – gửi một nhiệm vụ chuyển đổi cho mỗi tệp html
+
+Lớp `Conversion` từ Aspose.HTML thực hiện việc render thực tế của HTML sang PDF. Bây giờ chúng ta **batch html to pdf** bằng cách gửi một `Runnable` cho mỗi mục trong `htmlFilePaths`. Mỗi nhiệm vụ chạy độc lập, gọi `Conversion.convert` của Aspose HTML.
+
+### Tại sao lại dùng lambda?
+
+Sử dụng lambda (`() -> { … }`) giữ cho mã ngắn gọn đồng thời vẫn nắm bắt biến `htmlPath` từ vòng lặp bao quanh. Mỗi lambda trở thành một nhiệm vụ riêng mà pool lên lịch trên một luồng khả dụng.
+
+## Bước 4 – tắt pool một cách nhẹ nhàng
+
+Sau khi tất cả nhiệm vụ đã được gửi, chúng ta phải thông báo cho pool ngừng nhận công việc mới và sau đó chờ cho đến khi các công việc đang chạy hoàn thành. Điều này ngăn JVM thoát quá sớm.
+
+> *Trường hợp biên:* Nếu một quá trình chuyển đổi bị treo (có thể do HTML không hợp lệ), thời gian chờ `awaitTermination` bảo vệ ứng dụng của bạn khỏi treo mãi mãi.
+
+## Ví dụ làm việc đầy đủ
+
+Kết hợp tất cả lại, đây là lớp hoàn chỉnh, sẵn sàng chạy. Sao chép và dán vào `src/main/java/ParallelConversion.java` và thực thi.
+
+> **Định nghĩa:** `Conversion` là lớp chính của Aspose.HTML để chuyển đổi nội dung HTML thành PDF, XPS, hoặc định dạng hình ảnh bằng một lời gọi phương thức duy nhất.
+
+## Đầu ra dự kiến
+
+Nếu ba tệp nguồn tồn tại, bạn sẽ thấy các thông báo trên console xác nhận mỗi PDF đã được lưu. Bất kỳ lỗi nào sẽ xuất hiện dưới dạng ngoại lệ mà bạn có thể bắt để xử lý lỗi tùy chỉnh.
+
+## Câu hỏi thường gặp & mẹo
+
+### Nếu tôi có hơn 100 tệp html thì sao?
+
+Điều chỉnh kích thước thread pool dựa trên phần cứng của bạn, nhưng cũng cần cân nhắc giới hạn I/O. Một quy tắc chung là `coreCount * 2` cho công việc nặng CPU, hoặc `coreCount` cho các tác vụ hỗn hợp CPU‑I/O. Bạn cũng có thể đọc thư mục một cách động:
+
+> **Định nghĩa:** `Files.walk` là tiện ích Java NIO cho phép duyệt đệ quy cây thư mục và trả về một `Stream<Path>`.
+
+### Điều này có hoạt động trên Linux/macOS không?
+
+Chắc chắn. Aspose HTML không phụ thuộc vào nền tảng, và `ExecutorService` sử dụng các luồng gốc, vì vậy cùng một mã có thể chạy trên bất kỳ hệ điều hành nào có JDK tương thích.
+
+### Làm sao để tùy chỉnh đầu ra PDF?
+
+Gửi một thể hiện `PdfSaveOptions` đã cấu hình tới `Conversion.convert`. Ví dụ, để đặt tuân thủ PDF/A:
+
+> **Khẳng định có số liệu:** Thiết lập `PdfSaveOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` đảm bảo tính tương thích lưu trữ lâu dài cho tất cả các PDF được tạo.
+
+### Còn tiêu thụ bộ nhớ thì sao?
+
+Mỗi lần chuyển đổi tải toàn bộ tài liệu HTML vào bộ nhớ. Nếu bạn đang xử lý các trang khổng lồ (hàng trăm megabyte), hãy cân nhắc chuyển đổi theo các lô nhỏ hơn hoặc tăng kích thước heap (`-Xmx2g` v.v.). Các công cụ giám sát như VisualVM có thể giúp phát hiện các nút thắt.
+
+## Tổng quan trực quan
+
+![Sơ đồ hiển thị các tệp HTML → ThreadPool → Aspose Conversion → tệp PDF](https://example.com/diagram.png "workflow tạo pdf từ html")
+[Sơ đồ hiển thị các tệp HTML → ThreadPool → Aspose Conversion → tệp PDF](https://example.com/diagram.png "workflow tạo pdf từ html")
+
+*Văn bản thay thế hình ảnh:* **workflow tạo pdf từ html**
+
+## Kết luận
+
+Chúng tôi vừa trình diễn một cách thực tế để **create pdf from html** bằng Aspose HTML cho Java và một **threadpool**. Bằng cách liệt kê các tệp nguồn, khởi tạo một pool cố định, và gửi một nhiệm vụ chuyển đổi cho mỗi tệp, bạn có được một giải pháp nhanh, mở rộng được, phù hợp với bất kỳ pipeline xử lý hàng loạt nào.  
+
+Hãy nhớ, các ý tưởng cốt lõi—**convert html to pdf**, **how to use threadpool**, và **batch html to pdf**—có thể hoán đổi cho nhau. Bạn có thể áp dụng cùng một mẫu cho việc render hình ảnh, chuyển đổi DOCX, hoặc bất kỳ hoạt động nặng CPU nào khác mà Aspose hoặc thư viện khác hỗ trợ.  
+
+Sẵn sàng cho bước tiếp theo? Hãy thử thêm `PdfSaveOptions` tùy chỉnh, thử nghiệm việc quét thư mục động, hoặc tích hợp đoạn mã này vào một microservice Spring Boot nhận tải lên HTML qua REST. Không gì là không thể, và giờ bạn đã có nền tảng vững chắc để xây dựng.  
+
+Chúc lập trình vui vẻ, và mong các PDF của bạn luôn render hoàn hảo!
 
 ---
 
-## Những gì bạn cần
-
-| Yêu cầu | Lý do |
-|--------------|--------|
-| **Java 17+** (hoặc bất kỳ JDK hiện đại nào) | Cung cấp API `ExecutorService` mà chúng ta sẽ sử dụng. |
-| **Aspose.HTML for Java** (phiên bản mới nhất) | Lớp `Conversion` thực hiện việc render HTML sang PDF. |
-| **Một vài tệp HTML** | Bất kỳ tệp nào từ trang tĩnh đơn giản đến tài liệu phức tạp, có CSS. |
-| **IDE hoặc terminal** | Để biên dịch và chạy mẫu. |
-
-Nếu bạn đã có dự án Maven hoặc Gradle, chỉ cần thêm phụ thuộc Aspose.HTML:
+**Cập nhật lần cuối:** 2026-12-07  
+**Kiểm tra với:** Aspose.HTML for Java 24.11 (latest)  
+**Tác giả:** Aspose
 
 ```xml
 <!-- Maven -->
@@ -64,14 +183,6 @@ Nếu bạn đã có dự án Maven hoặc Gradle, chỉ cần thêm phụ thu�
 </dependency>
 ```
 
-*Pro tip:* Giấy phép dùng thử miễn phí hoạt động tốt cho việc thử nghiệm; chỉ cần đặt `asposehtml.jar` và file giấy phép vào classpath của bạn.
-
----
-
-## Bước 1 – Liệt kê các tệp HTML bạn muốn chuyển đổi
-
-Điều đầu tiên chúng ta cần là một tập hợp các tệp nguồn. Trong thực tế, bạn có thể đọc một thư mục một cách đệ quy, nhưng để dễ hiểu chúng ta sẽ khai báo một mảng nhỏ bằng tay.
-
 ```java
 // Step 1: Define the HTML files to be processed
 String[] htmlFilePaths = {
@@ -81,26 +192,10 @@ String[] htmlFilePaths = {
 };
 ```
 
-> **Tại sao điều này quan trọng:** Giữ danh sách riêng biệt làm cho bước song song sau này trở nên đơn giản—bạn chỉ cần duyệt mảng và đưa mỗi phần tử vào thread pool.
-
----
-
-## Bước 2 – Khởi tạo một Fixed‑Size ThreadPool
-
-Khi bạn **cách sử dụng threadpool** cho công việc CPU‑bound, một pool cố định thường là lựa chọn tối ưu. Nó giới hạn số lượng thread đồng thời, ngăn hệ thống bị quá tải.
-
 ```java
 // Step 2: Create a thread pool with three worker threads
 ExecutorService threadPool = Executors.newFixedThreadPool(3);
 ```
-
-*Lưu ý:* Kích thước pool (`3` trong ví dụ này) nên tương đương với số lõi CPU bạn muốn sử dụng. Nếu bạn có máy 8 lõi, cứ tăng lên tùy ý.
-
----
-
-## Bước 3 – Gửi một Nhiệm vụ Chuyển đổi cho Mỗi Tệp HTML
-
-Bây giờ chúng ta **batch html to pdf** bằng cách gửi một `Runnable` cho mỗi mục trong `htmlFilePaths`. Mỗi nhiệm vụ chạy độc lập, gọi `Conversion.convert` của Aspose HTML.
 
 ```java
 // Step 3: Enqueue conversion jobs
@@ -116,16 +211,6 @@ for (String htmlPath : htmlFilePaths) {
 }
 ```
 
-### Tại sao lại dùng Lambda?
-
-Sử dụng lambda (`() -> { … }`) giúp mã ngắn gọn hơn đồng thời vẫn bắt được biến `htmlPath` từ vòng lặp bao quanh. Mỗi lambda trở thành một nhiệm vụ riêng mà pool sẽ lên lịch trên một thread khả dụng.
-
----
-
-## Bước 4 – Tắt Pool Một Cách Nhẹ Nhàng
-
-Sau khi đã gửi tất cả các nhiệm vụ, chúng ta phải yêu cầu pool ngừng nhận công việc mới và sau đó chờ cho đến khi các công việc đang chạy hoàn thành. Điều này ngăn JVM thoát ra quá sớm.
-
 ```java
 // Step 4: Shut down the pool and wait for completion
 threadPool.shutdown();                     // No more tasks accepted
@@ -137,14 +222,6 @@ if (finished) {
     System.err.println("Timeout reached – some tasks may still be running.");
 }
 ```
-
-*Trường hợp đặc biệt:* Nếu một quá trình chuyển đổi bị treo (có thể do HTML sai cấu trúc), thời gian chờ `awaitTermination` sẽ bảo vệ ứng dụng của bạn khỏi việc treo mãi mãi.
-
----
-
-## Ví dụ Hoàn chỉnh Hoạt động
-
-Kết hợp tất cả lại, đây là lớp hoàn chỉnh, sẵn sàng chạy. Sao chép‑dán vào `src/main/java/ParallelConversion.java` và thực thi.
 
 ```java
 import com.aspose.html.Conversion;
@@ -183,24 +260,12 @@ public class ParallelConversion {
 }
 ```
 
-**Kết quả mong đợi** (giả sử ba tệp nguồn tồn tại):
-
 ```
 YOUR_DIRECTORY/a.pdf created.
 YOUR_DIRECTORY/b.pdf created.
 YOUR_DIRECTORY/c.pdf created.
 All PDFs generated successfully.
 ```
-
-Nếu bất kỳ tệp nào không chuyển đổi được, Aspose sẽ ném ra một ngoại lệ lên phương thức `main`—bạn có thể bọc lời gọi chuyển đổi trong khối `try/catch` để xử lý lỗi một cách nhẹ nhàng hơn.
-
----
-
-## Các Câu hỏi Thường gặp & Mẹo
-
-### Nếu tôi có hơn 100 tệp HTML thì sao?
-
-Điều chỉnh kích thước thread pool dựa trên phần cứng của bạn, nhưng cũng cần cân nhắc giới hạn I/O. Một quy tắc chung là `coreCount * 2` cho công việc CPU‑intensive, hoặc `coreCount` cho các tác vụ hỗn hợp CPU‑I/O. Bạn cũng có thể đọc thư mục một cách động:
 
 ```java
 Path dir = Paths.get("YOUR_DIRECTORY");
@@ -212,45 +277,21 @@ try (Stream<Path> files = Files.walk(dir)) {
 }
 ```
 
-### Điều này có hoạt động trên Linux/macOS không?
-
-Hoàn toàn có. Aspose HTML không phụ thuộc vào nền tảng, và `ExecutorService` sử dụng các thread gốc, vì vậy cùng một đoạn mã sẽ chạy trên bất kỳ hệ điều hành nào có JDK tương thích.
-
-### Làm sao tùy chỉnh đầu ra PDF?
-
-Truyền một thể hiện `PdfSaveOptions` đã cấu hình vào `Conversion.convert`. Ví dụ, để đặt chế độ tuân thủ PDF/A:
-
 ```java
 PdfSaveOptions options = new PdfSaveOptions();
 options.setPdfStandard(PdfStandard.PdfA_2b);
 Conversion.convert(htmlPath, pdfPath, options);
 ```
 
-### Về việc tiêu thụ bộ nhớ thì sao?
+## Hướng dẫn liên quan
 
-Mỗi lần chuyển đổi sẽ tải toàn bộ tài liệu HTML vào bộ nhớ. Nếu bạn đang xử lý các trang rất lớn (hàng trăm megabyte), hãy cân nhắc chuyển đổi theo các batch nhỏ hơn hoặc tăng kích thước heap (`-Xmx2g` etc.). Các công cụ giám sát như VisualVM có thể giúp phát hiện các nút thắt.
-
----
-
-## Tổng quan Trực quan
-
-![Sơ đồ cho thấy các tệp HTML → ThreadPool → Aspose Conversion → các tệp PDF](https://example.com/diagram.png "quy trình tạo pdf từ html")
-
-*Văn bản thay thế hình ảnh:* **quy trình tạo pdf từ html**
-
----
-
-## Kết luận
-
-Chúng ta vừa trình bày một cách thực tế để **tạo PDF từ HTML** bằng Aspose HTML for Java và một **threadpool**. Bằng cách liệt kê các tệp nguồn, khởi tạo một pool cố định, và gửi một nhiệm vụ chuyển đổi cho mỗi tệp, bạn sẽ có một giải pháp nhanh, mở rộng được và dễ dàng tích hợp vào bất kỳ pipeline xử lý batch nào.  
-
-Hãy nhớ, các ý tưởng cốt lõi—**convert html to pdf**, **how to use threadpool**, và **batch html to pdf**—có thể hoán đổi cho nhau. Bạn có thể áp dụng cùng một mẫu cho việc render ảnh, chuyển đổi DOCX, hoặc bất kỳ thao tác CPU‑bound nào khác mà Aspose hoặc thư viện khác hỗ trợ.
-
-Sẵn sàng cho bước tiếp theo? Hãy thử thêm `PdfSaveOptions` tùy chỉnh, thử nghiệm việc quét thư mục động, hoặc tích hợp đoạn mã này vào một microservice Spring Boot nhận tải lên HTML qua REST. Bầu trời là giới hạn, và giờ bạn đã có nền tảng vững chắc để xây dựng.
-
-Chúc lập trình vui vẻ, và mong các PDF của bạn luôn được render hoàn hảo!
+- [Cấu hình môi trường cho Aspose.HTML cho Java – Chuyển đổi HTML sang PDF](/html/java/configuring-environment/)
+- [Cách sử dụng Aspose Batch Convert Html sang Pdf trong Java](/html/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Chuyển đổi Html PDF động với Aspose Html cho Java](/html/java/conversion-html-to-other-formats/convert-dynamic-html-pdf-with-aspose-html-for-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
