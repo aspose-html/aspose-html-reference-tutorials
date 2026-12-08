@@ -48,7 +48,7 @@ tags:
 - Aspose.HTML
 - C#
 - HTML processing
-title: Convert HTML to MemoryStream using Aspose.HTML for .NET (C#)
+title: Convert HTML to MemoryStream using Aspose.HTML for .NET (C#) – Full Guide
 url: /net/html-extensions-and-conversions/convert-html-to-stream-using-aspose-html-in-c/
 ---
 

@@ -54,7 +54,7 @@ tags:
 - Aspose.HTML
 - C#
 - image conversion
-title: Convert an HTML file to JPG in C# using Aspose.HTML API
+title: How to convert an HTML file to JPG in C#
 url: /net/generate-jpg-and-png-images/how-to-convert-an-html-file-to-jpg-in-c-with-aspose-html/
 ---
 
