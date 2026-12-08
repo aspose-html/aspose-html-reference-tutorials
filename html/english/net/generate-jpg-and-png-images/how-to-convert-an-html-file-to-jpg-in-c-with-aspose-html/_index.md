@@ -54,7 +54,7 @@ tags:
 - Aspose.HTML
 - C#
 - image conversion
-title: How to convert an HTML file to JPG in C# with Aspose.HTML
+title: Convert an HTML file to JPG in C# using Aspose.HTML API
 url: /net/generate-jpg-and-png-images/how-to-convert-an-html-file-to-jpg-in-c-with-aspose-html/
 ---
 
@@ -244,15 +244,13 @@ You now have a complete, production‑ready solution to **html file to jpg** con
 
 Happy coding, and feel free to experiment with different rendering options to suit your visual quality requirements!
 
+## What should you learn next?
 
-## What Should You Learn Next?
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [Render HTML Image in C# – Complete Aspose.Html Guide](/html/english/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/)
-- [How to render html to an image with C# – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [Render HTML to Image in C# – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/)
+- [Render HTML Image in C# – Complete Aspose.HTML Guide]({{< relref "html/english/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/_index.md" >}})
+- [How to render HTML to an image with C# – Complete Guide]({{< relref "html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/_index.md" >}})
+- [Render HTML to Image in C# – Complete Step‑by‑Step Guide]({{< relref "html/english/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
