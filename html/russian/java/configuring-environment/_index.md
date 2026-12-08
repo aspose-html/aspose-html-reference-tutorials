@@ -118,6 +118,8 @@ Learn how to implement sandboxing in Aspose.HTML for Java to securely control sc
 
 ### [Set User Style Sheet in Aspose.HTML for Java](./set-user-style-sheet/)
 Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing your document styling and converting HTML to PDF with ease.
+### [Установить пользовательский агент и размеры экрана в Aspose.HTML для Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Узнайте, как задать пользовательский агент и размеры экрана в Aspose.HTML for Java.
 ### [Создание песочницы Aspose HTML – Полное руководство Java](./create-aspose-html-sandbox-complete-java-guide/)
 Подробный пошаговый гид по созданию безопасной песочницы Aspose HTML в Java для изоляции выполнения скриптов.
 ### [Получить версию библиотеки в Java – Быстрое руководство по отображению версии библиотеки](./get-library-version-in-java-quick-guide-to-show-library-vers/)
@@ -125,6 +127,15 @@ Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing you
 
 ### [Как создать песочницу в Java – Полное руководство](./how-to-create-sandbox-in-java-full-guide/)
 Узнайте, как настроить песочницу в Aspose.HTML для Java, обеспечивая безопасное выполнение скриптов и безопасные преобразования HTML.
+### [Set User Agent for Headless HTML Rendering – Complete Guide](./set-user-agent-for-headless-html-rendering-complete-guide/)
+Узнайте, как задать пользовательский User‑Agent для безголового рендеринга HTML в Aspose.HTML for Java, обеспечивая корректную загрузку ресурсов и обход блокировок.
+
+### [Извлечение заголовка из HTML в Java – Полное руководство по песочнице](./extract-title-from-html-in-java-complete-sandbox-guide/)
+Узнайте, как извлечь заголовок из HTML в Java с помощью функций песочницы Aspose.HTML.
+### [Как установить DPI в Aspose.HTML Sandbox – Полное руководство на Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+Узнайте, как установить DPI в Aspose.HTML Sandbox для Java, обеспечивая высококачественное рендеринг и точное масштабирование.
+### [Как использовать Sandbox – установить пользовательский агент и получить размер области просмотра](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
+Узнайте, как задать пользовательский агент и получить размер области просмотра в Sandbox Aspose.HTML for Java.
 
 ---
 

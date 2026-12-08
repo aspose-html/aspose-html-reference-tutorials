@@ -1,0 +1,7 @@
+Title: How to use XPath to retrieve links from a Word document with Aspose.Words
+Slug: how-to-use-xpath-to-retrieve-links-from-a-word-document-with
+Category: general
+ProcessedDate: 2026-12-04T02:10:32.064690
+SourceRepo: AI Search API
+Keywords: how to use xpath, select elements by class, how to query word, retrieve links from word, select nodes with xpath
+PRNumber: 337

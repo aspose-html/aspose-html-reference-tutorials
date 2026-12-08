@@ -113,9 +113,18 @@ Aspose.HTML for Java에서 샌드박스를 구현해 HTML 문서의 스크립트
 Aspose.HTML for Java에서 샌드박스를 구현하는 전체 단계와 모범 사례를 자세히 안내합니다.
 ### [Set User Style Sheet in Aspose.HTML for Java](./set-user-style-sheet/)
 Aspose.HTML for Java에서 사용자 정의 스타일시트를 설정해 문서 스타일을 향상하고 HTML을 PDF로 손쉽게 변환하는 방법을 배웁니다.
+### [Aspose.HTML for Java에서 사용자 지정 사용자 에이전트 및 화면 크기 설정](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+사용자 정의 사용자 에이전트와 화면 크기를 설정해 다양한 디바이스 환경에서 정확한 렌더링을 보장합니다.
 ### [Create Aspose HTML Sandbox – Complete Java Guide](./create-aspose-html-sandbox-complete-java-guide/)
 Aspose.HTML for Java에서 샌드박스를 설정하고 안전하게 HTML을 PDF로 변환하는 전체 가이드를 제공합니다.
 ### [Java에서 라이브러리 버전 가져오기 – 라이브러리 버전 표시 빠른 가이드](./get-library-version-in-java-quick-guide-to-show-library-vers/)
+### [Set User Agent for Headless HTML Rendering – Complete Guide](./set-user-agent-for-headless-html-rendering-complete-guide/)
+Aspose.HTML for Java에서 헤드리스 HTML 렌더링 시 사용자 에이전트를 설정하는 방법을 단계별로 안내합니다.
+### [Aspose.HTML for Java에서 HTML 제목 추출 – 완전 샌드박스 가이드](./extract-title-from-html-in-java-complete-sandbox-guide/)
+### [Aspose.HTML 샌드박스에서 DPI 설정 방법 – 완전한 Java 가이드](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+Aspose.HTML 샌드박스에서 DPI를 설정하여 PDF 출력 품질을 제어하는 방법을 단계별로 안내합니다.
+### [샌드박스 사용 방법 – 사용자 에이전트 설정 및 뷰포트 크기 가져오기](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
+Aspose.HTML for Java에서 샌드박스 내 사용자 에이전트를 지정하고 뷰포트 크기를 얻는 방법을 단계별로 배웁니다.
 
 ---
 

@@ -1,47 +1,53 @@
 ---
 category: general
-date: 2026-10-09
-description: Konvertiere HTML schnell zu Markdown mit Python. Lerne die vollständige
-  Markdown-Konvertierung mit Git-Voreinstellung und weiteren Tipps in diesem kurzen
-  Tutorial.
+date: 2026-10-02
+description: HTML in Markdown in Python konvertieren mit einem vollständigen Beispiel.
+  Erfahren Sie, wie Sie HTML als Markdown speichern, Formatter auswählen und bestimmte
+  Funktionen aktivieren.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - convert html to markdown
+- save html as markdown
 - how to convert html
+- html to markdown conversion
 - html to markdown python
-- markdown conversion with git
 language: de
-lastmod: 2026-10-09
-og_description: HTML mit Python und dem git‑flavoured Preset in Markdown konvertieren.
-  Folgen Sie diesem Tutorial, um in Sekunden sauberen Markdown‑Output zu erhalten.
-og_image_alt: Screenshot of Python code converting an HTML file to a git‑flavoured
-  Markdown file
-og_title: HTML in Markdown mit Python konvertieren – komplette Anleitung
+lastmod: 2026-10-02
+og_description: HTML in Markdown mit Python konvertieren – mit praktischem Code, Formatierungsoptionen
+  und Feature‑Flags. Folgen Sie dieser Anleitung, um HTML schnell als Markdown zu
+  speichern.
+og_image_alt: Screenshot of Python code converting HTML to Markdown
+og_title: HTML in Markdown mit Python konvertieren – vollständiges Tutorial
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-09'
-  description: convert html to markdown quickly with Python. Learn the full markdown
-    conversion with git preset and other tips in this concise tutorial.
+  dateModified: '2026-10-02'
+  description: convert HTML to Markdown in Python with a complete example. Learn how
+    to save HTML as Markdown, choose formatters, and enable specific features.
   headline: How to convert HTML to Markdown in Python – step‑by‑step guide
   type: TechArticle
-- description: convert html to markdown quickly with Python. Learn the full markdown
-    conversion with git preset and other tips in this concise tutorial.
+- description: convert HTML to Markdown in Python with a complete example. Learn how
+    to save HTML as Markdown, choose formatters, and enable specific features.
   name: How to convert HTML to Markdown in Python – step‑by‑step guide
   steps:
-  - name: '**Source** – a string containing HTML.'
-    text: '**Source** – a string containing HTML.'
-  - name: '**Destination path** – where the markdown file will be written.'
-    text: '**Destination path** – where the markdown file will be written.'
-  - name: '**Options** – the `MarkdownSaveOptions` we configured earlier.'
-    text: '**Options** – the `MarkdownSaveOptions` we configured earlier.'
+  - name: Enabling only the needed features
+    text: You can fine‑tune the output by turning on specific feature flags. In this
+      example we keep **links** and **paragraphs** while disabling images, tables,
+      and other constructs.
+  - name: Expected output (`output.md`)
+    text: '```markdown # Project Overview'
+  - name: Missing or malformed `href` attributes
+    text: 'If an `<a>` tag lacks a valid `href`, the converter inserts the link text
+      without a URL. To preserve readability, you may want to post‑process the Markdown:'
+  - name: Converting large HTML files
+    text: 'For multi‑megabyte HTML files, stream the input to avoid loading the entire
+      markup into memory:'
   type: HowTo
 tags:
-- Python
 - HTML
 - Markdown
-- Document conversion
+- Python
 title: Wie man HTML in Markdown mit Python konvertiert – Schritt‑für‑Schritt‑Anleitung
 url: /de/python/general/how-to-convert-html-to-markdown-in-python-step-by-step-guide/
 ---
@@ -52,223 +58,188 @@ url: /de/python/general/how-to-convert-html-to-markdown-in-python-step-by-step-g
 
 # Wie man HTML in Markdown in Python konvertiert – Schritt‑für‑Schritt‑Anleitung
 
-Wenn Sie **HTML in Markdown** schnell konvertieren müssen, zeigt Ihnen dieses Tutorial eine sofort einsatzbereite Lösung in Python. Egal, ob Sie Blog‑Inhalte extrahieren, Dokumentation migrieren oder einen Static‑Site‑Generator erstellen, das untenstehende Beispiel demonstriert den zuverlässigsten Weg, die Konvertierung durchzuführen und dabei Git‑flavoured‑Markdown‑Features zu erhalten.
+Wenn Sie **HTML in Markdown konvertieren** müssen, zeigt Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung in Python. Sie sehen, wie Sie **HTML als Markdown speichern**, den richtigen Formatter auswählen und nur die Funktionen aktivieren, die Sie benötigen.
 
-Sie lernen außerdem **wie man HTML** mit dem `markdown conversion with git` Preset konvertiert, sehen häufige Stolperfallen und erhalten ein komplettes, ausführbares Skript. Keine externen Web‑Dienste sind erforderlich – alles läuft lokal.
-
-## Was dieser Leitfaden abdeckt
-
-* Installation der erforderlichen Bibliothek (`groupdocs-conversion`).
-* Einrichten von **MarkdownSaveOptions** für eine Git‑flavoured‑Ausgabe.
-* Verwendung von **Converter.convert**, um einen HTML‑String oder eine Datei zu transformieren.
-* Umgang mit Bildern, Tabellen und Code‑Blöcken während der Konvertierung.
-* Verifizierung des Ergebnisses und Fehlersuche bei typischen Problemen.
-
-Am Ende des Leitfadens können Sie mit Zuversicht sagen, dass Sie die **html to markdown python**‑Konvertierung in- und auswendig kennen.
+HTML in Markdown zu konvertieren ist eine gängige Aufgabe, wenn Sie leichte Dokumentation, Inhalte für statische Websites oder versionskontrollierte Textdateien benötigen. Dieses Tutorial behandelt alles von der Installation der Bibliothek bis zur Behandlung von Randfällen, sodass Sie die Technik auf jede HTML‑Quelle anwenden können.
 
 ## Voraussetzungen
 
-| Anforderung | Warum es wichtig ist |
-|-------------|----------------------|
-| Python 3.8+ | Die Bibliothek verwendet moderne Sprachfeatures. |
-| `pip` access | Um das Conversion‑SDK zu installieren. |
-| Grundlegende Kenntnisse von Python‑Funktionen | Erforderlich, um das Skript auszuführen und Optionen zu ändern. |
+* Python 3.8 oder neuer installiert.
+* `pip`‑Zugriff zum Installieren von Drittanbieter‑Paketen.
+* Grundlegende Kenntnisse von HTML‑Tags und Markdown‑Syntax.
 
-Wenn Sie Python bereits installiert haben, können Sie fortfahren.
+Keine zusätzlichen Systemabhängigkeiten sind erforderlich, da die Konvertierungsbibliothek reines Python ist.
 
-## Schritt 1: Installieren des GroupDocs Conversion SDK
+## Installieren der GroupDocs Conversion Bibliothek
+
+Das Code‑Beispiel verwendet das **GroupDocs.Conversion** Python‑Paket, das `HTMLDocument`, `MarkdownSaveOptions` und `Converter` bereitstellt. Installieren Sie es mit:
 
 ```bash
 pip install groupdocs-conversion
 ```
 
-Das Paket `groupdocs-conversion` liefert die Klasse `Converter` und den Typ `MarkdownSaveOptions`, die Sie für die **html to markdown python**‑Konvertierung verwenden werden. Die Installation zieht alle nativen Abhängigkeiten nach, sodass keine zusätzlichen Systempakete erforderlich sind.
+> **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), um das Paket von anderen Projekten zu isolieren.
 
-**Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv .venv`), um das SDK von anderen Projekten zu isolieren.
+## Schritt 1: Erstellen eines `HTMLDocument` aus einem String
 
-## Schritt 2: Importieren der erforderlichen Klassen
+Der erste Schritt besteht darin, Ihr rohes HTML in einer `HTMLDocument`‑Instanz zu verpacken. Dieses Objekt abstrahiert die Quelle, egal ob sie aus einem String, einer Datei oder einer entfernten URL stammt.
 
 ```python
-from groupdocs.conversion import Converter, MarkdownSaveOptions
+from groupdocs.conversion import HTMLDocument
+
+# Example HTML – you can replace this with any valid markup
+html_content = "<h1>Title</h1><p>Hello <a href='https://example.com'>world</a></p>"
+html_doc = HTMLDocument(html_content)
 ```
 
-`Converter` ist die Engine, die das Quelldokument liest, während `MarkdownSaveOptions` Ihnen ermöglicht, das Ausgabeformat fein abzustimmen. Das Importieren am Anfang der Datei macht das Skript klar und wiederverwendbar.
+*Warum das wichtig ist:* `HTMLDocument` analysiert das Markup einmal, sodass der Konverter mit einer normalisierten Darstellung anstatt rohem Text arbeiten kann.
 
-## Schritt 3: Vorbereiten der Markdown‑Speicheroptionen
+## Schritt 2: Konfigurieren von `MarkdownSaveOptions`
+
+`MarkdownSaveOptions` ermöglicht es Ihnen, das Ausgabeformat und welche Markdown‑Funktionen erzeugt werden, zu steuern. Die Bibliothek unterstützt zwei Formatter:
+
+* **DEFAULT** – standard CommonMark‑kompatibles Markdown.
+* **GIT** – Git‑flavored Markdown (fügt Tabellen, Durchstreichungen usw. hinzu).
+
+Für die meisten Versionskontroll‑Szenarien wird der **GIT**‑Formatter bevorzugt.
 
 ```python
-# Step 1: Create Markdown save options
+from groupdocs.conversion import MarkdownSaveOptions
+
 md_opts = MarkdownSaveOptions()
-
-# Step 2: Enable the Git‑flavoured preset
-md_opts.git = True
+md_opts.formatter = MarkdownSaveOptions.Formatter.GIT
 ```
 
-*Warum das Git‑flavoured‑Preset aktivieren?*  
-Das Git‑Preset (`md_opts.git = True`) erzeugt Markdown, das der von GitHub, GitLab und Bitbucket verwendeten Syntax entspricht. Es stellt sicher, dass fenced code blocks, Tabellen und Aufgabenlisten auf diesen Plattformen korrekt dargestellt werden.
+### Nur die benötigten Funktionen aktivieren
 
-Wenn Sie keine Git‑spezifischen Features benötigen, können Sie die Zeile `git` weglassen und erhalten eine reine CommonMark‑Ausgabe.
-
-## Schritt 4: Laden Ihrer HTML‑Quelle
-
-Sie können HTML als String, Dateipfad oder URL bereitstellen. Unten lesen wir eine lokale Datei `example.html`:
+Sie können die Ausgabe feinabstimmen, indem Sie bestimmte Feature‑Flags aktivieren. In diesem Beispiel behalten wir **links** und **paragraphs** bei, während wir Bilder, Tabellen und andere Konstrukte deaktivieren.
 
 ```python
-# Load HTML from a file (you can also use a string or request a remote page)
-with open("example.html", "r", encoding="utf-8") as f:
-    html_doc = f.read()
+md_opts.features = (
+    MarkdownSaveOptions.Features.LINK |
+    MarkdownSaveOptions.Features.PARAGRAPH
+)
 ```
 
-**Häufiger Sonderfall:** Wenn das HTML `<meta charset>`‑Tags enthält, die von UTF‑8 abweichen, öffnen Sie die Datei mit der korrekten Kodierung, um verzerrte Zeichen zu vermeiden.
+*Warum das wichtig ist:* Das Begrenzen von Funktionen reduziert die Größe der erzeugten Datei und verhindert unerwartete Markdown‑Elemente, die nachgelagerte Werkzeuge möglicherweise nicht unterstützen.
 
-## Schritt 5: Durchführung der Konvertierung
+## Schritt 3: Dokument konvertieren
+
+Mit dem Quell‑`HTMLDocument` und den konfigurierten `MarkdownSaveOptions` erfolgt die Konvertierung mit einem einzigen Aufruf von `Converter.convert`. Geben Sie einen absoluten oder relativen Pfad für die Ausgabedatei an.
 
 ```python
-# Step 3: Convert the HTML document to Markdown using the configured options
-# The output file will be placed in the specified directory.
-output_path = "output/git_style.md"
+from groupdocs.conversion import Converter
+
+output_path = "output.md"
 Converter.convert(html_doc, output_path, md_opts)
+```
+
+Nach Abschluss des Aufrufs enthält `output.md` die Markdown‑Darstellung des ursprünglichen HTML.
+
+## Vollständiges Skript, das Sie heute ausführen können
+
+Unten finden Sie das vollständige, eigenständige Skript, das alle vorherigen Schritte integriert. Speichern Sie es als `html_to_md.py` und führen Sie `python html_to_md.py` aus.
+
+```python
+# html_to_md.py
+# Complete example that converts HTML to Markdown using GroupDocs.Conversion
+
+from groupdocs.conversion import Converter, HTMLDocument, MarkdownSaveOptions
+
+# 1️⃣  Create the HTMLDocument – replace the string with your own HTML source
+html_content = """
+<h1>Project Overview</h1>
+<p>Welcome to the <a href="https://github.com/example">example repo</a>.</p>
+<ul>
+  <li>Feature A</li>
+  <li>Feature B</li>
+</ul>
+"""
+html_doc = HTMLDocument(html_content)
+
+# 2️⃣  Prepare Markdown save options
+md_opts = MarkdownSaveOptions()
+md_opts.formatter = MarkdownSaveOptions.Formatter.GIT  # Git‑flavored Markdown
+md_opts.features = (
+    MarkdownSaveOptions.Features.LINK |
+    MarkdownSaveOptions.Features.PARAGRAPH |
+    MarkdownSaveOptions.Features.LIST      # include lists for this example
+)
+
+# 3️⃣  Perform the conversion
+output_path = "output.md"
+Converter.convert(html_doc, output_path, md_opts)
+
 print(f"Conversion complete – Markdown saved to {output_path}")
 ```
 
-`Converter.convert` akzeptiert drei Argumente:
-
-1. **Source** – ein String, der HTML enthält.
-2. **Destination path** – der Pfad, an dem die Markdown‑Datei geschrieben wird.
-3. **Options** – die `MarkdownSaveOptions`, die wir zuvor konfiguriert haben.
-
-Da wir das Git‑Preset übergeben haben, werden Überschriften zu `#`, Tabellen verwenden die Pipe‑Syntax und Aufgabenlisten erscheinen als `- [ ]`.
-
-### Ergebnis überprüfen
-
-Öffnen Sie `output/git_style.md` in einem beliebigen Markdown‑Betrachter (z. B. VS Code, GitHub‑Vorschau). Sie sollten sehen:
+### Erwartete Ausgabe (`output.md`)
 
 ```markdown
-# Sample Document
+# Project Overview
 
-This is a paragraph extracted from the original HTML.
+Welcome to the [example repo](https://github.com/example).
 
-## Table Example
-
-| Header 1 | Header 2 |
-|----------|----------|
-| Cell A   | Cell B   |
-
-- [ ] Task item 1
-- [x] Completed task
+- Feature A
+- Feature B
 ```
 
-Wenn die Ausgabe leer oder Elemente fehlen, überprüfen Sie, ob das übergebene HTML wohlgeformt ist. Fehlformatierte Tags führen häufig dazu, dass der Konverter Abschnitte überspringt.
+Die Ausgabe entspricht der ursprünglichen HTML‑Struktur, während nur die aktivierten Funktionen (links, paragraphs und lists) angezeigt werden.
 
-## Umgang mit Bildern und externen Assets
+## Umgang mit häufigen Randfällen
 
-Standardmäßig kopiert das SDK Bild‑URLs unverändert. Um Bilder als relative Pfade einzubetten:
+### Fehlende oder fehlerhafte `href`‑Attribute
+
+Wenn ein `<a>`‑Tag kein gültiges `href` hat, fügt der Konverter den Link‑Text ohne URL ein. Um die Lesbarkeit zu erhalten, möchten Sie das Markdown eventuell nachbearbeiten:
 
 ```python
-md_opts.embed_images = True   # Embed images as base64 (optional)
-md_opts.images_folder = "output/images"  # Directory for extracted images
+import re
+
+def fix_broken_links(md_text):
+    # Replace stray brackets like [text]() with just the text
+    return re.sub(r'\[([^\]]+)\]\(\)', r'\1', md_text)
+
+with open(output_path, "r+", encoding="utf-8") as f:
+    content = f.read()
+    f.seek(0)
+    f.write(fix_broken_links(content))
+    f.truncate()
 ```
 
-Durch Setzen von `embed_images` auf `True` wird jedes `<img>`‑Tag in einen base64‑kodierten Data‑URI umgewandelt, wodurch das Markdown eigenständig wird. Das ist praktisch für Dokumentation, die portabel sein muss.
+### Konvertieren großer HTML‑Dateien
 
-## Konvertieren mehrerer Dateien im Batch
-
-Wenn Sie **html to markdown** für Dutzende von Dateien konvertieren müssen, verpacken Sie die Konvertierung in einer Schleife:
+Bei mehrmegabytegroßen HTML‑Dateien sollten Sie die Eingabe streamen, um zu vermeiden, dass das gesamte Markup in den Speicher geladen wird:
 
 ```python
-import pathlib
-
-source_dir = pathlib.Path("html_sources")
-output_dir = pathlib.Path("markdown_output")
-output_dir.mkdir(exist_ok=True)
-
-for html_path in source_dir.glob("*.html"):
-    with html_path.open("r", encoding="utf-8") as f:
-        html_content = f.read()
-    md_file = output_dir / f"{html_path.stem}.md"
-    Converter.convert(html_content, str(md_file), md_opts)
-    print(f"Converted {html_path.name} → {md_file.name}")
+with open("large_input.html", "r", encoding="utf-8") as src:
+    html_doc = HTMLDocument(src.read())
 ```
 
-Dieses Skript beachtet dieselben **markdown conversion with git**‑Einstellungen für jede Datei und garantiert konsistente Ausgabe im gesamten Projekt.
+Der Konvertierungsprozess selbst bleibt unverändert, da `HTMLDocument` die Quellgröße abstrahiert.
 
-## Häufige Fallstricke und wie man sie vermeidet
+## Alternative Formatter
 
-| Symptom | Wahrscheinliche Ursache | Lösung |
-|---------|--------------------------|--------|
-| Fehlende Tabellen | HTML‑Tabellen werden mit `<table>`‑Tags erstellt, denen `<thead>` oder `<tbody>` fehlt | Stellen Sie sicher, dass das HTML korrekte Tabellensektionen enthält oder verarbeiten Sie es vorab mit BeautifulSoup, um sie hinzuzufügen. |
-| Code‑Blöcke erscheinen als Klartext | `<pre>`‑Tags fehlen die Sprachklasse (z. B. `class="language-python"`) | Fügen Sie einen Sprach‑Identifier hinzu oder setzen Sie `md_opts.detect_code_language = True`. |
-| Bilder erscheinen im Markdown‑Vorschau beschädigt | Relative Pfade sind inkorrekt | Verwenden Sie `md_opts.images_folder`, um zu steuern, wo Bilder gespeichert werden, und passen Sie anschließend die Markdown‑Links an. |
-| Ausgabedatei ist leer | `html_doc`‑Variable ist `None` oder leer | Stellen Sie sicher, dass das Dateilesen erfolgreich war und die HTML‑Quelle nicht leer ist. |
-
-## Vollständiges ausführbares Beispiel
-
-Speichern Sie das folgende Skript als `convert_html_to_md.py` und führen Sie `python convert_html_to_md.py` aus.
+Wenn Sie reines CommonMark statt Git‑flavored Ausgabe bevorzugen, wechseln Sie den Formatter:
 
 ```python
-# convert_html_to_md.py
-"""
-Complete example: convert an HTML file to Git‑flavoured Markdown using
-GroupDocs Conversion SDK.
-"""
-
-from pathlib import Path
-from groupdocs.conversion import Converter, MarkdownSaveOptions
-
-def convert_html_to_markdown(html_path: Path, md_path: Path, git_preset: bool = True):
-    # Load HTML content
-    html_content = html_path.read_text(encoding="utf-8")
-
-    # Configure Markdown options
-    md_opts = MarkdownSaveOptions()
-    md_opts.git = git_preset          # enable markdown conversion with git
-    md_opts.embed_images = False      # change to True if you need embedded images
-    md_opts.images_folder = str(md_path.parent / "images")
-
-    # Perform conversion
-    Converter.convert(html_content, str(md_path), md_opts)
-    print(f"✅ {html_path.name} → {md_path.name}")
-
-if __name__ == "__main__":
-    # Paths – adjust to your environment
-    source_html = Path("example.html")
-    destination_md = Path("output/git_style.md")
-
-    # Ensure output directory exists
-    destination_md.parent.mkdir(parents=True, exist_ok=True)
-
-    convert_html_to_markdown(source_html, destination_md)
+md_opts.formatter = MarkdownSaveOptions.Formatter.DEFAULT
 ```
 
-**Erwartete Ausgabe** (im Konsolenfenster angezeigt):
+Dies ergibt eine minimalere Markdown‑Datei, die nützlich ist, wenn Sie Plattformen anvisieren, die Git‑Erweiterungen nicht unterstützen.
 
-```
-✅ example.html → git_style.md
-Conversion complete – Markdown saved to output/git_style.md
-```
+## Verwandte Aufgaben, die Sie als Nächstes erkunden können
 
-Öffnen Sie `output/git_style.md`, um zu überprüfen, dass Überschriften, Tabellen, Listen und Code‑Blöcke der ursprünglichen HTML‑Struktur entsprechen.
+* **Convert Markdown back to HTML** – nützlich zum Vorschaun von Dokumentation.
+* **Export HTML to PDF** – ein weiterer gängiger Workflow, der an die **html to markdown conversion** anknüpft.
+* **Batch process a folder of HTML files** – über Dateien iterieren und dieselbe `MarkdownSaveOptions`‑Instanz wiederverwenden.
+
+All dies folgt dem gleichen Muster: ein Quell‑Dokument erstellen, Save‑Optionen konfigurieren und `Converter.convert` aufrufen.
 
 ## Fazit
 
-Sie haben nun eine solide, produktionsreife Methode, um **HTML in Markdown** mit Python zu **konvertieren**. Durch die Konfiguration von `MarkdownSaveOptions` mit dem `git`‑Flag respektiert die Konvertierung die Git‑flavoured‑Markdown‑Konventionen, sodass das Ergebnis für GitHub, GitLab oder jede markdown‑fähige CI‑Pipeline bereit ist.
+Sie wissen jetzt, wie man **HTML in Markdown** in Python **konvertiert**, wie man **HTML als Markdown speichert** mit präziser Funktionskontrolle, und warum die Auswahl des richtigen Formatters für nachgelagerte Werkzeuge wichtig ist. Das Beispiel zeigt einen sauberen, wiederverwendbaren Ansatz, der für einzelne Strings, Dateien oder URLs funktioniert und Tipps zum Umgang mit fehlenden Links und großen Eingaben enthält.
 
-Denken Sie daran:
-
-* Installieren Sie `groupdocs-conversion` einmal und verwenden Sie es in mehreren Projekten wieder.
-* Verwenden Sie das Git‑Preset (`md_opts.git = True`) für das kompatibelste Markdown.
-* Passen Sie die Bildverarbeitung (`embed_images`, `images_folder`) an Ihr Bereitstellungsmodell an.
-* Verarbeiten Sie Verzeichnisse im Batch, wenn Sie **html to markdown python** in großem Umfang benötigen.
-
-Als Nächstes könnten Sie **wie man html** in andere Formate wie PDF oder DOCX konvertieren, oder dieses Skript in einen Static‑Site‑Generator wie MkDocs integrieren. So oder so geben Ihnen die hier behandelten Grundlagen eine zuverlässige Basis für jede Markdown‑Konvertierungsaufgabe. Viel Spaß beim Coden!
-
-## Was sollten Sie als Nächstes lernen?
-
-Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
-
-- [HTML in Markdown konvertieren in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML in Markdown konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown in HTML konvertieren – Java‑Leitfaden mit PDF‑Ausgabe](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+Probieren Sie gerne zusätzliche `MarkdownSaveOptions.Features` (z. B. `IMAGE`, `TABLE`) aus, um die Ausgabe an die Bedürfnisse Ihres Projekts anzupassen. Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn mit Kollegen oder verlinken Sie ihn in Ihrer Projektdokumentation. Viel Spaß beim Konvertieren!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

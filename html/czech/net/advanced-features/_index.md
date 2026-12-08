@@ -41,6 +41,8 @@ Naučte se manipulovat s HTML dokumenty v .NET pomocí Aspose.HTML. Procházejte
 Naučte se vytvářet dynamický webový obsah pomocí Aspose.HTML for .NET. Náš výukový program obsahuje předpoklady, podrobné pokyny a často kladené otázky pro začátečníky.
 ### [Generujte šifrované PDF pomocí PdfDevice v .NET s Aspose.HTML](./generate-encrypted-pdf-by-pdfdevice/)
 Převeďte HTML do PDF dynamicky pomocí Aspose.HTML pro .NET. Snadná integrace, přizpůsobitelné možnosti a robustní výkon.
+### [Uložte dokument jako PDF v C# – Kompletní průvodce s podporou ZIP](./save-document-as-pdf-in-c-complete-guide-with-zip-support/)
+Naučte se, jak pomocí Aspose.HTML v C# uložit HTML dokument jako PDF a přidat soubory ZIP do výstupu.
 ### [Jemné ladění konvertorů v .NET pomocí Aspose.HTML](./fine-tuning-converters/)
 Naučte se převádět HTML do PDF, XPS a obrázků pomocí Aspose.HTML pro .NET. Výukový program krok za krokem s příklady kódu a často kladenými dotazy.
 ### [Použití šablon HTML v .NET s Aspose.HTML](./using-html-templates/)
@@ -53,6 +55,16 @@ Naučte se, jak v C# programově spojovat více písem do jednoho souboru pomoc�
 Naučte se, jak v C# získat verzi sestavení knihovny pomocí reflexe.
 ### [Jak zipovat HTML pomocí Aspose HTML – Kompletní průvodce](./how-to-zip-html-with-aspose-html-complete-guide/)
 Naučte se, jak pomocí Aspose.HTML zkomprimovat HTML soubory do ZIP archivu v kompletním průvodci.
+### [Jak povolit Clear Type – povolit režim vyhlazování v .NET](./how-to-enable-clear-type-enable-smoothing-mode-in-net/)
+Naučte se, jak v .NET povolit ClearType a nastavit režim vyhlazování pro ostřejší vykreslování textu.
+### [Převod dokumentu Word do PDF – Průvodce jasným textem (C#)](./convert-word-document-to-pdf-clear-text-guide-c/)
+Naučte se převádět soubory Word do PDF pomocí Aspose.HTML v C# s podrobným návodem a ukázkami kódu.
+### [Uložte HTML do ZIP pomocí C# – vytvořte ZIP archiv v C# pomocí Aspose](./save-html-to-zip-with-c-create-zip-archive-c-using-aspose/)
+Naučte se, jak pomocí Aspose.HTML v C# uložit HTML soubor do ZIP archivu a spravovat kompresi.
+### [Vytvořte tučné kurzívní písmo v C# – krok za krokem](./create-bold-italic-font-in-c-step-by-step-guide/)
+Naučte se, jak pomocí Aspose.HTML v C# vytvořit text s tučným a kurzívním stylem.
+### [Uložte HTML jako ZIP s vlastním manipulátorem zdrojů v C#](./save-html-as-zip-with-a-custom-resource-handler-in-c/)
+Naučte se pomocí Aspose.HTML vytvořit ZIP archiv HTML s vlastním handlerem pro zdroje v C#.
 
 ## Závěr
 
