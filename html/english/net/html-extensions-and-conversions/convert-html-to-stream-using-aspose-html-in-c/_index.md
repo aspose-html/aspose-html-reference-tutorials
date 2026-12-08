@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-10-12
-description: Convert HTML to stream using Aspose.HTML in C#. Capture CSS, images,
-  and fonts with a custom ResourceHandler and HtmlSaveOptions.
+description: Learn how to convert HTML to stream using Aspose.HTML in C#. Capture CSS, images, and fonts with a custom ResourceHandler and HtmlSaveOptions.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,10 +13,9 @@ keywords:
 - MemoryStream
 language: en
 lastmod: 2026-10-12
-og_description: Convert HTML to stream with Aspose.HTML in C#. Learn to capture all
-  resources using a custom ResourceHandler and HtmlSaveOptions.
+og_description: Learn how to convert HTML to stream with Aspose.HTML in C#. Capture all resources using a custom ResourceHandler and HtmlSaveOptions.
 og_image_alt: Diagram showing conversion of HTML files into a MemoryStream using Aspose.HTML
-og_title: Convert HTML to stream with Aspose.HTML – complete C# guide
+og_title: Learn how to convert HTML to stream with Aspose.HTML – complete C# guide
 schemas:
 - author: Aspose
   dateModified: '2026-10-12'
@@ -48,7 +46,7 @@ tags:
 - Aspose.HTML
 - C#
 - HTML processing
-title: Convert HTML to MemoryStream using Aspose.HTML for .NET (C#) – Full Guide
+title: Learn how to convert HTML to MemoryStream using Aspose.HTML for .NET (C#) – Full Guide
 url: /net/html-extensions-and-conversions/convert-html-to-stream-using-aspose-html-in-c/
 ---
 
@@ -131,7 +129,7 @@ Using a `ResourceHandler` lets you:
 
 ## Step 3: configure htmlSaveOptions
 
-`HtmlSaveOptions` tells Aspose.HTML how to serialize the document. By assigning the `OutputStorage` property to your handler, both the main HTML file and every auxiliary resource are routed through the same pipeline.
+`HtmlSaveOptions` tells Aspose.HTML how to serialize the document. By assigning the `ResourceHandler` property to your handler, both the main HTML file and every auxiliary resource are routed through the same pipeline.
 
 ```csharp
 using Aspose.Html.Saving;
@@ -142,8 +140,8 @@ var resourceHandler = new MyResourceHandler();
 // Set up save options
 var saveOptions = new HtmlSaveOptions
 {
-    // Directs the primary HTML output to the handler as also
-    OutputStorage = resourceHandler
+    // Directs the primary HTML output to the handler as well
+    ResourceHandler = resourceHandler
 };
 ```
 
@@ -208,7 +206,7 @@ namespace HtmlToStreamDemo
             var resourceHandler = new MyResourceHandler();
             var saveOptions = new HtmlSaveOptions
             {
-                OutputStorage = resourceHandler
+                ResourceHandler = resourceHandler
             };
 
             // 3️⃣ Save to a MemoryStream
@@ -239,7 +237,7 @@ namespace HtmlToStreamDemo
 
 ## Practical tips and common pitfalls
 
-* **Do not forget to set `OutputStorage`** – without it Aspose.HTML writes resources to the file system, defeating the purpose of an in‑memory conversion.  
+* **Do not forget to set `ResourceHandler`** – without it Aspose.HTML writes resources to the file system, defeating the purpose of an in‑memory conversion.  
 * **Handle large files carefully** – `MemoryStream` holds the entire output in RAM. For very large HTML pages, consider streaming directly to a file or a network socket.  
 * **Resource naming** – the `ResourceInfo.Uri` property gives you the original URL. Use it to preserve extensions when you store resources on disk.  
 * **Thread safety** – each `HTMLDocument` instance is not thread‑safe. Create a separate instance per conversion thread.  

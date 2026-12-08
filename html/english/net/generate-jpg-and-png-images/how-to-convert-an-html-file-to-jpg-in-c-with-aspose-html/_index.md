@@ -35,20 +35,35 @@ schemas:
       2022 (or any C# IDE) | For easy project creation and debugging. | | Aspose.HTML
       for .NET NuGet package | Provides `HTMLDocument` and rendering APIs. '
   - name: Load the HTML document
-    text: '```csharp using Aspose.Html; using Aspose.Html.Rendering.Image;'
+    text: |
+      ```csharp
+      using Aspose.Html;
+      using Aspose.Html.Rendering.Image;
+      ```
   - name: Configure image rendering options (enable antialiasing)
-    text: '```csharp /// <summary> /// Creates rendering options with antialiasing
-      turned on for smoother output. /// </summary> /// <returns>ImageRenderingOptions
-      ready for use.</returns> ImageRenderingOptions CreateRenderingOptions() { return
-      new ImageRenderingOptions { // Antialiasing reduces jagged edges, '
+    text: |
+      ```csharp
+      /// <summary>
+      /// Creates rendering options with antialiasing turned on for smoother output.
+      /// </summary>
+      /// <returns>ImageRenderingOptions ready for use.</returns>
+      ImageRenderingOptions CreateRenderingOptions() {
+          return new ImageRenderingOptions {
+              // Antialiasing reduces jagged edges,
+      ```
   - name: Render the document to a JPEG file
-    text: '```csharp /// <summary> /// Renders the given HTMLDocument to a JPEG image
-      on disk. /// </summary> /// <param name="doc">The loaded HTMLDocument.</param>
-      /// <param name="outputPath">Full path for the JPEG output.</param> /// <param
-      name="options">Rendering options configured earlier.</param> void R'
+    text: |
+      ```csharp
+      /// <summary>
+      /// Renders the given HTMLDocument to a JPEG image on disk.
+      /// </summary>
+      /// <param name="doc">The loaded HTMLDocument.</param>
+      /// <param name="outputPath">Full path for the JPEG output.</param>
+      /// <param name="options">Rendering options configured earlier.</param>
+      void R
+      ```
   - name: Full program
-    text: 'Putting the pieces together gives you a self‑contained console app that
-      **save html as image** in just a few lines:'
+    text: 'Putting the pieces together gives you a self‑contained console app that **save html as image** in just a few lines:'
   type: HowTo
 tags:
 - Aspose.HTML

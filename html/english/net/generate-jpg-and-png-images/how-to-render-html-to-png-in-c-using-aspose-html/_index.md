@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-10-12
-description: Learn to render HTML to PNG and convert HTML to image with Aspose.HTML
-  in C#. Step‑by‑step guide includes full code, options, and troubleshooting.
+description: Quickly learn how to render HTML to PNG and convert HTML to image with Aspose.HTML in C#. Step‑by‑step guide includes full code, options, and troubleshooting.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,8 +13,7 @@ keywords:
 - HTML to PNG tutorial
 language: en
 lastmod: 2026-10-12
-og_description: Render HTML to PNG and convert HTML to image with Aspose.HTML in C#.
-  Follow this practical tutorial to get pixel‑perfect results.
+og_description: Quickly render HTML to PNG and convert HTML to image using Aspose.HTML in C#. Follow this practical tutorial to achieve pixel‑perfect results.
 og_image_alt: Screenshot showing an HTML page rendered to a PNG image using Aspose.HTML
 og_title: Render HTML to PNG in C# – complete Aspose.HTML guide
 schemas:
@@ -116,7 +114,7 @@ Provide the path to the source HTML file. Aspose.HTML reads the file, resolves r
 
 ```csharp
 // Load the HTML document from the file system
-var document = new HTMLDocument(@"C:\MyProjects\Sample/input.html");
+var document = new HTMLDocument(@"C:\MyProjects\Sample\input.html");
 ```
 
 If your HTML references external assets, place them in the same directory or use an absolute URL. Aspose.HTML automatically follows `<link>` and `<img>` tags.
@@ -127,7 +125,7 @@ Call `RenderToFile` with the destination path and the options created earlier. T
 
 ```csharp
 // Render the HTML document to a PNG image
-document.RenderToFile(@"C:\MyProjects\Sample/output.png", imgOptions);
+document.RenderToFile(@"C:\MyProjects\Sample\output.png", imgOptions);
 ```
 
 After execution, `output.png` contains a pixel‑perfect representation of `input.html`. The PNG format preserves lossless quality, making it suitable for reports, thumbnails, or archival screenshots.
@@ -140,7 +138,7 @@ You can open the generated PNG in any image viewer. For automated verification, 
 using System.Drawing;
 
 // Load the PNG to confirm size
-using var bitmap = new Bitmap(@"C:\MyProjects\Sample/output.png");
+using var bitmap = new Bitmap(@"C:\MyProjects\Sample\output.png");
 Console.WriteLine($"Image size: {bitmap.Width}×{bitmap.Height} pixels");
 ```
 
