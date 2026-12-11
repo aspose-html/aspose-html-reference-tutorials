@@ -128,20 +128,8 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 ### [在 Java 中从 JavaScript 生成 HTML – 完整分步指南](./generate-html-from-javascript-in-java-complete-step-by-step/)
 本指南详细演示如何在 Java 环境中执行 JavaScript 生成 HTML 内容的完整步骤，帮助您轻松实现动态页面渲染。
 
-
-
-
-
-
-
 ### [遍历 NodeList（Java）– 读取 HTML 并获取图像 src](./iterate-nodelist-java-read-html-get-image-src/)
 学习如何在 Java 中遍历 NodeList，读取 HTML 内容并提取图像的 src 属性，适用于网页抓取和解析。
-
-
-
-
-
-
 
 ### [如何使用 Java 模板引擎将模板转换为 HTML](./how-to-convert-template-to-html-with-a-java-template-engine/)
 学习如何使用 Java 模板引擎将模板渲染为 HTML，结合 Aspose.HTML 实现高效转换。
@@ -195,6 +183,12 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 ### [HTML 表格数据绑定教程 – 创建动态 HTML 表格](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 学习如何使用 Aspose.HTML for Java 将数据绑定到 HTML 表格并实现动态更新。
 ### [在 Aspose.HTML for Java 中转换 HTML 模板 – Java 开发者分步指南](./convert-html-template-step-by-step-guide-for-java-developers/)
+
+### [如何使用 HTML 和 Handlebars 从数据生成表格](./how-to-generate-table-from-data-with-html-and-handlebars/)
+本教程演示如何使用 Handlebars 模板在 HTML 中根据数据生成动态表格。
+
+### [使用 Java 和 Aspose.HTML 将 HTML 模板转换为最终页面](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+本教程演示如何使用 Aspose.HTML for Java 将 HTML 模板渲染为完整的网页，包括数据绑定和输出。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

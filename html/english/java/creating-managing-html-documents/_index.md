@@ -74,6 +74,9 @@ Learn how to create HTML documents from strings in Aspose.HTML for Java with thi
 ### [How to create HTML element in Java using Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
 Learn how to create HTML elements in Java using Aspose.HTML with a step-by-step guide.
 ### [Create HTML document with java – fetch JSON and generate content](./create-html-document-with-java-fetch-json-and-generate-conte/)
+### [How to convert HTML template to a final page using Java and Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+### [How to generate table from data with HTML and Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+### [Create HTML Document with Java – Fetch JSON and Generate Content](./create-html-document-with-java-fetch-json-and-conte/)
 Learn how to fetch JSON in Java and generate HTML content using Aspose.HTML with this step-by-step guide.
 ### [Create HTML from Markdown in Java – Full Step‑by‑Step Guide](./create-html-from-markdown-in-java-full-step-by-step-guide/)
 Learn how to convert Markdown to HTML in Java using Aspose.HTML with a comprehensive step‑by‑step tutorial.

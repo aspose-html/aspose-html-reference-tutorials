@@ -84,7 +84,6 @@ SVG दस्तावेज़ बनाना और प्रबंधित 
 ### [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](./how-to-query-html-in-java-complete-tutorial/)
 ### [Java में XPath का उपयोग कैसे करें – HTML पढ़ें और टेक्स्ट निकालें](./how-to-use-xpath-in-java-read-html-and-extract-text/)
 Java में Aspose.HTML का उपयोग करके XPath के माध्यम से HTML से टेक्स्ट निकालने की चरण‑दर‑चरण मार्गदर्शिका।
-
 ### [Java में querySelectorAll का उपयोग करके क्लास द्वारा तत्व चुनें](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 Java में querySelectorAll का उपयोग करके क्लास द्वारा HTML तत्वों को चुनने की सरल गाइड।
 ### [Java में HTML अक्षरों की गिनती – Aspose HTML के साथ पूर्ण गाइड](./count-html-characters-in-java-full-guide-with-aspose-html/)
@@ -100,11 +99,11 @@ Aspose.HTML for Java का उपयोग करके HTML से टेक�
 ### [Java में असिंक्रोनस जावास्क्रिप्ट निष्पादित करें – पूर्ण चरण‑दर‑चरण गाइड](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Java में असिंक्रोनस जावास्क्रिप्ट चलाने के लिए चरण‑दर‑चरण मार्गदर्शिका, टिप्स और सर्वोत्तम प्रथाएँ।
 ### [Java में HTML को पार्स करना – लोड, क्वेरी और तत्वों की गिनती](./how-to-parse-html-java-load-query-count-elements/)
-Aspose.HTML for Java का उपयोग करके HTML को लोड, क्वेरी और तत्वों की गिनती करने की चरण‑दर‑चरण मार्गदर्शन।
-
 ### [डायनामिक HTML तालिका में प्रथम और अंतिम नाम कॉलम के साथ डेटा बाइंड करना कैसे करें](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
 ### [Java टेम्पलेट इंजन के साथ टेम्पलेट को HTML में कैसे बदलें](./how-to-convert-template-to-html-with-a-java-template-engine/)
+### [HTML और Handlebars के साथ डेटा से तालिका बनाना कैसे करें](./how-to-generate-table-from-data-with-html-and-handlebars/)
+HTML और Handlebars का उपयोग करके डेटा से तालिका उत्पन्न करने की चरण‑दर‑चरण गाइड।
 
 ### [Java में JavaScript से HTML उत्पन्न करें – पूर्ण चरण‑दर‑चरण गाइड](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Java में JavaScript को निष्पादित करके HTML उत्पन्न करने की पूरी चरण‑दर‑चरण गाइड। कोड उदाहरण और सर्वोत्तम प्रथाएँ शामिल हैं।
@@ -168,6 +167,9 @@ Aspose.HTML के साथ Java में HTML दस्तावेज़ ल
 ### [Java के लिए Aspose.HTML में टेम्पलेट से HTML उत्पन्न करें](./generate-html-from-a-template-with-aspose-html-for-java/)
 Aspose.HTML for Java का उपयोग करके टेम्पलेट से डायनामिक HTML बनाना सीखें। चरण‑दर‑चरण मार्गदर्शिका।
 
+
+### [Java और Aspose.HTML का उपयोग करके HTML टेम्पलेट को अंतिम पृष्ठ में बदलना](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Java और Aspose.HTML के साथ HTML टेम्पलेट को पूर्ण वेब पेज में परिवर्तित करने की चरण‑दर‑चरण गाइड।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

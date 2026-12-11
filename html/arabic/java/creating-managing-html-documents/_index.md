@@ -97,6 +97,8 @@ url: /ar/java/creating-managing-html-documents/
 تعلم كيفية تحويل ملفات Markdown إلى مستندات HTML في Java باستخدام Aspose.HTML من خلال دليل شامل خطوة بخطوة.
 ### [دليل ربط بيانات جدول HTML – إنشاء جدول HTML ديناميكي](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 تعلم كيفية ربط بيانات جدول HTML وإنشاء جدول ديناميكي باستخدام Aspose.HTML لـ Java.
+### [كيفية إنشاء جدول من البيانات باستخدام HTML و Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+تعلم كيفية توليد جدول ديناميكي من البيانات باستخدام HTML ومكتبة Handlebars في Java.
 ### [إنشاء بيئة تجريبية لـ HTML في Java – دليل خطوة بخطوة](./create-sandbox-for-html-in-java-step-by-step-guide/)
 تعلم كيفية إنشاء بيئة تجريبية لمعالجة HTML في Java باستخدام Aspose.HTML من خلال دليل خطوة بخطوة.
 ### [كيفية الاستعلام عن HTML في Java – دليل كامل](./how-to-query-html-in-java-complete-tutorial/)
@@ -189,6 +191,9 @@ url: /ar/java/creating-managing-html-documents/
 ### [تحميل مستند HTML في Java – دليل كامل مع استعلامات CSS و XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 تعلم كيفية تحميل مستند HTML في Java واستخدام استعلامات CSS و XPath لمعالجة المحتوى بفعالية.
 
+
+### [كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+تعلم كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML في دليل خطوة بخطوة.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

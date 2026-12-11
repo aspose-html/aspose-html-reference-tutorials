@@ -116,10 +116,13 @@ Lär dig hur du hämtar beräknad CSS‑stil för HTML‑element i Java med Aspo
 ### [Ladda HTML-dokument i Java – Komplett guide med CSS‑ och XPath‑frågor](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 Lär dig hur du laddar HTML-dokument i Java och använder CSS‑ och XPath‑frågor för att extrahera data. Steg‑för‑steg‑guide.
 ### [Generera nya HTML-dokument med Aspose.HTML för Java](./generate-new-html-documents/)
-Lär dig hur du skapar nya HTML-dokument med Aspose.HTML för Java med denna enkla steg-för-steg-guide. Börja generera dynamiskt HTML-innehåll.
+Lär dig hur du skapar nya HTML-dokument med Aspose.HTML för Java med denna enkla steg-för-steg‑guide. Börja generera dynamiskt HTML-innehåll.
+
+### [Hur man konverterar HTML-mall till en slutgiltig sida med Java och Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Lär dig att omvandla en HTML-mall till en färdig sida med Java och Aspose.HTML i en steg‑för‑steg‑guide.
 
 ### [Hantera dokumentladdningshändelser i Aspose.HTML för Java](./handle-document-load-events/)
-Lär dig att hantera dokumentladdningshändelser i Aspose.HTML för Java med denna steg-för-steg-guide. Förbättra dina webbapplikationer.
+Lär dig att hantera dokumentladdningshändelser i Aspose.HTML för Java med denna steg-för-steg‑guide. Förbättra dina webbapplikationer.
 
 ### [Skapa och hantera SVG-dokument i Aspose.HTML för Java](./create-manage-svg-documents/)
 Lär dig att skapa och hantera SVG-dokument med Aspose.HTML för Java! Den här omfattande guiden täcker allt från grundläggande skapande till avancerad manipulation.
@@ -128,6 +131,9 @@ Lär dig att skapa HTML-dokument med Aspose.HTML i Java genom en komplett steg-f
 ### [Skapa sandlåda för HTML i Java – Steg‑för‑steg‑guide](./create-sandbox-for-html-in-java-step-by-step-guide/)
 ### [Skapa HTML-dokument med Java – Hämta JSON och generera innehåll](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Lär dig hur du hämtar JSON-data i Java och genererar dynamiskt HTML-innehåll med Aspose.HTML.
+### [Hur du genererar tabell från data med HTML och Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Lär dig att skapa dynamiska tabeller från data med HTML och Handlebars i Java med vår steg‑för‑steg‑guide.
+
 ### [Ladda HTML-dokument i Java – Komplett guide med XPath och CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Lär dig hur du laddar HTML-dokument i Java och använder XPath och CSS för att extrahera och manipulera innehåll.
 ### [Räkna HTML-element i Java med XPath](./how-to-count-html-elements-in-java-with-xpath/)

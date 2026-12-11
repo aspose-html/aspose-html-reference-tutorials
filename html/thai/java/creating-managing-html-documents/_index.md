@@ -69,6 +69,8 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 เรียนรู้วิธีผูกข้อมูลและสร้างตาราง HTML ที่อัปเดตแบบไดนามิกด้วย Aspose.HTML สำหรับ Java
 ### [สร้าง HTML จากเทมเพลตด้วย Aspose.HTML สำหรับ Java](./generate-html-from-a-template-with-aspose-html-for-java/)
 เรียนรู้วิธีสร้าง HTML จากเทมเพลตโดยใช้ Aspose.HTML สำหรับ Java ด้วยคู่มือขั้นตอนเต็ม
+### [วิธีสร้างตารางจากข้อมูลด้วย HTML และ Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+เรียนรู้วิธีสร้างตารางจากข้อมูลโดยใช้ HTML และ Handlebars ใน Java ด้วย Aspose.HTML
 ### [โหลดเอกสาร HTML จาก URL ใน Aspose.HTML สำหรับ Java](./load-html-documents-from-url/)
 ### [โหลดเอกสาร HTML ใน Java – คู่มือฉบับสมบูรณ์ด้วย XPath & CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 เรียนรู้วิธีโหลดเอกสาร HTML ใน Java พร้อมการใช้ XPath และ CSS อย่างละเอียดในคู่มือฉบับสมบูรณ์
@@ -188,6 +190,9 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 เรียนรู้วิธีโหลดเอกสาร HTML ใน Java พร้อมการสืบค้นด้วย CSS และ XPath อย่างละเอียดในคู่มือขั้นตอนเดียว
 ### [แปลงเทมเพลต HTML – คู่มือขั้นตอนต่อขั้นสำหรับนักพัฒนา Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 เรียนรู้วิธีแปลงเทมเพลต HTML เป็นเอกสารที่ปรับแต่งได้สำหรับนักพัฒนา Java ด้วย Aspose.HTML อย่างละเอียด
+
+### [วิธีแปลงเทมเพลต HTML เป็นหน้าสุดท้ายโดยใช้ Java และ Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+เรียนรู้วิธีแปลงเทมเพลต HTML ให้เป็นหน้าเว็บขั้นสุดท้ายด้วย Java และ Aspose.HTML
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

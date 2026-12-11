@@ -72,8 +72,9 @@ Ismerje meg, hogyan használhatja a querySelectorAll metódust osztályok alapj�
 Ismerje meg, hogyan tölthet be, kérdezhet le és számolhat meg HTML elemeket Java nyelven az Aspose.HTML segítségével.
 ### [HTML-dokumentum betöltése Java-ban – Teljes útmutató XPath és CSS használatával](./load-html-document-java-complete-guide-with-xpath-css/)
 Fedezze fel, hogyan tölthet be HTML-dokumentumokat Java-ban, és használhatja az XPath és CSS szelektorokat a tartalom lekérdezéséhez.
+### [HTML sablon konvertálása végleges oldalra Java és Aspose.HTML használatával](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 ### [HTML lekérdezése Java-ban – Képek URL-jeinek kinyerése](./how-to-query-html-in-java-extract-image-urls/)
-Ismerje meg, hogyan nyerheti ki a képek URL-jeit HTML-ből Java használatával, lépésről lépésre útmutató.
+Ismerje meg, hogyan nyerheti ki a képek URL-jeit HTML-ből Java használatával, lépésről‑lépésre útmutató.
 ### [HTML elemzése Java-ban – Szöveg kinyerése HTML cikkekből](./how-to-parse-html-in-java-extract-text-from-html-articles/)
 Ismerje meg, hogyan nyerhet ki szöveget HTML cikkekből Java használatával, lépésről lépésre útmutató.
 ### [XPath lekérdezése Java-ban az Aspose segítségével – Lépésről‑lépésre útmutató](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
@@ -139,7 +140,7 @@ Ismerje meg, hogyan alakíthatja át a sablonokat HTML-re Java sablonmotor segí
 Tanulja meg, hogyan kössön adatot egy dinamikus HTML táblázathoz, amely első- és utolsónév oszlopokat tartalmaz.
 
 ### [NodeList bejárása Java – HTML olvasása és képek src lekérése](./iterate-nodelist-java-read-html-get-image-src/)
-Tanulja meg, hogyan járhatja be a NodeList-et Java-ban, olvashat HTML-t és szerezheti meg a képek src attribútumát lépésről lépésre.
+Tanulja meg, hogyan járhatja be a NodeList-et Java-ban, olvashat HTML-t és szerezheti meg a képek src attribútumát lépésről‑lépésre.
 ### [HTML-ből szöveg kinyerése Java-val – Teljes lépésről‑lépésre útmutató](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Fedezze fel, hogyan nyerhet ki szöveget HTML-ből Java használatával, részletes, lépésről‑lépésre útmutató.
 ### [NodeList bejárása Java-ban – Teljes útmutató](./iterate-over-nodelist-java-complete-guide/)
@@ -184,6 +185,8 @@ Ismerje meg, hogyan hozhat létre és indíthat el szálakat Java-ban lépésrő
 Fedezze fel, hogyan olvashat be HTML fájlokat Java-ban az Aspose.HTML segítségével, részletes, lépésről‑lépésre útmutató.
 ### [HTML-ből szöveg kinyerése Java-ban – Teljes programozási útmutató](./extract-text-from-html-in-java-complete-programming-guide/)
 Fedezze fel, hogyan nyerhet ki szöveget HTML-dokumentumokból Java használatával az Aspose.HTML segítségével, lépésről lépésre útmutató.
+### [Táblázat generálása adatokból HTML és Handlebars segítségével](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Ismerje meg, hogyan hozhat dinamikus táblázatot HTML és Handlebars sablonokkal Java-ban.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -84,6 +84,8 @@ Scopri come caricare HTML da un URL in Java usando Aspose.HTML, con esempi di CS
 Scopri come creare nuovi documenti HTML usando Aspose.HTML per Java con questa semplice guida passo-passo. Inizia a generare contenuti HTML dinamici.
 ### [Genera HTML da un modello con Aspose.HTML per Java](./generate-html-from-a-template-with-aspose-html-for-java/)
 Scopri come generare HTML a partire da un modello usando Aspose.HTML per Java in questa guida passo‑passo.
+### [Come generare una tabella dai dati con HTML e Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Scopri come creare una tabella dinamica da dati usando HTML e Handlebars in Java con Aspose.HTML.
 ### [Gestire gli eventi di caricamento dei documenti in Aspose.HTML per Java](./handle-document-load-events/)
 Impara a gestire gli eventi di caricamento dei documenti in Aspose.HTML per Java con questa guida passo-passo. Migliora le tue applicazioni web.
 ### [Esegui JavaScript in Java – Esegui JS su HTML e aggiungi elementi](./execute-javascript-java-run-js-on-html-append-elements/)
@@ -177,6 +179,9 @@ Impara a collegare dati a una tabella HTML e generare tabelle dinamiche in Java 
 ### [Converti modello HTML – guida passo‑a‑passo per sviluppatori Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Impara a convertire template HTML in Java con Aspose.HTML, seguendo una guida dettagliata passo‑a‑passo.
 
+
+### [Come convertire un modello HTML in una pagina finale usando Java e Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Scopri come trasformare un modello HTML in una pagina finale con Java e Aspose.HTML, passo dopo passo.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -117,19 +117,8 @@ Dowiedz się, jak w Javie tworzyć elementy HTML przy użyciu biblioteki Aspose.
 ### [Generowanie HTML z JavaScript w Javie – Kompletny przewodnik krok po kroku](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Dowiedz się, jak generować HTML z kodu JavaScript w aplikacji Java, korzystając z pełnego przewodnika krok po kroku.
 
-
-
-
-
-
-
 ### [Iteruj NodeList w Javie – Odczytaj HTML i pobierz src obrazu](./iterate-nodelist-java-read-html-get-image-src/)
 Dowiedz się, jak iterować NodeList w Javie, odczytywać HTML i wyodrębniać atrybut src obrazów.
-
-
-
-
-
 
 ### [Jak przekonwertować szablon na HTML przy użyciu silnika szablonów Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Dowiedz się, jak przy użyciu silnika szablonów Java przekształcić szablon w gotowy dokument HTML.
@@ -191,6 +180,11 @@ Kompletny przewodnik, jak ładować dokumenty HTML w Javie oraz wykonywać zapyt
 Dowiedz się, jak powiązać dane z tabelą HTML i dynamicznie generować jej zawartość w Javie przy użyciu Aspose.HTML.
 ### [Konwertuj szablon HTML – przewodnik krok po kroku dla programistów Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Dowiedz się, jak konwertować szablony HTML w Javie przy użyciu Aspose.HTML, krok po kroku, z praktycznymi przykładami.
+### [Jak wygenerować tabelę z danych przy użyciu HTML i Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Dowiedz się, jak przy użyciu Handlebars i HTML generować dynamiczne tabele z danych w Javie.
+
+### [Jak przekonwertować szablon HTML na gotową stronę przy użyciu Javy i Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Dowiedz się, jak przekształcić szablon HTML w finalną stronę przy użyciu Javy i biblioteki Aspose.HTML, krok po kroku.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -15,7 +15,7 @@ url: /ja/java/creating-managing-html-documents/
 
 # Aspose.HTML for Java での HTML ドキュメントの作成と管理
 
-## 導入
+##導入
 
 Aspose.HTML for Java は、Java アプリケーション内で HTML ドキュメントをシームレスに操作することを目指す開発者向けの強力なツールキットを提供します。初心者でも熟練した開発者でも、HTML ドキュメントの作成と管理を習得すると、プロジェクトの機能が大幅に向上します。プロセス全体をガイドするトップ チュートリアルをいくつか見てみましょう。
 
@@ -60,7 +60,6 @@ Java で埋め込み JavaScript を含む HTML ドキュメントを作成する
 ### [Aspose.HTML for Java で URL から HTML ドキュメントを読み込む](./load-html-documents-from-url/)
 ### [Java で HTML ドキュメントを読み込む – XPath と CSS を使用した完全ガイド](./load-html-document-java-complete-guide-with-xpath-css/)
 Java で XPath と CSS セレクタを活用し、HTML ドキュメントを効率的に読み込む完全ガイドです。ステップバイステップで解説します。
-
 ### [Java で HTML ドキュメントを作成 – JSON を取得してコンテンツを生成](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Java で JSON データを取得し、動的に HTML コンテンツを生成する方法をステップバイステップで解説します。
 ### [Aspose.HTML for Java で HTML ドキュメントを読み込み、ページタイトルを取得するクイックガイド](./load-html-document-aspose-quick-java-guide-to-retrieve-page/)
@@ -73,6 +72,8 @@ Java で URL から HTML を取得し、CSS セレクタと XPath で要素を�
 この簡単なステップバイステップ ガイドで、Aspose.HTML for Java を使用して新しい HTML ドキュメントを作成する方法を学びます。動的な HTML コンテンツの生成を開始します。
 ### [Aspose.HTML for Java を使用してテンプレートから HTML を生成する](./generate-html-from-a-template-with-aspose-html-for-java/)
 Aspose.HTML for Java のテンプレート機能を活用し、HTML を動的に生成する手順をステップバイステップで解説します。
+### [Java と Aspose.HTML を使用して HTML テンプレートを最終ページに変換する方法](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Aspose.HTML for Java を活用し、HTML テンプレートを最終的なページへ変換する手順をステップバイステップで解説します。
 ### [Java で JavaScript から HTML を生成する – 完全ステップバイステップガイド](./generate-html-from-javascript-in-java-complete-step-by-step/)
 このステップバイステップ ガイドで、Java で JavaScript を使用して HTML を生成する方法を学びます。
 ### [Java で HTML ドキュメントを作成する – Aspose.HTML のステップバイステップ ガイド](./create-html-document-java-step-by-step-guide-with-aspose-htm/)
@@ -179,6 +180,8 @@ CSS と XPath を活用して、Java で HTML ドキュメントを読み込み�
 ### [HTML テーブル データ バインディング チュートリアル – 動的 HTML テーブルの作成](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 HTML テーブルにデータをバインドし、動的に生成・更新する方法をステップバイステップで解説します。
 
+
+### [HTML と Handlebars を使用してデータからテーブルを生成する方法](./how-to-generate-table-from-data-with-html-and-handlebars/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

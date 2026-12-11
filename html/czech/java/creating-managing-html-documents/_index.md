@@ -72,6 +72,8 @@ Naučte se vytvářet HTML dokumenty z řetězců v Aspose.HTML pro Java pomocí
 Naučte se vytvářet HTML elementy v Javě s Aspose.HTML pomocí praktického průvodce.
 ### [Vytvořte HTML dokument v Javě – načtěte JSON a generujte obsah](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Naučte se v Javě načíst JSON a generovat dynamický HTML obsah pomocí Aspose.HTML.
+### [Jak vygenerovat tabulku z dat pomocí HTML a Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Naučte se vytvořit tabulku z dat pomocí HTML a šablon Handlebars.
 ### [Načtěte HTML dokumenty z URL v Aspose.HTML pro Java](./load-html-documents-from-url/)
 Objevte, jak snadno načíst HTML dokumenty z URL v Javě pomocí Aspose.HTML. Včetně návodu krok za krokem.
 ### [Vytvořte HTML dokument s vloženým JavaScriptem – příklad v Javě](./create-html-document-with-embedded-javascript-java-example/)
@@ -177,6 +179,7 @@ Naučte se, jak spustit vlákno v Javě pomocí podrobného průvodce krok za kr
 Naučte se, jak získat vypočtené CSS styly v Javě pomocí Aspose.HTML s podrobným krok‑za‑krokem průvodcem.
 ### [Tutoriál vazby dat tabulky HTML – vytvoření dynamické HTML tabulky](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 
+### [Jak převést HTML šablonu na finální stránku pomocí Javy a Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

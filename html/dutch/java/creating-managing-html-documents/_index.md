@@ -72,6 +72,8 @@ Leer hoe u een HTML-document maakt met ingebedde JavaScript in Java met Aspose.H
 Leer hoe u een div met een Java‑klasse maakt in Aspose.HTML voor Java met een volledig voorbeeld en stapsgewijze uitleg.
 ### [Hoe een HTML-element maken in Java met Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
 Leer hoe u met Aspose.HTML voor Java HTML-elementen kunt maken en manipuleren via eenvoudige codevoorbeelden.
+### [Hoe HTML-sjabloon omzetten naar een definitieve pagina met Java en Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Leer hoe u een HTML-sjabloon omzet naar een volledige pagina met Java en Aspose.HTML in een stapsgewijze tutorial.
 ### [HTML-documenten laden vanaf URL in Aspose.HTML voor Java](./load-html-documents-from-url/)
 Ontdek hoe u eenvoudig HTML-documenten kunt laden vanaf een URL in Java met Aspose.HTML. Inclusief stapsgewijze tutorial.
 ### [HTML document maken met Java – JSON ophalen en inhoud genereren](./create-html-document-with-java-fetch-json-and-generate-conte/)
@@ -191,6 +193,8 @@ Leer stap voor stap hoe u een HTML-document maakt met Aspose.HTML in Java, inclu
 ### [HTML-tabelgegevensbinding tutorial – maak een dynamische HTML-tabel](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 Leer hoe u dynamische HTML-tabellen bindt aan gegevens met Aspose.HTML voor Java.
 
+### [Hoe een tabel te genereren vanuit gegevens met HTML en Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Leer hoe u met Handlebars een tabel genereert uit data in HTML met Aspose.HTML voor Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

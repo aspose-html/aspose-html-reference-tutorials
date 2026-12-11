@@ -69,12 +69,17 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 了解如何使用 Aspose.HTML for Java 從流中載入 HTML 文件。本指南提供了無縫 HTML 操作的逐步教學。
 ### [在 Aspose.HTML for Java 中從字串建立 HTML 文檔](./create-html-documents-from-string/)
 透過此逐步指南，了解如何從 Aspose.HTML for Java 中的字串建立 HTML 文件。
+
+### [如何使用 Java 與 Aspose.HTML 將 HTML 模板轉換為最終頁面](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+使用 Aspose.HTML for Java 將 HTML 模板轉換為完整的最終頁面，提供逐步說明。
+
 ### [在 Java 中從 Markdown 建立 HTML – 完整逐步指南](./create-html-from-markdown-in-java-full-step-by-step-guide/)
 使用 Aspose.HTML for Java 從 Markdown 轉換為 HTML，提供完整的逐步教學，幫助您快速上手。
 ### [使用 Aspose.HTML for Java 提取頁面標題 – 完整指南](./extract-page-title-with-java-full-guide-using-aspose-html/)
 了解如何使用 Aspose.HTML for Java 從 HTML 文件中提取頁面標題的完整步驟與技巧。
 ### [從 Aspose.HTML for Java 中的 URL 載入 HTML 文檔](./load-html-documents-from-url/)
 了解如何使用 Aspose.HTML 從 Java 中的 URL 輕鬆載入 HTML 文件。包括逐步教程。
+
 ### [如何在 Java 中載入 HTML – 逐步指南](./how-to-load-html-in-java-step-by-step-guide/)
 透過此逐步指南，學習如何在 Java 中使用 Aspose.HTML 載入 HTML 文件。
 ### [在 Java 中使用 Fetch 載入 JSON – 完整指南](./load-json-with-fetch-in-java-complete-guide/)
@@ -83,6 +88,7 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 學習如何在 Java 中使用 Aspose.HTML 從 URL 載入 HTML，並結合 CSS 選擇器與 XPath 進行查詢的完整步驟。
 ### [使用 Aspose.HTML for Java 產生新的 HTML 文檔](./generate-new-html-documents/)
 透過這個簡單的逐步指南，了解如何使用 Aspose.HTML for Java 建立新的 HTML 文件。開始產生動態 HTML 內容。
+
 ### [使用 Java 建立 HTML 文檔 – 抓取 JSON 並生成內容](./create-html-document-with-java-fetch-json-and-generate-conte/)
 學習如何使用 Aspose.HTML for Java 從 JSON 資料抓取並動態生成 HTML 內容的完整步驟。
 ### [如何將資料繫結至具有名與姓欄位的動態 HTML 表格](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
@@ -91,6 +97,7 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 學習使用 Java 模板引擎將現有模板轉換為 HTML，結合 Aspose.HTML for Java 進行後續處理與優化。
 ### [在 Aspose.HTML for Java 中處理文件載入事件](./handle-document-load-events/)
 透過此逐步指南，了解如何處理 Aspose.HTML for Java 中的文件載入事件。增強您的網頁應用程式。
+
 ### [在 Aspose.HTML for Java 中建立和管理 SVG 文檔](./create-manage-svg-documents/)
 學習使用 Aspose.HTML for Java 建立和管理 SVG 文件！這本綜合指南涵蓋了從基本創建到高級操作的所有內容。
 ### [在 Java 中執行 JavaScript – 在 HTML 上運行 JS 並追加元素](./execute-javascript-java-run-js-on-html-append-elements/)
@@ -100,10 +107,14 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 ### [從 MHTML 中提取 HTML – 完整 Java 指南](./extract-html-from-mhtml-complete-java-guide/)
 學習如何使用 Aspose.HTML for Java 從 MHTML 檔案中提取 HTML 內容的完整步驟與示例。
 ### [在 Java 中查詢 HTML – 完整教學](./how-to-query-html-in-java-complete-tutorial/)
+學習使用 Aspose.HTML for Java 查詢 HTML 結構與內容的完整步驟，涵蓋選擇器、XPath 及實作範例。
+
 ### [在 Java 中載入 HTML 文檔 – 完整指南（XPath 與 CSS）](./load-html-document-java-complete-guide-with-xpath-css/)
 學習使用 Aspose.HTML for Java 在 Java 中載入 HTML 文檔，並使用 XPath 與 CSS 進行查詢的完整指南。
+
 ### [在 Java 中計算 HTML 字元 – Aspose HTML 完整指南](./count-html-characters-in-java-full-guide-with-aspose-html/)
 了解如何使用 Aspose.HTML for Java 計算 HTML 文檔中的字元數，提供完整步驟與範例。
+
 ### [在 Java 中從 HTML 提取文字 – 完整程式設計指南](./extract-text-from-html-in-java-complete-programming-guide/)
 使用 Aspose.HTML for Java 從 HTML 中提取文字的完整步驟指南，涵蓋示例與最佳實踐。
 ### [如何在 Java 中使用 querySelectorAll 按類別選取元素](./how-to-select-elements-by-class-in-java-using-queryselectora/)
@@ -113,8 +124,10 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 
 ### [在 Java 中從 JavaScript 產生 HTML – 完整逐步指南](./generate-html-from-javascript-in-java-complete-step-by-step/)
 使用 Aspose.HTML for Java，從 JavaScript 生成 HTML，提供完整的逐步說明與範例，幫助您快速上手。
+
 ### [如何在 Java 中解析 HTML – 載入、查詢與計數元素](./how-to-parse-html-java-load-query-count-elements/)
 使用 Aspose.HTML for Java，學習在 Java 中載入 HTML、查詢元素並統計其數量的完整步驟指南。
+
 ### [在 Java 中執行非同步 JavaScript – 完整逐步指南](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 了解如何在 Java 中使用 Aspose.HTML 執行非同步 JavaScript，提供完整的逐步說明與實作範例。
 
@@ -123,18 +136,23 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 
 ### [在 Java 中遍歷 NodeList – 完整指南](./iterate-over-nodelist-java-complete-guide/)
 透過此完整指南，了解如何在 Aspose.HTML for Java 中遍歷 NodeList，掌握節點操作技巧。
+
 ### [使用 Java 從 HTML 提取文字 – 完整逐步指南](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 使用 Aspose.HTML for Java 從 HTML 中提取文字的完整逐步指南，涵蓋關鍵技巧與範例。
+
 ### [在 Java 中使用 XPath – 讀取 HTML 並提取文字](./how-to-use-xpath-in-java-read-html-and-extract-text/)
 學習如何在 Java 中利用 Aspose.HTML 的 XPath 功能讀取 HTML 並提取所需文字內容。
+
 ### [在 Java 中查詢 HTML – 抽取圖片 URL](./how-to-query-html-in-java-extract-image-urls/)
 了解如何使用 Aspose.HTML for Java 在 Java 中抽取 HTML 中的圖片 URL，提供逐步指南。
+
 ### [在 Java 中解析 HTML – 從 HTML 文章提取文字](./how-to-parse-html-in-java-extract-text-from-html-articles/)
 使用 Aspose.HTML for Java 解析 HTML，從文章中提取純文字內容的完整步驟與範例。
+
 ### [JavaScript setTimeout 非同步：在 Java 中執行 JavaScript 並更新 HTML](./javascript-settimeout-async-run-javascript-in-java-and-updat/)
 說明如何在 Java 應用程式中使用 setTimeout 以非同步方式執行 JavaScript，並即時更新 HTML 內容。
+
 ### [使用 Aspose 載入 HTML 文件 – 快速 Java 指南：取得頁面標題](./load-html-document-aspose-quick-java-guide-to-retrieve-page/)
-透過此快速指南，學習如何使用 Aspose.HTML for Java 載入 HTML 文件並取得頁面標題。
 ### [在 Java 中載入 HTML – 比較 XPath 與 CSS 選擇器](./how-to-load-html-in-java-compare-xpath-and-css-selector/)
 了解如何在 Java 中載入 HTML，並比較 XPath 與 CSS 選擇器的使用方式與效能。
 ### [使用 Java ExecutorService 建立 HTML 元素 – 執行緒安全示範](./create-html-element-with-java-executorservice-thread-safe-de/)
@@ -181,6 +199,8 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 ### [轉換 HTML 範本 – Java 開發人員逐步指南](./convert-html-template-step-by-step-guide-for-java-developers/)
 本指南說明如何在 Java 中使用 Aspose.HTML 轉換 HTML 範本，提供逐步說明與範例。
 
+### [如何使用 HTML 與 Handlebars 從資料生成表格](./how-to-generate-table-from-data-with-html-and-handlebars/)
+使用 Aspose.HTML for Java 結合 Handlebars，從資料生成動態表格的完整步驟指南。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

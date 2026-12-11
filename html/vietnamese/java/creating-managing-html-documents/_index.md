@@ -104,12 +104,6 @@ Hướng dẫn chi tiết cách đếm các phần tử HTML trong tài liệu b
 ### [Tạo HTML từ JavaScript trong Java – Hướng dẫn chi tiết từng bước](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Tìm hiểu cách tạo HTML từ JavaScript trong Java bằng Aspose.HTML với hướng dẫn chi tiết từng bước.
 
-
-
-
-
-
-
 ### [Cách liên kết dữ liệu tới bảng HTML động với các cột Họ và Tên trong Aspose.HTML cho Java](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
 ### [Lặp qua NodeList trong Java – Hướng dẫn đầy đủ](./iterate-over-nodelist-java-complete-guide/)
@@ -183,6 +177,12 @@ Khám phá cách tải tài liệu HTML trong Java, kèm hướng dẫn chi ti�
 ### [Chuyển đổi mẫu HTML – hướng dẫn từng bước cho nhà phát triển Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành tài liệu trong Java bằng Aspose.HTML.
 
+
+### [Cách tạo bảng từ dữ liệu bằng HTML và Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Hướng dẫn tạo bảng HTML từ dữ liệu sử dụng Handlebars trong Java.
+
+### [Cách chuyển đổi mẫu HTML thành trang cuối cùng bằng Java và Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành trang hoàn chỉnh bằng Java và Aspose.HTML.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
