@@ -76,6 +76,16 @@ Naučte se, jak vložit písma při převodu EPUB do PDF v Javě pomocí Aspose.
 Naučte se, jak vložit písma do PDF při převodu EPUB na PDF pomocí Aspose.HTML for Java.
 ### [Tutoriál EPUB do PDF – Převádějte své eKnihy v Javě během minut](./epub-to-pdf-tutorial-convert-your-ebooks-with-java-in-minute/)
 Naučte se rychle převést EPUB soubory do PDF pomocí Aspose.HTML for Java během několika minut.
+### [Tutoriál epub na pdf: Převod eKnih s Javou a Aspose](./epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/)
+Naučte se převést eKnihy do PDF pomocí Javy a Aspose.HTML v podrobném průvodci.
+### [Převod EPUB do PDF v Javě – Přidání obsahu a kompletní průvodce](./convert-epub-to-pdf-in-java-add-toc-and-full-guide/)
+Kompletní průvodce převodem EPUB do PDF v Javě s přidáním obsahu (TOC) a podrobnými kroky.
+### [Převod EPUB do PDF s vloženými písmy v Javě](./convert-epub-to-pdf-with-embedded-fonts-in-java/)
+Naučte se, jak při převodu EPUB do PDF v Javě vložit písma pomocí Aspose.HTML.
+### [Převod EPUB do PDF s vlastní velikostí písma – Java průvodce](./convert-epub-to-pdf-with-custom-font-size-java-guide/)
+Naučte se nastavit vlastní velikost písma při převodu EPUB do PDF v Javě s Aspose.HTML.
+### [Převod EPUB do PDF pomocí Javy – Kompletní programovací průvodce](./convert-epub-to-pdf-with-java-complete-programming-guide/)
+Kompletní průvodce programováním převodu EPUB do PDF v Javě s Aspose.HTML.
 
 ### [Převod EPUB do PDF pomocí Javy – průvodce krok za krokem](./convert-epub-to-pdf-with-java-step-by-step-guide/)
 Kompletní návod, jak převést soubory EPUB do PDF v Javě pomocí Aspose.HTML, krok po kroku.
