@@ -162,6 +162,8 @@ Dowiedz się, jak przekształcić HTML w plik PNG w C# przy użyciu Aspose.HTML.
 Dowiedz się, jak przy użyciu Aspose.HTML w C# przekształcić kod HTML w obraz.
 ### [Jak renderować HTML do PNG przy użyciu Aspose.HTML w C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 Dowiedz się, jak przy użyciu Aspose.HTML w C# renderować kod HTML do pliku PNG.
+### [Jak renderować HTML do PNG z niestandardowymi opcjami renderowania obrazu](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+Dowiedz się, jak używać własnych opcji renderowania obrazu przy konwersji HTML do PNG w Aspose.HTML.
 
 ## Wniosek
 

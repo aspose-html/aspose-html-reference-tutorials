@@ -156,11 +156,8 @@ Aspose.HTML for .NET 提供了一种将 HTML 转换为图像的简单方法。�
 了解如何使用 Aspose.HTML for .NET 将 HTML 内容转换为 PNG 图像的步骤。
 
 ### [如何在 C# 中使用 Aspose 将 HTML 渲染为 PNG](./how-to-use-aspose-to-render-html-to-png-in-c/)
-学习如何在 C# 中使用 Aspose.HTML 将 HTML 渲染为高质量 PNG 图像的步骤。
 
-### [如何使用 Aspose.HTML 在 C# 中从 HTML 创建图像](./how-to-create-image-from-html-using-aspose-html-in-c/)
-### [如何使用 Aspose.HTML 在 C# 中将 HTML 渲染为 PNG](./how-to-render-html-to-png-with-aspose-html-in-c/)
-学习如何使用 Aspose.HTML for .NET 在 C# 环境下将 HTML 渲染为 PNG 图像，提供详细步骤和示例代码。
+### [如何使用自定义图像渲染选项将 HTML 渲染为 PNG](./how-to-render-html-to-png-with-custom-image-rendering-option/)
 
 ## 结论
 

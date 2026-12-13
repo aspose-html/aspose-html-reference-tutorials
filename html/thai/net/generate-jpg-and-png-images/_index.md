@@ -106,7 +106,7 @@ Aspose.HTML สำหรับ .NET นำเสนอวิธีการง�
 เรียนรู้วิธีส่งออกไฟล์ DOCX เป็นรูปภาพ PNG อย่างละเอียดด้วย C# พร้อมตัวอย่างโค้ดและเคล็ดลับ
 ### [วิธีเปิดใช้งาน Antialiasing – ส่งออกเอกสารเป็นรูปภาพด้วย C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
 เรียนรู้วิธีเปิดใช้งาน Antialiasing เพื่อให้ภาพที่ส่งออกจากเอกสารมีความคมชัดและลื่นไหลใน C#
-### [สร้างภาพจาก HTML ด้วย Aspose.HTML – คู่มือแบบเต็มขั้นตอน](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
+### [สร้างภาพจาก HTML ด้วย Aspose.HTML – คู่มือแบบเต็มขั้นตอน](./create-image-from-html-with-aspose-html-complete-step-ste/)
 เรียนรู้วิธีแปลง HTML เป็นภาพอย่างละเอียดด้วย Aspose.HTML ผ่านขั้นตอนที่ชัดเจนและครบถ้วน
 ### [สร้าง PNG จาก Word – คู่มือขั้นตอนแบบละเอียด C#](./create-png-from-word-step-by-step-c-guide/)
 เรียนรู้วิธีแปลงไฟล์ Word เป็นภาพ PNG ด้วย C# อย่างละเอียดผ่านขั้นตอนที่ชัดเจน
@@ -163,6 +163,8 @@ Aspose.HTML สำหรับ .NET นำเสนอวิธีการง�
 เรียนรู้วิธีแปลง HTML เป็นภาพโดยใช้ Aspose.HTML ใน C# อย่างละเอียด
 ### [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose.HTML ใน C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 เรียนรู้วิธีแปลง HTML เป็นไฟล์ PNG ด้วย C# โดยใช้ Aspose.HTML
+
+### [วิธีเรนเดอร์ HTML เป็น PNG ด้วยตัวเลือกการเรนเดอร์ภาพแบบกำหนดเอง](./how-to-render-html-to-png-with-custom-image-rendering-option/)
 
 ## บทสรุป
 

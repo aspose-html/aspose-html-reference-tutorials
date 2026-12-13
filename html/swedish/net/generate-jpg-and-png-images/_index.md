@@ -51,7 +51,7 @@ Lär dig hur du konverterar HTML till PNG-bilder i C# med Aspose.HTML. En steg�
 ### [Skapa PNG från HTML – Fullständig C#-guide med Aspose.HTML](./create-png-from-html-full-c-guide-with-aspose-html/)
 Lär dig hur du konverterar HTML till PNG med en komplett C#-guide och Aspose.HTML.
 ### [Skapa PNG från HTML i C# – Rendera HTML till PNG](./create-png-from-html-in-c-render-html-to-png/)
-Lär dig hur du renderar HTML till PNG i C# med Aspose.HTML. En steg-för-steg guide för bildgenerering.
+Lär dig hur du renderar HTML till PNG i C# med Aspose.HTML. En steg‑för‑steg guide för bildgenerering.
 ### [Skapa PNG från HTML – Komplett C#-guide](./create-png-from-html-complete-c-guide/)
 Lär dig hur du konverterar HTML till PNG med en komplett C#-guide i Aspose.HTML för .NET.
 ### [Hur man aktiverar kantutjämning vid konvertering av DOCX till PNG/JPG](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
@@ -70,7 +70,7 @@ Lär dig hur du konverterar HTML till PNG-bilder med Aspose.HTML i en komplett s
 Lär dig hur du konverterar HTML till PNG-bilder med Aspose.HTML i en steg‑för‑steg guide.
 ### [Skapa bild från HTML i C# – Steg‑för‑steg guide](./create-image-from-html-in-c-step-by-step-guide/)
 Lär dig hur du genererar en bild från HTML med C# och Aspose.HTML i en detaljerad steg‑för‑steg‑guide.
-### [Hur man skapar bild från HTML med Aspose.HTML i C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
+### [Hur du skapar bild från HTML med Aspose.HTML i C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
 Lär dig hur du skapar en bild från HTML med Aspose.HTML i C# i en enkel steg‑för‑steg‑guide.
 ### [Rendera HTML till PNG i C# – Steg‑för‑steg‑guide](./render-html-to-png-in-c-step-by-step-guide/)
 Lär dig hur du med Aspose.HTML för .NET renderar HTML till PNG-bilder i C# med en detaljerad steg‑för‑steg‑guide.
@@ -86,7 +86,7 @@ Lär dig hur du konverterar dokument till PNG med en komplett C#‑guide.
 Lär dig hur du konverterar DOCX-filer till PNG-bilder i C# med en komplett steg‑för‑steg‑guide.
 ### [HTML till bild‑handledning – rendera HTML till PNG med Aspose.HTML i C#](./html-to-image-tutorial-render-html-to-png-with-aspose-html-i/)
 Lär dig hur du renderar HTML till PNG‑bilder med Aspose.HTML i C# i en steg‑för‑steg‑guide.
-### [Hur man renderar HTML till PNG i C# – Komplett guide](./how-to-render-html-to-png-in-c-complete-guide/)
+### [Hur du renderar HTML till PNG i C# – Komplett guide](./how-to-render-html-to-png-in-c-complete-guide/)
 Lär dig steg-för-steg hur du konverterar HTML till PNG med C# och Aspose.HTML.
 ### [Skapa PNG från SVG i C# – Fullständig steg‑för‑steg‑guide](./create-png-from-svg-in-c-full-step-by-step-guide/)
 Lär dig hur du konverterar SVG-filer till PNG-bilder i C# med en detaljerad steg‑för‑steg‑handledning.
@@ -159,9 +159,11 @@ Lär dig steg för steg hur du genererar PNG-bilder från HTML med Aspose.HTML i
 Lär dig hur du skapar PNG-bilder från HTML med Aspose.HTML i C#.
 ### [Rendera HTML till PNG med Aspose.HTML i C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 Lär dig hur du renderar HTML till PNG med Aspose.HTML i C# i en steg‑för‑steg‑guide.
-
 ### [Hur man renderar HTML till PNG i C# med Aspose.HTML](./how-to-render-html-to-png-in-c-with-aspose-html/)
 Lär dig hur du renderar HTML till PNG-bilder i C# med Aspose.HTML i en tydlig steg‑för‑steg‑guide.
+### [Hur du renderar HTML till PNG med anpassade bildrenderingsalternativ](./how-to-render-html-to-png-with-custom-image-rendering-option/)
+Lär dig hur du renderar HTML till PNG med skräddarsydda bildrenderingsalternativ i Aspose.HTML för .NET.
+
 ## Slutsats
 
 Sammanfattningsvis erbjuder Aspose.HTML för .NET en användarvänlig och kraftfull lösning för att generera JPG- och PNG-bilder från HTML-innehåll. Oavsett om du är en erfaren utvecklare eller precis har börjat, kommer dessa tutorials att guida dig genom processen. Skapa visuellt tilltalande bilder som sticker ut och lyfter dina projekt med Aspose.HTML för .NET.
