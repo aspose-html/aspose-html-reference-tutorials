@@ -1,26 +1,57 @@
 ---
 category: general
-date: 2026-04-23
-description: Konversi HTML ke PDF dengan cepat menggunakan Aspose. Pelajari cara menghasilkan
-  PDF dari HTML, menyimpan HTML sebagai PDF, dan menangani skenario HTML ke PDF Java
-  dalam hitungan menit.
+date: 2026-12-03
+description: Konversi HTML ke PDF dalam Java menggunakan Aspose.HTML. Pelajari cara
+  mengonversi file HTML ke PDF, menghasilkan PDF dari file HTML, dan menangani halaman
+  HTML secara efisien.
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
 - convert html to pdf
-- generate pdf from html
-- save html as pdf
-- html to pdf java
-- aspose html to pdf
+- how to convert html file to pdf
+- java convert html to pdf
+- convert html page to pdf
+- generate pdf from html file
 language: id
-og_description: Konversi HTML ke PDF dengan Aspose HTML untuk Java. Panduan ini menunjukkan
-  cara menghasilkan PDF dari HTML, menyimpan HTML sebagai PDF, dan menguasai tugas
-  HTML ke PDF Java.
-og_title: Konversi HTML ke PDF di Java – Tutorial Lengkap
+lastmod: 2026-12-03
+og_description: Konversi HTML ke PDF di Java dengan Aspose.HTML. Ikuti panduan ini
+  untuk mempelajari cara mengonversi file HTML ke PDF dan menghasilkan PDF dari file
+  HTML hanya dalam beberapa baris kode.
+og_image_alt: Screenshot of Java code that converts an HTML file into a PDF document
+og_title: Mengonversi HTML ke PDF dalam Java – panduan pemrograman lengkap
+schemas:
+- author: Aspose
+  dateModified: '2026-12-03'
+  description: Convert HTML to PDF in Java using Aspose.HTML. Learn how to convert
+    HTML file to PDF, generate PDF from HTML file, and handle HTML pages efficiently.
+  headline: Convert HTML to PDF in Java – step‑by‑step guide
+  type: TechArticle
+- description: Convert HTML to PDF in Java using Aspose.HTML. Learn how to convert
+    HTML file to PDF, generate PDF from HTML file, and handle HTML pages efficiently.
+  name: Convert HTML to PDF in Java – step‑by‑step guide
+  steps:
+  - name: Explanation of each line
+    text: '* `import com.aspose.html.Converters;` – Imports the static conversion
+      helper. * `String sourceHtml = "...";` – Points to the HTML file you want to
+      convert. Use an absolute path if the file resides outside the project directory.
+      * `String targetPdf = "...";` – Specifies where the generated PDF will '
+  - name: Converting an HTML page from a URL
+    text: 'If you need to **convert HTML page to PDF** directly from the web, replace
+      the file path with the page URL:'
+  - name: Controlling page size and margins
+    text: 'You can customize the output by passing a `PdfSaveOptions` object:'
+  - name: Dealing with large HTML files
+    text: For very large documents, allocate more heap memory to the JVM (`-Xmx2g`)
+      and consider streaming the HTML content instead of loading it all at once. Aspose.HTML
+      internally streams resources, but the Java heap must be sufficient for the rendering
+      engine.
+  type: HowTo
 tags:
-- Aspose
 - Java
 - PDF generation
-title: Mengonversi HTML ke PDF di Java – Panduan Langkah demi Langkah
+- Aspose.HTML
+title: Mengonversi HTML ke PDF di Java – panduan langkah demi langkah
 url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide/
 ---
 
@@ -28,229 +59,185 @@ url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Mengonversi HTML ke PDF di Java – Tutorial Lengkap
+# Mengonversi HTML ke PDF di Java – panduan langkah demi langkah
 
-Pernah membutuhkan untuk **mengonversi HTML ke PDF** tetapi tidak yakin pustaka mana yang akan memberikan hasil yang dapat diandalkan? Mungkin Anda sedang membangun mesin pelaporan, sistem penagihan, atau hanya ingin cara cepat untuk mengarsipkan halaman web. Bagaimanapun, kesulitan dalam merender CSS, menangani gambar, dan mempertahankan tata letak dapat terasa seperti berjuang dengan printer yang keras kepala.  
+Jika Anda perlu **mengonversi HTML ke PDF** dalam aplikasi Java, tutorial ini menunjukkan solusi yang singkat dan siap produksi. Anda akan melihat cara mengonversi file HTML ke PDF, menghasilkan PDF dari file HTML, dan menangani jebakan umum tanpa meninggalkan IDE.
 
-Berita baik: dengan **Aspose.HTML for Java** Anda dapat *menghasilkan PDF dari HTML* dalam hanya beberapa baris kode. Dalam tutorial ini kami akan membahas seluruh proses—cara **menyimpan HTML sebagai PDF**, menyesuaikan opsi konversi, dan bahkan menangani kasus tepi seperti sumber daya remote. Pada akhir tutorial Anda akan memiliki potongan kode mandiri, siap produksi, yang dapat Anda masukkan ke proyek Java mana pun.
-
-## Apa yang Akan Anda Pelajari
-
-- Dependensi Maven yang tepat yang Anda perlukan untuk menambahkan Aspose.HTML ke dalam build Anda.  
-- Cara mengarahkan konverter ke file lokal **atau** URL yang aktif.  
-- Cara menyesuaikan ukuran halaman, margin, dan penanganan gambar tanpa menulis kode tambahan.  
-- Jebakan umum (font yang hilang, jalur gambar relatif) dan cara menghindarinya.  
-- Cara memverifikasi bahwa konversi berhasil dan di mana PDF output disimpan.
-
-Tidak diperlukan dokumentasi eksternal—semua yang Anda butuhkan ada di sini.
-
----
+Panduan ini mencakup semua yang Anda perlukan: penyiapan Maven, kode sumber lengkap, catatan lisensi, dan tip untuk mengonversi halaman HTML yang berisi sumber daya eksternal. Pada akhir tutorial, Anda dapat menyematkan pembuatan PDF ke dalam layanan Java apa pun.
 
 ## Prasyarat
 
-Sebelum kita mulai, pastikan Anda memiliki:
+Sebelum memulai, pastikan Anda memiliki:
 
-| Persyaratan | Mengapa penting |
-|-------------|-----------------|
-| Java 17 atau lebih baru | Aspose.HTML 23.10+ menargetkan JDK modern. |
-| Maven atau Gradle | Menyederhanakan penambahan pustaka Aspose. |
-| File HTML (`input.html`) yang ingin Anda konversi | Bisa berupa templat statis atau halaman dinamis yang disimpan secara lokal. |
-| Izin menulis ke direktori output | Konverter menulis file PDF di sana. |
+* JDK 17 atau lebih baru terpasang.
+* Maven 3.6+ untuk manajemen dependensi.
+* File HTML (`input.html`) yang ingin Anda ubah menjadi PDF.
+* Lisensi Aspose.HTML untuk Java yang valid (evaluasi gratis dapat digunakan untuk pengujian).
 
-Jika Anda sudah menyiapkan dasar-dasar tersebut, kita siap melanjutkan.
+Persyaratan ini minimal; langkah-langkah yang sama berlaku di Spring Boot, Java SE biasa, atau sistem build apa pun yang dapat menyelesaikan artefak Maven.
 
----
+## Langkah 1: Tambahkan Aspose.HTML untuk Java ke proyek Anda
 
-## Langkah 1 – Tambahkan Aspose.HTML untuk Java ke Proyek Anda
-
-Hal pertama yang Anda lakukan adalah memberi tahu Maven (atau Gradle) untuk mengunduh paket Aspose. Tempelkan potongan kode berikut ke dalam `pom.xml` Anda:
+Aspose.HTML menyediakan kelas `Converters` yang digunakan dalam pemanggilan konversi inti. Tambahkan dependensi berikut ke `pom.xml` Anda:
 
 ```xml
-<!-- Aspose.HTML for Java – core library -->
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-html</artifactId>
-    <version>23.10</version> <!-- Use the latest stable version -->
+    <version>23.12</version> <!-- Use the latest stable version -->
 </dependency>
 ```
 
-> **Tip Pro:** Jika Anda menggunakan Gradle, setaraannya adalah `implementation 'com.aspose:aspose-html:23.10'`.  
->  
-> Menambahkan dependensi secara otomatis menarik semua pustaka transitive (seperti `aspose-words` untuk penanganan tata letak kompleks), sehingga Anda tidak perlu mencari JAR tambahan.
+> **Mengapa langkah ini penting** – Perpustakaan ini mengimplementasikan mesin rendering HTML lengkap, sehingga PDF yang dihasilkan mencocokkan tata letak yang Anda lihat di browser. Tanpa dependensi ini, kelas `Converters` tidak akan tersedia dan kode tidak akan dapat dikompilasi.
 
----
+## Langkah 2: Siapkan kelas Java sederhana
 
-## Langkah 2 – Siapkan Jalur HTML Sumber dan PDF Tujuan Anda
-
-Anda dapat mengonversi file di disk **atau** URL remote. Untuk contoh ini kita akan menggunakan file lokal, tetapi metode yang sama bekerja untuk `http://example.com/report.html`.
+Buat kelas bernama `HtmlToPdfDemo`. Kelas ini berisi satu metode `main` yang melakukan konversi.
 
 ```java
-// Path to the HTML you want to convert
-String sourceHtml = "C:/myproject/resources/input.html";
+import com.aspose.html.Converters;
 
-// Where the resulting PDF should be saved
-String targetPdf = "C:/myproject/output/report.pdf";
-```
+public class HtmlToPdfDemo {
+    public static void main(String[] args) {
+        // Define the source HTML file and the target PDF file
+        String sourceHtml = "YOUR_DIRECTORY/input.html";
+        String targetPdf = "YOUR_DIRECTORY/output.pdf";
 
-> **Mengapa ini penting:** Menggunakan jalur absolut menghilangkan ambiguitas ketika aplikasi dijalankan dari direktori kerja yang berbeda. Jika Anda lebih suka jalur relatif, cukup tambahkan `System.getProperty("user.dir")` di depannya.
-
----
-
-## Langkah 3 – Lakukan Konversi dengan Pengaturan Default
-
-Aspose membuat pekerjaan berat menjadi sederhana. Metode `Converter.convert` membaca HTML, menerapkan ukuran halaman default (A4), margin default (1 cm), dan menulis PDF.
-
-```java
-import com.aspose.html.converters.Converter;
-
-public class ConvertHtmlToPdfTutorial {
-    public static void main(String[] args) throws Exception {
-        // Step 1: specify source HTML
-        String sourceHtml = "C:/myproject/resources/input.html";
-
-        // Step 2: specify target PDF
-        String targetPdf = "C:/myproject/output/report.pdf";
-
-        // Step 3: convert – this line does all the work
-        Converter.convert(sourceHtml, targetPdf);
-
-        System.out.println("Conversion complete! PDF saved to: " + targetPdf);
+        // Convert the HTML document to PDF in a single call
+        Converters.convert(sourceHtml, targetPdf);
     }
 }
 ```
 
-Saat Anda menjalankan program, Aspose mem-parsing HTML, menyelesaikan CSS, menyisipkan gambar, dan menghasilkan PDF bersih yang mencerminkan tata letak asli. Output konsol mengonfirmasi keberhasilan.
+### Penjelasan setiap baris
 
-### Hasil yang Diharapkan
+* `import com.aspose.html.Converters;` – Mengimpor helper konversi statis.
+* `String sourceHtml = "...";` – Menunjuk file HTML yang ingin Anda konversi. Gunakan path absolut jika file berada di luar direktori proyek.
+* `String targetPdf = "...";` – Menentukan lokasi penyimpanan PDF yang dihasilkan.
+* `Converters.convert(sourceHtml, targetPdf);` – Menjalankan konversi. Metode ini membaca HTML, merendernya, dan menulis file PDF dalam satu operasi atomik.
 
-- **File dibuat:** `report.pdf` di folder `output`.  
-- **Konten:** PDF harus menampilkan heading, paragraf, dan gambar yang sama seperti `input.html`.  
-- **Ukuran file:** Biasanya beberapa ratus kilobyte, tergantung pada aset gambar.
+> **Pro tip:** Jika HTML Anda merujuk ke CSS, gambar, atau font, letakkan sumber daya tersebut di direktori yang sama dengan `input.html` atau sediakan URL dasar yang tepat. Aspose.HTML menyelesaikan tautan relatif relatif terhadap lokasi file sumber.
 
-Buka PDF dengan penampil apa pun (Adobe Reader, Chrome, dll.) untuk memverifikasi bahwa konversi mempertahankan font dan spasi.
+## Langkah 3: Jalankan program dan verifikasi output
 
----
+Kompilasi dan jalankan kelas dengan Maven:
 
-## Langkah 4 – Sesuaikan Opsi Konversi (Opsional)
-
-Kadang-kadang halaman A4 default bukan yang Anda butuhkan. Mungkin Anda menginginkan **kertas ukuran letter**, margin khusus, atau perlu menyisipkan font tertentu. Di sinilah `PdfConversionOptions` berperan.
-
-```java
-import com.aspose.html.converters.Converter;
-import com.aspose.html.converters.PdfConversionOptions;
-import com.aspose.html.converters.PdfDocumentOptions;
-import com.aspose.html.rendering.pdf.PageSize;
-
-public class ConvertHtmlToPdfWithOptions {
-    public static void main(String[] args) throws Exception {
-        String sourceHtml = "C:/myproject/resources/input.html";
-        String targetPdf = "C:/myproject/output/custom_report.pdf";
-
-        // Create PDF options object
-        PdfConversionOptions options = new PdfConversionOptions();
-
-        // Example: set page size to Letter and margins to 0.5 inch
-        options.getDocumentOptions().setPageSize(PageSize.LETTER);
-        options.getDocumentOptions().setMarginTop(36);    // 36 points = 0.5 inch
-        options.getDocumentOptions().setMarginBottom(36);
-        options.getDocumentOptions().setMarginLeft(36);
-        options.getDocumentOptions().setMarginRight(36);
-
-        // Perform conversion with custom settings
-        Converter.convert(sourceHtml, targetPdf, options);
-
-        System.out.println("Custom conversion finished – check custom_report.pdf");
-    }
-}
+```bash
+mvn compile exec:java -Dexec.mainClass=HtmlToPdfDemo
 ```
 
-**Mengapa repot?**  
-- **Dokumen hukum** sering memerlukan ukuran Letter.  
-- **Faktur** mungkin memerlukan margin lebih ketat untuk menampung lebih banyak baris.  
-- **Pedoman merek** kadang menentukan ukuran halaman tertentu.
+Setelah eksekusi, periksa `YOUR_DIRECTORY/output.pdf`. Membuka file tersebut harus menampilkan tata letak, font, dan warna yang sama dengan `input.html` asli.
 
----
+**Output yang diharapkan:** dokumen PDF yang mencerminkan halaman HTML, termasuk **heading**, **tabel**, dan **gambar**. Jika HTML berisi beberapa halaman (misalnya artikel panjang), PDF akan berisi jumlah halaman yang sesuai.
 
-## Langkah 5 – Menangani Sumber Daya Remote dan Jalur Relatif
+## Langkah 4: Tangani skenario lanjutan
 
-Jika HTML Anda merujuk gambar seperti `<img src="images/logo.png">` dan Anda menjalankan konverter dari folder yang berbeda, tautan tersebut dapat rusak. Aspose menyelesaikan URL relatif berdasarkan **base URI** yang Anda berikan.
+### Mengonversi halaman HTML dari URL
+
+Jika Anda perlu **mengonversi halaman HTML ke PDF** langsung dari web, ganti path file dengan URL halaman:
 
 ```java
-import com.aspose.html.converters.Converter;
-import com.aspose.html.converters.PdfConversionOptions;
-import java.nio.file.Paths;
+String sourceUrl = "https://example.com/report.html";
+String targetPdf = "report.pdf";
 
-public class ConvertWithBaseUri {
-    public static void main(String[] args) throws Exception {
-        // Base folder where the HTML and its assets live
-        String baseFolder = "C:/myproject/resources/";
-        String sourceHtml = Paths.get(baseFolder, "input.html").toString();
-        String targetPdf = "C:/myproject/output/base_uri_report.pdf";
-
-        PdfConversionOptions options = new PdfConversionOptions();
-        options.setBaseUri(Paths.get(baseFolder).toUri().toString());
-
-        Converter.convert(sourceHtml, targetPdf, options);
-        System.out.println("Conversion with base URI succeeded.");
-    }
-}
+Converters.convert(sourceUrl, targetPdf);
 ```
 
-Dengan mengatur `options.setBaseUri(...)`, setiap tautan relatif diselesaikan dengan benar, memastikan PDF yang dihasilkan mencakup semua gambar, CSS, dan font.
+### Mengontrol ukuran halaman dan margin
 
----
-
-## Langkah 6 – Jebakan Umum & Cara Memperbaikinya
-
-| Gejala | Penyebab Kemungkinan | Solusi |
-|--------|----------------------|--------|
-| Gambar tidak muncul di PDF | Jalur relatif tidak diselesaikan | Gunakan `setBaseUri` seperti yang ditunjukkan pada Langkah 5. |
-| Teks terlihat berbeda | Font tidak disisipkan atau hilang | Instal font yang diperlukan di server atau sisipkan melalui `PdfFontOptions`. |
-| PDF kosong | Jalur HTML sumber tidak tepat atau file tidak dapat dibaca | Verifikasi jalur dengan `new File(sourceHtml).exists()`. |
-| Konversi melempar `OutOfMemoryError` | HTML sangat besar (misalnya gambar resolusi tinggi) | Tingkatkan heap JVM (`-Xmx2g`) atau kurangi ukuran gambar sebelum konversi. |
-
-Menangani ini sejak awal menghemat jam debugging di kemudian hari.
-
----
-
-## Langkah 7 – Verifikasi Output Secara Programatis (Opsional)
-
-Jika Anda perlu memastikan bahwa PDF berisi setidaknya satu halaman (berguna dalam pipeline otomatis), Anda dapat memeriksa ukuran file atau jumlah halaman menggunakan Aspose.PDF.
+Anda dapat menyesuaikan output dengan melewatkan objek `PdfSaveOptions`:
 
 ```java
-import com.aspose.pdf.Document;
+import com.aspose.html.saving.PdfSaveOptions;
+import com.aspose.html.converters.Converter;
 
-public class VerifyPdf {
-    public static void main(String[] args) throws Exception {
-        String pdfPath = "C:/myproject/output/report.pdf";
+PdfSaveOptions options = new PdfSaveOptions();
+options.setPageSize(PdfSaveOptions.PageSize.A4);
+options.setMarginTop(20);
+options.setMarginBottom(20);
+options.setMarginLeft(15);
+options.setMarginRight(15);
 
-        Document pdfDoc = new Document(pdfPath);
-        if (pdfDoc.getPages().size() > 0) {
-            System.out.println("PDF verification passed – pages: " + pdfDoc.getPages().size());
-        } else {
-            System.err.println("PDF appears empty!");
+Converter.convert(sourceHtml, targetPdf, options);
+```
+
+### Menangani file HTML besar
+
+Untuk dokumen yang sangat besar, alokasikan memori heap JVM yang lebih besar (`-Xmx2g`) dan pertimbangkan streaming konten HTML alih-alih memuat semuanya sekaligus. Aspose.HTML secara internal melakukan streaming sumber daya, tetapi heap Java harus cukup untuk mesin rendering.
+
+## Langkah 5: Terapkan lisensi untuk menghapus watermark evaluasi
+
+Selama evaluasi, PDF yang dihasilkan berisi watermark “Evaluation”. Untuk mendapatkan PDF siap produksi, tetapkan lisensi sebelum konversi:
+
+```java
+import com.aspose.html.License;
+
+License license = new License();
+license.setLicense("path/to/Aspose.HTML.lic");
+```
+
+Letakkan kode lisensi di awal `main`. File lisensi **dapat disematkan sebagai sumber daya** atau dimuat dari sistem file.
+
+## Jebakan umum dan cara menghindarinya
+
+| Gejala | Penyebab yang mungkin | Solusi |
+|--------|-----------------------|--------|
+| Gambar tidak muncul di PDF | Path relatif mengarah ke luar folder sumber | Gunakan URL absolut atau setel `baseUrl` di `HtmlLoadOptions`. |
+| CSS tidak diterapkan | Stylesheet eksternal diblokir firewall | Pastikan JVM dapat mengakses URL stylesheet atau sematkan CSS secara inline. |
+| Font terlihat berbeda | Font khusus tidak tersedia di server | Salin file font ke direktori yang sama dan referensikan melalui `@font-face` di HTML. |
+| Konversi melempar `OutOfMemoryError` | HTML sangat besar atau banyak gambar beresolusi tinggi | Tingkatkan heap JVM (`-Xmx`) dan pertimbangkan down‑sampling gambar sebelum konversi. |
+
+Menangani masalah ini sejak awal menghemat waktu debugging ketika Anda **java convert html to pdf** dalam aplikasi yang lebih besar.
+
+## Kode sumber lengkap untuk referensi
+
+```java
+import com.aspose.html.Converters;
+import com.aspose.html.License;
+
+public class HtmlToPdfDemo {
+    public static void main(String[] args) {
+        // Apply license (optional for evaluation)
+        try {
+            License license = new License();
+            license.setLicense("YOUR_DIRECTORY/Aspose.HTML.lic");
+        } catch (Exception e) {
+            System.out.println("License not found – evaluation mode active.");
+        }
+
+        // Define source and target paths
+        String sourceHtml = "YOUR_DIRECTORY/input.html";
+        String targetPdf = "YOUR_DIRECTORY/output.pdf";
+
+        // Perform conversion
+        try {
+            Converters.convert(sourceHtml, targetPdf);
+            System.out.println("Conversion successful: " + targetPdf);
+        } catch (Exception ex) {
+            System.err.println("Conversion failed: " + ex.getMessage());
+            ex.printStackTrace();
         }
     }
 }
 ```
 
-Langkah tambahan ini berguna ketika Anda menautkan konversi dalam pipeline CI/CD.
-
----
+Menjalankan kelas ini menghasilkan PDF yang dapat Anda buka dengan penampil PDF apa pun. Konsol akan mencetak pesan **sukses** atau informasi error detail, yang membantu ketika Anda **generate pdf from html file** dalam pipeline otomatis.
 
 ## Kesimpulan
 
-Kami telah membahas semua yang Anda perlukan untuk **mengonversi HTML ke PDF** menggunakan Aspose.HTML untuk Java—dari menambahkan dependensi Maven hingga menyesuaikan pengaturan halaman, menangani aset remote, dan bahkan memverifikasi hasil secara programatis. Dengan hanya beberapa baris kode, Anda dapat **menghasilkan PDF dari HTML**, **menyimpan HTML sebagai PDF**, dan menangani setiap kebutuhan **html to pdf java** yang muncul dalam proyek dunia nyata.
+Anda kini tahu cara **mengonversi HTML ke PDF** di Java menggunakan Aspose.HTML. Tutorial ini mencakup penambahan perpustakaan, penulisan program konversi ringkas, penanganan URL, penyesuaian tata letak halaman, dan penerapan lisensi. Dengan fondasi ini, Anda dapat mengintegrasikan pembuatan PDF ke dalam layanan web, pekerjaan batch, atau alat desktop.
 
-Selanjutnya, Anda mungkin ingin menjelajahi:
+Selanjutnya, jelajahi topik terkait seperti **cara mengonversi file HTML ke PDF** dengan header/footer khusus, atau **java convert html to pdf** sambil menggabungkan beberapa sumber HTML menjadi satu dokumen. Bereksperimenlah dengan media query CSS untuk cetak, dan pertimbangkan menggunakan Aspose.PDF untuk pemrosesan lanjutan file yang dihasilkan.
 
-- **Konversi batch** dari beberapa laporan HTML dalam loop.  
-- **Menyisipkan font khusus** untuk menyesuaikan merek perusahaan.  
-- **Menggabungkan beberapa PDF** menggunakan Aspose.PDF untuk satu deliverable.  
+Selamat coding!
 
-Cobalah itu, dan Anda akan segera melihat mengapa Aspose menjadi pilihan utama untuk konversi **aspose html to pdf** yang andal.
+## Apa yang Harus Anda Pelajari Selanjutnya?
 
-*Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa forum Aspose untuk bantuan komunitas.*
+Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
+
+- [How to Convert HTML to PDF in Java – Full Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/)
+- [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
