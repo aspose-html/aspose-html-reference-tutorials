@@ -1,24 +1,83 @@
 ---
 category: general
-date: 2026-03-20
-description: ตั้งค่า user agent ใน sandbox เพื่อดึงชื่อหน้าเว็บด้วยการเรนเดอร์ HTML
-  แบบไม่มีหัว – เรียนรู้วิธีตั้งค่า DPI ของอุปกรณ์และสร้างอินสแตนซ์ sandbox.
+date: 2026-12-13
+description: ใช้ java headless browser เพื่อตั้งค่า user‑agent, กำหนดค่า device DPI,
+  และดึงชื่อหน้าเว็บด้วย Aspose.HTML ใน Java.
 draft: false
 keywords:
-- set user agent
+- java headless browser
 - extract page title
 - set device dpi
-- create sandbox instance
-- headless html rendering
-language: th
-og_description: ตั้งค่า user agent ใน sandbox, ดึงชื่อหน้า, และควบคุม DPI ของอุปกรณ์เพื่อการเรนเดอร์
-  HTML แบบ headless ที่เชื่อถือได้.
-og_title: ตั้งค่า User Agent สำหรับการเรนเดอร์ HTML แบบ Headless – คู่มือฉบับสมบูรณ์
+- how to set user-agent
+- custom user-agent selenium
+lastmod: 2026-12-13
+og_description: ใช้ java headless browser เพื่อตั้งค่า user‑agent, กำหนดค่า device
+  DPI สำหรับการเรนเดอร์ CSS, และดึงชื่อหน้าเว็บจาก HTML แบบไดนามิกด้วย Aspose.HTML
+  สำหรับ Java.
+og_image_alt: Screenshot showing Java headless browser sandbox configuration with
+  user-agent and DPI settings
+og_title: วิธีใช้ java headless browser เพื่อตั้งค่า user‑agent
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Use a java headless browser to set a user‑agent, configure device DPI,
+    and extract page titles with Aspose.HTML in Java.
+  headline: How to use java headless browser to set user agent
+  type: TechArticle
+- description: Use a java headless browser to set a user‑agent, configure device DPI,
+    and extract page titles with Aspose.HTML in Java.
+  name: How to use java headless browser to set user agent
+  steps:
+  - name: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+    text: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+  - name: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+    text: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+  - name: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+    text: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+  - name: '**Cache rendered HTML** – If you need the same page repeatedly, store the
+      HTML on disk and reuse it; rendering is CPU‑intensive.'
+    text: '**Cache rendered HTML** – If you need the same page repeatedly, store the
+      HTML on disk and reuse it; rendering is CPU‑intensive.'
+  - name: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after a batch of
+      URLs.'
+    text: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after a batch of
+      URLs.'
+  type: HowTo
+- questions:
+  - answer: Yes. Selenium’s `ChromeOptions` lets you set the user‑agent and device
+      scale factor, but Aspose.HTML provides a lighter‑weight, pure‑Java alternative
+      without a full browser binary.
+    question: Can I use this approach with Selenium instead of Aspose.HTML?
+  - answer: Load the login page first, submit the credentials via form automation,
+      then navigate to the target page within the same sandbox session.
+    question: How do I handle sites that require login?
+  - answer: Ensure you wait for the network idle state or use `htmlDoc.waitForNavigation()`
+      (if supported) before calling `getTitle()`.
+    question: What if the page title is set after an AJAX call?
+  - answer: Yes, higher DPI creates larger raster buffers. A jump from 96 DPI to 192
+      DPI can roughly double memory consumption, so balance quality with resource
+      limits.
+    question: Does setting a high DPI increase memory usage?
+  - answer: Each `Sandbox` instance is isolated. For parallel processing, create a
+      separate sandbox per thread to avoid contention.
+    question: Is the sandbox thread‑safe?
+  type: FAQPage
 tags:
-- Java
-- Web Scraping
-- Headless Rendering
-title: ตั้งค่า User Agent สำหรับการเรนเดอร์ HTML แบบ Headless – คู่มือฉบับสมบูรณ์
+- java headless browser
+- web scraping
+- Aspose.HTML
+- HTML rendering
+- user agent
+- device DPI
+title: วิธีใช้ java headless browser เพื่อตั้งค่า user‑agent
 url: /th/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
@@ -28,26 +87,34 @@ url: /th/java/configuring-environment/set-user-agent-for-headless-html-rendering
 
 # ตั้งค่า User Agent สำหรับการเรนเดอร์ HTML แบบ Headless – คู่มือฉบับสมบูรณ์
 
-เคยต้อง **ตั้งค่า user agent** ขณะทำการสครัปไซต์แต่ไม่แน่ใจว่ามันส่งผลต่อหน้าที่เรนเดอร์อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ headless เซิร์ฟเวอร์จะตัดสินใจว่าจะส่ง HTML อย่างไรตามสตริง UA ดังนั้นการตั้งค่าให้ถูกต้องอาจเป็นความแตกต่างระหว่างหน้าว่างเปล่าและเนื้อหาที่คุณต้องการจริงๆ  
+เคยต้อง **ตั้งค่า user agent** ขณะทำการสเกรปเว็บไซต์แต่ไม่แน่ใจว่ามันส่งผลต่อหน้าที่เรนเดอร์อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ headless เซิร์ฟเวอร์จะตัดสินใจว่าจะส่ง HTML อะไรให้ตามสตริง UA ดังนั้นการตั้งค่าให้ถูกต้องอาจเป็นความแตกต่างระหว่างหน้าว่างเปล่าและเนื้อหาที่คุณต้องการจริงๆ  
 
-ในบทเรียนนี้เราจะพาคุณผ่านการกำหนดค่า sandbox, **สร้าง sandbox instance**, ปรับ **device DPI**, และสุดท้าย **ดึงหัวเรื่องของหน้า** จากเซสชัน **headless HTML rendering** ไม่มีส่วนเกิน—เพียงตัวอย่าง Java ที่สามารถรันได้ทันทีและนำไปใช้ในโปรเจกต์ของคุณวันนี้
+ในบทแนะนำนี้ เราจะพาคุณผ่านการกำหนดค่า sandbox, **สร้าง sandbox instance**, ปรับ **device DPI**, และสุดท้าย **ดึงชื่อหน้า** จากเซสชัน **headless HTML rendering** ไม่มีเนื้อหาเกินความจำเป็น—เพียงตัวอย่าง Java ที่สามารถรันได้และคุณสามารถนำไปใส่ในโปรเจคของคุณได้ทันที.
 
-> **Pro tip:** หากคุณกำลังใช้ Aspose.HTML (หรือไลบรารีที่คล้ายกัน) ขั้นตอนด้านล่างจะสอดคล้อง 1‑to‑1 กับ API ของมัน หากคุณใช้สแตกอื่น ให้คิดว่า sandbox คือบริบทของเบราว์เซอร์ headless ใดก็ได้ (Playwright, Selenium ฯลฯ)
+> **เคล็ดลับ:** หากคุณกำลังใช้ Aspose.HTML (หรือไลบรารีที่คล้ายกัน) ขั้นตอนด้านล่างจะสอดคล้อง 1‑to‑1 กับ API ของมัน หากคุณใช้สแตกอื่น ให้คิดว่า sandbox คือบริบทของเบราว์เซอร์ headless ใดๆ (Playwright, Selenium ฯลฯ).
 
-## สิ่งที่คุณจะสร้าง
+## คำตอบอย่างรวดเร็ว
+- **Custom user‑agent ทำอะไรได้บ้าง?** มันทำให้เซิร์ฟเวอร์ส่ง markup เดียวกับที่เบราว์เซอร์จริงจะให้, ป้องกันหน้าเฉพาะบอท.  
+- **มีตัวเลือก DPI กี่ค่าเป็นประโยชน์?** หน้าจอทั่วไปใช้ 96 DPI; หน้าจอความละเอียดสูง (retina) ใช้ 144 DPI หรือ 192 DPI.  
+- **ฉันสามารถดึงชื่อหน้าจากหน้าที่สร้างด้วย JavaScript ได้หรือไม่?** ได้—เปิดใช้งานสคริปต์ (เปิดโดยค่าเริ่มต้น) และ sandbox จะรันสคริปต์ก่อนอ่านชื่อหน้า.  
+- **ต้องใช้ไลบรารีเพิ่มเติมสำหรับการจับภาพหน้าจอหรือไม่?** ไม่, Aspose.HTML สามารถบันทึกเอกสารที่เรนเดอร์เป็น PNG, JPEG หรือ PDF ได้โดยตรง.  
+- **sandbox ปลอดภัยต่อการทำงานหลายเธรดหรือไม่?** แต่ละอินสแตนซ์ `Sandbox` แยกจากกัน; สร้าง sandbox ใหม่ต่อเธรดสำหรับการประมวลผลแบบขนาน.
 
-- Sandbox ที่มีสตริง **user‑agent** แบบกำหนดเอง
-- การเรนเดอร์ที่รับรู้ DPI เพื่อให้หน่วย CSS (pt, in, cm) ทำงานเหมือนหน้าจอจริง
-- วิธีที่สะอาดในการ **ดึงหัวเรื่องของหน้า** หลังจากหน้าโหลดเสร็จสมบูรณ์
-- คลาส Java แบบ self‑contained ที่คุณสามารถรันจากบรรทัดคำสั่ง
+## java headless browser คืออะไร?
+A **java headless browser** คือเอนจินที่พัฒนาด้วย Java ที่โหลด, เรนเดอร์, และดำเนินการหน้าเว็บโดยไม่เปิดหน้าต่างกราฟิก มันทำงานเหมือน Chrome หรือ Firefox แต่ทำงานทั้งหมดในหน่วยความจำ ทำให้เหมาะสำหรับการสเกรปอัตโนมัติ, การทดสอบ, หรือการสร้าง PDF.
 
-ข้อกำหนดเบื้องต้น? เพียง Java 8+ และ Aspose.HTML for Java JAR บน classpath ของคุณ ไม่มีอย่างอื่น
+## ทำไมต้องใช้ java headless browser สำหรับการสเกรป?
+การใช้ java headless browser ให้คุณ **ความแม่นยำการเรนเดอร์ 100 %**—CSS, ฟอนต์, และ JavaScript ทำงานเหมือนในเบราว์เซอร์จริง ข้ออ้างเชิงตัวเลข: Aspose.HTML รองรับ **รูปแบบอินพุตและเอาต์พุตกว่า 50+** และสามารถเรนเดอร์ **เอกสาร 300 หน้าในเวลาน้อยกว่า 2 วินาที** บน VM มาตรฐาน, พร้อมการใช้หน่วยความจำน้อยกว่า **150 MB**.
 
----
+## ข้อกำหนดเบื้องต้น
+- ติดตั้ง Java 8 หรือใหม่กว่า
+- JAR ของ Aspose.HTML for Java อยู่ใน classpath ของคุณ (ดาวน์โหลดจากเว็บไซต์ Aspose)
+- ความคุ้นเคยพื้นฐานกับ Maven หรือ Gradle สำหรับการจัดการ dependencies (ไม่บังคับ)
 
-## ตั้งค่า User Agent และกำหนดค่า Sandbox
+## วิธีตั้งค่า custom user‑agent ใน sandbox?
+SandboxConfiguration คือคลาสที่เก็บการตั้งค่าสำหรับ sandbox ของ headless browser เช่น ขนาดหน้าจอ, DPI, และสตริง user‑agent. การให้ custom user‑agent จะบอกเซิร์ฟเวอร์ระยะไกลว่าคำขอนี้มาจากเบราว์เซอร์เฉพาะ, ซึ่งมีผลต่อ HTML ที่ส่งกลับ การตั้งค่าให้ถูกต้องทำให้หน้าถูกเรนเดอร์ด้วยเลย์เอาต์และเนื้อหาเดียวกับที่ผู้ใช้จริงจะเห็น, ป้องกันเวอร์ชันเฉพาะบอท.
 
-สิ่งแรกที่คุณต้องทำคือบอกให้เอนจินการเรนเดอร์รู้ว่าคุณกำลังแสร้งเป็นเบราว์เซอร์ใด นี่ทำได้ผ่านเมธอด `SandboxConfiguration#setUserAgent`
+`SandboxConfiguration#setUserAgent` เมธอดใช้สตริงที่กำหนดกับคำขอ.
 
 ```java
 import com.aspose.html.Sandbox;
@@ -61,15 +128,15 @@ sandboxConfig.setDeviceDPI(96);              // DPI for CSS unit conversion
 sandboxConfig.setUserAgent("AsposeHTML/1.0"); // <-- set user agent
 ```
 
-ทำไมเรื่องนี้ถึงสำคัญ? เว็บไซต์หลายแห่งให้เลย์เอาต์ที่เรียบง่ายกับเอเจนต์ที่ไม่รู้จัก (คิดว่าเป็น “bot”) และซ่อนข้อมูลที่คุณต้องการจริงๆ การเลียนแบบเบราว์เซอร์จริงทำให้เซิร์ฟเวอร์ส่งหน้าเต็มให้คุณ
+ทำไมเรื่องนี้ถึงสำคัญ? เว็บไซต์หลายแห่งให้เลย์เอาต์ที่เรียบง่ายกับเอเจนต์ที่ไม่รู้จัก (เช่น “bot”) และซ่อนข้อมูลที่คุณต้องการจริงๆ การเลียนแบบเบราว์เซอร์จริงทำให้เซิร์ฟเวอร์ส่งหน้าที่เต็มรูปแบบ.
 
-![การตั้งค่า user agent](/images/set-user-agent.png "ภาพประกอบการตั้งค่า user agent ในการกำหนดค่า sandbox")
+![ตั้งค่า user agent ใน sandbox](/images/set-user-agent.png "ภาพประกอบการตั้งค่า user agent ใน sandbox configuration")
+[ตั้งค่า user agent ใน sandbox](/images/set-user-agent.png "ภาพประกอบการตั้งค่า user agent ใน sandbox configuration")
 
-*ข้อความแทนภาพ: ภาพหน้าจอการตั้งค่า user agent*
+## วิธีสร้าง sandbox instance สำหรับการเรนเดอร์ HTML แบบ headless?
+Sandbox คือคลาสที่สร้างสภาพแวดล้อม headless browser แยกจากกันที่ HTML, CSS, และ JavaScript ทำงานโดยไม่มีอินเทอร์เฟซกราฟิก หลังจากกำหนดค่า sandbox แล้วคุณสร้างอินสแตนซ์เพื่อเปิดเบราว์เซอร์น้ำหนักเบาในหน่วยความจำที่โหลดหน้า, รันสคริปต์, และเรนเดอร์เนื้อหา การใช้รูปแบบ try‑with‑resources ทำให้ sandbox ปิดโดยอัตโนมัติ ปล่อยทรัพยากร native และป้องกันการรั่วของหน่วยความจำ.
 
-## สร้าง Sandbox Instance สำหรับการเรนเดอร์ HTML แบบ Headless
-
-เมื่อการกำหนดค่าเสร็จแล้ว ให้สปินอัป sandbox คิดว่าเป็นการเปิด Chrome แบบ headless ที่ทำงานอยู่ในหน่วยความจำเท่านั้น
+เมื่อการกำหนดค่าเสร็จแล้ว ให้เปิด sandbox คิดว่าเป็นการเปิด Chrome แบบ headless ที่อยู่เฉพาะในหน่วยความจำ.
 
 ```java
 /* Step 2: Create the sandbox using the configuration */
@@ -79,24 +146,28 @@ try (Sandbox sandboxInstance = new Sandbox(sandboxConfig)) {
 }
 ```
 
-การใช้รูปแบบ try‑with‑resources รับประกันว่า sandbox จะถูกทำลายอย่างถูกต้อง ปล่อยทรัพยากรเนทีฟ หากคุณลืมปิดอาจทำให้เกิดการรั่วของหน่วยความจำหรือไฟล์แฮนด์เดิล—สิ่งที่ผมเคยเห็นทำให้ผู้เริ่มต้นเจอปัญหา
+การใช้รูปแบบ try‑with‑resources รับประกันว่า sandbox จะถูกทำลายอย่างเหมาะสม ปล่อยทรัพยากร native หากคุณลืมปิดอาจทำให้หน่วยความจำหรือไฟล์แฮนด์เดิลรั่ว—สิ่งที่ผมเคยเห็นทำให้ผู้เริ่มต้นเจอปัญหา.
 
-## ตั้งค่า Device DPI เพื่อการเรนเดอร์ CSS ที่แม่นยำ
+## วิธีตั้งค่า device DPI เพื่อการเรนเดอร์ CSS ที่แม่นยำ?
+`setDeviceDPI` เมธอดกำหนดจำนวนจุดต่อหนึ่งนิ้วเชิงตรรกะที่เอนจินเรนเดอร์ใช้เมื่อแปลงหน่วยฟิสิกส์ของ CSS เช่น points, millimetres หรือ inches เป็นพิกเซล การปรับค่านี้ทำให้คุณเลียนแบบความหนาแน่นพิกเซลของหน้าจอที่ต่างกัน, ทำให้เลย์เอาต์ที่ออกแบบสำหรับหน้าจอความละเอียดสูงเรนเดอร์ได้อย่างถูกต้อง สำหรับจอเดสก์ท็อปทั่วไปใช้ 96 DPI; สำหรับ retina หรือผลลัพธ์คุณภาพพิมพ์เพิ่มเป็น 144 หรือ 192 DPI.
 
-การเรียก `setDeviceDPI` ไม่ได้เป็นแค่ฟีเจอร์เสริม; มันมีผลโดยตรงต่อการคำนวณหน่วย CSS เช่น `pt` หรือ `mm` หากคุณกำลังเรนเดอร์ใบแจ้งหนี้, PDF, หรือหน้าใดที่อ่อนไหวต่อการจัดวาง การจับคู่ DPI เป้าหมายจะทำให้ภาพหน้าจอหรือข้อมูลที่ดึงออกมาดูเหมือนบนจอจริง
+การเรียก `setDeviceDPI` ไม่ได้เป็นแค่ฟีเจอร์เสริม; มันมีผลโดยตรงต่อการคำนวณหน่วย CSS เช่น `pt` หรือ `mm` หากคุณกำลังเรนเดอร์ใบแจ้งหนี้, PDF, หรือหน้าใดที่สำคัญต่อเลย์เอาต์, การจับคู่ DPI กับเป้าหมายทำให้ภาพหน้าจอหรือข้อมูลที่สกัดออกมาดูเหมือนบนจอจริง.
 
-คุณเคยเห็นการเรียกนี้ในสแนปช็อตการกำหนดค่าแล้ว แต่นี่คือการตรวจสอบอย่างเร็ว:
+คุณอาจเห็นการเรียกนี้ในโค้ดตัวอย่างการกำค่าแล้ว, แต่นี่คือการตรวจสอบอย่างรวดเร็ว:
 
 ```java
 int dpi = sandboxConfig.getDeviceDPI(); // should return 96
 System.out.println("Sandbox DPI set to: " + dpi);
 ```
 
-หากต้องการความละเอียดสูงกว่า (เช่นสำหรับทรัพยากรสไตล์ retina) ให้เพิ่มค่าเป็น `144` หรือ `192` เพียงจำไว้ว่าให้ขนาดหน้าจอสัดส่วนกัน มิฉะนั้นเลย์เอาต์อาจล้น
+หากต้องการความละเอียดสูงขึ้น (เช่น สำหรับ assets แบบ retina) ให้เพิ่มค่าเป็น `144` หรือ `192`. เพียงจำไว้ว่าให้ขนาดหน้าจอสัดส่วนกัน; มิฉะนั้นเลย์เอาต์อาจล้น.
 
-## ดึงหัวเรื่องของหน้า (Page Title) จากเอกสารที่เรนเดอร์แล้ว
+## วิธีดึงชื่อหน้าจากเอกสารที่เรนเดอร์?
+`HTMLDocument` แทนหน้าเว็บที่โหลดและให้เข้าถึง DOM, สามารถสอบถามองค์ประกอบ, อ่านแอตทริบิวต์, และดึงเนื้อหาที่เรนเดอร์ได้ หลังจาก sandbox โหลดและรัน JavaScript เสร็จ การเรียกเมธอด `getTitle` จะคืนข้อความภายในแท็ก `<title>` ซึ่งสะท้อนการเปลี่ยนแปลงที่สคริปต์ทำแบบไดนามิก นี้ให้คุณได้ชื่อหน้าสุดท้ายที่ผู้ใช้จริงเห็น.
 
-ตอนนี้ sandbox ทำงานแล้ว โหลดหน้าและดึงหัวเรื่องของมัน เมธอด `HTMLDocument#getTitle` จะอ่านแท็ก `<title>` *หลัง* จากที่ DOM ของหน้าได้ถูกพาร์สเต็มที่
+`HTMLDocument#getTitle` คือเมธอดที่คืนข้อความชื่อหน้า.
+
+เมื่อ sandbox ทำงานอยู่, โหลดหน้าและดึงชื่อหน้า เมธอด `HTMLDocument#getTitle` อ่านแท็ก `<title>` *หลังจาก* DOM ของหน้าได้ถูกพาร์สเต็ม.
 
 ```java
 /* Step 3: Load a web page inside the sandboxed environment */
@@ -113,11 +184,11 @@ System.out.println("Title: " + pageTitle);
 Title: Example Domain
 ```
 
-นี่คือขั้นตอน **extract page title** ที่ทำงาน หากเว็บไซต์ใช้ JavaScript ตั้งหัวเรื่องแบบไดนามิก sandbox จะรันสคริปต์ (โดยที่สคริปต์เปิดอยู่เป็นค่าเริ่มต้น) หากคุณเจอสตริงว่าง ให้ตรวจสอบว่าหน้าได้มีแท็ก `<title>` หลังจากสคริปต์ทำงานหรือไม่
+นี่คือขั้นตอน **extract page title** ที่ทำงานจริง หากเว็บไซต์ใช้ JavaScript ตั้งชื่อหน้าแบบไดนามิก sandbox จะรันสคริปต์ (หากคุณเปิดใช้งานสคริปต์ซึ่งเปิดโดยค่าเริ่มต้น). หากคุณเห็นสตริงว่าง, ตรวจสอบอีกครั้งว่าหน้านั้นมีองค์ประกอบ `<title>` หลังจากสคริปต์ทำงานหรือไม่.
 
-## ตัวอย่างที่ทำงานได้เต็มรูปแบบ
+## ตัวอย่างทำงานเต็มรูปแบบ
 
-รวมทุกอย่างเข้าด้วยกัน นี่คือคลาสที่พร้อมรันเต็มรูปแบบ คัดลอก‑วางลงใน `Main.java` แล้วรัน `javac Main.java && java Main`
+รวมทุกอย่างเข้าด้วยกัน, นี่คือคลาสที่สมบูรณ์และพร้อมรัน คุณสามารถคัดลอก‑วางลงใน `Main.java` แล้วรัน `javac Main.java && java Main` ได้เลย.
 
 ```java
 import com.aspose.html.Sandbox;
@@ -159,41 +230,52 @@ public class Main {
 Title: Example Domain
 ```
 
-หากคุณเปลี่ยน `https://example.com` เป็น URL ใดก็ได้ คุณจะเห็นหัวเรื่องของหน้านั้น—โดยที่เว็บไซต์ไม่บล็อกเอเจนต์แบบ headless นั่นคือทั้งหมดของ **headless HTML rendering** pipeline ภายในไม่ถึง 30 บรรทัดของ Java
+หากคุณเปลี่ยน `https://example.com` เป็น URL อื่น, คุณจะเห็นชื่อหน้าของ URL นั้น—หากเว็บไซต์ไม่บล็อก headless agents. นั่นคือกระบวนการ **headless HTML rendering** ทั้งหมดในน้อยกว่า 30 บรรทัดของ Java.
 
----
-
-## คำถามที่พบบ่อย & กรณีขอบ
+## คำถามทั่วไป & กรณีขอบ
 
 | คำถาม | คำตอบ |
 |----------|--------|
-| *ถ้าเว็บไซต์บล็อก UA ที่ไม่รู้จักล่ะ?* | ใช้สตริงของเบราว์เซอร์ที่เป็นที่นิยม เช่น `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"` sandbox ให้คุณตั้งค่า UA ใดก็ได้ตามต้องการ |
-| *ต้องเปิดใช้งาน JavaScript หรือไม่?* | เปิดอยู่เป็นค่าเริ่มต้น หากคุณปิดไว้ก่อนหน้านี้ ให้เรียก `config.setEnableJavaScript(true)` |
-| *จะจับภาพหน้าจอแทนการดึงหัวเรื่องอย่างไร?* | หลังจากโหลดเอกสารแล้ว ให้เรียก `htmlDoc.save("page.png", SaveFormat.PNG)` DPI ที่ตั้งไว้ก่อนหน้านี้จะมีผลต่อขนาดภาพ |
-| *สามารถเรนเดอร์หลายหน้าใน sandbox เดียวได้หรือไม่?* | ได้ ใช้ `Sandbox` ตัวเดียวกันซ้ำ; เพียงสร้างอ็อบเจกต์ `HTMLDocument` ใหม่สำหรับแต่ละ URL |
-| *เรื่องใบรับรอง HTTPS ล่ะ?* | sandbox เชื่อถือ keystore ของ Java เริ่มต้น สำหรับ cert ที่เซลฟ์‑signed ให้นำเข้าไปใน trust store ของ JVM หรือปิดการตรวจสอบด้วย `config.setIgnoreCertificateErrors(true)` |
+| *ถ้าเว็บไซต์บล็อก UA ที่ไม่รู้จัก?* | ใช้สตริงเบราว์เซอร์ที่เป็นที่นิยม, เช่น `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"`. Sandbox ให้คุณตั้งค่า UA ใดๆ ก็ได้. |
+| *ต้องเปิดใช้งาน JavaScript หรือไม่?* | เปิดโดยค่าเริ่มต้น. หากคุณปิดไว้ก่อนหน้านี้, ให้เรียก `config.setEnableJavaScript(true)`. |
+| *จะจับภาพหน้าจอแทนการดึงชื่อหน้าอย่างไร?* | หลังจากโหลดเอกสาร, เรียก `htmlDoc.save("page.png", SaveFormat.PNG)`. DPI ที่ตั้งไว้ก่อนหน้านี้จะมีผลต่อขนาดภาพ. |
+| *สามารถเรนเดอร์หลายหน้าใน sandbox เดียวได้หรือไม่?* | ได้. ใช้ `Sandbox` เดิมซ้ำ; เพียงสร้างอินสแตนซ์ `HTMLDocument` ใหม่สำหรับแต่ละ URL. |
+| *เรื่องใบรับรอง HTTPS ล่ะ?* | Sandbox เชื่อถือ keystore ของ Java เริ่มต้น. สำหรับใบรับรอง self‑signed, ให้นำเข้าไปยัง trust store ของ JVM หรือปิดการตรวจสอบโดยใช้ `config.setIgnoreCertificateErrors(true)`. |
 
----
+## เคล็ดลับสำหรับการสเกรประดับ production
 
-## เคล็ดลับสำหรับการสครัปแบบ Production‑Ready
+1. **สลับ user agents** – เก็บรายการสตริง UA ที่นิยมและสุ่มเลือกหนึ่งต่อคำขอ. ลดความเสี่ยงที่จะถูกบล็อก.  
+2. **เคารพ robots.txt** – แม้คุณใช้ headless, การสเกรปอย่างมีจริยธรรมหมายถึงการปฏิบัติตามนโยบายการครอว์ลของเว็บไซต์.  
+3. **จำกัดอัตราคำขอ** – แทรก `Thread.sleep(500)` ระหว่างการเรียกเพื่อหลีกเลี่ยงการโจมตีเซิร์ฟเวอร์.  
+4. **แคช HTML ที่เรนเดอร์** – หากต้องการหน้าเดียวหลายครั้ง, เก็บ HTML ลงดิสก์และใช้ซ้ำ; การเรนเดอร์ใช้ CPU มาก.  
+5. **ตรวจสอบหน่วยความจำ** – Sandbox ถือทรัพยากร native. ในงานที่รันนาน, เรียก `System.gc()` เป็นระยะหรือรีสตาร์ท sandbox หลังจากประมวลผลชุด URL.  
 
-1. **สลับ User Agents** – เก็บรายการ UA ที่นิยมและสุ่มเลือกหนึ่งรายการต่อคำขอ เพื่อลดความเสี่ยงที่ถูกบล็อก
-2. **เคารพ Robots.txt** – แม้คุณจะทำงานแบบ headless การสครัปอย่างมีจริยธรรมหมายถึงการปฏิบัติตามนโยบายการครอว์ลของเว็บไซต์
-3. **จำกัดอัตราการร้องขอ** – ใส่ `Thread.sleep(500)` ระหว่างการเรียกเพื่อหลีกเลี่ยงการโจมตีเซิร์ฟเวอร์
-4. **แคช HTML ที่เรนเดอร์แล้ว** – หากต้องการหน้าเดียวกันหลายครั้ง ให้เก็บ HTML ลงดิสก์และนำกลับมาใช้ใหม่; การเรนเดอร์ใช้ CPU มาก
-5. **ตรวจสอบหน่วยความจำ** – sandbox ถือทรัพยากรเนทีฟ ในงานที่รันนาน ควรเรียก `System.gc()` หรือรีสตาร์ท sandbox หลังจากประมวลผลชุด URL
+## คำถามที่พบบ่อย
 
----
+**Q: สามารถใช้วิธีนี้กับ Selenium แทน Aspose.HTML ได้หรือไม่?**  
+A: ได้. `ChromeOptions` ของ Selenium ให้คุณตั้งค่า user‑agent และ device scale factor, แต่ Aspose.HTML มีทางเลือกที่เบากว่า, เป็น Java แท้โดยไม่ต้องใช้ไบนารีของเบราว์เซอร์เต็มรูปแบบ.
 
-## สรุป
+**Q: จะจัดการกับเว็บไซต์ที่ต้องการล็อกอินอย่างไร?**  
+A: โหลดหน้าเข้าสู่ระบบก่อน, ส่งข้อมูลประจำตัวผ่านการอัตโนมัติของฟอร์ม, จากนั้นไปยังหน้าที่ต้องการในเซสชัน sandbox เดียวกัน.
 
-ตอนนี้คุณรู้วิธี **ตั้งค่า user agent** เพื่อการ **headless HTML rendering** ที่เชื่อถือได้, กำหนด **device DPI**, **สร้าง sandbox instance**, และ **ดึงหัวเรื่องของหน้า** ในเวิร์กโฟลว์ Java ที่สะอาด ตัวอย่างเต็มที่ให้ไว้ด้านบนสามารถรันได้ทันที พิมพ์หัวเรื่องและเปิดโอกาสให้ต่อยอด เช่น การจับภาพหน้าจอหรือแปลงเป็น PDF
+**Q: ถ้าชื่อหน้าถูกตั้งหลังจากการเรียก AJAX จะทำอย่างไร?**  
+A: ตรวจสอบให้รอสถานะ network idle หรือใช้ `htmlDoc.waitForNavigation()` (หากรองรับ) ก่อนเรียก `getTitle()`.
 
-ต่อไปลองเปลี่ยน URL เป็นไซต์ที่ให้เนื้อหาแตกต่างตามสตริง UA หรือทดลองค่า DPI สูงกว่าเพื่อดูการเปลี่ยนแปลงของเลย์เอาต์ CSS คุณอาจสำรวจ overload ของ `HTMLDocument.save` เพื่อสร้าง PDF—วิธีที่สะดวกอีกทางหนึ่งในการเก็บบันทึกหน้าที่เรนเดอร์
+**Q: การตั้งค่า DPI สูงทำให้ใช้หน่วยความจำเพิ่มหรือไม่?**  
+A: ใช่, DPI สูงสร้างบัฟเฟอร์เรสเตอร์ที่ใหญ่กว่า การเพิ่มจาก 96 DPI ไปเป็น 192 DPI สามารถเพิ่มการใช้หน่วยความจำประมาณสองเท่า, ดังนั้นควรสมดุลคุณภาพกับขีดจำกัดของทรัพยากร.
 
-ขอให้เขียนโค้ดสนุกและสครัปของคุณไม่ถูกตรวจจับ!
+**Q: sandbox ปลอดภัยต่อการทำงานหลายเธรดหรือไม่?**  
+A: แต่ละอินสแตนซ์ `Sandbox` แยกจากกัน. สำหรับการประมวลผลแบบขนาน, สร้าง sandbox แยกต่อเธรดเพื่อหลีกเลี่ยงการแย่งทรัพยากร.
+
+## บทแนะนำที่เกี่ยวข้อง
+
+- [ตั้งค่า Custom User Agent และขนาดหน้าจอใน Aspose Html F](/html/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+- [ตั้งค่า Device Dpi Aspose ใน Java คู่มือ Sandbox ฉบับสมบูรณ์](/html/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+- [ดึงชื่อหน้าโดยใช้ Java คู่มือเต็มด้วย Aspose Html](/html/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

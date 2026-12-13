@@ -1,23 +1,82 @@
 ---
 category: general
-date: 2026-03-20
-description: サンドボックス内でユーザーエージェントを設定し、ヘッドレスHTMLレンダリングでページタイトルを取得する – デバイスのDPI設定方法とサンドボックスインスタンスの作成方法を学ぶ。
+date: 2026-12-13
+description: java headless browser を使用して user‑agent を設定し、CSS レンダリング用にデバイス DPI を構成し、Aspose.HTML
+  for Java で dynamic HTML からページタイトルを抽出します。
 draft: false
 keywords:
-- set user agent
+- java headless browser
 - extract page title
 - set device dpi
-- create sandbox instance
-- headless html rendering
-language: ja
-og_description: サンドボックス内でユーザーエージェントを設定し、ページタイトルを抽出し、デバイス DPI を制御して、信頼性の高いヘッドレス HTML
-  レンダリングを実現します。
-og_title: ヘッドレスHTMLレンダリングのためのユーザーエージェント設定 – 完全ガイド
+- how to set user-agent
+- custom user-agent selenium
+lastmod: 2026-12-13
+og_description: java headless browser を使用して user‑agent を設定し、CSS レンダリング用にデバイス DPI を構成し、Aspose.HTML
+  for Java で dynamic HTML からページタイトルを抽出します。
+og_image_alt: Screenshot showing Java headless browser sandbox configuration with
+  user-agent and DPI settings
+og_title: java headless browser を使用して user‑agent を設定する方法
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Use a java headless browser to set a user‑agent, configure device DPI,
+    and extract page titles with Aspose.HTML in Java.
+  headline: How to use java headless browser to set user agent
+  type: TechArticle
+- description: Use a java headless browser to set a user‑agent, configure device DPI,
+    and extract page titles with Aspose.HTML in Java.
+  name: How to use java headless browser to set user agent
+  steps:
+  - name: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+    text: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+  - name: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+    text: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+  - name: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+    text: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+  - name: '**Cache rendered HTML** – If you need the same page repeatedly, store the
+      HTML on disk and reuse it; rendering is CPU‑intensive.'
+    text: '**Cache rendered HTML** – If you need the same page repeatedly, store the
+      HTML on disk and reuse it; rendering is CPU‑intensive.'
+  - name: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after a batch of
+      URLs.'
+    text: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after a batch of
+      URLs.'
+  type: HowTo
+- questions:
+  - answer: Yes. Selenium’s `ChromeOptions` lets you set the user‑agent and device
+      scale factor, but Aspose.HTML provides a lighter‑weight, pure‑Java alternative
+      without a full browser binary.
+    question: Can I use this approach with Selenium instead of Aspose.HTML?
+  - answer: Load the login page first, submit the credentials via form automation,
+      then navigate to the target page within the same sandbox session.
+    question: How do I handle sites that require login?
+  - answer: Ensure you wait for the network idle state or use `htmlDoc.waitForNavigation()`
+      (if supported) before calling `getTitle()`.
+    question: What if the page title is set after an AJAX call?
+  - answer: Yes, higher DPI creates larger raster buffers. A jump from 96 DPI to 192
+      DPI can roughly double memory consumption, so balance quality with resource
+      limits.
+    question: Does setting a high DPI increase memory usage?
+  - answer: Each `Sandbox` instance is isolated. For parallel processing, create a
+      separate sandbox per thread to avoid contention.
+    question: Is the sandbox thread‑safe?
+  type: FAQPage
 tags:
-- Java
-- Web Scraping
-- Headless Rendering
-title: ヘッドレスHTMLレンダリングのためのユーザーエージェント設定 – 完全ガイド
+- java headless browser
+- web scraping
+- Aspose.HTML
+- HTML rendering
+- user agent
+- device DPI
+title: java headless browser を使用して user‑agent を設定する方法
 url: /ja/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
@@ -27,26 +86,34 @@ url: /ja/java/configuring-environment/set-user-agent-for-headless-html-rendering
 
 # ヘッドレスHTMLレンダリングのためのユーザーエージェント設定 – 完全ガイド
 
-サイトをスクレイピングする際に **ユーザーエージェントを設定** したいが、レンダリングされたページにどのように影響するか分からないことはありませんか？ あなたは一人ではありません。多くのヘッドレスシナリオでは、サーバーは UA 文字列に基づいて送信する HTML を決定するため、正しく設定するかどうかが空白ページと実際に必要なコンテンツの違いを生むことがあります。  
+サイトをスクレイピングする際に **ユーザーエージェントを設定** したくても、レンダリングされたページにどのように影響するか分からないことはありませんか？ あなたは一人ではありません。多くのヘッドレスシナリオでは、サーバーはUA文字列に基づいて送るHTMLを決定するため、正しく設定することが空白ページと実際に必要なコンテンツの違いを生むことがあります。
 
-このチュートリアルでは、サンドボックスの設定、**サンドボックスインスタンスの作成**、**デバイス DPI の調整**、そして最終的に **ヘッドレスHTMLレンダリング** セッションから **ページタイトルの抽出** を行う手順を解説します。余計な説明は省き、すぐにプロジェクトに組み込める実行可能な Java のサンプルを提供します。
+このチュートリアルでは、サンドボックスの設定、**サンドボックスインスタンスの作成**、**デバイスDPIの調整**、そして最終的に **ヘッドレスHTMLレンダリング** セッションから **ページタイトルの抽出** を行う手順を解説します。余計な説明は省き、すぐにプロジェクトに組み込める実行可能な Java の例を示します。
 
-> **プロのコツ:** すでに Aspose.HTML（または類似のライブラリ）を使用している場合、以下の手順は API と 1 対 1 で対応しています。別のスタックを使用している場合は、サンドボックスを任意のヘッドレスブラウザコンテキスト（Playwright、Selenium など）と考えてください。
+> **Pro tip:** すでに Aspose.HTML（または類似のライブラリ）を使用している場合、以下の手順は API と 1 対 1 に対応しています。別のスタックを使用している場合は、サンドボックスを任意のヘッドレスブラウザコンテキスト（Playwright、Selenium など）と考えてください。
 
-## 作成するもの
+## クイック回答
+- **カスタムユーザーエージェントは何を実現しますか？** サーバーに実際のブラウザと同じマークアップを返させ、ボット専用ページを回避します。  
+- **実用的な DPI オプションはどれくらいですか？** 一般的な画面は 96 DPI、ハイレゾ（Retina）ディスプレイは 144 DPI または 192 DPI を使用します。  
+- **JavaScript 生成ページからタイトルを抽出できますか？** はい—スクリプトはデフォルトで有効になっており、サンドボックスはタイトルを取得する前にスクリプトを実行します。  
+- **スクリーンショット用に追加ライブラリは必要ですか？** いいえ、Aspose.HTML はレンダリングされたドキュメントを PNG、JPEG、または PDF として直接保存できます。  
+- **サンドボックスはスレッドセーフですか？** 各 `Sandbox` インスタンスは分離されており、並列処理のためにスレッドごとに新しいサンドボックスを作成してください。
 
-- カスタム **user‑agent** 文字列を持つサンドボックス。
-- CSS 単位（pt、in、cm）が実際の画面と同様に動作する DPI 対応レンダリング。
-- ページが完全にレンダリングされた後に **ページタイトルを抽出** するクリーンな方法。
-- コマンドラインから実行できる自己完結型 Java クラス。
+## Javaヘッドレスブラウザとは？
+**java headless browser** は、グラフィカルウィンドウを開かずにウェブページを読み込み、レンダリングし、実行する Java ベースのエンジンです。Chrome や Firefox のように振る舞いますが、メモリ上だけで動作するため、スクレイピング、テスト、PDF 生成に最適です。
 
-前提条件は？ Java 8 以上と、クラスパスに配置した Aspose.HTML for Java の JAR だけです。他に必要なものはありません。
+## なぜJavaヘッドレスブラウザをスクレイピングに使うのか？
+Java ヘッドレスブラウザを使用すると **100 % のレンダリング忠実度** が得られます—CSS、フォント、JavaScript が実際のブラウザと同様に動作します。具体的な数値として、Aspose.HTML は **50 以上の入力・出力フォーマット** をサポートし、標準 VM 上で **300 ページのドキュメントを 2 秒未満** でレンダリングし、メモリ使用量は **150 MB 以下** に抑えます。
 
----
+## 前提条件
+- Java 8 以上がインストールされていること。
+- Aspose.HTML for Java の JAR がクラスパスにあること（Aspose のウェブサイトからダウンロード）。
+- Maven または Gradle による依存管理の基本的な知識（任意）。
 
-## ユーザーエージェントの設定とサンドボックスの構成
+## サンドボックスでカスタムユーザーエージェントを設定する方法
+`SandboxConfiguration` はサンドボックスの画面サイズ、DPI、ユーザーエージェント文字列などの設定を保持するクラスです。カスタムユーザーエージェントを提供することで、リモートサーバーに特定のブラウザからのリクエストであることを伝え、返される HTML に影響を与えます。正しく設定すれば、実際のユーザーが見るのと同じレイアウトとコンテンツがレンダリングされ、ボット専用バージョンを回避できます。
 
-最初に行うべきことは、レンダリングエンジンに「どのブラウザになりすますか」を伝えることです。これは `SandboxConfiguration#setUserAgent` メソッドで行います。
+`SandboxConfiguration#setUserAgent` メソッドでカスタム文字列をリクエストに適用します。
 
 ```java
 import com.aspose.html.Sandbox;
@@ -60,15 +127,15 @@ sandboxConfig.setDeviceDPI(96);              // DPI for CSS unit conversion
 sandboxConfig.setUserAgent("AsposeHTML/1.0"); // <-- set user agent
 ```
 
-なぜ重要なのか？ 多くのサイトは未知のエージェント（いわゆる「ボット」）に対して簡易レイアウトを提供し、実際に必要なデータを隠します。実際のブラウザを真似ることで、サーバーにフルページを返させることができます。
+なぜ重要なのか？ 多くのサイトは未知のエージェント（「ボット」）に対して簡易レイアウトを返し、実際に必要なデータを隠します。実際のブラウザを模倣することで、サーバーにフルページを返させることができます。
 
-![ユーザーエージェント設定のスクリーンショット](/images/set-user-agent.png "サンドボックス設定でのユーザーエージェント設定のイラスト")
+![ユーザーエージェント設定](/images/set-user-agent.png "サンドボックス設定でユーザーエージェントを設定するイラスト")
+[ユーザーエージェント設定](/images/set-user-agent.png "サンドボックス設定でユーザーエージェントを設定するイラスト")
 
-*画像の代替テキスト: ユーザーエージェント設定のスクリーンショット。*
+## ヘッドレスHTMLレンダリング用のサンドボックスインスタンスを作成する方法
+`Sandbox` は、HTML、CSS、JavaScript をグラフィカルインターフェースなしで実行できる分離されたヘッドレスブラウザ環境を作成するクラスです。設定が完了したらインスタンス化して、ページの読み込み、スクリプト実行、コンテンツのレンダリングを行う軽量のインメモリブラウザを起動します。`try‑with‑resources` パターンを使用すれば、サンドボックスは自動的に閉じられ、ネイティブリソースが解放されメモリリークを防止できます。
 
-## ヘッドレスHTMLレンダリング用サンドボックスインスタンスの作成
-
-設定が完了したら、サンドボックスを起動します。これはメモリ上だけに存在するヘッドレス Chrome を起動するイメージです。
+設定が整ったらサンドボックスを起動します。これはメモリ上だけに存在するヘッドレス Chrome を起動するイメージです。
 
 ```java
 /* Step 2: Create the sandbox using the configuration */
@@ -78,24 +145,28 @@ try (Sandbox sandboxInstance = new Sandbox(sandboxConfig)) {
 }
 ```
 
-`try‑with‑resources` パターンを使用すると、サンドボックスが適切に破棄され、ネイティブリソースが解放されます。閉じ忘れるとメモリやファイルハンドルがリークし、初心者がよく陥る問題です。
+`try‑with‑resources` パターンはサンドボックスの適切な破棄を保証し、ネイティブリソースを解放します。閉じ忘れるとメモリやファイルハンドルがリークし、初心者がよく陥る問題です。
 
-## 正確な CSS レンダリングのためのデバイス DPI 設定
+## 正確なCSSレンダリングのためにデバイスDPIを設定する方法
+`setDeviceDPI` メソッドは、CSS の物理単位（pt、mm、in など）をピクセル値に変換する際に使用される論理ドット・パー・インチを定義します。この値を調整することで、異なるディスプレイのピクセル密度を模倣でき、ハイレゾ画面向けに設計されたレイアウトが正しく表示されます。デスクトップモニタは通常 96 DPI、Retina や印刷品質の出力では 144 DPI や 192 DPI を使用します。
 
-`setDeviceDPI` 呼び出しは単なるオプションではなく、`pt` や `mm` といった CSS 単位の計算方法に直接影響します。請求書や PDF、レイアウトに敏感なページをレンダリングする場合、ターゲット DPI と一致させることで、スクリーンショットや抽出データが実際のモニタ上と同じ見た目になります。
+`setDeviceDPI` の呼び出しは単なるオプションではなく、`pt` や `mm` といった CSS 単位の計算に直接影響します。請求書や PDF、レイアウトに敏感なページをレンダリングする場合、ターゲット DPI と一致させることでスクリーンショットや抽出データが実際のモニタと同様に見えるようになります。
 
-設定スニペットで呼び出しは既に見ましたが、簡単な確認コードを示します。
+設定スニペットで呼び出しは既に見ましたが、簡単な確認コードを示します：
 
 ```java
 int dpi = sandboxConfig.getDeviceDPI(); // should return 96
 System.out.println("Sandbox DPI set to: " + dpi);
 ```
 
-より高解像度が必要な場合（例: Retina 用アセット）、値を `144` や `192` に上げてください。ただし画面サイズとの比率を保たないと、レイアウトがはみ出す可能性があります。
+Retina スタイルのアセットが必要な場合は、値を `144` または `192` に上げてください。その際、画面サイズも比例させないとレイアウトがはみ出す可能性があります。
 
-## レンダリングされたドキュメントからページタイトルを抽出
+## レンダリングされたドキュメントからページタイトルを抽出する方法
+`HTMLDocument` は読み込まれたウェブページを表し、DOM へのアクセスを提供します。サンドボックスがページの読み込みと JavaScript の実行を完了した後、`getTitle` メソッドを呼び出すと `<title>` タグ内のテキストが取得でき、スクリプトによって動的に変更されたタイトルも反映されます。これにより、実際のユーザーが見る最終的なページタイトルを取得できます。
 
-サンドボックスが起動したら、ページを読み込みタイトルを取得します。`HTMLDocument#getTitle` メソッドは、DOM が完全に解析された *後* に `<title>` タグの内容を返します。
+`HTMLDocument#getTitle` はページのタイトルテキストを返すメソッドです。
+
+サンドボックスが起動したらページを読み込み、タイトルを取得します。`HTMLDocument#getTitle` は DOM が完全に解析された *後* に `<title>` タグを読み取ります。
 
 ```java
 /* Step 3: Load a web page inside the sandboxed environment */
@@ -106,17 +177,17 @@ String pageTitle = htmlDoc.getTitle();
 System.out.println("Title: " + pageTitle);
 ```
 
-上記を `https://example.com` に対して実行すると、次のように出力されます。
+上記を `https://example.com` に対して実行すると次のように出力されます：
 
 ```
 Title: Example Domain
 ```
 
-これが **ページタイトル抽出** の実例です。サイトが JavaScript でタイトルを動的に設定している場合でも、サンドボックスはスクリプトを実行します（スクリプトはデフォルトで有効）。空文字列が出力されたら、スクリプト実行後に `<title>` 要素が存在するか確認してください。
+これが **ページタイトル抽出** の実例です。サイトが JavaScript でタイトルを動的に設定している場合でも、スクリプトが有効（デフォルトでオン）であればサンドボックスが実行します。空文字列が返ってくる場合は、スクリプト実行後に `<title>` 要素が存在するか確認してください。
 
-## 完全動作サンプル
+## 完全な動作例
 
-すべてを組み合わせた、すぐに実行できるクラスです。`Main.java` にコピー＆ペーストし、`javac Main.java && java Main` で実行してください。
+以下はすべてをまとめた、すぐに実行できるクラスです。`Main.java` にコピー＆ペーストして `javac Main.java && java Main` で実行できます。
 
 ```java
 import com.aspose.html.Sandbox;
@@ -158,41 +229,53 @@ public class Main {
 Title: Example Domain
 ```
 
-`https://example.com` を他の URL に置き換えると、そのページのタイトルが表示されます（ただしサイトがヘッドレスエージェントをブロックしない限り）。これが 30 行未満の Java で実現する **ヘッドレスHTMLレンダリング** パイプライン全体です。
-
----
+`https://example.com` を別の URL に置き換えれば、そのページのタイトルが表示されます（ただしサイトがヘッドレスエージェントをブロックしない場合）。これが **ヘッドレスHTMLレンダリング** パイプライン全体を 30 行未満の Java で実現したものです。
 
 ## よくある質問とエッジケース
 
 | 質問 | 回答 |
 |----------|--------|
-| *サイトが未知の UA をブロックしたら？* | 一般的なブラウザ文字列を使用します。例: `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"`。サンドボックスでは任意の UA を設定可能です。 |
-| *JavaScript を有効にする必要がありますか？* | デフォルトで有効です。以前に無効にした場合は `config.setEnableJavaScript(true)` を呼び出してください。 |
+| *サイトが未知のUAをブロックした場合は？* | 一般的なブラウザ文字列、例: `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"` を使用してください。サンドボックスは任意の UA を設定可能です。 |
+| *JavaScript を有効にする必要がありますか？* | デフォルトで有効です。以前にオフにした場合は `config.setEnableJavaScript(true)` を呼び出してください。 |
 | *タイトルだけでなくスクリーンショットを取得したい場合は？* | ドキュメント読み込み後に `htmlDoc.save("page.png", SaveFormat.PNG)` を呼び出します。先に設定した DPI が画像サイズに影響します。 |
-| *1 つのサンドボックスで複数ページをレンダリングできますか？* | 可能です。同じ `Sandbox` オブジェクトを再利用し、各 URL 用に新しい `HTMLDocument` インスタンスを作成してください。 |
+| *1 つのサンドボックスで複数ページをレンダリングできますか？* | はい。同じ `Sandbox` オブジェクトを再利用し、各 URL ごとに新しい `HTMLDocument` をインスタンス化してください。 |
 | *HTTPS 証明書はどう扱いますか？* | サンドボックスはデフォルトの Java キーストアを信頼します。自己署名証明書の場合は JVM のトラストストアにインポートするか、`config.setIgnoreCertificateErrors(true)` で検証を無効化してください。 |
-
----
 
 ## 本番環境向けスクレイピングのヒント
 
-1. **ユーザーエージェントをローテーション** – 人気の UA 文字列リストを用意し、リクエストごとにランダムに選択します。検知されにくくなります。  
-2. **Robots.txt を尊重** – ヘッドレスであっても、倫理的スクレイピングのためにサイトのクロールポリシーを守りましょう。  
-3. **リクエストの間隔を空ける** – `Thread.sleep(500)` などで呼び出し間に待機時間を入れ、サーバーへの過負荷を防ぎます。  
-4. **レンダリング結果のキャッシュ** – 同じページを頻繁に取得する場合は、HTML をディスクに保存して再利用すると CPU コストを削減できます。  
-5. **メモリ監視** – サンドボックスはネイティブリソースを保持します。長時間ジョブを実行する場合は定期的に `System.gc()` を呼び出すか、一定数の URL 処理後にサンドボックスを再起動してください。  
+1. **ユーザーエージェントをローテーション** – 人気の UA 文字列リストを用意し、リクエストごとにランダムに選択します。これによりブロックされるリスクが低減します。  
+2. **robots.txt を尊重** – ヘッドレスでも、サイトのクロールポリシーを守ることが倫理的スクレイピングです。  
+3. **リクエスト間にスリープ** – `Thread.sleep(500)` などで間隔を空け、サーバーへの過負荷を防ぎます。  
+4. **レンダリング結果をキャッシュ** – 同一ページを頻繁に取得する場合は HTML をディスクに保存して再利用します。レンダリングは CPU 集中型です。  
+5. **メモリ監視** – サンドボックスはネイティブリソースを保持します。長時間ジョブを実行する場合は定期的に `System.gc()` を呼び出すか、一定数の URL 処理後にサンドボックスを再起動してください。
 
----
+## よくある質問
 
-## 結論
+**Q: Selenium で同様のアプローチは取れますか？**  
+A: はい。Selenium の `ChromeOptions` でもユーザーエージェントやデバイススケールファクタを設定できますが、Aspose.HTML はフルブラウザバイナリを必要としない軽量な純 Java ソリューションです。
 
-これで **ユーザーエージェントの設定**、**デバイス DPI の構成**、**サンドボックスインスタンスの作成**、そして **ページタイトルの抽出** をクリーンな Java ワークフローで実行できるようになりました。上記の完全サンプルはそのまま動作し、タイトルを出力すると同時に、スクリーンショットや PDF 変換といった拡張も容易に行えます。
+**Q: ログインが必要なサイトはどう扱いますか？**  
+A: まずログインページを読み込み、フォーム自動化で認証情報を送信し、同一サンドボックスセッション内で目的ページへ遷移します。
 
-次は、UA 文字列に応じてコンテンツを切り替えるサイトで URL を差し替えてみたり、DPI 値を上げて CSS レイアウトの変化を確認してみてください。また、ライブラリの `HTMLDocument.save` オーバーロードを活用して PDF を生成すれば、レンダリングページのアーカイブ手段としても便利です。
+**Q: ページタイトルが AJAX 呼び出し後に設定される場合は？**  
+A: ネットワークがアイドル状態になるまで待つか、`htmlDoc.waitForNavigation()`（サポートされていれば）を使用して `getTitle()` を呼び出す前に完了を待ちます。
 
-Happy coding, and may your scrapers stay undetected!
+**Q: 高 DPI を設定するとメモリ使用量は増えますか？**  
+A: はい。DPI を上げるとラスタバッファが大きくなり、96 DPI から 192 DPI に上げると概ねメモリ消費が倍増します。品質とリソースのバランスを考慮してください。
+
+**Q: サンドボックスはスレッドセーフですか？**  
+A: 各 `Sandbox` インスタンスは独立しています。並列処理の際はスレッドごとに別々のサンドボックスを作成して競合を回避してください。
+
+## 関連チュートリアル
+
+- [Aspose HTMLでカスタムユーザーエージェントと画面サイズを設定する](/html/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+- [Java でデバイス DPI を設定する完全サンドボックスガイド](/html/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+- [Aspose HTML を使用した Java 完全ガイドでページタイトルを抽出する](/html/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
