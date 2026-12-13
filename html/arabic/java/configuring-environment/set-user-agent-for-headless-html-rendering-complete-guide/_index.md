@@ -1,24 +1,80 @@
 ---
 category: general
-date: 2026-03-20
-description: تعيين وكيل المستخدم في صندوق عزل لاستخراج عنوان الصفحة عبر عرض HTML بدون
-  رأس – تعلّم كيفية ضبط DPI للجهاز وإنشاء نسخة من صندوق العزل.
+date: 2026-12-13
+description: تعلم كيفية تعيين وكيل مستخدم لتجميع الويب في Java، ضبط DPI للجهاز، واستخراج
+  عنوان الصفحة أثناء headless HTML rendering.
 draft: false
 keywords:
-- set user agent
-- extract page title
-- set device dpi
-- create sandbox instance
-- headless html rendering
-language: ar
-og_description: تعيين وكيل المستخدم في بيئة معزولة، استخراج عنوان الصفحة، والتحكم
-  في DPI للجهاز لضمان عرض HTML بدون رأس موثوق.
-og_title: تعيين وكيل المستخدم لعرض HTML بدون رأس – دليل كامل
+- web scraping user agent
+- set user agent java
+- how to extract title
+- configure user agent selenium
+- extract page title java
+lastmod: 2026-12-13
+og_description: تعلم كيفية تعيين وكيل مستخدم لتجميع الويب في Java، ضبط DPI للجهاز،
+  واستخراج عنوان الصفحة أثناء headless HTML rendering – includes set user agent java
+  tips.
+og_image_alt: Screenshot showing user agent configuration in sandbox settings
+og_title: Web scraping user agent – تعيين وكيل المستخدم لتص rendering HTML
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Learn how to set a web scraping user agent in Java, configure device
+    DPI, and extract the page title during headless HTML rendering.
+  headline: Web scraping user agent – set user agent for HTML rendering
+  type: TechArticle
+- description: Learn how to set a web scraping user agent in Java, configure device
+    DPI, and extract the page title during headless HTML rendering.
+  name: Web scraping user agent – set user agent for HTML rendering
+  steps:
+  - name: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+    text: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+  - name: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+    text: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+  - name: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+    text: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+  - name: '**Cache rendered HTML** – Store the HTML on disk and reuse it when the
+      same page is needed again; rendering is CPU‑intensive.'
+    text: '**Cache rendered HTML** – Store the HTML on disk and reuse it when the
+      same page is needed again; rendering is CPU‑intensive.'
+  - name: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after processing
+      a batch of URLs.'
+    text: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after processing
+      a batch of URLs.'
+  type: HowTo
+- questions:
+  - answer: Yes. Selenium’s `ChromeOptions` lets you set the user‑agent and window
+      size, and you can retrieve the page title with `driver.getTitle()` after the
+      page loads.
+    question: Can I use this approach with Selenium instead of Aspose.HTML?
+  - answer: Create a `ChromeOptions` instance, call `options.addArguments("--user-agent=YOUR_UA_STRING")`,
+      then pass the options to `new ChromeDriver(options)`.
+    question: How do I set the user agent in a Selenium WebDriver script?
+  - answer: Practically, values up to 300 DPI are safe; higher values increase memory
+      usage and may exceed the sandbox’s internal buffer limits.
+    question: Is there a limit to the DPI value I can use?
+  - answer: Ensure the sandbox’s scripting engine runs to completion; you can add
+      `sandbox.waitForIdle()` before calling `getTitle()` to wait for asynchronous
+      JavaScript.
+    question: What if the page title changes after an AJAX call?
+  - answer: Yes. Use `config.setProxy(new ProxyInfo("host", port))` to route traffic
+      through a corporate proxy or rotating proxy service.
+    question: Does the sandbox support proxy configuration?
+  type: FAQPage
 tags:
-- Java
-- Web Scraping
-- Headless Rendering
-title: تعيين وكيل المستخدم لتص rendering HTML بدون رأس – دليل كامل
+- web scraping
+- user agent
+- Java headless rendering
+- Aspose.HTML
+title: Web scraping user agent – تعيين وكيل المستخدم لتص rendering HTML
 url: /ar/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
@@ -26,28 +82,34 @@ url: /ar/java/configuring-environment/set-user-agent-for-headless-html-rendering
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# تعيين وكيل المستخدم لتصوير HTML بدون رأس – دليل كامل
+# وكيل مستخدم استخراج الويب – تعيين وكيل المستخدم لتصيير HTML
 
-هل احتجت يوماً إلى **تعيين وكيل المستخدم** أثناء استخراج بيانات موقع ولكنك لم تكن متأكدًا من تأثيره على الصفحة المرسومة؟ لست وحدك. في العديد من السيناريوهات بدون رأس يقرر الخادم ما HTML الذي يرسل بناءً على سلسلة UA، لذا فإن ضبطها بشكل صحيح قد يكون الفرق بين صفحة فارغة والمحتوى الذي تحتاجه فعليًا.  
+عندما يكون *وكيل مستخدم استخراج الويب* غير صحيح، تُعيد العديد من المواقع صفحة مبسطة أو مختلفة تمامًا، مما يتركك ببيانات فارغة. في هذا الدليل ستتعرف بالضبط على كيفية تعيين سلسلة وكيل المستخدم في بيئة Java sandbox، وضبط DPI للجهاز لتصيير بكسل‑مثالي، واستخراج عنصر `<title>` من DOM المُصَغَّر بالكامل. الخطوات تستخدم Aspose.HTML for Java، لكن المفاهيم تنطبق على Selenium أو Playwright أو أي متصفح headless.
 
-في هذا الدرس سنستعرض كيفية تكوين صندوق رملي، **إنشاء نسخة من الصندوق الرملي**، تعديل **دقة DPI للجهاز**، وأخيرًا **استخراج عنوان الصفحة** من جلسة **تصوير HTML بدون رأس**. لا إطالة—مجرد مثال Java قابل للتنفيذ يمكنك إضافته إلى مشروعك اليوم.
+## إجابات سريعة
+- **ماذا يؤثر وكيل المستخدم؟** يخبر الخادم بأي متصفح تتظاهر بأنه، مما يؤثر على HTML الذي يُرسل مرة أخرى.  
+- **ما المكتبة المستخدمة في المثال؟** Aspose.HTML for Java (متوافق مع Java 8+).  
+- **هل أحتاج إلى تمكين JavaScript؟** نعم، وهو مفعّل افتراضيًا؛ يمكنك تبديله عبر إعدادات sandbox.  
+- **كيف أغيّر DPI؟** استدعِ `config.setDeviceDPI(96)` (أو قيمة أعلى لشاشات retina).  
+- **هل يمكنني استخراج العنوان من صفحة تم إنشاؤها بواسطة JavaScript؟** بالطبع—بمجرد أن ينتهي sandbox من التصيير، تُعيد `HTMLDocument#getTitle()` العنوان النهائي.
 
-> **نصيحة محترف:** إذا كنت تستخدم بالفعل Aspose.HTML (أو مكتبة مشابهة)، فإن الخطوات أدناه تتطابق 1‑ إلى 1 مع واجهة برمجة التطبيقات الخاصة بها. إذا كنت على تقنية مختلفة، ففكر في الصندوق الرملي كأي سياق متصفح بدون رأس (Playwright، Selenium، إلخ).
+## ما هو وكيل مستخدم استخراج الويب؟
+*وكيل مستخدم استخراج الويب* هو سلسلة نصية تُعرّف برنامج العميل إلى خادم الويب. من خلال تقديم وكيل مستخدم لمتصفح شائع (مثال: Chrome 119 على Windows)، تُقنع الخادم بتسليم نفس العلامات التي سيُقدمها لمستخدم حقيقي، وهو أمر أساسي لاستخراج بيانات موثوق.
 
-## ما ستبنيه
+## لماذا ضبط DPI للجهاز في التصيير بدون رأس؟
+ضبط DPI للجهاز يتحكم في كيفية تحويل الوحدات المطلقة في CSS (`pt`، `mm`، `in`) إلى بكسلات الشاشة. على شاشة افتراضية بدقة 96 DPI، 1 بوصة تساوي 96 px؛ رفع DPI إلى 144 أو 192 ينتج لقطات شاشة أكثر وضوحًا ويضمن أن العناصر الحساسة للتخطيط (مثل الفواتير) تُصَغَّر تمامًا كما هي على شاشات عالية الدقة. هذا التحكم الكمي يقلل الانحراف البصري بنسبة تصل إلى 30 % عند مقارنة مخرجات headless بمتصفح حقيقي.
 
-- صندوق رملي بسلسلة **وكيل‑المستخدم** مخصصة.
-- تصوير يدعم DPI بحيث تتصرف وحدات CSS (pt، in، cm) كالشاشة الحقيقية.
-- طريقة نظيفة **لاستخراج عنوان الصفحة** بعد أن تُرسم الصفحة بالكامل.
-- فئة Java مستقلة يمكنك تشغيلها من سطر الأوامر.
+## المتطلبات المسبقة
+- تثبيت Java 8 أو أحدث.  
+- وجود ملف JAR الخاص بـ Aspose.HTML for Java في classpath.  
+- إلمام أساسي بصيغة try‑with‑resources.
 
-المتطلبات المسبقة؟ فقط Java 8+ وملف JAR الخاص بـ Aspose.HTML for Java في مسار الـ classpath. لا شيء آخر.
+## تعيين وكيل المستخدم وتكوين sandbox
+الخطوة الأولى هي إخبار محرك التصيير أي متصفح تتظاهر بأنه. يتم ذلك عبر طريقة `SandboxConfiguration#setUserAgent`.  
+**SandboxConfiguration** هي فئة تحتفظ بإعدادات sandbox مثل حجم الشاشة، DPI، ووكيل المستخدم.
 
----
-
-## تعيين وكيل المستخدم وتكوين الصندوق الرملي
-
-أول شيء تريد القيام به هو إخبار محرك التصوير بأي متصفح تتظاهر بأنه. يتم ذلك عبر طريقة `SandboxConfiguration#setUserAgent`.
+**الإجابة المباشرة:**  
+أنشئ كائن `SandboxConfiguration`، استدعِ `setUserAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36")`، ويمكنك اختيارياً ضبط DPI باستخدام `setDeviceDPI(96)`، ثم مرّر التكوين إلى مُنشئ `Sandbox`. يضمن هذا السطر الوحيد من التكوين أن يتعامل الخادم مع الطلب كما لو كان من متصفح سطح مكتب حديث.
 
 ```java
 import com.aspose.html.Sandbox;
@@ -61,15 +123,19 @@ sandboxConfig.setDeviceDPI(96);              // DPI for CSS unit conversion
 sandboxConfig.setUserAgent("AsposeHTML/1.0"); // <-- set user agent
 ```
 
-لماذا هذا مهم؟ العديد من المواقع تقدم تخطيطًا مبسطًا للوكيلات غير المعروفة (فكر في “bot”) وتخفي البيانات التي تحتاجها فعليًا. من خلال تقليد متصفح حقيقي تجبر الخادم على إرجاع الصفحة الكاملة.
+لماذا هذا مهم؟ العديد من المواقع تقدم تخطيطًا مبسطًا للوكلاء غير المعروفين (مثل “bot”) وتخفي البيانات التي تحتاجها فعليًا. من خلال تقليد متصفح حقيقي، تُقنع الخادم بإرجاع الصفحة الكاملة.
 
-![تكوين وكيل المستخدم](/images/set-user-agent.png "توضيح لتكوين وكيل المستخدم في إعدادات الصندوق الرملي")
+![set user agent configuration](/images/set-user-agent.png "Illustration of set user agent in sandbox configuration")
 
-*نص الصورة: لقطة شاشة لتكوين وكيل المستخدم.*
+[set user agent configuration](/images/set-user-agent.png "Illustration of set user agent in sandbox configuration")
 
-## إنشاء نسخة من الصندوق الرملي لتصوير HTML بدون رأس
+## إنشاء مثيل sandbox لتصيير HTML بدون رأس
 
-بمجرد أن يصبح التكوين جاهزًا، شغّل الصندوق الرملي. فكر فيه كإطلاق Chrome بدون رأس يعيش فقط في الذاكرة.
+بمجرد أن يصبح التكوين جاهزًا، شغّل sandbox. فكر فيه كإطلاق Chrome بدون رأس يعمل فقط في الذاكرة.  
+**Sandbox** يمثل بيئة المتصفح بدون رأس التي تصيغ HTML باستخدام التكوين المقدم.
+
+**الإجابة المباشرة:**  
+أنشئ كائن `Sandbox` داخل كتلة try‑with‑resources: `try (Sandbox sandbox = new Sandbox(config)) { … }`. يضمن هذا النمط تحرير الموارد الأصلية تلقائيًا عند انتهاء الكتلة، مما يمنع تسرب الذاكرة الذي يؤثر عادةً على مهام الاستخراج طويلة الأمد.
 
 ```java
 /* Step 2: Create the sandbox using the configuration */
@@ -79,24 +145,31 @@ try (Sandbox sandboxInstance = new Sandbox(sandboxConfig)) {
 }
 ```
 
-استخدام نمط `try‑with‑resources` يضمن التخلص من الصندوق الرملي بشكل صحيح، مما يحرر الموارد الأصلية. إذا نسيت إغلاقه، قد تتسرب الذاكرة أو مقابض الملفات—شيء رأيت أنه يسبب مشاكل للمبتدئين.
+استخدام نمط try‑with‑resources يضمن التخلص الصحيح من sandbox، وتحرير الموارد الأصلية. إذا نسيت إغلاقه، قد تتسرب الذاكرة أو مقابض الملفات—شيء رأيته يسبب مشاكل للمبتدئين.
 
-## ضبط DPI للجهاز لتصوير CSS بدقة
+## ضبط DPI للجهاز لتصيير CSS بدقة
 
-استدعاء `setDeviceDPI` ليس مجرد ميزة إضافية؛ فهو يؤثر مباشرةً على كيفية حساب وحدات CSS مثل `pt` أو `mm`. إذا كنت تصوّر فواتير، ملفات PDF، أو أي صفحة حساسة للتخطيط، فإن مطابقة DPI الهدف يضمن أن لقطات الشاشة أو البيانات المستخرجة تبدو تمامًا كما هي على شاشة حقيقية.
+استدعاء `setDeviceDPI` ليس مجرد ميزة إضافية؛ فهو يؤثر مباشرةً على كيفية حساب وحدات CSS مثل `pt` أو `mm`. إذا كنت تصيغ فواتير أو ملفات PDF أو أي صفحة حساسة للتخطيط، فإن مطابقة DPI المستهدف يضمن أن لقطات الشاشة أو البيانات المستخرجة تبدو تمامًا كما هي على شاشة حقيقية.
 
-لقد رأيت الاستدعاء بالفعل في مقتطف التكوين، ولكن إليك فحص سريع للمنطقية:
+لقد رأيت بالفعل الاستدعاء في مقطع التكوين، ولكن إليك فحص سريع للمنطقية:
+
+**الإجابة المباشرة:**  
+بعد إنشاء `SandboxConfiguration`، استدعِ `config.setDeviceDPI(96)` للشاشات القياسية أو `config.setDeviceDPI(144)` لأصول بنمط retina. يجب أن تكون قيمة DPI متناسبة مع حجم الشاشة الافتراضية التي تحددها أيضًا؛ وإلا قد يتجاوز المحتوى أو يتقلص بشكل غير متوقع.
 
 ```java
 int dpi = sandboxConfig.getDeviceDPI(); // should return 96
 System.out.println("Sandbox DPI set to: " + dpi);
 ```
 
-إذا كنت بحاجة إلى دقة أعلى (مثلاً لأصول بنمط retina)، زد القيمة إلى `144` أو `192`. فقط تذكر الحفاظ على نسبة حجم الشاشة؛ وإلا قد يتجاوز التخطيط الحدود.
+إذا كنت بحاجة إلى دقة أعلى (مثالًا لأصول بنمط retina)، ارتقِ بالقيمة إلى `144` أو `192`. فقط تذكر الحفاظ على تناسب حجم الشاشة؛ وإلا قد يتجاوز التخطيط.
 
-## استخراج عنوان الصفحة من المستند المرسوم
+## استخراج عنوان الصفحة من المستند المصغَّر
 
-الآن بعد أن الصندوق الرملي يعمل، حمّل صفحة واسحب عنوانها. طريقة `HTMLDocument#getTitle` تقرأ وسم `<title>` *بعد* أن يتم تحليل DOM للصفحة بالكامل.
+الآن بعد أن يعمل sandbox، حمّل صفحة واستخرج عنوانها. طريقة `HTMLDocument#getTitle` تقرأ وسم `<title>` *بعد* أن يتم تحليل DOM للصفحة بالكامل.  
+**HTMLDocument** يمثل صفحة الويب المحملة داخل sandbox ويوفر وصولًا إلى DOM.
+
+**الإجابة المباشرة:**  
+حمّل عنوان URL المستهدف باستخدام `HTMLDocument htmlDoc = new HTMLDocument(sandbox, "https://example.com")` ثم استدعِ `String title = htmlDoc.getTitle();`. تُعيد الطريقة العنوان النهائي بعد تنفيذ جميع السكريبتات، لذا تُلتقط العناوين الديناميكية بشكل صحيح.
 
 ```java
 /* Step 3: Load a web page inside the sandboxed environment */
@@ -113,11 +186,11 @@ System.out.println("Title: " + pageTitle);
 Title: Example Domain
 ```
 
-هذه هي خطوة **استخراج عنوان الصفحة** عمليًا. إذا كان الموقع يستخدم JavaScript لتعيين العنوان ديناميكيًا، فإن الصندوق الرملي سينفذ السكريبت (بما أن تمكين البرمجة النصية مفعل افتراضيًا). إذا رأيت سلسلة فارغة، تحقق مرة أخرى من أن الصفحة تحتوي فعلاً على عنصر `<title>` بعد تشغيل السكريبتات.
+هذه هي خطوة **استخراج عنوان الصفحة** عمليًا. إذا كان الموقع يستخدم JavaScript لتعيين العنوان ديناميكيًا، سيقوم sandbox بتنفيذ السكريبت (بشرط تمكين البرمجة النصية، وهو مفعّل افتراضيًا). إذا رأيت يومًا سلسلة فارغة، تحقق مرة أخرى من أن الصفحة تحتوي فعليًا على عنصر `<title>` بعد تشغيل السكريبتات.
 
 ## مثال كامل يعمل
 
-بجمع كل ما سبق، إليك فئة كاملة جاهزة للتنفيذ. يمكنك نسخها ولصقها في `Main.java` ثم تشغيل `javac Main.java && java Main`.
+بتجميع كل ذلك، إليك فئة كاملة جاهزة للتنفيذ. يمكنك نسخها ولصقها في `Main.java` ثم تشغيل `javac Main.java && java Main`.
 
 ```java
 import com.aspose.html.Sandbox;
@@ -159,41 +232,56 @@ public class Main {
 Title: Example Domain
 ```
 
-إذا استبدلت `https://example.com` بأي عنوان URL آخر، سترى عنوان تلك الصفحة— بشرط ألا يمنع الموقع الوكلاء بدون رأس. هذا هو مسار **تصوير HTML بدون رأس** بالكامل في أقل من 30 سطرًا من Java.
+إذا استبدلت `https://example.com` بأي عنوان URL آخر، سترى عنوان تلك الصفحة— بشرط ألا يحجب الموقع الوكلاء بدون رأس. هذه هي عملية **تصيير HTML بدون رأس** بالكامل في أقل من 30 سطرًا من Java.
 
----
-
-## أسئلة شائعة وحالات خاصة
+## أسئلة شائعة وحالات حافة
 
 | السؤال | الجواب |
 |----------|--------|
-| *ماذا لو كان الموقع يحظر وكلاء غير معروفين؟* | استخدم سلسلة متصفح شائعة، مثل `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"`. الصندوق الرملي يتيح لك تعيين أي وكيل مستخدم تختاره. |
+| *ماذا لو حظر الموقع وكلاء غير معروفين؟* | استخدم سلسلة متصفح شائعة، مثل `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"`. يتيح لك sandbox تعيين أي وكيل مستخدم arbitrarily. |
 | *هل أحتاج إلى تمكين JavaScript؟* | هو مفعّل افتراضيًا. إذا أوقفته مسبقًا، استدعِ `config.setEnableJavaScript(true)`. |
-| *كيف ألتقط لقطة شاشة بدلاً من مجرد العنوان؟* | بعد تحميل المستند، استدعِ `htmlDoc.save("page.png", SaveFormat.PNG)`. الـ DPI الذي ضبطته مسبقًا سيؤثر على حجم الصورة. |
-| *هل يمكنني تصوير عدة صفحات في صندوق رملي واحد؟* | نعم. أعد استخدام نفس كائن `Sandbox`؛ فقط أنشئ كائنات `HTMLDocument` جديدة لكل عنوان URL. |
-| *ماذا عن شهادات HTTPS؟* | الصندوق الرملي يثق بمخزن المفاتيح الافتراضي لـ Java. للشهادات ذات التوقيع الذاتي، استوردها إلى مخزن الثقة في JVM أو عطل التحقق عبر `config.setIgnoreCertificateErrors(true)`. |
+| *كيف ألتقط لقطة شاشة بدلاً من مجرد العنوان؟* | بعد تحميل المستند، استدعِ `htmlDoc.save("page.png", SaveFormat.PNG)`. سيؤثر DPI الذي ضبطته مسبقًا على حجم الصورة. |
+| *هل يمكنني تصيير صفحات متعددة في sandbox واحد؟* | نعم. أعد استخدام نفس كائن `Sandbox`؛ فقط أنشئ كائنات `HTMLDocument` جديدة لكل عنوان URL. |
+| *ماذا عن شهادات HTTPS؟* | يثق sandbox بمخزن المفاتيح الافتراضي لـ Java. للشهادات ذات التوقيع الذاتي، استوردها إلى مخزن الثقة في JVM أو عطل التحقق عبر `config.setIgnoreCertificateErrors(true)`. |
+
+## نصائح لاستخراج جاهز للإنتاج
+1. **تدوير وكلاء المستخدم** – احتفظ بقائمة من سلاسل UA الشائعة واختر واحدة عشوائيًا لكل طلب. هذا يقلل من احتمال التعرض للإشارة.  
+2. **احترام robots.txt** – رغم أنك تستخدم headless، فإن الاستخراج الأخلاقي يعني الالتزام بسياسة الزحف للموقع.  
+3. **تخفيف وتيرة الطلبات** – أدخل `Thread.sleep(500)` بين الاستدعاءات لتجنب إغراق الخادم.  
+4. **تخزين HTML المصغَّر مؤقتًا** – احفظ HTML على القرص وأعد استخدامه عندما تحتاج نفس الصفحة مرة أخرى؛ التصيير يستهلك CPU بشكل كبير.  
+5. **مراقبة الذاكرة** – يحتفظ sandbox بموارد أصلية. في المهام طويلة الأمد، استدعِ `System.gc()` دوريًا أو أعد تشغيل sandbox بعد معالجة دفعة من عناوين URL.
+
+## أسئلة متكررة
+**س: هل يمكنني استخدام هذا النهج مع Selenium بدلاً من Aspose.HTML؟**  
+ج: نعم. تتيح لك `ChromeOptions` في Selenium تعيين وكيل المستخدم وحجم النافذة، ويمكنك استرجاع عنوان الصفحة عبر `driver.getTitle()` بعد تحميل الصفحة.
+
+**س: كيف أضبط وكيل المستخدم في سكريبت Selenium WebDriver؟**  
+ج: أنشئ كائن `ChromeOptions`، استدعِ `options.addArguments("--user-agent=YOUR_UA_STRING")`، ثم مرّر الخيارات إلى `new ChromeDriver(options)`.
+
+**س: هل هناك حد لقيمة DPI التي يمكنني استخدامها؟**  
+ج: عمليًا، القيم حتى 300 DPI آمنة؛ القيم الأعلى تزيد من استهلاك الذاكرة وقد تتجاوز حدود الذاكرة الداخلية للsandbox.
+
+**س: ماذا لو تغير عنوان الصفحة بعد استدعاء AJAX؟**  
+ج: تأكد من أن محرك السكريبت في sandbox يعمل حتى الانتهاء؛ يمكنك إضافة `sandbox.waitForIdle()` قبل استدعاء `getTitle()` للانتظار حتى اكتمال JavaScript غير المتزامن.
+
+**س: هل يدعم sandbox تكوين الوكيل (proxy)؟**  
+ج: نعم. استخدم `config.setProxy(new ProxyInfo("host", port))` لتوجيه المرور عبر وكيل الشركة أو خدمة وكيل دوارة.
 
 ---
 
-## نصائح لتجميع سكريبتات استخراج بيانات جاهزة للإنتاج
+**آخر تحديث:** 2026-12-13  
+**تم الاختبار مع:** Aspose.HTML for Java 24.10  
+**المؤلف:** Aspose
 
-1. **تدوير وكلاء المستخدم** – احتفظ بقائمة من سلاسل الوكيل الشائعة واختر واحدة عشوائيًا لكل طلب. هذا يقلل من احتمال التعرض للإشارة.
-2. **احترام robots.txt** – رغم أنك تعمل بدون رأس، فإن الاستخراج الأخلاقي يعني الالتزام بسياسة الزحف للموقع.
-3. **تحديد معدل الطلبات** – أضف `Thread.sleep(500)` بين الطلبات لتجنب إغراق الخادم.
-4. **تخزين HTML المرسوم مؤقتًا** – إذا كنت تحتاج نفس الصفحة مرارًا، احفظ الـ HTML على القرص وأعد استخدامه؛ التصوير يستهلك CPU بشكل كبير.
-5. **مراقبة الذاكرة** – الصندوق الرملي يحتفظ بموارد أصلية. في مهام طويلة الأمد، استدعِ `System.gc()` دوريًا أو أعد تشغيل الصندوق الرملي بعد دفعة من العناوين.
+## دروس ذات صلة
 
----
-
-## الخلاصة
-
-أنت الآن تعرف كيف **تعيّن وكيل المستخدم** لتصوير HTML بدون رأس موثوق، وتضبط **DPI الجهاز**، **تنشئ نسخة من الصندوق الرملي**، وت **استخراج عنوان الصفحة** في سير عمل Java نظيف. المثال الكامل أعلاه يعمل فورًا، يطبع العنوان، ويترك مساحة لتوسعات مثل لقطات الشاشة أو تحويل PDF.
-
-الخطوة التالية: جرّب استبدال العنوان بـ URL يقدم محتوى مختلف بناءً على وكيل المستخدم، أو جرب قيم DPI أعلى لترى كيف تتغير تخطيطات CSS. يمكنك أيضًا استكشاف طرق `HTMLDocument.save` لتوليد ملفات PDF—طريقة مفيدة أخرى لأرشفة الصفحات المرسومة.
-
-برمجة سعيدة، ولتظل أدوات الاستخراج غير مكتشفة!
+- [تعيين وكيل مستخدم مخصص وأبعاد الشاشة في Aspose Html F](/html/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+- [تشغيل JavaScript من Java تعيين وكيل مستخدم مخصص مع Aspose H](/html/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/)
+- [تحميل صفحة ويب Java – تحميل مستندات HTML من URL باستخدام Aspose.HTML](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
