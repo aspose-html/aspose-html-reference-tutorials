@@ -1,5 +1,5 @@
 ---
-title: Editing HTML Documents in Aspose.HTML for Java
+title: How to Edit HTML Documents with Aspose.HTML for Java
 linktitle: Editing HTML Documents in Aspose.HTML
 second_title: Java HTML Processing with Aspose.HTML
 description: Explore comprehensive Aspose.HTML for Java tutorials. Learn HTML document editing, CSS implementation, and content management with step-by-step guides.
@@ -17,31 +17,44 @@ url: /java/editing-html-documents/
 
 Are you ready to dive into the world of HTML editing and CSS styling using Aspose.HTML for Java? Whether you’re a seasoned developer or just starting, this collection of tutorials is your go-to resource for mastering HTML document manipulation. Let’s walk through what’s in store!
 
+```java
+// Load an HTML document
+com.aspose.html.HTMLDocument doc = new com.aspose.html.HTMLDocument("input.html");
+
+// Append a new paragraph
+com.aspose.html.dom.Element p = doc.createElement("p");
+p.appendChild(doc.createTextNode("Hello, Aspose.HTML!"));
+doc.getBody().appendChild(p);
+
+// Save the modified document
+doc.save("output.html");
+```
+
 ## Editing HTML Documents in Aspose.HTML for Java
 
-Ever wondered how to efficiently manage and edit HTML content? The tutorials provided here break down the complexities of HTML document editing, guiding you step by step. From basic manipulation of the HTML document tree to advanced techniques, these tutorials have got you covered. Imagine being able to tweak your content directly within the document structure—sounds like a game-changer, right? Well, it is! You can dive into these tutorials and start mastering the document tree in no time. [Read more](./edit-html-document-tree/)
+Ever wondered how to efficiently manage and edit HTML content? The tutorials provided here break down the complexities of HTML document editing, guiding you step by step. From basic manipulation of the HTML document tree to advanced techniques, these tutorials have got you covered. Imagine being able to tweak your content directly within the document structure—sounds like a game-changer, right? Well, it is! You can dive into these tutorials and start mastering the document tree in no time. [Learn how to edit the HTML document tree](./edit-html-document-tree/)
 
 ## Mastering CSS with Aspose.HTML for Java
 
-Let’s talk about styling. Applying CSS to your HTML documents can turn plain content into a visually appealing masterpiece. Whether it’s inline, internal, or external CSS, the tutorials listed here teach you how to style your HTML with precision. External CSS? Check. Internal CSS? Double-check. You’ll learn it all! And the best part? These guides are so user-friendly, you’ll be styling your content like a pro in no time. [Read more](./apply-external-css-html-documents/)
+Let’s talk about styling. Applying CSS to your HTML documents can turn plain content into a visually appealing masterpiece. Whether it’s inline, internal, or external CSS, the tutorials listed here teach you how to style your HTML with precision. External CSS? Check. Internal CSS? Double-check. You’ll learn it all! And the best part? These guides are so user-friendly, you’ll be styling your content like a pro in no time. [Learn to apply external CSS to HTML documents](./apply-external-css-html-documents/)
 
-## Managing HTML Properties
+## Managing HTML properties
 
-For those looking to fine-tune their HTML elements, the tutorial on managing inner and outer HTML properties is a must-read. It’s like having a toolkit that lets you modify your content with just a few lines of code. Imagine having full control over your HTML elements—sounds powerful, doesn’t it? This guide will show you exactly how to do that. [Read more](./manage-inner-outer-html-properties/)
+For those looking to fine-tune their HTML elements, the tutorial on managing inner and outer HTML properties is a must-read. It’s like having a toolkit that lets you modify your content with just a few lines of code. Imagine having full control over your HTML elements—sounds powerful, doesn’t it? This guide will show you exactly how to do that. [Learn to manage inner and outer HTML properties](./manage-inner-outer-html-properties/)
 
 Certainly! Let's continue delving into the exciting features and capabilities of Aspose.HTML for Java.
 
-## Advanced HTML Document Tree Editing
+## Advanced HTML document tree editing
 
-Once you’ve got the basics of HTML document editing down, it’s time to level up! The advanced HTML document tree editing tutorial is designed for those who want to push the boundaries of what’s possible. Imagine being able to restructure your entire document with just a few commands—sounds incredible, right? Whether you’re adding new elements, modifying existing ones, or even converting your HTML to PDF, this guide will walk you through every step. It’s like having a magic wand for your HTML content. Ready to dive in? [Read more](./advanced-html-document-tree-editing/)
+Once you’ve got the basics of HTML document editing down, it’s time to level up! The advanced HTML document tree editing tutorial is designed for those who want to push the boundaries of what’s possible. Imagine being able to restructure your entire document with just a few commands—sounds incredible, right? Whether you’re adding new elements, modifying existing ones, or even converting your HTML to PDF, this guide will walk you through every step. It’s like having a magic wand for your HTML content. Ready to dive in? [Explore advanced HTML document tree editing](./advanced-html-document-tree-editing/)
 
-## Applying External CSS Like a Pro
+## Applying external CSS like a pro
 
-External CSS is where the real power of web design comes into play. With the right CSS, you can transform a simple HTML page into a beautifully styled document. The tutorial on advanced external CSS editing is perfect for those who want to master the art of dynamic, responsive design. Imagine being able to apply complex styles across multiple HTML documents effortlessly—that’s what this tutorial offers. It’s your gateway to creating sleek, modern web pages that stand out. Don’t miss out on this valuable resource! [Read more](./advanced-external-css-editing/)
+External CSS is where the real power of web design does come into play. With the right CSS, you can transform a simple HTML page into a beautifully styled document. The tutorial on advanced external CSS editing is perfect for those who want to master the art of dynamic, responsive design. Imagine being able to apply complex styles across multiple HTML documents effortlessly—that’s what this tutorial offers. It’s your gateway to creating sleek, modern web pages that stand out. Don’t miss out on this valuable resource! [Master advanced external CSS editing](./advanced-external-css-editing/)
 
-## Adding Inline and Internal CSS
+## Adding inline and internal CSS
 
-Sometimes, you need to apply styles directly within the HTML document itself. That’s where inline and internal CSS come into play. The tutorials on adding inline and internal CSS are perfect for those who want quick and easy styling solutions. Picture this: you’re working on a document that needs specific styling, and you want to apply it without affecting other documents. Inline and internal CSS allow you to do just that. Whether you’re working on a small project or a large-scale application, these guides will help you get the job done efficiently. [Read more](./add-inline-css-html-documents/) and [Read more](./implement-internal-css-html-documents/)
+Sometimes, you need to apply styles directly within the HTML document itself. That’s where inline and internal CSS come into play. The tutorials on adding inline and internal CSS are perfect for those who want quick and easy styling solutions. Picture this: you’re working on a document that needs specific styling, and you want to apply it without affecting other documents. Inline and internal CSS allow you to do just that. Whether you’re working on a small project or a large-scale application, these guides will help you get the job done efficiently. [Add inline CSS to HTML documents](./add-inline-css-html-documents/) and [Implement internal CSS in HTML documents](./implement-internal-css-html-documents/)
 
 ## Editing HTML Documents in Aspose.HTML for Java Tutorials
 ### [Edit HTML Document Tree in Aspose.HTML for Java](./edit-html-document-tree/)
@@ -58,8 +71,14 @@ Master the art of editing external CSS with Aspose.HTML for Java. This detailed,
 Learn how to add inline CSS to HTML documents using Aspose.HTML for Java. This step-by-step guide helps you style HTML and convert it to PDF with ease.
 ### [Manage Inner and Outer HTML Properties in Aspose.HTML for Java](./manage-inner-outer-html-properties/)
 Learn how to manage inner and outer HTML properties in Aspose.HTML for Java with this step-by-step guide, perfect for web developers and content creators.
+### [How to Extract HTML in Java – Extract Text & Highlight Words](./how-to-extract-html-in-java-extract-text-highlight-words/)
+Learn how to extract HTML content, retrieve text, and highlight specific words using Aspose.HTML for Java in this step-by-step guide.
+### [Run JavaScript in HTML with Aspose.HTML for Java – Full Guide](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+Learn how to execute JavaScript within HTML documents using Aspose.HTML for Java, with step-by-step examples and best practices.
 ### [Implement Internal CSS in HTML Documents with Aspose.HTML for Java](./implement-internal-css-html-documents/)
 Learn to implement internal CSS in HTML documents using Aspose.HTML for Java with our easy step-by-step tutorial.
+### [How to change background color javascript using Java](./how-to-change-background-color-javascript-using-java/)
+Learn how to modify the background color of a webpage using JavaScript via Aspose.HTML for Java.
 ### [Change h1 Text in MHTML with Java – Full Step‑By‑Step Guide](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 Learn how to change the h1 text in MHTML files using Aspose.HTML for Java with this comprehensive step‑by‑step guide.
 ### [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
@@ -72,7 +91,13 @@ Learn how to create new HTML elements using Aspose.HTML for Java in this compreh
 Learn how to remove script tags from HTML using Aspose.HTML for Java. This step-by-step guide ensures clean, safe HTML content.
 ### [How to Highlight HTML – Search Text & Replace with &lt;mark&gt;](./how-to-highlight-html-search-text-replace-with-mark/)
 Learn how to search for text and replace it with the &lt;mark&gt; tag to highlight HTML using Aspose.HTML for Java. Step-by-step guide.
+### [Automatic lock release in Java – Thread‑Safe HTML Editing Tutorial](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
+Learn how to automatically release locks in Java for thread‑safe HTML editing using Aspose.HTML. Step‑by‑step guide.
+### [Load HTML template java – complete Aspose.HTML guide](./load-html-template-java-complete-aspose-html-guide/)
+Learn how to load and work with HTML templates in Java using Aspose.HTML with a comprehensive step-by-step guide.
 
+### [Get element attribute java – complete guide to SVG selection and xPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Learn how to retrieve element attributes, select SVG elements, and use XPath with Aspose.HTML for Java in this comprehensive guide.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

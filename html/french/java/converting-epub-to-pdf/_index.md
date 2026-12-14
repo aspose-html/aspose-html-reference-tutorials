@@ -52,10 +52,11 @@ Débloquez le potentiel de votre contenu numérique avec Aspose.HTML for Java. C
 ## Tutoriels de conversion d'EPUB en PDF
 ### [Conversion d'EPUB en PDF](./convert-epub-to-pdf/)
 Déverrouillez la conversion d'EPUB en PDF avec Aspose.HTML for Java, la puissante bibliothèque Java. Créez du contenu accessible sans effort.
-
 ### [Créer un PDF à partir d'EPUB – Guide Java étape par étape](./create-pdf-from-epub-step-by-step-java-guide/)
 Suivez notre guide détaillé pour créer un PDF à partir d'un fichier EPUB en Java avec Aspose.HTML, étape par étape.
 
+### [Tutoriel epub to pdf : Convertir des eBooks avec Java et Aspose](./epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/)
+Apprenez à convertir des eBooks EPUB en PDF avec Java en utilisant Aspose.HTML, étape par étape.
 ### [Spécifier un fournisseur de flux personnalisé pour EPUB en PDF](./convert-epub-to-pdf-specify-custom-stream-provider/)
 Apprenez à convertir EPUB en PDF en Java sans effort avec Aspose.HTML, améliorant vos capacités de traitement de documents.
 
@@ -92,6 +93,14 @@ Apprenez à intégrer des polices lors de la conversion d'EPUB en PDF avec Aspos
 Guide étape par étape pour intégrer des polices dans les PDF lors de la conversion d'EPUB avec Aspose.HTML for Java.
 ### [Tutoriel epub to pdf – Convertissez vos eBooks avec Java en quelques minutes](./epub-to-pdf-tutorial-convert-your-ebooks-with-java-in-minute/)
 Apprenez à convertir rapidement vos eBooks EPUB en PDF avec Java grâce à Aspose.HTML.
+### [Convertir EPUB en PDF en Java – Ajouter la table des matières et guide complet](./convert-epub-to-pdf-in-java-add-toc-and-full-guide/)
+Apprenez à convertir EPUB en PDF en Java en ajoutant une table des matières grâce à un guide complet.
+### [Conversion d'EPUB en PDF avec des polices intégrées en Java](./convert-epub-to-pdf-with-embedded-fonts-in-java/)
+Apprenez à intégrer des polices lors de la conversion d'EPUB en PDF avec Aspose.HTML for Java pour des documents PDF riches et fidèles.
+### [Conversion d'EPUB en PDF avec taille de police personnalisée – Guide Java](./convert-epub-to-pdf-with-custom-font-size-java-guide/)
+Apprenez à définir une taille de police personnalisée lors de la conversion d'EPUB en PDF avec Aspose.HTML for Java.
+### [Convertir EPUB en PDF avec Java – Guide complet de programmation](./convert-epub-to-pdf-with-java-complete-programming-guide/)
+Apprenez à convertir EPUB en PDF avec Java grâce à un guide complet de programmation étape par étape.
 
 ### [Conversion d'EPUB en PDF avec Java – Guide étape par étape](./convert-epub-to-pdf-with-java-step-by-step-guide/)
 Suivez ce guide complet pour convertir des fichiers EPUB en PDF avec Java en quelques étapes simples.
