@@ -1,53 +1,36 @@
 ---
 category: general
-date: 2026-10-02
-description: Konversi HTML ke Markdown dalam Python dengan contoh lengkap. Pelajari
-  cara menyimpan HTML sebagai Markdown, memilih formatter, dan mengaktifkan fitur
-  tertentu.
+date: 2026-10-12
+description: Pelajari cara mengonversi HTML ke Markdown dan menyimpan HTML sebagai
+  Markdown menggunakan beberapa baris Python. Termasuk tips mengekspor HTML ke Markdown.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - convert html to markdown
 - save html as markdown
-- how to convert html
-- html to markdown conversion
-- html to markdown python
+- export html to markdown
+- convert html file md
 language: id
-lastmod: 2026-10-02
-og_description: Konversi HTML ke Markdown dalam Python dengan kode praktis, opsi pemformat,
-  dan flag fitur. Ikuti panduan ini untuk menyimpan HTML sebagai Markdown dengan cepat.
-og_image_alt: Screenshot of Python code converting HTML to Markdown
-og_title: Konversi HTML ke Markdown di Python – tutorial lengkap
+lastmod: 2026-10-12
+og_description: Konversi HTML ke Markdown dan simpan HTML sebagai Markdown dengan
+  skrip Python sederhana. Ikuti panduan ini untuk solusi ekspor HTML ke Markdown yang
+  andal.
+og_image_alt: Screenshot of Python code that converts HTML to Markdown
+og_title: Konversi HTML ke Markdown dengan Python – tutorial lengkap
 schemas:
-- author: GroupDocs
-  dateModified: '2026-10-02'
-  description: convert HTML to Markdown in Python with a complete example. Learn how
-    to save HTML as Markdown, choose formatters, and enable specific features.
+- author: Aspose
+  dateModified: '2026-10-12'
+  description: Learn how to convert HTML to Markdown and save HTML as Markdown using
+    a few lines of Python. Includes export HTML to Markdown tips.
   headline: How to convert HTML to Markdown in Python – step‑by‑step guide
   type: TechArticle
-- description: convert HTML to Markdown in Python with a complete example. Learn how
-    to save HTML as Markdown, choose formatters, and enable specific features.
-  name: How to convert HTML to Markdown in Python – step‑by‑step guide
-  steps:
-  - name: Enabling only the needed features
-    text: You can fine‑tune the output by turning on specific feature flags. In this
-      example we keep **links** and **paragraphs** while disabling images, tables,
-      and other constructs.
-  - name: Expected output (`output.md`)
-    text: '```markdown # Project Overview'
-  - name: Missing or malformed `href` attributes
-    text: 'If an `<a>` tag lacks a valid `href`, the converter inserts the link text
-      without a URL. To preserve readability, you may want to post‑process the Markdown:'
-  - name: Converting large HTML files
-    text: 'For multi‑megabyte HTML files, stream the input to avoid loading the entire
-      markup into memory:'
-  type: HowTo
 tags:
-- HTML
+- HTML conversion
 - Markdown
 - Python
-title: Cara mengonversi HTML ke Markdown dalam Python – panduan langkah demi langkah
+- Aspose.HTML
+title: Cara mengonversi HTML ke Markdown di Python – panduan langkah demi langkah
 url: /id/python/general/how-to-convert-html-to-markdown-in-python-step-by-step-guide/
 ---
 
@@ -55,192 +38,192 @@ url: /id/python/general/how-to-convert-html-to-markdown-in-python-step-by-step-g
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cara mengonversi HTML ke Markdown di Python – panduan langkah‑demi‑langkah
+# Cara mengonversi HTML ke Markdown di Python – panduan langkah demi langkah
 
-Jika Anda perlu **mengonversi HTML ke Markdown**, panduan ini menunjukkan solusi lengkap yang dapat dijalankan di Python. Anda akan melihat cara **menyimpan HTML sebagai Markdown**, memilih formatter yang tepat, dan mengaktifkan hanya fitur‑fitur yang Anda butuhkan.
+Jika Anda perlu **mengonversi HTML ke Markdown**, tutorial ini menunjukkan solusi yang ringkas dan siap produksi. Baik Anda sedang memigrasi blog, menghasilkan dokumentasi, atau membangun pipeline situs statis, Anda dapat **mengekspor HTML ke Markdown** dengan hanya beberapa baris kode.  
 
-Mengonversi HTML ke Markdown adalah tugas umum ketika Anda menginginkan dokumentasi ringan, konten situs statis, atau file teks yang dikontrol versi. Tutorial ini mencakup semuanya mulai dari pemasangan pustaka hingga penanganan kasus tepi, sehingga Anda dapat menerapkan teknik ini pada sumber HTML apa pun.
+Kami akan menjelaskan cara memuat file HTML, mengonfigurasi opsi konversi, dan akhirnya **menyimpan HTML sebagai Markdown** ke disk. Pada akhir panduan, Anda akan memiliki skrip yang dapat digunakan kembali dan bekerja dengan dokumen HTML yang terstruktur dengan baik.
 
 ## Prasyarat
 
-Sebelum memulai, pastikan Anda memiliki:
-
-* Python 3.8 atau yang lebih baru terpasang.
-* Akses `pip` untuk menginstal paket pihak ketiga.
-* Familiaritas dasar dengan tag HTML dan sintaks Markdown.
-
-Tidak ada ketergantungan sistem tambahan yang diperlukan karena pustaka konversi ini murni Python.
-
-## Instal pustaka GroupDocs Conversion
-
-Contoh kode menggunakan paket Python **GroupDocs.Conversion**, yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`. Instal dengan:
+* Python 3.8 atau yang lebih baru terinstal.
+* Paket `aspose.html` (atau perpustakaan kompatibel lain yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`). Instal dengan:
 
 ```bash
-pip install groupdocs-conversion
+pip install aspose-html
 ```
 
-> **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga paket tetap terisolasi dari proyek lain.
+* File HTML yang ingin Anda ubah, misalnya `doc.html` yang ditempatkan di folder yang dapat Anda referensikan.
 
-## Langkah 1: Buat `HTMLDocument` dari string
+> **Tips profesional:** Simpan file HTML Anda dalam encoding UTF‑8 untuk menghindari kejutan pengkodean karakter selama konversi.
 
-Langkah pertama adalah membungkus HTML mentah Anda dalam instance `HTMLDocument`. Objek ini mengabstraksi sumber, apakah berasal dari string, file, atau URL remote.
+## Langkah 1: Muat dokumen HTML sumber
+
+Langkah pertama adalah membaca file HTML ke dalam objek `HTMLDocument`. Objek ini memberikan perpustakaan akses ke DOM, gaya, dan semua sumber daya yang tersemat.
 
 ```python
-from groupdocs.conversion import HTMLDocument
+from aspose.html import HTMLDocument
 
-# Example HTML – you can replace this with any valid markup
-html_content = "<h1>Title</h1><p>Hello <a href='https://example.com'>world</a></p>"
-html_doc = HTMLDocument(html_content)
+# Replace YOUR_DIRECTORY with the actual path to your file
+html_path = "YOUR_DIRECTORY/doc.html"
+html_doc = HTMLDocument(html_path)
 ```
 
-*Mengapa ini penting:* `HTMLDocument` mem-parsing markup satu kali, memungkinkan konverter bekerja dengan representasi yang ternormalisasi alih‑alih teks mentah.
+**Mengapa ini penting:** Memuat dokumen memisahkan logika parsing dari sistem file, memungkinkan konverter bekerja dengan representasi dalam memori. Ini menghilangkan efek samping seperti pembacaan parsial atau ketidaksesuaian encoding.
 
-## Langkah 2: Konfigurasikan `MarkdownSaveOptions`
+## Langkah 2: Buat opsi penyimpanan Markdown
 
-`MarkdownSaveOptions` memungkinkan Anda mengontrol format output dan fitur Markdown mana yang dihasilkan. Pustaka ini mendukung dua formatter:
-
-* **DEFAULT** – Markdown standar yang kompatibel dengan CommonMark.
-* **GIT** – Git‑flavored Markdown (menambahkan tabel, strikethrough, dll.).
-
-Untuk kebanyakan skenario kontrol versi, formatter **GIT** lebih disukai.
+`MarkdownSaveOptions` memungkinkan Anda menyesuaikan cara output Markdown dihasilkan. Untuk kebanyakan kasus penggunaan, Anda akan menginginkan tautan dan paragraf dipertahankan, tetapi Anda dapat mengaktifkan fitur tambahan (tabel, gambar, dll.) nanti.
 
 ```python
-from groupdocs.conversion import MarkdownSaveOptions
+from aspose.html import MarkdownSaveOptions
 
-md_opts = MarkdownSaveOptions()
-md_opts.formatter = MarkdownSaveOptions.Formatter.GIT
+markdown_options = MarkdownSaveOptions()
 ```
 
-### Mengaktifkan hanya fitur yang dibutuhkan
+> **Kasus tepi:** Jika HTML sumber Anda berisi tag khusus atau skrip, Anda mungkin perlu menonaktifkannya dengan mengatur `markdown_options.ignore_unsupported = True` untuk mencegah kesalahan konversi.
 
-Anda dapat menyetel output dengan mengaktifkan flag fitur tertentu. Pada contoh ini kami mempertahankan **tautan** dan **paragraf** sementara menonaktifkan gambar, tabel, dan konstruksi lainnya.
+## Langkah 3: Aktifkan fitur Markdown yang diinginkan
+
+Di sini kami mengaktifkan dua fitur paling umum: **tautan** dan **paragraf**. Perpustakaan menggunakan enum bit‑mask, sehingga kami menggabungkan flag dengan operator OR bitwise (`|`).
 
 ```python
-md_opts.features = (
+# Enable links and paragraphs in the output
+markdown_options.features = (
     MarkdownSaveOptions.Features.LINK |
     MarkdownSaveOptions.Features.PARAGRAPH
 )
 ```
 
-*Mengapa ini penting:* Membatasi fitur mengurangi ukuran file yang dihasilkan dan mencegah elemen Markdown tak terduga yang mungkin tidak didukung oleh alat hilir.
+**Mengapa mengaktifkan fitur secara eksplisit?** Flag eksplisit memberikan output yang deterministik. Jika nanti Anda perlu **mengekspor HTML ke Markdown** dengan tabel, Anda dapat menambahkan `MarkdownSaveOptions.Features.TABLE` tanpa mengubah kode yang ada.
 
-## Langkah 3: Konversi dokumen
+## Langkah 4: Konversi HTML ke Markdown dan simpan hasilnya
 
-Dengan `HTMLDocument` sumber dan `MarkdownSaveOptions` yang telah dikonfigurasi, konversi cukup satu panggilan ke `Converter.convert`. Berikan path absolut atau relatif untuk file output.
-
-```python
-from groupdocs.conversion import Converter
-
-output_path = "output.md"
-Converter.convert(html_doc, output_path, md_opts)
-```
-
-Setelah pemanggilan selesai, `output.md` berisi representasi Markdown dari HTML asli.
-
-## Skrip lengkap yang dapat Anda jalankan hari ini
-
-Berikut adalah skrip lengkap yang berdiri sendiri dan menggabungkan semua langkah sebelumnya. Simpan sebagai `html_to_md.py` dan jalankan `python html_to_md.py`.
+Sekarang kami memanggil kelas `Converter` tingkat tinggi. Ia membaca `HTMLDocument`, menerapkan `markdown_options`, dan menulis file `.md`.
 
 ```python
-# html_to_md.py
-# Complete example that converts HTML to Markdown using GroupDocs.Conversion
+from aspose.html import Converter
 
-from groupdocs.conversion import Converter, HTMLDocument, MarkdownSaveOptions
+# Destination Markdown file
+markdown_path = "YOUR_DIRECTORY/partial.md"
 
-# 1️⃣  Create the HTMLDocument – replace the string with your own HTML source
-html_content = """
-<h1>Project Overview</h1>
-<p>Welcome to the <a href="https://github.com/example">example repo</a>.</p>
-<ul>
-  <li>Feature A</li>
-  <li>Feature B</li>
-</ul>
-"""
-html_doc = HTMLDocument(html_content)
-
-# 2️⃣  Prepare Markdown save options
-md_opts = MarkdownSaveOptions()
-md_opts.formatter = MarkdownSaveOptions.Formatter.GIT  # Git‑flavored Markdown
-md_opts.features = (
-    MarkdownSaveOptions.Features.LINK |
-    MarkdownSaveOptions.Features.PARAGRAPH |
-    MarkdownSaveOptions.Features.LIST      # include lists for this example
-)
-
-# 3️⃣  Perform the conversion
-output_path = "output.md"
-Converter.convert(html_doc, output_path, md_opts)
-
-print(f"Conversion complete – Markdown saved to {output_path}")
+# Perform the conversion
+Converter.convert_html(html_doc, markdown_options, markdown_path)
 ```
 
-### Output yang diharapkan (`output.md`)
+Setelah skrip selesai, `partial.md` berisi Markdown bersih yang mencerminkan struktur HTML asli.
+
+### Output yang diharapkan
+
+Jika `doc.html` berisi:
+
+```html
+<h1>Welcome</h1>
+<p>This is a <a href="https://example.com">sample link</a>.</p>
+```
+
+`partial.md` akan terlihat seperti:
 
 ```markdown
-# Project Overview
+# Welcome
 
-Welcome to the [example repo](https://github.com/example).
-
-- Feature A
-- Feature B
+This is a [sample link](https://example.com).
 ```
 
-Output mencerminkan struktur HTML asli sambil hanya menampilkan fitur yang kami aktifkan (tautan, paragraf, dan daftar).
+## Skrip lengkap yang dapat Anda salin‑dan‑tempel
 
-## Menangani kasus tepi yang umum
-
-### Atribut `href` yang hilang atau tidak valid
-
-Jika tag `<a>` tidak memiliki `href` yang valid, konverter akan menyisipkan teks tautan tanpa URL. Untuk menjaga keterbacaan, Anda mungkin ingin memproses Markdown setelahnya:
+Menggabungkan semuanya, skrip berikut siap dijalankan:
 
 ```python
-import re
+# convert_html_to_md.py
+from aspose.html import HTMLDocument, MarkdownSaveOptions, Converter
 
-def fix_broken_links(md_text):
-    # Replace stray brackets like [text]() with just the text
-    return re.sub(r'\[([^\]]+)\]\(\)', r'\1', md_text)
+def convert_html_to_markdown(html_path: str, markdown_path: str) -> None:
+    """
+    Loads an HTML file, configures Markdown options, and saves the result as .md.
+    """
+    # Load HTML
+    html_doc = HTMLDocument(html_path)
 
-with open(output_path, "r+", encoding="utf-8") as f:
-    content = f.read()
-    f.seek(0)
-    f.write(fix_broken_links(content))
-    f.truncate()
+    # Configure options
+    options = MarkdownSaveOptions()
+    options.features = (
+        MarkdownSaveOptions.Features.LINK |
+        MarkdownSaveOptions.Features.PARAGRAPH
+    )
+
+    # Convert and save
+    Converter.convert_html(html_doc, options, markdown_path)
+
+if __name__ == "__main__":
+    # Example usage – adjust paths as needed
+    src_html = "YOUR_DIRECTORY/doc.html"
+    dst_md = "YOUR_DIRECTORY/partial.md"
+    convert_html_to_markdown(src_html, dst_md)
+    print(f"Conversion complete: '{src_html}' → '{dst_md}'")
 ```
 
-### Mengonversi file HTML besar
+Jalankan dari baris perintah:
 
-Untuk file HTML berukuran multi‑megabyte, alirkan input untuk menghindari memuat seluruh markup ke memori:
+```bash
+python convert_html_to_markdown.py
+```
+
+Anda akan melihat pesan konfirmasi, dan file Markdown akan muncul di direktori yang sama.
+
+## Variasi umum dan penanganan kasus tepi
+
+| Situation | Adjustment |
+|-----------|------------|
+| **HTML berisi tabel** | Tambahkan `MarkdownSaveOptions.Features.TABLE` ke bitmask. |
+| **Anda membutuhkan blok kode berbingkai** | Sertakan `MarkdownSaveOptions.Features.CODE_BLOCK`. |
+| **File besar (>10 MB)** | Alirkan input dengan menggunakan `HTMLDocument.open_stream()` jika perpustakaan mendukungnya, untuk mengurangi tekanan memori. |
+| **Anda ingin mempertahankan CSS inline** | Setel `options.inline_css = True` (jika opsi tersebut ada) sebelum konversi. |
+| **Folder output yang berbeda** | Berikan jalur absolut atau relatif apa pun ke `markdown_path`; konverter akan membuat direktori perantara jika belum ada. |
+
+Penyesuaian ini memungkinkan Anda **menyimpan HTML sebagai Markdown** dengan cara yang sesuai dengan kebutuhan tepat proyek Anda.
+
+## Menguji konversi
+
+Pemeriksaan cepat membantu Anda memastikan bahwa konversi berhasil:
 
 ```python
-with open("large_input.html", "r", encoding="utf-8") as src:
-    html_doc = HTMLDocument(src.read())
+def test_conversion():
+    import pathlib
+    src = "test.html"
+    dst = "test.md"
+    # Create a tiny HTML file for testing
+    pathlib.Path(src).write_text("<h2>Test</h2><p>Hello <a href='https://a.com'>world</a></p>", encoding="utf-8")
+    convert_html_to_markdown(src, dst)
+    result = pathlib.Path(dst).read_text(encoding="utf-8")
+    assert "# Test" in result
+    assert "[world](https://a.com)" in result
+    print("Test passed!")
+
+test_conversion()
 ```
 
-Proses konversi sendiri tetap tidak berubah karena `HTMLDocument` mengabstraksi ukuran sumber.
-
-## Formatter alternatif
-
-Jika Anda lebih menyukai CommonMark biasa daripada output Git‑flavored, ubah formatter:
-
-```python
-md_opts.formatter = MarkdownSaveOptions.Formatter.DEFAULT
-```
-
-Ini menghasilkan file Markdown yang lebih minimal, berguna ketika Anda menargetkan platform yang tidak mendukung ekstensi Git.
-
-## Tugas terkait yang dapat Anda jelajahi selanjutnya
-
-* **Mengonversi Markdown kembali ke HTML** – berguna untuk pratinjau dokumentasi.
-* **Ekspor HTML ke PDF** – alur kerja **html to markdown conversion**‑adjacent yang umum.
-* **Proses batch folder berisi file HTML** – iterasi file dan gunakan kembali instance `MarkdownSaveOptions` yang sama.
-
-Semua ini mengikuti pola yang sama: buat dokumen sumber, konfigurasikan opsi penyimpanan, dan panggil `Converter.convert`.
+Menjalankan tes ini mencetak **“Test passed!”**, mengonfirmasi bahwa logika konversi inti berfungsi sebagaimana mestinya.
 
 ## Kesimpulan
 
-Anda kini tahu cara **mengonversi HTML ke Markdown** di Python, cara **menyimpan HTML sebagai Markdown** dengan kontrol fitur yang tepat, serta mengapa memilih formatter yang tepat penting bagi alat hilir. Contoh ini menunjukkan pendekatan bersih dan dapat digunakan kembali yang bekerja untuk string tunggal, file, atau URL, serta menyertakan tips untuk menangani tautan yang hilang dan input besar.
+Anda kini tahu cara **mengonversi HTML ke Markdown** di Python, mengonfigurasi opsi konversi, dan **menyimpan HTML sebagai Markdown** untuk pemrosesan selanjutnya. Skrip lengkap menunjukkan pola yang bersih dan dapat digunakan kembali yang dapat Anda sematkan dalam pipeline CI, generator situs statis, atau alat migrasi satu kali.
 
-Silakan bereksperimen dengan `MarkdownSaveOptions.Features` tambahan (mis., `IMAGE`, `TABLE`) untuk menyesuaikan output dengan kebutuhan proyek Anda. Jika panduan ini membantu, bagikan kepada rekan tim atau tautkan dalam dokumentasi proyek Anda. Selamat mengonversi!
+Selanjutnya, Anda mungkin ingin mengeksplorasi:
+
+* **Ekspor HTML ke Markdown** dengan fitur tambahan seperti tabel, gambar, dan catatan kaki.
+* Mengintegrasikan skrip ke dalam **GitHub Action** untuk secara otomatis mengonversi dokumentasi setiap kali PR digabungkan.
+* Menggunakan kelas `Converter` yang sama untuk **mengekspor HTML ke format lain** (mis., PDF atau DOCX) dengan mengganti opsi penyimpanan.
+
+Silakan bereksperimen dengan flag fitur dan sesuaikan skrip dengan alur kerja Anda. Selamat mengonversi!
+
+## Apa yang Harus Anda Pelajari Selanjutnya?
+
+Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
+
+- [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
