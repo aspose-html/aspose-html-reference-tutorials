@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-10-15
-description: Explore how to combine font styles in C# using the Aspose.HTML Font constructor, and learn to create bold italic text quickly.
+description: Explore how to combine font styles in C# using the Aspose.HTML Font constructor API, and quickly create bold italic text.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -47,7 +47,7 @@ tags:
 - C#
 - Aspose.HTML
 - Font styling
-title: Learn how to combine font styles in C# with Aspose.HTML
+title: Combine font styles in C# with Aspose.HTML
 url: /net/html-document-manipulation/how-to-combine-font-styles-in-c-with-aspose-html/
 ---
 

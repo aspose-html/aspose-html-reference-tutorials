@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-10-15
-description: Use Aspose.HTML to render HTML to PNG, convert HTML to images, and save HTML as a ZIP with a custom resource handler in C#.
+description: Use Aspose.HTML for .NET to render HTML to PNG, convert HTML to images, and save HTML as a ZIP with a custom resource handler in C#.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -93,6 +93,7 @@ The `HTMLDocument` class represents the source HTML. It can load from a file pat
 
 ```csharp
 using Aspose.Html;
+using Aspose.Html.Rendering;
 using Aspose.Html.Rendering.Image;
 using System;
 using System.IO;
@@ -249,6 +250,7 @@ This quick check confirms that all expected PNG files are present before you shi
 
 ```csharp
 using Aspose.Html;
+using Aspose.Html.Rendering;
 using Aspose.Html.Rendering.Image;
 using System;
 using System.IO;

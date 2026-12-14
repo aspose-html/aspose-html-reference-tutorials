@@ -1,8 +1,8 @@
 ---
-title: Create and Manipulate Canvas and Images with Aspose.HTML for .NET
-linktitle: Create and Manipulate Canvas and Images with Aspose.HTML for .NET
+title: Create and Manipulate Canvas and Images in .NET
+linktitle: Create and Manipulate Canvas and Images in .NET
 second_title: Aspose.HTML .NET HTML manipulation API
-description: Learn how to create and manipulate images and canvas using Aspose.HTML for .NET with step-by-step tutorials. Discover the power of canvas and image editing.
+description: Learn how to create and manipulate images and canvas using .NET with step-by-step tutorials. Discover the power of canvas and image editing.
 weight: 22
 url: /net/canvas-and-image-manipulation/
 ---
@@ -53,28 +53,28 @@ document.Save("canvas.png", SaveFormat.Png);
 To get you started, we have a comprehensive list of tutorials. These step‑by‑step guides will walk you through various aspects of canvas and image manipulation using Aspose.HTML for .NET. From creating interactive charts to designing custom badges, you'll find tutorials for every skill level.
 
 ## Canvas and Image Manipulation Tutorials
-### [Manipulating Canvas in .NET with Aspose.HTML](./manipulating-canvas/)
+### [Manipulating Canvas in .NET with Aspose.HTML]({{< relref "manipulating-canvas/_index.md" >}})
 Learn how to manipulate HTML documents with Aspose.HTML for .NET. This comprehensive tutorial covers the basics, prerequisites, and step‑by‑step examples.
 
-### [Create canvas text – Full Guide to Rendering Text on Images](./create-canvas-text-full-guide-to-rendering-text-on-images/)
+### [Create canvas text – Full Guide to Rendering Text on Images]({{< relref "create-canvas-text-full-guide-to-rendering-text-on-images/_index.md" >}})
 Learn how to render text onto images using canvas with Aspose.HTML for .NET in this comprehensive step‑by‑step guide.
 
-### [Convert SVG to Image in .NET with Aspose.HTML](./convert-svg-to-image/)
+### [Convert SVG to Image in .NET with Aspose.HTML]({{< relref "convert-svg-to-image/_index.md" >}})
 Convert SVG to Images in .NET with Aspose.HTML. A Comprehensive Tutorial for Developers. Easily transform SVG documents into JPEG, PNG, BMP, and GIF formats.
 
-### [Convert SVG to PDF in .NET with Aspose.HTML](./convert-svg-to-pdf/)
+### [Convert SVG to PDF in .NET with Aspose.HTML]({{< relref "convert-svg-to-pdf/_index.md" >}})
 Learn how to convert SVG to PDF with Aspose.HTML for .NET. High‑quality, step‑by‑step tutorial for efficient document processing.
 
-### [Convert SVG to XPS in .NET with Aspose.HTML](./convert-svg-to-xps/)
+### [Convert SVG to XPS in .NET with Aspose.HTML]({{< relref "convert-svg-to-xps/_index.md" >}})
 Learn how to convert SVG to XPS using Aspose.HTML for .NET. Boost your web development with this powerful library.
 
-### [How to Enable Antialiasing in C# – Smooth Edges](./how-to-enable-antialiasing-in-c-smooth-edges/)
+### [How to Enable Antialiasing in C# – Smooth Edges]({{< relref "how-to-enable-antialiasing-in-c-smooth-edges/_index.md" >}})
 Learn how to enable antialiasing in C# to achieve smooth edges in graphics rendering using Aspose.HTML for .NET.
 
-### [how to enable antialiasing in C# – Complete Font‑Style Guide](./how-to-enable-antialiasing-in-c-complete-font-style-guide/)
+### [how to enable antialiasing in C# – Complete Font‑Style Guide]({{< relref "how-to-enable-antialiasing-in-c-complete-font-style-guide/_index.md" >}})
 Learn how to enable antialiasing in C# and apply comprehensive font‑style settings for smoother text rendering using Aspose.HTML for .NET.
 
-### [How to enable antialiasing in C# image rendering](./how-to-enable-antialiasing-in-c-image-rendering/)
+### [How to enable antialiasing in C# image rendering]({{< relref "how-to-enable-antialiasing-in-c-image-rendering/_index.md" >}})
 Learn how to enable antialiasing in C# image rendering using Aspose.HTML for .NET for smoother graphics.
 
 ## Conclusion
