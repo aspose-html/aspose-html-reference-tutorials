@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-10-15
-description: Combine font styles in C# by setting font family and size using the Aspose.HTML
-  Font constructor. Learn to create bold italic text quickly.
+description: Explore how to combine font styles in C# using the Aspose.HTML Font constructor, and learn to create bold italic text quickly.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -48,7 +47,7 @@ tags:
 - C#
 - Aspose.HTML
 - Font styling
-title: How to combine font styles in C# with Aspose.HTML
+title: Learn how to combine font styles in C# with Aspose.HTML
 url: /net/html-document-manipulation/how-to-combine-font-styles-in-c-with-aspose-html/
 ---
 
@@ -235,15 +234,13 @@ Ready to explore more? Try:
 
 Happy coding, and enjoy the flexibility of styling text programmatically in C#!
 
-
-## What Should You Learn Next?
-
+## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create HTML Document C# – Bold Italic Text with Custom Font](/html/english/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/)
-- [Create HTML document C# – Render to PNG with Bold Italic Font](/html/english/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/)
-- [Simpan HTML sebagai PDF di C# – Panduan Lengkap dengan Font](/html/indonesian/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/)
+- [Create HTML Document C# – Bold Italic Text with Custom Font]({{< relref "html/english/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/_index.md" >}})
+- [Create HTML document C# – Render to PNG with Bold Italic Font]({{< relref "html/english/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/_index.md" >}})
+- [Simpan HTML sebagai PDF di C# – Panduan Lengkap dengan Font]({{< relref "html/indonesian/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

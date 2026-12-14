@@ -1,8 +1,8 @@
 ---
-title: Canvas and Image Manipulation
-linktitle: Canvas and Image Manipulation
+title: Create and Manipulate Canvas and Images with Aspose.HTML for .NET
+linktitle: Create and Manipulate Canvas and Images with Aspose.HTML for .NET
 second_title: Aspose.HTML .NET HTML manipulation API
-description: Learn to manipulate images with Aspose.HTML for .NET through step-by-step tutorials. Discover the power of canvas and image editing.
+description: Learn how to create and manipulate images and canvas using Aspose.HTML for .NET with step-by-step tutorials. Discover the power of canvas and image editing.
 weight: 22
 url: /net/canvas-and-image-manipulation/
 ---
@@ -26,26 +26,44 @@ Before we dive into the specifics, let's grasp the basics. Aspose.HTML for .NET 
 
 The canvas is like a digital canvas where you can paint, draw, and create visuals. Aspose.HTML for .NET offers a wide range of tools to manipulate this canvas. You can add shapes, text, images, and much more. With just a few lines of code, you can create stunning graphics and dynamic content that will enrich your web applications.
 
-## Image Editing Made Easy
+## Image editing made easy
 
-Aspose.HTML for .NET simplifies image editing. You can load images, apply filters, adjust colors, and even create thumbnails. Whether you need to resize product images for an e-commerce website or enhance the quality of user-uploaded avatars, this library makes it a breeze.
+Aspose.HTML for .NET simplifies image editing. You can load images, apply filters, adjust colors, and even create thumbnails. Whether you need to resize product images for an e-commerce website or enhance the quality of user‑uploaded avatars, this library makes it a breeze.
+
+### Sample Code: Drawing on a Canvas
+
+```csharp
+using Aspose.Html;
+using Aspose.Html.Drawing;
+
+var document = new HTMLDocument();
+var canvas = document.CreateElement("canvas");
+canvas.SetAttribute("width", "200");
+canvas.SetAttribute("height", "200");
+document.Body.AppendChild(canvas);
+
+var ctx = canvas.GetContext("2d");
+ctx.FillStyle = "red";
+ctx.FillRect(0, 0, 200, 200);
+document.Save("canvas.png", SaveFormat.Png);
+```
 
 ## Step-by-Step Tutorials
 
-To get you started, we have a comprehensive list of tutorials. These step-by-step guides will walk you through various aspects of canvas and image manipulation using Aspose.HTML for .NET. From creating interactive charts to designing custom badges, you'll find tutorials for every skill level.
+To get you started, we have a comprehensive list of tutorials. These step‑by‑step guides will walk you through various aspects of canvas and image manipulation using Aspose.HTML for .NET. From creating interactive charts to designing custom badges, you'll find tutorials for every skill level.
 
 ## Canvas and Image Manipulation Tutorials
 ### [Manipulating Canvas in .NET with Aspose.HTML](./manipulating-canvas/)
-Learn how to manipulate HTML documents with Aspose.HTML for .NET. This comprehensive tutorial covers the basics, prerequisites, and step-by-step examples.
+Learn how to manipulate HTML documents with Aspose.HTML for .NET. This comprehensive tutorial covers the basics, prerequisites, and step‑by‑step examples.
 
 ### [Create canvas text – Full Guide to Rendering Text on Images](./create-canvas-text-full-guide-to-rendering-text-on-images/)
-Learn how to render text onto images using canvas with Aspose.HTML for .NET in this comprehensive step-by-step guide.
+Learn how to render text onto images using canvas with Aspose.HTML for .NET in this comprehensive step‑by‑step guide.
 
 ### [Convert SVG to Image in .NET with Aspose.HTML](./convert-svg-to-image/)
 Convert SVG to Images in .NET with Aspose.HTML. A Comprehensive Tutorial for Developers. Easily transform SVG documents into JPEG, PNG, BMP, and GIF formats.
 
 ### [Convert SVG to PDF in .NET with Aspose.HTML](./convert-svg-to-pdf/)
-Learn how to convert SVG to PDF with Aspose.HTML for .NET. High-quality, step-by-step tutorial for efficient document processing.
+Learn how to convert SVG to PDF with Aspose.HTML for .NET. High‑quality, step‑by‑step tutorial for efficient document processing.
 
 ### [Convert SVG to XPS in .NET with Aspose.HTML](./convert-svg-to-xps/)
 Learn how to convert SVG to XPS using Aspose.HTML for .NET. Boost your web development with this powerful library.

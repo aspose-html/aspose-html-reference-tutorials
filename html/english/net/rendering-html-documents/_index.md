@@ -1,8 +1,8 @@
 ---
-title: Rendering HTML Documents
-linktitle: Rendering HTML Documents
+title: Render HTML Documents with Aspose.HTML for .NET
+linktitle: Render HTML Documents with Aspose.HTML for .NET
 second_title: Aspose.HTML .NET HTML manipulation API
-description: Learn how to render HTML documents with ease using Aspose.HTML for .NET tutorials. Explore a comprehensive listing of tutorials to master HTML rendering.
+description: Learn how to render HTML documents efficiently with Aspose.HTML for .NET. Explore a comprehensive listing of tutorials to master HTML rendering.
 weight: 29
 url: /net/rendering-html-documents/
 ---
@@ -21,6 +21,27 @@ Are you looking to gain expertise in rendering HTML documents using Aspose.HTML 
 Before diving into the tutorials, let's get acquainted with Aspose.HTML for .NET. This powerful library provides developers with a seamless way to manipulate and render HTML documents programmatically. Whether you're building web applications, generating reports, or simply need to work with HTML content, Aspose.HTML for .NET is a valuable tool in your arsenal.
 
 To get started, you'll need to install the Aspose.HTML for .NET library and set up your development environment. Fortunately, Aspose provides detailed installation instructions and comprehensive documentation, making the process straightforward even for beginners.
+
+Here is a simple example that demonstrates how to render an HTML file to a PNG image using Aspose.HTML for .NET:
+
+```csharp
+using Aspose.Html;
+using Aspose.Html.Rendering.Image;
+
+// Load HTML document
+var document = new HTMLDocument("input.html");
+
+// Set rendering options
+var options = new ImageRenderingOptions();
+options.Width = 1024;
+options.Height = 768;
+
+// Render to PNG
+using (var renderer = new ImageRenderer(options))
+{
+    renderer.Render(document, "output.png");
+}
+```
 
 ## Why Choose Aspose.HTML for .NET?
 
