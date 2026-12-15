@@ -1,8 +1,8 @@
 ---
-title: Create and Manipulate Canvas and Images in .NET
-linktitle: Create and Manipulate Canvas and Images in .NET
+title: Use Aspose.HTML for .NET to Create and Manipulate Canvas and Images
+linktitle: Use Aspose.HTML for .NET to Create and Manipulate Canvas and Images
 second_title: Aspose.HTML .NET HTML manipulation API
-description: Learn how to create and manipulate images and canvas using .NET with step-by-step tutorials. Discover the power of canvas and image editing.
+description: Learn how to use Aspose.HTML for .NET to create and manipulate images and canvas with step‑by‑step tutorials. Discover the power of Aspose.HTML's canvas and image editing capabilities.
 weight: 22
 url: /net/canvas-and-image-manipulation/
 ---

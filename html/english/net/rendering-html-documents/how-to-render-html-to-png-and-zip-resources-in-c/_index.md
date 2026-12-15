@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-10-15
-description: Use Aspose.HTML for .NET to render HTML to PNG, convert HTML to images, and save HTML as a ZIP with a custom resource handler in C#.
+description: Use the Aspose.HTML API for .NET to render HTML to PNG, convert HTML to images, and save HTML as a ZIP with a custom resource handler in C#.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -50,7 +50,7 @@ tags:
 - C#
 - image rendering
 - resource handling
-title: Render HTML to PNG and ZIP resources in C# with Aspose.HTML – complete guide
+title: Render HTML to PNG and ZIP resources in C# using Aspose.HTML – complete guide
 url: /net/rendering-html-documents/how-to-render-html-to-png-and-zip-resources-in-c/
 ---
 
@@ -131,8 +131,8 @@ Below is the full definition of `MyResourceHandler`. It inherits from `ResourceH
         {
             public override Stream HandleResource(Resource resource)
             {
-                // Example: log the resource type and name (useful for debugging)
-                Console.WriteLine($"Processing resource: Type={resource.Type}, Name={resource.Name}");
+                // Example: log the resource type and URI (useful for debugging)
+                Console.WriteLine($"Processing resource: Type={resource.Type}, Uri={resource.Uri}");
 
                 // Return a new empty stream – Aspose will write the resource data into it.
                 // If you need to modify the data, read from resource.Stream, transform,
@@ -290,7 +290,7 @@ namespace HtmlToPngZipDemo
             public override Stream HandleResource(Resource resource)
             {
                 // Log resource details (helpful for debugging)
-                Console.WriteLine($"Processing resource: Type={resource.Type}, Name={resource.Name}");
+                Console.WriteLine($"Processing resource: Type={resource.Type}, Uri={resource.Uri}");
 
                 // Return a fresh memory stream; Aspose will write the resource data here.
                 // You could modify the stream before returning if needed.

@@ -1,8 +1,8 @@
 ---
-title: Manipulate HTML Documents Using Aspose.HTML for .NET API
+title: Transform and Manipulate HTML Documents with Aspose.HTML for .NET API
 linktitle: HTML Document Manipulation
 second_title: Aspose.HTML .NET HTML manipulation API
-description: Learn how to manipulate HTML documents with the Aspose.HTML for .NET API, empowering you to transform and convert content efficiently through step‑by‑step tutorials.
+description: Learn how to manipulate, transform, and convert HTML documents to formats such as PDF and XPS using the Aspose.HTML for .NET API, with step‑by‑step tutorials and practical examples.
 weight: 21
 url: /net/html-document-manipulation/
 ---
@@ -66,7 +66,7 @@ Aspose.HTML for .NET stands out for its simplicity and power. It empowers you to
 ### [Load HTML Documents Asynchronously in .NET with Aspose.HTML]({{< relref "load-html-doc-asynchronously/_index.md" >}})
 Learn how to use Aspose.HTML for .NET to work with HTML documents. Step-by-step guide with examples and FAQs for developers.
 ### [Load HTML Documents with Credentials in .NET with Aspose.HTML]({{< relref "load-html-doc-with-credentials/_index.md" >}})
-Learn how to supercharge your SEO with Aspose.HTML for .NET. Boost rankings, analyze web content, and optimize for search engines.
+Learn how to load HTML documents that require authentication using Aspose.HTML for .NET.
 ### [Load HTML Using a Remote Server in .NET with Aspose.HTML]({{< relref "load-html-using-remote-server/_index.md" >}})
 Unlock the potential of Aspose.HTML for .NET with our comprehensive guide. Learn how to import namespaces, access remote HTML documents, and more.
 ### [Load HTML Using URL in .NET with Aspose.HTML]({{< relref "load-html-using-url/_index.md" >}})

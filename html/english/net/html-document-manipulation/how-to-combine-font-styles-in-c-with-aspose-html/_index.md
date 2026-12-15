@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-10-15
-description: Explore how to combine font styles in C# using the Aspose.HTML Font constructor API, and quickly create bold italic text.
+description: Discover how to combine font styles in C# using the Aspose.Html.Drawing.Font constructor and quickly create bold italic text.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -13,20 +13,16 @@ keywords:
 - create bold italic text
 language: en
 lastmod: 2026-10-15
-og_description: Combine font styles in C# using the Aspose.HTML Font constructor.
-  This tutorial shows how to set font family, set font size c#, and create bold italic
-  text.
+og_description: Learn to combine font styles in C# using the Aspose.Html.Drawing.Font constructor. This tutorial shows how to set font family, set font size, and create bold italic text.
 og_image_alt: Screenshot of C# code that combines font styles with Aspose.HTML
 og_title: Combine font styles in C# – quick guide with Aspose.HTML
 schemas:
 - author: Aspose
   dateModified: '2026-10-15'
-  description: Combine font styles in C# by setting font family and size using the
-    Aspose.HTML Font constructor. Learn to create bold italic text quickly.
+  description: Combine font styles in C# by setting font family and size using the Aspose.Html.Drawing.Font constructor. Learn to create bold italic text quickly.
   headline: How to combine font styles in C# with Aspose.HTML
   type: TechArticle
-- description: Combine font styles in C# by setting font family and size using the
-    Aspose.HTML Font constructor. Learn to create bold italic text quickly.
+- description: Combine font styles in C# by setting font family and size using the Aspose.Html.Drawing.Font constructor. Learn to create bold italic text quickly.
   name: How to combine font styles in C# with Aspose.HTML
   steps:
   - name: Explanation
@@ -47,7 +43,7 @@ tags:
 - C#
 - Aspose.HTML
 - Font styling
-title: Combine font styles in C# with Aspose.HTML
+title: Learn how to combine font styles in C# with Aspose.HTML
 url: /net/html-document-manipulation/how-to-combine-font-styles-in-c-with-aspose-html/
 ---
 

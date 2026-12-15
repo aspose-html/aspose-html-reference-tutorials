@@ -1,8 +1,8 @@
 ---
-title: Render HTML Documents Using Aspose.HTML for .NET API
-linktitle: Render HTML Documents Using Aspose.HTML for .NET API
+title: Render HTML Documents to PNG Using Aspose.HTML for .NET API
+linktitle: Render HTML Documents to PNG Using Aspose.HTML for .NET API
 second_title: Aspose.HTML .NET HTML manipulation API
-description: Learn how to render HTML documents efficiently with the Aspose.HTML for .NET API. Explore a comprehensive listing of tutorials to master HTML rendering using this powerful library.
+description: Learn how to render HTML documents to PNG, PDF, and other image formats efficiently with the Aspose.HTML for .NET API. Explore a comprehensive listing of tutorials to master HTML rendering, conversion, and manipulation using this powerful library.
 weight: 29
 url: /net/rendering-html-documents/
 ---
@@ -100,7 +100,7 @@ Learn to render multiple HTML documents using Aspose.HTML for .NET. Boost your d
 Learn to style HTML paragraphs in C# using Aspose.HTML. Master formatting, CSS, and rendering techniques in this comprehensive guide!
 ### [Render HTML to PNG in C# – Complete Step‑by‑Step Guide]({{< relref "render-html-to-png-in-c-complete-step-by-step-guide/_index.md" >}})
 Learn how to render HTML to PNG using Aspose.HTML in C#. Follow a detailed, step‑by‑step tutorial to master conversion.
-### [How to Render HTML – Complete Guide with Custom Resource Handler]({{< relref "how-to-render-html-complete-guide-with-custom-resource-handl/_index.md" >}})
+### [How to Render HTML – Complete Guide with Custom Resource Handler]({{< relref "how-to-render-html-complete-guide-with-custom-resource-handler/_index.md" >}})
 Learn how to render HTML with a custom resource handler using Aspose.HTML for .NET in this complete guide.
 ### [How to Use Aspose to Render HTML to PNG in C#]({{< relref "how-to-use-aspose-to-render-html-to-png-in-c/_index.md" >}})
 Learn how to render HTML pages to PNG images using Aspose.HTML for .NET in C# with step-by-step examples.
