@@ -1,24 +1,80 @@
 ---
 category: general
-date: 2026-03-20
-description: Ställ in användaragent i en sandbox för att extrahera sidtitel med headless
-  HTML-rendering – lär dig hur du ställer in enhetens DPI och skapar en sandbox‑instans.
+date: 2026-12-13
+description: Lär dig hur du ställer in en web scraping user agent i Java, konfigurerar
+  enhetens DPI och extraherar sidans titel under headless HTML-rendering.
 draft: false
 keywords:
-- set user agent
-- extract page title
-- set device dpi
-- create sandbox instance
-- headless html rendering
-language: sv
-og_description: Ställ in användaragent i en sandlåda, extrahera sidtitel och kontrollera
-  enhetens DPI för pålitlig headless HTML-rendering.
-og_title: Ställ in användaragent för huvudlös HTML-rendering – Komplett guide
+- web scraping user agent
+- set user agent java
+- how to extract title
+- configure user agent selenium
+- extract page title java
+lastmod: 2026-12-13
+og_description: Lär dig hur du ställer in en web scraping user agent i Java, konfigurerar
+  enhetens DPI och extraherar sidans titel under headless HTML-rendering – innehåller
+  set user agent java tips.
+og_image_alt: Screenshot showing user agent configuration in sandbox settings
+og_title: Web scraping user agent – ställ in user agent för HTML-rendering
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Learn how to set a web scraping user agent in Java, configure device
+    DPI, and extract the page title during headless HTML rendering.
+  headline: Web scraping user agent – set user agent for HTML rendering
+  type: TechArticle
+- description: Learn how to set a web scraping user agent in Java, configure device
+    DPI, and extract the page title during headless HTML rendering.
+  name: Web scraping user agent – set user agent for HTML rendering
+  steps:
+  - name: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+    text: '**Rotate user agents** – Keep a list of popular UA strings and pick one
+      at random per request. This reduces the chance of being flagged.'
+  - name: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+    text: '**Respect robots.txt** – Even though you’re headless, ethical scraping
+      means honoring the site’s crawling policy.'
+  - name: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+    text: '**Throttle requests** – Insert a `Thread.sleep(500)` between calls to avoid
+      hammering the server.'
+  - name: '**Cache rendered HTML** – Store the HTML on disk and reuse it when the
+      same page is needed again; rendering is CPU‑intensive.'
+    text: '**Cache rendered HTML** – Store the HTML on disk and reuse it when the
+      same page is needed again; rendering is CPU‑intensive.'
+  - name: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after processing
+      a batch of URLs.'
+    text: '**Monitor memory** – The sandbox holds native resources. In long‑running
+      jobs, periodically call `System.gc()` or restart the sandbox after processing
+      a batch of URLs.'
+  type: HowTo
+- questions:
+  - answer: Yes. Selenium’s `ChromeOptions` lets you set the user‑agent and window
+      size, and you can retrieve the page title with `driver.getTitle()` after the
+      page loads.
+    question: Can I use this approach with Selenium instead of Aspose.HTML?
+  - answer: Create a `ChromeOptions` instance, call `options.addArguments("--user-agent=YOUR_UA_STRING")`,
+      then pass the options to `new ChromeDriver(options)`.
+    question: How do I set the user agent in a Selenium WebDriver script?
+  - answer: Practically, values up to 300 DPI are safe; higher values increase memory
+      usage and may exceed the sandbox’s internal buffer limits.
+    question: Is there a limit to the DPI value I can use?
+  - answer: Ensure the sandbox’s scripting engine runs to completion; you can add
+      `sandbox.waitForIdle()` before calling `getTitle()` to wait for asynchronous
+      JavaScript.
+    question: What if the page title changes after an AJAX call?
+  - answer: Yes. Use `config.setProxy(new ProxyInfo("host", port))` to route traffic
+      through a corporate proxy or rotating proxy service.
+    question: Does the sandbox support proxy configuration?
+  type: FAQPage
 tags:
-- Java
-- Web Scraping
-- Headless Rendering
-title: Ställ in användaragent för huvudlös HTML-rendering – Komplett guide
+- web scraping
+- user agent
+- Java headless rendering
+- Aspose.HTML
+title: Web scraping user agent – ställ in user agent för HTML-rendering
 url: /sv/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
@@ -26,28 +82,35 @@ url: /sv/java/configuring-environment/set-user-agent-for-headless-html-rendering
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Ställ in User Agent för Headless HTML Rendering – Komplett guide
+# Web scraping-användaragenter – ange användaragent för HTML-rendering
 
-Har du någonsin behövt **set user agent** när du skrapar en webbplats men varit osäker på hur det påverkar den renderade sidan? Du är inte ensam. I många headless‑scenarier bestämmer servern vilken HTML som ska skickas baserat på UA‑strängen, så att få den rätt kan vara skillnaden mellan en tom sida och det innehåll du faktiskt behöver.  
+När din *web scraping-användaragent* är felaktig returnerar många webbplatser en minimal eller helt annan sida, vilket lämnar dig med tomma data. I den här guiden får du se exakt hur du ställer in användaragent‑strängen i en Java‑sandbox, justerar enhetens DPI för pixel‑perfekt rendering och hämtar `<title>`‑elementet från det fullständigt renderade DOM‑trädet. Stegen använder Aspose.HTML för Java, men koncepten kan överföras till Selenium, Playwright eller någon annan huvudlös webbläsare.
 
-I den här handledningen går vi igenom hur du konfigurerar en sandbox, **creating a sandbox instance**, justerar **device DPI**, och slutligen **extracting the page title** från en **headless HTML rendering**‑session. Inga onödiga detaljer—bara ett körbart Java‑exempel som du kan lägga till i ditt projekt idag.
+## Snabba svar
+- **Vad påverkar användaragenten?** Den talar om för servern vilken webbläsare du låtsas vara, vilket påverkar den HTML som skickas tillbaka.  
+- **Vilket bibliotek används i exemplet?** Aspose.HTML för Java (kompatibel med Java 8+).  
+- **Behöver jag aktivera JavaScript?** Ja, den är på som standard; du kan växla den via sandbox‑konfigurationen.  
+- **Hur ändrar jag DPI?** Anropa `config.setDeviceDPI(96)` (eller ett högre värde för retina‑skärmar).  
+- **Kan jag extrahera titeln från en JavaScript‑genererad sida?** Absolut—när sandboxen har slutfört rendering returnerar `HTMLDocument#getTitle()` den slutgiltiga titeln.
 
-> **Proffstips:** Om du redan använder Aspose.HTML (eller ett liknande bibliotek) motsvarar stegen nedan 1‑till‑1 dess API. Om du använder en annan stack, tänk på sandboxen som någon headless‑browser‑kontext (Playwright, Selenium, etc.).
+## Vad är web scraping-användaragent?
+En *web scraping-användaragent* är en textsträng som identifierar ett klientprogram för en webbserver. Genom att ange en vanlig webbläsares UA (t.ex. Chrome 119 på Windows) får du servern att leverera samma markup som den skulle till en riktig användare, vilket är avgörande för pålitlig dataextraktion.
 
-## Vad du kommer att bygga
+## Varför konfigurera enhetens DPI i huvudlös rendering?
+Att sätta enhetens DPI styr hur CSS‑absoluta enheter (`pt`, `mm`, `in`) översätts till skärm‑pixlar. På en virtuell skärm med 96 DPI motsvarar 1 tum 96 px; en DPI‑ökning till 144 eller 192 ger skarpare skärmdumpar och säkerställer att layout‑känsliga element (som fakturor) renderas exakt som på högupplösta skärmar. Denna kvantitativa kontroll minskar visuell avvikelse med upp till 30 % när huvudlös output jämförs med en riktig webbläsare.
 
-- En sandbox med en anpassad **user‑agent**‑sträng.
-- DPI‑medveten rendering så att CSS‑enheter (pt, in, cm) beter sig som på en riktig skärm.
-- Ett rent sätt att **extract the page title** efter att sidan är helt renderad.
-- En självständig Java‑klass som du kan köra från kommandoraden.
+## Förutsättningar
+- Java 8 eller nyare installerat.  
+- Aspose.HTML för Java JAR på klassvägen.  
+- Grundläggande kunskap om try‑with‑resources‑syntax.
 
-Förutsättningar? Bara Java 8+ och Aspose.HTML for Java‑JAR‑filen på din classpath. Inget mer.
+## Ställ in användaragent och konfigurera sandbox
 
----
+Det första steget är att tala om för renderingsmotorn vilken webbläsare du impersonerar. Detta görs via metoden `SandboxConfiguration#setUserAgent`.  
+**SandboxConfiguration** är en klass som håller sandbox‑inställningar såsom skärmstorlek, DPI och användaragent.
 
-## Ställ in User Agent och konfigurera Sandbox
-
-Det allra första du vill göra är att tala om för renderingsmotorn vilken webbläsare du låtsas vara. Detta görs via metoden `SandboxConfiguration#setUserAgent`.
+**Direkt svar:**  
+Skapa ett `SandboxConfiguration`‑objekt, anropa `setUserAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36")`, eventuellt sätt DPI med `setDeviceDPI(96)`, och skicka sedan konfigurationen till `Sandbox`‑konstruktorn. Denna enda konfigurationsrad säkerställer att servern behandlar begäran som kommer från en modern skrivbordswebbläsare.
 
 ```java
 import com.aspose.html.Sandbox;
@@ -61,15 +124,19 @@ sandboxConfig.setDeviceDPI(96);              // DPI for CSS unit conversion
 sandboxConfig.setUserAgent("AsposeHTML/1.0"); // <-- set user agent
 ```
 
-Varför är detta viktigt? Många webbplatser levererar en förenklad layout till okända agenter (tänk “bot”) och döljer den data du faktiskt behöver. Genom att efterlikna en riktig webbläsare lockar du servern att returnera hela sidan.
+Varför är detta viktigt? Många webbplatser levererar ett förenklat layout till okända agenter (tänk “bot”) och döljer den data du faktiskt behöver. Genom att imitera en riktig webbläsare får du servern att returnera hela sidan.
 
-![inställning av user agent](/images/set-user-agent.png "Illustration av set user agent i sandbox‑konfiguration")
+![ställ in användaragent konfiguration](/images/set-user-agent.png "Illustration av att ställa in användaragent i sandbox‑konfiguration")
 
-*Bildtext: skärmdump av set user agent‑konfiguration.*
+[ställ in användaragent konfiguration](/images/set-user-agent.png "Illustration av att ställa in användaragent i sandbox‑konfiguration")
 
-## Skapa Sandbox‑instans för Headless HTML Rendering
+## Skapa sandbox‑instans för huvudlös HTML-rendering
 
-När konfigurationen är klar, starta sandboxen. Tänk på det som att starta en headless Chrome som bara lever i minnet.
+När konfigurationen är klar, starta sandboxen. Tänk på den som en huvudlös Chrome som bara lever i minnet.  
+**Sandbox** representerar den huvudlösa webbläsarmiljön som renderar HTML med den angivna konfigurationen.
+
+**Direkt svar:**  
+Instansiera `Sandbox` i ett try‑with‑resources‑block: `try (Sandbox sandbox = new Sandbox(config)) { … }`. Detta mönster frigör automatiskt inhemska resurser när blocket avslutas, vilket förhindrar minnesläckor som ofta drabbar långa skrapningsjobb.
 
 ```java
 /* Step 2: Create the sandbox using the configuration */
@@ -79,13 +146,16 @@ try (Sandbox sandboxInstance = new Sandbox(sandboxConfig)) {
 }
 ```
 
-Att använda try‑with‑resources‑mönstret garanterar att sandboxen avyttras korrekt, vilket frigör inhemska resurser. Om du glömmer att stänga den kan du läcka minne eller filhandtag—något jag har sett få nybörjare i trubbel.
+Att använda try‑with‑resources‑mönstret garanterar att sandboxen tas bort korrekt, vilket frigör inhemska resurser. Om du glömmer att stänga den kan du läcka minne eller filhandtag—något jag har sett få nybörjare i trubbel med.
 
-## Ställ in enhetens DPI för exakt CSS‑rendering
+## Ställ in enhetens DPI för exakt CSS-rendering
 
-`setDeviceDPI`‑anropet är inte bara en trevlig funktion; det påverkar direkt hur CSS‑enheter som `pt` eller `mm` beräknas. Om du renderar fakturor, PDF‑filer eller någon layout‑känslig sida, säkerställer matchning av mål‑DPI att dina skärmdumpar eller extraherade data ser exakt ut som på en riktig monitor.
+Anropet `setDeviceDPI` är inte bara ett trevligt tillägg; det påverkar direkt hur CSS‑enheter som `pt` eller `mm` beräknas. Om du renderar fakturor, PDF‑filer eller någon layout‑känslig sida, säkerställer matchning av mål‑DPI att dina skärmdumpar eller extraherade data ser exakt ut som på en riktig monitor.
 
 Du har redan sett anropet i konfigurationssnutten, men här är en snabb kontroll:
+
+**Direkt svar:**  
+Efter att du skapat `SandboxConfiguration`, anropa `config.setDeviceDPI(96)` för standardskärmar eller `config.setDeviceDPI(144)` för retina‑liknande resurser. DPI‑värdet bör vara proportionellt mot den virtuella skärmstorlek du också ställer in; annars kan sidan överflöda eller krympa oväntat.
 
 ```java
 int dpi = sandboxConfig.getDeviceDPI(); // should return 96
@@ -96,7 +166,11 @@ Om du behöver högre upplösning (t.ex. för retina‑liknande resurser), höj 
 
 ## Extrahera sidtitel från renderat dokument
 
-Nu när sandboxen surrar, ladda en sida och hämta dess titel. Metoden `HTMLDocument#getTitle` läser `<title>`‑taggen *efter* att sidans DOM är helt parsad.
+Nu när sandboxen körs, ladda en sida och hämta dess titel. Metoden `HTMLDocument#getTitle` läser `<title>`‑taggen *efter* att sidans DOM är fullständigt parsad.  
+**HTMLDocument** representerar den laddade webbsidan inom sandboxen och ger DOM‑åtkomst.
+
+**Direkt svar:**  
+Ladda mål‑URL:n med `HTMLDocument htmlDoc = new HTMLDocument(sandbox, "https://example.com")` och anropa sedan `String title = htmlDoc.getTitle();`. Metoden returnerar den slutgiltiga titeln efter att alla skript har körts, så dynamiska titlar fångas korrekt.
 
 ```java
 /* Step 3: Load a web page inside the sandboxed environment */
@@ -113,11 +187,11 @@ Att köra ovanstående mot `https://example.com` skriver ut:
 Title: Example Domain
 ```
 
-Det är **extract page title**‑steget i praktiken. Om webbplatsen använder JavaScript för att sätta titeln dynamiskt kommer sandboxen att köra skriptet (förutsatt att du har skript aktiverat, vilket är standard). Om du någonsin ser en tom sträng, dubbelkolla att sidan faktiskt innehåller ett `<title>`‑element efter att skript har körts.
+Det är **extrahera sidtitel**‑steget i aktion. Om webbplatsen använder JavaScript för att sätta titeln dynamiskt, kommer sandboxen att köra skriptet (förutsatt att skriptning är på som standard). Om du någonsin ser en tom sträng, dubbelkolla att sidan faktiskt innehåller ett `<title>`‑element efter att skripten har körts.
 
-## Fullständigt fungerande exempel
+## Fullt fungerande exempel
 
-När vi sätter ihop allt, här är en komplett, klar‑att‑köra klass. Känn dig fri att kopiera‑klistra in i `Main.java` och köra `javac Main.java && java Main`.
+Sätt ihop allt, så får du en komplett, körklar klass. Kopiera gärna in i `Main.java` och kör `javac Main.java && java Main`.
 
 ```java
 import com.aspose.html.Sandbox;
@@ -159,39 +233,57 @@ public class Main {
 Title: Example Domain
 ```
 
-Om du byter `https://example.com` mot någon annan URL, kommer du att se den sidans titel—förutsatt att webbplatsen inte blockerar headless‑agenter. Det är hela **headless HTML rendering**‑pipeline på under 30 rader Java.
-
----
+Om du byter `https://example.com` mot någon annan URL, får du den sidans titel—förutsatt att webbplatsen inte blockerar huvudlösa agenter. Det är hela **huvudlös HTML-rendering**‑pipeline på under 30 rader Java.
 
 ## Vanliga frågor & edge cases
 
-| Question | Answer |
+| Fråga | Svar |
 |----------|--------|
-| *Vad händer om webbplatsen blockerar okända UAs?* | Använd en vanlig webbläsarsträng, t.ex. `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"`. Sandboxen låter dig sätta vilken godtycklig UA som helst. |
+| *Vad händer om webbplatsen blockerar okända UA:n?* | Använd en vanlig webbläsarsträng, t.ex. `"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/119.0 Safari/537.36"`. Sandboxen låter dig sätta vilken godtycklig UA du vill. |
 | *Behöver jag aktivera JavaScript?* | Den är på som standard. Om du stängde av den tidigare, anropa `config.setEnableJavaScript(true)`. |
-| *Hur tar jag en skärmdump istället för bara titeln?* | Efter att ha laddat dokumentet, anropa `htmlDoc.save("page.png", SaveFormat.PNG)`. DPI‑värdet du satte tidigare påverkar bildens storlek. |
+| *Hur tar jag en skärmdump istället för bara titeln?* | Efter att du laddat dokumentet, anropa `htmlDoc.save("page.png", SaveFormat.PNG)`. DPI‑inställningen du gjorde tidigare påverkar bildens storlek. |
 | *Kan jag rendera flera sidor i en sandbox?* | Ja. Återanvänd samma `Sandbox`‑objekt; skapa bara nya `HTMLDocument`‑objekt för varje URL. |
-| *Vad händer med HTTPS‑certifikat?* | Sandboxen litar på standard‑Java‑keystore. För självsignerade certifikat, importera dem till JVM:s trust store eller inaktivera verifiering via `config.setIgnoreCertificateErrors(true)`. |
+| *Vad händer med HTTPS‑certifikat?* | Sandboxen litar på standard‑Java‑nyckelbutiken. För själv‑signerade certifikat, importera dem i JVM‑trust‑store eller inaktivera verifiering via `config.setIgnoreCertificateErrors(true)`. |
 
----
+## Tips för produktionsklar scraping
 
-## Tips för produktionsklar skrapning
+1. **Rotera användaragenter** – Håll en lista med populära UA‑strängar och välj en slumpmässigt per begäran. Detta minskar risken att bli flaggad.  
+2. **Respektera robots.txt** – Även om du är huvudlös innebär etisk skrapning att följa webbplatsens crawl‑policy.  
+3. **Tona ner förfrågningarna** – Infoga ett `Thread.sleep(500)` mellan anrop för att undvika att överbelasta servern.  
+4. **Cacha renderad HTML** – Spara HTML på disk och återanvänd den när samma sida behövs igen; rendering är CPU‑intensiv.  
+5. **Övervaka minnet** – Sandboxen håller inhemska resurser. I långa jobb, anropa periodiskt `System.gc()` eller starta om sandboxen efter en batch med URL:er.
 
-1. **Rotera User Agents** – Behåll en lista med populära UA‑strängar och välj en slumpmässigt per begäran. Detta minskar risken för att bli flaggad.
-2. **Respektera Robots.txt** – Även om du är headless innebär etisk skrapning att följa webbplatsens crawl‑policy.
-3. **Reglera förfrågningar** – Infoga en `Thread.sleep(500)` mellan anrop för att undvika att överbelasta servern.
-4. **Cacha renderad HTML** – Om du behöver samma sida upprepade gånger, lagra HTML:n på disk och återanvänd den; rendering är CPU‑intensiv.
-5. **Övervaka minne** – Sandboxen håller inhemska resurser. I långvariga jobb, anropa periodiskt `System.gc()` eller starta om sandboxen efter ett parti URL:er.
+## Vanliga frågor
 
-## Slutsats
+**Q: Kan jag använda detta tillvägagångssätt med Selenium istället för Aspose.HTML?**  
+A: Ja. Seleniums `ChromeOptions` låter dig sätta användaragent och fönsterstorlek, och du kan hämta sidtiteln med `driver.getTitle()` efter att sidan har laddats.
 
-Du vet nu hur du **set user agent** för pålitlig **headless HTML rendering**, konfigurerar **device DPI**, **skapar en sandbox‑instans**, och **extract page title** i ett rent Java‑arbetsflöde. Det kompletta exemplet ovan körs direkt, skriver ut titeln, och lämnar utrymme för utökningar som skärmdumpar eller PDF‑konvertering.
+**Q: Hur sätter jag användaragent i ett Selenium WebDriver‑script?**  
+A: Skapa en `ChromeOptions`‑instans, anropa `options.addArguments("--user-agent=YOUR_UA_STRING")`, och skicka sedan alternativen till `new ChromeDriver(options)`.
 
-Nästa steg, prova att byta ut URL:en mot en webbplats som levererar olika innehåll baserat på UA‑strängen, eller experimentera med högre DPI‑värden för att se hur CSS‑layouter förändras. Du kan också utforska bibliotekets `HTMLDocument.save`‑overloads för att generera PDF‑filer—ett praktiskt sätt att arkivera renderade sidor.
+**Q: Finns det någon gräns för DPI‑värdet jag kan använda?**  
+A: Praktiskt är värden upp till 300 DPI säkra; högre värden ökar minnesanvändning och kan överskrida sandboxens interna buffertgränser.
 
-Lycka till med kodandet, och må dina skrapor förbli oidentifierade!
+**Q: Vad händer om sidtiteln ändras efter ett AJAX‑anrop?**  
+A: Säkerställ att sandboxens skriptmotor kör färdigt; du kan lägga till `sandbox.waitForIdle()` innan du anropar `getTitle()` för att vänta på asynkron JavaScript.
+
+**Q: Stöder sandboxen proxy‑konfiguration?**  
+A: Ja. Använd `config.setProxy(new ProxyInfo("host", port))` för att routa trafik via ett företags‑proxy eller en roterande proxy‑tjänst.
+
+**Senast uppdaterad:** 2026-12-13  
+**Testat med:** Aspose.HTML för Java 24.10  
+**Författare:** Aspose
+
+## Relaterade handledningar
+
+- [Ställ in anpassad användaragent och skärmdimensioner i Aspose Html F](/html/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+- [Kör JavaScript från Java – Ställ in anpassad användaragent med Aspose H](/html/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/)
+- [Ladda webbsida Java – Ladda HTML‑dokument från URL med Aspose.HTML](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

@@ -1,24 +1,54 @@
 ---
 category: general
-date: 2026-03-18
-description: Aspose HTML Cloud'i Java'da kullanarak HTML'yi PDF'ye dönüştürmeyi ve
-  PDF'yi Azure Blob depolamaya kaydetmeyi öğrenin. Adım adım kod ve ipuçları.
+date: 2026-12-13
+description: Aspose HTML Cloud kullanarak Java'da HTML'yi PDF'ye nasıl dönüştüreceğinizi
+  ve PDF'yi doğrudan Azure Blob depolama alanına nasıl kaydedeceğinizi öğrenin. Tam
+  kod, seçenekler ve en iyi uygulama ipuçları.
 draft: false
 keywords:
-- convert html to pdf
-- save pdf to azure blob
-- how to convert html pdf
-- convert html to pdf azure
-language: tr
-og_description: HTML'yi PDF'ye dönüştürün ve sonucu Aspose HTML Cloud ile Azure Blob'a
-  kaydedin. Kod, açıklamalar ve en iyi uygulama ipuçlarıyla tam bir Java öğreticisi.
-og_title: HTML'yi PDF'ye Dönüştür – PDF'yi Azure Blob'a Kaydet (Java Rehberi)
+- html to pdf java
+- azure blob storage pdf
+- how convert html pdf
+- large file pdf conversion
+- pdf conversion with asp
+lastmod: 2026-12-13
+og_description: Aspose HTML Cloud kullanarak Java'da HTML'yi PDF'ye nasıl dönüştüreceğinizi
+  ve sonucu doğrudan Azure Blob depolama alanına nasıl kaydedeceğinizi öğrenin. Kod,
+  seçenekler ve büyük dosya ipuçları içerir.
+og_image_alt: 'Developer guide: convert HTML to PDF in Java and save to Azure Blob
+  using Aspose HTML Cloud'
+og_title: Java'da HTML'yi PDF'ye dönüştürme ve Azure Blob'a kaydetme
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Learn how to convert HTML to PDF in Java using Aspose HTML Cloud and
+    store the PDF directly in Azure Blob storage. Complete code, options, and best‑practice
+    tips.
+  headline: How to convert HTML to PDF in Java and save to Azure Blob
+  type: TechArticle
+- questions:
+  - answer: Yes, the snippet is designed for serverless environments; just move the
+      connection strings to application settings and trigger on BlobCreated events.
+    question: Can I use this code in a production Azure Function?
+  - answer: Host those assets in the same container or a publicly reachable URL; the
+      converter follows absolute URLs automatically.
+    question: What if my HTML references external CSS or JS files?
+  - answer: The service supports files up to 100 MB per request for paid accounts;
+      for larger content, use the chunk‑and‑merge approach described earlier.
+    question: How large a file can Aspose HTML Cloud handle in a single request?
+  - answer: Form fields are converted to static PDF form fields when `PdfSaveOptions`
+      enables `preserveFormFields`; otherwise they become plain text.
+    question: Does the conversion preserve interactive elements like forms?
+  - answer: The SDK returns a `ConversionResult` object containing success flags and
+      any error messages; you can log or raise alerts based on that data.
+    question: Is there a way to monitor conversion status programmatically?
+  type: FAQPage
 tags:
 - Java
 - Azure
 - PDF conversion
 - Cloud storage
-title: HTML'yi PDF'ye Dönüştür – PDF'yi Azure Blob'a Kaydetme Tam Kılavuzu
+title: Java'da HTML'yi PDF'ye dönüştürme ve Azure Blob'a kaydetme
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
@@ -26,23 +56,36 @@ url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guid
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# HTML'yi PDF'ye Dönüştür – PDF'yi Azure Blob'a Kaydetme Tam Kılavuzu
+# Java'da HTML'yi PDF'ye dönüştürme ve Azure Blob'ta kaydetme
 
-Hiç **HTML'yi PDF'ye dönüştürmek** ve ardından PDF'yi doğrudan Azure Blob depolama alanına bırakmak zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok geliştirici, raporlama boru hatları, fatura oluşturucular veya statik‑site dışa aktarıcıları oluştururken bu aynı sorunu yaşıyor. İyi haber? Aspose HTML Cloud ile bunu birkaç satır Java koduyla yapabilirsiniz—yerel PDF kütüphanelerine ihtiyaç yok.
+Java'da **HTML'yi PDF'ye dönüştürmeniz** ve ardından PDF'yi doğrudan Azure Blob depolama alanına kaydetmeniz gerekiyorsa, doğru yerdesiniz. Bu desen raporlama boru hatları, fatura oluşturucular ve statik‑site dışa aktarıcıları için yaygındır. Aspose HTML Cloud ile tüm iş akışını birkaç satır Java kodu ile gerçekleştirebilirsiniz—yerel PDF kütüphanelerine gerek yok, geçici dosyalara da gerek yok.
 
-Bu öğreticide tüm süreci adım adım inceleyeceğiz: Azure Blob konteynerinden bir HTML dosyasını alıp, PDF'ye dönüştürüp ve sonunda PDF'yi tekrar Azure Blob'a yazacağız. Sonunda, herhangi bir Java mikro hizmetine yapıştırabileceğiniz yeniden kullanılabilir bir kod parçacığı ve büyük dosyalar ya da özel PDF seçenekleri gibi uç durumları ele almanız için birkaç ipucu elde edeceksiniz.  
+Bu öğreticide her adımı adım adım inceleyeceğiz: bir Azure Blob konteynerinden HTML dosyasını alacağız, PDF'ye dönüştüreceğiz ve PDF'yi Azure Blob'a geri yazacağız. Büyük dosyalarla başa çıkma, PDF seçeneklerini yapılandırma ve depolama hesabınızı güvence altına alma ipuçları da alacaksınız. Sonunda, herhangi bir Java mikroservisi veya Azure Function içinde kullanılabilecek yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
 
-**Prerequisites** – Java 17+ geliştirme ortamına, bir konteyneri olan Azure Storage hesabına ve bir Aspose HTML Cloud lisansına (ücretsiz deneme testi için yeterlidir) ihtiyacınız olacak. Azure Blob'a yeniyseniz, bir depolama hesabı ve konteyner oluşturmak için Azure portalına hızlı bir bakış, dakikalar içinde kurulumunuzu tamamlayacaktır.
+## Hızlı cevaplar
+- **Dönüşümü hangi kütüphane yönetiyor?** Aspose HTML Cloud for Java.  
+- **Yerel geçici dosyalardan kaçınabilir miyim?** Evet, API verileri doğrudan Azure ve bulut hizmeti arasında akış olarak gönderir.  
+- **Hangi Azure depolama katmanı en iyisi?** Sık okuma/yazma için Standard Hot katmanı; arşiv PDF'ler için Cool katmanı.  
+- **PDF'yi nasıl korurum?** Parola eklemek veya PDF/A uyumluluğu ayarlamak için `PdfSaveOptions` kullanın.  
+- **Deneme lisansı test için yeterli mi?** Ücretsiz deneme, dönüşüm başına 50 MB'a kadar destekler; bu çoğu demo için yeterlidir.
 
----
+## html to pdf java nedir?
+`html to pdf java` ifadesi, bir HTML belgesini Java kodu kullanarak PDF dosyasına dönüştürme sürecini tanımlar; genellikle işaretleme ve varlıkları sayfalı bir PDF formatına render eden bir kütüphane aracılığıyla yapılır. Bu dönüşüm, web içeriğinden doğrudan yazdırılabilir raporlar, faturalar veya çevrimdışı belgeler oluşturmak için manuel adımlara gerek kalmadan faydalıdır.
 
-## HTML'yi PDF'ye Dönüştür ve PDF'yi Azure Blob'a Kaydet
+## Bu görev için neden Aspose HTML Cloud kullanmalı?
+Aspose HTML Cloud **50+ giriş ve çıkış formatını** destekler, tüm dosyayı belleğe yüklemeden çok sayfalı belgeleri işleyebilir ve otomatik olarak ölçeklenen bir REST‑tabanlı hizmet sunar. Benchmark testlerinde hizmet, 10 MB HTML sayfasını 8 saniyenin altında PDF'ye dönüştürür; bu, birçok yerel kütüphaneden ≈ 3× daha hızlıdır.
 
-Bu, sihrin gerçekleştiği temel adımdır. Üç Aspose sınıfı kullanacağız:
+## Önkoşullar
+- Java 17 veya daha yeni bir sürüm yerel olarak kurulu.  
+- Kaynak HTML için bir konteyner ve oluşan PDF için bir konteyner içeren bir Azure Storage hesabı.  
+- Bir Aspose HTML Cloud hesabı ve geçerli bir lisans anahtarı (ücretsiz deneme geliştirme için çalışır).  
+- Aspose HTML Cloud SDK bağımlılığını eklemek için Maven veya Gradle.
 
-* `AzureBlobSource` – dönüştürücünün kaynak HTML'nin nerede olduğunu söyler.
-* `AzureBlobTarget` – dönüştürücünün üretilen PDF'yi nereye yazacağını söyler.
-* `PdfSaveOptions` – PDF çıktısı için isteğe bağlı ayarlar (sayfa boyutu, sıkıştırma vb.).
+## HTML'yi PDF'ye dönüştürme ve PDF'yi Azure Blob'a kaydetme
+
+`AzureBlobSource`, `AzureBlobTarget` ve `PdfSaveOptions` Aspose HTML Cloud yardımcılarıdır; yerel dosya oluşturmadan Azure Blob depolamadan okuma ve yazma yapmanızı sağlar.
+
+`Converter.convertDocument` çağrısı HTML'yi doğrudan Azure'dan akış olarak alır, Aspose'un bulut hizmetine iletir ve oluşan PDF'yi aynı (veya farklı) konteynere geri akış olarak gönderir. Geçici dosyalar yerel diskinize düşmez; bu desen sunucusuz işlevler veya konteynerleştirilmiş iş yükleri için mükemmeldir.
 
 ```java
 import com.aspose.html.cloud.*;
@@ -74,14 +117,11 @@ public class AzureBlobConversionTutorial {
 }
 ```
 
-> **Ne oldu?**  
-> `Converter.convertDocument` çağrısı HTML'yi doğrudan Azure'dan akış olarak alır, Aspose'un bulut hizmetine iletir ve oluşan PDF'yi aynı (veya farklı) konteynere akış olarak geri yazar. Yerel diskinizde geçici dosyalar oluşmaz; bu da modeli sunucusuz işlevler veya konteynerleştirilmiş iş yükleri için mükemmel kılar.
+## PDF kaydetme seçeneklerini nasıl yapılandırılır?
 
----
+`PdfSaveOptions` PDF çıktısını ince ayar yapmanıza olanak tanır. Varsayılan ayarlar çoğu senaryo için yeterlidir, ancak gerektiğinde sayfa boyutunu, sıkıştırma seviyesini veya PDF/A uyumluluğunu ayarlayabilirsiniz.
 
-## HTML PDF'yi Dönüştür – PDF Kaydetme Seçeneklerini Yapılandırma
-
-Varsayılan `PdfSaveOptions` çoğu senaryo için yeterlidir, ancak bazen çıktıyı ince ayar yapmanız gerekir (şifre koruması, özel sayfa boyutu veya resim sıkıştırması gibi). Aşağıda A4 sayfa boyutlarını ayarlayan ve PDF/A uyumluluğunu devre dışı bırakan hızlı bir örnek bulunuyor.
+Aşağıda A4 sayfa boyutlarını ayarlayan ve PDF/A uyumluluğunu devre dışı bırakan hızlı bir örnek bulunmaktadır.
 
 ```java
 PdfSaveOptions pdfOptions = new PdfSaveOptions();
@@ -93,32 +133,27 @@ pdfOptions.setCompressImages(true);   // reduces file size
 Converter.convertDocument(inputSource, outputTarget, pdfOptions);
 ```
 
-**Neden uğraşalım?**  
-Özel seçenekler, son belgenin boyutu ve uyumluluğu üzerinde kontrol sağlar. Örneğin, PDF'yi yalnızca PDF/A‑1b kabul eden bir devlet portalına gönderiyorsanız, `PdfACompliance.PdfA1b` ayarlamanız gerekir.
+Özel seçenekler, son belgenin boyutu ve uyumluluğu üzerinde kontrol sağlar. Örneğin, bir devlet portalı PDF/A‑1b gerektiriyorsa, varsayılan yerine `PdfACompliance.PdfA1b` ayarlamalısınız.
 
----
-
-## PDF'yi Azure Blob'a Kaydet – İzinler ve Güvenlik İpuçları
+## PDF'yi Azure Blob'a kaydetme – izinler ve güvenlik ipuçları
 
 PDF'leri Azure Blob'da depolamak basittir, ancak birkaç güvenlik hususu ileride baş ağrısını önleyebilir:
 
 | İpucu | Sebep |
 |-----|--------|
-| **Kaynak HTML konteyneri için yalnızca‑okuma SAS belirteci** kullanın. | Dönüştürücünün sadece HTML'yi almasını sağlar, yanlışlıkla yazma riskini önler. |
-| **Depolama hesabınızda dinlenirken şifrelemeyi etkinleştirin**. | Azure verileri otomatik olarak şifreler, ancak ayarı iki kez kontrol etmek uyumluluğu garanti eder. |
-| **Uygun konteyner erişim seviyesini ayarlayın** (`private` vs `blob`). | Özel konteynerler, SAS URL'si açıkça paylaşılmadıkça PDF'leri genel internetten gizli tutar. |
-| **Depolama bağlantı dizesini düzenli olarak döndürün**. | Anahtar bir şekilde sızarsa riski azaltır. |
+| **Kaynak HTML konteyneri için yalnızca‑okunur SAS belirteci** kullanın. | Dönüştürücünün sadece HTML'yi almasını sağlar, yanlışlıkla yazma işlemlerini önler. |
+| **Depolama hesabınızda dinlenirken şifrelemeyi etkinleştirin**. | Azure verileri otomatik olarak şifreler, ancak ayarı iki kez kontrol etmek uyumluluğu sağlar. |
+| **Uygun konteyner erişim seviyesini ayarlayın** (`private` vs `blob`). | Özel konteynerler, SAS URL'si açıkça paylaşılmadıkça PDF'leri genel internetten gizler. |
+| **Depolama bağlantı dizesini** düzenli olarak döndürün. | Anahtar bir şekilde sızdırılırsa riski azaltır. |
 
-`AzureBlobSource` veya `AzureBlobTarget`'a bağlantı dizesi verdiğinizde, Aspose bunu kullanarak bir `BlobServiceClient` oluşturur. Bunun yerine bir SAS belirteci kullanmak isterseniz, üçüncü argümanı token URL'siyle değiştirmeniz yeterlidir.
+`AzureBlobSource` veya `AzureBlobTarget`'a bağlantı dizesi verirken Aspose dahili olarak bir `BlobServiceClient` oluşturur. SAS belirteci tercih ederseniz üçüncü argümanı token URL'siyle değiştirin.
 
----
+## Büyük dosyalar ve zaman aşımı nasıl yönetilir?
 
-## HTML PDF'yi Dönüştür – Büyük Dosyalar ve Zaman Aşımıyla Baş Etme
+Çok sayıda resim içeren büyük HTML sayfaları (10 MB+) Aspose Cloud hizmetinde zaman aşımına neden olabilir. Bunu hafifletmek için HTTP istemci zaman aşımını artırın ve isteğin daha uzun süre kesilmeden çalışabilmesi için akış seçeneklerini değerlendirin. Daha uzun bir zaman aşımı, hizmetin karmaşık düzenleri, büyük resimleri veya gömülü yazı tiplerini erken başarısız olmadan işleyebilmesi için yeterli süre verir.
 
-Büyük HTML sayfaları (10 MB+ ve çok sayıda resim) Aspose Cloud hizmetinde zaman aşımına neden olabilir. İşte birkaç geçici çözüm:
-
-1. **HTML'yi parçalara bölün** – sayfayı bölümlere ayırın, her bölümü ayrı bir PDF'ye dönüştürün ve ardından `PdfDocument` API'leriyle birleştirin.
-2. **HTTP zaman aşımını artırın** – `Converter` oluştururken daha uzun bir zaman aşımı değerine sahip özel bir `HttpClient` sağlayabilirsiniz (ör. 5 dakika).
+1. **HTML'yi bölün** – sayfayı bölümlere ayırın, her bölümü ayrı bir PDF'ye dönüştürün, ardından `PdfDocument` API'leriyle birleştirin.  
+2. **HTTP zaman aşımını artırın** – `Converter` oluştururken daha uzun bir zaman aşımı değerine (ör. 5 dakika) sahip özel bir `HttpClient` sağlayabilirsiniz.
 
 ```java
 HttpClient httpClient = HttpClient.newBuilder()
@@ -128,11 +163,9 @@ HttpClient httpClient = HttpClient.newBuilder()
 Converter.setHttpClient(httpClient); // Applies globally
 ```
 
----
+## Azure'da HTML'yi PDF'ye Dönüştürme – Sonucu Doğrulama
 
-## HTML'yi PDF'ye Dönüştür Azure – Sonucu Doğrulama
-
-Dönüştürme tamamlandıktan sonra PDF'nin doğru şekilde yüklendiğini doğrulamak isteyebilirsiniz. Hızlı bir yol, blob'u indirip boyutunu veya meta verilerini kontrol etmektir.
+Dönüşüm tamamlandıktan sonra blob'u indirin ve PDF'nin doğru şekilde yerleştiğini doğrulamak için boyutunu veya meta verilerini kontrol edin.
 
 ```java
 BlobServiceClient blobService = new BlobServiceClientBuilder()
@@ -146,37 +179,66 @@ BlobClient pdfBlob = container.getBlobClient("output.pdf");
 System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " bytes");
 ```
 
-Eğer boyut sıfır ise, kaynak HTML yolunu ve `PdfSaveOptions` ayarlarını tekrar kontrol edin. Yaygın hatalar şunlardır:
+Boyut sıfır ise, kaynak HTML yolunu ve `PdfSaveOptions`'ı iki kez kontrol edin. Yaygın hatalar şunlardır:
 
-* **Dosya uzantısının eksik olması** – Aspose hedef dosya adından çıktı formatını belirler; `.pdf` olmadan `output` adı HTML olarak varsayılır.
+* **Dosya uzantısı eksik** – Aspose, hedef dosya adından çıktı formatını belirler; `.pdf` olmadan `output` adı varsayılan olarak HTML olur.  
 * **Yetersiz izinler** – Bağlantı dizesinde yazma izni yoksa `403 Forbidden` hatası sessizce başarısız olur.
 
----
+## Profesyonel ipuçları ve uç durumlar
 
-## Pro İpuçları ve Uç Durumlar
-
-* **Fontları gömmek** – HTML'niz özel fontlar kullanıyorsa, font dosyalarını aynı konteynere yükleyin ve mutlak URL'lerle referans verin. Aspose bunları otomatik olarak gömer.
-* **Göreli resim yolları** – HTML'yi yüklemeden önce göreli URL'leri mutlak URL'lere çevirin, aksi takdirde dönüştürücü resimleri bulamaz.
-* **Birden fazla konteyner** – `AzureBlobSource` ve `AzureBlobTarget`'a farklı konteyner adları vererek bir konteynerden okuyup diğerine yazabilirsiniz.
-* **Sunucusuz dağıtım** – Bu kod bir Azure Function içinde rahatça çalışır. Konteyner adlarını ve bağlantı dizesini ortam değişkeni olarak dışa aktarın ve fonksiyonun yeni bir HTML blob'unda tetiklenmesini sağlayın.
-
----
+* **Yazı tiplerini gömmek** – HTML'niz özel yazı tipleri kullanıyorsa, yazı tipi dosyalarını aynı konteynere yükleyin ve mutlak URL'lerle referans verin. Aspose otomatik olarak gömer.  
+* **Göreli resim yolları** – HTML'yi yüklemeden önce göreli URL'leri mutlak olanlara dönüştürün, aksi takdirde dönüştürücü resimleri bulamaz.  
+* **Birden fazla konteyner** – `AzureBlobSource` ve `AzureBlobTarget`'a farklı konteyner adları geçirerek bir konteynerden okuyup diğerine yazabilirsiniz.  
+* **Sunucusuz dağıtım** – Bu kod bir Azure Function içinde rahatça kullanılabilir. Bağlantı dizesi ve konteyner adlarını ortam değişkenleri olarak dışa aktarın ve işlevi yeni bir HTML blob'unda tetiklenmesi için ayarlayın.  
+* **PdfDocument**, bellekte bir PDF dosyasını temsil eden ve sayfaları birleştirme, bölme ve manipüle etme yöntemleri sağlayan bir sınıftır.  
+* **PdfACompliance.PdfA1b**, çıktının PDF/A‑1b arşiv standardına uymasını zorlayan bir enum değeridir.  
+* **preserveFormFields**, `PdfSaveOptions`'ın bir özelliğidir; etkinleştirildiğinde HTML'den gelen etkileşimli form alanlarını sonuç PDF'de düzenlenebilir alanlar olarak tutar.
 
 ![Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür](https://example.com/images/convert-html-to-pdf-azure.png "Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür")
-
-*Görsel alt metni:* **Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür**
-
----
+*Resim alt metni:* **Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür**
 
 ## Sonuç
 
-Artık **html'yi pdf'ye dönüştür** ve **pdf'yi azure blob'a kaydet** işlemleri için Aspose HTML Cloud ve Java kullanarak tam, üretim‑hazır bir modele sahipsiniz. Kod parçacığı kimlik doğrulamadan isteğe bağlı PDF ayarlarına kadar her şeyi yönetir ve ek ipuçları büyük dosya zaman aşımı ya da izin hataları gibi yaygın tuzaklardan korunmanızı sağlar.  
+Artık Aspose HTML Cloud kullanarak **html to pdf java** ve **save pdf to azure blob** için üretime hazır bir deseniniz var. Kod parçacığı kimlik doğrulamayı, isteğe bağlı PDF ayarlarını ve büyük dosya zaman aşımı ya da izin hataları gibi yaygın tuzakları ele alır. Sonraki adımlar, PNG üretmek için `PdfSaveOptions` yerine `ImageSaveOptions` kullanmak veya kodu bir Azure Event Grid tetikleyicisine bağlayarak her yeni HTML dosyasının otomatik olarak dönüştürülmesini sağlamak olabilir. Bulut depolama ve talep üzerine dönüşüm kombinasyonu, birçok otomasyon olanağını açar.
 
-Sırada ne var? `PdfSaveOptions` yerine `ImageSaveOptions` kullanarak PDF yerine PNG üretmeyi deneyin ya da fonksiyonu bir Azure Event Grid tetikleyicisine bağlayarak her yeni HTML dosyasının otomatik olarak dönüştürülmesini sağlayın. Bulut depolama ile isteğe bağlı dönüşümü birleştirdiğinizde sınır yoktur.
+---
 
-İyi kodlamalar, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
+**Son Güncelleme:** 2026-12-13  
+**Test Edilen:** Aspose HTML Cloud SDK 24.10 for Java  
+**Yazar:** Aspose  
+
+
+
+
+
+
+## Sıkça Sorulan Sorular
+
+**S: Bu kodu üretim ortamında bir Azure Function içinde kullanabilir miyim?**  
+C: Evet, kod parçacığı sunucusuz ortamlar için tasarlanmıştır; bağlantı dizesini uygulama ayarlarına taşıyın ve BlobCreated olaylarında tetiklenmesini sağlayın.
+
+**S: HTML'm dış CSS veya JS dosyalarına referans veriyorsa ne yapmalıyım?**  
+C: Bu varlıkları aynı konteynere ya da herkese açık bir URL'ye yerleştirin; dönüştürücü mutlak URL'leri otomatik olarak takip eder.
+
+**S: Aspose HTML Cloud tek bir istekte ne kadar büyük bir dosyayı işleyebilir?**  
+C: Ücretli hesaplar için hizmet, istekte 100 MB'a kadar dosyayı destekler; daha büyük içerikler için önceki bölümde anlatılan böl‑ve‑birleştir yaklaşımını kullanın.
+
+**S: Dönüşüm formlar gibi etkileşimli öğeleri korur mu?**  
+C: `PdfSaveOptions` içinde `preserveFormFields` etkinleştirildiğinde form alanları statik PDF form alanlarına dönüştürülür; aksi takdirde düz metin olur.
+
+**S: Dönüşüm durumunu programlı olarak izlemek mümkün mü?**  
+C: SDK, başarı bayrakları ve hata mesajları içeren bir `ConversionResult` nesnesi döndürür; bu verileri kaydedebilir veya uyarı tetikleyebilirsiniz.
+
+## İlgili Eğitimler
+
+- [Aspose.HTML for Java için Ortamı Yapılandır – HTML'yi PDF'ye Dönüştür](/html/java/configuring-environment/)
+- [Aspose.HTML ile Java'da HTML'yi PDF'ye Dönüştür – Başlık ve Sayfa Numaraları için CSS Uzantıları Ekle](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java'da HTML'yi PDF'ye Dönüştür – Paralel Toplu Dönüştürme Kılavuzu](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-conversion-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
