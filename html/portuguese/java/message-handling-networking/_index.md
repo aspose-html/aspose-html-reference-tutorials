@@ -55,6 +55,15 @@ Aprenda como converter arquivos ZIP em imagens JPG usando o Aspose.HTML para Jav
 Converta facilmente seus arquivos ZIP para PDF usando o Aspose.HTML para Java com este guia passo a passo.
 ### [Java 11 HttpClient Authenticator – Guia Completo de Requisições Seguras](./java-11-httpclient-authenticator-complete-guide-to-secure-re/)
 Aprenda a usar o HttpClient 11 com Authenticator para fazer requisições seguras em Java.
+### [Buscar JSON JavaScript em Java com Aspose HTML – Guia Completo](./fetch-json-javascript-in-java-with-aspose-html-complete-guid/)
+Aprenda a buscar e processar JSON usando JavaScript em Java com Aspose HTML neste guia completo.
+### [Definir Cabeçalho de Autorização em Java – Guia Completo para Carregar HTML a partir de URL](./set-authorization-header-in-java-complete-guide-to-load-html/)
+Aprenda a definir o cabeçalho de autorização em requisições Java para carregar HTML de URLs de forma segura e eficiente.
+### [Definir agente de usuário personalizado em Java – Tutorial de carregamento de página da web em sandbox](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
+Aprenda a definir um agente de usuário personalizado ao carregar páginas web em sandbox usando Aspose.HTML para Java.
+
+### [Buscar dados de API em Java com Aspose.HTML - Guia Completo](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
+Aprenda a buscar dados de APIs usando Aspose.HTML em Java, passo a passo, para integrar conteúdo externo em seus documentos HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -1,0 +1,7 @@
+Title: How to render HTML to PNG with custom image rendering options
+Slug: how-to-render-html-to-png-with-custom-image-rendering-option
+Category: generate-jpg-and-png-images
+ProcessedDate: 2026-12-04T01:30:19.829486
+SourceRepo: AI Search API
+Keywords: how to render html, convert html to image, bold italic font style, create png from html, image rendering options
+PRNumber: 335

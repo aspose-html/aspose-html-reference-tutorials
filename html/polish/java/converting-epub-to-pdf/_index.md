@@ -52,6 +52,8 @@ Odblokuj konwersję EPUB do PDF z Aspose.HTML for Java, potężną biblioteką J
 Kompletny przewodnik krok po kroku, jak konwertować pliki EPUB do PDF w Javie przy użyciu Aspose.HTML.
 ### [Samouczek epub do pdf: Konwertuj eBook do PDF przy użyciu Aspose](./epub-to-pdf-tutorial-convert-ebook-to-pdf-with-aspose/)
 Poznaj prosty sposób konwersji eBooków EPUB do PDF przy użyciu biblioteki Aspose.HTML for Java.
+### [Konwertowanie EPUB do PDF w Javie – Dodaj spis treści i pełny przewodnik](./convert-epub-to-pdf-in-java-add-toc-and-full-guide/)
+Dowiedz się, jak dodać spis treści przy konwersji EPUB do PDF w Javie, korzystając z Aspose.HTML, w pełnym przewodniku krok po kroku.
 ### [Określanie własnego dostawcy strumieni dla EPUB do PDF](./convert-epub-to-pdf-specify-custom-stream-provider/)
 Dowiedz się, jak łatwo konwertować EPUB do PDF w Javie przy użyciu Aspose.HTML, zwiększając możliwości przetwarzania dokumentów.
 
@@ -73,7 +75,6 @@ Dowiedz się, jak konwertować EPUB do PNG przy użyciu Aspose.HTML for Java. Po
 
 ### [Konwertowanie EPUB do TIFF](./convert-epub-to-tiff/)
 Dowiedz się, jak konwertować EPUB do TIFF przy użyciem Aspose.HTML for Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku dla wysokiej jakości konwersji dokumentów.
-
 ### [Określanie własnego dostawcy strumieni dla konwersji EPUB do obrazu](./convert-epub-to-image-specify-custom-stream-provider/)
 Dowiedz się, jak używać Aspose.HTML for Java do konwertowania plików EPUB na obrazy w tym przewodniku krok po kroku.
 
@@ -94,6 +95,12 @@ Dowiedz się, jak szybko konwertować pliki EPUB na PDF przy użyciu Aspose.HTML
 
 ### [Samouczek epub do pdf: Konwertuj eBooki w Javie i Aspose](./epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/)
 Dowiedz się, jak konwertować eBooki EPUB do PDF przy użyciu Javy i Aspose.HTML w prostym przewodniku krok po kroku.
+### [Konwertowanie EPUB do PDF z osadzonymi czcionkami w Javie](./convert-epub-to-pdf-with-embedded-fonts-in-java/)
+Dowiedz się, jak konwertować EPUB do PDF z osadzonymi czcionkami w Javie przy użyciu Aspose.HTML.
+### [Konwertowanie EPUB do PDF z niestandardowym rozmiarem czcionki – przewodnik Java](./convert-epub-to-pdf-with-custom-font-size-java-guide/)
+Dowiedz się, jak ustawić własny rozmiar czcionki przy konwersji EPUB do PDF w Javie przy użyciu Aspose.HTML.
+### [Konwertowanie EPUB do PDF w Javie – Kompletny przewodnik programistyczny](./convert-epub-to-pdf-with-java-complete-programming-guide/)
+Dowiedz się, jak kompletnie konwertować EPUB do PDF w Javie przy użyciu Aspose.HTML, krok po kroku od instalacji po zaawansowane opcje.
 
 ## Najczęściej zadawane pytania
 
