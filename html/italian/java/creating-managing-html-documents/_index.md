@@ -183,6 +183,9 @@ Impara a convertire template HTML in Java con Aspose.HTML, seguendo una guida de
 ### [Come convertire un modello HTML in una pagina finale usando Java e Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Scopri come trasformare un modello HTML in una pagina finale con Java e Aspose.HTML, passo dopo passo.
 
+### [Come convertire un modello HTML in un file di risultato in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Converti il modello HTML in un file HTML finale usando Java e una fonte di dati JSON. Impara a generare HTML dal modello rapidamente e in modo affidabile.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

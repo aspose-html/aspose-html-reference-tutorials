@@ -180,6 +180,9 @@ Aprenda a recuperar estilos computados de elementos HTML em Java usando Aspose.H
 ### [Vinculação de dados em tabela HTML – criar uma tabela HTML dinâmica](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 Aprenda a vincular dados a tabelas HTML e criar tabelas dinâmicas em Java usando Aspose.HTML.
 
+### [Como converter um template HTML em um arquivo de resultado em Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+converter modelo HTML em um arquivo HTML final usando Java e uma fonte de dados JSON. Aprenda a gerar HTML a partir do modelo de forma rápida e confiável.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

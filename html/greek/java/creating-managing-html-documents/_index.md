@@ -212,6 +212,9 @@ url: /el/java/creating-managing-html-documents/
 ### [Πώς να μετατρέψετε πρότυπο HTML σε τελική σελίδα χρησιμοποιώντας Java και Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Μάθετε πώς να μετατρέψετε ένα HTML πρότυπο σε πλήρη τελική σελίδα με Java και Aspose.HTML, βήμα‑βήμα οδηγός.
 
+### [Πώς να μετατρέψετε το πρότυπο HTML σε αρχείο αποτελέσματος στη Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Μετατρέψτε το πρότυπο HTML σε ένα τελικό αρχείο HTML χρησιμοποιώντας Java και πηγή δεδομένων JSON. Μάθετε να δημιουργείτε HTML από το πρότυπο γρήγορα και αξιόπιστα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

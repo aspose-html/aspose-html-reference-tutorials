@@ -186,6 +186,9 @@ Dowiedz się, jak przy użyciu Handlebars i HTML generować dynamiczne tabele z 
 ### [Jak przekonwertować szablon HTML na gotową stronę przy użyciu Javy i Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Dowiedz się, jak przekształcić szablon HTML w finalną stronę przy użyciu Javy i biblioteki Aspose.HTML, krok po kroku.
 
+### [Jak przekształcić szablon HTML w plik wynikowy w Javie](./how-to-convert-html-template-to-a-result-file-in-java/)
+Konwertuj szablon HTML do finalnego pliku HTML przy użyciu Javy i źródła danych JSON. Naucz się szybko i niezawodnie generować HTML z szablonu.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -181,6 +181,9 @@ Naučte se, jak získat vypočtené CSS styly v Javě pomocí Aspose.HTML s podr
 
 ### [Jak převést HTML šablonu na finální stránku pomocí Javy a Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 
+### [Jak převést HTML šablonu na výsledný soubor v Javě](./how-to-convert-html-template-to-a-result-file-in-java/)
+Převést HTML šablonu na finální HTML soubor pomocí Javy a JSON datového zdroje. Naučte se rychle a spolehlivě generovat HTML ze šablony.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

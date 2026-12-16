@@ -184,6 +184,9 @@ Hướng dẫn tạo bảng HTML từ dữ liệu sử dụng Handlebars trong J
 ### [Cách chuyển đổi mẫu HTML thành trang cuối cùng bằng Java và Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành trang hoàn chỉnh bằng Java và Aspose.HTML.
 
+### [Cách chuyển đổi mẫu HTML thành tệp kết quả trong Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Chuyển đổi mẫu HTML thành tệp HTML cuối cùng bằng Java và nguồn dữ liệu JSON. Học cách tạo HTML từ mẫu một cách nhanh chóng và đáng tin cậy.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

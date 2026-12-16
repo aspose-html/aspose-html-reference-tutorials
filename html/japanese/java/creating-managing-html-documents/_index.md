@@ -183,6 +183,9 @@ HTML テーブルにデータをバインドし、動的に生成・更新する
 
 ### [HTML と Handlebars を使用してデータからテーブルを生成する方法](./how-to-generate-table-from-data-with-html-and-handlebars/)
 
+### [JavaでHTMLテンプレートを結果ファイルに変換する方法](./how-to-convert-html-template-to-a-result-file-in-java/)
+Java と JSON データソースを使用して HTML テンプレートを最終的な HTML ファイルに変換します。テンプレートから HTML を迅速かつ確実に生成する方法を学びましょう。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

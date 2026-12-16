@@ -257,6 +257,9 @@ Comprehensive guide to reading HTML files in Java with Aspose.HTML, covering loa
 ### [Convert html template – step‑by‑step guide for Java developers](./convert-html-template-step-by-step-guide-for-java-developers/)
 Convert an HTML template into a dynamic document using Aspose.HTML for Java. Follow this concise step‑by‑step guide.
 
+### [How to convert HTML template to a result file in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+convert HTML template to a final HTML file using Java and a JSON data source. Learn to generate HTML from template quickly and reliably.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -194,6 +194,9 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 ### [วิธีแปลงเทมเพลต HTML เป็นหน้าสุดท้ายโดยใช้ Java และ Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 เรียนรู้วิธีแปลงเทมเพลต HTML ให้เป็นหน้าเว็บขั้นสุดท้ายด้วย Java และ Aspose.HTML
 
+### [วิธีแปลงเทมเพลต HTML เป็นไฟล์ผลลัพธ์ใน Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+แปลงเทมเพลต HTML เป็นไฟล์ HTML สุดท้ายโดยใช้ Java และแหล่งข้อมูล JSON เรียนรู้การสร้าง HTML จากเทมเพลตอย่างรวดเร็วและเชื่อถือได้
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

@@ -181,6 +181,9 @@ Java için Aspose.HTML kullanarak HTML şablonlarını nasıl dönüştüreceği
 ### [Java ve Aspose.HTML kullanarak HTML şablonunu son sayfaya dönüştürme](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Java ve Aspose.HTML ile HTML şablonunu son sayfaya dönüştürmeyi adım adım öğrenin.
 
+### [Java'da HTML şablonunu sonuç dosyasına nasıl dönüştürürsünüz?](./how-to-convert-html-template-to-a-result-file-in-java/)
+Java ve bir JSON veri kaynağı kullanarak HTML şablonunu son bir HTML dosyasına dönüştürün. Şablondan HTML'yi hızlı ve güvenilir bir şekilde üretmeyi öğrenin.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

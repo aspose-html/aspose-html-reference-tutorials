@@ -202,6 +202,9 @@ Aspose.HTML for Java 為旨在在 Java 應用程式中無縫處理 HTML 文件�
 ### [如何使用 HTML 與 Handlebars 從資料生成表格](./how-to-generate-table-from-data-with-html-and-handlebars/)
 使用 Aspose.HTML for Java 結合 Handlebars，從資料生成動態表格的完整步驟指南。
 
+### [如何在 Java 中將 HTML 模板轉換為結果檔案](./how-to-convert-html-template-to-a-result-file-in-java/)
+使用 Java 及 JSON 資料來源將 HTML 模板轉換為最終的 HTML 檔案。學習快速且可靠地從模板產生 HTML。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

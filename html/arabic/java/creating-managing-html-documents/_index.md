@@ -195,6 +195,9 @@ url: /ar/java/creating-managing-html-documents/
 ### [كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 تعلم كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML في دليل خطوة بخطوة.
 
+### [كيفية تحويل قالب HTML إلى ملف ناتج في Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+تحويل قالب HTML إلى ملف HTML نهائي باستخدام Java ومصدر بيانات JSON. تعلّم كيفية إنشاء HTML من القالب بسرعة وموثوقية.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

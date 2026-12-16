@@ -170,6 +170,9 @@ Pelajari cara mengikat data ke tabel HTML dan membuat tabel dinamis menggunakan 
 
 ### [Mengonversi templat HTML – panduan langkah‑per‑langkah untuk pengembang Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 
+### [Cara mengonversi templat HTML menjadi file hasil di Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Mengonversi templat HTML menjadi file HTML akhir menggunakan Java dan sumber data JSON. Pelajari cara menghasilkan HTML dari templat dengan cepat dan andal.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

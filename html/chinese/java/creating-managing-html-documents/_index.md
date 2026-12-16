@@ -190,6 +190,9 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 ### [使用 Java 和 Aspose.HTML 将 HTML 模板转换为最终页面](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 本教程演示如何使用 Aspose.HTML for Java 将 HTML 模板渲染为完整的网页，包括数据绑定和输出。
 
+### [如何在 Java 中将 HTML 模板转换为结果文件](./how-to-convert-html-template-to-a-result-file-in-java/)
+使用 Java 和 JSON 数据源将 HTML 模板转换为最终的 HTML 文件。学习快速可靠地从模板生成 HTML。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

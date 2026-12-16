@@ -196,6 +196,9 @@ Leer hoe u dynamische HTML-tabellen bindt aan gegevens met Aspose.HTML voor Java
 ### [Hoe een tabel te genereren vanuit gegevens met HTML en Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
 Leer hoe u met Handlebars een tabel genereert uit data in HTML met Aspose.HTML voor Java.
 
+### [Hoe een HTML‑sjabloon omzetten naar een resultaatbestand in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Converteer een HTML-sjabloon naar een definitief HTML‑bestand met Java en een JSON‑gegevensbron. Leer snel en betrouwbaar HTML uit een sjabloon te genereren.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

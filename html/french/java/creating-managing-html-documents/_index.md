@@ -187,6 +187,9 @@ Apprenez à récupérer le style calculé d'un élément HTML en Java avec Aspos
 Apprenez à charger des documents HTML en Java, à appliquer du CSS et à interroger le contenu avec XPath grâce à ce guide complet.
 ### [Tutoriel de liaison de données de tableau HTML – créer un tableau HTML dynamique](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 
+### [Comment convertir un modèle HTML en fichier de résultat en Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Convertir le modèle HTML en un fichier HTML final en utilisant Java et une source de données JSON. Apprenez à générer du HTML à partir du modèle rapidement et de manière fiable.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

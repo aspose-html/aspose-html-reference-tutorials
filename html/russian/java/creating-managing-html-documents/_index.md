@@ -176,6 +176,9 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 Узнайте, как привязывать данные к HTML‑таблице и создавать динамические таблицы в Java с помощью Aspose.HTML.
 ### [Конвертировать HTML‑шаблон — пошаговое руководство для разработчиков Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 
+### [Как преобразовать HTML‑шаблон в результирующий файл на Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Конвертировать HTML‑шаблон в финальный HTML‑файл с помощью Java и JSON‑источника данных. Научитесь быстро и надёжно генерировать HTML из шаблона.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

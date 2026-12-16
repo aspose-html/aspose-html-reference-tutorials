@@ -187,6 +187,9 @@ Aprenda a iterar sobre NodeList en Java con Aspose.HTML mediante esta guía paso
 ### [Cómo convertir una plantilla HTML a una página final usando Java y Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Aprenda a transformar una plantilla HTML en una página final con Java y Aspose.HTML mediante una guía paso a paso.
 
+### [Cómo convertir una plantilla HTML en un archivo de resultados en Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Convierte una plantilla HTML en un archivo HTML final usando Java y una fuente de datos JSON. Aprende a generar HTML a partir de la plantilla de forma rápida y fiable.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

@@ -171,6 +171,9 @@ Aspose.HTML for Java का उपयोग करके टेम्पले�
 ### [Java और Aspose.HTML का उपयोग करके HTML टेम्पलेट को अंतिम पृष्ठ में बदलना](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Java और Aspose.HTML के साथ HTML टेम्पलेट को पूर्ण वेब पेज में परिवर्तित करने की चरण‑दर‑चरण गाइड।
 
+### [जावा में HTML टेम्पलेट को परिणाम फ़ाइल में कैसे बदलें](./how-to-convert-html-template-to-a-result-file-in-java/)
+जावा और JSON डेटा स्रोत का उपयोग करके HTML टेम्पलेट को अंतिम HTML फ़ाइल में बदलें। टेम्पलेट से तेज़ और भरोसेमंद तरीके से HTML उत्पन्न करना सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

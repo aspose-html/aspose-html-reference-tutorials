@@ -189,6 +189,9 @@ Java 개발자를 위한 HTML 템플릿 변환 방법을 단계별로 안내합�
 ### [Java와 Aspose.HTML을 사용하여 HTML 템플릿을 최종 페이지로 변환하는 방법](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Java와 Aspose.HTML을 활용해 HTML 템플릿을 로드하고 데이터를 삽입해 최종 웹 페이지를 생성하는 단계별 가이드입니다.
 
+### [Java에서 HTML 템플릿을 결과 파일로 변환하는 방법](./how-to-convert-html-template-to-a-result-file-in-java/)
+Java와 JSON 데이터 소스를 사용하여 HTML 템플릿을 최종 HTML 파일로 변환합니다. 템플릿에서 HTML을 빠르고 신뢰성 있게 생성하는 방법을 배워보세요.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -191,6 +191,9 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten CSS‑Stil von H
 ### [HTML-Dokument in Java laden – Komplett‑Leitfaden mit CSS‑ und XPath‑Abfragen](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 Lernen Sie, HTML‑Dokumente in Java zu laden und mit CSS‑Selektoren sowie XPath‑Abfragen zu durchsuchen – Schritt‑für‑Schritt‑Anleitung.
 
+### [Wie man eine HTML‑Vorlage in eine Ergebnisdatei in Java konvertiert](./how-to-convert-html-template-to-a-result-file-in-java/)
+Konvertiere HTML-Vorlage in eine endgültige HTML-Datei mit Java und einer JSON-Datenquelle. Lerne, HTML schnell und zuverlässig aus einer Vorlage zu generieren.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

@@ -188,6 +188,9 @@ Fedezze fel, hogyan nyerhet ki szöveget HTML-dokumentumokból Java használatá
 ### [Táblázat generálása adatokból HTML és Handlebars segítségével](./how-to-generate-table-from-data-with-html-and-handlebars/)
 Ismerje meg, hogyan hozhat dinamikus táblázatot HTML és Handlebars sablonokkal Java-ban.
 
+### [Hogyan konvertáljunk HTML sablont eredményfájlba Java-ban](./how-to-convert-html-template-to-a-result-file-in-java/)
+HTML sablont konvertálj végleges HTML fájlra Java és egy JSON adatforrás használatával. Tanuld meg, hogyan generálj HTML-t a sablonból gyorsan és megbízhatóan.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

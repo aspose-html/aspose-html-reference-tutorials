@@ -191,6 +191,9 @@ Lär dig att binda data till HTML-tabeller och skapa dynamiska tabeller i Java m
 
 ### [Iterera NodeList i Java – Läs HTML och hämta bild‑src](./iterate-nodelist-java-read-html-get-image-src/)
 Lär dig hur du itererar en NodeList i Java för att läsa HTML och extrahera bild‑src‑attributen.
+
+### [Hur man konverterar HTML-mall till en resultatfil i Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Konvertera HTML-mall till en slutgiltig HTML-fil med Java och en JSON-datakälla. Lär dig att snabbt och pålitligt generera HTML från en mall.
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
