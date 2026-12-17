@@ -310,6 +310,9 @@ Learn how to convert EPUB to XPS in .NET using Aspose.HTML for .NET. Follow our 
 ### [Save HTML to ZIP with Aspose.HTML – complete guide](./save-html-to-zip-with-aspose-html-complete-guide/)
 Learn how to save HTML files as a ZIP archive using Aspose.HTML for .NET in this complete guide.
 
+### [How to save HTML as zip using Aspose.HTML in C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Save HTML as zip with Aspose.HTML in C#. Learn to generate zip from HTML and export HTML to zip archive in a few clear steps.
+
 ## Conclusion
 
 In conclusion, HTML extensions and conversions are essential elements of modern web development. Aspose.HTML for .NET simplifies the process and makes it accessible to developers of all levels. By following our tutorials, you'll be well on your way to becoming a proficient web developer with a broad skill set.

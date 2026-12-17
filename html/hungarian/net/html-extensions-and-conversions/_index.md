@@ -240,6 +240,9 @@ Ismerje meg, hogyan menthet HTML-fájlt ZIP-archívumba C#-ban az Aspose.HTML fo
 ### [HTML konvertálása PDF-be félkövér‑dőlt betűtípussal az Aspose.HTML használatával](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 Részletes útmutató a HTML PDF-be konvertálásához félkövér és dőlt betűkkel az Aspose.HTML segítségével.
 
+### [Hogyan menthetünk HTML-t zipként az Aspose.HTML segítségével C#-ban](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+HTML mentése zipként az Aspose.HTML segítségével C#-ban. Tanulja meg, hogyan generáljon zipet HTML-ből, és exportálja a HTML-t zip archívumba néhány világos lépésben.
+
 ## Következtetés
 
 Összefoglalva, a HTML-kiterjesztések és -konverziók a modern webfejlesztés elengedhetetlen elemei. Az Aspose.HTML for .NET leegyszerűsíti a folyamatot, és minden szinten elérhetővé teszi a fejlesztők számára. Ha követi oktatóanyagainkat, jó úton halad afelé, hogy széles készségekkel rendelkező, gyakorlott webfejlesztővé váljon.

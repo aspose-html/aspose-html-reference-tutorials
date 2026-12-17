@@ -308,6 +308,9 @@ Aprenda a guardar documentos HTML como un archivo ZIP usando Aspose.HTML en C# c
 ### [Cómo guardar HTML como ZIP con Aspose.HTML en C#](./how-to-save-html-as-zip-with-aspose-html-in-c/)
 Aprenda a comprimir documentos HTML en un archivo ZIP usando Aspose.HTML y C# paso a paso.
 
+### [Cómo guardar HTML como zip usando Aspose.HTML en C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Guarda HTML como zip con Aspose.HTML en C#. Aprende a generar zip a partir de HTML y exportar HTML a un archivo zip en unos pocos pasos claros.
+
 ## Conclusión
 
 En conclusión, las extensiones y conversiones HTML son elementos esenciales del desarrollo web moderno. Aspose.HTML para .NET simplifica el proceso y lo hace accesible a desarrolladores de todos los niveles. Si sigue nuestros tutoriales, estará en el camino correcto para convertirse en un desarrollador web competente con un amplio conjunto de habilidades.

@@ -248,6 +248,9 @@ Aspose.HTML for .NET kullanarak HTML dosyalarını ZIP arşivine kaydetmeyi adı
 ### [Aspose.HTML ile .NET'te HTML'yi ZIP'e dönüştürün](./convert-html-to-zip-in-c-complete-guide/)
 Aspose.HTML for .NET kullanarak HTML'yi ZIP arşivine dönüştürün. Adım adım kılavuz ve özelleştirilebilir seçenekler.
 
+### [C#'de Aspose.HTML kullanarak HTML'yi zip olarak nasıl kaydederim](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Aspose.HTML ile C#'ta HTML'yi zip olarak kaydedin. HTML'den zip oluşturmayı ve HTML'yi zip arşivine dışa aktarmayı birkaç net adımda öğrenin.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

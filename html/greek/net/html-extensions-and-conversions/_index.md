@@ -302,6 +302,9 @@ url: /el/net/html-extensions-and-conversions/
 ### [Μετατροπή HTML σε PDF με το Aspose.HTML – Πλήρης Οδηγός Βήμα‑Βήμα](./convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 Μετατρέψτε γρήγορα HTML σε PDF χρησιμοποιώντας το Aspose.HTML. Μάθετε πώς να αποθηκεύετε HTML ως PDF, να ενεργοποιείτε την υπο-πίξελ εξομάλυνση και να δημιουργείτε PDF με γραμματοσειρές σε C#.
 
+### [Πώς να αποθηκεύσετε HTML ως zip χρησιμοποιώντας το Aspose.HTML σε C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Αποθήκευση HTML ως zip με το Aspose.HTML σε C#. Μάθετε πώς να δημιουργείτε zip από HTML και να εξάγετε HTML σε αρχείο zip σε λίγα σαφή βήματα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

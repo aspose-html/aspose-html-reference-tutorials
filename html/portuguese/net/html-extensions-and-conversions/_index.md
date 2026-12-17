@@ -340,6 +340,9 @@ Aprenda a salvar arquivos HTML como ZIP usando Aspose.HTML em C# com um guia pas
 ### [Converter HTML para PDF com fonte negrito‑itálico usando Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 Aprenda a converter HTML para PDF preservando estilos de fonte negrito e itálico usando Aspose.HTML para .NET.
 
+### [Como salvar HTML como zip usando Aspose.HTML em C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Salve HTML como zip com Aspose.HTML em C#. Aprenda a gerar zip a partir de HTML e exportar HTML para um arquivo zip em alguns passos claros.
+
 ## Conclusão
 
 Concluindo, extensões e conversões HTML são elementos essenciais do desenvolvimento web moderno. O Aspose.HTML para .NET simplifica o processo e o torna acessível a desenvolvedores de todos os níveis. Ao seguir nossos tutoriais, você estará no caminho certo para se tornar um desenvolvedor web proficiente com um amplo conjunto de habilidades.

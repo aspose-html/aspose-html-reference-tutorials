@@ -246,6 +246,9 @@ url: /ar/net/html-extensions-and-conversions/
 
 ### [تحويل HTML إلى PDF بخط عريض ومائل باستخدام Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 
+### [كيفية حفظ HTML كملف zip باستخدام Aspose.HTML في C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+احفظ HTML كملف zip باستخدام Aspose.HTML في C#. تعلم كيفية إنشاء ملف zip من HTML وتصدير HTML إلى أرشيف zip في بضع خطوات واضحة.
+
 ## خاتمة
 
 في الختام، تعد امتدادات HTML وتحويلاتها عناصر أساسية لتطوير الويب الحديث. يعمل Aspose.HTML for .NET على تبسيط العملية وجعلها في متناول المطورين من جميع المستويات. باتباع دروسنا التعليمية، ستكون على الطريق الصحيح لتصبح مطور ويب ماهرًا يتمتع بمجموعة واسعة من المهارات.

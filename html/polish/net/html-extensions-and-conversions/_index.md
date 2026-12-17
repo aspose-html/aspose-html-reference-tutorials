@@ -313,6 +313,9 @@ Dowiedz się, jak w C# zapisać dokument HTML jako archiwum ZIP przy użyciu Asp
 ### [Konwertuj HTML do PDF z czcionką pogrubioną‑kursywną przy użyciu Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 Konwertuj HTML do PDF używając czcionek pogrubionych i kursywy w Aspose.HTML.
 
+### [Jak zapisać HTML jako zip przy użyciu Aspose.HTML w C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Zapisz HTML jako zip przy użyciu Aspose.HTML w C#. Dowiedz się, jak wygenerować zip z HTML i wyeksportować HTML do archiwum zip w kilku jasnych krokach.
+
 ## Wniosek
 
 Podsumowując, rozszerzenia i konwersje HTML są niezbędnymi elementami nowoczesnego rozwoju sieci. Aspose.HTML dla .NET upraszcza proces i czyni go dostępnym dla programistów na każdym poziomie. Postępując zgodnie z naszymi samouczkami, będziesz na dobrej drodze do stania się biegłym programistą sieciowym o szerokim zestawie umiejętności.

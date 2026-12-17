@@ -286,6 +286,9 @@ Chuyển đổi HTML sang PDF nhanh chóng bằng Aspose.HTML. Tìm hiểu cách
 ### [Tạo file zip C# – Hướng dẫn từng bước để nén HTML trong bộ nhớ](./create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/)
 Tạo tệp zip C# nhanh chóng và học cách chuyển đổi HTML sang zip, lưu HTML vào zip, và ghi tệp zip dưới dạng byte với Aspose.HTML.
 
+### [Cách lưu HTML dưới dạng zip bằng Aspose.HTML trong C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Lưu HTML dưới dạng zip với Aspose.HTML trong C#. Học cách tạo zip từ HTML và xuất HTML ra tệp zip trong vài bước rõ ràng.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

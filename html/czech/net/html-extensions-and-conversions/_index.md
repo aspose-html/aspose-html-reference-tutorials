@@ -294,6 +294,9 @@ Naučte se, jak pomocí Aspose.HTML v C# uložit HTML soubor do ZIP archivu.
 ### [Převod HTML do PDF s tučným‑kurzívním písmem pomocí Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 Naučte se převádět HTML do PDF s podporou tučného a kurzívního písma pomocí Aspose.HTML.
 
+### [Jak uložit HTML jako zip pomocí Aspose.HTML v C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Uložte HTML jako zip pomocí Aspose.HTML v C#. Naučte se generovat zip z HTML a exportovat HTML do zip archivu v několika jasných krocích.
+
 ## Závěr
 
 Závěrem lze říci, že rozšíření a konverze HTML jsou základními prvky moderního vývoje webu. Aspose.HTML for .NET zjednodušuje proces a zpřístupňuje jej vývojářům všech úrovní. Budete-li se řídit našimi návody, budete na dobré cestě stát se zdatným webovým vývojářem se širokou sadou dovedností.

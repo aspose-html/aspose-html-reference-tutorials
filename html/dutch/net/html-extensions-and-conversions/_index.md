@@ -276,6 +276,9 @@ Converteer HTML snel naar PDF met Aspose.HTML. Leer hoe je HTML als PDF opslaat,
 ### [Zipbestand maken C# – Stapsgewijze handleiding om HTML in het geheugen te zippen](./create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/)
 Maak snel een zip‑bestand in C# en leer hoe je HTML naar zip converteert, HTML opslaat in zip en zip‑bytes naar een bestand schrijft met Aspose.HTML.
 
+### [Hoe HTML opslaan als zip met Aspose.HTML in C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+HTML opslaan als zip met Aspose.HTML in C#. Leer hoe je een zip van HTML genereert en HTML exporteert naar een zip‑archief in een paar duidelijke stappen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -289,6 +289,9 @@ Pelajari cara mengonversi HTML menjadi byte di C# dengan Aspose.HTML untuk .NET.
 ### [Cara menyimpan HTML sebagai ZIP dengan Aspose.HTML di C#](./how-to-save-html-as-zip-with-aspose-html-in-c/)
 Pelajari cara mengompres file HTML menjadi arsip ZIP menggunakan Aspose.HTML di C# dengan contoh kode lengkap.
 
+### [Cara menyimpan HTML sebagai zip menggunakan Aspose.HTML di C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Simpan HTML sebagai zip dengan Aspose.HTML di C#. Pelajari cara membuat zip dari HTML dan mengekspor HTML ke arsip zip dalam beberapa langkah yang jelas.
+
 ## Kesimpulan
 
 Kesimpulannya, ekstensi dan konversi HTML merupakan elemen penting dalam pengembangan web modern. Aspose.HTML untuk .NET menyederhanakan proses dan membuatnya dapat diakses oleh pengembang dari semua tingkatan. Dengan mengikuti tutorial kami, Anda akan berada di jalur yang tepat untuk menjadi pengembang web yang ahli dengan keahlian yang luas.

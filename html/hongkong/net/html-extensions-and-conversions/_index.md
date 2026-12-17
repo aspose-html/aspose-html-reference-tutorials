@@ -272,6 +272,9 @@ Aspose.HTML for .NET 不只是一個函式庫；它還是一個函式庫。它�
 ### [使用 Aspose.HTML 將 HTML 轉換為 PDF（粗斜體字型）](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 說明如何在 Aspose.HTML for .NET 中設定粗體與斜體字型，將 HTML 轉換為 PDF。
 
+### [如何在 C# 中使用 Aspose.HTML 將 HTML 儲存為 zip](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+使用 Aspose.HTML 在 C# 中將 HTML 儲存為 zip。學習如何從 HTML 產生 zip，並在幾個清晰步驟中將 HTML 匯出至 zip 壓縮檔。
+
 ## 結論
 
 總之，HTML 擴充和轉換是現代 Web 開發的基本要素。 Aspose.HTML for .NET 簡化了流程，並使各個層級的開發人員都可以使用它。透過遵循我們的教程，您將順利成為擁有廣泛技能的熟練 Web 開發人員。

@@ -292,6 +292,9 @@ Erfahren Sie, wie Sie HTML‑Dateien mit Aspose.HTML in C# zu einem ZIP‑Archiv
 ### [HTML in Stream konvertieren mit benutzerdefiniertem Handler in C#](./how-to-convert-html-to-stream-with-a-custom-handler-in-c/)
 Konvertieren Sie HTML in einen Stream mithilfe eines benutzerdefinierten Handlers in C#.
 
+### [Wie man HTML als ZIP mit Aspose.HTML in C# speichert](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Speichern Sie HTML als ZIP mit Aspose.HTML in C#. Erfahren Sie, wie Sie aus HTML ein ZIP‑Archiv erstellen und HTML in ein ZIP‑Archiv exportieren – in wenigen klaren Schritten.
+
 ## Abschluss
 
 Zusammenfassend lässt sich sagen, dass HTML-Erweiterungen und -Konvertierungen wesentliche Elemente der modernen Webentwicklung sind. Aspose.HTML für .NET vereinfacht den Prozess und macht ihn für Entwickler aller Niveaus zugänglich. Wenn Sie unseren Tutorials folgen, sind Sie auf dem besten Weg, ein kompetenter Webentwickler mit breitem Kompetenzspektrum zu werden.
