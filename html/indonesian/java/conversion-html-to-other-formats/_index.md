@@ -453,6 +453,9 @@ Panduan langkah‑demi‑langkah membuat PDF dari HTML di Java menggunakan Aspos
 
 ### [Tutorial Aspose HTML PDF/A: Mengonversi HTML ke PDF/A‑2b dengan Java](./aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/)
 
+### [Cara menghasilkan PDF dari HTML di Java dengan Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Bagaimana cara menghasilkan PDF dari HTML di Java dengan Aspose.HTML – panduan lengkap yang menunjukkan cara mengonversi HTML ke PDF, mencakup html ke pdf java dan menghasilkan PDF dari HTML.
+
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Bisakah saya menggunakan Aspose.HTML untuk Java dalam aplikasi komersial?**  

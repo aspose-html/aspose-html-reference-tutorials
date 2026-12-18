@@ -457,6 +457,9 @@ Aspose.HTML for Java упрощает процесс конвертации HTML
 ### [Как конвертировать HTML в PDF в Java с помощью Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 Узнайте, как быстро преобразовать HTML в PDF в Java, используя библиотеку Aspose.HTML.
 
+### [Как генерировать PDF из HTML в Java с помощью Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Как создать PDF из HTML в Java с помощью Aspose.HTML — полное руководство, показывающее, как преобразовать HTML в PDF, охватывающее html to pdf java и генерацию PDF из HTML.
+
 ## Часто задаваемые вопросы
 
 **Q: Можно ли использовать Aspose.HTML for Java в коммерческом приложении?**  

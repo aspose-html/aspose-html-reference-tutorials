@@ -422,6 +422,9 @@ Aspose.HTML का उपयोग करके C# में HTML को PDF म
 ### [जावा में HTML से PDF बनाना – चरण‑दर‑चरण गाइड](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
 जावा में HTML से PDF बनाने की विस्तृत प्रक्रिया, चरण‑दर‑चरण निर्देशों के साथ।
 
+### [Java में Aspose.HTML के साथ HTML से PDF कैसे बनाएं](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Aspose.HTML के साथ जावा में HTML से PDF कैसे बनाएं – एक पूर्ण गाइड जो आपको दिखाता है कि HTML को PDF में कैसे बदलें, जिसमें HTML से PDF जावा और HTML से PDF जनरेट करना शामिल है।
+
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **Q: क्या मैं Aspose.HTML for Java को व्यावसायिक एप्लिकेशन में उपयोग कर सकता हूँ?**  

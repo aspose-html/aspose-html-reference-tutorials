@@ -349,6 +349,9 @@ Aprenda a converter HTML para PDF em C# com instruções detalhadas passo a pass
 ### [Como criar PDF a partir de HTML em Java – Guia passo a passo](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
 Aprenda passo a passo a gerar PDFs a partir de arquivos HTML em Java usando Aspose.HTML.
 
+### [Como gerar PDF a partir de HTML em Java com Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Como gerar PDF a partir de HTML em Java com Aspose.HTML – um guia completo que mostra como converter HTML para PDF, abordando html para pdf java e gerar PDF a partir de HTML.
+
 
 ## Perguntas Frequentes
 

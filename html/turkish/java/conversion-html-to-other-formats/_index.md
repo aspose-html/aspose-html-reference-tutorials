@@ -370,6 +370,9 @@ C# ile Aspose.HTML kullanarak HTML dosyalarını adım adım PDF'ye dönüştür
 ### [Java’da HTML’den PDF Oluşturma – Adım‑Adım Kılavuz](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
 Java’da HTML’den PDF oluşturmayı adım adım gösteren kapsamlı rehber.
 
+### [Java'da Aspose.HTML ile HTML'den PDF nasıl oluşturulur](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Java’da Aspose.HTML ile HTML’den PDF oluşturma – HTML’yi PDF’ye dönüştürmeyi gösteren kapsamlı bir rehber, html to pdf java ve HTML’den PDF oluşturma konularını kapsar.
+
 ## Sıkça Sorulan Sorular
 
 **S: Aspose.HTML for Java'ı ticari bir uygulamada kullanabilir miyim?**  

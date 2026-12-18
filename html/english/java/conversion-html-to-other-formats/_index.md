@@ -424,6 +424,9 @@ Step‑by‑step guide to convert an HTML file to PDF in Java using Aspose.HTML,
 ### [Convert HTML to PDF with Aspose HTML Converter in Java – Complete Guide](./convert-html-to-pdf-with-aspose-html-converter-in-java-compl/)
 ### [HTML to PDF Tutorial: Convert HTML to PDF with Java](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
 
+### [How to generate PDF from HTML in Java with Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+How to generate PDF from HTML in Java with Aspose.HTML – a complete guide that shows you how to convert HTML to PDF, covering html to pdf java and generate PDF from HTML.
+
 ## Frequently Asked Questions
 
 **Q: Can I use Aspose.HTML for Java in a commercial application?**  

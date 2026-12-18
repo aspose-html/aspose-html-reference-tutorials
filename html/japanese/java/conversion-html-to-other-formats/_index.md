@@ -360,6 +360,9 @@ Aspose.HTML を使用して Java でローカル HTML ファイルを PDF に変
 ### [Aspose を使用した HTML テンプレート変換 – ステップバイステップガイド](./convert-html-template-with-aspose-step-by-step-guide/)
 Aspose.HTML を使って HTML テンプレートを変換する手順を詳しく解説します。
 
+### [Aspose.HTML を使用して Java で HTML から PDF を生成する方法](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Aspose.HTML を使用した Java での HTML から PDF の生成方法 – HTML を PDF に変換する手順を示す完全ガイドで、html to pdf java と generate PDF from HTML を網羅しています。
+
 ## よくある質問
 
 **Q: Aspose.HTML for Java を商用アプリケーションで使用できますか？**
