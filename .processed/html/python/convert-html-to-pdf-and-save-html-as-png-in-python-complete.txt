@@ -1,0 +1,7 @@
+Title: Convert HTML to PDF and save HTML as PNG in Python – complete guide
+Slug: convert-html-to-pdf-and-save-html-as-png-in-python-complete
+Category: general
+ProcessedDate: 2026-11-30T22:27:25.565692
+SourceRepo: AI Search API
+Keywords: convert html to pdf, save html as pdf, save html as png, generate pdf from html, generate image from html
+PRNumber: 334

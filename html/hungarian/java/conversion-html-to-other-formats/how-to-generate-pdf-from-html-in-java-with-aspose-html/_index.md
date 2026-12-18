@@ -68,7 +68,7 @@ tags:
 - PDF
 - HTML conversion
 - Aspose.HTML
-title: How to generate PDF from HTML in Java with Aspose.HTML
+title: Hogyan generáljunk PDF-et HTML-ből Java-val az Aspose.HTML segítségével
 url: /hu/java/conversion-html-to-other-formats/how-to-generate-pdf-from-html-in-java-with-aspose-html/
 ---
 
