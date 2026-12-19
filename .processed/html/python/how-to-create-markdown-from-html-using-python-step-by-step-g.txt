@@ -1,0 +1,7 @@
+Title: How to create markdown from html using Python – step‑by‑step guide
+Slug: how-to-create-markdown-from-html-using-python-step-by-step-g
+Category: general
+ProcessedDate: 2026-12-19T17:47:30.917045
+SourceRepo: AI Search API
+Keywords: create markdown from html, convert html to markdown, export html as markdown, html to git markdown, save html markdown file
+PRNumber: 343
