@@ -110,27 +110,20 @@ Apprenez à créer un élément HTML en Java à l'aide d'Aspose.HTML grâce à c
 Apprenez à compter les éléments HTML en Java en utilisant XPath avec Aspose.HTML.
 ### [Comment sélectionner des éléments par classe en Java avec querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 Apprenez à sélectionner des éléments HTML par classe en Java à l'aide de querySelectorAll avec Aspose.HTML.
-
+### [Obtenir le src de l'image et trouver l'élément par classe en Java](./get-image-src-and-find-element-by-class-in-java/)
+Apprenez à extraire l'attribut src des images et à sélectionner des éléments par classe en Java avec Aspose.HTML.
 ### [Générer du HTML à partir de JavaScript en Java – Guide complet étape par étape](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Apprenez à générer du HTML à partir de code JavaScript en Java avec ce guide complet étape par étape.
 ### [Comment analyser le HTML en Java – Charger, interroger et compter les éléments](./how-to-parse-html-java-load-query-count-elements/)
 Apprenez à charger, interroger et compter les éléments HTML en Java avec Aspose.HTML grâce à ce guide complet.
 ### [Exécuter du JavaScript asynchrone en Java – Guide complet étape par étape](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Apprenez à exécuter du JavaScript de façon asynchrone dans vos applications Java avec Aspose.HTML, guide complet pas à pas.
-
 ### [Itérer NodeList Java – Lire le HTML et obtenir le src de l'image](./iterate-nodelist-java-read-html-get-image-src/)
 Apprenez à parcourir un NodeList en Java pour lire le HTML et extraire les attributs src des images.
-
-
-
-
-
-
 ### [Comment convertir un modèle en HTML avec un moteur de modèles Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Apprenez à transformer un template en HTML en Java avec un moteur de templates, guide étape par étape.
 ### [Lier des données à un tableau HTML dynamique avec colonnes prénom et nom de famille](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 Apprenez à lier des données à un tableau HTML dynamique contenant des colonnes prénom et nom en Java avec Aspose.HTML.
-
 ### [Itérer sur NodeList en Java – Guide complet](./iterate-over-nodelist-java-complete-guide/)
 Apprenez à parcourir un NodeList en Java avec Aspose.HTML grâce à ce guide complet étape par étape.
 ### [Extraire du texte à partir de HTML avec Java – Guide complet étape par étape](./extract-text-from-html-with-java-complete-step-by-step-guide/)
@@ -143,6 +136,8 @@ Apprenez à charger du HTML en Java avec Aspose.HTML grâce à ce guide étape p
 Apprenez à charger du HTML en Java et comparez XPath et sélecteurs CSS pour extraire les données efficacement.
 ### [Exécuter JavaScript en Java – Exécuter du JS sur HTML et ajouter des éléments](./execute-javascript-java-run-js-on-html-append-elements/)
 Apprenez à exécuter du code JavaScript dans un document HTML avec Aspose.HTML pour Java et à ajouter dynamiquement des éléments.
+### [Comment charger un fichier HTML et exécuter du JavaScript en Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+Apprenez à charger un fichier HTML et à exécuter du JavaScript en Java avec Aspose.HTML, guide étape par étape.
 ### [Créer un élément HTML avec Java ExecutorService – Démonstration thread‑safe](./create-html-element-with-java-executorservice-thread-safe-de/)
 Apprenez à créer un élément HTML en toute sécurité avec ExecutorService en Java, démonstration de gestion multithread avec Aspose.HTML.
 ### [Comment interroger xpath en Java avec Aspose – Guide étape par étape](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
@@ -164,9 +159,9 @@ Apprenez à utiliser querySelectorAll en Java pour sélectionner des éléments 
 ### [Comment interroger le HTML avec Aspose.HTML – Guide complet Java](./how-to-query-html-with-aspose-html-complete-java-guide/)
 Apprenez à interroger le HTML en Java avec Aspose.HTML grâce à ce guide complet étape par étape.
 ### [Convertir le Markdown en HTML en Java – Guide rapide avec Aspose](./convert-markdown-to-html-in-java-quick-guide-with-aspose/)
-Apprenez à transformer du Markdown en HTML en Java avec Aspose.HTML grâce à ce guide rapide et pratique.
+Apprenez à transformer du Markdown en HTML en Java avec Aspose.HTML grâce à un guide rapide et pratique.
 ### [Récupérer JSON JavaScript – Guide complet Java pour créer un document HTML](./fetch-json-javascript-complete-java-guide-to-create-html-doc/)
-
+Apprenez à récupérer du JSON via JavaScript dans des applications Java avec Aspose.HTML. Guide complet étape par étape.
 ### [Comment rechercher du HTML avec Aspose Java – Guide complet de programmation](./how-to-search-html-with-aspose-java-complete-programming-gui/)
 Apprenez à interroger et extraire des données HTML en Java avec Aspose.HTML grâce à ce guide complet étape par étape.
 ### [Créer une div avec classe java – Exemple complet utilisant Aspose.HTML](./create-div-with-class-java-full-example-using-aspose-html/)
@@ -186,10 +181,9 @@ Apprenez à récupérer le style calculé d'un élément HTML en Java avec Aspos
 ### [Charger un document HTML en Java – Guide complet avec CSS et requêtes XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 Apprenez à charger des documents HTML en Java, à appliquer du CSS et à interroger le contenu avec XPath grâce à ce guide complet.
 ### [Tutoriel de liaison de données de tableau HTML – créer un tableau HTML dynamique](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
-
 ### [Comment convertir un modèle HTML en fichier de résultat en Java](./how-to-convert-html-template-to-a-result-file-in-java/)
-Convertir le modèle HTML en un fichier HTML final en utilisant Java et une source de données JSON. Apprenez à générer du HTML à partir du modèle rapidement et de manière fiable.
-
+### [Comment créer et enregistrer un document HTML avec Aspose.HTML en C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
+Apprenez à créer et enregistrer un document HTML en C# à l'aide d'Aspose.HTML, guide étape par étape.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

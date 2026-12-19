@@ -54,6 +54,7 @@ Aspose.HTML for Java を使って、Java で HTML 要素を作成する手順を
 ### [Aspose.HTML for Java での HTML ドキュメントの高度なファイル読み込み](./advanced-file-loading-html-documents/)
 ### [Aspose.HTML for Java を使用してストリームから HTML ドキュメントを読み込む](./load-html-documents-from-stream/)
 ### [Aspose.HTML for Java で文字列から HTML ドキュメントを作成する](./create-html-documents-from-string/)
+### [Java で HTML ファイルを読み込み、JavaScript を実行する方法](./how-to-load-an-html-file-and-run-javascript-in-java/)
 このステップバイステップ ガイドを使用して、Aspose.HTML for Java で文字列から HTML ドキュメントを作成する方法を学習します。
 ### [Java 例で埋め込み JavaScript を使用した HTML ドキュメントの作成](./create-html-document-with-embedded-javascript-java-example/)
 Java で埋め込み JavaScript を含む HTML ドキュメントを作成する手順をステップバイステップで解説します。
@@ -77,7 +78,7 @@ Aspose.HTML for Java を活用し、HTML テンプレートを最終的なペー
 ### [Java で JavaScript から HTML を生成する – 完全ステップバイステップガイド](./generate-html-from-javascript-in-java-complete-step-by-step/)
 このステップバイステップ ガイドで、Java で JavaScript を使用して HTML を生成する方法を学びます。
 ### [Java で HTML ドキュメントを作成する – Aspose.HTML のステップバイステップ ガイド](./create-html-document-java-step-by-step-guide-with-aspose-htm/)
-### [fetch json javascript – HTML ドキュメント作成の完全 Java ガイド](./fetch-json-javascript-complete-java-guide-to-create-html-doc/)
+### [fetch json javascript – HTML ドキュメント作成の完全 Java ガイド](./fetch-json-javascript-complete-java-guide-to-create-html/)
 ### [Aspose.HTML for Java でドキュメント読み込みイベントを処理する](./handle-document-load-events/)
 ### [Aspose.HTML for Java で SVG ドキュメントを作成および管理する](./create-manage-svg-documents/)
 Aspose.HTML for Java を使用して SVG ドキュメントを作成および管理する方法を学びます。この包括的なガイドでは、基本的な作成から高度な操作まですべてをカバーしています。
@@ -111,12 +112,8 @@ Java で HTML を解析し、ロード、クエリ、要素のカウントを行
 Java を使用して HTML からテキストを抽出する方法をステップバイステップで解説します。完全なプログラミングガイドです。
 
 ### [NodeList を反復処理 (Java) – HTML を読み取り画像 src を取得](./iterate-nodelist-java-read-html-get-image-src/)
-Java で NodeList を走査し、HTML から画像の src 属性を取得する方法を学びます。
 
-
-
-
-
+### [Java で画像 src を取得し、クラスで要素を検索する](./get-image-src-and-find-element-by-class-in-java/)
 
 ### [Java テンプレートエンジンでテンプレートを HTML に変換する方法](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Java のテンプレートエンジンを使用してテンプレートを HTML に変換する手順をステップバイステップで解説します。
@@ -178,13 +175,13 @@ Aspose.HTML for Java を使い、HTML ドキュメントを最初から作成す
 ### [Java で HTML ドキュメントを読み込む – CSS と XPath クエリの完全ガイド](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 CSS と XPath を活用して、Java で HTML ドキュメントを読み込み、クエリする方法をステップバイステップで解説します。
 ### [HTML テーブル データ バインディング チュートリアル – 動的 HTML テーブルの作成](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
-HTML テーブルにデータをバインドし、動的に生成・更新する方法をステップバイステップで解説します。
 
 
 ### [HTML と Handlebars を使用してデータからテーブルを生成する方法](./how-to-generate-table-from-data-with-html-and-handlebars/)
 
 ### [JavaでHTMLテンプレートを結果ファイルに変換する方法](./how-to-convert-html-template-to-a-result-file-in-java/)
-Java と JSON データソースを使用して HTML テンプレートを最終的な HTML ファイルに変換します。テンプレートから HTML を迅速かつ確実に生成する方法を学びましょう。
+
+### [Aspose.HTML を使用して C# で HTML ドキュメントを作成および保存する方法](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

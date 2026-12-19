@@ -73,6 +73,8 @@ url: /ar/java/creating-managing-html-documents/
 تعلم كيفية تحميل مستندات HTML في Java باستخدام Aspose.HTML من خلال دليل خطوة بخطوة.
 ### [تنفيذ JavaScript في Java – تشغيل JS على HTML وإضافة عناصر](./execute-javascript-java-run-js-on-html-append-elements/)
 تعلم كيفية تشغيل جافا سكريبت داخل مستندات HTML باستخدام Aspose.HTML for Java وإضافة عناصر ديناميكيًا.
+### [كيفية تحميل ملف HTML وتشغيل JavaScript في Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+تعلم كيفية تحميل ملف HTML وتشغيل جافا سكريبت داخله باستخدام Aspose.HTML for Java خطوة بخطوة.
 ### [كيفية تحميل HTML في Java – مقارنة XPath ومحدد CSS](./how-to-load-html-in-java-compare-xpath-and-css-selector/)
 اكتشف كيفية تحميل مستندات HTML في Java ومقارنة استخدام XPath ومحددات CSS لاستخراج العناصر بدقة.
 ### [استخراج HTML من MHTML – دليل Java كامل](./extract-html-from-mhtml-complete-java-guide/)
@@ -112,54 +114,10 @@ url: /ar/java/creating-managing-html-documents/
 تعلم كيفية استخراج النص من مستندات HTML باستخدام Aspose.HTML لـ Java من خلال دليل شامل خطوة بخطوة.
 ### [كيفية إنشاء عنصر HTML في Java باستخدام Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
 تعلم كيفية إنشاء عنصر HTML في Java باستخدام مكتبة Aspose.HTML خطوة بخطوة.
-### [كيفية اختيار العناصر حسب الفئة في Java باستخدام querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+### [كيفية اختيار العناصر حسب الفئة في Java باستخدام querySelectorAll](./how-to-use-queryselectorall-in-java-filter-by-class/)
 تعلم كيفية اختيار عناصر HTML حسب الفئة في Java باستخدام querySelectorAll خطوة بخطوة.
-
-### [إنشاء HTML من JavaScript في Java – دليل شامل خطوة بخطوة](./generate-html-from-javascript-in-java-complete-step-by-step/)
-تعلم كيفية توليد مستندات HTML من كود JavaScript داخل تطبيق Java باستخدام دليل خطوة بخطوة شامل.
-
-
-
-
-
-
-
-### [تكرار NodeList في Java – قراءة HTML واستخراج مسار الصورة](./iterate-nodelist-java-read-html-get-image-src/)
-تعلم كيفية تكرار قائمة العقد (NodeList) في Java لقراءة ملفات HTML واستخراج مسار الصور بسهولة.
-
-
-
-
-
-
-
-### [كيفية ربط البيانات بجدول HTML ديناميكي بأعمدة الاسم الأول والاسم الأخير](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
-
-### [التكرار على NodeList في Java – دليل كامل](./iterate-over-nodelist-java-complete-guide/)
-### [استخراج النص من HTML باستخدام Java – دليل خطوة بخطوة كامل](./extract-text-from-html-with-java-complete-step-by-step-guide/)
-تعلم كيفية استخراج النص من مستندات HTML باستخدام Aspose.HTML for Java من خلال دليل شامل خطوة بخطوة.
-### [كيفية استخدام XPath في Java – قراءة HTML واستخراج النص](./how-to-use-xpath-in-java-read-html-and-extract-text/)
-تعلم كيفية استخدام XPath في Java لقراءة مستندات HTML واستخراج النصوص بسهولة من خلال دليل خطوة بخطوة.
-### [كيفية الاستعلام عن HTML في Java – استخراج عناوين URL للصور](./how-to-query-html-in-java-extract-image-urls/)
-تعلم كيفية استخراج عناوين صور HTML باستخدام Aspose.HTML for Java عبر دليل خطوة بخطوة.
-### [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](./how-to-parse-html-in-java-extract-text-from-html-articles/)
-تعلم كيفية استخراج النص من مقالات HTML باستخدام Aspose.HTML for Java عبر دليل خطوة بخطوة.
-### [javascript settimeout async: تشغيل JavaScript في Java وتحديث HTML](./javascript-settimeout-async-run-javascript-in-java-and-updat/)
-تعلم كيفية تشغيل كود JavaScript باستخدام setTimeout داخل تطبيق Java وتحديث محتوى HTML بشكل غير متزامن.
-### [إنشاء عنصر HTML باستخدام Java ExecutorService – عرض تجريبي آمن للخيوط](./create-html-element-with-java-executorservice-thread-safe-de/)
-تعلم كيفية إنشاء عنصر HTML بأمان في بيئة متعددة الخيوط باستخدام ExecutorService في Java مع Aspose.HTML.
-### [كيفية الاستعلام عن XPath في Java باستخدام Aspose – دليل خطوة بخطوة](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
-تعلم كيفية استخدام XPath لاستعلام مستندات HTML في Java باستخدام Aspose من خلال دليل شامل خطوة بخطوة.
-### [تشغيل عدة خيوط في Java – استخدام try-with-resources في Java](./run-multiple-threads-java-use-try-with-resources-java/)
-اكتشف كيفية تشغيل عدة خيوط في Java وإدارة الموارد باستخدام عبارة try‑with‑resources لضمان إغلاق الموارد بشكل آمن.
-### [اختيار div حسب الفئة في Java – دليل XPath كامل](./select-div-by-class-in-java-complete-xpath-guide/)
-تعلم كيفية اختيار عناصر div حسب الفئة في Java باستخدام XPath من خلال دليل شامل خطوة بخطوة.
-### [عرض HTML في Java – دليل كامل للانتظار حتى تحميل الصفحة ومحدد الاستعلام](./render-html-in-java-complete-guide-to-waiting-for-page-load/)
-تعلم كيفية عرض صفحات HTML في Java مع الانتظار حتى اكتمال التحميل واستخدام محددات الاستعلام لمعالجة المحتوى.
-### [تحويل Markdown إلى HTML في Java – دليل خطوة بخطوة](./convert-markdown-to-html-in-java-step-by-step-guide/)
-تعلم كيفية تحويل ملفات Markdown إلى HTML في Java باستخدام Aspose.HTML من خلال دليل خطوة بخطوة.
-### [كيفية استخدام querySelectorAll في Java – التصفية حسب الفئة](./how-to-use-queryselectorall-in-java-filter-by-class/)
-تعلم كيفية استخدام querySelectorAll في Java لتحديد عناصر HTML وفقًا لفئة معينة خطوة بخطوة.
+### [الحصول على src للصورة والعثور على العنصر حسب الفئة في Java](./get-image-src-and-find-element-by-class-in-java/)
+تعلم كيفية استخراج مسار src للصور والعثور على العناصر حسب الفئة في Java باستخدام Aspose.HTML.
 ### [كيفية قراءة ملف XHTML في Java – مثال على مساحة اسم XPath](./how-to-read-xhtml-file-in-java-xpath-namespace-example/)
 تعلم كيفية قراءة ملفات XHTML في Java باستخدام XPath مع معالجة مساحات الأسماء خطوة بخطوة.
 ### [كيفية البحث في HTML – دليل Java للعثور على النص](./how-to-search-html-java-guide-for-finding-text/)
@@ -190,13 +148,12 @@ url: /ar/java/creating-managing-html-documents/
 تعلم كيفية إنشاء مستند HTML باستخدام Aspose.HTML في Java من خلال دليل شامل خطوة بخطوة.
 ### [تحميل مستند HTML في Java – دليل كامل مع استعلامات CSS و XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 تعلم كيفية تحميل مستند HTML في Java واستخدام استعلامات CSS و XPath لمعالجة المحتوى بفعالية.
-
-
 ### [كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 تعلم كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML في دليل خطوة بخطوة.
-
 ### [كيفية تحويل قالب HTML إلى ملف ناتج في Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 تحويل قالب HTML إلى ملف HTML نهائي باستخدام Java ومصدر بيانات JSON. تعلّم كيفية إنشاء HTML من القالب بسرعة وموثوقية.
+
+### [كيفية إنشاء وحفظ مستند HTML باستخدام Aspose.HTML في C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

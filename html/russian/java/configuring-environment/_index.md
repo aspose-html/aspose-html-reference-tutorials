@@ -136,6 +136,8 @@ Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing you
 Узнайте, как установить DPI в Aspose.HTML Sandbox для Java, обеспечивая высококачественное рендеринг и точное масштабирование.
 ### [Как использовать Sandbox – установить пользовательский агент и получить размер области просмотра](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Узнайте, как задать пользовательский агент и получить размер области просмотра в Sandbox Aspose.HTML for Java.
+### [Как создать среду песочницы для рендеринга HTML в Java](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+Узнайте, как создать среду песочницы для рендеринга HTML в Java.
 
 ---
 

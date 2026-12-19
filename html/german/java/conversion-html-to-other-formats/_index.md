@@ -137,10 +137,10 @@ Erfahren Sie, wie Sie HTML in Java zu PDF konvertieren und dabei höchste Qualit
 Erfahren Sie, wie Sie HTML in Java mithilfe eines Fixed Thread Pools parallel zu PDF konvertieren.
 
 ### [Webseite zu PDF in Java konvertieren – Aspose HTML Anleitung](./convert-webpage-to-pdf-in-java-aspose-html-guide/)
-Erfahren Sie, wie Sie mit Aspose.HTML eine komplette Webseite in Java zu einem PDF-Dokument konvertieren.
+Erfahren Sie, wie Sie mit Aspose.HTML eine komplette Webseite in Java zu einem PDF‑Dokument konvertieren.
 
 ### [HTML‑zu‑PDF‑Tutorial: HTML mit Java in PDF konvertieren](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
-Ein umfassendes Tutorial, das zeigt, wie Sie HTML mit Java in ein PDF-Dokument umwandeln.
+Ein umfassendes Tutorial, das zeigt, wie Sie HTML mit Java in ein PDF‑Dokument umwandeln.
 
 ### [HTML zu PDF in Java – Schritt‑für‑Schritt‑Anleitung mit Seitengrößeneinstellungen](./convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 Erfahren Sie, wie Sie HTML in Java zu PDF konvertieren und dabei die Seitengröße präzise festlegen.
@@ -194,7 +194,6 @@ Erfahren Sie, wie Sie mit Aspose.HTML in Java PDFs mit benutzerdefinierten Seite
 ### [HTML zu PDF in Java – Vollständiger Sandbox‑Leitfaden](./convert-html-to-pdf-in-java-full-sandbox-guide/)
 Erfahren Sie, wie Sie HTML in Java zu PDF konvertieren, indem Sie den vollständigen Sandbox‑Guide Schritt für Schritt befolgen.
 
-
 Erfahren Sie, wie Sie HTML in Java zu PDF konvertieren, mit einer klaren Schritt‑für‑Schritt‑Anleitung.
 
 ### [Aspose HTML zu PDF in Java – Seitenränder hinzufügen & PDF/A‑2b](./aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/)
@@ -215,7 +214,7 @@ Erfahren Sie, wie Sie die Seitengröße und Ränder beim Konvertieren von HTML z
 Erfahren Sie, wie Sie mit Aspose.HTML mehrere HTML‑Zu‑PDF‑Konvertierungen parallel in Java ausführen.
 
 ### [HTML zu PDF Java: Komplettanleitung zum Konvertieren einer Webseite in PDF in einer Zeile](./html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/)
-Erfahren Sie, wie Sie mit einer einzigen Zeile Code eine komplette Webseite in ein PDF-Dokument konvertieren.
+Erfahren Sie, wie Sie mit einer einzigen Zeile Code eine komplette Webseite in ein PDF‑Dokument konvertieren.
 
 ### [HTML zu PDF mit Java – Parallel‑Batch‑Leitfaden](./convert-html-to-pdf-with-java-parallel-batch-guide/)
 Erfahren Sie, wie Sie mehrere HTML‑Dateien parallel in PDF konvertieren, um die Verarbeitungsgeschwindigkeit in Java zu maximieren.
@@ -298,7 +297,7 @@ Erfahren Sie, wie Sie HTML in C# mit Aspose.HTML in Markdown konvertieren – Sc
 ### [PDF mit benutzerdefinierter Größe aus HTML in Java erstellen – Vollständige Anleitung](./create-pdf-custom-size-from-html-in-java-full-guide/)
 Erfahren Sie, wie Sie PDFs mit individuellen Abmessungen aus HTML in Java generieren.
 ### [HTML‑zu‑PDF‑Tutorial: HTML in Java mit einem einzigen Aufruf in PDF konvertieren](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-Erfahren Sie, wie Sie HTML in Java mit Aspose.HTML in nur einer Zeile in PDF umwandeln.
+Erfahren Sie, wie Sie HTML in Java mit Aspose.HTML in nur einer Zeile in PDF konvertieren.
 ### [HTML zu PDF in Java – Parallel Fixed Thread Pool Leitfaden](./convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 Erfahren Sie, wie Sie HTML in Java parallel mit einem Fixed Thread Pool zu PDF konvertieren.
 ### [HTML zu PDF in Java konvertieren – PDF‑Seitengröße, Auflösung festlegen und HTML als PDF speichern](./convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
@@ -356,7 +355,7 @@ Erzeugen Sie ein PDF aus HTML in Java mit nur einer Codezeile mithilfe von Aspos
 ### [Wie man Aspose nutzt, um HTML in Markdown in Java zu konvertieren](./how-to-use-aspose-to-convert-html-to-markdown-in-java/)
 Erfahren Sie, wie Sie mit Aspose.HTML HTML‑Inhalte in Markdown‑Dateien in Java umwandeln.
 
-### [PDF aus HTML in Java erstellen – Vollständige Aspose-Anleitung](./create-pdf-from-html-in-java-complete-aspose-guide/)
+### [PDF aus HTML in Java erstellen – Vollständige Aspose‑Anleitung](./create-pdf-from-html-in-java-complete-aspose-guide/)
 
 ### [PDF aus HTML in Java erstellen – Parallel‑Batch‑Konvertierungs‑Leitfaden](./create-pdf-from-html-in-java-parallel-batch-conversion-guide/)
 Erfahren Sie, wie Sie mehrere HTML‑Dateien gleichzeitig in PDFs konvertieren und dabei die Leistung mit paralleler Verarbeitung maximieren.
@@ -464,11 +463,9 @@ Erfahren Sie, wie Sie eine lokale HTML‑Datei mit Aspose.HTML für Java vollst�
 Erfahren Sie, wie Sie mit dem Aspose HTML Converter HTML in Java vollständig zu PDF konvertieren – Schritt für Schritt erklärt.
 ### [Wie man ein HTML‑PDF‑Tutorial in Java mit Aspose.HTML befolgt](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 Erfahren Sie, wie Sie Schritt für Schritt ein HTML‑PDF‑Tutorial in Java mit Aspose.HTML umsetzen.
-### [HTML zu PDF in C# – Schritt‑für‑Schritt‑Anleitung](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
-Erfahren Sie, wie Sie mit Aspose.HTML HTML in C# zu PDF konvertieren – detaillierte Schritt‑für‑Schritt‑Anleitung.
 
-### [Wie man in Java mit Aspose.HTML PDF aus HTML generiert](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
-Wie man PDF aus HTML in Java mit Aspose.HTML erzeugt – ein vollständiger Leitfaden, der zeigt, wie man HTML in PDF konvertiert, einschließlich html to pdf java und PDF aus HTML generieren.
+### [Wie man SVG in PNG konvertiert und HTML‑zu‑Word‑Konvertierung in C# durchführt](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
+Erfahren Sie, wie Sie SVG‑Dateien in PNG umwandeln und HTML‑Inhalte in Word‑Dokumente mit C# konvertieren.
 
 ## Häufig gestellte Fragen
 

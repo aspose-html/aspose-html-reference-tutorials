@@ -35,6 +35,12 @@ Sıfırdan mı başlıyorsunuz? Endişelenmeyin. Boş HTML belgelerinin nasıl o
 
 Kullanıcı girdisine veya web'den alınan verilere dayanarak anında HTML içeriği oluşturmanız gerektiğini düşünün. İşte bu noktada dizelerden HTML belgeleri oluşturmak veya bunları doğrudan URL'lerden yüklemek paha biçilmez hale gelir. Java için Aspose.HTML, ham HTML dizelerini kullanarak sorunsuz bir şekilde HTML belgeleri oluşturmanıza veya bunları herhangi bir web adresinden yüklemenize olanak tanır. Bu eğitimler, web içeriğini dinamik olarak oluşturmanız ve düzenlemeniz için araçlar sağlar ve Java uygulamalarınızı daha esnek ve duyarlı hale getirir.[Devamını oku](./create-html-documents-from-string/)
 
+### [How to load an HTML file and run JavaScript in Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+
+
+### [Get image src and find element by class in Java](./get-image-src-and-find-element-by-class-in-java/)
+
+
 ### [Java için Aspose.HTML kullanarak HTML öğesi oluşturma](./how-to-create-html-element-in-java-using-aspose-html/)
 
 ### [Java için Aspose.HTML'de URL'den HTML Belgelerini Yükle](./load-html-documents-from-url/)
@@ -183,6 +189,9 @@ Java ve Aspose.HTML ile HTML şablonunu son sayfaya dönüştürmeyi adım adım
 
 ### [Java'da HTML şablonunu sonuç dosyasına nasıl dönüştürürsünüz?](./how-to-convert-html-template-to-a-result-file-in-java/)
 Java ve bir JSON veri kaynağı kullanarak HTML şablonunu son bir HTML dosyasına dönüştürün. Şablondan HTML'yi hızlı ve güvenilir bir şekilde üretmeyi öğrenin.
+
+### [C# için Aspose.HTML ile HTML belgesi oluşturma ve kaydetme](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
+Aspose.HTML kullanarak C# uygulamalarında HTML belgesi oluşturmayı ve kaydetmeyi adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -142,6 +142,9 @@ Apprenez comment extraire le titre d'un document HTML en Java en utilisant le sa
 ### [Comment définir le DPI dans le bac à sable Aspose.HTML – Guide complet Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
 Apprenez à configurer la résolution DPI dans le sandbox Aspose.HTML pour Java afin d’obtenir des rendus PDF et PNG de haute qualité.
 
+### [Comment créer un environnement de rendu sandbox pour le rendu HTML en Java](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+Apprenez à créer un environnement sandbox sécurisé pour le rendu HTML en Java avec Aspose.HTML.
+
 ---
 
 **Last Updated:** 2025-12-03  

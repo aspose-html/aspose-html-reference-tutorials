@@ -92,7 +92,7 @@ Java NIO と並列処理を活用し、複数の HTML ファイルを高速に P
 ### [JavaでHTMLをPDFに変換 – ワンラインコード例](./convert-html-to-pdf-in-java-one-line-code-example/)
 1 行のコードだけで Java から HTML を PDF に変換するシンプルな方法を紹介します。
 ### [JavaでHTMLからPDFを作成 – 並列バッチ変換ガイド](./create-pdf-from-html-in-java-parallel-batch-conversion-guide/)
-Aspose.HTML を使用して Java で HTML を並列バッチ処理し、複数の PDF を高速に生成する方法を解説します。
+Aspose.HTML を使用して Java で HTML を並列バッチ処理し、�数の PDF を高速に生成する方法を解説します。
 ### [HTML to PDF チュートリアル – Aspose.HTML Java で HTML を PDF に変換](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-ja/)
 Aspose.HTML を使用して Java で HTML を PDF に変換する手順を詳しく解説します。
 ### [HTML を PDF に変換するチュートリアル – Java Fixed Thread Pool を使用](./html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/)
@@ -351,7 +351,7 @@ Aspose.HTML を使用して Java で Markdown を PDF に変換する方法を�
 JavaでHTMLからPDFを作成する完全ガイドです。Aspose.HTML の全機能と高度な設定方法を詳しく解説します。
 ### [JavaでウェブページをPDFに変換 – Aspose HTML ガイド](./convert-webpage-to-pdf-in-java-aspose-html-guide/)
 Aspose.HTML を使って Java でウェブページ全体を PDF に変換する手順を解説します。簡単に高品質な PDF を生成できます。
-### [HTML to PDF チュートリアル – Aspose HTML for Java で HTML を PDF に変換](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-fo/)
+### [HTML to PDF チュートリアル – Aspose HTML for Java で HTML を PDF に変換](./html-to-pdf-tutorial-convert-html-to-pdf-fo/)
 ### [C#でHTMLファイルをPDFに変換する方法 – ステップバイステップガイド](./how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/)
 Aspose.HTML を使用して C# で HTML ファイルを PDF に変換する手順を詳しく解説します。
 ### [JavaでHTMLファイルをPDFに変換する方法 – 完全ガイド](./how-to-convert-html-file-to-pdf-in-java-complete-guide/)
@@ -363,22 +363,10 @@ Aspose.HTML を使って HTML テンプレートを変換する手順を詳し�
 ### [Aspose.HTML を使用して Java で HTML から PDF を生成する方法](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Aspose.HTML を使用した Java での HTML から PDF の生成方法 – HTML を PDF に変換する手順を示す完全ガイドで、html to pdf java と generate PDF from HTML を網羅しています。
 
-## よくある質問
+### [Aspose.HTML を使用して Java で HTML から PDF を作成する – ステップバイステップ ガイド](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+Aspose.HTML を使用して Java で HTML から PDF を作成するステップバイステップ ガイドです。
 
-**Q: Aspose.HTML for Java を商用アプリケーションで使用できますか？**
-A: はい。本番環境での使用には有効な商用ライセンスが必要です。評価用に無料トライアルをご利用いただけます。
-
-**Q: どのバージョンの Java がサポートされていますか？**
-A: Aspose.HTML for Java は Java8、11 以降のバージョンをサポートしています。
-
-**Q: ライブラリは外部 CSS と JavaScript を処理できますか？**
-A: はい。レンダラーはリンクされた CSS ファイルを処理し、JavaScript を実行して、PDF が元のページレイアウトと一致するようにします。
-
-**Q: 変換可能な HTML ファイルのサイズはどのくらいですか？**
-A: ライブラリは大きな文書向けに最適化されていますが、ページサイズが大きくなるとメモリ消費量も増加するため、大きな入力はストリーミングすることを検討してください。
-
-**Q: 変換中に PDF メタデータをカスタマイズできますか？**
-A: はい。保存前に `PdfSaveOptions` オブジェクトを使用して、タイトル、作成者、件名、キーワードを設定できます。
+### [C# で SVG を PNG に変換し、HTML を Word に変換する方法](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
 
 ---
 

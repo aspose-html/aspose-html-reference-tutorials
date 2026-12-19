@@ -69,6 +69,8 @@ Aspose.HTML for Java를 사용하여 Java에서 HTML 요소를 생성하는 방�
 HTML과 Handlebars를 활용해 데이터를 기반으로 동적인 테이블을 만드는 방법을 단계별로 안내합니다.
 ### [Java용 Aspose.HTML에서 NodeList 반복 – HTML 읽고 이미지 src 가져오기](./iterate-nodelist-java-read-html-get-image-src/)
 Aspose.HTML for Java를 사용해 NodeList를 순회하며 HTML을 읽고 이미지 src 속성을 추출하는 방법을 단계별로 안내합니다.
+### [Java용 Aspose.HTML에서 이미지 src 가져오기 및 클래스별 요소 찾기](./get-image-src-and-find-element-by-class-in-java/)
+Aspose.HTML for Java를 사용해 이미지 src 속성을 추출하고, 특정 클래스의 요소를 찾는 방법을 단계별로 안내합니다.
 ### [Java에서 Markdown으로 HTML 만들기 – 전체 단계별 가이드](./create-html-from-markdown-in-java-full-step-by-step-guide/)
 Markdown 파일을 Java로 변환하여 HTML을 생성하는 방법을 단계별로 안내합니다.
 ### [Java용 Aspose.HTML에서 URL에서 HTML 문서 로드](./load-html-documents-from-url/)
@@ -132,6 +134,8 @@ Aspose.HTML for Java를 사용하여 XPath 네임스페이스를 포함한 XHTML
 Aspose.HTML for Java를 사용하여 안전한 HTML 샌드박스를 설정하고 테스트하는 방법을 단계별로 안내합니다.
 ### [Java용 Aspose.HTML에서 비동기 JavaScript 실행 – 완전 단계별 가이드](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Aspose.HTML for Java를 활용해 Java에서 비동기 JavaScript를 실행하는 방법을 단계별로 배워보세요.
+### [Java용 Aspose.HTML에서 HTML 파일을 로드하고 JavaScript 실행하는 방법](./how-to-load-an-html-file-and-run-javascript-in-java/)
+Aspose.HTML for Java를 사용해 HTML 파일을 로드하고 JavaScript를 실행하는 방법을 단계별로 안내합니다.
 ### [Java 템플릿 엔진으로 템플릿을 HTML로 변환하는 방법](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Aspose.HTML for Java를 사용하여 Java 템플릿 엔진을 활용해 템플릿을 HTML로 변환하는 방법을 단계별로 안내합니다.
 ### [동적 HTML 테이블에 이름 및 성 열 바인딩하기](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
@@ -176,7 +180,7 @@ Aspose.HTML for Java를 사용해 Java 예제로 임베디드 JavaScript가 포�
 ### [Aspose.HTML을 사용한 클래스 java가 있는 div 만들기 – 전체 예제](./create-div-with-class-java-full-example-using-aspose-html/)
 Aspose.HTML for Java를 활용해 클래스가 java인 div 요소를 생성하는 전체 예제를 단계별로 안내합니다.
 ### [Java에서 JavaScript를 사용해 JSON 가져오기 – 전체 가이드](./fetch-json-with-javascript-in-java-full-guide/)
-Java 애플리케이션에서 JavaScript를 활용해 JSON 데이터를 가져오고 처리하는 방법을 단계별로 안내합니다.
+Java 애플리케이션에서 JavaScript를 활용해 JSON 데이터를 가져고 처리하는 방법을 단계별로 안내합니다.
 ### [Java에서 스레드 시작하기 – 완전 가이드](./how-to-start-thread-in-java-complete-guide/)
 Java에서 스레드를 시작하는 방법을 단계별로 안내하는 완전 가이드입니다.
 ### [Java용 Aspose.HTML에서 Computed Style 가져오기 – 완전 프로그래밍 가이드](./get-computed-style-java-complete-programming-guide/)
@@ -191,6 +195,8 @@ Java와 Aspose.HTML을 활용해 HTML 템플릿을 로드하고 데이터를 삽
 
 ### [Java에서 HTML 템플릿을 결과 파일로 변환하는 방법](./how-to-convert-html-template-to-a-result-file-in-java/)
 Java와 JSON 데이터 소스를 사용하여 HTML 템플릿을 최종 HTML 파일로 변환합니다. 템플릿에서 HTML을 빠르고 신뢰성 있게 생성하는 방법을 배워보세요.
+
+### [C#에서 Aspose.HTML을 사용하여 HTML 문서를 만들고 저장하는 방법](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

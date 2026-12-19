@@ -84,6 +84,8 @@ Podsumowując, opanowanie **html to pdf java** oraz szerszego zestawu konwersji 
 ## Konwersja - Samouczki HTML do Innych Formatów
 ### [Converting HTML to PDF](./convert-html-to-pdf/)
 Learn how to convert HTML to PDF in Java using Aspose.HTML. Create high-quality PDFs from your HTML content effortlessly.
+### [Utwórz PDF z HTML w Javie przy użyciu Aspose.HTML – przewodnik krok po kroku](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+Dowiedz się, jak w Javie krok po kroku wygenerować PDF z pliku HTML przy użyciu Aspose.HTML.
 ### [Konwersja dynamicznego HTML do PDF przy użyciu Aspose HTML dla Javy](./convert-dynamic-html-pdf-with-aspose-html-for-java/)
 Dowiedz się, jak konwertować dynamiczny HTML do PDF w Javie przy użyciu Aspose.HTML, obsługując skrypty i interaktywne elementy.
 
@@ -105,7 +107,7 @@ Dowiedz się, jak efektywnie konwertować HTML do PDF w Javie, wykorzystując st
 ### [Konwertowanie HTML do PDF w Javie – Pełny przewodnik w sandboxie](./convert-html-to-pdf-in-java-full-sandbox-guide/)
 Kompletny przewodnik krok po kroku, jak konwertować HTML do PDF w Javie w pełnym środowisku sandbox, z przykładami i najlepszymi praktykami.
 ### [Utwórz PDF z HTML w Javie – Konwersja HTML do PDF w Javie](./create-pdf-from-html-in-java-convert-html-to-pdf-java/)
-Dowiedz się, jak w Javie utworzyć PDF z HTML przy użyciu Aspose.HTML, krok po kroku.
+Dowiedz się, jak w Javie utworzyć PDF z HTML przy użyciu Aspose.HTML.
 ### [Tworzenie PDF z HTML w Javie – Przewodnik konwersji wsadowej](./create-pdf-from-html-in-java-batch-conversion-guide/)
 Dowiedz się, jak przetwarzać wiele plików HTML jednocześnie, generując PDF w Javie przy użyciu Aspose.HTML.
 ### [Konwertowanie HTML do PDF – Niestandardowy rozmiar strony i marginesy w Javie](./convert-html-to-pdf-custom-page-size-margins-in-java/)
@@ -226,6 +228,9 @@ Dowiedz się, jak konwertować Markdown do PDF w Javie przy użyciu Aspose.HTML.
 ### [Converting SVG to Image](./convert-svg-to-image/)
 Learn how to convert SVG to images in Java with Aspose.HTML. Comprehensive guide for high-quality output.
 
+### [Jak przekonwertować SVG na PNG i wykonać konwersję HTML do Word w C#](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
+Dowiedz się, jak w C# konwertować pliki SVG na PNG oraz przekształcać HTML do dokumentów Word przy użyciu Aspose.HTML.
+
 ### [Converting SVG to PDF](./convert-svg-to-pdf/)
 Convert SVG to PDF in Java with Aspose.HTML. A seamless solution for high-quality document conversion.
 ### [Utwórz PDF z SVG – Niestandardowy rozmiar strony z Aspose.HTML (Java)](./create-pdf-from-svg-custom-page-size-with-aspose-html-java/)
@@ -286,45 +291,7 @@ Dowiedz się, jak przy użyciu Aspose.HTML w Javie konwertować dokumenty HTML d
 Dowiedz się, jak przy użyciu Aspose.HTML w Javie przekształcić HTML w plik EPUB, tworząc e‑booki o wysokiej jakości.
 ### [Konwertowanie HTML do PDF w Javie – Przykład równoległy Aspose](./convert-html-to-pdf-in-java-aspose-parallel-example/)
 Pokaż, jak używać Aspose.HTML w Javie do równoległej konwersji HTML do PDF, zwiększając wydajność przetwarzania.
-### [Samouczek HTML do PDF – Konwertuj HTML do PDF w jednej linii w Javie](./html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/)
-Dowiedz się, jak w jednej linii kodu przekształcić HTML w PDF przy użyciu Aspose.HTML for Java.
-### [Tworzenie PDF z HTML przy użyciu wątków Java – Pełny przewodnik](./create-pdf-from-html-with-java-threads-full-guide/)
-Dowiedz się, jak generować pliki PDF z HTML równolegle przy użyciu wątków w Javie, aby zwiększyć wydajność konwersji.
-### [HTML do PDF w Javie: Kompletny przewodnik konwertowania strony internetowej do PDF w jednej linii](./html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/)
-Dowiedz się, jak w jednej linii przekształcić dowolną stronę internetową w plik PDF przy użyciu Aspose.HTML for Java.
-### [Utwórz PDF w formacie A4 w Javie – Pełny przewodnik krok po kroku](./create-pdf-a4-size-with-java-full-step-by-step-guide/)
-Kompletny przewodnik, jak w Javie wygenerować dokument PDF w rozmiarze A4, krok po kroku, z użyciem Aspose.HTML.
-### [Jak używać Aspose do równoległej konwersji HTML do PDF w Javie](./how-to-use-aspose-for-parallel-html-to-pdf-conversion-in-jav/)
-Dowiedz się, jak wykonywać równoległe konwersje HTML do PDF w Javie przy użyciu Aspose.HTML, aby przyspieszyć przetwarzanie wsadowe.
-### [Osadzanie czcionek w PDF – Kompletny przewodnik Java przy użyciu Aspose HTML](./embed-fonts-in-pdf-complete-java-guide-using-aspose-html/)
-Dowiedz się, jak osadzić czcionki w plikach PDF w Javie przy użyciu Aspose.HTML, aby zapewnić poprawne wyświetlanie tekstu na wszystkich urządzeniach.
-
-### [Utwórz PDF z HTML w Javie – Kompletny przewodnik krok po kroku](./create-pdf-from-html-in-java-complete-step-by-step-guide/)
-Dowiedz się, jak utworzyć PDF z HTML w Javie przy użyciu Aspose.HTML. Przejdź przez kompletny przewodnik krok po kroku.
-### [Ustaw rozmiar strony PDF przy użyciu Aspose HTML – Pełny przewodnik w Javie](./set-pdf-page-size-with-aspose-html-full-java-guide/)
-Dowiedz się, jak ustawić rozmiar strony PDF przy użyciu Aspose.HTML w Javie, korzystając z kompleksowego przewodnika krok po kroku.
-### [Konwertuj HTML do PDF z użyciem stałej puli wątków w Javie – Przewodnik krok po kroku](./convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
-Dowiedz się, jak konwertować HTML do PDF w Javie wykorzystując stałą pulę wątków, aby zwiększyć wydajność przetwarzania wsadowego.
-### [Konwertuj HTML do PDF w Javie – Ustaw rozmiar strony PDF, rozdzielczość i zapisz HTML jako PDF](./convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-Dowiedz się, jak ustawić rozmiar strony i rozdzielczość PDF podczas konwersji HTML do PDF w Javie przy użyciu Aspose.HTML.
-### [Jak wygenerować PDF z Markdown w Javie – Przewodnik krok po kroku](./how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
-Dowiedz się, jak przekształcić pliki Markdown w wysokiej jakości PDF w Javie przy użyciu Aspose.HTML.
-### [Konwertuj markdown do HTML – przewodnik Java z wyjściem PDF](./convert-markdown-to-html-java-guide-with-pdf-output/)
-Konwertuj pliki markdown do HTML w Javie i wygeneruj PDF przy użyciu Aspose.HTML. Praktyczny przewodnik krok po kroku.
-### [Zapisz HTML jako PDF w Javie – Kompletny przewodnik z użyciem puli wątków i szablonów](./save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
-Dowiedz się, jak zapisać HTML jako PDF w Javie, wykorzystując pulę wątków i szablony do efektywnego przetwarzania wsadowego.
-### [Samouczek HTML do PDF: Konwertuj strony internetowe na PDF w Javie](./html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-Dowiedz się, jak w Javie przy użyciu Aspose.HTML konwertować strony internetowe na wysokiej jakości pliki PDF.
-### [Ustaw rozmiar strony PDF w Javie – Kompletny przewodnik HTML do PDF](./set-pdf-page-size-in-java-complete-html-to-pdf-guide/)
-Dowiedz się, jak ustawić niestandardowy rozmiar strony PDF w Javie przy użyciu Aspose.HTML, krok po kroku, aby uzyskać precyzyjny układ dokumentu.
-
-### [Jak ustawić offset podczas konwersji HTML do Markdown w Javie](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
-Dowiedz się, jak ustawić offset podczas konwersji HTML do Markdown w Javie przy użyciu Aspose.HTML.
-### [Konwertowanie HTML do Markdown – Kompletny przewodnik C#](./convert-html-to-markdown-complete-c-guide/)
-Dowiedz się, jak konwertować HTML do Markdown w C# przy użyciu Aspose.HTML. Przejdź krok po kroku przez proces konwersji.
-### [Jak konwertować HTML do PDF w C# – przewodnik krok po kroku](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
-Dowiedz się, jak krok po kroku konwertować HTML do PDF w C# przy użyciu Aspose.HTML.
-### [Samouczek HTML do PDF: konwertuj HTML do PDF w Javie w jednej linii](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+### [Samouczek HTML do PDF – Konwertuj HTML do PDF w jednej linii w Javie](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
 Prosty przykład, jak w jednej linii kodu przekształcić HTML w PDF przy użyciu Aspose.HTML for Java.
 ### [Tworzenie PDF o niestandardowym rozmiarze z HTML w Javie – Pełny przewodnik](./create-pdf-custom-size-from-html-in-java-full-guide/)
 Dowiedz się, jak generować pliki PDF o dowolnym rozmiarze z kodu HTML w Javie przy użyciu Aspose.HTML.
@@ -366,7 +333,7 @@ Dowiedz się, jak w C# konwertować plik HTML na PDF przy użyciu Aspose.HTML, k
 ### [Jak przekonwertować plik HTML do PDF w Javie – Kompletny przewodnik](./how-to-convert-html-file-to-pdf-in-java-complete-guide/)
 Pełny przewodnik, jak w Javie przekształcić plik HTML w wysokiej jakości PDF przy użyciu Aspose.HTML.
 ### [Konwertowanie lokalnego pliku HTML do PDF – Kompletny przewodnik Java](./convert-local-html-file-to-pdf-complete-java-guide/)
-Pełny przewodnik, jak w Javie konwertować lokalny plik HTML do PDF przy użyciu Aspose.HTML.
+Pełny przewodnik, jak w Javie konwertować lokalny plik HTML do PDF przy użyciem Aspose.HTML.
 ### [Samouczek HTML do PDF: Konwertuj HTML do PDF w Javie](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
 Dowiedz się, jak konwertować HTML do PDF w Javie przy użyciu Aspose.HTML.
 ### [Konwertowanie HTML do PDF przy użyciu Aspose HTML Converter w Javie – Kompletny przewodnik](./convert-html-to-pdf-with-aspose-html-converter-in-java-compl/)
@@ -377,16 +344,13 @@ Dowiedz się, jak krok po kroku podążać za samouczkiem konwersji HTML do PDF 
 ### [Konwertuj plik HTML do PDF w Javie – przewodnik krok po kroku](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
 Dowiedz się, jak w Javie przekonwertować plik HTML na PDF, korzystając z Aspose.HTML, krok po kroku.
 
-### [Jak wygenerować PDF z HTML w Javie przy użyciu Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
-Jak generować PDF z HTML w Javie przy użyciu Aspose.HTML – kompletny przewodnik, który pokazuje, jak konwertować HTML na PDF, obejmujący html to pdf java oraz generowanie PDF z HTML.
-
 ## Często zadawane pytania
 
 **P: Czy mogę używać Aspose.HTML for Java w aplikacji komercyjnej?**
 O: Tak. Do użytku produkcyjnego wymagana jest ważna licencja komercyjna; dostępna jest bezpłatna wersja próbna w celu przetestowania.
 
 **P: Które wersje Javy są obsługiwane?**
-O: Aspose.HTML for Java obsługuje Javę 8, 11 i nowsze.
+O: Aspose.HTML for Java obsługuje Javę 8, 11 i nowsze są w pełni wspierane.
 
 **P: Czy biblioteka obsługuje zewnętrzne pliki CSS i JavaScript?**
 O: Oczywiście. Renderer przetwarza powiązane pliki CSS i wykonuje JavaScript, aby zapewnić zgodność pliku PDF z oryginalnym układem strony.

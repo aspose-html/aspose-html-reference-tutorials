@@ -116,6 +116,9 @@ Saiba como configurar o Runtime Service no Aspose.HTML para Java para otimizar a
 
 ### [Implementar Sandbox no Aspose.HTML para Java](./implement-sandboxing/)
 Saiba como implementar sandbox no Aspose.HTML para Java para controlar com segurança a execução de scripts em seus documentos HTML e convertê‑los para PDF.
+### [Como criar ambiente de sandbox de renderização para HTML em Java](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+Aprenda a criar um ambiente de sandbox para renderizar HTML em Java de forma segura e controlada.
+
 ### [Como Criar Sandbox em Java – Guia Completo](./how-to-create-sandbox-in-java-full-guide/)
 Saiba como criar um sandbox em Java, passo a passo, garantindo segurança ao executar scripts e processar HTML.
 ### [Como Usar Sandbox – Definir User Agent e Obter Tamanho da Viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)

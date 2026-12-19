@@ -57,6 +57,8 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 เรียนรู้วิธีการโหลด จัดการและบันทึกเอกสาร HTML โดยใช้ Aspose.HTML สำหรับ Java ในคู่มือทีละขั้นตอนนี้ ปลดล็อกการประมวลผล HTML ขั้นสูงในโปรเจ็กต์ Java ของคุณ
 ### [โหลดเอกสาร HTML จาก Stream ด้วย Aspose.HTML สำหรับ Java](./load-html-documents-from-stream/)
 เรียนรู้วิธีโหลดเdocument HTML จากสตรีมโดยใช้ Aspose.HTML สำหรับ Java คู่มือนี้ประกอบด้วยบทช่วยสอนทีละขั้นตอนสำหรับการจัดการ HTML ได้อย่างราบรื่น
+### [วิธีโหลดไฟล์ HTML และรัน JavaScript ใน Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+เรียนรู้วิธีโหลดไฟล์ HTML แล้วรัน JavaScript ภายใน Java ด้วย Aspose.HTML อย่างละเอียด
 ### [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](./create-html-documents-from-string/)
 เรียนรู้วิธีสร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java ด้วยคู่มือทีละขั้นตอนนี้
 ### [สร้างองค์ประกอบ HTML ใน Java ด้วย Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
@@ -98,6 +100,8 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 เรียนรู้วิธีนับองค์ประกอบ HTML ใน Java ด้วย XPath อย่างละเอียด
 ### [วิธีเลือกองค์ประกอบตามคลาสใน Java ด้วย querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 เรียนรู้วิธีใช้ querySelectorAll เพื่อเลือกองค์ประกอบ HTML ตามคลาสใน Java ด้วย Aspose.HTML
+### [ดึงค่า src ของรูปภาพและค้นหาองค์ประกอบตามคลาสใน Java](./get-image-src-and-find-element-by-class-in-java/)
+เรียนรู้วิธีดึง src ของรูปภาพและค้นหาองค์ประกอบโดยใช้คลาสใน Java ด้วย Aspose.HTML
 ### [ดำเนินการ JavaScript แบบอะซิงโครนัสใน Java – คู่มือขั้นตอนเต็ม](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 เรียนรู้วิธีดำเนินการ JavaScript แบบอะซิงโครนัสใน Java ด้วย Aspose.HTML ผ่านคู่มือขั้นตอนเต็มที่เข้าใจง่าย
 ### [นับอักขระ HTML ใน Java – คู่มือฉบับสมบูรณ์ด้วย Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
@@ -196,6 +200,9 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 
 ### [วิธีแปลงเทมเพลต HTML เป็นไฟล์ผลลัพธ์ใน Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 แปลงเทมเพลต HTML เป็นไฟล์ HTML สุดท้ายโดยใช้ Java และแหล่งข้อมูล JSON เรียนรู้การสร้าง HTML จากเทมเพลตอย่างรวดเร็วและเชื่อถือได้
+
+### [วิธีสร้างและบันทึกเอกสาร HTML ด้วย Aspose.HTML ใน C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
+เรียนรู้วิธีสร้างและบันทึกเอกสาร HTML ด้วย Aspose.HTML ใน C# อย่างละเอียดด้วยขั้นตอนที่ชัดเจน
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

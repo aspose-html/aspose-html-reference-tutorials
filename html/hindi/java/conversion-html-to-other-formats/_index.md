@@ -90,7 +90,7 @@ SVG ग्राफ़िक्स को XPS फ़ॉर्मेट में
 ## रूपांतरण - HTML से अन्य फ़ॉर्मेट ट्यूटोरियल
 ### [HTML को PDF में बदलना](./convert-html-to-pdf/)
 ### [Aspose का उपयोग कैसे करें – जावा में बैच में HTML को PDF में बदलें](./how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-जावा में Aspose का उपयोग करके कई HTML फ़ाइलों को एक साथ PDF में बदलने की चरण‑दर‑चरण प्रक्रिया।
+जावा में Aspose का उपयोग करके कई HTML फ़ाइलों को एक साथ PDF में बदलने की चरण‑दर‑स्टेप प्रक्रिया।
 
 ### [Aspose.HTML का उपयोग करके जावा में HTML को PDF में कैसे बदलें](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 Aspose.HTML लाइब्रेरी का उपयोग करके जावा में HTML को PDF में बदलने की चरण‑दर‑स्टेप गाइड।
@@ -99,7 +99,7 @@ Aspose.HTML लाइब्रेरी का उपयोग करके ज�
 Aspose.HTML for Java के साथ फ़ॉन्ट एम्बेडिंग सहित HTML को PDF में बदलने की पूरी प्रक्रिया सीखें।
 ### [Aspose HTML के साथ HTML को PDF में कैसे बदलें – असिंक्रोनस जावा गाइड](./how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
 Aspose HTML का उपयोग करके असिंक्रोनस जावा में HTML को PDF में बदलने के चरण‑दर‑चरण निर्देश।
-### [Java में HTML को PDF में बदलना – त्वरित Aspose.HTML गाइड](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
+### [Java में HTML को PDF में बदलने का त्वरित Aspose.HTML गाइड](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
 Aspose.HTML का उपयोग करके Java में तेज़ी से HTML को PDF में बदलने के चरण‑दर‑चरण निर्देश।
 ### [Java में HTML से PDF बनाएं – एक‑लाइन Aspose गाइड](./create-pdf-from-html-in-java-one-line-aspose-guide/)
 केवल एक लाइन कोड से Aspose.HTML का उपयोग करके Java में HTML को PDF में बदलें। तेज़ और आसान प्रक्रिया।
@@ -147,15 +147,15 @@ Aspose.HTML for Java का उपयोग करके HTML को Markdown �
 ### [HTML को PDF में बदलें – Azure Blob में PDF सहेजने की पूर्ण गाइड](./convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/)
 Aspose.HTML for Java का उपयोग करके HTML को PDF में बदलें और Azure Blob स्टोरेज में सुरक्षित रूप से सहेजें।
 
-### [HTML को Markdown में बदलना](./convert-html-to-markdown-in-java-full-step-by-step-guide/)
-Aspose.HTML for Java का उपयोग करके HTML को Markdown में आसानी से बदलें। हमारे चरण‑दर‑स्टेप गाइड का पालन करें।
-
+### [HTML को Markdown में बदलना](./convert-html-to-markdown/)
+### [HTML को PDF में बदलें – Azure Blob में PDF सहेजने की पूर्ण गाइड](./convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/)
+Aspose.HTML for Java का उपयोग करके HTML को PDF में बदलें और Azure Blob स्टोरेज में सुरक्षित रूप से सहेजें।
 
 ### [Markdown को PDF में बदलना (Java)](./create-pdf-from-markdown-using-aspose-html-converter-java/)
-### [Java में HTML से मार्कडाउन बनाएं – चरण‑दर‑चरण रूपांतरण गाइड](./create-markdown-from-html-in-java-step-by-step-conversion-gu/)
+### [Java में HTML से मार्कडाउन बनाएं – चरण‑दर‑स्टेप रूपांतरण गाइड](./create-markdown-from-html-in-java-step-by-step-conversion-gu/)
 Aspose.HTML for Java का उपयोग करके HTML को मार्कडाउन में बदलने की प्रक्रिया सीखें। विस्तृत चरण‑दर‑चरण गाइड।
 
-### [Java में HTML को Markdown में बदलें – चरण‑दर‑चरण गाइड](./convert-html-to-markdown-in-java-step-by-step-guide/)
+### [Java में HTML को Markdown में बदलें – चरण‑दर‑स्टेप गाइड](./convert-html-to-markdown-in-java-step-by-step-guide/)
 Aspose.HTML for Java का उपयोग करके HTML को Markdown में बदलें। सरल चरण‑दर‑चरण गाइड के साथ सीखें।
 
 ### [Aspose.HTML के साथ HTML से Markdown बनाएं – पूर्ण जावा गाइड](./create-markdown-from-html-with-aspose-html-complete-java-gui/)
@@ -211,7 +211,7 @@ Java में Aspose.HTML का उपयोग करके HTML को PDF �
 ### [HTML से PDF ट्यूटोरियल: जावा के साथ वेब पेज को PDF में बदलें](./html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 जावा में Aspose.HTML का उपयोग करके वेब पेज को आसानी से PDF फ़ाइल में परिवर्तित करें।
 
-### [Java में HTML को Markdown में बदलते समय ऑफ़सेट कैसे सेट करें](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
+### [Java में HTML को PDF में बदलते समय ऑफ़सेट कैसे सेट करें](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
 Aspose.HTML for Java का उपयोग करके HTML को Markdown में बदलते समय ऑफ़सेट सेट करने की प्रक्रिया सीखें।
 ### [Java में Markdown से PDF बनाना – चरण‑दर‑स्टेप गाइड](./how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 Aspose.HTML for Java का उपयोग करके Markdown को PDF में बदलें। आसान चरण‑दर‑स्टेप निर्देशों के साथ।
@@ -232,7 +232,7 @@ Aspose.HTML for Java के साथ पेज आकार सेटिंग�
 ### [Java में Aspose.HTML का उपयोग करके HTML PDF ट्यूटोरियल कैसे फॉलो करें](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 Aspose.HTML के साथ Java में HTML से PDF रूपांतरण ट्यूटोरियल को चरण‑दर‑चरण अनुसरण करने का मार्गदर्शन।
 ### [Aspose HTML के साथ PDF पेज आकार सेट करें – पूर्ण Java गाइड](./set-pdf-page-size-with-aspose-html-full-java-guide/)
-Aspose HTML का उपयोग करके Java में PDF पेज आकार को कस्टमाइज़ करने की पूरी प्रक्रिया सीखें।
+Aspose.HTML का उपयोग करके Java में PDF पेज आकार को कस्टमाइज़ करने की पूरी प्रक्रिया सीखें।
 ### [HTML को Markdown में बदलना – पूर्ण C# गाइड](./convert-html-to-markdown-complete-c-guide/)
 ### [HTML को PDF ट्यूटोरियल: Java में एक लाइन में HTML को PDF में बदलें](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
 एक लाइन में Java में HTML को PDF में बदलें। Aspose.HTML के साथ तेज़ और सरल रूपांतरण सीखें।
@@ -290,6 +290,7 @@ Java में Aspose.HTML का उपयोग करके HTML को Markd
 ### [Java के साथ HTML को PDF में बदलें – PDF, PNG, DOCX और Markdown के लिए पूर्ण गाइड](./convert-html-to-pdf-with-java-full-guide-to-pdf-png-docx-mar/)
 
 ### [जावा थ्रेड पूल ट्यूटोरियल – कई HTML फ़ाइलों को PDF में बदलें](./java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
+``` 
 
 ### [MHTML को PDF में बदलते समय इमेज एम्बेड कैसे करें – Aspose गाइड](./how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/)
 MHTML फ़ाइल को PDF में बदलते समय इमेज को सही ढंग से एम्बेड करने के चरण‑दर‑चरण निर्देश।
@@ -335,22 +336,8 @@ Aspose.HTML का उपयोग करके Java में समाना�
 ### [HTML को PDF ट्यूटोरियल – Java के साथ एक लाइन में HTML को PDF में बदलें](./html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/)
 एक ही कोड लाइन से Java में HTML को PDF में बदलने का तेज़ गाइड। सरल और प्रभावी रूपांतरण।
 
-### [HTML को Java थ्रेड्स के साथ PDF में बदलें – पूर्ण गाइड](./create-pdf-from-html-with-java-threads-full-guide/)
-Java थ्रेड्स का उपयोग करके HTML से PDF बनाने की पूरी गाइड। मल्टी‑थ्रेडेड रूपांतरण के लिए चरण‑दर‑चरण निर्देश।
-### [html to pdf java: वेबपेज को PDF में एक लाइन में बदलने का पूर्ण गाइड](./html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/)
-
-### [Java के साथ A4 आकार का PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](./create-pdf-a4-size-with-java-full-step-by-step-guide/)
-Java में Aspose.HTML का उपयोग करके A4 आकार का PDF बनाने की पूरी प्रक्रिया सीखें।
-
-### [जावा में समानांतर HTML से PDF रूपांतरण के लिए Aspose का उपयोग कैसे करें](./how-to-use-aspose-for-parallel-html-to-pdf-conversion-in-jav/)
-जावा में Aspose.HTML का उपयोग करके कई HTML फ़ाइलों को एक साथ PDF में बदलने की चरण‑दर‑चरण प्रक्रिया सीखें।
-
-### [Java में HTML को PDF में बदलना – समानांतर थ्रेड पूल गाइड](./convert-html-to-pdf-in-java-parallel-thread-pool-guide/)
-Aspose.HTML for Java का उपयोग करके समानांतर थ्रेड पूल के साथ तेज़ HTML‑to‑PDF रूपांतरण कैसे करें, सीखें।
-
-### [HTML को PDF ट्यूटोरियल – Aspose के साथ Java में HTML को PDF में बदलें](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-in-java/)
-### [HTML को PDF ट्यूटोरियल – जावा में HTML को PDF में चरण‑दर‑चरण बदलें](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/)
-Aspose.HTML के साथ जावा में HTML को PDF में चरण‑दर‑चरण बदलें। उच्च‑गुणवत्ता वाले PDF बनाने के लिए गाइड।
+### [HTML को PDF ट्यूटोरियल – Java के साथ HTML को PDF में बदलें – चरण‑दर‑चरण गाइड](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-step/)
+Aspose.HTML के साथ Java में HTML को PDF में चरण‑दर‑चरण बदलें। उच्च‑गुणवत्ता वाले PDF बनाने के लिए गाइड।
 
 ### [Java में HTML को PDF में बदलें – समानांतर बैच गाइड](./convert-html-to-pdf-with-java-parallel-batch-guide/)
 Java में Aspose.HTML का उपयोग करके समानांतर बैच प्रोसेसिंग के साथ कई HTML फ़ाइलों को PDF में तेज़ी से बदलें।
@@ -361,7 +348,7 @@ Java में Aspose.HTML का उपयोग करके समाना�
 
 ### [सभी CPU कोर का उपयोग करके समानांतर HTML‑to‑PDF बैच रूपांतरण](./use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/)
 ### [Aspose HTML for Java के साथ HTML को PDF में बदलें – पूर्ण गाइड](./convert-html-to-pdf-with-aspose-html-for-java-full-guide/)
-### [HTML को PDF ट्यूटोरियल: एक‑लाइन Aspose कनवर्टर](./html-to-pdf-tutorial-one-line-aspose-converter/)
+### [HTML को PDF ट्यूटोरियल – एक‑लाइन Aspose कनवर्टर](./html-to-pdf-tutorial-one-line-aspose-converter/)
 ### [Java में HTML को PDF में बदलें – समानांतर बैच रूपांतरण गाइड](./convert-html-to-pdf-in-java-parallel-batch-conversion-guide/)
 ### [Java में HTML को Markdown में बदलें – पूर्ण प्रोग्रामिंग गाइड](./convert-html-to-markdown-in-java-complete-programming-guide/)
 ### [HTML से PDF ट्यूटोरियल: Java में HTML को PDF में बदलें](./html-to-pdf-tutorial-convert-html-to-pdf-in-java/)
@@ -405,7 +392,7 @@ Aspose.HTML के साथ C# में HTML फ़ाइल को PDF मे
 स्थानीय HTML फ़ाइल को PDF में बदलने के लिए Aspose.HTML for Java का पूर्ण चरण‑दर‑चरण मार्गदर्शन।
 
 ### [Aspose HTML कनवर्टर के साथ जावा में HTML को PDF में बदलें – पूर्ण गाइड](./convert-html-to-pdf-with-aspose-html-converter-in-java-compl/)
-Aspose HTML कनवर्टर का उपयोग करके जावा में HTML को PDF में बदलने की पूरी प्रक्रिया सीखें।
+Aspose.HTML कनवर्टर का उपयोग करके जावा में HTML को PDF में बदलने की पूरी प्रक्रिया सीखें।
 
 ### [HTML को PDF ट्यूटोरियल: Java के साथ HTML को PDF में बदलें](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
 
@@ -424,6 +411,8 @@ Aspose.HTML का उपयोग करके C# में HTML को PDF म
 
 ### [Java में Aspose.HTML के साथ HTML से PDF कैसे बनाएं](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Aspose.HTML के साथ जावा में HTML से PDF कैसे बनाएं – एक पूर्ण गाइड जो आपको दिखाता है कि HTML को PDF में कैसे बदलें, जिसमें HTML से PDF जावा और HTML से PDF जनरेट करना शामिल है।
+
+### [Create PDF from HTML in Java with Aspose.HTML – step‑by‑step guide](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
@@ -454,3 +443,6 @@ A: हाँ। आप सहेजने से पहले `PdfSaveOptions` �
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### [C# में SVG को PNG में बदलना और HTML को Word में रूपांतरण कैसे करें](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
+C# में SVG को PNG में बदलें और HTML को Word दस्तावेज़ में रूपांतरित करें। Aspose.HTML के साथ आसान चरण‑दर‑स्टेप गाइड।
