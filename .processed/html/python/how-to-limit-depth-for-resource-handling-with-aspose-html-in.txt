@@ -1,0 +1,7 @@
+Title: How to limit depth for resource handling with Aspose.HTML in Python
+Slug: how-to-limit-depth-for-resource-handling-with-aspose-html-in
+Category: general
+ProcessedDate: 2026-12-19T17:47:33.350726
+SourceRepo: AI Search API
+Keywords: how to limit depth
+PRNumber: 343
