@@ -1,0 +1,7 @@
+Title: How to create sandbox rendering environment for HTML rendering in Java
+Slug: how-to-create-sandbox-rendering-environment-for-html-renderi
+Category: configuring-environment
+ProcessedDate: 2026-12-19T17:08:16.314082
+SourceRepo: AI Search API
+Keywords: create sandbox rendering environment
+PRNumber: 342
