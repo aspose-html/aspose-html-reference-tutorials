@@ -68,9 +68,9 @@ Aspose.HTML สำหรับ .NET นำเสนอวิธีการง�
 เรียนรู้วิธีแปลงไฟล์ DOCX เป็น PNG ด้วย C# อย่างละเอียด พร้อมขั้นตอนและตัวอย่างโค้ด
 ### [เรนเดอร์ HTML เป็น PNG ใน C# – คู่มือขั้นตอนต่อขั้นตอน](./render-html-to-png-in-c-step-by-step-guide/)
 เรียนรู้วิธีแปลง HTML เป็นรูปภาพ PNG ด้วย C# โดยใช้ Aspose.HTML สำหรับ .NET อย่างละเอียด
-### [สร้าง PNG จาก HTML ด้วย C# – คู่มือขั้นตอนโดยขั้นตอน](./create-png-from-html-in-c-step-by-step-guide/)
-### [สร้าง PNG จาก HTML ด้วย C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./create-png-from-html-in-c-complete-programming-guide/)
-เรียนรู้วิธีแปลง HTML เป็นไฟล์ PNG อย่างละเอียดด้วย C# พร้อมขั้นตอนและตัวอย่างโค้ดครบถ้วน
+### [สร้าง PNG จาก HTML ใน C# – คู่มือขั้นตอนโดยขั้นตอน](./create-png-from-html-in-c-step-by-step-guide/)
+### [สร้าง PNG จาก HTML ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./create-png-from-html-in-c-complete-programming-guide/)
+เรียนรู้วิธีแปลง HTML เป็นไฟล์ PNG อย่างละเอียดด้วย C# พร้อมตัวอย่างโค้ดครบถ้วน
 ### [เรนเดอร์ HTML เป็น PNG ด้วย C# – คู่มือเต็มขั้นตอน](./render-html-to-png-in-c-complete-step-by-step-guide/)
 เรียนรู้วิธีแปลง HTML เป็นไฟล์ PNG อย่างละเอียดด้วย C# ผ่านขั้นตอนที่ชัดเจนและตัวอย่างโค้ด
 ### [แปลงเอกสารเป็น PNG – คู่มือ C# ฉบับสมบูรณ์](./convert-document-to-png-complete-c-guide/)
@@ -94,6 +94,11 @@ Aspose.HTML สำหรับ .NET นำเสนอวิธีการง�
 ### [แปลง HTML เป็น PNG – คู่มือ C# เต็มรูปแบบพร้อมการส่งออก ZIP](./convert-html-to-png-full-c-guide-with-zip-export/)
 เรียนรู้วิธีแปลง HTML เป็นไฟล์ PNG และบีบอัดเป็นไฟล์ ZIP ด้วย C# อย่างละเอียด
 ### [วิธีเปิดใช้งาน Antialiasing – แปลง HTML เป็น PNG ใน C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
+เรียนรู้วิธีเปิดใช้งาน Antialiasing เพื่อให้ภาพ PNG ที่แปลงจาก HTML มีความคมชัดและลื่นไหล
+### [วิธีเปิดใช้งาน Antialiasing – ส่งออกเอกสารเป็นรูปภาพด้วย C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
+เรียนรู้วิธีเปิดใช้งาน Antialiasing เพื่อให้ภาพที่ส่งออกจากเอกสารมีความคมชัดและลื่นไหลใน C#
+### [วิธีเปิดใช้งาน Antialiasing ขณะเรนเดอร์ HTML เป็น PNG ใน C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+เรียนรู้วิธีเปิดใช้งาน Antialiasing ขณะเรนเดอร์ HTML เป็น PNG ด้วย C# เพื่อให้ภาพคมชัดและลื่นไหล
 ### [วิธีปิดการใช้งาน Antialiasing เมื่อแปลง HTML เป็น PNG](./how-to-disable-antialiasing-when-converting-html-to-png/)
 เรียนรู้วิธีปิดการใช้งาน Antialiasing เพื่อให้ภาพ PNG ที่แปลงจาก HTML มีความคมชัดและลื่นไหล
 ### [วิธีแปลง HTML เป็น PNG ด้วย Aspose.HTML – คู่มือทีละขั้นตอน](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)

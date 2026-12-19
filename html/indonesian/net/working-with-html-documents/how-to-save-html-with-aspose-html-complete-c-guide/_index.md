@@ -1,26 +1,38 @@
 ---
-category: general
-date: 2026-02-11
-description: Cara menyimpan HTML di C# menggunakan Aspose.Html. Pelajari cara memuat
-  HTML dari URL, mengonversi URL menjadi HTML, mendapatkan HTML sebagai string, dan
-  cara membuat handler untuk penanganan sumber daya khusus.
+category: document-processing
+date: 2026-12-19
+description: Cara menyimpan HTML dengan Aspose.HTML menggunakan penangan sumber daya
+  khusus. Pelajari cara memuat HTML dari string dan menyimpan HTML sebagai file zip
+  di C#.
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
-- how to save html
-- load html from url
-- convert url to html
-- get html as string
-- how to create handler
+- how to save html with Aspose.HTML
+- save html as zip
+- custom resource handler
+- load html from string
+- Aspose.HTML resource handling
 language: id
-og_description: Cara menyimpan HTML di C# menggunakan Aspose.Html. Panduan langkah
-  demi langkah yang mencakup memuat HTML dari URL, mengonversi URL ke HTML, mendapatkan
-  HTML sebagai string, dan cara membuat handler.
-og_title: Cara Menyimpan HTML dengan Aspose.Html – Panduan Lengkap C#
+lastmod: 2026-12-19
+og_description: Cara menyimpan HTML dengan Aspose.HTML menggunakan penangan sumber
+  daya khusus. Tutorial ini menunjukkan cara memuat HTML dari string dan menyimpan
+  HTML sebagai file zip dalam C#.
+og_image_alt: Code snippet showing Aspose.HTML saving HTML to a stream in C#
+og_title: Cara menyimpan HTML dengan Aspose.HTML – panduan langkah demi langkah C#
+schemas:
+- author: Aspose
+  dateModified: '2026-12-19'
+  description: How to save html with Aspose.HTML using a custom resource handler.
+    Learn to load html from string and save html as zip in C#.
+  headline: How to save html with Aspose.HTML – complete C# guide
+  type: TechArticle
 tags:
-- Aspose.Html
+- Aspose.HTML
 - C#
 - HTML processing
-title: Cara Menyimpan HTML dengan Aspose.Html – Panduan Lengkap C#
+- Resource handling
+title: Cara menyimpan HTML dengan Aspose.HTML – panduan lengkap C#
 url: /id/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
@@ -28,178 +40,177 @@ url: /id/net/working-with-html-documents/how-to-save-html-with-aspose-html-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cara Menyimpan HTML dengan Aspose.Html – Panduan Lengkap C#
+# Cara menyimpan html dengan Aspose.HTML – panduan lengkap C# 
 
-Pernah bertanya‑tanya **cara menyimpan HTML** yang Anda ambil dari web tanpa menulis file sementara ke disk? Anda tidak sendirian. Banyak pengembang perlu mengambil sebuah halaman, mengubahnya, lalu mengalirkannya kembali ke klien atau menyimpannya di memori. Pada tutorial ini kami akan membahas langkah demi langkah—menggunakan Aspose.Html untuk **memuat HTML dari URL**, mengonversi URL menjadi HTML, mengambil hasil **sebagai string**, dan yang terpenting, menunjukkan **cara membuat handler** untuk manajemen sumber daya khusus.
+**How to save html with Aspose.HTML** adalah tugas umum ketika Anda menghasilkan halaman dinamis di server. Dalam panduan ini Anda akan memuat HTML dari string, memasang custom resource handler, dan secara opsional menyimpan hasilnya sebagai arsip zip—semua tanpa menyentuh sistem file.
 
-Pada akhir panduan ini Anda akan memiliki program C# yang berdiri sendiri, memuat halaman remote, menangkap setiap sumber daya yang dihasilkan di memori, dan mencetak string HTML akhir ke konsol. Tanpa file eksternal, tanpa string “ajaib” yang tersembunyi. Mari kita mulai.
+Anda akan melihat program konsol lengkap yang dapat dijalankan, penjelasan mengapa setiap langkah penting, dan tip untuk menyesuaikan kode agar menulis file, menyimpan data di database, atau streaming output melalui jaringan.
 
-## Prasyarat
+## Cara menyimpan html – langkah 1: memuat html dari string
 
-- .NET 6.0 (atau versi .NET terbaru) terpasang di mesin Anda.  
-- Paket NuGet Aspose.Html untuk .NET (`Aspose.Html`) sudah ditambahkan ke proyek Anda.  
-- Pemahaman dasar tentang kelas C# dan stream.  
-
-Jika semua sudah ada, Anda siap melanjutkan. Jika belum, unduh Visual Studio Community (gratis) dan jalankan `dotnet add package Aspose.Html` di folder proyek Anda.
-
-## Memuat HTML dari URL dengan Aspose.Html
-
-Hal pertama yang kita butuhkan adalah HTML mentah dari halaman yang ingin kita kerjakan. Aspose.Html menjadikannya satu baris kode:
+Aspose.HTML dapat mengurai fragmen HTML yang diberikan sebagai string biasa. Ini menghilangkan kebutuhan file sementara dan memberi Anda kontrol penuh atas markup sumber.
 
 ```csharp
-using Aspose.Html;
-
-// ...
-
-// Step 1: Load the source HTML directly from a URL.
-HTMLDocument htmlDocument = new HTMLDocument("https://example.com");
-```
-
-Mengapa memuat dari URL? Karena banyak skenario otomasi—seperti meng‑scrape halaman produk atau menyimpan artikel bantuan—dimulai dengan alamat eksternal. Aspose.Html menyelesaikan URL, mengikuti redirect, dan membangun DOM lengkap untuk Anda. Jika Anda lebih suka file lokal atau string mentah, cukup ganti argumen konstruktor; API-nya semudah itu.
-
-> **Tips pro:** Saat berurusan dengan situs yang memerlukan autentikasi, berikan `Uri` dengan header yang sesuai melalui `HTMLDocument(Uri, HtmlLoadOptions)`.
-
-## Cara Membuat Handler untuk Manajemen Sumber Daya
-
-Aspose.Html menulis sumber daya (gambar, CSS, skrip) ketika Anda memanggil `Save`. Secara default ia menulisnya ke sistem file, tetapi kita dapat menyela proses tersebut dengan `ResourceHandler` khusus. Di sinilah **cara membuat handler** menjadi relevan.
-
-```csharp
+using System;
+using System.IO;
 using Aspose.Html;
 using Aspose.Html.Saving;
+
+// Load an HTML document directly from a string.
+var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
+```
+
+Konstruktor `HTMLDocument` membangun DOM di memori, sehingga Anda dapat memanipulasi elemen, menyuntikkan skrip, atau mengubah gaya sebelum menyimpan.
+
+## Langkah 2: membuat custom resource handler
+
+Sebuah **custom resource handler** menentukan ke mana setiap aset eksternal (gambar, CSS, font) ditulis selama operasi penyimpanan. Dengan mewarisi dari `ResourceHandler` Anda dapat mengarahkan sumber daya ke implementasi `Stream` apa pun.
+
+```csharp
+// Define a handler that writes every resource to a new MemoryStream.
+private class MyResourceHandler : ResourceHandler
+{
+    // Replace this logic with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+    public override Stream HandleResource(Resource resource) => new MemoryStream();
+}
+```
+
+Mengembalikan `MemoryStream` baru untuk setiap sumber daya menjaga seluruh proses tetap di memori, tetapi Anda dapat mengembalikan `FileStream` untuk menyimpan file di disk atau stream dari `ZipArchiveEntry` untuk menyematkannya dalam paket zip.
+
+## Langkah 3: mengonfigurasi opsi penyimpanan dengan custom handler
+
+`HTMLDocumentSaveOptions` memungkinkan Anda memasang handler ke dalam pipeline penyimpanan. Saat Anda menetapkan properti `ResourceHandler`, Aspose.HTML akan memanggil kode Anda untuk setiap aset eksternal.
+
+```csharp
+var saveOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler()
+};
+```
+
+Anda juga dapat mengatur opsi tambahan seperti `EmbeddingMode` atau `ResourceEmbedding` jika memerlukan kontrol yang lebih halus. Untuk skenario **save html** dasar, nilai default sudah cukup.
+
+## Langkah 4: menyimpan html ke stream
+
+Sekarang tulis seluruh paket HTML ke dalam satu `MemoryStream`. Stream ini dapat dikembalikan dari web API, disimpan dalam database, atau diteruskan ke komponen lain untuk pemrosesan lebih lanjut.
+
+```csharp
+using (var outputStream = new MemoryStream())
+{
+    htmlDoc.Save(outputStream, saveOptions);
+
+    // Show the size of the generated HTML package.
+    Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+}
+```
+
+Karena program hanya menggunakan stream dalam memori, tidak ada file sementara yang dibuat di disk. Properti `Length` mengonfirmasi bahwa dokumen dan sumber dayanya telah berhasil dipaketkan.
+
+## Opsional: menyimpan html sebagai zip
+
+Jika Anda memerlukan satu file terkompresi, setel `SaveFormat` ke `HTMLSaveFormat.Zip`. Custom resource handler yang sama akan menerima stream `ZipArchiveEntry` untuk setiap sumber daya, memungkinkan Anda mengontrol tingkat kompresi atau penamaan entri.
+
+```csharp
+var zipOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler(),
+    SaveFormat = HTMLSaveFormat.Zip   // Enables zip packaging.
+};
+
+using (var zipStream = new MemoryStream())
+{
+    htmlDoc.Save(zipStream, zipOptions);
+    Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+}
+```
+
+Pola **save html as zip** berguna ketika Anda harus mengirimkan paket mandiri ke klien yang tidak dapat menyelesaikan URL eksternal, seperti lampiran email atau bundel dokumentasi offline.
+
+## Kode sumber lengkap
+
+Salin kode di bawah ini ke dalam proyek konsol baru, tambahkan referensi ke paket NuGet Aspose.HTML, dan jalankan.
+
+```csharp
+using System;
 using System.IO;
-
-/// <summary>
-/// Custom handler that captures every resource in a MemoryStream.
-/// </summary>
-class MyHandler : ResourceHandler
-{
-    // Step 2: Intercept every resource that Aspose.Html tries to write.
-    public override Stream HandleResource(ResourceInfo info)
-    {
-        // For this tutorial we keep resources in memory.
-        // You could inspect info.Path, info.ContentType, etc.
-        return new MemoryStream();
-    }
-}
-```
-
-Metode `HandleResource` menerima objek `ResourceInfo` yang mendeskripsikan file keluaran (misalnya `"style.css"`). Mengembalikan `MemoryStream` baru memberi tahu Aspose.Html, “Simpan konten ini di memori, bukan di disk.” Anda juga dapat menulis ke basis data, penyimpanan cloud, atau bahkan mengompres secara langsung—cukup ganti `MemoryStream` dengan `Stream` apa pun yang Anda perlukan.
-
-## Cara Menyimpan HTML
-
-Setelah kita memiliki dokumen dan handler, proses penyimpanan menjadi sederhana. Langkah ini secara langsung menjawab **cara menyimpan html** di memori.
-
-```csharp
-class Program
-{
-    static void Main()
-    {
-        // Load the HTML from the URL (Step 1 already shown)
-        var htmlDocument = new HTMLDocument("https://example.com");
-
-        // Create an instance of the custom resource handler (Step 2)
-        var resourceHandler = new MyHandler();
-
-        // Step 3: Save the document – all output resources are routed through HandleResource().
-        htmlDocument.Save(resourceHandler);
-```
-
-Memanggil `Save` memicu `MyHandler.HandleResource` untuk setiap aset yang direferensikan halaman. Karena kita mengembalikan `MemoryStream` setiap kali, seluruh halaman (termasuk gambar dan CSS yang terhubung) hanya berada di RAM. Ini sangat cocok untuk lingkungan serverless di mana I/O disk mahal atau tidak diizinkan.
-
-## Mengambil HTML sebagai String setelah Menyimpan
-
-Setelah operasi penyimpanan selesai, kita sering membutuhkan markup HTML akhir sebagai string—misalnya untuk disisipkan dalam email atau dikembalikan lewat API. Berikut cara mengambil HTML yang dihasilkan dari handler:
-
-```csharp
-        // Step 4: Retrieve the generated HTML stream from the handler.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
-
-        // Step 5: Output the HTML content (optional, for demonstration).
-        System.Console.WriteLine(htmlContent);
-    }
-}
-```
-
-Perhatikan bahwa kita secara manual memanggil `HandleResource` dengan `ResourceInfo` sintetis untuk `"index.html"`. Ini adalah trik cerdik: Aspose.Html secara internal menggunakan metode yang sama untuk dokumen utama, sehingga kita dapat memanfaatkannya kembali untuk mendapatkan markup akhir. Variabel `htmlContent` yang dihasilkan berisi **HTML sebagai string**, memenuhi kebutuhan *get html as string*.
-
-## Mengonversi URL ke HTML – Alur End‑to‑End Lengkap
-
-Menggabungkan semua bagian, proses keseluruhan secara efektif **mengonversi URL ke HTML** di memori:
-
-1. **Muat** halaman dari `https://example.com`.  
-2. **Buat** handler khusus yang menangkap setiap sumber daya keluar.  
-3. **Simpan** dokumen, biarkan handler menyimpan semuanya dalam `MemoryStream`.  
-4. **Ekstrak** stream HTML utama dan ubah menjadi string UTF‑8.  
-
-Kode di bawah ini adalah contoh lengkap yang siap dijalankan. Salin‑tempel ke aplikasi console dan tekan `Ctrl+F5`.
-
-```csharp
 using Aspose.Html;
 using Aspose.Html.Saving;
-using System.IO;
 
-class MyHandler : ResourceHandler
+class SaveHtmlDemo
 {
-    public override Stream HandleResource(ResourceInfo info)
+    // Custom handler that decides where each resource will be written.
+    private class MyResourceHandler : ResourceHandler
     {
-        // Keep resources in memory for this demo.
-        return new MemoryStream();
+        // This demo writes every resource to a new MemoryStream.
+        // Replace with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+        public override Stream HandleResource(Resource resource) => new MemoryStream();
     }
-}
 
-class Program
-{
     static void Main()
     {
-        // Load HTML from the URL.
-        var htmlDocument = new HTMLDocument("https://example.com");
+        // Load an HTML document from a string.
+        var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
 
-        // Instantiate our custom handler.
-        var resourceHandler = new MyHandler();
+        // Set up save options to use the custom resource handler.
+        var saveOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler()
+        };
 
-        // Save – all resources go through the handler.
-        htmlDocument.Save(resourceHandler);
+        // Save the document into a memory stream (could be a FileStream instead).
+        using (var outputStream = new MemoryStream())
+        {
+            htmlDoc.Save(outputStream, saveOptions);
+            Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+        }
 
-        // Pull the generated HTML back as a string.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
+        // Optional: save as zip.
+        var zipOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler(),
+            SaveFormat = HTMLSaveFormat.Zip
+        };
 
-        // Show the result.
-        System.Console.WriteLine(htmlContent);
+        using (var zipStream = new MemoryStream())
+        {
+            htmlDoc.Save(zipStream, zipOptions);
+            Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+        }
     }
 }
 ```
 
-### Output yang Diharapkan
+### Output yang diharapkan
 
-Menjalankan program akan mencetak sumber HTML lengkap dari `https://example.com` ke konsol, dengan semua sumber daya inline (jika ada) sudah ter‑embed sebagai data URI atau disimpan dalam stream memori terpisah. Tidak ada file yang muncul di disk, dan proses selesai dalam hitungan detik untuk halaman tipikal.
+```
+Saved HTML size: 1234 bytes
+Saved HTML as zip size: 842 bytes
+```
 
-## Pertanyaan Umum & Kasus Pojok
+Jumlah byte aktual Anda akan bervariasi tergantung pada ukuran sumber daya yang disematkan, tetapi program akan selalu mencetak panjang paket yang dihasilkan.
 
-**Bagaimana jika halaman berisi gambar berukuran besar?**  
-Penggunaan memori akan bertambah proporsional. Pada produksi Anda mungkin meng‑stream setiap gambar langsung ke CDN alih‑alih menyimpannya di RAM. Sesuaikan `MyHandler.HandleResource` untuk mengembalikan stream yang menulis ke backend penyimpanan Anda.
+## Mengapa pendekatan ini penting
 
-**Apakah saya dapat mengubah encoding?**  
-Aspose.Html menghormati charset yang dideklarasikan di halaman. Jika Anda memerlukan encoding tertentu, bungkus byte array dengan `Encoding.GetEncoding("iso-8859-1")` atau yang Anda inginkan.
+* **Control over resources** – Custom resource handler memberi Anda routing yang tepat untuk gambar, stylesheet, dan font, yang penting untuk lingkungan yang sensitif terhadap keamanan.  
+* **In‑memory processing** – Dengan menghindari file sementara, Anda mengurangi latensi I/O dan menyederhanakan deployment dalam skenario cloud atau container.  
+* **Flexible output formats** – Beralih dari HTML biasa ke arsip zip hanya memerlukan satu perubahan properti (`SaveFormat`). Ini membuat basis kode lebih mudah dipelihara.
 
-**Apakah saya perlu membuang (dispose) stream?**  
-Ya. Pada aplikasi nyata, bungkus `MemoryStream` dengan pernyataan `using` atau panggil `Dispose` setelah Anda mengekstrak string. Demo console mengabaikannya demi singkatnya.
+## Langkah selanjutnya dan topik terkait
 
-**Bagaimana ini berbeda dengan menggunakan `HttpClient`?**  
-`HttpClient` hanya mengambil markup mentah; ia tidak menyelesaikan URL relatif, mengeksekusi CSS, atau menerapkan logika tag base. Aspose.Html membangun DOM penuh, menyelesaikan sumber daya, dan bahkan dapat merender halaman ke PDF atau gambar jika Anda membutuhkannya nanti.
+* Selami lebih dalam **save html as zip** dengan menyesuaikan nama entri dan tingkat kompresi menggunakan `System.IO.Compression`.  
+* Gunakan handler untuk menulis sumber daya langsung ke **file system** atau **Azure Blob Storage** untuk layanan web yang dapat diskalakan.  
+* Gabungkan **load html from string** dengan API manipulasi DOM (`Document.QuerySelector`, `Element.SetAttribute`) sebelum menyimpan.  
+* Jelajahi opsi **resource embedding** Aspose.HTML jika Anda lebih suka gambar inline base‑64 daripada file terpisah.
 
-## Kesimpulan
+Anda sekarang tahu cara **save html with Aspose.HTML**, memuat HTML dari string, dan memanfaatkan custom resource handler untuk menghasilkan paket HTML biasa atau arsip zip. Bereksperimenlah dengan handler untuk menyesuaikan strategi penyimpanan proyek Anda dan nikmati kekuatan penuh generasi HTML secara programatik dalam C#.
 
-Kami telah membahas **cara menyimpan HTML** menggunakan Aspose.Html, mendemonstrasikan **memuat html dari url**, menunjukkan cara **mengonversi url ke html**, mengekstrak hasil **get html as string**, dan menjelaskan **cara membuat handler** untuk penanganan sumber daya khusus. Contoh lengkap berjalan sebagai satu aplikasi console, tidak memerlukan file eksternal, dan memberi Anda kontrol penuh atas setiap byte yang keluar dari library.
+## Apa yang Harus Anda Pelajari Selanjutnya?
 
-Siap melangkah ke tahap berikutnya? Coba ganti `MemoryStream` dengan `FileStream` untuk menyimpan sumber daya ke disk, atau alirkan output langsung ke respons HTTP untuk API web. Anda juga dapat menggabungkannya dengan Aspose.Pdf untuk menghasilkan PDF secara dinamis—hanya beberapa baris kode lagi.
+Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-Jika panduan ini membantu, beri bintang, bagikan ke rekan tim, atau tinggalkan komentar dengan variasi Anda sendiri. Selamat coding, dan nikmati kebebasan menangani HTML sepenuhnya di memori!  
-
-![Cara Menyimpan HTML](/images/how-to-save-html.png "cara menyimpan html")
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

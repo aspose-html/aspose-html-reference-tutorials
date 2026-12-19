@@ -52,7 +52,6 @@ Pelajari cara merender HTML menjadi gambar PNG menggunakan Aspose.HTML untuk .NE
 Pelajari cara mengonversi HTML menjadi gambar PNG menggunakan C# dengan Aspose.HTML dalam panduan langkah demi langkah.
 ### [Buat PNG dari HTML di C# – Render HTML ke PNG](./create-png-from-html-in-c-render-html-to-png/)
 Pelajari cara mengonversi HTML menjadi gambar PNG menggunakan C# dengan Aspose.HTML.
-
 ### [Buat PNG dari HTML di C# menggunakan Aspose.HTML](./create-png-from-html-in-c-using-aspose-html/)
 Pelajari cara mengonversi HTML menjadi gambar PNG menggunakan Aspose.HTML dengan C# dalam tutorial langkah demi langkah.
 ### [Cara Mengaktifkan Antialiasing Saat Mengonversi DOCX ke PNG/JPG](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
@@ -99,6 +98,8 @@ Pelajari cara membuat dokumen HTML menggunakan C# dan merendernya ke PNG dengan 
 Pelajari cara mengonversi HTML menjadi PNG secara lengkap menggunakan C# dan mengekspor hasilnya ke arsip ZIP dengan Aspose.HTML.
 ### [Cara Mengaktifkan Antialiasing – Render HTML ke PNG dalam C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
 Pelajari cara mengaktifkan antialiasing saat merender HTML menjadi PNG menggunakan C# dengan Aspose.HTML.
+### [Cara Mengaktifkan Antialiasing saat Merender HTML ke PNG di C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+Pelajari cara mengaktifkan antialiasing untuk meningkatkan kualitas gambar PNG saat merender HTML menggunakan Aspose.HTML di C#.
 ### [Cara Menonaktifkan Antialiasing Saat Mengonversi HTML ke PNG](./how-to-disable-antialiasing-when-converting-html-to-png/)
 Pelajari cara menonaktifkan antialiasing untuk meningkatkan kontrol kualitas gambar PNG saat mengonversi HTML menggunakan Aspose.HTML.
 ### [Cara Merender HTML ke PNG dengan Aspose.HTML – Panduan Langkah demi Langkah](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)

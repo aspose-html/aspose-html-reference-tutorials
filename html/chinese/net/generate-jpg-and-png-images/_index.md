@@ -51,6 +51,8 @@ Aspose.HTML for .NET 提供了一种将 HTML 转换为图像的简单方法。�
 使用 Aspose.HTML 在 C# 中将 HTML 转换为 PNG 的详细指南。
 
 ### [如何在将 DOCX 转换为 PNG/JPG 时启用抗锯齿](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+### [如何在 C# 中渲染 HTML 为 PNG 时启用抗锯齿](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+了解在 C# 使用 Aspose.HTML 渲染 HTML 为 PNG 时如何启用抗锯齿以提升图像质量。
 ### [使用 C# 将 docx 转换为 png 并创建 zip 存档教程](./convert-docx-to-png-create-zip-archive-c-tutorial/)
 ### [使用 C# 将 HTML 转换为 PNG – 步骤指南](./create-png-from-html-in-c-step-by-step-guide/)
 ### [使用 Aspose.HTML 从 HTML 创建 PNG – 完整指南](./create-png-from-html-with-aspose-html-complete-guide/)

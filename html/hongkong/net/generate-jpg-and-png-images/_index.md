@@ -91,12 +91,11 @@ Aspose.HTML for .NET 提供了一種將 HTML 轉換為映像的簡單方法。�
 完整示範如何使用 Aspose.HTML for .NET 將 HTML 轉換為 PNG，並將結果打包為 ZIP 檔案。
 ### [在 C# 中將 HTML 渲染為 PNG 時啟用抗鋸齒的方法](./how-to-enable-antialiasing-render-html-to-png-in-c/)
 了解如何在使用 Aspose.HTML for .NET 時，於 C# 程式碼中啟用抗鋸齒，以提升 PNG 輸出品質。
+### [在 C# 中渲染 HTML 為 PNG 時啟用抗鋸齒的方法](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
 ### [在將 HTML 轉換為 PNG 時停用抗鋸齒的方法](./how-to-disable-antialiasing-when-converting-html-to-png/)
 了解如何在使用 Aspose.HTML for .NET 將 HTML 轉換為 PNG 時停用抗鋸齒，以提升圖像品質。
-### [使用 Aspose.HTML 將 HTML 渲染為 PNG 的逐步指南](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)
-本教學說明如何使用 Aspose.HTML 在 .NET 中將 HTML 內容渲染為 PNG 圖像，涵蓋設定與範例程式碼。
-### [使用 Aspose.HTML 在 C# 中將 HTML 轉換為 PNG 圖像 – 步驟說明指南](./create-png-from-html-in-c-step-by-step-guide/)
-學習如何使用 Aspose.HTML for .NET 在 C# 中將 HTML 轉換為 PNG 圖像，提供完整的步驟說明與範例程式碼。
+### [使用 Aspose.HTML 從 HTML 產生 PNG – 完整 C# 教學](./create-png-from-html-with-aspose-html-full-c-guide/)
+本教學示範如何使用 Aspose.HTML for .NET 以 C# 完整步驟將 HTML 轉換為 PNG 圖像。
 ### [將 docx 匯出為 png – 完整 C# 指南](./export-docx-as-png-complete-c-guide/)
 完整指南說明如何在 C# 中使用 Aspose.HTML for .NET 將 docx 轉換為 PNG 圖像，涵蓋設定、程式碼示例與最佳實踐。
 ### [使用 C# 匯出文件為圖像時啟用抗鋸齒](./how-to-enable-antialiasing-export-document-to-image-with-c/)

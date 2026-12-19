@@ -103,9 +103,8 @@ C#을 사용해 HTML 문서를 생성하고 고품질 PNG 이미지로 렌더링
 ### [HTML을 PNG로 변환 – ZIP 내보내기 포함 전체 C# 가이드](./convert-html-to-png-full-c-guide-with-zip-export/)
 HTML을 PNG 이미지로 변환하고 ZIP 파일로 내보내는 전체 C# 단계별 가이드를 제공합니다.
 ### [C#에서 HTML을 PNG로 렌더링할 때 안티앨리어싱 활성화 방법](./how-to-enable-antialiasing-render-html-to-png-in-c/)
-HTML을 PNG 이미지로 변환하면서 안티앨리어싱을 적용하는 단계별 가이드를 제공합니다.
+### [C#에서 HTML을 PNG로 렌더링할 때 안티앨리어싱 활성화 방법](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
 ### [HTML을 PNG로 변환할 때 안티앨리어싱 비활성화 방법](./how-to-disable-antialiasing-when-converting-html-to-png/)
-HTML을 PNG 이미지로 변환할 때 안티앨리어싱을 끄는 방법을 단계별로 안내합니다.
 ### [Aspose.HTML을 사용하여 HTML을 PNG로 렌더링하는 단계별 가이드](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)
 Aspose.HTML을 활용해 HTML을 PNG 이미지로 변환하는 방법을 단계별로 안내합니다.
 ### [DOCX를 PNG로 내보내기 – 완전 C# 가이드](./export-docx-as-png-complete-c-guide/)
@@ -152,7 +151,7 @@ C# 사용자 정의 리소스 핸들러를 사용해 Word 문서를 PNG 이미�
 C#을 사용해 Word 문서를 JPEG 이미지로 변환하는 전체 단계별 가이드를 제공합니다.
 ### [HTML을 PNG로 렌더링 – 완전 단계별 가이드](./render-html-to-png-complete-step-by-step-guide/)
 HTML을 PNG 이미지로 변환하는 전체 과정을 단계별로 안내합니다.
-### [Aspose.HTML을 사용하여 HTML에서 PNG 생성 – .NET 가이드](./create-png-from-html-with-aspose-html-net-guide/)
+### [Aspose.HTML을 사용하여 HTML에서 PNG 만들기 – .NET 가이드](./create-png-from-html-with-aspose-html-net-guide/)
 Aspose.HTML for .NET을 사용해 HTML을 PNG 이미지로 변환하는 방법을 단계별로 안내합니다.
 ### [Aspose.Html으로 HTML에서 PNG 생성 – 완전한 C# 가이드](./create-png-from-html-with-aspose-html-complete-c-guide/)
 Aspose.Html을 사용해 HTML을 PNG 이미지로 변환하는 전체 C# 가이드를 단계별로 안내합니다.
