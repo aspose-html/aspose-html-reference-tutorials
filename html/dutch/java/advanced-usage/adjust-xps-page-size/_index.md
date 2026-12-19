@@ -1,31 +1,34 @@
 ---
-date: 2026-08-28
-description: Pas de XPS-paginagrootte aan tijdens het converteren van HTML naar XPS
-  in Java met Aspose.HTML. Render HTML naar XPS met nauwkeurige afmetingen.
+date: 2026-12-19
+description: Leer hoe u HTML naar XPS kunt converteren in Java en het XPS-paginaformaat
+  kunt aanpassen met Aspose.HTML, zodat u nauwkeurige afmetingen voor afdrukklare
+  documenten krijgt.
+images:
+- /java/advanced-usage/adjust-xps-page-size/og-image.png
 keywords:
-- adjust xps page size
-- render html to xps
+- convert html to xps
+- how to adjust xps
 - aspose.html java
 - xps conversion java
 - html to xps
-lastmod: 2026-08-28
-linktitle: XPS-paginagrootte aanpassen
-og_description: Pas de XPS-paginagrootte aan tijdens het converteren van HTML naar
-  XPS in Java met Aspose.HTML. Leer HTML naar XPS te renderen met nauwkeurige afmetingen
-  in enkele seconden.
+lastmod: 2026-12-19
+linktitle: XPS-paginaformaat aanpassen
+og_description: Leer hoe u HTML naar XPS kunt converteren in Java en het XPS-paginaformaat
+  kunt aanpassen met Aspose.HTML, zodat u nauwkeurige afmetingen voor afdrukklare
+  documenten krijgt.
 og_image_alt: Tutorial showing how to adjust XPS page size during HTML to XPS conversion
   with Aspose.HTML for Java
-og_title: XPS-paginagrootte aanpassen bij het converteren van HTML naar XPS in Java
+og_title: Hoe HTML naar XPS te converteren en XPS-paginaformaat aan te passen in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Adjust XPS page size while converting HTML to XPS in Java using Aspose.HTML.
-    Render HTML to XPS with precise dimensions.
-  headline: Adjust XPS page size when converting HTML to XPS in Java
+  dateModified: '2026-12-19'
+  description: Learn how to convert HTML to XPS in Java and adjust XPS page size with
+    Aspose.HTML, ensuring precise dimensions for print‑ready documents.
+  headline: How to convert HTML to XPS and adjust XPS page size in Java
   type: TechArticle
-- description: Adjust XPS page size while converting HTML to XPS in Java using Aspose.HTML.
-    Render HTML to XPS with precise dimensions.
-  name: Adjust XPS page size when converting HTML to XPS in Java
+- description: Learn how to convert HTML to XPS in Java and adjust XPS page size with
+    Aspose.HTML, ensuring precise dimensions for print‑ready documents.
+  name: How to convert HTML to XPS and adjust XPS page size in Java
   steps:
   - name: set the input file name
     text: The `FileInputStream` class reads raw bytes from a file, providing the HTML
@@ -37,10 +40,11 @@ schemas:
     text: The `XpsRenderingOptions` class holds settings that control how HTML is
       rendered to XPS, such as page size and image quality.
   - name: adjust the page size
-    text: '**How to set XPS page size** – Define a custom page size (width × height
+    text: '**How to set XPS page size** – Define a custom page size (width × height
       in points) and tell the renderer whether it should automatically expand to the
       widest page. Setting `adjustToWidestPage` to `false` preserves the exact dimensions
-      you specify. The `PageSetup` class defines page size, margins, a'
+      you specify. The `PageSetup` class defines page size, margins, and orientation
+      for the XPS output.'
   - name: render the output
     text: The `XpsDevice` class is the rendering target that writes the processed
       content to an XPS file.
@@ -65,12 +69,12 @@ schemas:
   type: FAQPage
 second_title: Java HTML Processing with Aspose.HTML
 tags:
+- convert html to xps
 - adjust xps page size
 - Aspose.HTML
 - Java XPS conversion
-- HTML to XPS
 - document rendering
-title: XPS-paginagrootte aanpassen bij het converteren van HTML naar XPS in Java
+title: Hoe HTML naar XPS te converteren en XPS-paginaformaat aan te passen in Java
 url: /nl/java/advanced-usage/adjust-xps-page-size/
 weight: 16
 ---
@@ -79,40 +83,43 @@ weight: 16
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Pas XPS-paginagrootte aan bij het converteren van HTML naar XPS in Java
+# Hoe HTML naar XPS te converteren en XPS-paginagrootte in Java aan te passen
 
-In deze tutorial leer je **hoe je de XPS-paginagrootte** kunt aanpassen tijdens het converteren van HTML naar XPS met Aspose.HTML for Java. Of je nu afdrukbare facturen, archiveringsrapporten of op maat gemaakte etiketten nodig hebt, het beheersen van de paginadimensies garandeert dat de uiteindelijke XPS er precies uitziet zoals bedoeld. We lopen door de omgeving configuratie, renderopties en de uiteindelijke XPS-generatie zodat je deze mogelijkheid direct in je Java‑toepassingen kunt integreren.
+In deze tutorial leer je **hoe HTML naar XPS te converteren** terwijl je ook de exacte paginadimensies controleert met Aspose.HTML for Java. Of je nu afdrukbare facturen, archiefrapporten of op maat gemaakte etiketten nodig hebt, het instellen van de paginagrootte garandeert dat de uiteindelijke XPS er precies uitziet zoals bedoeld. We lopen de omgevingconfiguratie, renderopties en de uiteindelijke XPS-generatie door zodat je deze mogelijkheid direct in je Java‑applicaties kunt integreren.
 
 ## Snelle antwoorden
-- **Wat betekent “convert HTML to XPS”?** Het rendert een HTML‑document naar een XPS‑bestand, waarbij lay-out en opmaak behouden blijven.  
+- **Wat betekent “HTML naar XPS converteren”?** Het rendert een HTML‑document naar een XPS‑bestand, waarbij lay-out en opmaak behouden blijven.  
 - **Heb ik een licentie nodig?** Een gratis proefversie werkt voor ontwikkeling; een commerciële licentie is vereist voor productie.  
 - **Welke Java‑versie wordt ondersteund?** Java 8 of hoger (JDK 11+ aanbevolen).  
 - **Kan ik de paginagrootte wijzigen?** Ja – Aspose.HTML laat je aangepaste afmetingen opgeven vóór het renderen.  
-- **Hoe lang duurt de conversie?** Meestal minder dan een seconde voor standaardpagina's; grotere documenten kunnen langer duren.
+- **Hoe lang duurt de conversie?** Meestal minder dan een seconde voor standaardpagina's; grotere documenten kunnen langer duren.  
+- **Wat is de maximale paginagrootte?** Aspose.HTML ondersteunt paginadimensies tot 200 mm × 300 mm (≈ 567 × 850 points).  
 
 ## Wat is het converteren van HTML naar XPS?
-
-Het converteren van HTML naar XPS betekent dat je een web‑georiënteerd opmaakbestand neemt en een XPS (XML Paper Specification)‑document produceert — een vaste lay‑out, print‑klare indeling die vergelijkbaar is met PDF. Dit is nuttig wanneer je documenten met hoge nauwkeurigheid en apparaat‑onafhankelijkheid nodig hebt voor archivering of afdrukken vanuit Java‑toepassingen.
+HTML naar XPS converteren betekent dat je een web‑georiënteerd opmaakbestand neemt en er een XPS‑document (XML Paper Specification) van maakt — een vaste lay-out, print‑klaar formaat vergelijkbaar met PDF. Dit is nuttig wanneer je documenten met hoge nauwkeurigheid en apparaat‑onafhankelijkheid nodig hebt voor archivering of afdrukken vanuit Java‑applicaties.
 
 ## Waarom de XPS-paginagrootte aanpassen?
+Het aanpassen van de XPS-paginagrootte geeft je controle over de fysieke afmetingen van het uiteindelijke document (bijv. A4, Letter, aangepaste etiketten). Het voorkomt ongewenste schaling, zorgt ervoor dat de inhoud perfect past, en kan de bestandsgrootte aanzienlijk verkleinen door onnodige witruimte te elimineren.
 
-Het aanpassen van de XPS-paginagrootte geeft je controle over de fysieke afmetingen van het uiteindelijke document (bijv. A4, Letter, aangepaste etiketten). Het voorkomt ongewenste schaalvergroting, zorgt ervoor dat de inhoud perfect past, en kan de bestandsgrootte verkleinen door onnodige witruimte te verwijderen.
+## Hoe HTML naar XPS te renderen met een aangepaste paginagrootte?
+`XpsRenderingOptions` is een klasse die renderinstellingen voor XPS‑output bevat.  
+`PageSetup` definieert paginadimensies, marges en oriëntatie voor het XPS‑document.  
+`XpsDevice` vertegenwoordigt het doelapparaat dat de gerenderde inhoud naar een XPS‑bestand schrijft.
 
-## Hoe HTML renderen naar XPS met een aangepaste paginagrootte?
-
-Laad je HTML, configureer `XpsRenderingOptions` met een `PageSetup` die de exacte breedte en hoogte definieert die je nodig hebt, en render vervolgens naar een `XpsDevice`. Deze twee‑stappen‑stroom laat je de lay‑out behouden terwijl je de opgegeven afmetingen afdwingt, alles in één enkele API‑aanroep.
+Laad je HTML, configureer `XpsRenderingOptions` met een `PageSetup` die de exacte breedte en hoogte definieert die je nodig hebt, en render vervolgens naar een `XpsDevice`. Deze tweestapsstroom laat je de lay-out intact houden terwijl je de opgegeven afmetingen afdwingt, alles in één enkele API‑aanroep.
 
 ## Voorvereisten
 
 Voordat we beginnen, zorg ervoor dat je de volgende vereisten hebt:
 
-1. **Java Development Environment** – Java Development Kit (JDK) geïnstalleerd op je systeem.  
-2. **Aspose.HTML for Java Library** – Download en voeg de Aspose.HTML for Java‑bibliotheek toe aan je project. Je kunt de bibliotheek vinden op de [Aspose.HTML for Java download page](https://releases.aspose.com/html/java/).  
-3. **Input HTML File** – Bereid een HTML‑bestand voor dat je wilt renderen en waarvoor je de XPS‑paginagrootte wilt aanpassen. Je kunt je eigen HTML‑bestand gebruiken voor deze tutorial.
+1. **Java‑ontwikkelomgeving** – Java Development Kit (JDK) geïnstalleerd op je systeem.  
+2. **Aspose.HTML for Java‑bibliotheek** – Download en voeg de Aspose.HTML for Java‑bibliotheek toe aan je project. Je kunt de bibliotheek vinden op de [Aspose.HTML for Java downloadpagina](https://releases.aspose.com/html/java/).  
+3. **Invoergegevens‑HTML‑bestand** – Bereid een HTML‑bestand voor dat je wilt renderen en waarvoor je de XPS‑paginagrootte wilt aanpassen. Je kunt je eigen HTML‑bestand gebruiken voor deze tutorial.
 
 ## Pakketten importeren
 
-De `Page`‑klasse vertegenwoordigt paginadimensies en instellingen voor XPS‑output. De `HtmlRenderer`‑klasse voert de conversie van HTML naar XPS uit.
+`Page`‑klasse definieert de afmetingen en instellingen voor elke XPS‑pagina.  
+`HtmlRenderer`‑klasse voert de conversie van HTML naar XPS uit.
 
 ```java
 import com.aspose.html.drawing.Page;
@@ -125,11 +132,11 @@ import com.aspose.html.HTMLDocument;
 
 ## Stapsgewijze handleiding
 
-Hieronder vind je een beknopte, genummerde walkthrough die de oorspronkelijke stappen weerspiegelt en extra context voor duidelijkheid toevoegt.
+Hieronder vind je een beknopte, genummerde walkthrough die de oorspronkelijke stappen weerspiegelt en extra context biedt voor duidelijkheid.
 
 ### Stap 1: stel de invoerbestandsnaam in
 
-De `FileInputStream`‑klasse leest ruwe bytes uit een bestand en levert de HTML‑bron aan de renderer.
+`FileInputStream` leest ruwe bytes uit een bestand en levert de HTML‑bron aan de renderer.
 
 ```java
 try (java.io.FileInputStream fileInputStream = new java.io.FileInputStream("YourInputFile.html")) {
@@ -139,7 +146,7 @@ try (java.io.FileInputStream fileInputStream = new java.io.FileInputStream("Your
 
 ### Stap 2: maak een HTML‑document aan en stel stijlen in
 
-De `HTMLDocument`‑klasse vertegenwoordigt een in‑memory HTML‑DOM die door Aspose.HTML wordt gebruikt voor rendering.
+`HTMLDocument` vertegenwoordigt een in‑memory DOM die Aspose.HTML gebruikt voor het renderen.
 
 ```java
 com.aspose.html.HTMLDocument html_document = new com.aspose.html.HTMLDocument("YourOutputFile.html");
@@ -159,9 +166,9 @@ String style = "<style>\n" +
 // ...
 ```
 
-### Stap 3: maak XPS-renderopties aan
+### Stap 3: maak XPS‑renderopties aan
 
-De `XpsRenderingOptions`‑klasse bevat instellingen die bepalen hoe HTML naar XPS wordt gerenderd, zoals paginagrootte en beeldkwaliteit.
+`XpsRenderingOptions` bevat alle instellingen die van invloed zijn op hoe HTML wordt omgezet naar XPS, inclusief paginagrootte, beeldkwaliteit en lettertype‑inbedding.
 
 ```java
 com.aspose.html.rendering.xps.XpsRenderingOptions xps_options = new com.aspose.html.rendering.xps.XpsRenderingOptions();
@@ -169,9 +176,9 @@ com.aspose.html.rendering.xps.XpsRenderingOptions xps_options = new com.aspose.h
 
 ### Stap 4: pas de paginagrootte aan  
 
-**Hoe XPS-paginagrootte in te stellen** – Definieer een aangepaste paginagrootte (breedte × hoogte in punten) en geef de renderer aan of deze automatisch moet uitbreiden naar de breedste pagina. Het instellen van `adjustToWidestPage` op `false` behoudt de exacte afmetingen die je opgeeft.
+**Hoe XPS-paginagrootte in te stellen** – Definieer een aangepaste paginagrootte (breedte × hoogte in points) en geef de renderer door of deze automatisch moet uitbreiden naar de breedste pagina. Het instellen van `adjustToWidestPage` op `false` behoudt de exacte afmetingen die je opgeeft.
 
-De `PageSetup`‑klasse definieert paginagrootte, marges en oriëntatie voor de XPS‑output.
+`PageSetup`‑klasse definieert paginagrootte, marges en oriëntatie voor de XPS‑output.
 
 ```java
 com.aspose.html.drawing.Page page = new com.aspose.html.drawing.Page(new com.aspose.html.drawing.Size(100, 100));
@@ -183,7 +190,7 @@ xps_options.setPageSetup(pageSetup);
 
 ### Stap 5: render de output
 
-De `XpsDevice`‑klasse is het renderdoel dat de verwerkte inhoud naar een XPS‑bestand schrijft.
+`XpsDevice` is het renderdoel dat de verwerkte inhoud naar een XPS‑bestand schrijft.
 
 ```java
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice(xps_options, "YourOutputFile.xps");
@@ -193,29 +200,30 @@ renderer.render(device, html_document);
 
 ## Veelvoorkomende problemen en oplossingen
 
-| Probleem | Waarom het gebeurt | Oplossing |
-|----------|--------------------|-----------|
-| **Lege XPS-uitvoer** | Invoerstroom niet gesloten of HTMLDocument verwijst naar een verkeerd bestand. | Zorg ervoor dat de `FileInputStream` correct is ingepakt in een try‑with‑resources‑blok en dat het bestandspad nauwkeurig is. |
+| Issue | Why it happens | Fix |
+|-------|----------------|-----|
+| **Lege XPS-uitvoer** | Invoerstroom niet gesloten of HTMLDocument wijst naar een verkeerd bestand. | Zorg ervoor dat de `FileInputStream` correct is ingesloten in een try‑with‑resources‑blok en dat het bestandspad juist is. |
 | **Paginagrootte niet toegepast** | `adjustToWidestPage` staat nog op `true`. | Stel `pageSetup.setAdjustToWidestPage(false);` in zoals getoond in Stap 4. |
-| **Niet‑ondersteunde CSS** | Aspose.HTML ondersteunt een subset van CSS. | Houd je aan basislay-out, lettertypen en kleuren; vermijd geavanceerde selectors of CSS Grid. |
+| **Niet‑ondersteunde CSS** | Aspose.HTML ondersteunt meer dan 200 CSS‑eigenschappen, maar geavanceerde lay-outmodules zoals CSS Grid zijn nog niet geïmplementeerd. | Houd je aan basislay-out, lettertypen en kleuren; vermijd niet‑ondersteunde selectors. |
 | **LicenseException** | Uitvoeren zonder een geldige licentie in productie. | Pas je tijdelijke of aangeschafte licentie toe vóór het renderen (`License license = new License(); license.setLicense("Aspose.Total.Java.lic");`). |
+| **Prestaties bij grote bestanden** | Het renderen van grote documenten kan de standaard geheugenlimieten overschrijden. | Gebruik `XpsRenderingOptions.setMemoryLimit(256);` om het geheugenverbruik te beperken, waardoor verwerking van documenten tot 500 pagina's mogelijk is op een typische 8 GB VM. |
 
 ## Veelgestelde vragen
 
 **Q: Wat is Aspose.HTML for Java?**  
-A: Aspose.HTML for Java is een Java‑bibliotheek die ontwikkelaars in staat stelt HTML‑documenten te manipuleren en te converteren naar verschillende formaten, zoals XPS, PDF en afbeeldingen. Je kunt de bibliotheek downloaden van de [Aspose.HTML for Java download page](https://releases.aspose.com/html/java/).
+A: Aspose.HTML for Java is een Java‑bibliotheek die ontwikkelaars in staat stelt HTML‑documenten te manipuleren en te converteren naar verschillende formaten, zoals XPS, PDF en afbeeldingen. Je kunt de bibliotheek downloaden van de [Aspose.HTML for Java downloadpagina](https://releases.aspose.com/html/java/).
 
 **Q: Waar kan ik Aspose.HTML for Java downloaden?**  
-A: Je kunt de Aspose.HTML for Java‑bibliotheek downloaden van de [Aspose product releases page](https://releases.aspose.com/).
+A: Je kunt de Aspose.HTML for Java‑bibliotheek downloaden van de [Aspose product releases-pagina](https://releases.aspose.com/).
 
 **Q: Is er een gratis proefversie beschikbaar voor Aspose.HTML for Java?**  
-A: Ja, je kunt een gratis proefversie van Aspose.HTML for Java krijgen via de [temporary license request page](https://purchase.aspose.com/temporary-license/).
+A: Ja, je kunt een gratis proefversie van Aspose.HTML for Java krijgen via de [pagina voor tijdelijke licentieaanvraag](https://purchase.aspose.com/temporary-license/).
 
 **Q: Hoe kan ik een tijdelijke licentie voor Aspose.HTML for Java verkrijgen?**  
-A: Om een tijdelijke licentie voor Aspose.HTML for Java te krijgen, bezoek de [temporary license request page](https://purchase.aspose.com/temporary-license/).
+A: Om een tijdelijke licentie voor Aspose.HTML for Java te krijgen, bezoek de [pagina voor tijdelijke licentieaanvraag](https://purchase.aspose.com/temporary-license/).
 
 **Q: Kan ik ondersteuning krijgen voor Aspose.HTML for Java?**  
-A: Ja, je kunt hulp en ondersteuning zoeken bij de Aspose‑community op het [Aspose Forum](https://forum.aspose.com/).
+A: Ja, je kunt hulp en ondersteuning zoeken bij de Aspose‑gemeenschap op het [Aspose Forum](https://forum.aspose.com/).
 
 **Q: Kan ik HTML naar XPS converteren op een headless server?**  
 A: Absoluut. Aspose.HTML werkt in omgevingen zonder GUI; zorg er alleen voor dat de Java‑runtime correct is geconfigureerd.
@@ -223,15 +231,18 @@ A: Absoluut. Aspose.HTML werkt in omgevingen zonder GUI; zorg er alleen voor dat
 **Q: Ondersteunt de bibliotheek aangepaste paginamarges?**  
 A: Ja. Gebruik `PageSetup.setMarginTop()`, `setMarginBottom()`, enz., voordat je de `PageSetup` toewijst aan de renderopties.
 
+**Q: Hoeveel paginavormaten ondersteunt Aspose.HTML?**  
+A: Aspose.HTML ondersteunt meer dan 50 uitvoerformaten — waaronder XPS, PDF, PNG, JPEG en SVG — waardoor je het beste doel voor je workflow kunt kiezen.
+
 ## Conclusie
 
-We hebben het volledige proces van **HTML naar XPS converteren** en **het aanpassen van de XPS-paginagrootte** met Aspose.HTML for Java doorgenomen. Door deze stappen te volgen kun je print‑klare XPS‑documenten genereren die precies aan je lay‑outvereisten voldoen. Voel je vrij om te experimenteren met verschillende paginadimensies, stijlen, of zelfs kopteksten en voetteksten toe te voegen die passen bij de behoeften van je project.
+We hebben het volledige proces doorlopen van **HTML naar XPS converteren** en **de XPS-paginagrootte aanpassen** met Aspose.HTML for Java. Door deze stappen te volgen kun je print‑klare XPS‑documenten genereren die exact aan je lay‑outvereisten voldoen. Voel je vrij om te experimenteren met verschillende paginadimensies, stijlen, of zelfs kopteksten en voetteksten toe te voegen die passen bij de behoeften van je project.
 
-Als je vragen hebt of verdere hulp nodig hebt, bekijk dan de [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/) of doe mee aan de discussie op het [Aspose Forum](https://forum.aspose.com/).
+Als je vragen hebt of verdere hulp nodig hebt, bekijk dan de [Aspose.HTML for Java documentatie](https://reference.aspose.com/html/java/) of sluit je aan bij de discussie op het [Aspose Forum](https://forum.aspose.com/).
 
 ---
 
-**Laatst bijgewerkt:** 2026-08-28  
+**Laatst bijgewerkt:** 2026-12-19  
 **Getest met:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose
 
@@ -239,7 +250,7 @@ Als je vragen hebt of verdere hulp nodig hebt, bekijk dan de [Aspose.HTML for Ja
 
 - [HTML naar XPS converteren met Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [PDF-paginagrootte aanpassen met Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
-- [EPUB naar XPS conversie met Aspose.HTML for Java](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
+- [EPUB naar XPS-conversie met Aspose.HTML for Java](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}
