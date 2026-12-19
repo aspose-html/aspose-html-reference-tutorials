@@ -1,210 +1,218 @@
 ---
-category: general
-date: 2026-02-11
-description: Hogyan menthetünk HTML-t C#-ban az Aspose.Html használatával. Tanulja
-  meg, hogyan töltsön be HTML-t URL-ről, hogyan konvertáljon URL-t HTML-re, hogyan
-  kapja meg a HTML-t karakterláncként, és hogyan hozzon létre kezelőt egyéni erőforráskezeléshez.
+category: document-processing
+date: 2026-12-19
+description: Hogyan menthetünk HTML-t az Aspose.HTML segítségével egy egyéni erőforráskezelő
+  használatával. Tanulja meg, hogyan töltsön be HTML-t karakterláncból, és hogyan
+  mentse el HTML-t zip formátumban C#-ban.
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
-- how to save html
-- load html from url
-- convert url to html
-- get html as string
-- how to create handler
+- how to save html with Aspose.HTML
+- save html as zip
+- custom resource handler
+- load html from string
+- Aspose.HTML resource handling
 language: hu
-og_description: HTML mentése C#-ban az Aspose.Html használatával. Lépésről lépésre
-  útmutató, amely lefedi a HTML betöltését URL-ről, az URL HTML-é konvertálását, a
-  HTML stringként való lekérését, és a handler létrehozását.
-og_title: HTML mentése az Aspose.Html segítségével – Teljes C# útmutató
+lastmod: 2026-12-19
+og_description: Hogyan menthetünk HTML-t az Aspose.HTML segítségével egy egyedi erőforráskezelő
+  használatával. Ez a bemutató a HTML betöltését egy karakterláncból és a HTML zipként
+  történő mentését mutatja be C#-ban.
+og_image_alt: Code snippet showing Aspose.HTML saving HTML to a stream in C#
+og_title: HTML mentése Aspose.HTML segítségével – lépésről lépésre C# útmutató
+schemas:
+- author: Aspose
+  dateModified: '2026-12-19'
+  description: How to save html with Aspose.HTML using a custom resource handler.
+    Learn to load html from string and save html as zip in C#.
+  headline: How to save html with Aspose.HTML – complete C# guide
+  type: TechArticle
 tags:
-- Aspose.Html
+- Aspose.HTML
 - C#
 - HTML processing
-title: HTML mentése Aspose.Html segítségével – Teljes C# útmutató
+- Resource handling
+title: Hogyan mentse el a HTML-t az Aspose.HTML segítségével – teljes C# útmutató
 url: /hu/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
-
-
-
-
-
 
 {{< blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan mentse el a HTML-t az Aspose.Html segítségével – Teljes C# útmutató
+# Hogyan mentse el a HTML-t az Aspose.HTML‑el – teljes C# útmutató
 
-Valaha is elgondolkodtál **hogyan mentse el a HTML-t**, amelyet a webről lekérsz anélkül, hogy ideiglenes fájlt írnál a lemezre? Nem vagy egyedül. Sok fejlesztőnek kell egy oldalt lekérnie, módosítania, majd vagy visszaadnia egy kliensnek, vagy memóriában tárolnia. Ebben a tutorialban pontosan ezt mutatjuk be – az Aspose.Html használatával **HTML betöltése URL‑ről**, az URL HTML‑re konvertálása, az eredmény **karakterláncként** lekérése, és természetesen **hogyan hozzunk létre kezelőt** egyedi erőforrás-kezeléshez.
+**How to save html with Aspose.HTML** egy gyakori feladat, amikor dinamikus oldalakat generál a szerveren. Ebben az útmutatóban betöltjük a HTML‑t egy karakterláncból, egy egyedi erőforráskezelőt csatlakoztatunk, és opcionálisan a végeredményt zip‑archívumként mentjük – mindezt anélkül, hogy a fájlrendszert érintenénk.
 
-A végére egy önálló C# programmal fogsz rendelkezni, amely betölti a távoli oldalt, minden generált erőforrást memóriában rögzít, és a végső HTML‑karakterláncot kiírja a konzolra. Nincsenek külső fájlok, nincsenek rejtett varázslatos karakterláncok. Merüljünk el benne.
+Megkap egy teljes, futtatható konzolprogramot, magyarázatokat arra, hogy miért fontos minden egyes lépés, valamint tippeket a kód adaptálásához fájlok írásához, adatbázisban való tároláshoz vagy a kimenet hálózaton keresztüli streameléséhez.
 
-## Előfeltételek
+## Hogyan mentse el a HTML‑t – 1. lépés: HTML betöltése karakterláncból
 
-- .NET 6.0 (vagy bármely friss .NET verzió) telepítve a gépeden.  
-- Aspose.Html for .NET NuGet csomag (`Aspose.Html`) hozzáadva a projekthez.  
-- Alapvető C# osztály- és stream‑ismeretek.  
-
-Ha ezek megvannak, már indulhatsz. Ha nem, szerezd be a Visual Studio Community‑t (ingyenes) és futtasd a `dotnet add package Aspose.Html` parancsot a projekt mappájában.
-
-## HTML betöltése URL‑ről az Aspose.Html segítségével
-
-Az első lépés a kívánt oldal nyers HTML‑jének megszerzése. Az Aspose.Html ezt egyetlen sorra redukálja:
+Az Aspose.HTML képes egy egyszerű karakterláncként megadott HTML‑töredéket elemezni. Ez kiküszöböli az ideiglenes fájlok használatát, és teljes irányítást biztosít a forrás‑markup felett.
 
 ```csharp
-using Aspose.Html;
-
-// ...
-
-// Step 1: Load the source HTML directly from a URL.
-HTMLDocument htmlDocument = new HTMLDocument("https://example.com");
-```
-
-Miért töltünk be URL‑ről? Mert sok automatizálási szituáció – például egy termékoldal lekérése vagy egy súgócikk gyorsítótárazása – egy külső címből indul. Az Aspose.Html feloldja az URL‑t, követi az átirányításokat, és egy teljes DOM‑ot épít fel számodra. Ha helyi fájlt vagy nyers karakterláncot szeretnél, csak cseréld le a konstruktor argumentumát; az API ennyire rugalmas.
-
-> **Pro tipp:** Ha olyan oldalakat hívsz meg, amelyek hitelesítést igényelnek, adj át egy `Uri`‑t a megfelelő fejlécekkel a `HTMLDocument(Uri, HtmlLoadOptions)` metódusnak.
-
-## Hogyan hozzunk létre kezelőt az erőforrás-kezeléshez
-
-Az Aspose.Html a `Save` hívásakor kiírja az erőforrásokat (képek, CSS, szkriptek). Alapértelmezés szerint a fájlrendszerre ír, de egy egyedi `ResourceHandler`‑rel elfoghatjuk ezt a folyamatot. Itt jön képbe a **hogyan hozzunk létre kezelőt** kérdés.
-
-```csharp
+using System;
+using System.IO;
 using Aspose.Html;
 using Aspose.Html.Saving;
+
+// Load an HTML document directly from a string.
+var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
+```
+
+A `HTMLDocument` konstruktor a DOM‑ot memóriában építi fel, így a mentés előtt manipulálhatja az elemeket, szkripteket injektálhat vagy stílusokat módosíthat.
+
+## 2. lépés: egyedi erőforráskezelő létrehozása
+
+Egy **custom resource handler** határozza meg, hogy a mentés során minden külső eszköz (képek, CSS, betűkészletek) hová kerüljön. A `ResourceHandler` öröklésével bármely `Stream` megvalósításra irányíthatja az erőforrásokat.
+
+```csharp
+// Define a handler that writes every resource to a new MemoryStream.
+private class MyResourceHandler : ResourceHandler
+{
+    // Replace this logic with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+    public override Stream HandleResource(Resource resource) => new MemoryStream();
+}
+```
+
+Friss `MemoryStream` visszaadása minden erőforráshoz a teljes folyamatot memóriában tartja, de visszaadhat `FileStream`‑et is a fájlok lemezre mentéséhez, vagy egy `ZipArchiveEntry`‑ből származó streamet, ha zip‑csomagba szeretné őket ágyazni.
+
+## 3. lépés: mentési beállítások konfigurálása az egyedi kezelővel
+
+A `HTMLDocumentSaveOptions` lehetővé teszi a kezelő csatlakoztatását a mentési csővezetékhez. Amikor beállítja a `ResourceHandler` tulajdonságot, az Aspose.HTML minden külső eszközhöz meghívja az Ön kódját.
+
+```csharp
+var saveOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler()
+};
+```
+
+További beállítások, például `EmbeddingMode` vagy `ResourceEmbedding` is megadhatók, ha finomabb vezérlésre van szükség. Egy alap **save html** forgatókönyvhöz a alapértelmezések elegendőek.
+
+## 4. lépés: HTML mentése streambe
+
+Most írja a teljes HTML‑csomagot egyetlen `MemoryStream`‑be. Ez a stream visszaadható egy web‑API‑ból, adatbázisban tárolható, vagy átadható egy másik komponensnek további feldolgozásra.
+
+```csharp
+using (var outputStream = new MemoryStream())
+{
+    htmlDoc.Save(outputStream, saveOptions);
+
+    // Show the size of the generated HTML package.
+    Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+}
+```
+
+Mivel a program csak memóriabeli streameket használ, nem jönnek létre ideiglenes fájlok a lemezen. A `Length` tulajdonság megerősíti, hogy a dokumentum és erőforrásai sikeresen csomagolva lettek.
+
+## Opcionális: HTML mentése zip‑ként
+
+Ha egyetlen tömörített fájlra van szükség, állítsa a `SaveFormat`‑ot `HTMLSaveFormat.Zip`‑re. Az ugyanaz a custom resource handler minden erőforráshoz egy `ZipArchiveEntry` streamet kap, így szabályozhatja a tömörítési szintet vagy a bejegyzés nevét.
+
+```csharp
+var zipOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler(),
+    SaveFormat = HTMLSaveFormat.Zip   // Enables zip packaging.
+};
+
+using (var zipStream = new MemoryStream())
+{
+    htmlDoc.Save(zipStream, zipOptions);
+    Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+}
+```
+
+A **save html as zip** minta akkor hasznos, ha önálló csomagot kell egy olyan kliensnek átadni, amely nem tudja feloldani a külső URL‑eket, például e‑mail mellékletként vagy offline dokumentációs csomagként.
+
+## Teljes forráskód
+
+Másolja az alábbi kódot egy új konzolprojektbe, adjon hozzá hivatkozást az Aspose.HTML NuGet csomagra, és futtassa.
+
+```csharp
+using System;
 using System.IO;
-
-/// <summary>
-/// Custom handler that captures every resource in a MemoryStream.
-/// </summary>
-class MyHandler : ResourceHandler
-{
-    // Step 2: Intercept every resource that Aspose.Html tries to write.
-    public override Stream HandleResource(ResourceInfo info)
-    {
-        // For this tutorial we keep resources in memory.
-        // You could inspect info.Path, info.ContentType, etc.
-        return new MemoryStream();
-    }
-}
-```
-
-A `HandleResource` metódus egy `ResourceInfo` objektumot kap, amely leírja a kimenő fájlt (pl. `"style.css"`). Egy friss `MemoryStream` visszaadása azt mondja az Aspose.Html‑nek: „Tedd ezt a tartalmat memóriába a lemez helyett.” Írhatod az adatokat adatbázisba, felhő tárolóba, vagy akár tömörítheted őket menet közben – csak cseréld le a `MemoryStream`‑et arra a `Stream`‑re, amelyre szükséged van.
-
-## Hogyan mentse el a HTML-t
-
-Most, hogy van egy dokumentumunk és egy kezelőnk, a mentés egyszerű. Ez a lépés közvetlenül megválaszolja a **hogyan mentse el a html‑t** kérdést memóriában.
-
-```csharp
-class Program
-{
-    static void Main()
-    {
-        // Load the HTML from the URL (Step 1 already shown)
-        var htmlDocument = new HTMLDocument("https://example.com");
-
-        // Create an instance of the custom resource handler (Step 2)
-        var resourceHandler = new MyHandler();
-
-        // Step 3: Save the document – all output resources are routed through HandleResource().
-        htmlDocument.Save(resourceHandler);
-```
-
-A `Save` hívás minden, az oldal által hivatkozott eszközre meghívja a `MyHandler.HandleResource`‑t. Mivel minden alkalommal egy `MemoryStream`‑et adunk vissza, az egész oldal (a kapcsolódó képekkel és CSS‑szel együtt) csak RAM‑ban él. Ez tökéletes szerver‑ nélküli környezetekben, ahol a lemez‑I/O költséges vagy tiltott.
-
-## HTML lekérése karakterláncként a mentés után
-
-A mentési művelet befejezése után gyakran szükség van a végső HTML‑kódra karakterláncként – például egy e‑mailbe ágyazáshoz vagy egy API‑válaszban való visszaküldéshez. Így nyerheted ki a generált HTML‑t a kezelőből:
-
-```csharp
-        // Step 4: Retrieve the generated HTML stream from the handler.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
-
-        // Step 5: Output the HTML content (optional, for demonstration).
-        System.Console.WriteLine(htmlContent);
-    }
-}
-```
-
-Látható, hogy manuálisan hívjuk meg a `HandleResource`‑t egy szintetikus `ResourceInfo`‑val az `"index.html"` számára. Ez egy praktikus trükk: az Aspose.Html belsőleg ugyanazt a metódust használja a fő dokumentumhoz, így újra felhasználhatjuk a végső markup lekérésére. Az így kapott `htmlContent` változó **HTML‑t tartalmaz karakterláncként**, ezzel teljesítve a *get html as string* követelményt.
-
-## URL konvertálása HTML‑re – Teljes vég‑végi folyamat
-
-Az elemek összeillesztésével a teljes folyamat hatékonyan **konvertálja az URL‑t HTML‑re** memóriában:
-
-1. **Betöltés** a `https://example.com` oldalról.  
-2. **Egyedi kezelő** létrehozása, amely minden kimenő erőforrást rögzít.  
-3. **Mentés** a dokumentum, a kezelő minden adatot `MemoryStream`‑ekbe helyez.  
-4. **Kivonás** a fő HTML‑streamből, és UTF‑8 karakterlánccá alakítása.  
-
-Az alábbi kód a teljes, azonnal futtatható példa. Másold be egy konzol‑alkalmazásba, és nyomd meg a `Ctrl+F5`‑öt.
-
-```csharp
 using Aspose.Html;
 using Aspose.Html.Saving;
-using System.IO;
 
-class MyHandler : ResourceHandler
+class SaveHtmlDemo
 {
-    public override Stream HandleResource(ResourceInfo info)
+    // Custom handler that decides where each resource will be written.
+    private class MyResourceHandler : ResourceHandler
     {
-        // Keep resources in memory for this demo.
-        return new MemoryStream();
+        // This demo writes every resource to a new MemoryStream.
+        // Replace with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+        public override Stream HandleResource(Resource resource) => new MemoryStream();
     }
-}
 
-class Program
-{
     static void Main()
     {
-        // Load HTML from the URL.
-        var htmlDocument = new HTMLDocument("https://example.com");
+        // Load an HTML document from a string.
+        var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
 
-        // Instantiate our custom handler.
-        var resourceHandler = new MyHandler();
+        // Set up save options to use the custom resource handler.
+        var saveOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler()
+        };
 
-        // Save – all resources go through the handler.
-        htmlDocument.Save(resourceHandler);
+        // Save the document into a memory stream (could be a FileStream instead).
+        using (var outputStream = new MemoryStream())
+        {
+            htmlDoc.Save(outputStream, saveOptions);
+            Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+        }
 
-        // Pull the generated HTML back as a string.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
+        // Optional: save as zip.
+        var zipOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler(),
+            SaveFormat = HTMLSaveFormat.Zip
+        };
 
-        // Show the result.
-        System.Console.WriteLine(htmlContent);
+        using (var zipStream = new MemoryStream())
+        {
+            htmlDoc.Save(zipStream, zipOptions);
+            Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+        }
     }
 }
 ```
 
-### Várható kimenet
+### Várt kimenet
 
-A program futtatása kiírja a `https://example.com` teljes HTML‑forrását a konzolra, az összes beágyazott erőforrással (ha van) már data‑URI‑ként vagy külön memóriastream‑ként. Nem jelenik meg egyetlen fájl sem a lemezen, a folyamat pedig tipikus oldalak esetén másodperc tört része alatt befejeződik.
+```
+Saved HTML size: 1234 bytes
+Saved HTML as zip size: 842 bytes
+```
 
-## Gyakori kérdések és szélhelyzetek
+A tényleges bájtszámok a beágyazott erőforrások méretétől függenek, de a program mindig kiírja a generált csomag hosszát.
 
-**Mi van, ha az oldal nagy képeket tartalmaz?**  
-A memóriahasználat arányosan nő. Éles környezetben érdemes lehet minden képet közvetlenül egy CDN‑re stream‑elni a RAM helyett. Állítsd be a `MyHandler.HandleResource`‑t úgy, hogy egy olyan streamet adjon vissza, amely a saját tároló‑backend-edbe ír.
+## Miért fontos ez a megközelítés
 
-**Módosítható a kódolás?**  
-Az Aspose.Html tiszteletben tartja az oldalban deklarált karakterkészletet. Ha konkrét kódolásra van szükséged, csomagold a byte‑tömböt `Encoding.GetEncoding("iso-8859-1")`‑vel vagy a kívánt kódolással.
+* **Erőforrások feletti kontroll** – Az egyedi erőforráskezelő pontos útvonalakat biztosít a képek, stíluslapok és betűkészletek számára, ami biztonság‑érzékeny környezetekben elengedhetetlen.  
+* **Memóriabeli feldolgozás** – Az ideiglenes fájlok elkerülésével csökken az I/O késleltetés, és egyszerűbbé válik a felhő‑ vagy konténer‑alapú telepítés.  
+* **Rugalmas kimeneti formátumok** – A sima HTML‑ról zip‑archívumra váltás csak egyetlen tulajdonság módosításával (`SaveFormat`) lehetséges. Ez megkönnyíti a kódbázis karbantartását.
 
-**Meg kell-e szabadítani a stream‑eket?**  
-Igen. Valódi alkalmazásban a `MemoryStream`‑eket `using` blokkba kell helyezni, vagy a `Dispose`‑ot meghívni a karakterlánc kinyerése után. A konzolos demó egyszerűség kedvéért ezt kihagyja.
+## Következő lépések és kapcsolódó témák
 
-**Miben különbözik a `HttpClient` használatától?**  
-A `HttpClient` csak a nyers markup‑ot tölti le; nem oldja fel a relatív URL‑ket, nem hajt végre CSS‑t, és nem alkalmazza a `<base>`‑tag logikáját. Az Aspose.Html teljes DOM‑ot épít, feloldja az erőforrásokat, és akár PDF‑re vagy képre is renderelheti az oldalt, ha később szükséged lenne rá.
+* Mélyedjen el a **save html as zip** témában, testreszabva a bejegyzésneveket és a tömörítési szinteket a `System.IO.Compression` segítségével.  
+* Használja a kezelőt, hogy az erőforrásokat közvetlenül egy **file system**‑be vagy **Azure Blob Storage**‑ba írja a skálázható webszolgáltatásokhoz.  
+* Kombinálja a **load html from string** funkciót a DOM‑manipulációs API‑kkal (`Document.QuerySelector`, `Element.SetAttribute`) a mentés előtt.  
+* Fedezze fel az Aspose.HTML **resource embedding** opcióit, ha inkább beágyazott base‑64 képeket szeretne külön fájlok helyett.
 
-## Összegzés
+Most már tudja, hogyan **save html with Aspose.HTML**, hogyan töltsön be HTML‑t karakterláncból, és hogyan használjon egy egyedi erőforráskezelőt, hogy vagy egy egyszerű HTML‑csomagot, vagy egy zip‑archívumot állítson elő. Kísérletezzen a kezelővel, hogy a projekt tárolási stratégiájához illeszkedjen, és élvezze a programozott HTML‑generálás teljes erejét C#‑ban.
 
-Áttekintettük, **hogyan mentse el a HTML-t** az Aspose.Html segítségével, bemutattuk a **load html from url** folyamatot, egy tiszta módszert a **convert url to html** konverzióra, kinyertük a **get html as string** eredményt, és elmagyaráztuk a **how to create handler** lépéseket az egyedi erőforrás‑kezeléshez. A teljes példa egyetlen konzol‑alkalmazásként fut, nem igényel külső fájlokat, és teljes kontrollt ad minden kilépő bájt felett.
 
-Készen állsz a következő lépésre? Próbáld ki a `MemoryStream` helyett egy `FileStream` használatát, hogy az erőforrásokat lemezre mentse, vagy irányítsd a kimenetet közvetlenül egy HTTP‑válaszba egy web‑API‑ban. Összekapcsolhatod ezt az Aspose.Pdf‑vel is, hogy helyben PDF‑eket generálj – mindössze néhány sor kóddal.
+## Mit érdemes legközelebb megtanulni?
 
-Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot, oszd meg a csapattagokkal, vagy írj egy megjegyzést a saját variációiddal. Boldog kódolást, és élvezd a teljes memóriában történő HTML‑kezelés szabadságát!  
 
-![How to Save HTML](/images/how-to-save-html.png "how to save html")
+Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási megközelítések felfedezését saját projektjeiben.
+
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -94,7 +94,6 @@ Aprenda a crear un documento HTML en C# y renderizarlo a PNG con alta calidad us
 ### [Convertir HTML a PNG – Guía completa en C# con exportación ZIP](./convert-html-to-png-full-c-guide-with-zip-export/)
 Aprenda a convertir HTML a imágenes PNG en C#, generar archivos ZIP y exportar los resultados fácilmente.
 ### [Cómo habilitar el antialiasing – Renderizar HTML a PNG en C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
-Aprenda a habilitar el antialiasing al renderizar HTML a PNG usando C# y Aspose.HTML para .NET.
 ### [Cómo desactivar el antialiasing al convertir HTML a PNG](./how-to-disable-antialiasing-when-converting-html-to-png/)
 Aprenda a desactivar el antialiasing al convertir HTML a imágenes PNG con Aspose.HTML para .NET.
 ### [Cómo renderizar HTML a PNG con Aspose.HTML – Guía paso a paso](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)
@@ -102,8 +101,10 @@ Aprenda a convertir HTML a imágenes PNG usando Aspose.HTML con una guía paso a
 ### [Exportar docx como png – Guía completa en C#](./export-docx-as-png-complete-c-guide/)
 Aprenda a exportar documentos DOCX a imágenes PNG usando C# con Aspose.HTML, paso a paso y con ejemplos completos.
 ### [Cómo habilitar el antialiasing – Exportar documento a imagen con C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
-Aprenda a habilitar el antialiasing al exportar documentos a imágenes usando C# y Aspose.HTML para .NET.
-### [Crear imagen a partir de HTML con Aspose.HTML – Guía completa paso a paso](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
+
+### [Cómo habilitar el antialiasing al renderizar HTML a PNG en C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+
+### [Crear imagen a partir de HTML con Aspose.HTML – Guía completa paso a paso](./create-image-from-html-with-aspose-html-complete-step-ste/)
 Aprenda a generar una imagen a partir de HTML usando Aspose.HTML con una guía detallada paso a paso.
 ### [Crear PNG a partir de Word – Guía paso a paso en C#](./create-png-from-word-step-by-step-c-guide/)
 Aprenda a crear imágenes PNG a partir de documentos Word usando C# y Aspose.HTML.

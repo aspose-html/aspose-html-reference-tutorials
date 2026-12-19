@@ -1,24 +1,36 @@
 ---
-category: general
-date: 2026-02-11
-description: 如何在 C# 中使用 Aspose.Html 保存 HTML。学习从 URL 加载 HTML、将 URL 转换为 HTML、获取 HTML
-  字符串，以及如何创建用于自定义资源处理的处理程序。
+category: document-processing
+date: 2026-12-19
+description: 如何使用自定义资源处理程序保存 Aspose.HTML 的 HTML。学习如何从字符串加载 HTML 并在 C# 中将 HTML 保存为
+  ZIP。
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
-- how to save html
-- load html from url
-- convert url to html
-- get html as string
-- how to create handler
+- how to save html with Aspose.HTML
+- save html as zip
+- custom resource handler
+- load html from string
+- Aspose.HTML resource handling
 language: zh
-og_description: 如何在 C# 中使用 Aspose.Html 保存 HTML。一步一步的指南，涵盖从 URL 加载 HTML、将 URL 转换为 HTML、获取
-  HTML 字符串以及如何创建处理程序。
-og_title: 如何使用 Aspose.Html 保存 HTML – 完整 C# 指南
+lastmod: 2026-12-19
+og_description: 如何使用自定义资源处理程序通过 Aspose.HTML 保存 HTML。本教程展示了如何从字符串加载 HTML 并在 C# 中将 HTML
+  保存为 zip。
+og_image_alt: Code snippet showing Aspose.HTML saving HTML to a stream in C#
+og_title: 如何使用 Aspose.HTML 保存 HTML —— 步骤详解 C# 指南
+schemas:
+- author: Aspose
+  dateModified: '2026-12-19'
+  description: How to save html with Aspose.HTML using a custom resource handler.
+    Learn to load html from string and save html as zip in C#.
+  headline: How to save html with Aspose.HTML – complete C# guide
+  type: TechArticle
 tags:
-- Aspose.Html
+- Aspose.HTML
 - C#
 - HTML processing
-title: 如何使用 Aspose.Html 保存 HTML – 完整 C# 指南
+- Resource handling
+title: 如何使用 Aspose.HTML 保存 HTML – 完整 C# 指南
 url: /zh/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
@@ -26,178 +38,177 @@ url: /zh/net/working-with-html-documents/how-to-save-html-with-aspose-html-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 如何使用 Aspose.Html 保存 HTML – 完整 C# 指南
+# 使用 Aspose.HTML 保存 HTML – 完整 C# 指南
 
-是否曾想过 **如何保存从网页获取的 HTML** 而不必先写入临时文件到磁盘？你并不孤单。许多开发者需要抓取页面、进行修改，然后将其流式返回给客户端或存储在内存中。在本教程中，我们将一步步演示——使用 Aspose.Html **从 URL 加载 HTML**、将 URL 转换为 HTML、以 **字符串形式获取结果**，并关键性地展示 **如何创建自定义资源处理程序**。
+**How to save html with Aspose.HTML** 是在服务器上生成动态页面时的常见任务。在本指南中，您将从字符串加载 HTML，插入自定义资源处理程序，并可选地将结果保存为 zip 存档——全部无需触及文件系统。
 
-阅读完本指南后，你将拥有一个独立的 C# 程序，能够加载远程页面、将所有生成的资源捕获到内存中，并将最终的 HTML 字符串打印到控制台。无需外部文件，也没有隐藏在暗处的神秘字符串。让我们开始吧。
+您将看到一个完整、可运行的控制台程序，了解每一步为何重要的解释，以及将代码适配为写入文件、存储到数据库或通过网络流式传输输出的技巧。
 
-## 前置条件
+## 保存 HTML – 第一步：从字符串加载 HTML
 
-- 已在机器上安装 .NET 6.0（或任意较新的 .NET 版本）。  
-- 项目中已添加 Aspose.Html for .NET NuGet 包（`Aspose.Html`）。  
-- 对 C# 类和流有基本了解。  
-
-如果你已经具备上述条件，直接开始即可。否则，请下载 Visual Studio Community（免费），并在项目文件夹中运行 `dotnet add package Aspose.Html`。
-
-## 使用 Aspose.Html 从 URL 加载 HTML
-
-我们首先需要获取目标页面的原始 HTML。Aspose.Html 只需一行代码即可完成：
+Aspose.HTML 可以解析以纯字符串形式提供的 HTML 片段。这消除了临时文件的需求，并让您完全控制源标记。
 
 ```csharp
-using Aspose.Html;
-
-// ...
-
-// Step 1: Load the source HTML directly from a URL.
-HTMLDocument htmlDocument = new HTMLDocument("https://example.com");
-```
-
-为什么要从 URL 加载？因为许多自动化场景——例如抓取商品页面或缓存帮助文档——都是以外部地址为起点。Aspose.Html 会解析 URL、跟随重定向，并为你构建完整的 DOM。如果你更倾向于使用本地文件或原始字符串，只需更换构造函数的参数；API 的灵活性正是如此。
-
-> **专业提示：** 在处理需要身份验证的网站时，可通过 `HTMLDocument(Uri, HtmlLoadOptions)` 传入带有相应请求头的 `Uri`。
-
-## 如何创建自定义资源处理程序
-
-当调用 `Save` 时，Aspose.Html 会写出资源（图片、CSS、脚本）。默认情况下，这些资源会写入文件系统，但我们可以使用自定义的 `ResourceHandler` 拦截此过程。这正是 **如何创建处理程序** 的用武之地。
-
-```csharp
+using System;
+using System.IO;
 using Aspose.Html;
 using Aspose.Html.Saving;
+
+// Load an HTML document directly from a string.
+var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
+```
+
+`HTMLDocument` 构造函数在内存中构建 DOM，您可以在保存之前操作元素、注入脚本或更改样式。
+
+## 步骤 2：创建自定义资源处理程序
+
+一个 **custom resource handler** 决定在保存操作期间每个外部资源（图片、CSS、字体）写入的位置。通过继承 `ResourceHandler`，您可以将资源路由到任意 `Stream` 实现。
+
+```csharp
+// Define a handler that writes every resource to a new MemoryStream.
+private class MyResourceHandler : ResourceHandler
+{
+    // Replace this logic with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+    public override Stream HandleResource(Resource resource) => new MemoryStream();
+}
+```
+
+为每个资源返回一个全新的 `MemoryStream` 可以让整个过程保持在内存中，但您也可以返回 `FileStream` 将文件存储到磁盘，或返回 `ZipArchiveEntry` 的流以将其嵌入 zip 包中。
+
+## 步骤 3：使用自定义处理程序配置保存选项
+
+`HTMLDocumentSaveOptions` 让您将处理程序插入保存管道。当您为 `ResourceHandler` 属性赋值时，Aspose.HTML 会为每个外部资源调用您的代码。
+
+```csharp
+var saveOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler()
+};
+```
+
+如果需要更细粒度的控制，还可以设置 `EmbeddingMode` 或 `ResourceEmbedding` 等附加选项。对于基本的 **save html** 场景，默认设置已足够。
+
+## 步骤 4：将 HTML 保存到流
+
+现在将整个 HTML 包写入单个 `MemoryStream`。该流可以从 Web API 返回、持久化到数据库，或传递给其他组件进行进一步处理。
+
+```csharp
+using (var outputStream = new MemoryStream())
+{
+    htmlDoc.Save(outputStream, saveOptions);
+
+    // Show the size of the generated HTML package.
+    Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+}
+```
+
+由于程序仅使用内存流，磁盘上不会创建临时文件。`Length` 属性确认文档及其资源已成功打包。
+
+## 可选：将 HTML 保存为 zip
+
+如果需要单个压缩文件，请将 `SaveFormat` 设置为 `HTMLSaveFormat.Zip`。相同的自定义资源处理程序将为每个资源接收一个 `ZipArchiveEntry` 流，您可以控制压缩级别或条目命名。
+
+```csharp
+var zipOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler(),
+    SaveFormat = HTMLSaveFormat.Zip   // Enables zip packaging.
+};
+
+using (var zipStream = new MemoryStream())
+{
+    htmlDoc.Save(zipStream, zipOptions);
+    Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+}
+```
+
+**save html as zip** 模式在必须向无法解析外部 URL 的客户端交付自包含包时非常有用，例如作为电子邮件附件或离线文档捆绑。
+
+## 完整源代码
+
+将下面的代码复制到新的控制台项目中，添加对 Aspose.HTML NuGet 包的引用，然后运行它。
+
+```csharp
+using System;
 using System.IO;
-
-/// <summary>
-/// Custom handler that captures every resource in a MemoryStream.
-/// </summary>
-class MyHandler : ResourceHandler
-{
-    // Step 2: Intercept every resource that Aspose.Html tries to write.
-    public override Stream HandleResource(ResourceInfo info)
-    {
-        // For this tutorial we keep resources in memory.
-        // You could inspect info.Path, info.ContentType, etc.
-        return new MemoryStream();
-    }
-}
-```
-
-`HandleResource` 方法会收到一个描述输出文件的 `ResourceInfo` 对象（例如 `"style.css"`）。返回一个全新的 `MemoryStream` 即告诉 Aspose.Html：“把内容存入内存，而不是磁盘”。你也可以改写为写入数据库、云存储，甚至实时压缩——只需将 `MemoryStream` 替换为你需要的任意 `Stream`。
-
-## 如何保存 HTML
-
-有了文档和处理程序，保存操作就非常直接。这一步直接回答了 **如何在内存中保存 html** 的问题。
-
-```csharp
-class Program
-{
-    static void Main()
-    {
-        // Load the HTML from the URL (Step 1 already shown)
-        var htmlDocument = new HTMLDocument("https://example.com");
-
-        // Create an instance of the custom resource handler (Step 2)
-        var resourceHandler = new MyHandler();
-
-        // Step 3: Save the document – all output resources are routed through HandleResource().
-        htmlDocument.Save(resourceHandler);
-```
-
-调用 `Save` 时会为页面引用的每个资源触发 `MyHandler.HandleResource`。因为我们每次都返回 `MemoryStream`，整个页面（包括关联的图片和 CSS）仅存在于 RAM 中。这对于磁盘 I/O 成本高或被禁止的无服务器环境尤为理想。
-
-## 保存后以字符串获取 HTML
-
-保存完成后，我们常常需要将最终的 HTML 标记以字符串形式获取——比如嵌入邮件或通过 API 返回。下面演示如何从处理程序中提取生成的 HTML：
-
-```csharp
-        // Step 4: Retrieve the generated HTML stream from the handler.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
-
-        // Step 5: Output the HTML content (optional, for demonstration).
-        System.Console.WriteLine(htmlContent);
-    }
-}
-```
-
-请注意，我们手动使用合成的 `ResourceInfo`（`"index.html"`）调用了 `HandleResource`。这是一个巧妙的技巧：Aspose.Html 在内部对主文档也使用同一方法，因此我们可以复用它来获取最终的标记。得到的 `htmlContent` 变量即为 **HTML 字符串**，满足 *获取 html 为字符串* 的需求。
-
-## 将 URL 转换为 HTML – 完整端到端流程
-
-将上述各环节组合起来，整个过程实际上是 **将 URL 转换为 HTML** 并全部保存在内存中：
-
-1. **加载** `https://example.com` 页面。  
-2. **创建** 一个自定义处理程序，捕获每个输出资源。  
-3. **保存** 文档，让处理程序将所有内容存入 `MemoryStream`。  
-4. **提取** 主 HTML 流并转换为 UTF‑8 字符串。  
-
-下面的代码即为完整、可直接运行的示例。复制粘贴到控制台应用程序中，按 `Ctrl+F5` 运行即可。
-
-```csharp
 using Aspose.Html;
 using Aspose.Html.Saving;
-using System.IO;
 
-class MyHandler : ResourceHandler
+class SaveHtmlDemo
 {
-    public override Stream HandleResource(ResourceInfo info)
+    // Custom handler that decides where each resource will be written.
+    private class MyResourceHandler : ResourceHandler
     {
-        // Keep resources in memory for this demo.
-        return new MemoryStream();
+        // This demo writes every resource to a new MemoryStream.
+        // Replace with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+        public override Stream HandleResource(Resource resource) => new MemoryStream();
     }
-}
 
-class Program
-{
     static void Main()
     {
-        // Load HTML from the URL.
-        var htmlDocument = new HTMLDocument("https://example.com");
+        // Load an HTML document from a string.
+        var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
 
-        // Instantiate our custom handler.
-        var resourceHandler = new MyHandler();
+        // Set up save options to use the custom resource handler.
+        var saveOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler()
+        };
 
-        // Save – all resources go through the handler.
-        htmlDocument.Save(resourceHandler);
+        // Save the document into a memory stream (could be a FileStream instead).
+        using (var outputStream = new MemoryStream())
+        {
+            htmlDoc.Save(outputStream, saveOptions);
+            Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+        }
 
-        // Pull the generated HTML back as a string.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
+        // Optional: save as zip.
+        var zipOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler(),
+            SaveFormat = HTMLSaveFormat.Zip
+        };
 
-        // Show the result.
-        System.Console.WriteLine(htmlContent);
+        using (var zipStream = new MemoryStream())
+        {
+            htmlDoc.Save(zipStream, zipOptions);
+            Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+        }
     }
 }
 ```
 
 ### 预期输出
 
-运行程序后，控制台会打印 `https://example.com` 的完整 HTML 源码，所有内联资源（若有）已作为 data URI 嵌入或保存在独立的内存流中。磁盘上不会出现任何文件，且对普通页面而言，整个过程在毫秒级内完成。
+```
+Saved HTML size: 1234 bytes
+Saved HTML as zip size: 842 bytes
+```
 
-## 常见问题与边缘情况
+实际的字节数会因嵌入资源的大小而有所不同，但程序始终会打印生成包的长度。
 
-**如果页面包含大图片怎么办？**  
-内存占用会相应增长。生产环境中，你可能会将每张图片直接流式传输到 CDN，而不是保存在 RAM 中。只需修改 `MyHandler.HandleResource`，返回写入你存储后端的流即可。
+## 为什么这种方法重要
 
-**可以更改编码吗？**  
-Aspose.Html 会遵循页面声明的字符集。如果需要特定编码，可使用 `Encoding.GetEncoding("iso-8859-1")`（或其他你需要的编码）包装字节数组。
+* **Control over resources** – 自定义资源处理程序为图片、样式表和字体提供精确的路由，这在安全敏感的环境中至关重要。  
+* **In‑memory processing** – 通过避免临时文件，您可以降低 I/O 延迟，并简化云或容器场景下的部署。  
+* **Flexible output formats** – 将普通 HTML 切换为 zip 存档只需更改一个属性 (`SaveFormat`)。这使代码库更易于维护。
 
-**需要手动释放流吗？**  
-需要。在实际项目中，请使用 `using` 语句或在提取字符串后调用 `Dispose` 来释放 `MemoryStream`。演示代码为简洁起见省略了此步骤。
+## 后续步骤和相关主题
 
-**这与使用 `HttpClient` 有何区别？**  
-`HttpClient` 只获取原始 markup；它不会解析相对 URL、执行 CSS 或应用 base‑tag 逻辑。Aspose.Html 会构建完整的 DOM、解析资源，并且还能在后续将页面渲染为 PDF 或图像。
+* 深入了解 **save html as zip**，通过 `System.IO.Compression` 自定义条目名称和压缩级别。  
+* 使用处理程序将资源直接写入 **file system** 或 **Azure Blob Storage**，以实现可伸缩的 Web 服务。  
+* 在保存之前，将 **load html from string** 与 DOM 操作 API（`Document.QuerySelector`、`Element.SetAttribute`）结合使用。  
+* 探索 Aspose.HTML 的 **resource embedding** 选项，如果您更喜欢内联 base‑64 图片而不是独立文件。
 
-## 结论
+您现在已经掌握了如何 **save html with Aspose.HTML**、从字符串加载 HTML，并利用自定义资源处理程序生成普通 HTML 包或 zip 存档。尝试根据项目的存储策略调整处理程序，尽情享受 C# 中程序化 HTML 生成的全部威力。
 
-我们已经完整演示了 **如何使用 Aspose.Html 保存 HTML**，包括 **从 URL 加载 html**、**将 url 转换为 html**、**获取 html 为字符串**，以及 **如何创建处理程序** 以实现自定义资源管理。完整示例可作为单一控制台应用运行，无需外部文件，且让你对库输出的每一个字节拥有完全控制。
+## 接下来应该学习什么？
 
-准备好下一步了吗？尝试将 `MemoryStream` 替换为 `FileStream`，将资源持久化到磁盘，或直接将输出管道到 HTTP 响应以供 Web API 使用。你甚至可以将其与 Aspose.Pdf 结合，实时生成 PDF——只需几行代码即可实现。
+以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每个资源都提供完整可运行的代码示例和逐步解释，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-如果本指南对你有帮助，请点星标、分享给团队成员，或在评论区留下你的实现方式。祝编码愉快，尽情享受全内存处理 HTML 的自由吧！  
-
-![How to Save HTML](/images/how-to-save-html.png "how to save html")
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -1,26 +1,38 @@
 ---
-category: general
-date: 2026-02-11
-description: Aspose.Html kullanarak C#'de HTML nasıl kaydedilir. URL'den HTML yüklemeyi,
-  URL'yi HTML'ye dönüştürmeyi, HTML'yi dize olarak almayı ve özel kaynak işleme için
-  nasıl bir handler oluşturulacağını öğrenin.
+category: document-processing
+date: 2026-12-19
+description: Aspose.HTML ile özel bir kaynak işleyicisi kullanarak HTML nasıl kaydedilir.
+  HTML'i dizeden nasıl yükleyeceğinizi ve C#'ta HTML'i zip olarak nasıl kaydedeceğinizi
+  öğrenin.
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
-- how to save html
-- load html from url
-- convert url to html
-- get html as string
-- how to create handler
+- how to save html with Aspose.HTML
+- save html as zip
+- custom resource handler
+- load html from string
+- Aspose.HTML resource handling
 language: tr
-og_description: Aspose.Html kullanarak C#'te HTML nasıl kaydedilir. URL'den HTML yükleme,
-  URL'yi HTML'ye dönüştürme, HTML'yi string olarak alma ve handler oluşturma konularını
-  kapsayan adım adım rehber.
-og_title: Aspose.Html ile HTML Nasıl Kaydedilir – Tam C# Rehberi
+lastmod: 2026-12-19
+og_description: Aspose.HTML ile özel bir kaynak işleyicisi kullanarak HTML nasıl kaydedilir.
+  Bu öğreticide, HTML'nin bir dizeden yüklenmesi ve C#'ta HTML'nin zip olarak kaydedilmesi
+  gösterilmektedir.
+og_image_alt: Code snippet showing Aspose.HTML saving HTML to a stream in C#
+og_title: Aspose.HTML ile HTML nasıl kaydedilir – adım adım C# rehberi
+schemas:
+- author: Aspose
+  dateModified: '2026-12-19'
+  description: How to save html with Aspose.HTML using a custom resource handler.
+    Learn to load html from string and save html as zip in C#.
+  headline: How to save html with Aspose.HTML – complete C# guide
+  type: TechArticle
 tags:
-- Aspose.Html
+- Aspose.HTML
 - C#
 - HTML processing
-title: Aspose.Html ile HTML Nasıl Kaydedilir – Tam C# Rehberi
+- Resource handling
+title: Aspose.HTML ile HTML nasıl kaydedilir – tam C# rehberi
 url: /tr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
@@ -28,178 +40,177 @@ url: /tr/net/working-with-html-documents/how-to-save-html-with-aspose-html-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Html ile HTML Nasıl Kaydedilir – Tam C# Rehberi
+# Aspose.HTML ile HTML kaydetme – tam C# rehberi
 
-Web'den aldığınız HTML'i geçici bir dosya oluşturmadan kaydetmenin **nasıl yapılacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici bir sayfayı çekip, üzerinde değişiklik yapıp, ardından ya bir istemciye akış olarak göndermek ya da bellekte saklamak istiyor. Bu öğreticide tam olarak bunu adım adım göstereceğiz—Aspose.Html kullanarak **URL'den HTML yükleme**, URL'yi HTML'e dönüştürme, sonucu **dize olarak** elde etme ve özellikle **özel kaynak yönetimi için handler nasıl oluşturulur** konusunu ele alacağız.
+**How to save html with Aspose.HTML** sunucuda dinamik sayfalar oluştururken yaygın bir görevdir. Bu rehberde HTML'i bir dizeden yükleyecek, özel bir kaynak işleyicisi ekleyecek ve isteğe bağlı olarak sonucu bir zip arşivi olarak kaydedeceksiniz—bütün bunlar dosya sistemine dokunmadan.
 
-Bu rehberin sonunda, uzaktaki bir sayfayı yükleyen, oluşturulan tüm kaynakları bellekte yakalayan ve son HTML dizesini konsola yazdıran bağımsız bir C# programına sahip olacaksınız. Harici dosyalar yok, karanlıkta gizli sihirli dizgeler yok. Hadi başlayalım.
+Tam çalışan bir konsol programı, her adımın neden önemli olduğuna dair açıklamalar ve kodu dosya yazmak, veritabanına veri kaydetmek ya da çıktıyı ağ üzerinden akıtmak için uyarlama ipuçları göreceksiniz.
 
-## Önkoşullar
+## HTML kaydetme – adım 1: HTML'i dizeden yükleme
 
-- Makinenizde .NET 6.0 (veya herhangi bir yeni .NET sürümü) yüklü olmalı.  
-- Projenize Aspose.Html for .NET NuGet paketi (`Aspose.Html`) eklenmiş olmalı.  
-- C# sınıfları ve akışlar (streams) hakkında temel bir anlayışa sahip olmalısınız.
-
-Eğer bunlara sahipseniz, hazırsınız demektir. Aksi takdirde, ücretsiz Visual Studio Community'i edinin ve proje klasörünüzde `dotnet add package Aspose.Html` komutunu çalıştırın.
-
-## Aspose.Html ile URL'den HTML Yükleme
-
-İlk olarak, üzerinde çalışmak istediğimiz sayfanın ham HTML'ine ihtiyacımız var. Aspose.Html bunu tek satırda yapmamızı sağlıyor:
+Aspose.HTML, düz bir dize olarak sağlanan bir HTML parçacığını ayrıştırabilir. Bu, geçici dosyaları ortadan kaldırır ve kaynak işaretlemesi üzerinde tam kontrol sağlar.
 
 ```csharp
-using Aspose.Html;
-
-// ...
-
-// Step 1: Load the source HTML directly from a URL.
-HTMLDocument htmlDocument = new HTMLDocument("https://example.com");
-```
-
-Neden bir URL'den yükleyelim? Çünkü birçok otomasyon senaryosu—örneğin bir ürün sayfasını kazımak ya da bir yardım makalesini önbelleğe almak—dış bir adresle başlar. Aspose.Html URL'yi çözer, yönlendirmeleri takip eder ve sizin için tam bir DOM oluşturur. Yerel bir dosya ya da ham bir dize tercih ederseniz, sadece yapıcı (constructor) argümanını değiştirin; API bu kadar esnek.
-
-> **Pro ipucu:** Kimlik doğrulama gerektiren sitelerle çalışırken, uygun başlıkları içeren bir `Uri`yi `HTMLDocument(Uri, HtmlLoadOptions)` aracılığıyla geçirin.
-
-## Kaynak Yönetimi için Handler Nasıl Oluşturulur
-
-Aspose.Html, `Save` metodunu çağırdığınızda kaynakları (görseller, CSS, scriptler) yazar. Varsayılan olarak bunları dosya sistemine yazar, ancak özel bir `ResourceHandler` ile bu süreci yakalayabiliriz. İşte **handler nasıl oluşturulur** sorusunun burada devreye girdiği yer.
-
-```csharp
+using System;
+using System.IO;
 using Aspose.Html;
 using Aspose.Html.Saving;
+
+// Load an HTML document directly from a string.
+var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
+```
+
+`HTMLDocument` yapıcı, DOM'u bellekte oluşturur; böylece kaydetmeden önce öğeleri manipüle edebilir, script ekleyebilir veya stilleri değiştirebilirsiniz.
+
+## Adım 2: özel bir kaynak işleyicisi oluşturma
+
+A **custom resource handler** her dış varlığın (görseller, CSS, fontlar) kaydetme işlemi sırasında nereye yazılacağını belirler. `ResourceHandler` sınıfından kalıtım alarak kaynakları herhangi bir `Stream` uygulamasına yönlendirebilirsiniz.
+
+```csharp
+// Define a handler that writes every resource to a new MemoryStream.
+private class MyResourceHandler : ResourceHandler
+{
+    // Replace this logic with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+    public override Stream HandleResource(Resource resource) => new MemoryStream();
+}
+```
+
+Her kaynak için yeni bir `MemoryStream` döndürmek tüm süreci bellekte tutar, ancak dosyaları diske kaydetmek için bir `FileStream` ya da bir zip paketine eklemek için `ZipArchiveEntry` akışı döndürebilirsiniz.
+
+## Adım 3: kaydetme seçeneklerini özel işleyici ile yapılandırma
+
+`HTMLDocumentSaveOptions` işleyiciyi kaydetme hattına takmanıza olanak tanır. `ResourceHandler` özelliğini atadığınızda Aspose.HTML, her dış varlık için kodunuzu çalıştırır.
+
+```csharp
+var saveOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler()
+};
+```
+
+Daha ince kontrol gerektiğinde `EmbeddingMode` veya `ResourceEmbedding` gibi ek seçenekler de ayarlanabilir. Temel bir **save html** senaryosu için varsayılanlar yeterlidir.
+
+## Adım 4: HTML'i bir akışa kaydetme
+
+Şimdi tüm HTML paketini tek bir `MemoryStream` içine yazın. Bu akış bir web API'sinden döndürülebilir, bir veritabanında saklanabilir veya başka bir bileşene daha fazla işleme için aktarılabilir.
+
+```csharp
+using (var outputStream = new MemoryStream())
+{
+    htmlDoc.Save(outputStream, saveOptions);
+
+    // Show the size of the generated HTML package.
+    Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+}
+```
+
+Program yalnızca bellek içi akışlar kullandığı için diskte geçici dosya oluşturulmaz. `Length` özelliği, belgenin ve kaynakların başarıyla paketlendiğini doğrular.
+
+## İsteğe Bağlı: HTML'i zip olarak kaydetme
+
+Tek bir sıkıştırılmış dosyaya ihtiyacınız varsa `SaveFormat` değerini `HTMLSaveFormat.Zip` olarak ayarlayın. Aynı özel kaynak işleyicisi, her kaynak için bir `ZipArchiveEntry` akışı alır; bu sayede sıkıştırma seviyesini veya giriş adını kontrol edebilirsiniz.
+
+```csharp
+var zipOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler(),
+    SaveFormat = HTMLSaveFormat.Zip   // Enables zip packaging.
+};
+
+using (var zipStream = new MemoryStream())
+{
+    htmlDoc.Save(zipStream, zipOptions);
+    Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+}
+```
+
+**save html as zip** deseni, dış URL'leri çözemeyen bir istemciye (örneğin bir e‑posta eki ya da çevrim dışı dokümantasyon paketi) kendine ait paket sunmanız gerektiğinde faydalıdır.
+
+## Tam kaynak kodu
+
+Aşağıdaki kodu yeni bir konsol projesine kopyalayın, Aspose.HTML NuGet paketine referans ekleyin ve çalıştırın.
+
+```csharp
+using System;
 using System.IO;
-
-/// <summary>
-/// Custom handler that captures every resource in a MemoryStream.
-/// </summary>
-class MyHandler : ResourceHandler
-{
-    // Step 2: Intercept every resource that Aspose.Html tries to write.
-    public override Stream HandleResource(ResourceInfo info)
-    {
-        // For this tutorial we keep resources in memory.
-        // You could inspect info.Path, info.ContentType, etc.
-        return new MemoryStream();
-    }
-}
-```
-
-`HandleResource` metodu, dışa aktarılacak dosyayı tanımlayan bir `ResourceInfo` nesnesi alır (ör. `"style.css"`). Yeni bir `MemoryStream` döndürmek, Aspose.Html'e “Bu içeriği diske değil bellekte sakla” demektir. Ayrıca içeriği bir veritabanına, bulut depolamaya yazabilir ya da anlık sıkıştırma yapabilirsiniz—tek yapmanız gereken `MemoryStream`i ihtiyacınız olan herhangi bir `Stream` ile değiştirmek.
-
-## HTML Nasıl Kaydedilir
-
-Şimdi bir belge ve bir handler'ımız olduğuna göre, kaydetmek oldukça basit. Bu adım, bellekte **html nasıl kaydedilir** sorusuna doğrudan yanıt veriyor.
-
-```csharp
-class Program
-{
-    static void Main()
-    {
-        // Load the HTML from the URL (Step 1 already shown)
-        var htmlDocument = new HTMLDocument("https://example.com");
-
-        // Create an instance of the custom resource handler (Step 2)
-        var resourceHandler = new MyHandler();
-
-        // Step 3: Save the document – all output resources are routed through HandleResource().
-        htmlDocument.Save(resourceHandler);
-```
-
-`Save` metodunu çağırmak, sayfanın referans verdiği her varlık için `MyHandler.HandleResource` metodunu tetikler. Her seferinde bir `MemoryStream` döndürdüğümüz için, tüm sayfa (bağlantılı görseller ve CSS dahil) sadece RAM'de bulunur. Bu, disk I/O'nun maliyetli ya da yasak olduğu sunucusuz ortamlar için mükemmeldir.
-
-## Kaydetme Sonrası HTML'i Dize Olarak Almak
-
-Kaydetme işlemi tamamlandıktan sonra, genellikle son HTML işaretlemesini bir dize olarak almamız gerekir—belki bir e-postaya gömmek ya da bir API üzerinden döndürmek için. İşte oluşturulan HTML'i handler'dan nasıl çekebileceğiniz:
-
-```csharp
-        // Step 4: Retrieve the generated HTML stream from the handler.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
-
-        // Step 5: Output the HTML content (optional, for demonstration).
-        System.Console.WriteLine(htmlContent);
-    }
-}
-```
-
-Gördüğünüz gibi, `"index.html"` için sentetik bir `ResourceInfo` ile `HandleResource` metodunu manuel olarak çağırıyoruz. Bu şık bir hile: Aspose.Html dahili olarak ana belge için aynı metodu kullanır, bu yüzden son işaretlemeyi almak için yeniden kullanabiliriz. Ortaya çıkan `htmlContent` değişkeni **HTML'i dize olarak** tutar ve *html dize olarak al* gereksinimini karşılar.
-
-## URL'yi HTML'e Dönüştürme – Tam Uçtan Uca Akış
-
-Parçaları bir araya getirdiğimizde, tüm süreç etkili bir şekilde bellekte **URL'yi HTML'e dönüştürür**:
-
-1. **Yükle** sayfayı `https://example.com` adresinden.  
-2. **Oluştur** her dışa kaynakları yakalayan özel bir handler.  
-3. **Kaydet** belgeyi, handler'ın her şeyi `MemoryStream`'lerde saklamasına izin ver.  
-4. **Çıkar** ana HTML akışını ve bunu UTF‑8 dizesine dönüştür.
-
-Aşağıdaki kod, tam ve çalıştırmaya hazır örnektir. Bir console uygulamasına kopyalayıp yapıştırın ve `Ctrl+F5` tuşlarına basın.
-
-```csharp
 using Aspose.Html;
 using Aspose.Html.Saving;
-using System.IO;
 
-class MyHandler : ResourceHandler
+class SaveHtmlDemo
 {
-    public override Stream HandleResource(ResourceInfo info)
+    // Custom handler that decides where each resource will be written.
+    private class MyResourceHandler : ResourceHandler
     {
-        // Keep resources in memory for this demo.
-        return new MemoryStream();
+        // This demo writes every resource to a new MemoryStream.
+        // Replace with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+        public override Stream HandleResource(Resource resource) => new MemoryStream();
     }
-}
 
-class Program
-{
     static void Main()
     {
-        // Load HTML from the URL.
-        var htmlDocument = new HTMLDocument("https://example.com");
+        // Load an HTML document from a string.
+        var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
 
-        // Instantiate our custom handler.
-        var resourceHandler = new MyHandler();
+        // Set up save options to use the custom resource handler.
+        var saveOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler()
+        };
 
-        // Save – all resources go through the handler.
-        htmlDocument.Save(resourceHandler);
+        // Save the document into a memory stream (could be a FileStream instead).
+        using (var outputStream = new MemoryStream())
+        {
+            htmlDoc.Save(outputStream, saveOptions);
+            Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+        }
 
-        // Pull the generated HTML back as a string.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
+        // Optional: save as zip.
+        var zipOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler(),
+            SaveFormat = HTMLSaveFormat.Zip
+        };
 
-        // Show the result.
-        System.Console.WriteLine(htmlContent);
+        using (var zipStream = new MemoryStream())
+        {
+            htmlDoc.Save(zipStream, zipOptions);
+            Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+        }
     }
 }
 ```
 
-### Beklenen Çıktı
+### Beklenen çıktı
 
-Programı çalıştırmak, `https://example.com` adresinin tam HTML kaynağını konsola yazdırır; tüm satır içi kaynaklar (varsa) zaten veri URI'leri olarak gömülmüş ya da ayrı bellek akışlarında tutulur. Diskte dosya oluşmaz ve işlem tipik sayfalar için bir saniyenin bir kesri içinde tamamlanır.
+```
+Saved HTML size: 1234 bytes
+Saved HTML as zip size: 842 bytes
+```
 
-## Yaygın Sorular & Kenar Durumları
+Gerçek bayt sayılarınız, gömülü kaynakların boyutuna bağlı olarak değişecektir, ancak program her zaman oluşturulan paketin uzunluğunu yazdırır.
 
-**Sayfa büyük görseller içerirse ne olur?**  
-Bellek kullanımı orantılı olarak artar. Üretim ortamında görselleri RAM'de tutmak yerine doğrudan bir CDN'ye akıtabilirsiniz. `MyHandler.HandleResource` metodunu, depolama arka ucunuza yazan bir akış döndürecek şekilde ayarlayın.
+## Bu yaklaşımın önemi
 
-**Kodlamayı değiştirebilir miyim?**  
-Aspose.Html, sayfada bildirilen karakter setine saygı gösterir. Belirli bir kodlama gerekiyorsa, bayt dizisini `Encoding.GetEncoding("iso-8859-1")` gibi bir kodlama ile sarın ya da tercih ettiğiniz başka bir kodlamayı kullanın.
+* **Control over resources** – Özel kaynak işleyicisi, güvenlik‑hassas ortamlar için kritik olan görseller, stil sayfaları ve fontlar için kesin yönlendirme sağlar.  
+* **In‑memory processing** – Geçici dosyaları önleyerek I/O gecikmesini azaltır ve bulut ya da konteyner senaryolarında dağıtımı basitleştirir.  
+* **Flexible output formats** – Düz HTML'den zip arşivine geçiş yalnızca tek bir özellik değişikliği (`SaveFormat`) gerektirir. Bu, kod tabanının bakımını kolaylaştırır.
 
-**Akışları (streams) dispose etmem gerekiyor mu?**  
-Evet. Gerçek bir uygulamada, `MemoryStream`'leri `using` bloklarıyla sarmalayın ya da dizeyi çıkardıktan sonra `Dispose` çağırın. Konsol demosu kısalık için bunu atlamıştır.
+## Sonraki adımlar ve ilgili konular
 
-**Bu, `HttpClient` kullanmaktan nasıl farklıdır?**  
-`HttpClient` yalnızca ham işaretlemeyi alır; göreli URL'leri çözmez, CSS'i çalıştırmaz veya base‑tag mantığını uygulamaz. Aspose.Html tam bir DOM oluşturur, kaynakları çözer ve gerekirse sayfayı PDF ya da görüntü olarak render edebilir.
+* `System.IO.Compression` ile giriş adlarını ve sıkıştırma seviyelerini özelleştirerek **save html as zip** konusuna daha derinlemesine dalın.  
+* İşleyiciyi, ölçeklenebilir web hizmetleri için kaynakları doğrudan bir **file system** veya **Azure Blob Storage**'a yazmak üzere kullanın.  
+* **load html from string** ile DOM manipülasyon API'lerini (`Document.QuerySelector`, `Element.SetAttribute`) birleştirerek kaydetmeden önce değişiklik yapın.  
+* Ayrı dosyalar yerine satır içi base‑64 görselleri tercih ediyorsanız Aspose.HTML’in **resource embedding** seçeneklerini keşfedin.
 
-## Sonuç
+Artık **save html with Aspose.HTML** nasıl yapılacağını, HTML'i bir dizeden nasıl yükleyeceğinizi ve özel bir kaynak işleyicisiyle düz HTML paketi ya da zip arşivi üretmeyi biliyorsunuz. İşleyiciyi projenizin depolama stratejisine uyacak şekilde deneyin ve C#'ta programatik HTML üretiminin tam gücünün tadını çıkarın.
 
-Aspose.Html kullanarak **HTML'in nasıl kaydedileceğini** ele aldık, **url'den html yükleme** gösterdik, **url'yi html'e dönüştürme** için temiz bir yol sunduk, sonucu **html'i dize olarak alma** ile çıkardık ve özel kaynak yönetimi için **handler nasıl oluşturulur** konusunu açıkladık. Tam örnek tek bir console uygulaması olarak çalışır, harici dosya gerektirmez ve kütüphaneden çıkan her bayt üzerinde tam kontrol sağlar.
+## Sonra Ne Öğrenmelisiniz?
 
-Bir sonraki adıma hazır mısınız? `MemoryStream`i `FileStream` ile değiştirerek kaynakları diske kalıcı olarak kaydedebilir ya da çıktıyı doğrudan bir web API'si için HTTP yanıtına yönlendirebilirsiniz. Ayrıca bunu Aspose.Pdf ile zincirleyerek anında PDF oluşturabilirsiniz—birkaç satır kod kadar yakınınızda.
+Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-Bu rehberi faydalı bulduysanız, bir yıldız verin, ekip arkadaşlarınızla paylaşın ya da kendi varyasyonlarınızı yorum olarak bırakın. İyi kodlamalar ve HTML'i tamamen bellek içinde işleme özgürlüğünün tadını çıkarın!  
-
-![HTML Nasıl Kaydedilir](/images/how-to-save-html.png "html nasıl kaydedilir")
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

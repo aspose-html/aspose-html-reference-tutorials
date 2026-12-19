@@ -59,6 +59,8 @@ Step-by-step guide to generate PNG images from HTML using Aspose.HTML in C#, cov
 Learn how to enable antialiasing for sharper PNG/JPG output when converting DOCX files using Aspose.HTML for .NET.
 ### [How to Enable Antialiasing – Render HTML to PNG in C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
 Learn how to enable antialiasing when rendering HTML to PNG using Aspose.HTML for .NET in C# for sharper image output.
+### [How to enable antialiasing while rendering HTML to PNG in C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+Learn how to enable antialiasing while rendering HTML to PNG using Aspose.HTML for .NET in C# for sharper image output.
 ### [convert docx to png – create zip archive c# tutorial](./convert-docx-to-png-create-zip-archive-c-tutorial/)
 Learn how to convert DOCX files to PNG images and package them into a ZIP archive using C# and Aspose.HTML.
 ### [Convert docx to png in C# – Full Step‑by‑Step Guide](./convert-docx-to-png-in-c-full-step-by-step-guide/)
@@ -76,7 +78,7 @@ Learn how to render HTML to PNG using Aspose.HTML for .NET in C#. This step‑by
 ### [How to render HTML to PNG with Aspose.HTML in C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 Learn how to render HTML to PNG using Aspose.HTML in C#. This step‑by‑step guide covers setup, rendering options, and optimization.
 ### [Create PNG from HTML in C# – Step‑by‑Step Guide](./create-png-from-html-in-c-step-by-step-guide/)
-Learn how to generate PNG images from HTML using C# and Aspose.HTML with a detailed step-by-step guide.
+Learn how to generate PNG images from HTML using C# and Aspose.HTML with a detailed step‑by‑step guide.
 ### [Create PNG from HTML in C# – Complete Programming Guide](./create-png-from-html-in-c-complete-programming-guide/)
 Step-by-step guide to generate PNG images from HTML using C# and Aspose.HTML, covering setup, rendering options, and optimization.
 ### [Render HTML to PNG in C# – Complete Step‑by‑Step Guide](./render-html-to-png-in-c-complete-step-by-step-guide/)

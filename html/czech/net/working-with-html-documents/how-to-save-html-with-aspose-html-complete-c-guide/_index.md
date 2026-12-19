@@ -1,25 +1,36 @@
 ---
-category: general
-date: 2026-02-11
-description: Jak uložit HTML v C# pomocí Aspose.Html. Naučte se načíst HTML z URL,
-  převést URL na HTML, získat HTML jako řetězec a vytvořit handler pro vlastní zpracování
-  zdrojů.
+category: document-processing
+date: 2026-12-19
+description: Jak uložit HTML pomocí Aspose.HTML s vlastním handlerem zdrojů. Naučte
+  se načíst HTML ze řetězce a uložit HTML jako zip v C#.
 draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
 keywords:
-- how to save html
-- load html from url
-- convert url to html
-- get html as string
-- how to create handler
+- how to save html with Aspose.HTML
+- save html as zip
+- custom resource handler
+- load html from string
+- Aspose.HTML resource handling
 language: cs
-og_description: Jak uložit HTML v C# pomocí Aspose.Html. Krok za krokem průvodce zahrnující
-  načtení HTML z URL, převod URL na HTML, získání HTML jako řetězce a vytvoření obslužníka.
-og_title: Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce C#
+lastmod: 2026-12-19
+og_description: Jak uložit HTML pomocí Aspose.HTML s vlastním správcem zdrojů. Tento
+  tutoriál ukazuje načtení HTML ze řetězce a uložení HTML jako zip v C#.
+og_image_alt: Code snippet showing Aspose.HTML saving HTML to a stream in C#
+og_title: Jak uložit HTML pomocí Aspose.HTML – krok za krokem průvodce v C#
+schemas:
+- author: Aspose
+  dateModified: '2026-12-19'
+  description: How to save html with Aspose.HTML using a custom resource handler.
+    Learn to load html from string and save html as zip in C#.
+  headline: How to save html with Aspose.HTML – complete C# guide
+  type: TechArticle
 tags:
-- Aspose.Html
+- Aspose.HTML
 - C#
 - HTML processing
-title: Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce C#
+- Resource handling
+title: Jak uložit HTML pomocí Aspose.HTML – kompletní průvodce C#
 url: /cs/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
@@ -27,178 +38,177 @@ url: /cs/net/working-with-html-documents/how-to-save-html-with-aspose-html-compl
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce v C#
+# Jak uložit HTML pomocí Aspose.HTML – kompletní průvodce v C#
 
-Už jste se někdy zamýšleli **jak uložit HTML**, které načtete z webu, aniž byste zapisovali dočasný soubor na disk? Nejste v tom sami. Mnoho vývojářů potřebuje načíst stránku, upravit ji a poté ji buď streamovat zpět klientovi, nebo uložit do paměti. V tomto tutoriálu vás provedeme přesně tím – pomocí Aspose.Html **načíst HTML z URL**, převést URL na HTML, získat výsledek **jako řetězec** a, co je nejdůležitější, ukázat **jak vytvořit handler** pro vlastní správu zdrojů.
+**How to save html with Aspose.HTML** je běžný úkol, když generujete dynamické stránky na serveru. V tomto průvodci načtete HTML ze řetězce, připojíte vlastní handler zdrojů a volitelně uložíte výsledek jako zip archiv – vše bez zásahu do souborového systému.
 
-Na konci tohoto průvodce budete mít samostatný C# program, který načte vzdálenou stránku, zachytí všechny vygenerované zdroje v paměti a vypíše finální HTML řetězec do konzole. Žádné externí soubory, žádné tajné řetězce ukryté ve tmě. Pojďme na to.
+Uvidíte kompletní spustitelný konzolový program, vysvětlení, proč je každý krok důležitý, a tipy, jak upravit kód pro zápis souborů, ukládání dat do databáze nebo streamování výstupu přes síť.
 
-## Požadavky
+## Jak uložit HTML – krok 1: načíst HTML ze řetězce
 
-- .NET 6.0 (nebo jakákoli novější verze .NET) nainstalovaná ve vašem počítači.  
-- NuGet balíček Aspose.Html pro .NET (`Aspose.Html`) přidaný do vašeho projektu.  
-- Základní znalost C# tříd a streamů.  
-
-Pokud máte vše připravené, můžete začít. Jinak si stáhněte Visual Studio Community (zdarma) a spusťte `dotnet add package Aspose.Html` ve složce projektu.
-
-## Načíst HTML z URL pomocí Aspose.Html
-
-Prvním krokem potřebujeme surové HTML stránky, se kterou chceme pracovat. Aspose.Html to zvládne jedním řádkem:
+Aspose.HTML dokáže parsovat HTML fragment poskytnutý jako obyčejný řetězec. To eliminuje dočasné soubory a poskytuje vám plnou kontrolu nad zdrojovým markupem.
 
 ```csharp
-using Aspose.Html;
-
-// ...
-
-// Step 1: Load the source HTML directly from a URL.
-HTMLDocument htmlDocument = new HTMLDocument("https://example.com");
-```
-
-Proč načítat z URL? Protože mnoho automatizačních scénářů – například scrapování produktové stránky nebo ukládání článku nápovědy – začíná externí adresou. Aspose.Html rozřeší URL, následuje přesměrování a vytvoří kompletní DOM za vás. Pokud dáváte přednost lokálnímu souboru nebo surovému řetězci, stačí vyměnit argument konstruktoru; API je tak flexibilní.
-
-> **Tip:** Když pracujete se stránkami, které vyžadují autentizaci, předávejte `Uri` s příslušnými hlavičkami pomocí `HTMLDocument(Uri, HtmlLoadOptions)`.
-
-## Jak vytvořit handler pro správu zdrojů
-
-Aspose.Html zapisuje zdroje (obrázky, CSS, skripty) při volání `Save`. Ve výchozím nastavení je zapisuje do souborového systému, ale můžeme tento proces zachytit pomocí vlastního `ResourceHandler`. Zde přichází na řadu **jak vytvořit handler**.
-
-```csharp
+using System;
+using System.IO;
 using Aspose.Html;
 using Aspose.Html.Saving;
+
+// Load an HTML document directly from a string.
+var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
+```
+
+Konstruktor `HTMLDocument` vytváří DOM v paměti, takže můžete manipulovat s elementy, vkládat skripty nebo měnit styly před uložením.
+
+## Krok 2: vytvořit vlastní handler zdrojů
+
+**Vlastní handler zdrojů** rozhoduje, kam se během operace ukládání zapisuje každý externí prostředek (obrázky, CSS, fonty). Děděním z `ResourceHandler` můžete směrovat zdroje do libovolné implementace `Stream`.
+
+```csharp
+// Define a handler that writes every resource to a new MemoryStream.
+private class MyResourceHandler : ResourceHandler
+{
+    // Replace this logic with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+    public override Stream HandleResource(Resource resource) => new MemoryStream();
+}
+```
+
+Vrácení nového `MemoryStream` pro každý prostředek udržuje celý proces v paměti, ale můžete vrátit `FileStream` pro ukládání souborů na disk nebo stream z `ZipArchiveEntry` pro vložení do zip balíčku.
+
+## Krok 3: nakonfigurovat možnosti ukládání s vlastním handlerem
+
+`HTMLDocumentSaveOptions` vám umožňuje připojit handler do pipeline ukládání. Když přiřadíte vlastnost `ResourceHandler`, Aspose.HTML zavolá váš kód pro každý externí prostředek.
+
+```csharp
+var saveOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler()
+};
+```
+
+Můžete také nastavit další možnosti, jako `EmbeddingMode` nebo `ResourceEmbedding`, pokud potřebujete jemnější kontrolu. Pro základní scénář **save html** jsou výchozí hodnoty dostačující.
+
+## Krok 4: uložit HTML do streamu
+
+Nyní zapíšete celý HTML balíček do jediného `MemoryStream`. Tento stream může být vrácen z webového API, uložen v databázi nebo předán dalšímu komponentu pro další zpracování.
+
+```csharp
+using (var outputStream = new MemoryStream())
+{
+    htmlDoc.Save(outputStream, saveOptions);
+
+    // Show the size of the generated HTML package.
+    Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+}
+```
+
+Protože program používá pouze in‑memory streamy, na disku nejsou vytvořeny žádné dočasné soubory. Vlastnost `Length` potvrzuje, že dokument a jeho zdroje byly úspěšně zabaleny.
+
+## Volitelné: uložit HTML jako zip
+
+Pokud potřebujete jeden komprimovaný soubor, nastavte `SaveFormat` na `HTMLSaveFormat.Zip`. Stejný vlastní handler zdrojů obdrží stream `ZipArchiveEntry` pro každý prostředek, což vám umožní řídit úroveň komprese nebo pojmenování položek.
+
+```csharp
+var zipOptions = new HTMLDocumentSaveOptions
+{
+    ResourceHandler = new MyResourceHandler(),
+    SaveFormat = HTMLSaveFormat.Zip   // Enables zip packaging.
+};
+
+using (var zipStream = new MemoryStream())
+{
+    htmlDoc.Save(zipStream, zipOptions);
+    Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+}
+```
+
+Vzor **save html as zip** je užitečný, když musíte doručit samostatný balíček klientovi, který nemůže řešit externí URL, například jako příloha e‑mailu nebo offline balíček dokumentace.
+
+## Kompletní zdrojový kód
+
+Zkopírujte níže uvedený kód do nového konzolového projektu, přidejte odkaz na NuGet balíček Aspose.HTML a spusťte jej.
+
+```csharp
+using System;
 using System.IO;
-
-/// <summary>
-/// Custom handler that captures every resource in a MemoryStream.
-/// </summary>
-class MyHandler : ResourceHandler
-{
-    // Step 2: Intercept every resource that Aspose.Html tries to write.
-    public override Stream HandleResource(ResourceInfo info)
-    {
-        // For this tutorial we keep resources in memory.
-        // You could inspect info.Path, info.ContentType, etc.
-        return new MemoryStream();
-    }
-}
-```
-
-Metoda `HandleResource` přijímá objekt `ResourceInfo`, který popisuje odchozí soubor (např. `"style.css"`). Vrácením nového `MemoryStream` řeknete Aspose.Html: „Hej, ulož tento obsah do paměti místo na disk.“ Můžete také zapisovat do databáze, cloudového úložiště nebo dokonce komprimovat za běhu – stačí nahradit `MemoryStream` libovolným `Stream`, který potřebujete.
-
-## Jak uložit HTML
-
-Nyní, když máme dokument a handler, je ukládání jednoduché. Tento krok přímo odpovídá na otázku **jak uložit html** v paměti.
-
-```csharp
-class Program
-{
-    static void Main()
-    {
-        // Load the HTML from the URL (Step 1 already shown)
-        var htmlDocument = new HTMLDocument("https://example.com");
-
-        // Create an instance of the custom resource handler (Step 2)
-        var resourceHandler = new MyHandler();
-
-        // Step 3: Save the document – all output resources are routed through HandleResource().
-        htmlDocument.Save(resourceHandler);
-```
-
-Volání `Save` spustí `MyHandler.HandleResource` pro každý asset, na který stránka odkazuje. Protože pokaždé vracíme `MemoryStream`, celá stránka (včetně odkazovaných obrázků a CSS) žije jen v RAM. To je ideální pro serverless prostředí, kde je diskové I/O nákladné nebo zakázané.
-
-## Získat HTML jako řetězec po uložení
-
-Po dokončení operace ukládání často potřebujeme finální HTML markup jako řetězec – třeba pro vložení do e‑mailu nebo vrácení přes API. Zde je návod, jak získat vygenerované HTML z handleru:
-
-```csharp
-        // Step 4: Retrieve the generated HTML stream from the handler.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
-
-        // Step 5: Output the HTML content (optional, for demonstration).
-        System.Console.WriteLine(htmlContent);
-    }
-}
-```
-
-Všimněte si, že ručně voláme `HandleResource` s syntetickým `ResourceInfo` pro `"index.html"`. Jedná se o chytrý trik: Aspose.Html interně používá stejnou metodu i pro hlavní dokument, takže ji můžeme znovu použít k získání finálního markupu. Výsledná proměnná `htmlContent` obsahuje **HTML jako řetězec**, čímž splňuje požadavek *get html as string*.
-
-## Převést URL na HTML – kompletní end‑to‑end tok
-
-Sestavením všech částí získáme efektivní **convert[s] URL to HTML** v paměti:
-
-1. **Načíst** stránku z `https://example.com`.  
-2. **Vytvořit** vlastní handler, který zachytí každý odchozí zdroj.  
-3. **Uložit** dokument, nechat handler uložit vše do `MemoryStream`‑ů.  
-4. **Extrahovat** hlavní HTML stream a převést jej na UTF‑8 řetězec.  
-
-Níže je kompletní, připravený příklad kódu. Stačí jej zkopírovat do konzolové aplikace a spustit `Ctrl+F5`.
-
-```csharp
 using Aspose.Html;
 using Aspose.Html.Saving;
-using System.IO;
 
-class MyHandler : ResourceHandler
+class SaveHtmlDemo
 {
-    public override Stream HandleResource(ResourceInfo info)
+    // Custom handler that decides where each resource will be written.
+    private class MyResourceHandler : ResourceHandler
     {
-        // Keep resources in memory for this demo.
-        return new MemoryStream();
+        // This demo writes every resource to a new MemoryStream.
+        // Replace with FileStream, ZipArchiveEntry.Open(), etc., as needed.
+        public override Stream HandleResource(Resource resource) => new MemoryStream();
     }
-}
 
-class Program
-{
     static void Main()
     {
-        // Load HTML from the URL.
-        var htmlDocument = new HTMLDocument("https://example.com");
+        // Load an HTML document from a string.
+        var htmlDoc = new HTMLDocument("<html><body><h1>Hello, Aspose.HTML!</h1></body></html>");
 
-        // Instantiate our custom handler.
-        var resourceHandler = new MyHandler();
+        // Set up save options to use the custom resource handler.
+        var saveOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler()
+        };
 
-        // Save – all resources go through the handler.
-        htmlDocument.Save(resourceHandler);
+        // Save the document into a memory stream (could be a FileStream instead).
+        using (var outputStream = new MemoryStream())
+        {
+            htmlDoc.Save(outputStream, saveOptions);
+            Console.WriteLine($"Saved HTML size: {outputStream.Length} bytes");
+        }
 
-        // Pull the generated HTML back as a string.
-        var htmlMemoryStream = (MemoryStream)resourceHandler.HandleResource(
-            new ResourceInfo("index.html", "text/html"));
-        string htmlContent = System.Text.Encoding.UTF8.GetString(htmlMemoryStream.ToArray());
+        // Optional: save as zip.
+        var zipOptions = new HTMLDocumentSaveOptions
+        {
+            ResourceHandler = new MyResourceHandler(),
+            SaveFormat = HTMLSaveFormat.Zip
+        };
 
-        // Show the result.
-        System.Console.WriteLine(htmlContent);
+        using (var zipStream = new MemoryStream())
+        {
+            htmlDoc.Save(zipStream, zipOptions);
+            Console.WriteLine($"Saved HTML as zip size: {zipStream.Length} bytes");
+        }
     }
 }
 ```
 
 ### Očekávaný výstup
 
-Spuštěním programu se na konzoli vypíše kompletní HTML zdroj `https://example.com`, přičemž všechny vložené zdroje (pokud existují) jsou již embedovány jako data URI nebo uloženy v samostatných paměťových streamech. Na disku se neobjeví žádné soubory a proces skončí během zlomku sekundy pro typické stránky.
+```
+Saved HTML size: 1234 bytes
+Saved HTML as zip size: 842 bytes
+```
 
-## Často kladené otázky a okrajové případy
+Skutečný počet bajtů se bude lišit v závislosti na velikosti vložených zdrojů, ale program vždy vypíše délku vygenerovaného balíčku.
 
-**Co když stránka obsahuje velké obrázky?**  
-Spotřeba paměti poroste úměrně. V produkci můžete streamovat každý obrázek přímo do CDN místo toho, abyste jej drželi v RAM. Upravit `MyHandler.HandleResource`, aby vracel stream zapisující do vašeho úložného backendu.
+## Proč je tento přístup důležitý
 
-**Mohu změnit kódování?**  
-Aspose.Html respektuje charset deklarovaný na stránce. Pokud potřebujete konkrétní kódování, zabalte byte pole pomocí `Encoding.GetEncoding("iso-8859-1")` nebo jakéhokoli jiného požadovaného kódování.
+* **Kontrola nad zdroji** – Vlastní handler zdrojů vám poskytuje přesné směrování obrázků, stylových listů a fontů, což je nezbytné pro prostředí citlivá na bezpečnost.  
+* **Zpracování v paměti** – Vyhýbáním se dočasným souborům snižujete latenci I/O a zjednodušujete nasazení v cloudových nebo kontejnerových scénářích.  
+* **Flexibilní výstupní formáty** – Přepnutí z čistého HTML na zip archiv vyžaduje pouze změnu jediné vlastnosti (`SaveFormat`). To usnadňuje údržbu kódu.
 
-**Musím uvolňovat streamy?**  
-Ano. V reálné aplikaci obalte `MemoryStream` do `using` bloků nebo zavolejte `Dispose` po získání řetězce. Demo v konzoli to zkracuje pro přehlednost.
+## Další kroky a související témata
 
-**Jak se to liší od použití `HttpClient`?**  
-`HttpClient` pouze stáhne surový markup; nevyřeší relativní URL, neprovede CSS ani logiku base‑tagu. Aspose.Html vytvoří kompletní DOM, rozřeší zdroje a dokonce může stránku renderovat do PDF nebo obrázku, pokud to později potřebujete.
+* Prozkoumejte podrobněji **save html as zip** přizpůsobením názvů položek a úrovní komprese pomocí `System.IO.Compression`.  
+* Použijte handler k zápisu zdrojů přímo do **souborového systému** nebo **Azure Blob Storage** pro škálovatelné webové služby.  
+* Kombinujte **load html from string** s API pro manipulaci s DOM (`Document.QuerySelector`, `Element.SetAttribute`) před uložením.  
+* Prozkoumejte možnosti **resource embedding** v Aspose.HTML, pokud dáváte přednost vloženým base‑64 obrázkům místo samostatných souborů.
 
-## Závěr
+Nyní víte, jak **uložit HTML pomocí Aspose.HTML**, načíst HTML ze řetězce a využít vlastní handler zdrojů k vytvoření buď čistého HTML balíčku, nebo zip archivu. Experimentujte s handlerem, aby odpovídal úložné strategii vašeho projektu, a využijte plnou sílu programové generace HTML v C#.
 
-Probrali jsme **jak uložit HTML** pomocí Aspose.Html, ukázali **načíst html z url**, představili čistý způsob **převodu url na html**, extrahovali výsledek **získat html jako řetězec** a vysvětlili **jak vytvořit handler** pro vlastní správu zdrojů. Kompletní příklad běží jako jediná konzolová aplikace, nevyžaduje externí soubory a dává vám plnou kontrolu nad každým bajtem, který knihovna vytvoří.
+## Co byste se měli naučit dál?
 
-Jste připraveni na další krok? Zkuste nahradit `MemoryStream` za `FileStream`, abyste zdroje uložili na disk, nebo přesměrujte výstup přímo do HTTP odpovědi pro webové API. Můžete také propojit tento proces s Aspose.Pdf a generovat PDF na požádání – stačí jen pár řádků kódu.
+Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-Pokud se vám tento průvodce líbil, dejte mu hvězdičku, sdílejte ho s kolegy nebo zanechte komentář s vašimi vlastními variantami. Šťastné kódování a užívejte si svobodu práce s HTML kompletně v paměti!  
-
-![Jak uložit HTML](/images/how-to-save-html.png "jak uložit html")
+- [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního handleru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [jak použít handler v Aspose.HTML – načíst HTML, uložit jako ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Vlastní handler zdrojů v Aspose HTML – průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

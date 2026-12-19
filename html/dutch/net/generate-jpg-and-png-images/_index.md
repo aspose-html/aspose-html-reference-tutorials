@@ -106,16 +106,12 @@ Leer hoe u een HTML-document in C# maakt en rendert naar PNG met optimale kwalit
 Leer hoe u HTML naar PNG converteert en de afbeeldingen in een ZIP-archief exporteert met een volledige C#-handleiding.
 ### [Hoe antialiasing inschakelen – HTML renderen naar PNG in C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
 Leer hoe u antialiasing inschakelt bij het renderen van HTML naar PNG met C# en Aspose.HTML.
+
+### [Hoe antialiasing in te schakelen tijdens het renderen van HTML naar PNG in C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+Leer hoe u antialiasing inschakelt tijdens het renderen van HTML naar PNG in C# met Aspose.HTML.
+
 ### [Hoe antialiasing uitschakelen bij het converteren van HTML naar PNG](./how-to-disable-antialiasing-when-converting-html-to-png/)
 Leer hoe u antialiasing uitschakelt bij het converteren van HTML naar PNG-afbeeldingen met Aspose.HTML.
-### [HTML renderen naar PNG in C# – Complete stapsgewijze handleiding](./render-html-to-png-in-c-complete-step-by-step-guide/)
-Leer hoe u HTML naar PNG converteert met C# en Aspose.HTML in een volledige stap‑voor‑stap handleiding.
-### [HTML naar PNG renderen met Aspose.HTML – Stapsgewijze handleiding](./how-to-render-html-to-png-with-aspose-html-step-by-step-guid/)
-Leer hoe u HTML-inhoud stap voor stap omzet naar PNG-afbeeldingen met Aspose.HTML in .NET.
-### [Export docx als png – Complete C#-gids](./export-docx-as-png-complete-c-guide/)
-Leer hoe u een DOCX-bestand naar PNG exporteert met een volledige C#-handleiding, inclusief codevoorbeelden en optimalisaties.
-### [Afbeelding maken vanuit HTML met Aspose.HTML – Complete stapsgewijze handleiding](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
-Leer hoe u stap voor stap een afbeelding genereert uit HTML met Aspose.HTML, inclusief codevoorbeelden en configuratie‑opties.
 ### [Hoe antialiasing in te schakelen – Document exporteren naar afbeelding met C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
 Leer hoe u antialiasing inschakelt bij het exporteren van documenten naar afbeeldingen met C# en Aspose.HTML.
 ### [Genereer PNG vanuit Word – Stapsgewijze C#‑handleiding](./create-png-from-word-step-by-step-c-guide/)

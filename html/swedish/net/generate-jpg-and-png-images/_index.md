@@ -51,13 +51,15 @@ Lär dig hur du konverterar HTML till PNG-bilder i C# med Aspose.HTML. En steg�
 ### [Skapa PNG från HTML – Fullständig C#-guide med Aspose.HTML](./create-png-from-html-full-c-guide-with-aspose-html/)
 Lär dig hur du konverterar HTML till PNG med en komplett C#-guide och Aspose.HTML.
 ### [Skapa PNG från HTML i C# – Rendera HTML till PNG](./create-png-from-html-in-c-render-html-to-png/)
-Lär dig hur du renderar HTML till PNG i C# med Aspose.HTML. En steg-för-steg guide för bildgenerering.
+Lär dig hur du renderar HTML till PNG i C# med Aspose.HTML. En steg‑för‑steg guide för bildgenerering.
 ### [Skapa PNG från HTML – Komplett C#-guide](./create-png-from-html-complete-c-guide/)
 Lär dig hur du konverterar HTML till PNG med en komplett C#-guide i Aspose.HTML för .NET.
 ### [Hur man aktiverar kantutjämning vid konvertering av DOCX till PNG/JPG](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 Lär dig hur du aktiverar kantutjämning för att förbättra bildkvaliteten när du konverterar DOCX-dokument till PNG eller JPG med Aspose.HTML.
 ### [Hur man aktiverar kantutjämning – Rendera HTML till PNG i C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
 Lär dig hur du aktiverar kantutjämning när du renderar HTML till PNG med C# och Aspose.HTML.
+### [Hur man aktiverar kantutjämning vid rendering av HTML till PNG i C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+Lär dig hur du aktiverar kantutjämning när du renderar HTML till PNG i C# med Aspose.HTML.
 ### [Konvertera DOCX till PNG – skapa zip‑arkiv C#‑handledning](./convert-docx-to-png-create-zip-archive-c-tutorial/)
 Lär dig hur du konverterar DOCX-filer till PNG-bilder och packar dem i ett zip‑arkiv med C# och Aspose.HTML.
 ### [Konvertera docx till PNG i C# – Fullständig steg‑för‑steg‑guide](./convert-docx-to-png-in-c-full-step-by-step-guide/)
@@ -110,7 +112,7 @@ Lär dig hur du konverterar HTML till PNG-bilder med Aspose.HTML i en detaljerad
 Lär dig hur du exporterar DOCX-filer till PNG-bilder med en komplett C#-guide som täcker alla steg och inställningar.
 ### [Hur man aktiverar kantutjämning – Exportera dokument till bild med C#](./how-to-enable-antialiasing-export-document-to-image-with-c/)
 Lär dig hur du aktiverar kantutjämning när du exporterar dokument till bildformat med C# i Aspose.HTML.
-### [Skapa bild från HTML med Aspose.HTML – Komplett steg‑för‑steg‑guide](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
+### [Skapa bild från HTML med Aspose.HTML – Komplett steg‑för‑steg‑handledning](./create-image-from-html-with-aspose-html-complete-step-by-ste/)
 Lär dig hur du skapar en bild från HTML med Aspose.HTML i en komplett steg‑för‑steg‑handledning.
 ### [Skapa PNG från Word – Steg‑för‑steg C#‑guide](./create-png-from-word-step-by-step-c-guide/)
 Lär dig hur du konverterar Word-dokument till PNG-bilder med C# i Aspose.HTML, steg för steg.

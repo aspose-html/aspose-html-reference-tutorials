@@ -61,6 +61,8 @@ Aspose.HTML для .NET предлагает простой метод прео�
 Узнайте, как включить сглаживание при преобразовании DOCX в PNG или JPG с помощью Aspose.HTML для .NET.
 ### [Как включить сглаживание – рендеринг HTML в PNG на C#](./how-to-enable-antialiasing-render-html-to-png-in-c/)
 Узнайте, как включить сглаживание при рендеринге HTML в PNG с помощью Aspose.HTML в C#.
+### [Как включить сглаживание при рендеринге HTML в PNG на C#](./how-to-enable-antialiasing-while-rendering-html-to-png-in-c/)
+Узнайте, как включить сглаживание при рендеринге HTML в PNG с помощью Aspose.HTML в C#.
 ### [Конвертация DOCX в PNG – создание ZIP-архива на C#](./convert-docx-to-png-create-zip-archive-c-tutorial/)
 Узнайте, как преобразовать файлы DOCX в PNG и упаковать их в ZIP-архив с помощью C# и Aspose.HTML.
 ### [Конвертация DOCX в PNG в C# – Полное пошаговое руководство](./convert-docx-to-png-in-c-full-step-by-step-guide/)
