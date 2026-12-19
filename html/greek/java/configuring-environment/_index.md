@@ -93,7 +93,13 @@ weight: 29
 ### [Πώς να δημιουργήσετε sandbox σε Java – Πλήρης οδηγός](./how-to-create-sandbox-in-java-full-guide/)
 Μάθετε πώς να δημιουργήσετε sandbox σε Java με αυτόν τον πλήρη οδηγό, εξασφαλίζοντας ασφαλή εκτέλεση κώδικα κατά τη μετατροπή HTML.
 
-### [Ορισμός Προσαρμοσμένου User Style Sheet στο Aspose.HTML για Java](./set-user-style-sheet/)
+### [Πώς να δημιουργήσετε sandbox περιβάλλον απόδοσης HTML σε Java](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+Μάθετε πώς να δημιουργήσετε ένα sandbox για απόδοση HTML σε Java.
+
+### [Ορισμός DPI στο Aspose.HTML Sandbox – Πλήρης Οδηγός Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
+Μάθετε πώς να ρυθμίσετε την ανάλυση DPI στο sandbox του Aspose.HTML για Java, βελτιώνοντας την ποιότητα εξόδου εικόνας.
+
+### [Ορισμός προσαρμοσμένου User Style Sheet στο Aspose.HTML για Java](./set-user-style-sheet/)
 Μάθετε πώς να ορίσετε ένα προσαρμοσμένο φύλλο στυλ χρήστη στο Aspose.HTML για Java, βελτιώνοντας το στυλ του εγγράφου σας και μετατρέποντας HTML σε PDF με ευκολία.
 
 ### [Δημιουργία Sandbox Aspose HTML – Πλήρης Οδηγός Java](./create-aspose-html-sandbox-complete-java-guide/)

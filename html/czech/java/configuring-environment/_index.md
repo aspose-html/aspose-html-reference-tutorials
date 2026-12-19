@@ -140,6 +140,9 @@ Naučte se, jak pomocí Aspose.HTML v Javě extrahovat název stránky a bezpeč
 ### [Jak používat sandbox – nastavit User Agent a získat velikost viewportu](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Naučte se, jak nastavit User Agent a získat velikost viewportu v sandboxu Aspose.HTML pro Java.
 
+### [Jak vytvořit sandboxové renderovací prostředí pro HTML renderování v Javě](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+Naučte se, jak vytvořit sandboxové prostředí pro bezpečné renderování HTML v Javě.
+
 ---
 
 **Last Updated:** 2025-12-03  

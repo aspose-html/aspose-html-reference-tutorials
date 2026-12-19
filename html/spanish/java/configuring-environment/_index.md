@@ -135,6 +135,8 @@ Aprende cómo usar Sandbox para establecer el agente de usuario y obtener el tam
 ### [Establecer agente de usuario personalizado y dimensiones de pantalla en Aspose.HTML para Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
 Aprende a configurar un agente de usuario personalizado y definir dimensiones de pantalla en Aspose.HTML para Java, mejorando la renderización de páginas web.
 
+### [Cómo crear un entorno de sandbox de renderizado para HTML en Java](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+
 ---
 
 **Last Updated:** 2025-12-03  

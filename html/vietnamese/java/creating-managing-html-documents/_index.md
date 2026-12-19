@@ -71,8 +71,12 @@ Hướng dẫn tạo tài liệu HTML có chứa JavaScript nhúng trong Java b�
 Hướng dẫn chi tiết cách sử dụng công cụ mẫu Java để chuyển đổi template thành tài liệu HTML trong Aspose.HTML cho Java.
 ### [Tải tài liệu HTML từ URL trong Aspose.HTML cho Java](./load-html-documents-from-url/)
 Khám phá cách dễ dàng tải tài liệu HTML từ URL trong Java bằng Aspose.HTML. Có kèm hướng dẫn từng bước.
+### [Cách tải tệp HTML và chạy JavaScript trong Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+Hướng dẫn chi tiết cách tải tệp HTML và thực thi JavaScript trong Java bằng Aspose.HTML.
 ### [Lặp qua NodeList trong Java – Đọc HTML và Lấy src ảnh](./iterate-nodelist-java-read-html-get-image-src/)
-Học cách duyệt NodeList trong Java để đọc HTML và trích xuất thuộc tính src của ảnh trong hướng dẫn chi tiết.
+Lặp qua NodeList trong Java – Đọc HTML và Lấy src ảnh
+### [Lấy src ảnh và tìm phần tử theo lớp trong Java](./get-image-src-and-find-element-by-class-in-java/)
+Lấy src ảnh và tìm phần tử theo lớp trong Java
 ### [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Hướng dẫn chi tiết cách tải tài liệu HTML trong Java, sử dụng XPath và CSS để truy vấn và thao tác nội dung.
 ### [Tải HTML từ URL trong Java – Hướng dẫn đầy đủ với CSS & XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
@@ -100,12 +104,9 @@ Tìm hiểu cách đếm số ký tự HTML trong Java bằng Aspose.HTML qua h�
 Hướng dẫn cách sử dụng querySelectorAll để chọn phần tử HTML theo lớp trong Java với Aspose.HTML.
 ### [Cách đếm phần tử HTML trong Java bằng XPath](./how-to-count-html-elements-in-java-with-xpath/)
 Hướng dẫn chi tiết cách đếm các phần tử HTML trong tài liệu bằng XPath trong Java sử dụng Aspose.HTML.
-
 ### [Tạo HTML từ JavaScript trong Java – Hướng dẫn chi tiết từng bước](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Tìm hiểu cách tạo HTML từ JavaScript trong Java bằng Aspose.HTML với hướng dẫn chi tiết từng bước.
-
 ### [Cách liên kết dữ liệu tới bảng HTML động với các cột Họ và Tên trong Aspose.HTML cho Java](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
-
 ### [Lặp qua NodeList trong Java – Hướng dẫn đầy đủ](./iterate-over-nodelist-java-complete-guide/)
 Tìm hiểu cách lặp qua NodeList trong Java bằng Aspose.HTML với hướng dẫn chi tiết và ví dụ thực tế.
 ### [Trích xuất văn bản từ HTML bằng Java – Hướng dẫn đầy đủ từng bước](./extract-text-from-html-with-java-complete-step-by-step-guide/)
@@ -176,16 +177,13 @@ Khám phá hướng dẫn toàn diện để tạo tài liệu HTML bằng Aspos
 Khám phá cách tải tài liệu HTML trong Java, kèm hướng dẫn chi tiết sử dụng CSS và truy vấn XPath để xử lý nội dung hiệu quả.
 ### [Chuyển đổi mẫu HTML – hướng dẫn từng bước cho nhà phát triển Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành tài liệu trong Java bằng Aspose.HTML.
-
-
 ### [Cách tạo bảng từ dữ liệu bằng HTML và Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
 Hướng dẫn tạo bảng HTML từ dữ liệu sử dụng Handlebars trong Java.
-
 ### [Cách chuyển đổi mẫu HTML thành trang cuối cùng bằng Java và Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành trang hoàn chỉnh bằng Java và Aspose.HTML.
-
 ### [Cách chuyển đổi mẫu HTML thành tệp kết quả trong Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Chuyển đổi mẫu HTML thành tệp HTML cuối cùng bằng Java và nguồn dữ liệu JSON. Học cách tạo HTML từ mẫu một cách nhanh chóng và đáng tin cậy.
+### [Cách tạo và lưu tài liệu HTML với Aspose.HTML trong C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

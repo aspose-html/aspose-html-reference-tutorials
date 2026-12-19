@@ -132,6 +132,8 @@ Tìm hiểu cách trích xuất tiêu đề từ tài liệu HTML trong Java và
 
 ### [Thiết lập user agent tùy chỉnh và kích thước màn hình trong Aspose.HTML cho Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
 
+### [Cách tạo môi trường sandbox để render HTML trong Java](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+
 ---
 
 **Last Updated:** 2025-12-03  

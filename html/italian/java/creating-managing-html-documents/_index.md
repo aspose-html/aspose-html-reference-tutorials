@@ -90,6 +90,8 @@ Scopri come creare una tabella dinamica da dati usando HTML e Handlebars in Java
 Impara a gestire gli eventi di caricamento dei documenti in Aspose.HTML per Java con questa guida passo-passo. Migliora le tue applicazioni web.
 ### [Esegui JavaScript in Java – Esegui JS su HTML e aggiungi elementi](./execute-javascript-java-run-js-on-html-append-elements/)
 Scopri come eseguire script JavaScript su documenti HTML in Java e aggiungere dinamicamente nuovi elementi.
+### [Come caricare un file HTML ed eseguire JavaScript in Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+Scopri come caricare un file HTML e eseguire script JavaScript in Java usando Aspose.HTML, con una guida passo‑passo.
 ### [Crea e gestisci documenti SVG in Aspose.HTML per Java](./create-manage-svg-documents/)
 Impara a creare e gestire documenti SVG usando Aspose.HTML per Java! Questa guida completa copre tutto, dalla creazione di base alla manipolazione avanzata.
 ### [Crea documento HTML con JavaScript incorporato – Esempio Java](./create-html-document-with-embedded-javascript-java-example/)
@@ -111,19 +113,23 @@ Impara a selezionare elementi HTML per classe in Java con Aspose.HTML usando que
 
 ### [Iterare NodeList in Java – Leggi HTML e ottieni src immagine](./iterate-nodelist-java-read-html-get-image-src/)
 Scopri come iterare un NodeList in Java per leggere un documento HTML e estrarre gli attributi src delle immagini.
+
+### [Ottieni src immagine e trova elemento per classe in Java](./get-image-src-and-find-element-by-class-in-java/)
+Scopri come estrarre l'attributo src delle immagini e selezionare elementi per classe usando Aspose.HTML per Java.
+
 ### [Come analizzare HTML in Java – Caricare, interrogare e contare gli elementi](./how-to-parse-html-java-load-query-count-elements/)
-Impara a caricare, interrogare e contare gli elementi HTML in Java usando Aspose.HTML con questa guida passo‑passo.
-### [Esegui JavaScript asincrono in Java – Guida completa passo‑a‑passo](./execute-async-javascript-in-java-complete-step-by-step-guide/)
+Scopri come caricare, interrogare e contare gli elementi HTML in Java usando Aspose.HTML con questa guida passo‑passo completa.
+### [Come analizzare HTML in Java – Caricare, interrogare e contare gli elementi](./how-to-parse-html-java-load-query-count-elements/)
+Scopri come caricare, interrogare e contare gli elementi HTML in Java usando Aspose.HTML con questa guida passo‑passo completa.
+### [Esegui JavaScript asincrono in Java – Guida completa passo‑a‑step](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Scopri come eseguire JavaScript asincrono in Java usando Aspose.HTML. Guida passo‑passo con esempi pratici e consigli utili.
 ### [Come collegare dati a una tabella HTML dinamica con colonne nome e cognome](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 Scopri come popolare una tabella HTML dinamica con dati di nome e cognome usando Aspose.HTML per Java.
-
-### [Genera HTML da JavaScript in Java – Guida completa passo‑passo](./generate-html-from-javascript-in-java-complete-step-by-step/)
+### [Genera HTML da JavaScript in Java – Guida completa passo‑a‑step](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Scopri come generare HTML da codice JavaScript in Java usando Aspose.HTML per Java con questa guida dettagliata passo‑passo.
-
 ### [Iterare su NodeList Java – Guida completa](./iterate-over-nodelist-java-complete-guide/)
 Scopri come iterare su NodeList in Java con Aspose.HTML, passo dopo passo, con esempi pratici e consigli utili.
-### [Estrai testo da HTML con Java – Guida completa passo‑a‑passo](./extract-text-from-html-with-java-complete-step-by-step-guide/)
+### [Estrai testo da HTML con Java – Guida completa passo‑a‑step](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Scopri come estrarre testo da documenti HTML in Java usando Aspose.HTML con questa guida dettagliata passo dopo passo.
 ### [Come usare XPath in Java – Leggi HTML ed estrai testo](./how-to-use-xpath-in-java-read-html-and-extract-text/)
 Scopri come utilizzare XPath in Java con Aspose.HTML per leggere documenti HTML ed estrarre testo in modo semplice e veloce.
@@ -133,19 +139,19 @@ Scopri come estrarre gli URL delle immagini da documenti HTML in Java con Aspose
 Scopri come estrarre il testo da articoli HTML in Java con Aspose.HTML, guida passo passo per analizzare e ottenere contenuti testuali.
 ### [javascript settimeout async: Esegui JavaScript in Java e aggiorna HTML](./javascript-settimeout-async-run-javascript-in-java-and-updat/)
 Scopri come eseguire script JavaScript asincroni con setTimeout in Java e aggiornare dinamicamente il contenuto HTML.
-### [Crea HTML da Markdown in Java – Guida completa passo‑a‑passo](./create-html-from-markdown-in-java-full-step-by-step-guide/)
+### [Crea HTML da Markdown in Java – Guida completa passo‑a‑step](./create-html-from-markdown-in-java-full-step-by-step-guide/)
 Impara a convertire file Markdown in documenti HTML usando Aspose.HTML per Java con questa guida dettagliata passo dopo passo.
 ### [Crea elemento HTML con Java ExecutorService – Demo thread‑safe](./create-html-element-with-java-executorservice-thread-safe-de/)
 Scopri come creare in modo sicuro elementi HTML usando ExecutorService di Java, garantendo operazioni thread‑safe.
-### [Come interrogare xpath in Java con Aspose – Guida passo‑a‑passo](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
+### [Come interrogare xpath in Java con Aspose – Guida passo‑a‑step](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
 Impara a eseguire query xpath su documenti HTML in Java usando Aspose.HTML con questa guida passo‑passo completa.
 ### [Esegui più thread Java – usa try‑with‑resources Java](./run-multiple-threads-java-use-try-with-resources-java/)
 ### [Seleziona div per classe in Java – Guida completa XPath](./select-div-by-class-in-java-complete-xpath-guide/)
 Impara a selezionare elementi div per classe usando XPath in Java con Aspose.HTML. Guida passo‑passo completa.
 ### [Render HTML in Java – Guida completa all'attesa del caricamento della pagina e al query selector](./render-html-in-java-complete-guide-to-waiting-for-page-load/)
 Impara a renderizzare HTML in Java, attendere il caricamento della pagina e utilizzare query selector per estrarre contenuti.
-### [Converti Markdown in HTML in Java – Guida passo‑a‑passo](./convert-markdown-to-html-in-java-step-by-step-guide/)
-Scopri come convertire Markdown in HTML in Java usando Aspose.HTML con questa guida passo‑passo.
+### [Converti Markdown in HTML in Java – Guida passo‑a‑step](./convert-markdown-to-html-in-java-step-by-step-guide/)
+Scopri come convertire Markdown in HTML in Java usando Aspose.HTML con questa guida passo‑step.
 ### [Come utilizzare querySelectorAll in Java – Filtrare per classe](./how-to-use-queryselectorall-in-java-filter-by-class/)
 Scopri come usare querySelectorAll in Java per filtrare elementi HTML per classe con Aspose.HTML.
 ### [Come leggere un file XHTML in Java – esempio di XPath con namespace](./how-to-read-xhtml-file-in-java-xpath-namespace-example/)
@@ -176,15 +182,13 @@ Scopri come estrarre testo da documenti HTML in Java usando Aspose.HTML con una 
 Scopri come caricare documenti HTML in Java usando Aspose.HTML, con esempi di query CSS e XPath per estrarre dati in modo efficace.
 ### [Tutorial di binding dei dati di una tabella HTML – crea una tabella HTML dinamica](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 Impara a collegare dati a una tabella HTML e generare tabelle dinamiche in Java con Aspose.HTML.
-### [Converti modello HTML – guida passo‑a‑passo per sviluppatori Java](./convert-html-template-step-by-step-guide-for-java-developers/)
-Impara a convertire template HTML in Java con Aspose.HTML, seguendo una guida dettagliata passo‑a‑passo.
-
-
+### [Converti modello HTML – guida passo‑a‑step per sviluppatori Java](./convert-html-template-step-by-step-guide-for-java-developers/)
+Impara a convertire template HTML in Java con Aspose.HTML, seguendo una guida dettagliata passo‑a‑step.
 ### [Come convertire un modello HTML in una pagina finale usando Java e Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Scopri come trasformare un modello HTML in una pagina finale con Java e Aspose.HTML, passo dopo passo.
-
 ### [Come convertire un modello HTML in un file di risultato in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Converti il modello HTML in un file HTML finale usando Java e una fonte di dati JSON. Impara a generare HTML dal modello rapidamente e in modo affidabile.
+### [Come creare e salvare un documento HTML con Aspose.HTML in C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

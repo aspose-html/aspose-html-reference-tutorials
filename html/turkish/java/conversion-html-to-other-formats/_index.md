@@ -110,7 +110,7 @@ Aspose.HTML for Java kullanarak bir web sayfasını PDF'ye dönüştürmeyi adı
 Java uygulamalarınızda HTML'den PDF oluşturmayı adım adım gösteren kapsamlı Aspose.HTML rehberi.
 ### [Aspose HTML'yi PDF'ye Dönüştürme Java’da – Tam Adım‑Adım Kılavuz](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
 Aspose.HTML kullanarak Java'da HTML'den PDF'ye tam adım‑adım dönüşüm sürecini öğrenin.
-### [Java'da Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
+### [Java’da Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 Aspose.HTML kullanarak Java uygulamanızda HTML'yi PDF'ye dönüştürmeyi adım adım öğrenin.
 ### [HTML'yi PDF'ye Dönüştürme Java’da – Sayfa Boyutu Ayarlarıyla Adım‑Adım Kılavuz](./convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 Java’da HTML'yi PDF'ye dönüştürürken sayfa boyutu ayarlarını nasıl yapılandıracağınızı adım adım gösterir.
@@ -221,7 +221,7 @@ HTML içeriğini orijinal biçimlendirmesini koruyarak Java ile Markdown format�
 Java Fixed Thread Pool kullanarak çoklu HTML dosyasını eşzamanlı olarak PDF'ye dönüştürmeyi gösteren adım adım rehber.
 ### [Java'da HTML'den Markdown Oluşturma – Adım‑adım Dönüşüm Kılavuzu](./create-markdown-from-html-in-java-step-by-step-conversion-gu/)
 Java kullanarak HTML içeriğini Markdown formatına dönüştürmeyi adım adım gösteren kapsamlı rehber.
-### [HTML'yi PDF'ye Dönüştürme Java ile – PDF, PNG, DOCX ve Markdown için Tam Kılavuz](./convert-html-to-pdf-with-java-full-guide-to-pdf-png-docx-mar/)
+### [HTML'yi PDF'ye Dönüştürme – Java ile PDF, PNG, DOCX ve Markdown için Tam Kılavuz](./convert-html-to-pdf-with-java-full-guide-to-pdf-png-docx-mar/)
 ### [Java İş Parçacığı Havuzu Öğreticisi – Birden Çok HTML Dosyasını PDF'ye Dönüştürme](./java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 Java iş parçacığı havuzu kullanarak birden çok HTML dosyasını aynı anda PDF'ye dönüştürmeyi öğrenin.
 ### [HTML'den PDF Oluşturma Java’da – HTML'yi PDF'ye Dönüştürme](./create-pdf-from-html-in-java-convert-html-to-pdf-java/)
@@ -275,7 +275,7 @@ Aspose.HTML for Java ile Markdown dosyalarından PDF oluşturmayı adım adım �
 HTML'den Markdown'a dönüşüm sırasında ofset değerini nasıl ayarlayacağınızı adım adım gösterir.
 ### [Markdown'ı HTML'ye Dönüştürme – PDF çıktılı Java rehberi](./convert-markdown-to-html-java-guide-with-pdf-output/)
 ### [HTML'yi PDF olarak kaydetme – Java ile Tam Kılavuz, Thread Pool ve Şablonlar Kullanarak](./save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
-Thread havuzu ve şablonlar kullanarak Java’da HTML'yi PDF’ye dönüştürmeyi adım adım öğrenin.
+Thread havuzu ve şablonlar kullanarak Java’da HTML'yi PDF'ye dönüştürmeyi adım adım öğrenin.
 ### [Java'da PDF Sayfa Boyutunu Ayarlama – Tam HTML'den PDF Kılavuzu](./set-pdf-page-size-in-java-complete-html-to-pdf-guide/)
 HTML'den PDF'ye dönüştürürken sayfa boyutunu özelleştirerek tam kontrol sağlayın.
 
@@ -323,7 +323,7 @@ Aspose.HTML for Java ile PDF dosyalarına gömülü font eklemeyi adım adım ö
 Aspose.HTML for Java kullanarak HTML'yi PDF'ye dönüştürmek için adım adım öğretici.
 ### [HTML'yi PDF'ye Dönüştürme Java’da – Paralel İş Parçacığı Havuzu Rehberi](./convert-html-to-pdf-in-java-parallel-thread-pool-guide/)
 Java’da HTML'yi PDF'ye dönüştürürken paralel iş parçacığı havuzu kullanarak yüksek performanslı toplu dönüşüm yapın.
-### [HTML'den PDF'ye öğretici – Java'da HTML'yi PDF'ye adım adım dönüştürme](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/)
+### [HTML'den PDF'ye öğretici – Java'da HTML'yi PDF'ye adım adım dönüştürme](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-ste/)
 Java’da HTML'yi PDF'ye adım adım dönüştürerek yüksek kaliteli PDF belgeleri oluşturmayı öğrenin.
 ### [Java’da PDF’ye Yazı Tipi Gömme – Tam Kılavuz](./how-to-embed-fonts-pdf-in-java-complete-guide/)
 Java uygulamalarınızda PDF dosyalarına özel yazı tipleri eklemeyi adım adım öğrenin.
@@ -365,13 +365,18 @@ Java kullanarak HTML dosyalarını PDF'ye dönüştürmenin adım adım rehberi.
 Aspose kullanarak HTML şablonlarını nasıl dönüştüreceğinizi adım adım gösteren kapsamlı rehber.
 ### [HTML dosyasını PDF'ye Dönüştürme Java’da – Adım‑Adım Kılavuz](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
 HTML dosyasını Java kullanarak PDF'ye dönüştürmek için adım adım rehber.
-### [HTML'yi C#'de PDF'ye Dönüştürme – Adım Adım Kılavuz](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+### [HTML'yi C#'ta PDF'ye Dönüştürme – Adım Adım Kılavuz](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
 C# ile Aspose.HTML kullanarak HTML dosyalarını adım adım PDF'ye dönüştürmeyi gösteren kapsamlı rehber.
 ### [Java’da HTML’den PDF Oluşturma – Adım‑Adım Kılavuz](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
 Java’da HTML’den PDF oluşturmayı adım adım gösteren kapsamlı rehber.
 
 ### [Java'da Aspose.HTML ile HTML'den PDF nasıl oluşturulur](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
-Java’da Aspose.HTML ile HTML’den PDF oluşturma – HTML’yi PDF’ye dönüştürmeyi gösteren kapsamlı bir rehber, html to pdf java ve HTML’den PDF oluşturma konularını kapsar.
+Java’da Aspose.HTML ile HTML'den PDF oluşturma – HTML’yi PDF’ye dönüştürmeyi gösteren kapsamlı bir rehber, html to pdf java ve HTML’den PDF oluşturma konularını kapsar.
+
+### [Aspose.HTML ile Java’da HTML’den PDF Oluşturma – adım‑adım rehber](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+Aspose.HTML ile Java’da HTML’den PDF oluşturmayı adım adım gösteren kapsamlı rehber.
+
+### [C#'ta SVG'yi PNG'ye Dönüştürme ve HTML'yi Word'e Çevirme](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
 
 ## Sıkça Sorulan Sorular
 

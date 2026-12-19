@@ -56,6 +56,12 @@ Finally, for those looking to push their skills even further, there’s a wealth
 Explore advanced topics such as SVG document management and document load events.  
 [Read more about managing SVG documents]({{< relref "create-manage-svg-documents" >}})
 
+### [How to load an HTML file and run JavaScript in Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+
+
+### [Get image src and find element by class in Java](./get-image-src-and-find-element-by-class-in-java/)
+
+
 ### [Create HTML Documents Asynchronously in Aspose.HTML for Java](./create-html-documents-async/)
 ### [Create Empty HTML Documents in Aspose.HTML for Java](./create-empty-html-documents/)
 Learn how to create empty HTML documents in Java using Aspose.HTML with our detailed step-by-step tutorial, perfect for developers of all levels.
@@ -259,6 +265,8 @@ Convert an HTML template into a dynamic document using Aspose.HTML for Java. Fol
 
 ### [How to convert HTML template to a result file in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 convert HTML template to a final HTML file using Java and a JSON data source. Learn to generate HTML from template quickly and reliably.
+
+### [How to create and save html document with Aspose.HTML in C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

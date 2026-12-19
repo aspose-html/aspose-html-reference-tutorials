@@ -80,6 +80,9 @@ SVG 벡터에서 고해상도 PNG 또는 JPEG 이미지를 생성하여 다양�
 SVG 그래픽을 XPS 형식으로 변환하여 기기 간 일관된 인쇄를 가능하게 합니다.
 
 ## 변환 - HTML 기타 형식 튜토리얼
+### [Create PDF from HTML in Java with Aspose.HTML – step‑by‑step guide](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+
+
 ### [HTML을 PDF로 변환](./convert-html-to-pdf/)
 ### [Aspose HTML for Java로 동적 HTML을 PDF로 변환](./convert-dynamic-html-pdf-with-aspose-html-for-java/)
 Aspose HTML for Java를 활용해 동적으로 생성된 HTML을 PDF로 변환하는 방법을 단계별로 안내합니다.
@@ -387,3 +390,10 @@ A: 예. 저장하기 전에 `PdfSaveOptions` 객체를 통해 제목, 저자, �
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### [C#에서 SVG를 PNG로 변환하고 HTML을 Word로 변환하는 방법](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
+
+Aspose.HTML를 사용하여 C#에서 SVG를 PNG 이미지로 변환하고 HTML을 Word 문서로 변환하는 방법을 단계별로 안내합니다.
+
+### [병렬 HTML to PDF 변환을 위한 고정 스레드 풀 생성](./create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+Aspose.HTML를 사용하여 Java에서 병렬 HTML‑PDF 변환을 위한 고정 스레드 풀을 만드는 방법을 안내합니다.

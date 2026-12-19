@@ -55,6 +55,9 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 ### [在 Aspose.HTML for Java 中从文件加载 HTML 文档](./load-html-documents-from-file/)
 使用 Aspose.HTML for Java 解锁 HTML 操作的强大功能。通过分步教程学习如何从文件加载 HTML 文档。
 
+### [在 Java 中加载 HTML 文件并运行 JavaScript](./how-to-load-an-html-file-and-run-javascript-in-java/)
+本指南展示如何在 Java 中使用 Aspose.HTML 加载 HTML 文件并执行其中的 JavaScript，提供分步示例和最佳实践。
+
 ### [Aspose.HTML for Java 中 HTML 文档的高级文件加载](./advanced-file-loading-html-documents/)
 在本分步指南中学习如何使用 Aspose.HTML for Java 加载、操作和保存 HTML 文档。在您的 Java 项目中解锁高级 HTML 处理。
 
@@ -112,6 +115,8 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 本教程演示如何使用 Aspose.HTML for Java 通过 XPath 处理带命名空间的 XHTML 文件，实现精准查询。
 ### [在 Java 中使用 querySelectorAll – 按类过滤](./how-to-use-queryselectorall-in-java-filter-by-class/)
 了解如何在 Java 中使用 Aspose.HTML 的 querySelectorAll 方法按 CSS 类过滤元素，提供分步指南和实用技巧。
+### [在 Java 中获取图像 src 并按类查找元素](./get-image-src-and-find-element-by-class-in-java/)
+学习如何在 Java 中使用 Aspose.HTML 获取图像的 src 属性并通过类名查找元素。
 ### [在 Aspose Java 中搜索 HTML – 完整编程指南](./how-to-search-html-with-aspose-java-complete-programming-gui/)
 本完整指南详细讲解如何使用 Aspose Java 在 Java 中搜索 HTML 内容，包括查询方法、XPath 与 CSS 选择器等技巧。
 ### [在 Java 中使用 JavaScript 获取 JSON – 完整指南](./fetch-json-with-javascript-in-java-full-guide/)
@@ -161,37 +166,9 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 ### [使用 Aspose.HTML 查询 HTML – 完整 Java 指南](./how-to-query-html-with-aspose-html-complete-java-guide/)
 本完整指南详细讲解如何使用 Aspose.HTML for Java 查询 HTML 内容，包括选择器、XPath 和 CSS 查询等实用技巧。
 ### [在 Java 中将 Markdown 转换为 HTML – 使用 Aspose 的快速指南](./convert-markdown-to-html-in-java-quick-guide-with-aspose/)
-本快速指南展示如何使用 Aspose.HTML for Java 将 Markdown 内容高效转换为 HTML，步骤简明易懂。
 
-### [fetch json javascript – 完整的 Java 创建 HTML 文档指南](./fetch-json-javascript-complete-java-guide-to-create-html-doc/)
-本完整指南展示如何在 Java 中使用 fetch JSON 和 JavaScript 创建 HTML 文档的步骤和技巧。
-### [在 Aspose.HTML for Java 中创建带嵌入式 JavaScript 的 HTML 文档 – Java 示例](./create-html-document-with-embedded-javascript-java-example/)
-了解如何使用 Aspose.HTML for Java 创建包含嵌入式 JavaScript 的 HTML 文档，提供完整的示例代码。
-### [在 Aspose.HTML for Java 中使用 Java 创建带类的 div – 完整示例](./create-div-with-class-java-full-example-using-aspose-html/)
-本教程展示如何使用 Aspose.HTML for Java 在 HTML 文档中创建带特定 class 的 div 元素的完整示例。
-### [在 Java 中使用 Fetch 加载 JSON – 完整指南](./load-json-with-fetch-in-java-complete-guide/)
-通过本完整指南学习如何在 Java 中使用 Fetch API 加载 JSON 数据，提供分步示例和最佳实践。
-
-### [在 Java 中启动线程 – 完整指南](./how-to-start-thread-in-java-complete-guide/)
-本完整指南详细讲解如何在 Java 中创建和启动线程，涵盖线程生命周期、示例代码和最佳实践。
-### [在 Java 中读取 HTML 文件 – 使用 Aspose.HTML 完整指南](./read-html-file-java-complete-guide-using-aspose-html/)
-本完整指南详细说明如何使用 Aspose.HTML for Java 读取 HTML 文件，包括示例代码和最佳实践。
-### [在 Aspose.HTML for Java 中获取计算样式 – 完整编程指南](./get-computed-style-java-complete-programming-guide/)
-本完整指南教您如何使用 Aspose.HTML for Java 获取元素的计算样式，包括示例代码和最佳实践。
-### [使用 Aspose.HTML 创建 HTML 文档 - 完整 Java 指南](./create-html-document-with-aspose-html-complete-java-guide/)
-本完整指南详细演示如何使用 Aspose.HTML 在 Java 中创建 HTML 文档，涵盖代码示例和最佳实践。
-### [HTML 表格数据绑定教程 – 创建动态 HTML 表格](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
-学习如何使用 Aspose.HTML for Java 将数据绑定到 HTML 表格并实现动态更新。
-### [在 Aspose.HTML for Java 中转换 HTML 模板 – Java 开发者分步指南](./convert-html-template-step-by-step-guide-for-java-developers/)
-
-### [如何使用 HTML 和 Handlebars 从数据生成表格](./how-to-generate-table-from-data-with-html-and-handlebars/)
-本教程演示如何使用 Handlebars 模板在 HTML 中根据数据生成动态表格。
-
-### [使用 Java 和 Aspose.HTML 将 HTML 模板转换为最终页面](./how-to-convert-html-template-to-a-final-page-using-java-and/)
-本教程演示如何使用 Aspose.HTML for Java 将 HTML 模板渲染为完整的网页，包括数据绑定和输出。
-
-### [如何在 Java 中将 HTML 模板转换为结果文件](./how-to-convert-html-template-to-a-result-file-in-java/)
-使用 Java 和 JSON 数据源将 HTML 模板转换为最终的 HTML 文件。学习快速可靠地从模板生成 HTML。
+### [在 Aspose.HTML for C# 中创建和保存 HTML 文档](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
+学习如何使用 Aspose.HTML 在 C# 中创建并保存 HTML 文档的完整步骤，适用于所有开发者。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

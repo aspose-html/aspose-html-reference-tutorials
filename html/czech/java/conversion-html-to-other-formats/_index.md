@@ -82,6 +82,9 @@ Transformujte SVG grafiku do formátu XPS pro konzistentní tisk napříč zař�
 Na závěr, zvládnutí **html to pdf java** a širší sady konverzí odemyká výkonné workflow dokumentů pro každého Java vývojáře. Aspose.HTML for Java nabízí komplexní, snadno sledovatelné tutoriály, které vám umožní převádět HTML, Markdown a SVG do požadovaných formátů s vysokou kvalitou a plnou kontrolou.
 
 ## Konverze - Tutoriály pro HTML do jiných formátů
+### [Create PDF from HTML in Java with Aspose.HTML – step‑by‑step guide](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+
+
 ### [Převod HTML do PDF](./convert-html-to-pdf/)
 ### [Aspose HTML PDF/A tutoriál: Převod HTML do PDF/A‑2b pomocí Javy](./aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/)
 Naučte se převést HTML do PDF/A‑2b v Javě pomocí Aspose.HTML. Vytvářejte archivovatelný PDF/A výstup s vysokou kvalitou.
@@ -318,7 +321,7 @@ Zrychlete hromadnou konverzi HTML do PDF využitím všech procesorových jader 
 ### [HTML do PDF tutoriál: Jednořádkový Aspose převodník](./html-to-pdf-tutorial-one-line-aspose-converter/)
 Jednoduchý jednorázový převod HTML do PDF pomocí Aspose.HTML v jediném řádku kódu.
 ### [Převod HTML do PDF v Javě – Průvodce paralelním dávkovým převodem](./convert-html-to-pdf-in-java-parallel-batch-conversion-guide/)
-Naučte se provádět paralelní dávkové převody HTML do PDF v Javě pomocí Aspose.HTML pro zvýšení výkonu.
+Naučte se provádět paralelní dávkový převod HTML do PDF v Javě pomocí Aspose.HTML pro zvýšení výkonu.
 ### [html to pdf tutoriál: Převod HTML do PDF v Javě](./html-to-pdf-tutorial-convert-html-to-pdf-in-java/)
 Podrobný návod, jak převést HTML do PDF v Javě pomocí Aspose.HTML s ukázkovým kódem a nastavením.
 ### [Převod HTML do PDF v Javě – Paralelní dávkový průvodce](./convert-html-to-pdf-in-java-parallel-batch-guide/)
@@ -361,6 +364,8 @@ Naučte se převést HTML do PDF v Javě pomocí knihovny Aspose.HTML.
 
 ### [Jak vygenerovat PDF z HTML v Javě pomocí Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Jak generovat PDF z HTML v Javě s Aspose.HTML – kompletní průvodce, který vám ukáže, jak převést HTML na PDF, zahrnující html na pdf java a generování PDF z HTML.
+
+### [Jak převést SVG na PNG a provést konverzi HTML do Wordu v C#](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
 
 ## Často kladené otázky
 

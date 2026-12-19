@@ -80,6 +80,9 @@ Producera PDF‑filer som innehåller vektorgrafik som skalar utan pixling.
 Transformera SVG‑grafik till XPS‑format för konsekvent utskrift på olika enheter.
 
 ## Konvertering - HTML till Andra Format Handledning
+### [Create PDF from HTML in Java with Aspose.HTML – step‑by‑step guide](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+
+
 ### [Konvertera HTML till PDF](./convert-html-to-pdf/)
 Lär dig hur du konverterar HTML till PDF i Java med Aspose.HTML. Skapa högkvalitativa PDF‑filer från ditt HTML‑innehåll utan ansträngning.
 ### [Konvertera HTML till PDF i Java – En‑rad kodexempel](./convert-html-to-pdf-in-java-one-line-code-example/)
@@ -156,6 +159,9 @@ Lär dig hur du konverterar SVG till bilder i Java med Aspose.HTML. Omfattande g
 Konvertera SVG till PDF i Java med Aspose.HTML. En sömlös lösning för högkvalitativ dokumentkonvertering.
 ### [Konvertera SVG till XPS](./convert-svg-to-xps/)
 Lär dig hur du konverterar SVG till XPS med Aspose.HTML for Java. Enkel, steg‑för‑steg‑guide för smidiga konverteringar.
+### [Hur man konverterar SVG till PNG och utför HTML‑till‑Word‑konvertering i C#](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
+Lär dig konvertera SVG‑bilder till PNG och omvandla HTML‑dokument till Word i C# med Aspose.HTML.
+
 ### [Skapa DOCX från HTML – Java‑guide för att konvertera HTML till DOCX](./create-docx-from-html-java-guide-to-convert-html-to-docx/)
 Lär dig hur du med Aspose.HTML for Java omvandlar HTML‑innehåll till DOCX‑dokument i några enkla steg.
 
@@ -181,7 +187,7 @@ Lär dig hur du ställer in sidstorlek för PDF i Java när du konverterar HTML 
 Lär dig hur du konverterar Markdown‑filer till PDF i Java med Aspose HTML Converter.
 ### [Konvertera HTML till PDF med Java – Steg‑för‑steg‑guide](./convert-html-to-pdf-with-java-step-by-step-guide/)
 Lär dig konvertera HTML till PDF i Java med en detaljerad steg‑för‑steg‑guide.
-### [Hur du bäddar in bilder i HTML till PDF med Aspose – Java‑guide](./how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/)
+### [Hur du bäddar in bilder i HTML till PDF med Aspose – Java‑guide](./how-to-embed-images-in-html-pdf-with-aspose-java-guide/)
 Lär dig hur du inkluderar bilder när du konverterar HTML till PDF i Java med Aspose.HTML för korrekt bildrendering.
 ### [java html till pdf: Konvertera HTML till PDF/A med Aspose](./java-html-to-pdf-convert-html-to-pdf-a-using-aspose/)
 ### [Hur man krypterar PDF i Java – Lösenordsskydda PDF från HTML](./how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/)
@@ -189,7 +195,7 @@ Lär dig hur du inkluderar bilder när du konverterar HTML till PDF i Java med A
 Lär dig att skapa PDF‑filer med specifik sidstorlek och inbäddade teckensnitt från HTML i Java med Aspose.HTML.
 ### [Skapa PDF från Markdown – Snabb Java‑guide](./create-pdf-from-markdown-quick-java-guide/)
 Lär dig snabbt hur du skapar PDF från Markdown i Java med Aspose.HTML i en kort guide.
-### [Skapa PDF från HTML i Java – En‑radig Aspose‑guide](./create-pdf-from-html-in-java-one-line-aspose-guide/)
+### [Skapa PDF från HTML i Java – En‑rad kodexempel Aspose‑guide](./create-pdf-from-html-in-java-one-line-aspose-guide/)
 ### [Skapa PDF från SVG – Anpassad sidstorlek med Aspose.HTML (Java)](./create-pdf-from-svg-custom-page-size-with-aspose-html-java/)
 ### [Hur man använder Aspose för att konvertera HTML till Markdown i Java](./how-to-use-aspose-to-convert-html-to-markdown-in-java/)
 ### [Skapa PDF från HTML i Java – Komplett Aspose‑guide](./create-pdf-from-html-in-java-complete-aspose-guide/)
@@ -211,7 +217,7 @@ Lär dig hur du använder sandbox‑miljön för att säkert konvertera HTML til
 Lär dig hur du använder en Java‑trådpool för att konvertera flera HTML‑filer till PDF parallellt med Aspose.HTML.
 ### [Bädda in bilder vid konvertering av MHTML till PDF – Aspose‑guide](./how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/)
 ### [Skapa PDF från HTML i Java – Konvertera HTML till PDF Java](./create-pdf-from-html-in-java-convert-html-to-pdf-java/)
-Lär dig skapa PDF-filer från HTML i Java med Aspose.HTML – steg‑för‑steg‑instruktioner.
+Lär dig skapa PDF‑filer från HTML i Java med Aspose.HTML – steg‑för‑steg‑instruktioner.
 ### [Konvertera HTML till PDF – Anpassad sidstorlek och marginaler i Java](./convert-html-to-pdf-custom-page-size-margins-in-java/)
 Lär dig hur du ställer in egen sidstorlek och marginaler när du konverterar HTML till PDF i Java med Aspose.HTML.
 ### [Skapa PDF från HTML i Java – Batchkonverteringsguide](./create-pdf-from-html-in-java-batch-conversion-guide/)

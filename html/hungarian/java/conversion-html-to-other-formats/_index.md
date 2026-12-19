@@ -81,6 +81,12 @@ Alakítsa át az SVG grafikákat XPS formátumba a készülékek közötti konzi
 ## Átalakítás - HTML más formátumokra oktatóanyagok
 
 
+### [How to convert svg to png and perform html to word conversion in C#](./how-to-convert-svg-to-png-and-perform-html-to-word-conversio/)
+
+
+### [Create PDF from HTML in Java with Aspose.HTML – step‑by‑step guide](./create-pdf-from-html-in-java-with-aspose-html-step-by-step-g/)
+
+
 ### [HTML átalakítása PDF-re](./convert-html-to-pdf/)
 ### [HTML konvertálása PDF-re Java‑ban – Gyors Aspose.HTML útmutató](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
 

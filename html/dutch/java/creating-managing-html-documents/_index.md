@@ -33,7 +33,7 @@ Beginnen vanaf nul? Geen zorgen. Leren hoe u lege HTML-documenten maakt, is het 
 
 ## HTML-documenten maken van strings en URL's
 
-Stel je voor dat je HTML-inhoud on-the-fly moet genereren op basis van gebruikersinvoer of gegevens die van het web zijn opgehaald. Dan wordt het maken van HTML-documenten van strings of het rechtstreeks laden ervan vanaf URL's van onschatbare waarde. Met Aspose.HTML voor Java kun je naadloos HTML-documenten maken met behulp van onbewerkte HTML-strings of ze laden vanaf elk webadres. Deze tutorials bieden je de tools om webinhoud dynamisch te genereren en te manipuleren, waardoor je Java-applicaties flexibeler en responsiever worden.[Lees meer](./create-html-documents-from-string/)
+Stel je voor dat je HTML-inhoud on-the-fly moet genereren op basis van gebruikersinvoer of gegevens die van het web zijn opgehaald. Dan wordt het maken van HTML-documenten van strings of het rechtstreeks laden ervan vanaf URL's van onschatbare waarde. Met Aspose.HTML voor Java kun je naadloos HTML-documenten maken met behulp van onbewerkte HTML-strings of ze laden vanaf elk webadres. Deze tutorials bieden je de tools om webinhoud dynamisch te genereren en te manipuleren, waardoor u Java-applicaties flexibeler en responsiever worden.[Lees meer](./create-html-documents-from-string/)
 
 ## Genereer nieuwe HTML-documenten en verwerk geavanceerd laden van bestanden
 
@@ -44,6 +44,9 @@ Als het gaat om het genereren van nieuwe HTML-documenten, biedt Aspose.HTML voor
  Tot slot, voor degenen die hun vaardigheden nog verder willen uitbreiden, is er een schat aan geavanceerde onderwerpen om te verkennen. Leer hoe u SVG-documenten beheert of documentlaadgebeurtenissen verwerkt om responsieve en dynamische webapplicaties te maken. Deze tutorials nemen u mee voorbij HTML en duiken in de complexiteit van Scalable Vector Graphics (SVG) en event‑driven programmeren.[Lees meer](./create-manage-svg-documents/)
 
 ## HTML-documenten maken en beheren in Aspose.HTML voor Java-zelfstudies
+
+### [How to load an HTML file and run JavaScript in Java](./how-to-load-an-html-file-and-run-javascript-in-java/)
+
 
 ### [Asynchroon HTML-documenten maken in Aspose.HTML voor Java](./create-html-documents-async/)
 Beheers HTML-documentcreatie asynchroon met Aspose.HTML voor Java. Stapsgewijze handleiding, tips en FAQ's inbegrepen voor snel leren.
@@ -122,8 +125,9 @@ Leer hoe u het aantal HTML‑tekens in een document kunt tellen met Aspose.HTML 
 ### [Hoe HTML-elementen tellen in Java met XPath](./how-to-count-html-elements-in-java-with-xpath/)
 Leer hoe u HTML‑elementen kunt tellen in Java met behulp van XPath via Aspose.HTML, inclusief voorbeeldcode en stapsgewijze uitleg.
 ### [Hoe elementen selecteren op class in Java met querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
-Leer hoe u met querySelectorAll elementen op basis van class selecteert in Java met Aspose.HTML.
-
+Leer hoe u met querySelectorAll elementen selecteert op basis van CSS‑klasse in Java met Aspose.HTML, met praktische voorbeelden.
+### [Afbeeldings‑src ophalen en element op class vinden in Java](./get-image-src-and-find-element-by-class-in-java/)
+Leer hoe u met Aspose.HTML voor Java de src‑attribuut van afbeeldingen ophaalt en elementen op class selecteert.
 ### [NodeList itereren in Java – HTML lezen en afbeeldings‑src ophalen](./iterate-nodelist-java-read-html-get-image-src/)
 Leer hoe u met Aspose.HTML voor Java een NodeList doorloopt, HTML-inhoud leest en de src‑attributen van afbeeldingen extraheert.
 
@@ -197,7 +201,9 @@ Leer hoe u dynamische HTML-tabellen bindt aan gegevens met Aspose.HTML voor Java
 Leer hoe u met Handlebars een tabel genereert uit data in HTML met Aspose.HTML voor Java.
 
 ### [Hoe een HTML‑sjabloon omzetten naar een resultaatbestand in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
-Converteer een HTML-sjabloon naar een definitief HTML‑bestand met Java en een JSON‑gegevensbron. Leer snel en betrouwbaar HTML uit een sjabloon te genereren.
+
+### [Hoe een HTML-document te maken en op te slaan met Aspose.HTML in C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
+Leer stap‑voor‑stap hoe u een HTML‑document maakt en opslaat met Aspose.HTML in C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

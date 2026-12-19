@@ -138,6 +138,9 @@ A: 沙箱会限制某些 API（例如 `window.open`），但普通的 DOM 操作
 ### [在 Aspose.HTML for Java 中使用沙箱 – 设置用户代理并获取视口大小](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 了解如何在 Aspose.HTML for Java 的沙箱环境中设置自定义用户代理并获取页面视口尺寸，以实现更精准的渲染控制。
 
+### [在 Aspose.HTML for Java 中创建沙箱渲染环境](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
+了解如何在 Aspose.HTML for Java 中创建沙箱渲染环境，以安全地进行 HTML 渲染并防止恶意脚本。
+
 ---
 
 **最后更新：** 2025-12-03  

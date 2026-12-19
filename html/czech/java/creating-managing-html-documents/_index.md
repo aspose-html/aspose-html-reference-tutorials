@@ -60,10 +60,12 @@ Odemkněte sílu manipulace s HTML pomocí Aspose.HTML pro Java. Naučte se nač
 Naučte se načíst soubor XHTML v Javě pomocí XPath s podporou jmenných prostorů v tomto praktickém příkladu.
 ### [Načtěte HTML soubor v Javě – Kompletní průvodce pomocí Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
 Kompletní průvodce načítáním HTML souboru v Javě pomocí Aspose.HTML, s praktickými ukázkami a tipy.
+### [Jak načíst HTML soubor a spustit JavaScript v Javě](./how-to-load-an-html-file-and-run-javascript-in-java/)
+Naučte se načíst HTML soubor a spustit v něm JavaScript pomocí Aspose.HTML pro Java.
 ### [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](./advanced-file-loading-html-documents/)
 V tomto podrobném průvodci se dozvíte, jak načítat, manipulovat a ukládat dokumenty HTML pomocí Aspose.HTML for Java. Odemkněte pokročilé zpracování HTML ve svých projektech Java.
 ### [Převod HTML šablony – krok‑za‑krokem průvodce pro vývojáře Java](./convert-html-template-step-by-step-guide-for-java-developers/)
-Naučte se převádět HTML šablony v Javě pomocí Aspose.HTML pomocí podrobného průvodce krok za krokem.
+Naučte se převádět HTML šablony v Javě pomocí Aspose.HTML pomocí podrobného krok‑za‑krokem návodu.
 ### [Načtěte HTML dokumenty ze Stream pomocí Aspose.HTML pro Java](./load-html-documents-from-stream/)
 Naučte se načítat HTML dokumenty ze streamů pomocí Aspose.HTML for Java. Tato příručka poskytuje podrobný návod pro bezproblémovou manipulaci s HTML.
 ### [Vytvořte HTML dokumenty z String v Aspose.HTML pro Java](./create-html-documents-from-string/)
@@ -132,6 +134,8 @@ Kompletní návod, jak pomocí Aspose.HTML pro Java extrahovat text z HTML dokum
 Naučte se, jak pomocí XPath v Javě načíst HTML a extrahovat požadovaný text.
 ### [Jak dotazovat HTML v Javě – Extrahovat URL obrázků](./how-to-query-html-in-java-extract-image-urls/)
 Naučte se, jak pomocí Aspose.HTML v Javě dotazovat HTML a získávat URL obrázků.
+### [Získejte src obrázku a najděte prvek podle třídy v Javě](./get-image-src-and-find-element-by-class-in-java/)
+Naučte se získat src obrázku a vyhledat element podle třídy pomocí Aspose.HTML v Javě.
 ### [Jak parsovat HTML v Javě – Extrahovat text z HTML článků](./how-to-parse-html-in-java-extract-text-from-html-articles/)
 Naučte se pomocí Aspose.HTML v Javě parsovat HTML a extrahovat čistý text z článků pro další zpracování.
 ### [Vytvořte HTML z Markdownu v Javě – Kompletní průvodce krok za krokem](./create-html-from-markdown-in-java-full-step-by-step-guide/)
@@ -170,7 +174,7 @@ Naučte se načíst JSON pomocí JavaScriptu a vytvořit HTML dokument v Javě s
 ### [Jak vyhledávat HTML pomocí Aspose Java – Kompletní programovací průvodce](./how-to-search-html-with-aspose-java-complete-programming-gui/)
 Kompletní průvodce, jak pomocí Aspose.HTML pro Java vyhledávat a získávat data z HTML dokumentů.
 ### [Načtěte JSON pomocí JavaScriptu v Javě – Kompletní průvodce](./fetch-json-with-javascript-in-java-full-guide/)
-Kompletní průvodce, jak načíst JSON pomocí JavaScriptu v Javě pomocí Aspose.HTML, včetně příkladů a tipů.
+Kompletní průvodce, jak načíst JSON pomocí JavaScriptu v Javě s Aspose.HTML, včetně příkladů a tipů.
 ### [Extrahování názvu stránky v Javě – kompletní průvodce s Aspose.HTML](./extract-page-title-with-java-full-guide-using-aspose-html/)
 Naučte se, jak pomocí Aspose.HTML v Javě extrahovat název stránky z HTML dokumentu v tomto podrobném průvodci.
 ### [Jak spustit vlákno v Javě – Kompletní průvodce](./how-to-start-thread-in-java-complete-guide/)
@@ -182,7 +186,8 @@ Naučte se, jak získat vypočtené CSS styly v Javě pomocí Aspose.HTML s podr
 ### [Jak převést HTML šablonu na finální stránku pomocí Javy a Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 
 ### [Jak převést HTML šablonu na výsledný soubor v Javě](./how-to-convert-html-template-to-a-result-file-in-java/)
-Převést HTML šablonu na finální HTML soubor pomocí Javy a JSON datového zdroje. Naučte se rychle a spolehlivě generovat HTML ze šablony.
+
+### [Jak vytvořit a uložit HTML dokument pomocí Aspose.HTML v C#](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

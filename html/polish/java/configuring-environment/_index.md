@@ -106,18 +106,14 @@ Konfiguracja środowiska jest fundamentem udanych projektów **convert HTML to P
 ### [Wdroż sandboxing w Aspose.HTML for Java](./implement-sandboxing/)
 ### [Ustaw własny arkusz stylów w Aspose.HTML for Java](./set-user-style-sheet/)
 ### [Ustaw niestandardowy agent użytkownika i wymiary ekranu w Aspose.HTML for Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
-Dowiedz się, jak ustawić własny agent użytkownika oraz wymiary ekranu w Aspose.HTML for Java, aby kontrolować renderowanie stron podczas konwersji.
 ### [Utwórz sandbox Aspose HTML – Kompletny przewodnik Java](./create-aspose-html-sandbox-complete-java-guide/)
 ### [Pobierz wersję biblioteki w Javie – szybki przewodnik wyświetlania wersji](./get-library-version-in-java-quick-guide-to-show-library-vers/)
-Dowiedz się, jak szybko uzyskać i wyświetlić wersję biblioteki Aspose.HTML w Javie.
 ### [Jak utworzyć sandbox w Javie – pełny przewodnik](./how-to-create-sandbox-in-java-full-guide/)
-Dowiedz się, jak utworzyć sandbox w Javie, aby bezpiecznie izolować wykonywanie skryptów podczas konwersji HTML do PDF.
+### [Jak utworzyć środowisko renderowania sandbox dla HTML w Javie](./how-to-create-sandbox-rendering-environment-for-html-renderi/)
 ### [Ustaw User Agent dla renderowania HTML w trybie headless – Kompletny przewodnik](./set-user-agent-for-headless-html-rendering-complete-guide/)
-Dowiedz się, jak ustawić własny User Agent w Aspose.HTML for Java, aby kontrolować renderowanie w trybie headless i unikać blokad serwerów.
 ### [Wyodrębnij tytuł z HTML w Javie – Kompletny przewodnik sandbox](./extract-title-from-html-in-java-complete-sandbox-guide/)
 ### [Jak ustawić DPI w piaskownicy Aspose.HTML – Kompletny przewodnik Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
 ### [Jak używać sandbox – Ustawienie agenta użytkownika i pobranie rozmiaru viewportu](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
-Dowiedz się, jak ustawić nagłówek User‑Agent w sandboxie i odczytać rozmiar viewportu podczas konwersji HTML.
 
 ---
 

@@ -44,6 +44,9 @@ Aspose.HTML for Java उन डेवलपर्स के लिए एक श
  अंत में, जो लोग अपने कौशल को और भी आगे बढ़ाना चाहते हैं, उनके लिए खोज करने के लिए उन्नत विषयों का खजाना है। जानें कि उत्तरदायी और गतिशील वेब एप्लिकेशन बनाने के लिए SVG दस्तावेज़ों को कैसे प्रबंधित करें या दस्तावेज़ लोड ईवेंट को कैसे संभालें। ये ट्यूटोरियल आपको HTML से आगे ले जाते हैं, स्केलेबल वेक्टर ग्राफ़िक्स (SVG) और इवेंट-ड्रिवन प्रोग्रामिंग की पेचीदगियों में गोता लगाते हैं।[और पढ़ें](./create-manage-svg-documents/)
 
 ## Aspose.HTML for Java ट्यूटोरियल में HTML दस्तावेज़ बनाना और प्रबंधित करना
+### [Get image src and find element by class in Java](./get-image-src-and-find-element-by-class-in-java/)
+
+
 ### [Java के लिए Aspose.HTML में एसिंक्रोनस रूप से HTML दस्तावेज़ बनाएँ](./create-html-documents-async/)
 Aspose.HTML for Java के साथ एसिंक्रोनस रूप से HTML दस्तावेज़ निर्माण में महारत हासिल करें। त्वरित सीखने के लिए चरण-दर-चरण मार्गदर्शिका, युक्तियाँ और FAQ शामिल हैं।
 ### [Java के लिए Aspose.HTML में खाली HTML दस्तावेज़ बनाएँ](./create-empty-html-documents/)
@@ -62,6 +65,7 @@ URL से HTML दस्तावेज़ लोड करना आसान 
 Aspose.HTML for Java का उपयोग करके HTML दस्तावेज़ लोड करें और पृष्ठ शीर्षक को आसानी से प्राप्त करें। चरण‑दर‑चरण मार्गदर्शिका।
 ### [Java में JavaScript निष्पादित करें – HTML पर JS चलाएँ और तत्व जोड़ें](./execute-javascript-java-run-js-on-html-append-elements/)
 Aspose.HTML for Java का उपयोग करके HTML में JavaScript चलाएँ और नए तत्व जोड़ें। चरण‑दर‑चरण मार्गदर्शिका।
+### [जावा में HTML फ़ाइल लोड करें और जावास्क्रिप्ट चलाएँ](./how-to-load-an-html-file-and-run-javascript-in-java/)
 ### [Java ExecutorService के साथ HTML तत्व बनाएं – थ्रेड‑सेफ़ डेमो](./create-html-element-with-java-executorservice-thread-safe-de/)
 Java ExecutorService का उपयोग करके थ्रेड‑सेफ़ तरीके से HTML तत्व बनाना सीखें। चरण‑दर‑चरण डेमो।
 ### [fetch json जावास्क्रिप्ट – HTML दस्तावेज़ बनाने के लिए पूर्ण जावा गाइड](./fetch-json-javascript-complete-java-guide-to-create-html-doc/)
@@ -111,7 +115,7 @@ Java में JavaScript को निष्पादित करके HTML �
 Java में NodeList को इटररेट करके HTML से इमेज src निकालना सीखें। चरण‑दर‑चरण मार्गदर्शिका और कोड उदाहरण।
 
 ### [Java में NodeList पर इटरेट करना – पूर्ण गाइड](./iterate-over-nodelist-java-complete-guide/)
-Aspose.HTML for Java का उपयोग करके NodeList को इटरेट करने की पूरी प्रक्रिया सीखें, कोड उदाहरण और सर्वोत्तम प्रथाएँ।
+Aspose.HTML for Java का उपयोग करके NodeList को इटररेट करने की पूरी प्रक्रिया सीखें, कोड उदाहरण और सर्वोत्तम प्रथाएँ।
 ### [Java के साथ HTML से टेक्स्ट निकालें – पूर्ण चरण‑दर‑चरण गाइड](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Aspose.HTML for Java का उपयोग करके HTML दस्तावेज़ से टेक्स्ट निकालना सीखें। विस्तृत चरण‑दर‑चरण मार्गदर्शिका।
 ### [Java में HTML क्वेरी कैसे करें – इमेज URL निकालें](./how-to-query-html-in-java-extract-image-urls/)
@@ -120,7 +124,7 @@ Java में Aspose.HTML का उपयोग करके HTML से इ�
 Aspose.HTML for Java का उपयोग करके HTML लेखों से टेक्स्ट निकालने की चरण‑दर‑चरण मार्गदर्शिका।
 ### [Java के लिए Aspose.HTML में जावास्क्रिप्ट सेटटाइमआउट एसिंक्रोनस: जावा में जावास्क्रिप्ट चलाएँ और HTML अपडेट करें](./javascript-settimeout-async-run-javascript-in-java-and-updat/)
 ### [Java में मार्कडाउन से HTML बनाएं – पूर्ण चरण‑दर‑चरण गाइड](./create-html-from-markdown-in-java-full-step-by-step-guide/)
-Java में मार्कडाउन को HTML में परिवर्तित करने की पूरी प्रक्रिया सीखें, चरण‑दर‑चरण मार्गदर्शिका के साथ।
+Java में मार्कडाउन को HTML में परिवर्तित करने की पूरी प्रक्रिया सीखें, चरण‑दर‑चरण गाइड के साथ।
 ### [Java में HTML लोड करने का तरीका – चरण‑दर‑चरण गाइड](./how-to-load-html-in-java-step-by-step-guide/)
 Java में HTML लोड करने के लिए चरण‑दर‑चरण मार्गदर्शिका, उपयोगी टिप्स और सर्वोत्तम प्रथाएँ।
 ### [Java के लिए Aspose.HTML में XPath क्वेरी कैसे करें – चरण‑दर‑चरण गाइड](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
@@ -152,7 +156,7 @@ Aspose Java का उपयोग करके HTML सामग्री क�
 Aspose.HTML for Java में क्लास java वाले div को बनाने की पूरी प्रक्रिया सीखें, कोड उदाहरण और चरण‑दर‑चरण मार्गदर्शिका।
 ### [जावा में जावास्क्रिप्ट के साथ JSON फ़ेच – पूर्ण गाइड](./fetch-json-with-javascript-in-java-full-guide/)
 ### [Java में Fetch के साथ JSON लोड करें – पूर्ण गाइड](./load-json-with-fetch-in-java-complete-guide/)
-Java में Fetch API का उपयोग करके JSON डेटा लोड करने और प्रोसेस करने की पूरी चरण‑दर‑चरण मार्गदर्शिका।
+Java में Fetch API का उपयोग करके JSON डेटा लोड करने और प्रोसेस करने की पूरी चरण‑दर‑चरण गाइड।
 ### [Java के साथ Aspose.HTML का उपयोग करके पृष्ठ शीर्षक निकालें – पूर्ण गाइड](./extract-page-title-with-java-full-guide-using-aspose-html/)
 Aspose.HTML for Java का उपयोग करके HTML पृष्ठ से शीर्षक निकालने की पूरी प्रक्रिया सीखें। चरण‑दर‑चरण मार्गदर्शिका।
 ### [Java में थ्रेड कैसे शुरू करें – पूर्ण गाइड](./how-to-start-thread-in-java-complete-guide/)
@@ -169,10 +173,11 @@ Aspose.HTML for Java का उपयोग करके टेम्पले�
 
 
 ### [Java और Aspose.HTML का उपयोग करके HTML टेम्पलेट को अंतिम पृष्ठ में बदलना](./how-to-convert-html-template-to-a-final-page-using-java-and/)
-Java और Aspose.HTML के साथ HTML टेम्पलेट को पूर्ण वेब पेज में परिवर्तित करने की चरण‑दर‑चरण गाइड।
 
 ### [जावा में HTML टेम्पलेट को परिणाम फ़ाइल में कैसे बदलें](./how-to-convert-html-template-to-a-result-file-in-java/)
 जावा और JSON डेटा स्रोत का उपयोग करके HTML टेम्पलेट को अंतिम HTML फ़ाइल में बदलें। टेम्पलेट से तेज़ और भरोसेमंद तरीके से HTML उत्पन्न करना सीखें।
+
+### [C# में Aspose.HTML के साथ HTML दस्तावेज़ बनाना और सहेजना](./how-to-create-and-save-html-document-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
