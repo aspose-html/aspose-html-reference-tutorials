@@ -1,0 +1,7 @@
+Title: How to load an HTML file and run JavaScript in Java
+Slug: how-to-load-an-html-file-and-run-javascript-in-java
+Category: creating-managing-html-documents
+ProcessedDate: 2026-12-19T17:08:21.291313
+SourceRepo: AI Search API
+Keywords: load html file, run code after page, execute when document ready, run javascript in java, delay script execution java
+PRNumber: 342
