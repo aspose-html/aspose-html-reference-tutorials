@@ -1,0 +1,7 @@
+Title: How to save html with Aspose.HTML – complete C# guide
+Slug: how-to-save-html-with-aspose-html-complete-c-guide
+Category: working-with-html-documents
+ProcessedDate: 2026-12-19T15:15:13.351434
+SourceRepo: AI Search API
+Keywords: how to save html, save html as zip, custom resource handler, load html from string
+PRNumber: 341
