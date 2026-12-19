@@ -1,6 +1,6 @@
 ---
-title: Explore HTML Extensions and Conversions with Aspose.HTML for .NET
-linktitle: Explore HTML Extensions and Conversions with Aspose.HTML for .NET
+title: Master HTML Extensions and Conversions with Aspose.HTML for .NET
+linktitle: Master HTML Extensions and Conversions with Aspose.HTML for .NET
 second_title: Aspose.HTML .NET HTML manipulation API
 description: Discover HTML extensions and conversion tutorials using Aspose.HTML for .NET. Learn how to optimize web development with these comprehensive tutorials.
 weight: 20

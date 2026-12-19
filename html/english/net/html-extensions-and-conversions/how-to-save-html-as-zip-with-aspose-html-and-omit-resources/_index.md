@@ -31,7 +31,7 @@ tags:
 - ZIP archive
 - HTML conversion
 - Resource handling
-title: How to convert and save HTML as ZIP with Aspose.HTML while omitting resources
+title: Save HTML as ZIP with Aspose.HTML while omitting resources
 url: /net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-and-omit-resources/
 ---
 
@@ -81,11 +81,11 @@ class CustomResourceHandler : ResourceHandler
 
 ## Step 2: Load the HTML document
 
-Load the source file with `HTMLDocument`. The constructor accepts a file path, a URL, or a stream. In this example we read a local file named `input.html`.
+Load the source file with `HtmlDocument`. The constructor accepts a file path, a URL, or a stream. In this example we read a local file named `input.html`.
 
 ```csharp
 // Load the source HTML file from the local file system.
-HTMLDocument document = new HTMLDocument("YOUR_DIRECTORY/input.html");
+HtmlDocument document = new HtmlDocument("YOUR_DIRECTORY/input.html");
 ```
 
 If your HTML resides in memory or comes from a web request, you can pass a `MemoryStream` or a URL string instead. The API works the same way.
@@ -147,7 +147,7 @@ class Program
 
         // Step 2: Load an HTML document from a file.
         string inputPath = "YOUR_DIRECTORY/input.html";
-        HTMLDocument document = new HTMLDocument(inputPath);
+        HtmlDocument document = new HtmlDocument(inputPath);
 
         // Step 3: Create HTML save options and assign the custom handler.
         HtmlSaveOptions saveOptions = new HtmlSaveOptions
@@ -173,7 +173,7 @@ Running this program produces the ZIP file described earlier. You can now distri
 | **Keep images but drop CSS/JS** | In `CustomResourceHandler`, inspect `info.MimeType`. Return a `MemoryStream` only for `text/css` and `application/javascript`. |
 | **Preserve external fonts** | Return the original stream for `font/woff2` MIME types, otherwise return an empty stream. |
 | **Generate a ZIP with a custom entry name** | Use `HtmlSaveOptions` overload `Save(string path, SaveOptions options, string entryName)` to specify a different root file name. |
-| **Convert multiple HTML files into a single ZIP** | Loop over each file, create a separate `HTMLDocument`, and add each to the same `ZipArchive` manually using `System.IO.Compression`. |
+| **Convert multiple HTML files into a single ZIP** | Loop over each file, create a separate `HtmlDocument`, and add each to the same `ZipArchive` manually using `System.IO.Compression`. |
 
 These variations illustrate **how to strip resources** selectively, giving you full control over the final archive size.
 
@@ -203,9 +203,9 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use ZipArchive – Save HTML and Resources to a ZIP File](html/english/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/)
-- [How to Save HTML in C# – Custom Resource Handlers & ZIP](html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [How to Save HTML as ZIP in C# – Complete Aspose.HTML Guide](html/english/net/html-extensions-and-conversions/how-to-save-html-as-zip-in-c-complete-aspose-html-guide/)
+- [How to Use ZipArchive – Save HTML and Resources to a ZIP File](/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/)
+- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [How to Save HTML as ZIP in C# – Complete Aspose.HTML Guide](/net/html-extensions-and-conversions/how-to-save-html-as-zip-in-c-complete-aspose-html-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
