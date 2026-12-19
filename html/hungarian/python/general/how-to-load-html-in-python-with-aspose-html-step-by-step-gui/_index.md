@@ -1,54 +1,60 @@
 ---
 category: general
-date: 2026-10-15
-description: Tanulja meg, hogyan töltsön be HTML-t Pythonban, olvassa be a HTML-fájlt
-  Pythonban, hozza létre a HTML-dokumentumot, és konvertálja a HTML-karakterláncot
-  az Aspose.HTML segítségével a megbízható dokumentumfeldolgozáshoz.
+date: 2026-12-19
+description: HTML betöltése Pythonban gyorsan az Aspose.HTML használatával. Tanulja
+  meg, hogyan olvasson be egy HTML fájlt, nyisson meg egy HTML dokumentumot, és manipulálja
+  annak tartalmát világos kódrészletekkel.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to load html
 - read html file python
-- create html document
-- convert html string
-- read local html
+- how to read html
+- open html document python
 language: hu
-lastmod: 2026-10-15
-og_description: Hogyan töltsünk be HTML-t Pythonban gyorsan. Kövesse ezt az útmutatót
-  a HTML-fájl Pythonban történő olvasásához, HTML-dokumentum létrehozásához és HTML-karakterlánc
-  konvertálásához az Aspose.HTML segítségével.
-og_image_alt: Screenshot showing Python code that loads an HTML file using Aspose.HTML
-og_title: Hogyan töltsünk be HTML-t Pythonban – teljes Aspose.HTML útmutató
+lastmod: 2026-12-19
+og_description: Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML segítségével. Ez
+  az útmutató megmutatja, hogyan olvassunk be egy HTML-fájlt, nyissuk meg a dokumentumot,
+  és csak néhány kódsorral férjünk hozzá a DOM-hoz.
+og_image_alt: Screenshot of Python code that loads an HTML file with Aspose.HTML
+og_title: HTML betöltése Pythonban az Aspose.HTML segítségével – gyors útmutató
 schemas:
 - author: Aspose
-  dateModified: '2026-10-15'
-  description: Learn how to load HTML in Python, read HTML file python, create HTML
-    document, and convert HTML string using Aspose.HTML for reliable document processing.
+  dateModified: '2026-12-19'
+  description: How to load HTML in Python quickly using Aspose.HTML. Learn to read
+    an HTML file, open an HTML document, and manipulate its content with clear code
+    examples.
   headline: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
   type: TechArticle
-- description: Learn how to load HTML in Python, read HTML file python, create HTML
-    document, and convert HTML string using Aspose.HTML for reliable document processing.
+- description: How to load HTML in Python quickly using Aspose.HTML. Learn to read
+    an HTML file, open an HTML document, and manipulate its content with clear code
+    examples.
   name: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
   steps:
-  - name: Handling missing files (edge case)
-    text: '```python import os'
-  - name: 5.1 Find a paragraph element
-    text: '```python # Locate the first <p> element paragraph = doc_from_file.root.select_single_node("//p")
-      if paragraph: print("Paragraph text:", paragraph.inner_text) ```'
-  - name: 5.2 Change an attribute
-    text: '```python # Add a CSS class to the <body> tag body = doc_from_file.root.select_single_node("//body")
-      if body: body.set_attribute("class", "my-body") ```'
-  - name: 5.3 Save the modified document
-    text: '```python # Save the updated HTML back to disk doc_from_file.save("output/modified_index.html")
+  - name: Import the HTMLDocument class
+    text: '```python # Step 1: Import the HTMLDocument class from Aspose.HTML from
+      aspose.html import HTMLDocument ```'
+  - name: Load an existing HTML file
+    text: '```python # Step 2: Load an existing HTML file # Replace ''YOUR_DIRECTORY''
+      with the absolute or relative path to your file. doc = HTMLDocument("YOUR_DIRECTORY/index.html")
       ```'
+  - name: Verify the document loaded correctly
+    text: '```python # Step 3: Verify that the document was loaded print("Document
+      title:", doc.title) # Prints the <title> element text print("Root node name:",
+      doc.root_node.node_name) # Usually ''html'' ```'
+  - name: Read specific elements (optional)
+    text: 'If you need to **read html file python** style beyond the title, you can
+      query the DOM:'
+  - name: Save modifications (optional)
+    text: 'You might want to **open html document python** and then alter it before
+      saving:'
   type: HowTo
 tags:
-- Python
 - Aspose.HTML
+- Python
 - HTML processing
-- Document automation
-title: HTML betöltése Pythonban az Aspose.HTML segítségével – lépésről lépésre útmutató
+title: Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML‑el – lépésről‑lépésre útmutató
 url: /hu/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
@@ -56,220 +62,177 @@ url: /hu/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML‑el – lépésről‑lépésre útmutató
+# Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML segítségével – lépésről‑lépésre útmutató
 
-Ha **hogyan töltsünk be html**‑t keresel egy Python projektben, jó helyen jársz. Ez az útmutató megmutatja, hogyan olvassunk be egy HTML‑fájlt pythonban, hozzunk létre egy HTML‑dokumentumot, és konvertáljunk egy HTML‑stringet használható objektummá az Aspose.HTML‑el. A végére egy teljesen működő szkriptet kapsz, amely képes kezelni a helyi fájlokat és a nyers markupot extra függőségek nélkül.
+Ha **hogyan töltsünk be html**‑t egy Python alkalmazásban, az Aspose.HTML egyszerűvé teszi a feladatot. Ebben a bemutatóban pontosan megmutatjuk, hogyan olvassunk be egy HTML‑fájlt, nyissuk meg a dokumentumot, és kezdjünk el dolgozni a DOM‑jával anélkül, hogy elhagynánk a Python ökoszisztémát.
 
-A HTML‑el való munka Pythonban gyakran több könyvtár egyidejű használatát vagy egyedi parserek írását jelenti. Az Aspose.HTML leegyszerűsíti a folyamatot egyetlen, nagy teljesítményű API‑val, amely következetesen működik Windows, Linux és macOS rendszereken. Meg fogod érteni, miért előnyösebb ez a megközelítés az ad‑hoc karakterlánc‑kezelésnél, különösen akkor, ha később manipulálni vagy renderelni kell a dokumentumot.
+A HTML betöltése gyakori feladat, ha tartalmat szeretnénk kaparni, oldalakat átalakítani, vagy PDF‑eket generálni meglévő markupból. A útmutató végére képes leszel **read html file python** stílusban olvasni, elemeket manipulálni, sőt a módosításokat visszaírni a lemezre. Nem szükséges külső webböngésző vagy nehéz parser – csak az Aspose.HTML és néhány tiszta kódsor.
 
 ## Előfeltételek
 
-* Python 3.8 vagy újabb telepítve.
-* `aspose.html` csomag (telepítés: `pip install aspose-html`).
-* Egy minta HTML‑fájl (pl. `index.html`) egy ismert könyvtárban.
-* Alapvető ismeretek a Python import rendszeréről.
+Mielőtt elkezdenéd, győződj meg róla, hogy:
 
-Nem szükséges további harmadik féltől származó parser.
+* Python 3.8 vagy újabb telepítve van.
+* Aktív Aspose.HTML for Python licenc (vagy egy ingyenes értékelő kulcs).
+* A `aspose-html` csomag telepítve van a `pip install aspose-html` paranccsal.
+* Egy egyszerű HTML‑fájl (`index.html`) egy ismert könyvtárban elhelyezve.
 
-## 1. lépés: Az HTMLDocument osztály telepítése és importálása
+Ezek a követelmények biztosítják, hogy a kód import hibák nélkül fusson, és hogy a teljes Aspose.HTML funkcionalitást kipróbálhasd.
 
-Az első dolog, amit meg kell tenned, hogy elérhetővé tedd az Aspose.HTML osztályait a szkriptedben.
+## Hogyan töltsünk be HTML-t az Aspose.HTML‑el Pythonban
+
+A megoldás középpontjában a `HTMLDocument` osztály áll. Az alábbi lépések pontosan bemutatják a szükséges kódot.
+
+### 1. lépés: Importáld a HTMLDocument osztályt
 
 ```python
-# Install the package (run once in your environment)
-# pip install aspose-html
-
-# Import the core class that represents an HTML document
+# Step 1: Import the HTMLDocument class from Aspose.HTML
 from aspose.html import HTMLDocument
 ```
 
-**Miért fontos:** A `HTMLDocument` a belépési pont minden művelethez – betöltés, szerkesztés és renderelés. Korai importálása tisztává teszi a kód többi részét, és egyértelművé teszi a szkript szándékát.
+**Miért** fontos: A `HTMLDocument` importálása hozzáférést biztosít a nagy teljesítményű parserhez, amely a HTML‑fájlokat manipulálható DOM‑fává olvassa be. Az általános parserekkel szemben az Aspose.HTML megőrzi az eredeti markup hűségét, ami elengedhetetlen a későbbi rendereléshez vagy PDF‑konverzióhoz.
 
-## 2. lépés: Helyi HTML‑fájl olvasása (read local html)
-
-Fájl betöltése lemezről a leggyakoribb eset, amikor **read local html** tartalmat kell beolvasni.
+### 2. lépés: Tölts be egy meglévő HTML‑fájlt
 
 ```python
-# Define the path to your HTML file
-html_path = "YOUR_DIRECTORY/index.html"
-
-# Load the file into an HTMLDocument instance
-doc_from_file = HTMLDocument(html_path)
+# Step 2: Load an existing HTML file
+# Replace 'YOUR_DIRECTORY' with the absolute or relative path to your file.
+doc = HTMLDocument("YOUR_DIRECTORY/index.html")
 ```
 
-**Magyarázat:** Amikor egy fájlútvonalat adsz át a `HTMLDocument`‑nek, a könyvtár automatikusan felismeri a fájl kódolását és feldolgozza a markupot. Ha a fájl nem létezik, az Aspose.HTML `FileNotFoundError`‑t dob, amelyet elkapva szép hibakezelést valósíthatsz meg.
+**Magyarázat:** A konstruktor egy fájlútvonalat (vagy URL‑t) kap, és azonnal feldolgozza a tartalmat. Ha a fájl nem létezik, az Aspose.HTML `FileNotFoundError`‑t dob, ezért ellenőrizd az útvonal helyességét. Ez a sor a **how to read html** lényege az Aspose.HTML‑el.
 
-### Hiányzó fájlok kezelése (edge case)
+### 3. lépés: Ellenőrizd, hogy a dokumentum helyesen betöltődött-e
 
 ```python
-import os
+# Step 3: Verify that the document was loaded
+print("Document title:", doc.title)          # Prints the <title> element text
+print("Root node name:", doc.root_node.node_name)  # Usually 'html'
+```
 
-if os.path.exists(html_path):
-    doc_from_file = HTMLDocument(html_path)
+**Miért** kell ellenőrizned: A `doc.title` elérése megerősíti, hogy a parser felismerte a `<title>` elemet, a `root_node` vizsgálata pedig bizonyítja, hogy a DOM‑fa épségben van. Ezek a gyors ellenőrzések segítenek a hibás fájlok korai felismerésében.
+
+### 4. lépés: Specifikus elemek olvasása (opcionális)
+
+Ha **read html file python** stílusban a cím mellett más elemeket is szeretnél elérni, lekérdezheted a DOM‑ot:
+
+```python
+# Step 4: Read the first <h1> element text
+h1 = doc.query_selector("h1")
+if h1:
+    print("First heading:", h1.inner_text)
 else:
-    raise FileNotFoundError(f"The file {html_path} was not found.")
+    print("No <h1> element found.")
 ```
 
-## 3. lépés: HTML betöltése egy karakterláncból (convert html string)
+**Magyarázat:** A `query_selector` úgy működik, mint a böngésző `document.querySelector`. Az első egyező elemet adja vissza, lehetővé téve a tartalom kinyerését reguláris kifejezések írása nélkül.
 
-Néha nyers HTML‑t kapsz egy API‑ból, adatbázisból vagy felhasználói bemenetből. Itt jön képbe a **convert html string** egy dokumentumobjektummá.
+### 5. lépés: Módosítások mentése (opcionális)
+
+Lehet, hogy **open html document python**‑nal szeretnéd módosítani, majd elmenteni:
 
 ```python
-# Raw HTML markup as a Python string
-html_content = "<html><body><p>Hello world</p></body></html>"
+# Step 5: Append a new paragraph to the body
+new_paragraph = doc.create_element("p")
+new_paragraph.inner_html = "Added by Aspose.HTML in Python."
+doc.body.append_child(new_paragraph)
 
-# Create a document directly from the string
-doc_from_string = HTMLDocument(html_content)
+# Save the updated document
+doc.save("YOUR_DIRECTORY/updated_index.html")
+print("Document saved as updated_index.html")
 ```
 
-**Miért ezt a megközelítést:** Egy karakterlánc konvertálása elkerüli az ideiglenes fájlok használatát, és azonnal lehetővé teszi a DOM manipulálását. Az Aspose.HTML a stringet memóriában dolgozza fel, megőrizve az eredeti struktúrát és a szóközöket.
+**Miért hasznos ez a lépés:** A DOM közvetlen módosítása megmutatja az Aspose.HTML teljes erejét – ideális sablonoláshoz, tartalombefecskendezéshez vagy egy oldal PDF‑exportra való előkészítéséhez.
 
-## 4. lépés: Ellenőrzés, hogy a dokumentum helyesen betöltődött (read html file python)
+## Teljesen futtatható példa
 
-Egy gyors ellenőrzés biztosítja, hogy a dokumentum valóban tartalmazza a várt csomópontokat.
-
-```python
-# Print the outer HTML of the root element for both documents
-print("From file:", doc_from_file.root.outer_html)
-print("From string:", doc_from_string.root.outer_html)
-```
-
-**Mit fogsz látni:** A konzol kiírja a teljes HTML‑markupot, megerősítve, hogy mindkét betöltési módszer sikeres volt. Ha csonkolt kimenetet észlelsz, fontold meg a `print(doc.root.outer_html[:200])` használatát a részlet előnézetéhez.
-
-## 5. lépés: Gyakori műveletek betöltés után
-
-Miután rendelkezel egy `HTMLDocument`‑dal, számos műveletet végezhetsz – elemek keresése, attribútumok módosítása vagy PDF‑re renderelés. Az alábbiakban néhány tipikus feladatot mutatunk be, amelyek az API erejét demonstrálják.
-
-### 5.1 Bekezdés elem keresése
+Az alábbi script az összes lépést egyesíti. Másold be egy `load_html.py` nevű fájlba, állítsd be a `YOUR_DIRECTORY` helyőrzőt, majd futtasd a `python load_html.py` parancsot.
 
 ```python
-# Locate the first <p> element
-paragraph = doc_from_file.root.select_single_node("//p")
-if paragraph:
-    print("Paragraph text:", paragraph.inner_text)
-```
+# load_html.py
+# Demonstrates how to load, read, and modify an HTML file using Aspose.HTML for Python.
 
-### 5.2 Attribútum módosítása
-
-```python
-# Add a CSS class to the <body> tag
-body = doc_from_file.root.select_single_node("//body")
-if body:
-    body.set_attribute("class", "my-body")
-```
-
-### 5.3 Módosított dokumentum mentése
-
-```python
-# Save the updated HTML back to disk
-doc_from_file.save("output/modified_index.html")
-```
-
-**Miért hasznosak ezek a lépések:** A valós munkafolyamatok gyakran magukban foglalják egy fájl beolvasását, a markup finomhangolását és visszaírását. Az Aspose.HTML mindhárom lépést kezeli külső parserek nélkül.
-
-## 6. lépés: Haladó – HTML betöltése URL‑ről (opcionális)
-
-Ha a **read html file python** feladatot a webről is el kell végezni, közvetlenül megadhatsz egy URL‑t.
-
-```python
-url = "https://example.com/sample.html"
-doc_from_url = HTMLDocument(url)
-
-print("Title from URL:", doc_from_url.root.select_single_node("//title").inner_text)
-```
-
-**Megjegyzés:** Ehhez internetkapcsolat szükséges, és a szerver `Content-Type` fejlécét használja a kódolás felismeréséhez.
-
-## Pro tipp: Erőforrások kezelése context manager‑rel
-
-Az Aspose.HTML implementálja a `__enter__`/`__exit__` protokollt, lehetővé téve a `with` utasítások használatát az automatikus takarításra.
-
-```python
-with HTMLDocument(html_path) as doc:
-    print("Document loaded inside context manager")
-    # Perform operations here
-# Document is automatically disposed here
-```
-
-A context manager használata megakadályozza a memória‑szivárgásokat, különösen sok dokumentum ciklusos feldolgozása esetén.
-
-## Teljes működő példa
-
-Mindent összevonva, itt egy önálló szkript, amelyet azonnal futtathatsz.
-
-```python
-# -------------------------------------------------
-# Full example: load HTML from file and string,
-# modify the DOM, and save the result.
-# -------------------------------------------------
 from aspose.html import HTMLDocument
-import os
 
-def load_from_file(path: str) -> HTMLDocument:
-    if not os.path.exists(path):
-        raise FileNotFoundError(f"File not found: {path}")
-    return HTMLDocument(path)
+# 1. Load the HTML file
+doc = HTMLDocument("YOUR_DIRECTORY/index.html")
 
-def load_from_string(markup: str) -> HTMLDocument:
-    return HTMLDocument(markup)
+# 2. Basic verification
+print("Document title:", doc.title)
+print("Root node name:", doc.root_node.node_name)
 
-def main():
-    # 1️⃣ Load local HTML file
-    file_path = "YOUR_DIRECTORY/index.html"
-    doc_file = load_from_file(file_path)
+# 3. Read the first <h1> element
+h1 = doc.query_selector("h1")
+if h1:
+    print("First heading:", h1.inner_text)
+else:
+    print("No <h1> element found.")
 
-    # 2️⃣ Load HTML string
-    html_string = "<html><body><h1>Welcome</h1><p>Hello world</p></body></html>"
-    doc_string = load_from_string(html_string)
+# 4. Modify the DOM – add a paragraph
+new_paragraph = doc.create_element("p")
+new_paragraph.inner_html = "Added by Aspose.HTML in Python."
+doc.body.append_child(new_paragraph)
 
-    # 3️⃣ Verify loading
-    print("File document root tag:", doc_file.root.tag_name)
-    print("String document root tag:", doc_string.root.tag_name)
-
-    # 4️⃣ Modify the file‑based document
-    body = doc_file.root.select_single_node("//body")
-    if body:
-        body.set_attribute("class", "loaded-from-file")
-        # Add a new paragraph
-        new_para = doc_file.create_element("p")
-        new_para.inner_text = "Added by Aspose.HTML"
-        body.append_child(new_para)
-
-    # 5️⃣ Save the changes
-    output_path = "output/modified_index.html"
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    doc_file.save(output_path)
-    print(f"Modified document saved to {output_path}")
-
-if __name__ == "__main__":
-    main()
+# 5. Save the updated file
+doc.save("YOUR_DIRECTORY/updated_index.html")
+print("Updated document saved as updated_index.html")
 ```
 
-**Várható kimenet**
+**Várható kimenet** (ha az `index.html` tartalmaz címet és egy `<h1>`‑et):
 
 ```
-File document root tag: html
-String document root tag: html
-Modified document saved to output/modified_index.html
+Document title: Sample Page
+Root node name: html
+First heading: Welcome to the Sample Page
+Updated document saved as updated_index.html
 ```
 
-Nyisd meg a `output/modified_index.html` fájlt egy böngészőben; látni fogod az eredeti tartalmat, a hozzáadott bekezdést és a `<body>`‑ra felvitt új CSS‑osztályt.
+A script futtatása létrehozza az `updated_index.html`‑t, amely a `<body>` végén egy extra bekezdést tartalmaz.
+
+## Gyakori hibák és elkerülésük módja
+
+| Probléma | Miért fordul elő | Megoldás |
+|----------|------------------|----------|
+| `FileNotFoundError` | Hibás útvonal vagy hiányzó fájl | Használj abszolút útvonalakat vagy `os.path.abspath()`‑t a hely ellenőrzéséhez. |
+| Kódolási problémák | HTML‑fájl nem UTF‑8 kódolással mentve | Adj meg `encoding="utf-8"`‑t a `HTMLDocument` létrehozásakor, ha szükséges. |
+| Hiányzó licenc | Az értékelő időszak lejárt | Érvényes licencstringet alkalmazz a `License().set_license("license_path")` hívással. |
+| Csendes hibák a `query_selector`‑nél | Nincs egyező elem | Mindig ellenőrizd, hogy az eredmény nem `None`, mielőtt tulajdonságokat hívnál meg. |
+
+Ezeknek a szélhelyzeteknek a kezelése biztosítja, hogy a **open html document python** kódod megbízhatóan fusson különböző környezetekben.
+
+## Pro tipp: Kombináld PDF konverzióval
+
+Az Aspose.HTML közvetlenül konvertálhatja a betöltött dokumentumot PDF‑be:
+
+```python
+from aspose.html import HtmlRenderer
+
+renderer = HtmlRenderer()
+renderer.render(doc, "YOUR_DIRECTORY/output.pdf")
+print("PDF generated as output.pdf")
+```
+
+Ez az egy soros megoldás mutatja az Aspose.HTML előnyét – miután a HTML be van töltve, a renderelés más formátumokra triviális.
 
 ## Összegzés
 
-Ebben az útmutatóban bemutattuk, hogyan **hogyan töltsünk be html** Pythonban az Aspose.HTML‑el, megmutattuk, hogyan **read html file python**, hogyan **create html document** objektumokat hozhatsz létre, és hogyan **convert html string**‑t alakíthatsz teljesen manipulálható DOM‑má. Emellett megtanultad, hogyan **read local html**, végezz alapvető DOM‑műveleteket, és mentsd vissza az eredményeket a lemezre.  
+Most már tudod, **hogyan töltsünk be html**‑t Pythonban az Aspose.HTML‑el, hogyan **read html file python** módon olvass, és hogyan **open html document python**‑nal vizsgáld vagy módosítsd a dokumentumot. A teljes példa bemutatja a betöltést, ellenőrzést, specifikus elemek olvasását, a DOM frissítését és a mentést – mind egy tömör, önálló scriptben.
 
-Ezekkel az építőelemekkel automatizálhatod a HTML‑feldolgozó csővezetékeket, generálhatsz dinamikus jelentéseket, vagy beépítheted a webes tartalmat nagyobb Python‑alkalmazásokba. Következő lépésként fedezd fel a kapcsolódó témákat, például a **rendering HTML to PDF**, a **extracting images from HTML**, vagy a **batch processing multiple files** – mind támogatott ugyanazzal az Aspose.HTML könyvtárral.
+A következő lépések:
 
-Boldog kódolást!
+* **read html file python** technikák használata táblázatok vagy meta‑címkék kinyeréséhez.
+* A betöltött dokumentum konvertálása PDF‑be vagy PNG‑be az Aspose.HTML‑el.
+* A betöltőt integrálni egy Flask vagy Django végponthoz az élő HTML feldolgozáshoz.
 
-## Mit érdemes még tanulni?
+Nyugodtan kísérletezz különböző selectorokkal, adj hozzá CSS‑manipulációt, vagy láncolj több dokumentumot egymáshoz. Boldog kódolást!
 
-A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
+## Mit érdemes még megtanulni?
 
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
+
+- [How to load large HTML file in Python with Aspose.HTML](/html/english/python/general/how-to-load-large-html-file-in-python-with-aspose-html/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to convert HTML file to PDF in Python using Aspose](/html/english/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

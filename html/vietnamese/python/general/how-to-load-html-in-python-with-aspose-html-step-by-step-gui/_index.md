@@ -1,52 +1,57 @@
 ---
 category: general
-date: 2026-10-15
-description: Tìm hiểu cách tải HTML trong Python, đọc tệp HTML bằng Python, tạo tài
-  liệu HTML và chuyển đổi chuỗi HTML bằng Aspose.HTML để xử lý tài liệu một cách đáng
-  tin cậy.
+date: 2026-12-19
+description: Cách tải HTML nhanh chóng trong Python bằng Aspose.HTML. Học cách đọc
+  tệp HTML, mở tài liệu HTML và thao tác nội dung của nó với các ví dụ mã rõ ràng.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to load html
 - read html file python
-- create html document
-- convert html string
-- read local html
+- how to read html
+- open html document python
 language: vi
-lastmod: 2026-10-15
-og_description: Cách tải HTML trong Python nhanh chóng. Hãy làm theo hướng dẫn này
-  để đọc tệp HTML bằng Python, tạo tài liệu HTML và chuyển đổi chuỗi HTML với Aspose.HTML.
-og_image_alt: Screenshot showing Python code that loads an HTML file using Aspose.HTML
-og_title: Cách tải HTML trong Python – hướng dẫn đầy đủ Aspose.HTML
+lastmod: 2026-12-19
+og_description: Cách tải HTML trong Python bằng Aspose.HTML. Hướng dẫn này cho bạn
+  biết cách đọc tệp HTML, mở tài liệu và truy cập DOM chỉ trong vài dòng mã.
+og_image_alt: Screenshot of Python code that loads an HTML file with Aspose.HTML
+og_title: Cách tải HTML trong Python với Aspose.HTML – hướng dẫn nhanh
 schemas:
 - author: Aspose
-  dateModified: '2026-10-15'
-  description: Learn how to load HTML in Python, read HTML file python, create HTML
-    document, and convert HTML string using Aspose.HTML for reliable document processing.
+  dateModified: '2026-12-19'
+  description: How to load HTML in Python quickly using Aspose.HTML. Learn to read
+    an HTML file, open an HTML document, and manipulate its content with clear code
+    examples.
   headline: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
   type: TechArticle
-- description: Learn how to load HTML in Python, read HTML file python, create HTML
-    document, and convert HTML string using Aspose.HTML for reliable document processing.
+- description: How to load HTML in Python quickly using Aspose.HTML. Learn to read
+    an HTML file, open an HTML document, and manipulate its content with clear code
+    examples.
   name: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
   steps:
-  - name: Handling missing files (edge case)
-    text: '```python import os'
-  - name: 5.1 Find a paragraph element
-    text: '```python # Locate the first <p> element paragraph = doc_from_file.root.select_single_node("//p")
-      if paragraph: print("Paragraph text:", paragraph.inner_text) ```'
-  - name: 5.2 Change an attribute
-    text: '```python # Add a CSS class to the <body> tag body = doc_from_file.root.select_single_node("//body")
-      if body: body.set_attribute("class", "my-body") ```'
-  - name: 5.3 Save the modified document
-    text: '```python # Save the updated HTML back to disk doc_from_file.save("output/modified_index.html")
+  - name: Import the HTMLDocument class
+    text: '```python # Step 1: Import the HTMLDocument class from Aspose.HTML from
+      aspose.html import HTMLDocument ```'
+  - name: Load an existing HTML file
+    text: '```python # Step 2: Load an existing HTML file # Replace ''YOUR_DIRECTORY''
+      with the absolute or relative path to your file. doc = HTMLDocument("YOUR_DIRECTORY/index.html")
       ```'
+  - name: Verify the document loaded correctly
+    text: '```python # Step 3: Verify that the document was loaded print("Document
+      title:", doc.title) # Prints the <title> element text print("Root node name:",
+      doc.root_node.node_name) # Usually ''html'' ```'
+  - name: Read specific elements (optional)
+    text: 'If you need to **read html file python** style beyond the title, you can
+      query the DOM:'
+  - name: Save modifications (optional)
+    text: 'You might want to **open html document python** and then alter it before
+      saving:'
   type: HowTo
 tags:
-- Python
 - Aspose.HTML
+- Python
 - HTML processing
-- Document automation
 title: Cách tải HTML trong Python bằng Aspose.HTML – hướng dẫn từng bước
 url: /vi/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
@@ -57,220 +62,173 @@ url: /vi/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 # Cách tải HTML trong Python với Aspose.HTML – hướng dẫn từng bước
 
-Nếu bạn đang tìm kiếm **how to load html** trong một dự án Python, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách đọc một HTML file python, tạo một HTML document, và chuyển một HTML string thành một đối tượng có thể sử dụng được với Aspose.HTML. Khi kết thúc, bạn sẽ có một script hoạt động đầy đủ có thể xử lý các tệp cục bộ và markup thô mà không cần phụ thuộc thêm.
+Nếu bạn cần **how to load html** trong một ứng dụng Python, Aspose.HTML giúp công việc trở nên đơn giản. Trong hướng dẫn này, bạn sẽ thấy cách đọc một tệp HTML, mở tài liệu và bắt đầu làm việc với DOM của nó mà không rời khỏi hệ sinh thái Python.
 
-Làm việc với HTML trong Python thường đồng nghĩa với việc phải cân bằng nhiều thư viện hoặc viết các bộ phân tích tùy chỉnh. Aspose.HTML đơn giản hoá quy trình bằng cách cung cấp một API duy nhất, hiệu năng cao, hoạt động nhất quán trên Windows, Linux và macOS. Bạn sẽ thấy tại sao cách tiếp cận này ưu việt hơn việc xử lý chuỗi tùy tiện, đặc biệt khi cần thao tác hoặc render tài liệu sau này.
+Tải HTML là một nhiệm vụ phổ biến khi bạn muốn thu thập nội dung, chuyển đổi trang, hoặc tạo PDF từ markup hiện có. Khi kết thúc hướng dẫn này, bạn sẽ có thể **read html file python** style, thao tác các phần tử, và thậm chí lưu các thay đổi trở lại đĩa. Không cần trình duyệt web bên ngoài hay các bộ phân tích nặng—chỉ cần Aspose.HTML và một vài dòng mã rõ ràng.
 
 ## Yêu cầu trước
 
-Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
+* Cài đặt Python 3.8 hoặc mới hơn.
+* Có giấy phép Aspose.HTML for Python đang hoạt động (hoặc khóa đánh giá miễn phí).
+* Gói `aspose-html` được cài đặt qua `pip install aspose-html`.
+* Một tệp HTML đơn giản (`index.html`) được đặt trong một thư mục đã biết.
 
-* Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói `aspose.html` (cài đặt bằng `pip install aspose-html`).
-* Một sample HTML file (ví dụ: `index.html`) trong một thư mục đã biết.
-* Kiến thức cơ bản về hệ thống import của Python.
+Những yêu cầu này đảm bảo mã chạy mà không gặp lỗi import và bạn có thể thử nghiệm toàn bộ tính năng của Aspose.HTML.
 
-Không cần bất kỳ bộ phân tích bên thứ ba nào.
+## Cách tải HTML bằng Aspose.HTML trong Python
 
-## Bước 1: Cài đặt và import lớp HTMLDocument
+Cốt lõi của giải pháp xoay quanh lớp `HTMLDocument`. Các bước sau sẽ hướng dẫn bạn qua đoạn mã chính xác mà bạn cần.
 
-Điều đầu tiên bạn cần làm là đưa các lớp Aspose.HTML vào script của mình.
+### Bước 1: Nhập lớp HTMLDocument
 
 ```python
-# Install the package (run once in your environment)
-# pip install aspose-html
-
-# Import the core class that represents an HTML document
+# Step 1: Import the HTMLDocument class from Aspose.HTML
 from aspose.html import HTMLDocument
 ```
 
-**Tại sao điều này quan trọng:** `HTMLDocument` là điểm vào cho mọi thao tác — loading, editing và rendering. Import nó sớm giúp phần còn lại của code sạch sẽ và làm rõ ý định của script.
+**Why** this matters: Việc nhập `HTMLDocument` cho phép bạn truy cập bộ phân tích hiệu suất cao, đọc các tệp HTML thành cây DOM có thể thao tác. Không giống như các bộ phân tích chung, Aspose.HTML giữ nguyên độ chính xác của markup gốc, điều này rất quan trọng cho việc render hoặc chuyển đổi PDF sau này.
 
-## Bước 2: Đọc tệp HTML cục bộ (read local html)
-
-Loading một file từ đĩa là kịch bản phổ biến nhất khi bạn cần **read local html** nội dung.
+### Bước 2: Tải một tệp HTML hiện có
 
 ```python
-# Define the path to your HTML file
-html_path = "YOUR_DIRECTORY/index.html"
-
-# Load the file into an HTMLDocument instance
-doc_from_file = HTMLDocument(html_path)
+# Step 2: Load an existing HTML file
+# Replace 'YOUR_DIRECTORY' with the absolute or relative path to your file.
+doc = HTMLDocument("YOUR_DIRECTORY/index.html")
 ```
 
-**Giải thích:** Khi bạn truyền một đường dẫn file tới `HTMLDocument`, thư viện tự động phát hiện encoding của file và phân tích markup. Nếu file không tồn tại, Aspose.HTML sẽ ném ra `FileNotFoundError`, bạn có thể bắt để xử lý lỗi một cách nhẹ nhàng.
+**Explanation:** Hàm khởi tạo nhận một đường dẫn tệp (hoặc URL) và phân tích nội dung ngay lập tức. Nếu tệp không tồn tại, Aspose.HTML sẽ ném `FileNotFoundError`, vì vậy hãy chắc chắn đường dẫn đúng. Dòng này là trung tâm của **how to read html** với Aspose.HTML.
 
-### Xử lý tệp bị thiếu (edge case)
+### Bước 3: Xác minh tài liệu đã tải đúng
 
 ```python
-import os
+# Step 3: Verify that the document was loaded
+print("Document title:", doc.title)          # Prints the <title> element text
+print("Root node name:", doc.root_node.node_name)  # Usually 'html'
+```
 
-if os.path.exists(html_path):
-    doc_from_file = HTMLDocument(html_path)
+**Why** you should check: Truy cập `doc.title` xác nhận bộ phân tích đã nhận ra thẻ `<title>`, và kiểm tra `root_node` chứng minh cây DOM còn nguyên vẹn. Những kiểm tra nhanh này giúp bạn phát hiện tệp bị hỏng sớm.
+
+### Bước 4: Đọc các phần tử cụ thể (tùy chọn)
+
+Nếu bạn cần **read html file python** style ngoài tiêu đề, bạn có thể truy vấn DOM:
+
+```python
+# Step 4: Read the first <h1> element text
+h1 = doc.query_selector("h1")
+if h1:
+    print("First heading:", h1.inner_text)
 else:
-    raise FileNotFoundError(f"The file {html_path} was not found.")
+    print("No <h1> element found.")
 ```
 
-## Bước 3: Tải HTML từ một chuỗi (convert html string)
+**Explanation:** `query_selector` hoạt động giống như `document.querySelector` của trình duyệt. Nó trả về phần tử đầu tiên khớp, cho phép bạn trích xuất nội dung mà không cần viết biểu thức chính quy.
 
-Đôi khi bạn nhận được HTML thô từ một API, cơ sở dữ liệu, hoặc đầu vào của người dùng. Đây là nơi bạn **convert html string** thành một đối tượng tài liệu.
+### Bước 5: Lưu các thay đổi (tùy chọn)
+
+Bạn có thể muốn **open html document python** và sau đó chỉnh sửa nó trước khi lưu:
 
 ```python
-# Raw HTML markup as a Python string
-html_content = "<html><body><p>Hello world</p></body></html>"
+# Step 5: Append a new paragraph to the body
+new_paragraph = doc.create_element("p")
+new_paragraph.inner_html = "Added by Aspose.HTML in Python."
+doc.body.append_child(new_paragraph)
 
-# Create a document directly from the string
-doc_from_string = HTMLDocument(html_content)
+# Save the updated document
+doc.save("YOUR_DIRECTORY/updated_index.html")
+print("Document saved as updated_index.html")
 ```
 
-**Tại sao nên dùng cách này:** Chuyển đổi một chuỗi tránh việc tạo file tạm và cho phép bạn thao tác DOM ngay lập tức. Aspose.HTML phân tích chuỗi trong bộ nhớ, giữ nguyên cấu trúc và khoảng trắng gốc.
+**Why this step is useful:** Việc sửa đổi DOM trực tiếp thể hiện toàn bộ sức mạnh của Aspose.HTML—lý tưởng cho việc tạo mẫu, chèn nội dung, hoặc chuẩn bị trang để xuất PDF.
 
-## Bước 4: Xác minh tài liệu đã tải đúng (read html file python)
+## Ví dụ đầy đủ có thể chạy
 
-Một kiểm tra nhanh giúp đảm bảo tài liệu thực sự chứa các node mong đợi.
-
-```python
-# Print the outer HTML of the root element for both documents
-print("From file:", doc_from_file.root.outer_html)
-print("From string:", doc_from_string.root.outer_html)
-```
-
-**Bạn sẽ thấy:** Console in ra toàn bộ HTML markup, xác nhận cả hai phương pháp loading đã thành công. Nếu bạn thấy output bị cắt ngắn, hãy cân nhắc dùng `print(doc.root.outer_html[:200])` để xem trước một phần.
-
-## Bước 5: Các thao tác phổ biến sau khi tải
-
-Khi bạn đã có một `HTMLDocument`, bạn có thể thực hiện nhiều hành động — tìm kiếm phần tử, sửa đổi thuộc tính, hoặc render ra PDF. Dưới đây là một vài nhiệm vụ điển hình minh họa sức mạnh của API.
-
-### 5.1 Tìm phần tử đoạn văn
+Dưới đây là script hoàn chỉnh kết hợp tất cả các bước. Sao chép nó vào tệp có tên `load_html.py`, điều chỉnh placeholder `YOUR_DIRECTORY`, và chạy `python load_html.py`.
 
 ```python
-# Locate the first <p> element
-paragraph = doc_from_file.root.select_single_node("//p")
-if paragraph:
-    print("Paragraph text:", paragraph.inner_text)
-```
+# load_html.py
+# Demonstrates how to load, read, and modify an HTML file using Aspose.HTML for Python.
 
-### 5.2 Thay đổi một thuộc tính
-
-```python
-# Add a CSS class to the <body> tag
-body = doc_from_file.root.select_single_node("//body")
-if body:
-    body.set_attribute("class", "my-body")
-```
-
-### 5.3 Lưu tài liệu đã chỉnh sửa
-
-```python
-# Save the updated HTML back to disk
-doc_from_file.save("output/modified_index.html")
-```
-
-**Tại sao các bước này hữu ích:** Quy trình thực tế thường bao gồm đọc file, chỉnh sửa markup, và ghi lại. Aspose.HTML xử lý cả ba bước mà không cần bộ phân tích bên ngoài.
-
-## Bước 6: Nâng cao – tải HTML từ URL (optional)
-
-Nếu bạn cũng cần **read html file python** từ web, bạn có thể truyền trực tiếp một URL.
-
-```python
-url = "https://example.com/sample.html"
-doc_from_url = HTMLDocument(url)
-
-print("Title from URL:", doc_from_url.root.select_single_node("//title").inner_text)
-```
-
-**Lưu ý:** Điều này yêu cầu có kết nối internet và tôn trọng header `Content-Type` của máy chủ để phát hiện encoding.
-
-## Mẹo chuyên nghiệp: Quản lý tài nguyên với context manager
-
-Aspose.HTML triển khai giao thức `__enter__`/`__exit__`, cho phép bạn sử dụng câu lệnh `with` để tự động dọn dẹp.
-
-```python
-with HTMLDocument(html_path) as doc:
-    print("Document loaded inside context manager")
-    # Perform operations here
-# Document is automatically disposed here
-```
-
-Sử dụng context manager ngăn ngừa rò rỉ bộ nhớ, đặc biệt khi xử lý nhiều tài liệu trong một vòng lặp.
-
-## Ví dụ hoạt động đầy đủ
-
-Kết hợp mọi thứ lại, đây là một script tự chứa mà bạn có thể chạy ngay lập tức.
-
-```python
-# -------------------------------------------------
-# Full example: load HTML from file and string,
-# modify the DOM, and save the result.
-# -------------------------------------------------
 from aspose.html import HTMLDocument
-import os
 
-def load_from_file(path: str) -> HTMLDocument:
-    if not os.path.exists(path):
-        raise FileNotFoundError(f"File not found: {path}")
-    return HTMLDocument(path)
+# 1. Load the HTML file
+doc = HTMLDocument("YOUR_DIRECTORY/index.html")
 
-def load_from_string(markup: str) -> HTMLDocument:
-    return HTMLDocument(markup)
+# 2. Basic verification
+print("Document title:", doc.title)
+print("Root node name:", doc.root_node.node_name)
 
-def main():
-    # 1️⃣ Load local HTML file
-    file_path = "YOUR_DIRECTORY/index.html"
-    doc_file = load_from_file(file_path)
+# 3. Read the first <h1> element
+h1 = doc.query_selector("h1")
+if h1:
+    print("First heading:", h1.inner_text)
+else:
+    print("No <h1> element found.")
 
-    # 2️⃣ Load HTML string
-    html_string = "<html><body><h1>Welcome</h1><p>Hello world</p></body></html>"
-    doc_string = load_from_string(html_string)
+# 4. Modify the DOM – add a paragraph
+new_paragraph = doc.create_element("p")
+new_paragraph.inner_html = "Added by Aspose.HTML in Python."
+doc.body.append_child(new_paragraph)
 
-    # 3️⃣ Verify loading
-    print("File document root tag:", doc_file.root.tag_name)
-    print("String document root tag:", doc_string.root.tag_name)
-
-    # 4️⃣ Modify the file‑based document
-    body = doc_file.root.select_single_node("//body")
-    if body:
-        body.set_attribute("class", "loaded-from-file")
-        # Add a new paragraph
-        new_para = doc_file.create_element("p")
-        new_para.inner_text = "Added by Aspose.HTML"
-        body.append_child(new_para)
-
-    # 5️⃣ Save the changes
-    output_path = "output/modified_index.html"
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    doc_file.save(output_path)
-    print(f"Modified document saved to {output_path}")
-
-if __name__ == "__main__":
-    main()
+# 5. Save the updated file
+doc.save("YOUR_DIRECTORY/updated_index.html")
+print("Updated document saved as updated_index.html")
 ```
 
-**Kết quả mong đợi**
+**Expected output** (giả sử `index.html` chứa một tiêu đề và một `<h1>`):
 
 ```
-File document root tag: html
-String document root tag: html
-Modified document saved to output/modified_index.html
+Document title: Sample Page
+Root node name: html
+First heading: Welcome to the Sample Page
+Updated document saved as updated_index.html
 ```
 
-Mở `output/modified_index.html` trong trình duyệt; bạn sẽ thấy nội dung gốc cộng thêm đoạn văn mới và lớp CSS được thêm vào `<body>`.
+Chạy script sẽ tạo `updated_index.html` với đoạn văn bổ sung ở cuối `<body>`.
+
+## Những lỗi thường gặp và cách tránh
+
+| Vấn đề | Nguyên nhân | Cách khắc phục |
+|-------|----------------|-----|
+| `FileNotFoundError` | Đường dẫn sai hoặc tệp không tồn tại | Sử dụng đường dẫn tuyệt đối hoặc `os.path.abspath()` để xác minh vị trí. |
+| Vấn đề mã hoá | Tệp HTML được lưu với mã hoá không phải UTF‑8 | Cung cấp `encoding="utf-8"` khi tạo `HTMLDocument` nếu cần. |
+| Thiếu giấy phép | Thời gian dùng thử đã hết | Áp dụng chuỗi giấy phép hợp lệ qua `License().set_license("license_path")`. |
+| Lỗi im lặng trên `query_selector` | Không có phần tử phù hợp | Luôn kiểm tra `None` trước khi truy cập thuộc tính. |
+
+Việc xử lý những trường hợp này đảm bảo mã **open html document python** của bạn chạy ổn định trên mọi môi trường.
+
+## Mẹo chuyên nghiệp: Kết hợp với chuyển đổi PDF
+
+Aspose.HTML có thể trực tiếp chuyển đổi tài liệu đã tải sang PDF:
+
+```python
+from aspose.html import HtmlRenderer
+
+renderer = HtmlRenderer()
+renderer.render(doc, "YOUR_DIRECTORY/output.pdf")
+print("PDF generated as output.pdf")
+```
+
+Dòng lệnh một dòng này cho thấy lợi thế khi sử dụng Aspose.HTML—khi HTML đã được tải, việc render sang các định dạng khác trở nên đơn giản.
 
 ## Kết luận
 
-Trong hướng dẫn này, chúng tôi đã đề cập **how to load html** trong Python bằng Aspose.HTML, trình bày cách **read html file python**, **create html document** objects, và **convert html string** thành một DOM có thể thao tác hoàn toàn. Bạn cũng đã học cách **read local html**, thực hiện các thao tác DOM cơ bản, và lưu kết quả trở lại đĩa.  
+Bây giờ bạn đã biết **how to load html** trong Python bằng Aspose.HTML, cách **read html file python** style, và cách **open html document python** để kiểm tra hoặc chỉnh sửa. Ví dụ hoàn chỉnh minh họa việc tải, xác minh, đọc các phần tử cụ thể, cập nhật DOM và lưu kết quả—tất cả trong một script ngắn gọn, tự chứa.
 
-Với những khối xây dựng này, bạn có thể tự động hoá quy trình xử lý HTML, tạo báo cáo động, hoặc tích hợp nội dung web vào các ứng dụng Python lớn hơn. Tiếp theo, hãy khám phá các chủ đề liên quan như **rendering HTML to PDF**, **extracting images from HTML**, hoặc **batch processing multiple files** — tất cả đều được hỗ trợ bởi cùng một thư viện Aspose.HTML.
+Tiếp theo, bạn có thể khám phá:
 
-Chúc lập trình vui vẻ!
+* Sử dụng kỹ thuật **read html file python** để trích xuất bảng hoặc thẻ meta.
+* Chuyển đổi tài liệu đã tải sang PDF hoặc PNG với Aspose.HTML.
+* Tích hợp bộ tải vào endpoint Flask hoặc Django để xử lý HTML ngay lập tức.
+
+Hãy thoải mái thử nghiệm với các selector khác nhau, thêm thao tác CSS, hoặc nối nhiều tài liệu lại với nhau. Chúc lập trình vui vẻ!
 
 ## Bạn nên học gì tiếp theo?
 
-Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
+Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tải HTML trong Java – Hướng dẫn từng bước](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Cách bật JavaScript trong Aspose HTML – Tải HTML & Lấy Văn bản](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cách tải tệp HTML lớn trong Python với Aspose.HTML](/html/english/python/general/how-to-load-large-html-file-in-python-with-aspose-html/)
+- [Cách cấu hình xử lý tài nguyên HTML trong Python và tải tài liệu HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Cách chuyển đổi tệp HTML sang PDF trong Python bằng Aspose](/html/english/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -1,51 +1,58 @@
 ---
 category: general
-date: 2026-10-15
-description: تعلم كيفية تحميل HTML في بايثون، قراءة ملف HTML باستخدام بايثون، إنشاء
-  مستند HTML، وتحويل سلسلة HTML باستخدام Aspose.HTML لمعالجة المستندات بشكل موثوق.
+date: 2026-12-19
+description: كيفية تحميل HTML في بايثون بسرعة باستخدام Aspose.HTML. تعلم قراءة ملف
+  HTML، فتح مستند HTML، وتعديل محتواه مع أمثلة شفرة واضحة.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to load html
 - read html file python
-- create html document
-- convert html string
-- read local html
+- how to read html
+- open html document python
 language: ar
-lastmod: 2026-10-15
-og_description: كيفية تحميل HTML في بايثون بسرعة. اتبع هذا الدليل لقراءة ملف HTML
-  باستخدام بايثون، وإنشاء مستند HTML، وتحويل سلسلة HTML باستخدام Aspose.HTML.
-og_image_alt: Screenshot showing Python code that loads an HTML file using Aspose.HTML
-og_title: كيفية تحميل HTML في بايثون – دليل Aspose.HTML الكامل
+lastmod: 2026-12-19
+og_description: كيفية تحميل HTML في بايثون باستخدام Aspose.HTML. يوضح لك هذا الدليل
+  كيفية قراءة ملف HTML، فتح المستند، والوصول إلى DOM الخاص به في بضع أسطر من الشيفرة
+  فقط.
+og_image_alt: Screenshot of Python code that loads an HTML file with Aspose.HTML
+og_title: كيفية تحميل HTML في بايثون باستخدام Aspose.HTML – دليل سريع
 schemas:
 - author: Aspose
-  dateModified: '2026-10-15'
-  description: Learn how to load HTML in Python, read HTML file python, create HTML
-    document, and convert HTML string using Aspose.HTML for reliable document processing.
+  dateModified: '2026-12-19'
+  description: How to load HTML in Python quickly using Aspose.HTML. Learn to read
+    an HTML file, open an HTML document, and manipulate its content with clear code
+    examples.
   headline: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
   type: TechArticle
-- description: Learn how to load HTML in Python, read HTML file python, create HTML
-    document, and convert HTML string using Aspose.HTML for reliable document processing.
+- description: How to load HTML in Python quickly using Aspose.HTML. Learn to read
+    an HTML file, open an HTML document, and manipulate its content with clear code
+    examples.
   name: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
   steps:
-  - name: Handling missing files (edge case)
-    text: '```python import os'
-  - name: 5.1 Find a paragraph element
-    text: '```python # Locate the first <p> element paragraph = doc_from_file.root.select_single_node("//p")
-      if paragraph: print("Paragraph text:", paragraph.inner_text) ```'
-  - name: 5.2 Change an attribute
-    text: '```python # Add a CSS class to the <body> tag body = doc_from_file.root.select_single_node("//body")
-      if body: body.set_attribute("class", "my-body") ```'
-  - name: 5.3 Save the modified document
-    text: '```python # Save the updated HTML back to disk doc_from_file.save("output/modified_index.html")
+  - name: Import the HTMLDocument class
+    text: '```python # Step 1: Import the HTMLDocument class from Aspose.HTML from
+      aspose.html import HTMLDocument ```'
+  - name: Load an existing HTML file
+    text: '```python # Step 2: Load an existing HTML file # Replace ''YOUR_DIRECTORY''
+      with the absolute or relative path to your file. doc = HTMLDocument("YOUR_DIRECTORY/index.html")
       ```'
+  - name: Verify the document loaded correctly
+    text: '```python # Step 3: Verify that the document was loaded print("Document
+      title:", doc.title) # Prints the <title> element text print("Root node name:",
+      doc.root_node.node_name) # Usually ''html'' ```'
+  - name: Read specific elements (optional)
+    text: 'If you need to **read html file python** style beyond the title, you can
+      query the DOM:'
+  - name: Save modifications (optional)
+    text: 'You might want to **open html document python** and then alter it before
+      saving:'
   type: HowTo
 tags:
-- Python
 - Aspose.HTML
+- Python
 - HTML processing
-- Document automation
 title: كيفية تحميل HTML في بايثون باستخدام Aspose.HTML – دليل خطوة بخطوة
 url: /ar/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
@@ -56,220 +63,175 @@ url: /ar/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 # كيفية تحميل HTML في بايثون باستخدام Aspose.HTML – دليل خطوة بخطوة
 
-إذا كنت تبحث عن **how to load html** في مشروع بايثون، فقد وجدت المكان المناسب. يوضح هذا الدرس كيفية قراءة ملف HTML python، إنشاء مستند HTML، وتحويل سلسلة HTML إلى كائن قابل للاستخدام باستخدام Aspose.HTML. في النهاية ستحصل على سكريبت كامل الوظائف يمكنه التعامل مع الملفات المحلية والـ markup الخام دون اعتماديات إضافية.
+إذا كنت بحاجة إلى **كيفية تحميل html** في تطبيق بايثون، فإن Aspose.HTML يجعل المهمة سهلة. في هذا الدرس ستتعرف بالضبط على كيفية قراءة ملف HTML، فتح المستند، والبدء في العمل مع DOM الخاص به دون مغادرة بيئة بايثون.
 
-العمل مع HTML في بايثون غالبًا ما يعني التعامل مع مكتبات متعددة أو كتابة محللات مخصصة. Aspose.HTML يبسط العملية من خلال توفير API واحد عالي الأداء يعمل بشكل متسق عبر Windows وLinux وmacOS. ستلاحظ لماذا يُفضَّل هذا النهج على معالجة السلاسل العشوائية، خاصةً عندما تحتاج إلى تعديل أو عرض المستند لاحقًا.
+تحميل HTML هو مهمة شائعة عندما تريد استخراج المحتوى، تحويل الصفحات، أو إنشاء ملفات PDF من العلامات الموجودة. بنهاية هذا الدليل ستكون قادرًا على **قراءة ملف html بايثون**، تعديل العناصر، وحتى حفظ التغييرات مرة أخرى على القرص. لا تحتاج إلى متصفحات ويب خارجية أو محللات ثقيلة—فقط Aspose.HTML وبعض الأسطر الواضحة من الشيفرة.
 
 ## المتطلبات المسبقة
 
-قبل أن تبدأ، تأكد من توفر ما يلي:
+قبل أن تبدأ، تأكد من أن لديك:
 
 * Python 3.8 أو أحدث مثبت.
-* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html`).
-* ملف HTML تجريبي (مثل `index.html`) في دليل معروف.
-* إلمام أساسي بنظام الاستيراد في بايثون.
+* ترخيص فعال لـ Aspose.HTML for Python (أو مفتاح تقييم مجاني).
+* حزمة `aspose-html` مثبتة عبر `pip install aspose-html`.
+* ملف HTML بسيط (`index.html`) موجود في دليل معروف.
 
-لا توجد محلات طرف ثالث إضافية مطلوبة.
+هذه المتطلبات تضمن تشغيل الشيفرة دون أخطاء استيراد وأنك تستطيع تجربة مجموعة الميزات الكاملة لـ Aspose.HTML.
 
-## الخطوة 1: تثبيت واستيراد الفئة HTMLDocument
+## كيفية تحميل HTML باستخدام Aspose.HTML في بايثون
 
-أول شيء تحتاج إلى القيام به هو جعل فئات Aspose.HTML متاحة في السكريبت الخاص بك.
+جوهر الحل يدور حول فئة `HTMLDocument`. الخطوات التالية تقودك عبر الشيفرة الدقيقة التي تحتاجها.
+
+### الخطوة 1: استيراد فئة HTMLDocument
 
 ```python
-# Install the package (run once in your environment)
-# pip install aspose-html
-
-# Import the core class that represents an HTML document
+# Step 1: Import the HTMLDocument class from Aspose.HTML
 from aspose.html import HTMLDocument
 ```
 
-**لماذا هذا مهم:** `HTMLDocument` هو نقطة الدخول لجميع العمليات—التحميل، التحرير، والعرض. استيراده مبكرًا يحافظ على نظافة باقي الكود ويجعل نية السكريبت واضحة.
+**لماذا** هذا مهم: استيراد `HTMLDocument` يمنحك الوصول إلى المحلل عالي الأداء الذي يقرأ ملفات HTML إلى شجرة DOM قابلة للتعديل. على عكس المحللات العامة، يحافظ Aspose.HTML على دقة العلامات الأصلية، وهو أمر أساسي للعرض اللاحق أو تحويل PDF.
 
-## الخطوة 2: قراءة ملف HTML محلي (read local html)
-
-تحميل ملف من القرص هو السيناريو الأكثر شيوعًا عندما تحتاج إلى **read local html**.
+### الخطوة 2: تحميل ملف HTML موجود
 
 ```python
-# Define the path to your HTML file
-html_path = "YOUR_DIRECTORY/index.html"
-
-# Load the file into an HTMLDocument instance
-doc_from_file = HTMLDocument(html_path)
+# Step 2: Load an existing HTML file
+# Replace 'YOUR_DIRECTORY' with the absolute or relative path to your file.
+doc = HTMLDocument("YOUR_DIRECTORY/index.html")
 ```
 
-**شرح:** عندما تمرر مسار ملف إلى `HTMLDocument`، تقوم المكتبة تلقائيًا باكتشاف ترميز الملف وتحليل العلامات. إذا لم يكن الملف موجودًا، يرفع Aspose.HTML استثناء `FileNotFoundError`، يمكنك التقاطه لمعالجة الأخطاء برشاقة.
+**شرح:** المُنشئ يأخذ مسار الملف (أو عنوان URL) ويقوم بتحليل المحتوى فورًا. إذا لم يكن الملف موجودًا، يرمي Aspose.HTML استثناء `FileNotFoundError`، لذا تأكد من صحة المسار. هذا السطر هو جوهر **كيفية قراءة html** باستخدام Aspose.HTML.
 
-### معالجة الملفات المفقودة (حالة حافة)
+### الخطوة 3: التحقق من تحميل المستند بشكل صحيح
 
 ```python
-import os
+# Step 3: Verify that the document was loaded
+print("Document title:", doc.title)          # Prints the <title> element text
+print("Root node name:", doc.root_node.node_name)  # Usually 'html'
+```
 
-if os.path.exists(html_path):
-    doc_from_file = HTMLDocument(html_path)
+**لماذا** يجب عليك الفحص: الوصول إلى `doc.title` يؤكد أن المحلل تعرف على وسم `<title>`، وفحص `root_node` يثبت أن شجرة DOM سليمة. هذه الفحوصات السريعة تساعدك على اكتشاف الملفات المشوهة مبكرًا.
+
+### الخطوة 4: قراءة عناصر محددة (اختياري)
+
+إذا كنت بحاجة إلى **قراءة ملف html بايثون** بخلاف العنوان، يمكنك استعلام الـ DOM:
+
+```python
+# Step 4: Read the first <h1> element text
+h1 = doc.query_selector("h1")
+if h1:
+    print("First heading:", h1.inner_text)
 else:
-    raise FileNotFoundError(f"The file {html_path} was not found.")
+    print("No <h1> element found.")
 ```
 
-## الخطوة 3: تحميل HTML من سلسلة (convert html string)
+**شرح:** `query_selector` يعمل مثل `document.querySelector` في المتصفح. يعيد العنصر الأول المطابق، مما يتيح لك استخراج المحتوى دون كتابة تعبيرات نمطية.
 
-أحيانًا تتلقى HTML خام من API أو قاعدة بيانات أو إدخال مستخدم. هنا يأتي دور **convert html string** إلى كائن مستند.
+### الخطوة 5: حفظ التعديلات (اختياري)
+
+قد ترغب في **فتح مستند html بايثون** ثم تعديلّه قبل الحفظ:
 
 ```python
-# Raw HTML markup as a Python string
-html_content = "<html><body><p>Hello world</p></body></html>"
+# Step 5: Append a new paragraph to the body
+new_paragraph = doc.create_element("p")
+new_paragraph.inner_html = "Added by Aspose.HTML in Python."
+doc.body.append_child(new_paragraph)
 
-# Create a document directly from the string
-doc_from_string = HTMLDocument(html_content)
+# Save the updated document
+doc.save("YOUR_DIRECTORY/updated_index.html")
+print("Document saved as updated_index.html")
 ```
 
-**لماذا نستخدم هذا النهج:** تحويل السلسلة يتجنب الملفات المؤقتة ويسمح لك بالتلاعب بـ DOM فورًا. Aspose.HTML يحلل السلسلة في الذاكرة، محافظًا على البنية الأصلية والمسافات الفارغة.
+**لماذا هذه الخطوة مفيدة:** تعديل الـ DOM مباشرة يظهر القوة الكاملة لـ Aspose.HTML—مثالي للتقوالب، حقن المحتوى، أو إعداد صفحة للتصدير إلى PDF.
 
-## الخطوة 4: التحقق من أن المستند تم تحميله بشكل صحيح (read html file python)
+## مثال كامل قابل للتنفيذ
 
-فحص سريع يضمن أن المستند يحتوي فعليًا على العقد المتوقعة.
-
-```python
-# Print the outer HTML of the root element for both documents
-print("From file:", doc_from_file.root.outer_html)
-print("From string:", doc_from_string.root.outer_html)
-```
-
-**ما ستراه:** يطبع الطرفية العلامة الكاملة للـ HTML، مؤكدًا أن طريقتي التحميل نجحتا. إذا لاحظت إخراجًا مقطوعًا، فكر في استخدام `print(doc.root.outer_html[:200])` لمعاينة جزء منه.
-
-## الخطوة 5: عمليات شائعة بعد التحميل
-
-بمجرد حصولك على `HTMLDocument`، يمكنك تنفيذ العديد من الإجراءات—البحث عن عناصر، تعديل الخصائص، أو العرض إلى PDF. أدناه بعض المهام النموذجية التي تُظهر قوة الـ API.
-
-### 5.1 العثور على عنصر فقرة
+فيما يلي السكربت الكامل الذي يجمع جميع الخطوات. انسخه إلى ملف باسم `load_html.py`، عدل المتغير `YOUR_DIRECTORY` وفقًا لموقعك، ثم شغّله بـ `python load_html.py`.
 
 ```python
-# Locate the first <p> element
-paragraph = doc_from_file.root.select_single_node("//p")
-if paragraph:
-    print("Paragraph text:", paragraph.inner_text)
-```
+# load_html.py
+# Demonstrates how to load, read, and modify an HTML file using Aspose.HTML for Python.
 
-### 5.2 تغيير خاصية
-
-```python
-# Add a CSS class to the <body> tag
-body = doc_from_file.root.select_single_node("//body")
-if body:
-    body.set_attribute("class", "my-body")
-```
-
-### 5.3 حفظ المستند المعدل
-
-```python
-# Save the updated HTML back to disk
-doc_from_file.save("output/modified_index.html")
-```
-
-**لماذا هذه الخطوات مفيدة:** غالبًا ما تتضمن سير عمل العالم الحقيقي قراءة ملف، تعديل العلامات، ثم كتابة النتيجة مرة أخرى. Aspose.HTML يتعامل مع الخطوات الثلاث دون الحاجة إلى محللات خارجية.
-
-## الخطوة 6: متقدم – تحميل HTML من URL (اختياري)
-
-إذا كنت تحتاج أيضًا إلى **read html file python** من الويب، يمكنك تمرير URL مباشرة.
-
-```python
-url = "https://example.com/sample.html"
-doc_from_url = HTMLDocument(url)
-
-print("Title from URL:", doc_from_url.root.select_single_node("//title").inner_text)
-```
-
-**ملاحظة:** يتطلب ذلك اتصالًا بالإنترنت ويحترم رأس `Content-Type` الخاص بالخادم لاكتشاف الترميز.
-
-## نصيحة احترافية: إدارة الموارد باستخدام مدير السياق
-
-Aspose.HTML يطبق بروتوكول `__enter__`/`__exit__`، مما يتيح لك استخدام عبارات `with` للتنظيف التلقائي.
-
-```python
-with HTMLDocument(html_path) as doc:
-    print("Document loaded inside context manager")
-    # Perform operations here
-# Document is automatically disposed here
-```
-
-استخدام مدير السياق يمنع تسرب الذاكرة، خاصةً عند معالجة العديد من المستندات في حلقة.
-
-## مثال كامل يعمل
-
-بتجميع كل شيء معًا، إليك سكريبت مستقل يمكنك تشغيله فورًا.
-
-```python
-# -------------------------------------------------
-# Full example: load HTML from file and string,
-# modify the DOM, and save the result.
-# -------------------------------------------------
 from aspose.html import HTMLDocument
-import os
 
-def load_from_file(path: str) -> HTMLDocument:
-    if not os.path.exists(path):
-        raise FileNotFoundError(f"File not found: {path}")
-    return HTMLDocument(path)
+# 1. Load the HTML file
+doc = HTMLDocument("YOUR_DIRECTORY/index.html")
 
-def load_from_string(markup: str) -> HTMLDocument:
-    return HTMLDocument(markup)
+# 2. Basic verification
+print("Document title:", doc.title)
+print("Root node name:", doc.root_node.node_name)
 
-def main():
-    # 1️⃣ Load local HTML file
-    file_path = "YOUR_DIRECTORY/index.html"
-    doc_file = load_from_file(file_path)
+# 3. Read the first <h1> element
+h1 = doc.query_selector("h1")
+if h1:
+    print("First heading:", h1.inner_text)
+else:
+    print("No <h1> element found.")
 
-    # 2️⃣ Load HTML string
-    html_string = "<html><body><h1>Welcome</h1><p>Hello world</p></body></html>"
-    doc_string = load_from_string(html_string)
+# 4. Modify the DOM – add a paragraph
+new_paragraph = doc.create_element("p")
+new_paragraph.inner_html = "Added by Aspose.HTML in Python."
+doc.body.append_child(new_paragraph)
 
-    # 3️⃣ Verify loading
-    print("File document root tag:", doc_file.root.tag_name)
-    print("String document root tag:", doc_string.root.tag_name)
-
-    # 4️⃣ Modify the file‑based document
-    body = doc_file.root.select_single_node("//body")
-    if body:
-        body.set_attribute("class", "loaded-from-file")
-        # Add a new paragraph
-        new_para = doc_file.create_element("p")
-        new_para.inner_text = "Added by Aspose.HTML"
-        body.append_child(new_para)
-
-    # 5️⃣ Save the changes
-    output_path = "output/modified_index.html"
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    doc_file.save(output_path)
-    print(f"Modified document saved to {output_path}")
-
-if __name__ == "__main__":
-    main()
+# 5. Save the updated file
+doc.save("YOUR_DIRECTORY/updated_index.html")
+print("Updated document saved as updated_index.html")
 ```
 
-**الإخراج المتوقع**
+**الناتج المتوقع** (بافتراض أن `index.html` يحتوي على عنوان وعنصر `<h1>`):
 
 ```
-File document root tag: html
-String document root tag: html
-Modified document saved to output/modified_index.html
+Document title: Sample Page
+Root node name: html
+First heading: Welcome to the Sample Page
+Updated document saved as updated_index.html
 ```
 
-افتح `output/modified_index.html` في المتصفح؛ ستلاحظ المحتوى الأصلي بالإضافة إلى الفقرة الجديدة والفئة CSS المضافة إلى `<body>`.
+تشغيل السكربت ينشئ `updated_index.html` مع الفقرة الإضافية في نهاية `<body>`.
 
-## الخاتمة
+## الأخطاء الشائعة وكيفية تجنّبها
 
-في هذا الدليل غطينا **how to load html** في بايثون باستخدام Aspose.HTML، وأظهرنا كيفية **read html file python**، **create html document**، و**convert html string** إلى DOM قابل للتلاعب بالكامل. كما تعلمت كيفية **read local html**، إجراء عمليات أساسية على الـ DOM، وحفظ النتائج مرة أخرى على القرص.  
+| المشكلة | لماذا يحدث | الحل |
+|-------|----------------|-----|
+| `FileNotFoundError` | مسار خاطئ أو ملف مفقود | استخدم مسارات مطلقة أو `os.path.abspath()` للتحقق من الموقع. |
+| مشاكل الترميز | ملف HTML محفوظ بترميز غير UTF‑8 | مرّر `encoding="utf-8"` عند إنشاء `HTMLDocument` إذا لزم الأمر. |
+| ترخيص مفقود | انتهت فترة التقييم | طبّق سلسلة ترخيص صالحة عبر `License().set_license("license_path")`. |
+| فشل صامت على `query_selector` | لا يوجد عنصر مطابق | تحقق دائمًا من أن القيمة ليست `None` قبل الوصول إلى الخصائص. |
 
-مع هذه اللبنات الأساسية يمكنك أتمتة خطوط معالجة HTML، توليد تقارير ديناميكية، أو دمج محتوى الويب في تطبيقات بايثون أكبر. بعد ذلك، استكشف مواضيع ذات صلة مثل **rendering HTML to PDF**، **extracting images from HTML**، أو **batch processing multiple files**—جميعها مدعومة بنفس مكتبة Aspose.HTML.
+معالجة هذه الحالات الطرفية تضمن تشغيل شفرة **فتح مستند html بايثون** بشكل موثوق عبر البيئات المختلفة.
 
-برمجة سعيدة!
+## نصيحة احترافية: الجمع مع تحويل PDF
 
-## ما الذي يجب أن تتعلمه بعد ذلك؟
+يمكن لـ Aspose.HTML تحويل المستند المحمّل مباشرة إلى PDF:
 
-الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
+```python
+from aspose.html import HtmlRenderer
 
-- [كيفية تحميل HTML في جافا – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [إنشاء مستند html جافا مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+renderer = HtmlRenderer()
+renderer.render(doc, "YOUR_DIRECTORY/output.pdf")
+print("PDF generated as output.pdf")
+```
+
+هذا السطر الواحد يوضح ميزة استخدام Aspose.HTML—بمجرد تحميل HTML، يصبح التحويل إلى صيغ أخرى أمرًا بسيطًا.
+
+## الخلاصة
+
+الآن تعرف **كيفية تحميل html** في بايثون باستخدام Aspose.HTML، وكيفية **قراءة ملف html بايثون**، وكيفية **فتح مستند html بايثون** للتفحص أو التعديل. المثال الكامل يوضح تحميل المستند، التحقق، قراءة عناصر محددة، تحديث الـ DOM، وحفظ النتيجة—كل ذلك في سكربت مختصر ومستقل.
+
+الخطوات التالية قد تشمل:
+
+* استخدام تقنيات **قراءة ملف html بايثون** لاستخراج الجداول أو وسوم الميتا.
+* تحويل المستند المحمّل إلى PDF أو PNG باستخدام Aspose.HTML.
+* دمج المحمّل في نقطة نهاية Flask أو Django لمعالجة HTML في الوقت الفعلي.
+
+لا تتردد في تجربة محددات مختلفة، إضافة تعديل CSS، أو ربط مستندات متعددة معًا. Happy coding!
+
+## ماذا يجب أن تتعلمه بعد ذلك؟
+
+الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
+
+- [How to load large HTML file in Python with Aspose.HTML](/html/english/python/general/how-to-load-large-html-file-in-python-with-aspose-html/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to convert HTML file to PDF in Python using Aspose](/html/english/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
