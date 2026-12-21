@@ -267,9 +267,9 @@ Happy coding, and feel free to experiment with different selectors and style pro
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- {{< relref "how-to-get-css-in-java-retrieve-computed-style-with-aspose-h" >}} – Retrieve Computed Style with Aspose.HTML
-- {{< relref "how-to-read-css-in-java-complete-guide-with-aspose-html" >}} – Complete Guide with Aspose.HTML
-- {{< relref "get-computed-style-java-extract-background-color-from-html" >}} – Extract Background Color from HTML
+- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML]({{< relref "how-to-get-css-in-java-retrieve-computed-style-with-aspose-h" >}}) – Retrieve Computed Style with Aspose.HTML
+- [how to read css in Java – Complete Guide with Aspose.HTML]({{< relref "how-to-read-css-in-java-complete-guide-with-aspose-html" >}}) – Complete Guide with Aspose.HTML
+- [Get Computed Style Java – Extract Background Color from HTML]({{< relref "get-computed-style-java-extract-background-color-from-html" >}}) – Extract Background Color from HTML
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
