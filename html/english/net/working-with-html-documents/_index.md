@@ -2,7 +2,7 @@
 title: Create and Manipulate HTML Documents with Aspose.Html for .NET
 linktitle: Working with HTML Documents
 second_title: Aspose.Html .NET HTML manipulation API
-description: Learn how to create, edit, and manage HTML documents in .NET using Aspose.Html. From simple document generation to advanced manipulation, this guide covers everything you need.
+description: Learn how to create, edit, and manage HTML documents in .NET using Aspose.Html. From simple document generation to advanced manipulation, this step-by-step guide covers everything you need.
 weight: 23
 url: /net/working-with-html-documents/
 ---
@@ -35,40 +35,37 @@ document.Write("<!DOCTYPE html><html><head><title>Sample</title></head><body><h1
 document.Save("sample.html");
 ```
 
-### [Creating a Document in .NET with Aspose.Html](./creating-a-document/)
-
+### [Creating a Document in .NET with Aspose.Html]({{< relref "creating-a-document/_index.md" >}})
 The first step in our journey is learning how to create HTML documents from scratch or from URLs using Aspose.Html. We'll guide you through the process, ensuring that even beginners can follow along. By the end of this section, you'll have the skills to generate HTML documents effortlessly.
 
-### [Creating a Simple Document in .NET with Aspose.Html](./creating-a-simple-document/)
-
+### [Creating a Simple Document in .NET with Aspose.Html]({{< relref "creating-a-simple-document/_index.md" >}})
 Once you've grasped the basics, we'll delve deeper into the creation process. In this section, you'll learn how to create simple HTML documents using Aspose.Html, and we'll explore various features that allow for easy manipulation. Whether you're building a webpage, generating content, or converting data to HTML, this tutorial will equip you with the necessary knowledge.
 
-### [Editing a Document in .NET with Aspose.Html](./editing-a-document/)
-
+### [Editing a Document in .NET with Aspose.Html]({{< relref "editing-a-document/_index.md" >}})
 Now, let's take your skills to the next level. Editing HTML documents is a common task for web developers, and Aspose.Html simplifies this process significantly. In this section, we'll cover document creation, manipulation, and styling. You'll discover how to enhance the appearance and functionality of your web content, making it engaging and user‑friendly.
 
-### [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](./how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-### [How to Save HTML in C# with Custom Resource Handler](./how-to-save-html-in-c-with-custom-resource-handler/)
-### [Save HTML as ZIP in C# – Complete Guide with Custom Resource Handler](./save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/)
-### [Create HTML document C# – complete guide with custom resource handler](./create-html-document-c-complete-guide-with-custom-resource-h/)
+### [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler]({{< relref "how-to-save-html-in-c-complete-guide-using-a-custom-resource/_index.md" >}})
+### [How to Save HTML in C# with Custom Resource Handler]({{< relref "how-to-save-html-in-c-with-custom-resource-handler/_index.md" >}})
+### [Save HTML as ZIP in C# – Complete Guide with Custom Resource Handler]({{< relref "save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/_index.md" >}})
+### [Create HTML document C# – complete guide with custom resource handler]({{< relref "create-html-document-c-complete-guide-with-custom-resource-h/_index.md" >}})
 
-### [How to Save HTML in C# – Complete Step‑by‑Step Guide](./how-to-save-html-in-c-complete-step-by-step-guide/)
-### [How to Bold Heading with CSS & C# – Complete Step‑by‑Step Guide](./how-to-bold-heading-with-css-c-complete-step-by-step-guide/)
-### [How to Save HTML in C# – Custom Resource Handlers & ZIP](./how-to-save-html-in-c-custom-resource-handlers-zip/)
-### [How to use ResourceHandler and save HTML to a stream in C#](./how-to-use-resourcehandler-and-save-html-to-a-stream-in-c/)
+### [How to Save HTML in C# – Complete Step‑by‑Step Guide]({{< relref "how-to-save-html-in-c-complete-step-by-step-guide/_index.md" >}})
+### [How to Bold Heading with CSS & C# – Complete Step‑by‑Step Guide]({{< relref "how-to-bold-heading-with-css-c-complete-step-by-step-guide/_index.md" >}})
+### [How to Save HTML in C# – Custom Resource Handlers & ZIP]({{< relref "how-to-save-html-in-c-custom-resource-handlers-zip/_index.md" >}})
+### [How to use ResourceHandler and save HTML to a stream in C#]({{< relref "how-to-use-resourcehandler-and-save-html-to-a-stream-in-c/_index.md" >}})
 
-### [How to Save HTML with Aspose.Html – Complete C# Guide](./how-to-save-html-with-aspose-html-complete-c-guide/)
-### [How to Save HTML with Aspose – Complete C# Guide](./how-to-save-html-with-aspose-complete-c-guide/)
-### [How to Zip HTML in C# – Complete Guide to Create ZIP Archive](./how-to-zip-html-in-c-complete-guide-to-create-zip-archive/)
-### [Create HTML from String in C# – Step‑by‑Step Guide](./create-html-from-string-in-c-step-by-step-guide/)
+### [How to Save HTML with Aspose.Html – Complete C# Guide]({{< relref "how-to-save-html-with-aspose-html-complete-c-guide/_index.md" >}})
+### [How to Save HTML with Aspose – Complete C# Guide]({{< relref "how-to-save-html-with-aspose-complete-c-guide/_index.md" >}})
+### [How to Zip HTML in C# – Complete Guide to Create ZIP Archive]({{< relref "how-to-zip-html-in-c-complete-guide-to-create-zip-archive/_index.md" >}})
+### [Create HTML from String in C# – Step‑by‑Step Guide]({{< relref "create-html-from-string-in-c-step-by-step-guide/_index.md" >}})
 
-### [Load HTML document with Aspose.Html – complete C# guide](./load-html-document-with-aspose-html-complete-c-guide/)
+### [Load HTML document with Aspose.Html – complete C# guide]({{< relref "load-html-document-with-aspose-html-complete-c-guide/_index.md" >}})
 
-### [How to Zip HTML in C# – Complete Step‑by‑Step Guide](./how-to-zip-html-in-c-complete-step-by-step-guide/)
-### [Create HTML from string in C# – Full Guide with Memory Stream](./create-html-from-string-in-c-full-guide-with-memory-stream/)
+### [How to Zip HTML in C# – Complete Step‑by‑Step Guide]({{< relref "how-to-zip-html-in-c-complete-step-by-step-guide/_index.md" >}})
+### [Create HTML from string in C# – Full Guide with Memory Stream]({{< relref "create-html-from-string-in-c-full-guide-with-memory-stream/_index.md" >}})
 
-### [How to Save HTML – Aspose HTMLDocument Complete Guide](./how-to-save-html-aspose-htmldocument-complete-guide/)
-### [Create zip archive for HTML – complete C# guide](./create-zip-archive-for-html-complete-c-guide/)
+### [How to Save HTML – Aspose HTMLDocument Complete Guide]({{< relref "how-to-save-html-aspose-htmldocument-complete-guide/_index.md" >}})
+### [Create zip archive for HTML – complete C# guide]({{< relref "create-zip-archive-for-html-complete-c-guide/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

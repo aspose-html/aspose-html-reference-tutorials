@@ -49,7 +49,7 @@ schemas:
     text: '* **Embed real images or CSS** by extending `MyHandler` (see the “Embedding
       real resources” section). * **Convert the stream to PDF** with `HtmlConverter.ConvertHtml`
       if you need a printable version. * **Stream the result directly from a Web API**
-      using `FileStreamResult` or `MemoryStream` in ASP.NE'
+      using `FileStreamResult` or `MemoryStream` in ASP.NET'
   type: HowTo
 tags:
 - Aspose.HTML
