@@ -231,9 +231,9 @@ A: Yes. Use `scriptEngine.put("myObject", javaObject)` before evaluation; the ob
 
 ## Related Tutorials
 
-{{< relref "how-to-run-javascript-asynchronously-using-completablefuture" >}}
-{{< relref "enable-script-execution-in-java-complete-aspose-html-guide" >}}
-{{< relref "execute-javascript-in-java-complete-guide-to-running-js-from" >}}
+[Run JavaScript Asynchronously in Java with CompletableFuture using Aspose HTML]({{< relref "how-to-run-javascript-asynchronously-using-completablefuture" >}})
+[Enable Script Execution in Java – Complete Aspose.HTML Guide]({{< relref "enable-script-execution-in-java-complete-aspose-html-guide" >}})
+[Execute JavaScript in Java – Complete guide to running JS from Java]({{< relref "execute-javascript-in-java-complete-guide-to-running-js-from" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
