@@ -2,7 +2,7 @@
 title: Create and Manipulate HTML Documents with Aspose.Html for .NET
 linktitle: Working with HTML Documents
 second_title: Aspose.Html .NET HTML manipulation API
-description: Learn how to create, edit, and manage HTML documents in .NET using Aspose.Html. From simple document generation to advanced manipulation, this step-by-step guide covers everything you need.
+description: Learn how to create, edit, and manage HTML documents in .NET using Aspose.Html. From simple document generation to advanced manipulation, this step‑by‑step guide covers everything you need.
 weight: 23
 url: /net/working-with-html-documents/
 ---
@@ -30,7 +30,7 @@ Here is a simple example that creates an HTML document and saves it to disk:
 using Aspose.Html;
 using Aspose.Html.Dom;
 
-var document = new HTMLDocument();
+var document = new HtmlDocument();
 document.Write("<!DOCTYPE html><html><head><title>Sample</title></head><body><h1>Hello, Aspose.Html!</h1></body></html>");
 document.Save("sample.html");
 ```

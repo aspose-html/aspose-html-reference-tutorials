@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-10-25
-description: Learn how to use Aspose.HTML ResourceHandler to control resource loading and save HTML to a stream in C#.
+description: Learn how to implement Aspose.HTML ResourceHandler to control resource loading and save HTML to a stream in C#.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -13,21 +13,18 @@ keywords:
 - custom resource handling C#
 language: en
 lastmod: 2026-10-25
-og_description: How to use ResourceHandler to control resource loading and how to
-  save HTML to a stream with Aspose.HTML for .NET.
+og_description: Learn how to implement ResourceHandler to control resource loading and save HTML to a stream with Aspose.HTML for .NET.
 og_image_alt: Screenshot of C# code using ResourceHandler to save HTML to a memory
   stream
-og_title: How to use ResourceHandler and save HTML to a stream in C#
+og_title: Implement ResourceHandler and Save HTML to a Stream in C# with Aspose.HTML
 schemas:
 - author: Aspose
   dateModified: '2026-10-25'
-  description: How to use ResourceHandler to control resource loading and how to save
-    HTML to a stream using Aspose.HTML in C#.
-  headline: How to use ResourceHandler and save HTML to a stream in C#
+  description: Learn how to implement ResourceHandler to control resource loading and save HTML to a stream using Aspose.HTML in C#.
+  headline: Implement ResourceHandler and Save HTML to a Stream in C#
   type: TechArticle
-- description: How to use ResourceHandler to control resource loading and how to save
-    HTML to a stream using Aspose.HTML in C#.
-  name: How to use ResourceHandler and save HTML to a stream in C#
+- description: Learn how to implement ResourceHandler to control resource loading and save HTML to a stream using Aspose.HTML in C#.
+  name: Implement ResourceHandler and Save HTML to a Stream in C#
   steps:
   - name: Expected output
     text: 'Running the code above prints:'
@@ -55,7 +52,7 @@ tags:
 - Aspose.HTML
 - C#
 - Stream handling
-title: How to use Aspose.HTML ResourceHandler and save HTML to a stream in C#
+title: Implement Aspose.HTML ResourceHandler and Save HTML to a Stream in C#
 url: /net/working-with-html-documents/how-to-use-resourcehandler-and-save-html-to-a-stream-in-c/
 ---
 
