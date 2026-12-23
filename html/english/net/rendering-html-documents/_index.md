@@ -1,6 +1,6 @@
 ---
-title: Rendering HTML Documents
-linktitle: Rendering HTML Documents
+title: Render HTML Documents with Aspose.HTML for .NET
+linktitle: Render HTML Documents with Aspose.HTML for .NET
 second_title: Aspose.HTML .NET HTML manipulation API
 description: Learn how to render HTML documents with ease using Aspose.HTML for .NET tutorials. Explore a comprehensive listing of tutorials to master HTML rendering.
 weight: 29
@@ -21,6 +21,26 @@ Are you looking to gain expertise in rendering HTML documents using Aspose.HTML 
 Before diving into the tutorials, let's get acquainted with Aspose.HTML for .NET. This powerful library provides developers with a seamless way to manipulate and render HTML documents programmatically. Whether you're building web applications, generating reports, or simply need to work with HTML content, Aspose.HTML for .NET is a valuable tool in your arsenal.
 
 To get started, you'll need to install the Aspose.HTML for .NET library and set up your development environment. Fortunately, Aspose provides detailed installation instructions and comprehensive documentation, making the process straightforward even for beginners.
+
+Here is a simple example that demonstrates how to render an HTML string to a PNG image using Aspose.HTML for .NET:
+
+```csharp
+using Aspose.Html;
+using Aspose.Html.Rendering.Image;
+
+// Load HTML document from a string
+var document = new HTMLDocument("<html><body><h1>Hello World</h1></body></html>");
+
+// Configure rendering options
+var options = new ImageRenderingOptions();
+options.ImageFormat = ImageFormat.Png;
+
+// Render the document to a PNG file
+using (var renderer = new ImageRenderer())
+{
+    renderer.Render(document, "output.png", options);
+}
+```
 
 ## Why Choose Aspose.HTML for .NET?
 
@@ -70,7 +90,7 @@ Learn how to render HTML to PNG using Aspose.HTML for .NET in a complete C# guid
 Learn how to create an HTML document in C# and render it to PNG using bold and italic fonts with Aspose.HTML for .NET.
 ### [Create image from HTML in C# – Complete Step‑by‑Step Guide](./create-image-from-html-in-c-complete-step-by-step-guide/)
 Comprehensive step‑by‑step guide to generate images from HTML in C# using Aspose.HTML for .NET.
-### [Create HTML Document C# – Render HTML to PNG](./create-html-document-c-render-html-to-png/)
+### [Create HTML document C# – render HTML to pNG](./create-html-document-c-render-html-to-png/)
 Learn how to create an HTML document in C# and render it to PNG using Aspose.HTML for .NET with step‑by‑step code examples.
 ### [Render HTML as Image – Complete Guide to Convert HTML to JPEG](./render-html-as-image-complete-guide-to-convert-html-to-jpeg/)
 Step‑by‑step guide to render HTML pages as JPEG images using Aspose.HTML for .NET, covering setup, options, and best practices.
@@ -84,9 +104,9 @@ Quickly convert HTML to high‑quality PNG images using C# with Aspose.HTML, fea
 
 ### [Render HTML to PNG in C# – Complete Step‑by‑Step Guide](./render-html-to-png-in-c-complete-step-by-step-guide/)
 Step‑by‑step C# tutorial showing how to render HTML pages to PNG images using Aspose.HTML for .NET, covering setup, options, and best practices.
-### [Create HTML Document and Render HTML to PNG – Full C# Guide](./create-html-document-and-render-html-to-png-full-c-guide/)
+### [Create HTML document and render HTML to PNG – full C# guide](./create-html-document-and-render-html-to-png-full-c-guide/)
 Step‑by‑step guide to create an HTML document and render it to PNG using Aspose.HTML for .NET with complete C# code examples.
-### [Create HTML Document String and Render to File – C# Guide](./create-html-document-string-and-render-to-file-c-guide/)
+### [Create HTML document string and render to file – C# guide](./create-html-document-string-and-render-to-file-c-guide/)
 Learn how to create an HTML document from a string and render it to a file using Aspose.HTML for .NET in C#.
 ### [Render HTML to Image with Aspose.HTML – Complete Guide](./render-html-to-image-with-aspose-html-complete-guide/)
 Learn how to render HTML to various image formats using Aspose.HTML for .NET with a complete step‑by‑step guide.
@@ -131,7 +151,7 @@ Step‑by‑step guide to render HTML to PNG using C# and Aspose.HTML for .NET, 
 Learn how to enable antialiasing for smoother PNG output when rendering HTML with Aspose.HTML for .NET in C#.
 ### [Render HTML to PNG in C# – Complete Guide with Aspose.HTML](./render-html-to-png-in-c-complete-guide-with-aspose-html/)
 Complete guide to render HTML to PNG using C# and Aspose.HTML for .NET, covering setup, options, and best practices.
-### [Create Memory Stream in C# – Full Guide with HTML Rendering & ZIP Export](./create-memory-stream-in-c-full-guide-with-html-rendering-zip/)
+### [Create memory stream in C# – full guide with HTML rendering & ZIP export](./create-memory-stream-in-c-full-guide-with-html-rendering-zip/)
 Learn how to create a memory stream in C#, render HTML with Aspose.HTML, and export the result as a ZIP archive. Full step‑by‑step guide.
 ### [How to Enable Antialiasing for HTML‑to‑PDF in C#](./how-to-enable-antialiasing-for-html-to-pdf-in-c/)
 Learn how to enable antialiasing when converting HTML to PDF using Aspose.HTML for .NET in C#.

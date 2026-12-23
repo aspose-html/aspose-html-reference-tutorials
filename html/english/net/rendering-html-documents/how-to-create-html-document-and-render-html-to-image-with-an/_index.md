@@ -31,7 +31,7 @@ tags:
 - Aspose.HTML
 - C#
 - image rendering
-title: How to create HTML document and render HTML to image with antialiasing in C#
+title: How to create an HTML document and render to image with antialiasing using Aspose.HTML in C#
 url: /net/rendering-html-documents/how-to-create-html-document-and-render-html-to-image-with-an/
 ---
 
@@ -39,7 +39,7 @@ url: /net/rendering-html-documents/how-to-create-html-document-and-render-html-t
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create HTML document and render HTML to image with antialiasing in C#
+# How to create an HTML document and render to image with antialiasing using Aspose.HTML in C#
 
 If you need to **create HTML document** programmatically and turn it into a bitmap, this guide shows you exactly how. Using Aspose.HTML you can enable antialiasing for sharper graphics, set font weight bold, set font style italic, and finally render the page to PNG or JPEG—all in a few concise steps.
 
@@ -97,8 +97,10 @@ ImageRenderingOptions imgOptions = new ImageRenderingOptions
 Text hinting improves the legibility of small fonts by aligning glyphs to pixel boundaries. Although not one of the target keywords, it complements antialiasing and demonstrates best practices.
 
 ```csharp
+using Aspose.Html.Rendering.Text;
+
 // 3️⃣ Enable text hinting – improves small‑font readability
-TextOptions txtOptions = new TextOptions
+TextRenderingOptions txtOptions = new TextRenderingOptions
 {
     UseHinting = true
 };
@@ -137,12 +139,17 @@ document.Body.AppendChild(boldItalicParagraph);
 
 ## Step 6: Render HTML to image – **render html to image**
 
-Now that the DOM is ready and the rendering options are configured, you can **render HTML to image**. The `HtmlRenderer` class takes the document, rendering options, and writes the result to a stream or file.
+Now that the DOM is ready and the rendering options are configured, you can **render HTML to image**. The `HtmlRenderer` class takes the document and rendering options, and you can assign the text‑hinting options separately.
 
 ```csharp
+using System.Drawing.Imaging;
+
 // 6️⃣ Render the document to a PNG file
-using (var renderer = new HtmlRenderer(document, imgOptions, txtOptions))
+using (var renderer = new HtmlRenderer(document, imgOptions))
 {
+    // Apply text hinting options
+    renderer.TextOptions = txtOptions;
+
     // Define the size of the output image (optional)
     renderer.PageSetup.Width = 800;   // pixels
     renderer.PageSetup.Height = 600;  // pixels
@@ -170,6 +177,7 @@ Copy the code below into a new console project (`dotnet new console`) and run it
 
 ```csharp
 using System;
+using System.Drawing.Imaging;
 using Aspose.Html;
 using Aspose.Html.Rendering.Image;
 using Aspose.Html.Rendering.Text;
@@ -188,7 +196,7 @@ class Program
         };
 
         // 3️⃣ Enable text hinting for better small‑font rendering
-        TextOptions txtOptions = new TextOptions
+        TextRenderingOptions txtOptions = new TextRenderingOptions
         {
             UseHinting = true
         };
@@ -207,8 +215,9 @@ class Program
         document.Body.AppendChild(boldItalicParagraph);
 
         // 6️⃣ Render to PNG
-        using (var renderer = new HtmlRenderer(document, imgOptions, txtOptions))
+        using (var renderer = new HtmlRenderer(document, imgOptions))
         {
+            renderer.TextOptions = txtOptions;
             renderer.PageSetup.Width = 800;
             renderer.PageSetup.Height = 600;
             renderer.RenderToFile("output.png", ImageFormat.Png);
@@ -245,7 +254,7 @@ From here you can explore:
 Feel free to experiment with different page dimensions, DPI settings, or custom fonts to fit your specific use case. Happy coding!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
