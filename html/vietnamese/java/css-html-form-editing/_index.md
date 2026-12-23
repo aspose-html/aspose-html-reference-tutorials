@@ -35,16 +35,12 @@ Khám phá cách lấy các thuộc tính CSS đã tính toán trong Java bằng
 Hướng dẫn chi tiết cách chọn phần tử HTML bằng class trong Java sử dụng Aspose.HTML.
 ### [Cách đọc CSS trong Java – Hướng dẫn đầy đủ với Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Hướng dẫn chi tiết cách đọc CSS trong Java bằng Aspose.HTML.
+### [Cách đọc CSS từ HTML với Aspose.HTML trong Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Hướng dẫn chi tiết cách đọc CSS từ tài liệu HTML trong Java bằng Aspose.HTML.
 ### [Phân tích HTML với Java: Trích xuất thuộc tính CSS và lấy kích thước phông chữ](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Hướng dẫn cách phân tích HTML bằng Java để trích xuất thuộc tính CSS và xác định kích thước phông chữ.
 ### [cách truy vấn HTML trong Java – tải HTML, CSS selector và trích xuất các tiêu đề](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Hướng dẫn cách tải HTML, sử dụng CSS selector và trích xuất các tiêu đề trong Java.
-
-
-
-
-
-
 
 ### [Lấy Kiểu Tính Toán Java – Trích xuất màu nền từ HTML](./get-computed-style-java-extract-background-color-from-html/)
 Hướng dẫn cách sử dụng Aspose.HTML cho Java để lấy kiểu tính toán và trích xuất màu nền từ tài liệu HTML.
@@ -107,17 +103,35 @@ Hướng dẫn chi tiết cách tải tài liệu HTML trong Java và trích xu�
 Hướng dẫn chi tiết cách trích xuất CSS từ HTML bằng Aspose.HTML cho Java trong hướng dẫn lập trình toàn diện.
 ### [Cách đọc CSS trong Java – Hướng dẫn đầy đủ Aspose.HTML](./how-to-read-css-in-java-complete-aspose-html-guide/)
 Hướng dẫn chi tiết cách đọc và phân tích CSS trong Java bằng Aspose.HTML, bao gồm các ví dụ thực tế và mẹo tối ưu.
-### [Cách đọc CSS trong Java – Lấy kiểu đã tính toán](./how-to-read-css-in-java-get-computed-style/)
-Hướng dẫn chi tiết cách đọc CSS trong Java và trích xuất các kiểu đã tính toán của phần tử.
-### [Cách đọc CSS trong Java – Hướng dẫn đầy đủ sử dụng Aspose.HTML](./how-to-read-css-in-java-complete-guide-using-aspose-html/)
-Hướng dẫn chi tiết cách đọc CSS trong Java bằng Aspose.HTML, cung cấp các bước thực hành đầy đủ.
-### [Cách đọc CSS trong Java – Hướng dẫn đầy đủ Aspose.HTML](./how-to-read-css-in-java-complete-aspose-html-guide/)
-Hướng dẫn chi tiết cách đọc và phân tích CSS trong Java bằng Aspose.HTML, bao gồm các ví dụ thực tế và mẹo tối ưu.
+
+### [Lấy giá trị thuộc tính CSS trong Java – Hướng dẫn đầy đủ với Aspose.HTML](./get-css-property-value-in-java-complete-guide-with-aspose-ht/)
+Hướng dẫn chi tiết cách lấy giá trị thuộc tính CSS từ tài liệu HTML bằng Aspose.HTML trong Java.
+### [Chọn phần tử HTML theo lớp trong Java – Hướng dẫn đầy đủ](./select-html-element-by-class-in-java-complete-guide/)
+Hướng dẫn chi tiết cách chọn phần tử HTML theo class trong Java bằng Aspose.HTML.
+### [Bộ chọn CSS cho nút không bị vô hiệu hoá – Hướng dẫn phân tích HTML Java](./css-selector-not-disabled-button-java-html-parsing-guide/)
+Hướng dẫn cách sử dụng Aspose.HTML cho Java để chọn các nút không bị vô hiệu hoá bằng bộ chọn CSS, hỗ trợ phân tích và thao tác HTML.
+### [Cách lấy Computed Style trong Java – Hướng dẫn lập trình đầy đủ](./how-to-get-computed-style-java-complete-programming-guide/)
+Hướng dẫn chi tiết cách lấy computed style trong Java bằng Aspose.HTML, bao gồm ví dụ thực tế và các mẹo tối ưu.
+### [Lấy Kiểu Được Tính Toán Java – Hướng Dẫn Toàn Diện về Trích Xuất CSS](./get-computed-style-java-complete-guide-to-css-extraction/)
+Hướng dẫn chi tiết cách lấy style đã tính toán trong Java bằng Aspose.HTML, giúp trích xuất CSS một cách chính xác và hiệu quả.
+### [Lấy nền CSS trong Java – Hướng dẫn đầy đủ Aspose.HTML](./get-css-background-in-java-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách lấy thuộc tính nền CSS trong Java bằng Aspose.HTML, bao gồm ví dụ thực tế và các mẹo tối ưu.
+### [Cách sử dụng CSS trong Java – Tải HTML, Đếm liên kết và Đánh giá XPath](./how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+Hướng dẫn cách tải tài liệu HTML, đếm số liên kết và thực hiện truy vấn XPath bằng Aspose.HTML cho Java.
+### [Kiểu tính toán của phần tử trong Java – Hướng dẫn đầy đủ Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách lấy và sử dụng kiểu tính toán của phần tử HTML trong Java bằng Aspose.HTML.
+### [Lấy Kiểu Được Tính Toán trong Java – Gỡ lỗi CSS Grid với Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Hướng dẫn cách lấy kiểu đã tính toán trong Java để gỡ lỗi bố cục CSS Grid bằng Aspose.HTML.
+### [Lấy Giá Trị Hiển Thị của Phần Tử trong Java – Hướng Dẫn Sandbox Aspose HTML](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Hướng dẫn cách lấy giá trị thuộc tính display của phần tử HTML trong Java bằng Aspose.HTML trong môi trường sandbox.
+### [Cách lấy CSS từ một phần tử HTML trong Java – Hướng dẫn đầy đủ](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Hướng dẫn chi tiết cách truy xuất CSS của phần tử HTML trong Java bằng Aspose.HTML.
+
 ### [Cách đọc CSS và trích xuất màu nền từ tệp HTML trong Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
-Hướng dẫn cách đọc CSS và trích xuất màu nền từ tệp HTML bằng Aspose.HTML cho Java.
+Cách đọc CSS trong Java và trích xuất màu nền từ một phần tử. Tìm hiểu cách phân tích tệp HTML, lấy style của phần tử và đọc màu nền.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

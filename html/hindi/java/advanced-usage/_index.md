@@ -176,6 +176,22 @@ Aspose का उपयोग करके SVG को PNG में बदलत
 Aspose.HTML for Java का उपयोग करके Java से JavaScript चलाते समय कस्टम User-Agent कैसे सेट करें, सीखें।  
 ### [Java में Executor का उपयोग कैसे करें – फिक्स्ड थ्रेड पूल गाइड](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Java में ExecutorService के साथ फिक्स्ड थ्रेड पूल सेटअप, टास्क सबमिट करना और प्रबंधन करना सीखें।  
+### [Java में EPUB को DOCX में बदलें – पूर्ण चरण‑दर‑चरण गाइड](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Java में Aspose.HTML का उपयोग करके EPUB फ़ाइल को DOCX में परिवर्तित करने की पूरी प्रक्रिया सीखें।  
+### [Java के साथ SVG को AVIF में बदलें – पूर्ण चरण‑दर‑चरण गाइड](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Java और Aspose.HTML का उपयोग करके SVG फ़ाइलों को उच्च‑गुणवत्ता वाले AVIF इमेज में परिवर्तित करने की पूरी प्रक्रिया सीखें।  
+### [Aspose में Java के साथ डिवाइस DPI सेट करें – पूर्ण सैंडबॉक्स गाइड](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Aspose.HTML for Java में डिवाइस DPI सेट करने और सैंडबॉक्स वातावरण में पूर्ण गाइड के साथ रेंडरिंग गुणवत्ता नियंत्रित करें।
+### [Java में नेमस्पेस के साथ XPath – SVG तत्वों का चयन करने का पूर्ण गाइड](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Java में नेमस्पेस वाले XML में SVG तत्वों को XPath से चुनने की पूरी प्रक्रिया सीखें।  
+### [Java में JavaScript चलाना – पूर्ण Aspose.HTML गाइड](./execute-javascript-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java का उपयोग करके Java एप्लिकेशन में JavaScript को एम्बेड और निष्पादित करने का पूर्ण गाइड।  
+### [Aspose के साथ JavaScript निष्पादन सक्षम करें – पूर्ण Java गाइड](./enable-javascript-execution-aspose-complete-java-guide/)
+Java एप्लिकेशन में Aspose का उपयोग करके JavaScript को एम्बेड और चलाने के विस्तृत चरण‑दर‑चरण निर्देश।  
+### [Java में HTML के लिए सैंडबॉक्स बनाएं – पूर्ण चरण‑दर‑चरण गाइड](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Java में Aspose.HTML का उपयोग करके सुरक्षित सैंडबॉक्स सेटअप और HTML को प्रोसेस करने की पूरी प्रक्रिया सीखें।  
+### [Java में Aspose.HTML का उपयोग करके JavaScript चलाएँ – पूर्ण गाइड](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Aspose.HTML for Java के साथ Java एप्लिकेशन में JavaScript को एम्बेड और चलाने के विस्तृत चरण।  
 
 ---
 
@@ -223,6 +239,9 @@ Java से JavaScript को कैसे चलाएँ, Aspose.HTML for Java
 HTML को PDF में बदलने के लिए सैंडबॉक्स सेटअप, कॉन्फ़िगरेशन और उपयोग के चरणों को सीखें।  
 ### [Java में स्क्रिप्ट निष्पादन सक्षम करें – पूर्ण Aspose.HTML गाइड](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Java एप्लिकेशन में Aspose.HTML का उपयोग करके JavaScript चलाने की पूरी प्रक्रिया सीखें।  
+
+### [Java में Aspose.HTML का उपयोग करके JavaScript चलाएँ](./execute-javascript-in-java-using-aspose-html/)
+Aspose.HTML for Java का उपयोग करके Java एप्लिकेशन में JavaScript को एम्बेड और निष्पादित करने के चरण‑दर‑चरण गाइड।
 
 ---
 

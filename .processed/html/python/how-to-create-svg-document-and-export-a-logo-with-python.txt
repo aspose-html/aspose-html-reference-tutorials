@@ -1,0 +1,7 @@
+Title: How to create SVG document and export a logo with Python
+Slug: how-to-create-svg-document-and-export-a-logo-with-python
+Category: general
+ProcessedDate: 2026-11-30T22:27:23.340347
+SourceRepo: AI Search API
+Keywords: create svg document, save svg file, how to generate svg, set fill color svg, export logo as svg
+PRNumber: 334

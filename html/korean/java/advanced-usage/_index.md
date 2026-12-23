@@ -118,6 +118,8 @@ A: 필요 없습니다. 하나의 Aspose.HTML for Java 라이선스로 PDF와 XP
 Aspose.HTML for Java를 활용해 단계별로 DOM Mutation Observer를 구현하는 방법을 배웁니다. DOM 변화를 효과적으로 감시하고 대응하세요.
 ### [Aspose.HTML for Java에서 XPath 전체 필터링 가이드 사용하기](./how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
 Aspose.HTML for Java에서 XPath 필터링을 전체적으로 활용하는 방법을 단계별로 안내합니다.
+### [Java에서 네임스페이스가 포함된 XPath – SVG 요소 선택 완전 가이드](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Java에서 네임스페이스를 고려한 XPath를 사용해 SVG 요소를 정확히 선택하는 방법을 단계별로 안내합니다.
 ### [Aspose.HTML for Java로 HTML5 Canvas 조작하기 (코드 사용)](./html5-canvas-manipulation-using-code/)
 ### [Aspose.HTML for Java로 HTML5 Canvas 조작하기 (JavaScript 사용)](./html5-canvas-manipulation-using-javascript/)
 ### [Aspose.HTML for Java로 HTML 양식 자동 채우기](./html-form-editor-filling-submitting-forms/)
@@ -165,6 +167,18 @@ Aspose.HTML for Java를 이용해 SVG 이미지를 PNG로 변환하면서 DPI를
 Aspose.HTML를 사용해 Java에서 JavaScript를 실행하면서 사용자 정의 User-Agent 헤더를 설정하는 방법을 배웁니다.
 ### [Java에서 Executor 사용하기 – 고정 스레드 풀 가이드](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Executor와 고정 스레드 풀을 활용해 효율적인 멀티스레드 작업을 구현하는 방법을 단계별로 배웁니다.
+### [Java에서 EPUB을 DOCX로 변환하기 – 전체 단계별 가이드](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+### [Java로 SVG를 AVIF로 변환 – 완전 단계별 가이드](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Java와 Aspose.HTML을 사용해 SVG 이미지를 AVIF 형식으로 변환하는 방법을 단계별로 안내합니다.
+### [Aspose.HTML로 디바이스 DPI 설정 – 완전 샌드박스 가이드](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+### [Java에서 JavaScript 실행하기 – Aspose.HTML 완전 가이드](./execute-javascript-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java를 사용해 Java 애플리케이션에서 JavaScript 코드를 실행하고 통합하는 방법을 단계별로 안내합니다.
+### [Java에서 HTML 샌드박스 만들기 – 완전 단계별 가이드](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java를 사용해 Java에서 HTML 샌드박스를 생성하고 격리된 환경에서 실행하는 방법을 배웁니다.
+### [Aspose에서 JavaScript 실행 활성화 – 완전 Java 가이드](./enable-javascript-execution-aspose-complete-java-guide/)
+Aspose.HTML for Java를 사용해 Java 애플리케이션에서 JavaScript를 실행하고 설정하는 방법을 단계별로 안내합니다.
+### [Aspose.HTML를 사용한 Java에서 JavaScript 실행 – 완전 가이드](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Aspose.HTML for Java를 활용해 Java 환경에서 JavaScript 코드를 실행하고, 엔진 설정 및 통합 방법을 단계별로 안내합니다.
 
 ---
 
@@ -211,6 +225,9 @@ Aspose.HTML for Java를 사용해 Java에서 JavaScript 코드를 실행하는 �
 Aspose.HTML for Java의 샌드박스를 활용해 안전하게 HTML을 PDF로 변환하는 방법을 단계별로 안내합니다.
 ### [Java에서 스크립트 실행 활성화 – 완전 Aspose.HTML 가이드](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Java에서 스크립트 실행을 활성화하고 Aspose.HTML와 통합하는 방법을 단계별로 안내합니다.
+
+### [Aspose.HTML를 사용해 Java에서 JavaScript 실행하기](./execute-javascript-in-java-using-aspose-html/)
+Java 애플리케이션에서 Aspose.HTML를 활용해 JavaScript 코드를 실행하고 통합하는 방법을 배웁니다.
 
 ---
 

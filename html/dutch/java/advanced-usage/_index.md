@@ -171,6 +171,22 @@ Leer hoe je de DPI-waarde instelt bij het omzetten van SVG‑bestanden naar PNG 
 Leer hoe je een aangepaste User-Agent instelt bij het uitvoeren van JavaScript vanuit Java met Aspose.HTML.
 ### [Hoe Executor te gebruiken in Java – Fixed Thread Pool-gids](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Leer hoe je een Executor met een vaste thread‑pool configureert en beheert in Java met Aspose.HTML.
+### [EPUB naar DOCX converteren in Java – Volledige stapsgewijze gids](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Leer hoe je EPUB-bestanden omzet naar DOCX met Aspose.HTML for Java in een volledige stap‑voor‑stap handleiding.
+### [SVG naar AVIF converteren met Java – Volledige stap‑voor‑stap gids](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Leer hoe je SVG-afbeeldingen converteert naar AVIF-formaat met Aspose.HTML for Java in een volledige stap‑voor‑stap handleiding.
+### [Apparaat DPI instellen met Aspose in Java – Complete Sandbox-gids](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Leer hoe je de DPI van het renderingsapparaat instelt in Aspose.HTML for Java binnen een sandbox‑omgeving voor nauwkeurige PDF‑output.
+### [XPath met namespaces in Java – Complete gids voor het selecteren van SVG‑elementen](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Leer hoe je met XPath en namespaces SVG‑elementen kunt selecteren in Java‑code met Aspose.HTML.
+### [JavaScript uitvoeren in Java – Complete Aspose.HTML-gids](./execute-javascript-in-java-complete-aspose-html-guide/)
+Leer hoe je JavaScript kunt embedden en uitvoeren binnen Java‑applicaties met Aspose.HTML, stap voor stap.
+### [JavaScript‑uitvoering inschakelen met Aspose – Complete Java‑gids](./enable-javascript-execution-aspose-complete-java-guide/)
+Leer hoe je JavaScript kunt inschakelen en uitvoeren in Aspose.HTML for Java, stap voor stap, voor volledige functionaliteit.
+### [HTML‑sandbox maken in Java – Complete stapsgewijze gids](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Leer hoe je een veilige HTML‑sandbox opzet in Java met Aspose.HTML, stap voor stap.
+### [JavaScript uitvoeren in Java met Aspose.HTML – Complete gids](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Leer hoe je JavaScript kunt embedden en uitvoeren binnen Java‑applicaties met Aspose.HTML, stap voor stap.
 
 ---
 
@@ -218,6 +234,9 @@ Leer hoe je JavaScript vanuit Java kunt aanroepen en uitvoeren met Aspose.HTML f
 Leer hoe je de Aspose.HTML Sandbox gebruikt om HTML naar PDF te converteren in Java, met een gedetailleerde stap‑voor‑stap uitleg.
 ### [Scriptuitvoering inschakelen in Java – Complete Aspose.HTML-gids](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Leer hoe je scriptuitvoering inschakelt in Java met Aspose.HTML, inclusief configuratie en voorbeelden.
+
+### [JavaScript uitvoeren in Java met Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+Leer hoe je JavaScript kunt embedden en uitvoeren binnen Java‑applicaties met Aspose.HTML, stap voor stap.
 
 ---
 

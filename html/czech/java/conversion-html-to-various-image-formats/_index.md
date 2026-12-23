@@ -59,48 +59,35 @@ Převod HTML do BMP je častý požadavek pro archivaci webových stránek nebo 
 ## Převod HTML do GIF
 Chcete **convert HTML to GIF** pro animované náhledy nebo lehké grafiky? Aspose.HTML for Java to usnadňuje. Tento tutoriál vás provede procesem a zajistí výstup vysoké kvality s minimálním kódem.
 
+### [Vytvoření animovaného GIF z SVG – krok‑za‑krokem průvodce v Javě](./create-animated-gif-from-svg-step-by-step-java-guide/)
+Naučte se, jak pomocí Aspose.HTML for Java převést SVG do animovaného GIF souboru s podrobnými ukázkami kódu.
+
 ## Převod HTML do JPEG
 Pokud potřebujete **convert HTML to JPEG** pro fotografické reprezentace nebo kompatibilitu se staršími systémy, tento krok‑za‑krokem průvodce zjednoduší pracovní postup a zachová vizuální věrnost.
 
 ## Převod HTML do PNG
 Naučte se převést HTML na PNG obrázky v Javě pomocí Aspose.HTML. Komplexní průvodce s krok‑za‑krokem instrukcemi.
 
-### [How to convert SVG to PNG in Java using Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
-
-
 ### [Jak nastavit DPI při převodu HTML na PNG](./how-to-set-dpi-when-converting-html-to-png/)
 Naučte se, jak nastavit DPI při převodu HTML do PNG pomocí Aspose.HTML for Java pro lepší kvalitu výstupu.
 ### [Render HTML v Javě: Převod dlouhé stránky na PNG](./render-html-java-convert-long-page-to-png/)
 Naučte se, jak pomocí Aspose.HTML for Java převést dlouhou HTML stránku na PNG obrázek s vysokým rozlišením.
+### [Převod HTML do PNG – Průvodce hromadným exportem pro Javu](./convert-html-to-png-batch-export-guide-for-java/)
+Naučte se hromadně exportovat HTML do PNG v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+
+## Převod HTML do TIFF
+Převod HTML do TIFF je ideální pro tisk ve vysokém rozlišení nebo archivní ukládání. Tento tutoriál popisuje přesné kroky k efektivnímu vytvoření TIFF souborů pomocí Aspose.HTML for Java.
 
 ### [Jak renderovat HTML do PNG – Kompletní průvodce pro Javu](./how-to-render-html-to-png-complete-java-guide/)
 Naučte se renderovat HTML do PNG v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
 ### [Uložení HTML stránky jako PNG v Javě – kompletní tutoriál](./save-html-page-as-png-in-java-complete-tutorial/)
 Naučte se, jak pomocí Aspose.HTML for Java uložit HTML stránku jako PNG obrázek s podrobným krok‑za‑krokem návodem.
 
-## Převod HTML do TIFF
-Převod HTML do TIFF je ideální pro tisk ve vysokém rozlišení nebo archivní ukládání. Tento tutoriál popisuje přesné kroky k efektivnímu vytvoření TIFF souborů pomocí Aspose.HTML for Java.
-
-Použití Aspose.HTML for Java zjednodušuje převod HTML dokumentů do různých formátů obrázků. Tyto tutoriály vás vybaví znalostmi a dovednostmi k efektivnímu a účinnému provedení. Vítejte ve světě snadných převodů HTML do formátů obrázků s Aspose.HTML for Java.
-
-## Běžné případy použití a výhody
-- **Automatizovaná tvorba reportů** – Vkládejte živý webový obsah do PDF nebo Word reportů jako obrázky.  
-- **Náhledy e‑mailů** – Generujte náhledové obrázky pro newslettery bez externích služeb.  
-- **Migrace starých systémů** – Převádějte webové UI komponenty na statické obrázky pro starší platformy.  
-- **Archivace obsahu** – Zachovejte přesné vizuální snímky webových stránek pro soulad s předpisy.
-
-## Tipy pro řešení problémů
-- **Prázdný výstup** – Ujistěte se, že je HTML zdroj plně načten; v případě potřeby použijte `renderer.waitForComplete()`.  
-- **Velká velikost souboru (TIFF/BMP)** – Upravte DPI nebo použijte kompresní možnosti dostupné v nastavení ukládání.  
-- **Chybějící písma** – Nainstalujte požadovaná písma na server nebo je vložte do HTML pomocí `@font-face`.  
-
-## Převod - HTML do různých formátů obrázků – Tutoriály
 ### [Převod HTML do BMP](./convert-html-to-bmp/)
 Převod HTML do BMP pomocí Aspose.HTML for Java. Komplexní tutoriál pro bezproblémový převod HTML dokumentů na BMP obrázky pomocí Aspose.HTML for Java.
 
 ### [Převod HTML do GIF](./convert-html-to-gif/)
 Naučte se, jak převést HTML do GIF v Javě pomocí Aspose.HTML. Komplexní krok‑za‑krokem průvodce pro efektivní převod HTML‑to‑GIF.
-
 ### [Převod HTML do JPEG](./convert-html-to-jpeg/)
 Naučte se převést HTML do JPEG pomocí Aspose.HTML for Java. Krok‑za‑krokem průvodce pro plynulé zpracování dokumentů.
 
@@ -136,10 +123,19 @@ Naučte se převést HTML do PNG v Javě pomocí Aspose.HTML. Kompletní krok‑
 ### [Renderování HTML do PNG v Javě – Přidání Bearer tokenu a vlastních hlaviček](./render-html-to-png-in-java-add-bearer-token-custom-headers/)
 ### [Vykreslení HTML do PNG v Javě – Kompletní tutoriál Aspose HTML](./render-html-to-png-in-java-full-aspose-html-tutorial/)
 Kompletní průvodce, jak pomocí Aspose.HTML for Java převést HTML na PNG s podrobnými ukázkami kódu.
+### [Převod HTML do PNG v Javě – Kompletní průvodce Aspose.HTML](./convert-html-to-png-in-java-complete-aspose-html-guide/)
+Naučte se převést HTML do PNG v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+
 ### [Převod HTML do TIFF](./convert-html-to-tiff/)
 Naučte se snadno převést HTML do TIFF pomocí Aspose.HTML for Java. Krok‑za‑krokem průvodce pro efektivní zpracování dokumentů.
-
+### [Převod HTML do TIFF v Javě – Kompletní programovací průvodce](./convert-html-to-tiff-in-java-complete-programming-guide/)
+Kompletní průvodce převodem HTML do TIFF v Javě pomocí Aspose.HTML, včetně nastavení, optimalizace a ukázek kódu.
 ### [Převod HTML do WebP](./convert-html-to-webp-complete-java-guide-with-aspose-html/)
+### [Html na obrázek – Převod HTML na PNG pomocí Aspose](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+Naučte se převést HTML na PNG pomocí Aspose.HTML v Javě. Kompletní krok‑za‑krokem průvodce s ukázkovým kódem.
+### [Uložení HTML stránky jako PNG v Javě – Kompletní průvodce](./save-html-page-as-png-with-java-complete-guide/)
+Naučte se, jak uložit HTML stránku jako PNG soubor v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Převod HTML do WebP](./convert-html-to-webp-complete-java-guide-with-aspose/)
 Naučte se převést HTML do formátu WebP v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
 ### [Jak nastavit DPI při převodu SVG na PNG v Javě](./how-to-set-dpi-when-converting-svg-to-png-with-java/)
 Naučte se nastavit DPI při převodu SVG souborů na PNG v Javě pomocí Aspose.HTML, aby obrázky měly požadovanou kvalitu a rozlišení.
@@ -201,6 +197,27 @@ Naučte se, jak hromadně převádět SVG soubory na PNG v Javě pomocí Aspose.
 Naučte se vytvořit vysoce rozlišené PNG obrázky z HTML pomocí Aspose.HTML for Java. Kompletní krok‑za‑krokem průvodce.
 ### [Převod HTML do WebP – Kompletní průvodce Aspose.HTML pro Javu](./convert-html-to-webp-complete-java-aspose-html-guide/)
 Kompletní návod, jak převést HTML do formátu WebP v Javě pomocí Aspose.HTML.
+
+### [Převod HTML do AVIF](./convert-html-to-avif-with-aspose-html-complete-java-guide/)
+Naučte se převést HTML do formátu AVIF v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Zakázat externí obrázky při vykreslování webové stránky do PNG v Javě](./disable-external-images-while-rendering-webpage-to-png-in-ja/)
+Naučte se, jak při převodu HTML na PNG v Javě zabránit načítání externích obrázků pro rychlejší a bezpečnější renderování.
+### [Vytvoření PNG z HTML v Javě – Kompletní příklad](./create-png-from-html-in-java-full-example/)
+### [Jak renderovat HTML – Kompletní průvodce Aspose HTML do PNG](./how-to-render-html-complete-aspose-html-to-png-guide/)
+### [Jak převést SVG na AVIF pomocí Javy – krok za krokem průvodce](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
+Naučte se převést SVG soubory do formátu AVIF v Javě pomocí Aspose.HTML, s podrobnými kroky a ukázkovým kódem.
+### [Vytvoření PNG z HTML – Kompletní průvodce pro Javu s vlastním rozlišením](./create-png-from-html-complete-java-guide-with-custom-resolut/)
+### [Převod HTML do WebP v Javě – Kompletní krok‑za‑krokem průvodce](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Naučte se převést HTML do WebP v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Převod SVG do WebP – Kompletní průvodce v Javě pro animované SVG](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+Naučte se převést animované SVG soubory do formátu WebP v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Jak nastavit DPI při převodu HTML na PNG – Kompletní průvodce Aspose HTML](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+Naučte se nastavit DPI při převodu HTML na PNG pomocí Aspose.HTML for Java. Kompletní krok‑za‑krokem průvodce.
+### [Vykreslení HTML na obrázek v Javě – Kompletní průvodce Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Kompletní návod, jak pomocí Aspose.HTML v Javě převést HTML na různé formáty obrázků s podrobnými ukázkami kódu.
+
+### [Jak převést SVG na PNG v Javě pomocí Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+převod SVG na PNG v Javě s Aspose HTML. Naučte se exportovat SVG jako PNG, uložit SVG jako PNG a provést konverzi v několika řádcích.
 
 ## Často kladené otázky
 

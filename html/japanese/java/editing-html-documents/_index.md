@@ -72,12 +72,21 @@ Aspose.HTML for Java を使用して、テキストを検索し <mark> タグで
 Aspose.HTML for Java を使用して HTML ドキュメントから不要なスクリプトを安全に除去する手順を解説します。
 ### [Java で HTML を抽出する方法 – テキスト抽出と単語ハイライト](./how-to-extract-html-in-java-extract-text-highlight-words/)
 Aspose.HTML for Java を使用して HTML からテキストを抽出し、特定の単語をハイライトする手順を学びます。
+### [Aspose.HTML for Java を使用して HTML で JavaScript を実行する – 完全ガイド](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+Aspose.HTML for Java を使い、HTML ドキュメント内で JavaScript を実行する手順をステップバイステップで解説します。
 ### [Fixed Thread Pool Java – ExecutorService を使用した並列 HTML クリーンアップ](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 ### [Java で body に子要素を追加 – 完全 Aspose.HTML チュートリアル](./append-child-to-body-in-java-full-aspose-html-tutorial/)
 Aspose.HTML for Java を使用して、HTML ドキュメントの body に子要素を追加する方法をステップバイステップで学びます。
 ### [Java の自動ロック解除 – スレッドセーフ HTML 編集チュートリアル](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
-### [Java で Aspose.HTML を使用して DOM を操作する方法](./how-to-manipulate-dom-with-java-using-aspose-html/)
+### [Java で HTML テンプレートを読み込む – 完全な Aspose.HTML ガイド](./load-html-template-java-complete-aspose-html-guide/)
+### [Java で JavaScript の背景色を変更する方法](./how-to-change-background-color-javascript-using-java/)
+Java を使用して JavaScript の背景色を変更する手順をステップバイステップで解説します。
 
+### [Javaで要素属性取得 – SVG選択とXPathの完全ガイド](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Javaを使用してSVG要素の属性を取得し、XPathで選択する方法をステップバイステップで解説します。
+
+### [Java と Aspose.HTML を使用した DOM の操作方法](./how-to-manipulate-dom-with-java-using-aspose-html/)
+JavaでDOMを操作する方法と、Aspose.HTMLを使用した動的HTML処理のためにJavaでJavaScriptを実行する方法を学びましょう。
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

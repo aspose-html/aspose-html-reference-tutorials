@@ -42,6 +42,9 @@ Now, let's take your skills to the next level. Editing HTML documents is a commo
 ### [Create HTML Document C# – Complete Guide with Custom Resource Handler](./create-html-document-c-complete-guide-with-custom-resource-h/)
 
 ### [How to Save HTML in C# – Complete Step‑by‑Step Guide](./how-to-save-html-in-c-complete-step-by-step-guide/)
+### [Load html string in C# – complete guide with custom handler](./load-html-string-in-c-complete-guide-with-custom-handler/)
+
+### [Create custom resource handler in C# for HTML loading](./create-custom-resource-handler-in-c-for-html-loading/)
 ### [How to Bold Heading with CSS & C# – Complete Step‑by‑Step Guide](./how-to-bold-heading-with-css-c-complete-step-by-step-guide/)
 ### [How to Save HTML in C# – Custom Resource Handlers & ZIP](./how-to-save-html-in-c-custom-resource-handlers-zip/)
 ### [How to Save HTML with Aspose.Html – Complete C# Guide](./how-to-save-html-with-aspose-html-complete-c-guide/)
@@ -56,6 +59,11 @@ Now, let's take your skills to the next level. Editing HTML documents is a commo
 
 ### [How to Save HTML – Aspose HTMLDocument Complete Guide](./how-to-save-html-aspose-htmldocument-complete-guide/)
 ### [Create Zip Archive for HTML – Complete C# Guide](./create-zip-archive-for-html-complete-c-guide/)
+### [Save HTML to Zip – Complete C# Guide for In‑Memory Archives](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
+### [Create In-Memory HTML Document with Aspose.HTML – Complete Guide](./create-in-memory-html-document-with-aspose-html-complete-gui/)
+### [How to Save HTML in C# – Complete Guide with Custom Output Storage](./how-to-save-html-in-c-complete-guide-with-custom-output-stor/)
+### [How to use HtmlSaveOptions in C# with Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
+### [How to load HTML document from file with Aspose.HTML in C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -52,7 +52,6 @@ Aspose.HTML voor .NET valt op door zijn eenvoud en kracht. Het geeft u de volled
 ### [Laad HTML-documenten asynchroon in .NET met Aspose.HTML](./load-html-doc-asynchronously/)
 Leer hoe u Aspose.HTML voor .NET gebruikt om met HTML-documenten te werken. Stapsgewijze handleiding met voorbeelden en FAQ's voor ontwikkelaars.
 ### [Laad HTML-documenten met referenties in .NET met Aspose.HTML](./load-html-doc-with-credentials/)
-### [Laad HTML-documenten met referenties in .NET met Aspose.HTML](./load-html-with-credentials/)
 Ontdek hoe u uw SEO een boost kunt geven met Aspose.HTML voor .NET. Verbeter rankings, analyseer webcontent en optimaliseer voor zoekmachines.
 
 ### [HTML laden met behulp van een externe server in .NET met Aspose.HTML](./load-html-using-remote-server/)
@@ -104,6 +103,19 @@ Leer hoe u HTML kunt opslaan met Aspose.HTML in .NET via een stapsgewijze handle
 Leer hoe u lettertype stijlen programmatically toepast in C# met Aspose.HTML, inclusief voorbeeldcode en stapsgewijze uitleg.
 ### [HTML maken met opgemaakte tekst – Complete C#-gids](./how-to-create-html-with-styled-text-complete-c-guide/)
 Leer stap voor stap hoe u HTML met opgemaakte tekst genereert in C# met Aspose.HTML.
+
+### [HTML-document maken met Aspose.HTML – volledige gids](./create-html-document-with-aspose-html-full-guide/)
+Leer hoe u een HTML-document maakt met Aspose.HTML, stap voor stap, inclusief voorbeeldcode en tips.
+### [Stel span innerHTML in C# met Aspose.HTML – Complete gids](./set-span-innerhtml-in-c-with-aspose-html-complete-guide/)
+Leer hoe u met Aspose.HTML voor .NET de innerHTML van een span‑element in C# kunt instellen. Stap‑voor‑stap handleiding.
+### [Paragraafstijl wijzigen in C# – Complete Aspose.HTML-gids](./change-paragraph-style-in-c-complete-aspose-html-guide/)
+Leer hoe u in C# de stijl van alinea's kunt aanpassen met Aspose.HTML, inclusief voorbeeldcode en stapsgewijze instructies.
+### [Lettertype vet en cursief maken in C# – Complete gids](./create-font-bold-italic-in-c-complete-guide/)
+Leer hoe u vet en cursief lettertype maakt in C# met Aspose.HTML. Stapsgewijze handleiding met voorbeelden.
+### [HTML-document in geheugen maken met Aspose.HTML – Complete gids](./create-html-document-memory-with-aspose-html-complete-guide/)
+Leer hoe u een HTML-document in het geheugen kunt maken en beheren met Aspose.HTML, inclusief voorbeeldcode en stapsgewijze uitleg.
+### [HTML-document maken in C# – Complete programmeergids](./create-html-document-in-c-complete-programming-guide/)
+Leer hoe u een HTML-document maakt in C# met een volledige programmeergids, inclusief voorbeelden en stapsgewijze instructies.
 
 ## Conclusie
 

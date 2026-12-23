@@ -128,6 +128,8 @@ Lär dig hur du automatiserar HTML‑formulärifyllning och -inlämning med Aspo
 Lär dig hur du justerar PDF‑sidstorlek med Aspose.HTML för Java. Skapa högkvalitativa PDF‑filer från HTML utan ansträngning. Kontrollera sidmåtten effektivt.
 ### [Justera XPS‑sidstorlek med Aspose.HTML för Java](./adjust-xps-page-size/)
 Lär dig hur du justerar XPS‑sidstorlek med Aspose.HTML för Java. Kontrollera utmatningsdimensionerna för dina XPS‑dokument enkelt.
+### [XPath med namnrymder i Java – Komplett guide för att välja SVG‑element](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Lär dig hur du använder XPath med namnrymder i Java för att exakt välja och manipulera SVG‑element i HTML‑dokument.
 ### [Hur man kör JavaScript i Java – Komplett guide](./how-to-run-javascript-in-java-complete-guide/)
 ### [Anropa Java från JavaScript – Komplett guide till async fetch och JS-motorkörning](./call-java-from-javascript-complete-guide-to-async-fetch-js-e/)
 Lär dig hur du anropar Java‑metoder från JavaScript, hanterar asynkrona fetch‑anrop och kör JavaScript‑motorer i Java‑miljö med Aspose.HTML.
@@ -175,6 +177,20 @@ Lär dig hur du anger DPI för högkvalitativ SVG‑till‑PNG‑konvertering me
 ### [Kör JavaScript från Java – Ställ in anpassad User-Agent med Aspose.HTML](./run-javascript-from-java-set-custom-user-agent-with-aspose-h/)
 Lär dig hur du kör JavaScript i Java och anger en egen User-Agent‑sträng med Aspose.HTML.
 ### [Hur du använder Executor i Java – Guide för fast trådpool](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
+### [Konvertera EPUB till DOCX i Java – Fullständig steg‑för‑steg‑guide](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Lär dig hur du konverterar EPUB‑filer till DOCX med Aspose.HTML för Java i en komplett steg‑för‑steg‑guide.
+### [Konvertera SVG till AVIF med Java – Komplett steg‑för‑steg‑guide](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Lär dig hur du konverterar SVG‑bilder till AVIF‑format med Aspose.HTML för Java i en detaljerad steg‑för‑steg‑guide.
+### [Ställ in enhetens DPI med Aspose i Java – Komplett sandbox‑guide](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Lär dig hur du konfigurerar DPI för enheter i Aspose.HTML för Java i en sandbox‑miljö för exakt rendering.
+### [Kör JavaScript i Java – Komplett Aspose.HTML‑guide](./execute-javascript-in-java-complete-aspose-html-guide/)
+Lär dig hur du kör JavaScript‑kod i Java‑applikationer med Aspose.HTML, med steg‑för‑steg‑instruktioner och exempel.
+### [Aktivera JavaScript‑exekvering med Aspose – Komplett Java‑guide](./enable-javascript-execution-aspose-complete-java-guide/)
+Lär dig hur du aktiverar JavaScript‑exekvering i Java‑applikationer med Aspose.HTML, inklusive konfiguration och exempel.
+### [Skapa sandlåda för HTML i Java – Komplett steg‑för‑steg‑guide](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Lär dig hur du skapar en säker sandlådemiljö för att bearbeta HTML i Java med Aspose.HTML, steg för steg.
+### [Kör JavaScript i Java med Aspose.HTML – Komplett guide](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Lär dig hur du kör JavaScript i Java‑applikationer med Aspose.HTML, med exempel och konfigurationssteg.
 
 ---
 
@@ -222,6 +238,9 @@ Lär dig hur du exekverar JavaScript‑kod från Java med Aspose.HTML, inklusive
 Lär dig hur du använder Sandbox för att konvertera HTML till PDF med Java i en steg‑för‑steg‑guide.
 ### [Aktivera skriptkörning i Java – Komplett Aspose.HTML‑guide](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Lär dig hur du aktiverar och kör JavaScript i Java‑applikationer med Aspose.HTML, inklusive konfiguration och exempel.
+
+### [Kör JavaScript i Java med Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+Lär dig hur du exekverar JavaScript‑kod i Java‑applikationer med Aspose.HTML, inklusive konfiguration och exempel.
 
 ---
 

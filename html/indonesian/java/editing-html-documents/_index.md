@@ -68,13 +68,22 @@ Pelajari cara menyorot teks dalam dokumen HTML dengan mencari dan mengganti meng
 Pelajari cara melepaskan kunci secara otomatis saat mengedit HTML secara thread‑safe menggunakan Aspose.HTML untuk Java.
 ### [Cara Mengekstrak HTML di Java – Mengekstrak Teks & Menyorot Kata](./how-to-extract-html-in-java-extract-text-highlight-words/)
 Pelajari cara mengekstrak teks dari dokumen HTML dan menyorot kata kunci menggunakan Aspose.HTML untuk Java.
+### [Muat Template HTML Java – Panduan Lengkap Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
+Pelajari cara memuat template HTML di Java menggunakan Aspose.HTML dengan panduan lengkap langkah demi langkah.
 ### [Fixed thread pool Java – Pembersihan HTML Paralel dengan ExecutorService](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 ### [Menambahkan Child ke Body di Java – Tutorial Lengkap Aspose.HTML](./append-child-to-body-in-java-full-aspose-html-tutorial/)
 ### [Buat elemen HTML baru dengan Java – Panduan Lengkap Aspose.HTML](./create-new-html-element-with-java-full-aspose-html-guide/)
 ### [Cara Menambahkan Child di Java DOM – Panduan Lengkap Aspose.HTML](./how-to-append-child-in-java-dom-complete-aspose-html-guide/)
 Pelajari cara menambahkan elemen child ke DOM Java menggunakan Aspose.HTML dengan panduan langkah demi langkah.
+
+### [Dapatkan Atribut Elemen Java – Panduan Lengkap Seleksi SVG dan XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Pelajari cara mengambil atribut elemen dalam dokumen SVG menggunakan Java, termasuk teknik seleksi dengan XPath secara lengkap.
+### [Jalankan JavaScript dalam HTML dengan Aspose.HTML untuk Java – Panduan Lengkap](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+### [Cara mengubah warna latar belakang JavaScript dengan Java](./how-to-change-background-color-javascript-using-java/)
+Pelajari cara mengubah warna latar belakang menggunakan JavaScript dalam proyek Java dengan Aspose.HTML.
+
 ### [Cara memanipulasi DOM dengan Java menggunakan Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
-Pelajari cara memanipulasi DOM menggunakan Aspose.HTML untuk Java dengan panduan langkah demi langkah.
+Pelajari cara memanipulasi DOM dengan Java dan cara mengeksekusi JavaScript di Java untuk pemrosesan HTML dinamis dengan Aspose.HTML.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

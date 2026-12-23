@@ -35,31 +35,17 @@ Aprenda a editar e enviar formulários HTML programaticamente usando o Aspose.HT
 Aprenda a recuperar o CSS computado de elementos usando Aspose.HTML para Java neste guia completo.
 ### [Selecionar elemento por classe em Java – Guia completo](./select-element-by-class-in-java-complete-how-to-guide/)
 Aprenda a selecionar elementos por classe em Java com Aspose.HTML neste guia completo e prático.
-### [Como ler CSS em Java – Guia completo com Aspose.HTML](./how-to-read-css-in-java-complete-aspose-html-guide/)
-Aprenda a ler arquivos CSS em Java usando Aspose.HTML neste guia completo e prático.
-### [Como ler CSS e extrair a cor de fundo de um arquivo HTML em Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
-Aprenda a ler CSS e extrair a cor de fundo de um arquivo HTML usando Aspose.HTML para Java.
-### [Como ler CSS em Java – Extrair estilos computados passo a passo](./how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-Aprenda a ler arquivos CSS em Java e extrair estilos computados de forma detalhada, passo a passo, usando Aspose.HTML.
+### [Como ler CSS em Java – Guia completo com Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
+Aprenda a ler CSS em Java usando Aspose.HTML neste guia completo e prático.
+### [Como ler CSS de HTML com Aspose.HTML em Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Aprenda a ler CSS de documentos HTML usando Aspose.HTML para Java neste guia passo a passo.
 ### [Analisar HTML com Java: Extrair Propriedade CSS e Obter Tamanho da Fonte](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Aprenda a analisar documentos HTML em Java, extrair propriedades CSS e determinar o tamanho da fonte de elementos.
 ### [Como consultar HTML em Java – carregar HTML, seletor CSS e extrair cabeçalhos](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Aprenda a carregar documentos HTML, usar seletores CSS e extrair títulos usando Aspose.HTML para Java.
 
-
-
-
-
-
-
 ### [Obter Estilo Computado Java – Extrair Cor de Fundo do HTML](./get-computed-style-java-extract-background-color-from-html/)
-Aprenda a usar Aspose.HTML para Java e obter estilos computados, extraindo a cor de fundo de elementos HTML de forma programática.
-
-
-
-
-
-
+Aprenda a usar Aspose.HTML para Java e obter estilos computados, extrair a cor de fundo de elementos HTML de forma programática.
 
 ### [Obter o estilo computado do elemento em Java – Guia completo passo a passo](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Aprenda a recuperar o estilo computado de um elemento usando Aspose.HTML para Java neste tutorial detalhado passo a passo.
@@ -115,8 +101,35 @@ Aprenda a extrair CSS de documentos HTML programaticamente usando Aspose.HTML pa
 ### [Como ler CSS em Java – Guia completo do Aspose.HTML](./how-to-read-css-in-java-complete-aspose-html-guide/)
 Aprenda a ler arquivos CSS em Java usando Aspose.HTML neste guia completo e prático.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+### [Obter Valor da Propriedade CSS em Java – Guia Completo com Aspose.HTML](./get-css-property-value-in-java-complete-guide-with-aspose-ht/)
+Aprenda a obter valores de propriedades CSS em Java com Aspose.HTML neste guia completo e prático.
+### [Selecionar elemento HTML por classe em Java – Guia completo](./select-html-element-by-class-in-java-complete-guide/)
+Aprenda a selecionar elementos HTML por classe em Java usando Aspose.HTML neste guia completo e prático.
+### [Seletor CSS para botão não desativado – Guia de análise HTML em Java](./css-selector-not-disabled-button-java-html-parsing-guide/)
+Aprenda a selecionar botões que não estão desativados usando seletores CSS com Aspose.HTML para Java.
+### [Como obter estilo computado Java – Guia completo de programação](./how-to-get-computed-style-java-complete-programming-guide/)
+Aprenda a obter estilos computados de elementos HTML usando Aspose.HTML para Java neste guia completo de programação.
 
+### [Obter Estilo Computado Java – Guia Completo de Extração de CSS](./get-computed-style-java-complete-guide-to-css-extraction/)
+Aprenda a extrair estilos CSS computados usando Aspose.HTML para Java neste guia completo e prático.
+### [Obter fundo CSS em Java – Guia completo do Aspose.HTML](./get-css-background-in-java-complete-aspose-html-guide/)
+Aprenda a recuperar e manipular imagens de fundo CSS em Java usando Aspose.HTML neste tutorial completo e prático.
+### [Como usar CSS em Java – Carregar HTML, contar links e avaliar XPath](./how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+Aprenda a carregar HTML, contar links e avaliar expressões XPath usando CSS em Java com Aspose.HTML.
+### [Estilo Computado de Elemento em Java – Guia Completo Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
+Aprenda a obter e analisar o estilo computado de elementos HTML usando Aspose.HTML para Java neste guia completo.
+### [Obter estilo computado em Java – Depurar CSS Grid com Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Aprenda a obter estilos computados e depurar layouts CSS Grid usando Aspose.HTML para Java neste tutorial prático.
+### [Obter valor de exibição do elemento em Java – Guia de sandbox do Aspose.HTML](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Aprenda a obter o valor de exibição de um elemento usando Aspose.HTML para Java neste tutorial prático.
+### [Como obter CSS de um elemento HTML em Java – Guia completo](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Aprenda a extrair estilos CSS de um elemento HTML usando Aspose.HTML para Java neste guia completo.
+
+### [Como ler CSS e extrair a cor de fundo de um arquivo HTML em Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Como ler CSS em Java e extrair a cor de fundo de um elemento. Aprenda a analisar um arquivo HTML, obter o estilo do elemento e ler a cor de fundo.
+
+
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

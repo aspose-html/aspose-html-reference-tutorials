@@ -197,6 +197,29 @@ Aprenda a definir um User-Agent personalizado ao executar scripts JavaScript a p
 ### [Como usar Executor em Java – Guia de pool de threads fixo](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Aprenda a usar a classe Executor para criar e gerenciar um pool de threads fixo em Java, otimizando tarefas concorrentes.
 
+### [Converter EPUB para DOCX em Java – Guia Completo Passo a Passo](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Aprenda a converter arquivos EPUB para DOCX usando Aspose.HTML for Java em um guia passo a passo.
+
+### [Converter SVG para AVIF com Java – Guia Completo Passo a Passo](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Aprenda a converter arquivos SVG para AVIF usando Aspose.HTML for Java em um guia passo a passo.
+
+### [Definir DPI do dispositivo no Aspose em Java – Guia Completo de Sandbox](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Aprenda a configurar o DPI do dispositivo ao gerar PDFs com Aspose.HTML for Java em um ambiente sandbox completo.
+
+### [XPath com Namespaces em Java – Guia Completo para Selecionar Elementos SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Aprenda a usar XPath com namespaces em Java para selecionar elementos SVG de forma precisa usando Aspose.HTML for Java.
+
+### [Executar JavaScript em Java – Guia Completo Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Aprenda a executar código JavaScript dentro de aplicações Java usando Aspose.HTML.
+
+### [Habilitar Execução de JavaScript Aspose – Guia Completo Java](./enable-javascript-execution-aspose-complete-java-guide/)
+
+### [Criar sandbox para HTML em Java – Guia completo passo a passo](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Aprenda a criar um ambiente sandbox seguro para executar HTML em Java, passo a passo, usando Aspose.HTML.
+
+### [Executar JavaScript em Java usando Aspose.HTML – Guia Completo](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Aprenda a executar código JavaScript dentro de aplicações Java com Aspose.HTML, cobrindo configuração, execução e melhores práticas.
+
 ---
 
 **Última atualização:** 2025-11-29  
@@ -211,6 +234,9 @@ Aprenda a usar a classe Executor para criar e gerenciar um pool de threads fixo 
 
 ### [Extrair HTML de MHTML – Guia Completo em Java](./extract-html-from-mhtml-complete-java-guide/)
 Aprenda a extrair HTML de arquivos MHTML usando Aspose.HTML for Java, com exemplos completos.
+
+### [Executar JavaScript em Java usando Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+Descubra como executar scripts JavaScript em Java com Aspose.HTML, incluindo exemplos práticos e melhores práticas.
 
 ---
 

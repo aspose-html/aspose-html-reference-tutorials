@@ -76,8 +76,18 @@ Naučte se, jak bezpečně odstranit skripty z HTML dokumentů v Javě pomocí A
 Naučte se, jak automaticky uvolňovat zámky při úpravě HTML v Javě, aby byly operace vlákny‑bezpečné.
 ### [Jak extrahovat HTML v Javě – Extrahovat text a zvýraznit slova](./how-to-extract-html-in-java-extract-text-highlight-words/)
 Naučte se, jak v Javě extrahovat text z HTML a zvýraznit vybraná slova pomocí Aspose.HTML.
+
+### [Získání atributu prvku v Javě – Kompletní průvodce výběrem SVG a XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Naučte se získávat atributy prvků SVG pomocí XPath v Aspose.HTML pro Java s podrobným návodem.
+### [Spusťte JavaScript v HTML pomocí Aspose.HTML pro Javu – Kompletní průvodce](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+Naučte se, jak spouštět JavaScript v HTML dokumentech pomocí Aspose.HTML pro Javu v tomto podrobném průvodci.
+### [Načtení HTML šablony v Javě – kompletní průvodce Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
+Naučte se načíst HTML šablonu v Javě s Aspose.HTML a generovat dynamické dokumenty snadno a rychle.
+### [Jak změnit barvu pozadí JavaScriptu pomocí Javy](./how-to-change-background-color-javascript-using-java/)
+Naučte se, jak pomocí Aspose.HTML pro Javu změnit barvu pozadí v JavaScriptu v HTML dokumentu.
+
 ### [Jak manipulovat s DOM v Javě pomocí Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
-Naučte se, jak manipulovat s DOM v Javě pomocí Aspose.HTML.
+Naučte se, jak manipulovat s DOM pomocí Javy a jak spouštět JavaScript v Javě pro dynamické zpracování HTML s Aspose.HTML.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -65,8 +65,12 @@ url: /el/net/html-document-manipulation/
 Μάθετε πώς να δημιουργήσετε HTML, να προσθέσετε στοιχεία και να μορφοποιήσετε κείμενο με το Aspose.HTML για .NET.
 ### [Δημιουργία HTML από συμβολοσειρά σε C# – Οδηγός προσαρμοσμένου διαχειριστή πόρων](./create-html-from-string-in-c-custom-resource-handler-guide/)
 Μάθετε πώς να δημιουργείτε HTML από συμβολοσειρά χρησιμοποιώντας προσαρμοσμένο διαχειριστή πόρων σε C#.
+### [Αλλαγή στυλ παραγράφου σε C# – Πλήρης οδηγός Aspose.HTML](./change-paragraph-style-in-c-complete-aspose-html-guide/)
+Μάθετε πώς να τροποποιήσετε το στυλ παραγράφων σε C# χρησιμοποιώντας το Aspose.HTML. Οδηγός βήμα-βήμα με παραδείγματα.
 ### [Επεξεργασία εγγράφου σε .NET με Aspose.HTML](./editing-a-document/)
 Δημιουργήστε συναρπαστικό περιεχόμενο ιστού με το Aspose.HTML για .NET. Μάθετε πώς να χειρίζεστε HTML, CSS και άλλα.
+### [Ορισμός innerHTML του span σε C# με Aspose.HTML – Πλήρης Οδηγός](./set-span-innerhtml-in-c-with-aspose-html-complete-guide/)
+Μάθετε πώς να ορίσετε το innerHTML ενός στοιχείου span σε C# με τη χρήση του Aspose.HTML.
 ### [Αποθήκευση εγγράφου σε .NET με Aspose.HTML](./saving-a-document/)
 Ξεκλειδώστε τη δύναμη του Aspose.HTML για .NET με τον αναλυτικό οδηγό μας. Μάθετε να δημιουργείτε, να χειρίζεστε και να μετατρέπετε έγγραφα HTML και SVG
 ### [Συγχώνευση HTML με Json στο .NET με Aspose.HTML](./merge-html-with-json/)
@@ -97,6 +101,14 @@ url: /el/net/html-document-manipulation/
 Μάθετε πώς να εφαρμόζετε στυλ γραμματοσειράς σε έγγραφα HTML προγραμματιστικά με C# χρησιμοποιώντας το Aspose.HTML.
 ### [Πώς να δημιουργήσετε HTML με μορφοποιημένο κείμενο – Πλήρης οδηγός C#](./how-to-create-html-with-styled-text-complete-c-guide/)
 Μάθετε πώς να δημιουργήσετε HTML με μορφοποιημένο κείμενο χρησιμοποιώντας C# σε πλήρη βήμα-βήμα οδηγό.
+### [Δημιουργία εγγράφου HTML με Aspose.HTML – Πλήρης Οδηγός](./create-html-document-with-aspose-html-full-guide/)
+Μάθετε πώς να δημιουργήσετε πλήρως ένα έγγραφο HTML χρησιμοποιώντας το Aspose.HTML με βήμα‑βήμα οδηγίες.
+### [Δημιουργία γραμματοσειράς Bold Italic σε C# – Πλήρης Οδηγός](./create-font-bold-italic-in-c-complete-guide/)
+Μάθετε πώς να δημιουργήσετε γραμματοσειρά Bold Italic σε C# με το Aspose.HTML, βήμα-βήμα οδηγίες και παραδείγματα.
+### [Δημιουργία μνήμης εγγράφου HTML με Aspose.HTML – Πλήρης Οδηγός](./create-html-document-memory-with-aspose-html-complete-guide/)
+Μάθετε πώς να δημιουργήσετε έγγραφα HTML στη μνήμη χρησιμοποιώντας το Aspose.HTML με πλήρη βήμα-βήμα οδηγίες.
+### [Δημιουργία εγγράφου HTML σε C# – Πλήρης οδηγός προγραμματισμού](./create-html-document-in-c-complete-programming-guide/)
+Μάθετε πώς να δημιουργήσετε έγγραφα HTML σε C# με πλήρη οδηγό βήμα-βήμα και παραδείγματα κώδικα.
 
 ## Σύναψη
 

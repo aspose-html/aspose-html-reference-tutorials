@@ -88,7 +88,6 @@ Kết luận, việc nắm vững **html to pdf java** và bộ chuyển đổi 
 
 ### [Chuyển đổi HTML sang PDF](./convert-html-to-pdf/)
 Tìm hiểu cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML. Tạo PDF chất lượng cao từ nội dung HTML của bạn một cách dễ dàng.
-
 ### [Cách chuyển đổi HTML sang PDF với Aspose HTML – Hướng dẫn Java bất đồng bộ](./how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
 Tìm hiểu cách chuyển đổi HTML sang PDF một cách bất đồng bộ trong Java bằng Aspose.HTML.
 ### [Tạo Fixed Thread Pool cho chuyển đổi HTML sang PDF hàng loạt](./create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
@@ -101,7 +100,21 @@ Hướng dẫn sử dụng môi trường Sandbox của Aspose.HTML để thực
 Tăng tốc quá trình chuyển đổi HTML sang PDF bằng cách sử dụng Render Song Song, giảm thời gian xử lý đáng kể.
 ### [Chuyển đổi HTML sang PDF trong Java – Ví dụ Parallel của Aspose](./convert-html-to-pdf-in-java-aspose-parallel-example/)
 Hướng dẫn sử dụng Aspose.HTML để chuyển đổi HTML sang PDF trong Java bằng cách thực thi song song, tăng tốc độ xử lý.
+### [Aspose HtmlDocument Lưu PDF – Hướng dẫn Java đầy đủ](./aspose-htmldocument-save-pdf-complete-java-guide/)
+Hướng dẫn chi tiết cách lưu tài liệu HtmlDocument thành PDF trong Java bằng Aspose.HTML.
+### [Cách sử dụng sandbox để chuyển đổi HTML sang PDF – Hướng dẫn Java đầy đủ](./how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/)
+Hướng dẫn chi tiết cách dùng sandbox trong Aspose.HTML for Java để thực hiện chuyển đổi HTML sang PDF một cách an toàn và hiệu quả.
+### [Cách chuyển đổi tệp HTML sang PDF trong Java – Hướng dẫn đầy đủ](./how-to-convert-html-file-to-pdf-in-java-full-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML sang PDF trong Java bằng Aspose.HTML, bao gồm các bước cấu hình và tùy chỉnh.
+### [Chuyển đổi HTML sang PDF với Fixed Thread Pool trong Java](./convert-html-to-pdf-with-fixed-thread-pool-java/)
+Hướng dẫn sử dụng Fixed Thread Pool để chuyển đổi đồng thời nhiều tệp HTML sang PDF trong Java bằng Aspose.HTML.
+### [Hướng dẫn html to pdf – Chuyển đổi HTML sang PDF với Aspose HTML cho Java](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-fo/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và mẹo tối ưu.
 
+### [Chuyển đổi tệp HTML sang PDF trong Java – hướng dẫn chi tiết từng bước](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML sang PDF trong Java bằng Aspose.HTML.
+### [Cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML.
 ### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn chi tiết với cài đặt kích thước trang](./convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 ### [Hướng dẫn chuyển đổi HTML sang PDF với Java Fixed Thread Pool](./html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/)
 Hướng dẫn sử dụng Fixed Thread Pool trong Java để chuyển đổi HTML sang PDF hiệu quả bằng Aspose.HTML.
@@ -191,6 +204,28 @@ Hướng dẫn cách thiết lập kích thước trang và lề khi chuyển đ
 
 ### [Tạo PDF từ HTML với Java Threads – Hướng dẫn đầy đủ](./create-pdf-from-html-with-java-threads-full-guide/)
 Hướng dẫn chi tiết cách tạo PDF từ HTML bằng đa luồng Java, tối ưu hiệu suất và tài nguyên.
+### [Chuyển đổi HTML sang PDF với Aspose HTML cho Java – Hướng dẫn đầy đủ](./convert-html-to-pdf-with-aspose-html-for-java-full-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF bằng Aspose.HTML cho Java, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
+### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn chuyển đổi hàng loạt song song](./convert-html-to-pdf-in-java-parallel-batch-conversion-guide/)
+Hướng dẫn cách thực hiện chuyển đổi HTML sang PDF đồng thời xử lý nhiều tệp trong Java bằng Aspose.HTML.
+
+### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn đầy đủ từng bước](./convert-html-to-pdf-in-java-full-step-by-step-guide/)
+Hướng dẫn chi tiết từng bước để chuyển đổi HTML sang PDF trong Java, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
+### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn toàn diện chất lượng cao](./convert-html-to-pdf-in-java-complete-high-quality-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong Java với chất lượng cao, tối ưu cấu hình và thực tiễn tốt nhất.
+
+### [Cách chuyển đổi tệp HTML sang PDF trong Java – Hướng dẫn đầy đủ](./how-to-convert-html-file-to-pdf-in-java-complete-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML sang PDF trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
+### [Chuyển đổi tệp HTML cục bộ sang PDF – Hướng dẫn Java đầy đủ](./convert-local-html-file-to-pdf-complete-java-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML cục bộ sang PDF trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+### [Hướng dẫn HTML sang PDF: Chuyển đổi HTML sang PDF với Java](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML thành PDF trong Java bằng Aspose.HTML.
+
+### [Chuyển đổi HTML sang PDF với Aspose HTML Converter trong Java – Hướng dẫn đầy đủ](./convert-html-to-pdf-with-aspose-html-converter-in-java-compl/)
+Hướng dẫn toàn diện cách chuyển đổi HTML sang PDF bằng Aspose HTML Converter trong Java, bao gồm các tùy chọn cấu hình chi tiết.
 
 ### [Chuyển đổi HTML sang MHTML](./convert-html-to-mhtml/)
 Chuyển đổi HTML sang MHTML một cách dễ dàng bằng Aspose.HTML for Java. Thực hiện theo hướng dẫn từng bước để chuyển đổi HTML‑to‑MHTML hiệu quả.
@@ -204,6 +239,10 @@ Hướng dẫn chi tiết cách tạo tệp MHTML từ HTML trong Java bằng As
 
 ### [Chuyển đổi HTML sang XPS](./convert-html-to-xps/)
 Tìm hiểu cách chuyển đổi HTML sang XPS một cách dễ dàng bằng Aspose.HTML for Java. Tạo tài liệu đa nền tảng một cách nhanh chóng.
+
+### [Chuyển đổi HTML sang Markdown trong Java – Hướng dẫn lập trình đầy đủ](./convert-html-to-markdown-in-java-complete-programming-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang Markdown trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
 ### [Chuyển đổi Markdown sang HTML](./convert-markdown-to-html/)
 Chuyển đổi Markdown sang HTML trong Java một cách liền mạch với Aspose.HTML for Java. Thực hiện theo hướng dẫn từng bước để tối ưu nhu cầu chuyển đổi tài liệu của bạn.
 ### [Cách thiết lập offset khi chuyển đổi HTML sang Markdown trong Java](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
@@ -234,6 +273,15 @@ Hướng dẫn chi tiết cách lưu nội dung HTML dưới dạng Markdown tro
 ### [Chuyển đổi Markdown sang PDF trong Java – Hướng dẫn hoàn chỉnh](./convert-markdown-to-pdf-in-java-complete-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tài liệu Markdown sang PDF trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
 
+### [Lưu HTML dưới dạng Markdown trong Java – Hướng dẫn đầy đủ của Aspose](./save-html-as-markdown-in-java-complete-aspose-guide/)
+Hướng dẫn chi tiết cách lưu nội dung HTML thành Markdown trong Java bằng Aspose.HTML, bao gồm các bước cấu hình và ví dụ thực tế.
+
+### [Tạo PDF từ Markdown trong Java – Hướng dẫn toàn diện](./create-pdf-from-markdown-in-java-complete-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tài liệu Markdown thành PDF trong Java bằng Aspose.HTML, bao gồm cấu hình và mẹo tối ưu.
+
+### [Chuyển đổi Markdown sang PDF trong Java – Hướng dẫn đầy đủ Aspose](./convert-markdown-to-pdf-in-java-complete-aspose-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tài liệu Markdown sang PDF trong Java bằng Aspose.HTML, bao gồm cấu hình và ví dụ thực tế.
+
 ### [Chuyển đổi SVG sang Hình ảnh](./convert-svg-to-image/)
 Tìm hiểu cách chuyển đổi SVG sang hình ảnh trong Java với Aspose.HTML. Hướng dẫn toàn diện để có đầu ra chất lượng cao.
 ### [Chuyển đổi SVG sang PDF](./convert-svg-to-pdf/)
@@ -256,7 +304,7 @@ Hướng dẫn chi tiết cách lưu HTML thành PDF trong Java bằng Thread Po
 ### [Chuyển đổi HTML sang Markdown – Hướng dẫn đầy đủ C#](./convert-html-to-markdown-complete-c-guide/)
 ### [Tạo PDF Kích Thước Tùy Chỉnh từ HTML trong Java – Hướng Dẫn Đầy Đủ](./create-pdf-custom-size-from-html-in-java-full-guide/)
 Hướng dẫn chi tiết cách tạo file PDF với kích thước tùy chỉnh từ HTML trong Java bằng Aspose.HTML.
-### [Chuyển đổi HTML sang PDF trong Java chỉ một dòng](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+### [Chuyển đổi HTML sang PDF trong Java chỉ một dòng](./html-to-pdf-tutorial-convert-html-to-pdf-in-one-line/)
 Hướng dẫn nhanh cách chuyển đổi HTML sang PDF trong Java chỉ với một dòng mã, đơn giản và hiệu quả.
 ### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn Thread Pool cố định song song](./convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 Hướng dẫn cách sử dụng Fixed Thread Pool để chuyển đổi HTML sang PDF đồng thời trong Java, tối ưu hiệu suất và tài nguyên.
@@ -266,9 +314,10 @@ Hướng dẫn chi tiết cách chuyển đổi SVG sang các định dạng kh�
 Hướng dẫn sử dụng Fixed Thread Pool trong Java để chuyển đổi HTML sang PDF hiệu quả với Aspose.HTML, bao gồm cấu hình và ví dụ thực tế.
 ### [Hướng dẫn HTML sang PDF: Chuyển đổi trang web sang PDF với Java](./html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 Hướng dẫn chi tiết cách chuyển đổi các trang web HTML sang PDF trong Java bằng Aspose.HTML, với các bước thực hành dễ hiểu.
-
 ### [Trích xuất âm thanh từ HTML – Cách trích xuất phương tiện và video](./extract-audio-from-html-how-to-extract-media-and-video/)
 Hướng dẫn cách trích xuất âm thanh và video từ tệp HTML bằng Aspose.HTML cho Java.
+### [Cách chuyển đổi HTML sang PDF trong C# – hướng dẫn từng bước](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong C# bằng Aspose.HTML, từng bước một.
 
 ### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn nhanh Aspose.HTML](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
 Hướng dẫn nhanh cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML.
@@ -279,7 +328,7 @@ Hướng dẫn chi tiết cách nhúng phông chữ vào PDF khi chuyển đổi
 ### [Tạo DOCX từ HTML – Hướng dẫn Java chuyển đổi HTML sang DOCX](./create-docx-from-html-java-guide-to-convert-html-to-docx/)
 Hướng dẫn cách chuyển đổi HTML sang DOCX trong Java bằng Aspose.HTML, tạo tài liệu Word chất lượng cao.
 
-### [Tạo PDF từ HTML trong Java – Hướng dẫn một dòng Aspose](./create-pdf-from-html-in-java-one-line-aspose-guide/)
+### [Tạo PDF từ HTML trong Java – Hướng dẫn một dòng Aspose](./create-pdf-from-html-in-java-one-line-aspose/)
 Hướng dẫn nhanh tạo PDF từ HTML chỉ với một dòng mã bằng Aspose.HTML for Java.
 
 ### [Thiết lập tỷ lệ pixel thiết bị trong Java – Chuyển đổi HTML sang di động](./set-device-pixel-ratio-in-java-convert-html-to-mobile/)
@@ -362,6 +411,68 @@ Hướng dẫn thực hiện chuyển đổi HTML sang PDF đồng thời bằng
 
 ### [Nhúng phông chữ vào PDF – Hướng dẫn Java hoàn chỉnh sử dụng Aspose HTML](./embed-fonts-in-pdf-complete-java-guide-using-aspose-html/)
 Hướng dẫn chi tiết cách nhúng phông chữ vào PDF trong Java bằng Aspose.HTML, đảm bảo văn bản hiển thị chính xác trên mọi thiết bị.
+
+### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn Thread Pool song song](./convert-html-to-pdf-in-java-parallel-thread-pool-guide/)
+Hướng dẫn cách chuyển đổi HTML sang PDF trong Java bằng Thread Pool để thực hiện song song, tăng hiệu suất.
+
+### [Hướng dẫn html to pdf – Chuyển đổi HTML sang PDF với Aspose trong Java](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-in-java/)
+Tìm hiểu cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML, tạo PDF chất lượng cao nhanh chóng và dễ dàng.
+
+### [Hướng dẫn html to pdf – Chuyển đổi HTML sang PDF trong Java từng bước](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/)
+Hướng dẫn chi tiết từng bước để chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML, bao gồm cấu hình và tùy chỉnh.
+
+### [Chuyển đổi Markdown sang PDF trong Java – Hướng dẫn chi tiết từng bước](./convert-markdown-to-pdf-in-java-full-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tài liệu Markdown sang PDF trong Java bằng Aspose.HTML, bao gồm cấu hình và tùy chỉnh.
+
+### [Cách nhúng phông chữ PDF trong Java – Hướng dẫn đầy đủ](./how-to-embed-fonts-pdf-in-java-complete-guide/)
+Hướng dẫn chi tiết cách nhúng phông chữ vào PDF trong Java bằng Aspose.HTML, đảm bảo tài liệu hiển thị đúng ký tự và định dạng.
+
+### [Chuyển đổi HTML sang PDF với Java – Hướng dẫn xử lý song song hàng loạt](./convert-html-to-pdf-with-java-parallel-batch-guide/)
+
+### [Sử dụng toàn bộ lõi CPU cho chuyển đổi HTML‑to‑PDF hàng loạt song song](./use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/)
+Hướng dẫn cách tận dụng đa lõi CPU để thực hiện chuyển đổi HTML sang PDF hàng loạt một cách song song, tăng tốc độ xử lý.
+
+### [Chuyển đổi HTML sang PDF: Trình chuyển đổi một dòng Aspose](./html-to-pdf-tutorial-one-line-aspose-converter/)
+Hướng dẫn nhanh cách chuyển đổi HTML sang PDF chỉ với một dòng mã sử dụng Aspose.HTML for Java.
+
+### [Hướng dẫn html to pdf: Chuyển đổi HTML sang PDF trong Java](./html-to-pdf-tutorial-convert-html-to-pdf-in-java/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
+### [Tạo tài liệu PDF/A-2b với Aspose HTML cho Java – Hướng dẫn đầy đủ](./create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/)
+Hướng dẫn chi tiết cách tạo tài liệu PDF/A‑2b bằng Aspose.HTML for Java, bao gồm các tùy chọn lưu và tuân thủ tiêu chuẩn PDF/A.
+
+### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn xử lý song song](./convert-html-to-pdf-in-java-parallel-batch-guide/)
+Hướng dẫn chuyển đổi HTML sang PDF trong Java bằng cách xử lý hàng loạt song song, tăng tốc độ và hiệu suất.
+
+### [Chuyển đổi HTML sang Markdown trong Java – Hướng dẫn chi tiết từng bước](./aspose-html-to-markdown-in-java-complete-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang Markdown trong Java bằng Aspose.HTML, bao gồm các tùy chọn và ví dụ thực tế.
+
+### [Chuyển đổi HTML sang DOCX với Aspose – Hướng dẫn Java html sang docx](./convert-html-to-docx-with-aspose-java-html-to-docx-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang DOCX trong Java bằng Aspose.HTML, tạo tài liệu DOCX chất lượng cao từ nội dung web.
+
+### [Tạo PDF từ Markdown trong Java – Hướng dẫn chi tiết từng bước](./create-pdf-from-markdown-in-java-full-step-by-step-guide/)
+Hướng dẫn chi tiết cách tạo PDF từ tệp Markdown trong Java bằng Aspose.HTML, bao gồm các bước cấu hình và tùy chỉnh.
+
+### [Tạo PDF từ HTML trong Java – Hướng dẫn đầy đủ Aspose.HTML](./create-pdf-from-html-in-java-full-aspose-html-guide/)
+Hướng dẫn chi tiết cách tạo PDF từ HTML trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
+### [Chuyển đổi trang web sang PDF trong Java – Hướng dẫn Aspose HTML](./convert-webpage-to-pdf-in-java-aspose-html-guide/)
+Hướng dẫn chi tiết cách chuyển đổi một trang web thành PDF trong Java bằng Aspose.HTML, bao gồm các tùy chọn cấu hình và ví dụ thực tế.
+
+### [Cách chuyển đổi tệp HTML sang PDF trong C# – Hướng dẫn từng bước](./how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML sang PDF trong C# bằng Aspose.HTML, bao gồm các bước cấu hình và tối ưu.
+
+### [Chuyển đổi mẫu HTML với Aspose – hướng dẫn từng bước](./convert-html-template-with-aspose-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi mẫu HTML sang các định dạng bằng Aspose trong Java.
+
+### [Aspose HTML sang PDF trong Java – Hướng dẫn chi tiết từng bước](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
+### [Cách theo dõi một hướng dẫn HTML PDF trong Java bằng Aspose.HTML](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
+Hướng dẫn cách thực hiện tutorial HTML‑PDF trong Java bằng Aspose.HTML một cách dễ dàng.
+### [Cách tạo PDF từ HTML trong Java – hướng dẫn từng bước](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Hướng dẫn chi tiết từng bước để tạo PDF từ HTML trong Java bằng Aspose.HTML, bao gồm cấu hình và tối ưu chất lượng.
+
+### [Cách tạo PDF từ HTML trong Java bằng Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Cách tạo PDF từ HTML trong Java với Aspose.HTML – hướng dẫn toàn diện chỉ cho bạn cách chuyển đổi HTML sang PDF, bao gồm html sang pdf java và tạo PDF từ HTML.
 
 ## Câu hỏi thường gặp
 

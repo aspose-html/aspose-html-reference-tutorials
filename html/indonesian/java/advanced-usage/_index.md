@@ -183,6 +183,28 @@ Pelajari cara mengatur header User-Agent khusus saat mengeksekusi JavaScript men
 ### [Cara Menggunakan Executor di Java – Panduan Fixed Thread Pool](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Pelajari cara menggunakan Executor dengan Fixed Thread Pool di Java untuk mengelola tugas secara efisien.
 
+### [Mengonversi EPUB ke DOCX di Java – Panduan Lengkap Langkah demi Langkah](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Pelajari cara mengonversi file EPUB menjadi DOCX menggunakan Aspose.HTML untuk Java dengan contoh kode lengkap.
+
+### [Mengonversi SVG ke AVIF dengan Java – Panduan Lengkap Langkah demi Langkah](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Pelajari cara mengonversi file SVG menjadi format gambar AVIF menggunakan Aspose.HTML untuk Java dengan contoh kode lengkap.
+
+### [Atur DPI Perangkat Aspose di Java – Panduan Sandbox Lengkap](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+
+### [XPath dengan Namespace di Java – Panduan Lengkap Memilih Elemen SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Pelajari cara menggunakan XPath dengan namespace di Java untuk memilih elemen SVG secara akurat.
+
+### [Jalankan JavaScript di Java – Panduan Lengkap Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Pelajari cara mengeksekusi kode JavaScript dalam aplikasi Java menggunakan Aspose.HTML secara menyeluruh.
+
+### [Mengaktifkan Eksekusi JavaScript Aspose – Panduan Lengkap Java](./enable-javascript-execution-aspose-complete-java-guide/)
+Pelajari cara mengaktifkan eksekusi JavaScript dalam aplikasi Java menggunakan Aspose.HTML secara menyeluruh.
+
+### [Buat sandbox untuk HTML di Java – Panduan Lengkap Langkah‑per‑Langkah](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+
+### [Menjalankan JavaScript di Java Menggunakan Aspose.HTML – Panduan Lengkap](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Panduan lengkap mengeksekusi JavaScript di dalam aplikasi Java menggunakan Aspose.HTML untuk Java.
+
 ---
 
 **Terakhir Diperbarui:** 2025-11-29  
@@ -197,6 +219,8 @@ Pelajari cara menggunakan Executor dengan Fixed Thread Pool di Java untuk mengel
 
 ### [Ekstrak HTML dari MHTML – Panduan Lengkap Java](./extract-html-from-mhtml-complete-java-guide/)
 Pelajari cara mengekstrak konten HTML dari file MHTML menggunakan Aspose.HTML untuk Java dalam panduan lengkap ini.
+
+### [Menjalankan JavaScript di Java menggunakan Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
 
 ---
 

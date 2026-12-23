@@ -105,6 +105,8 @@ Konfiguracja środowiska jest fundamentem udanych projektów **convert HTML to P
 ### [Konfiguruj Runtime Service w Aspose.HTML for Java](./configure-runtime-service/)
 ### [Wdroż sandboxing w Aspose.HTML for Java](./implement-sandboxing/)
 ### [Ustaw własny arkusz stylów w Aspose.HTML for Java](./set-user-style-sheet/)
+### [Ustaw niestandardowy agent użytkownika i wymiary ekranu w Aspose.HTML for Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Dowiedz się, jak ustawić własny agent użytkownika oraz wymiary ekranu w Aspose.HTML for Java, aby kontrolować renderowanie stron podczas konwersji.
 ### [Utwórz sandbox Aspose HTML – Kompletny przewodnik Java](./create-aspose-html-sandbox-complete-java-guide/)
 ### [Pobierz wersję biblioteki w Javie – szybki przewodnik wyświetlania wersji](./get-library-version-in-java-quick-guide-to-show-library-vers/)
 Dowiedz się, jak szybko uzyskać i wyświetlić wersję biblioteki Aspose.HTML w Javie.

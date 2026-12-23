@@ -118,6 +118,8 @@ Learn how to implement sandboxing in Aspose.HTML for Java to securely control sc
 
 ### [Set User Style Sheet in Aspose.HTML for Java](./set-user-style-sheet/)
 Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing your document styling and converting HTML to PDF with ease.
+### [Установить пользовательский агент и размеры экрана в Aspose.HTML для Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Узнайте, как задать пользовательский агент и размеры экрана в Aspose.HTML for Java.
 ### [Создание песочницы Aspose HTML – Полное руководство Java](./create-aspose-html-sandbox-complete-java-guide/)
 Подробный пошаговый гид по созданию безопасной песочницы Aspose HTML в Java для изоляции выполнения скриптов.
 ### [Получить версию библиотеки в Java – Быстрое руководство по отображению версии библиотеки](./get-library-version-in-java-quick-guide-to-show-library-vers/)

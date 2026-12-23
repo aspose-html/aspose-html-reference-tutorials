@@ -193,6 +193,30 @@ weight: 20
 ### [كيفية استخدام Executor في Java – دليل مجموعة الخيوط الثابتة](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 تعلم كيفية استخدام Executor لإنشاء مجموعة خيوط ثابتة في Java لإدارة المهام المتزامنة بفعالية.
 
+### [تحويل EPUB إلى DOCX في Java – دليل كامل خطوة بخطوة](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+تعلم كيفية تحويل ملفات EPUB إلى مستندات DOCX باستخدام Aspose.HTML for Java خطوة بخطوة.
+
+### [تحويل SVG إلى AVIF باستخدام Java – دليل كامل خطوة بخطوة](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+تعلم كيفية تحويل ملفات SVG إلى تنسيق AVIF عالي الجودة باستخدام Aspose.HTML for Java خطوة بخطوة.
+
+### [ضبط DPI للجهاز باستخدام Aspose في Java – دليل شامل في Sandbox](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+تعلم كيفية ضبط DPI للجهاز عند تحويل HTML إلى PDF/XPS باستخدام Aspose.HTML for Java في بيئة Sandbox.
+
+### [XPath مع مساحات الأسماء في Java – دليل كامل لاختيار عناصر SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+تعلم كيفية استخدام XPath مع مساحات الأسماء في Java لاختيار ومعالجة عناصر SVG بدقة في مستندات HTML.
+
+### [تنفيذ JavaScript في Java – دليل Aspose.HTML الكامل](./execute-javascript-in-java-complete-aspose-html-guide/)
+تعلم كيفية تشغيل كود JavaScript داخل تطبيقات Java باستخدام Aspose.HTML خطوة بخطوة.
+
+### [تمكين تنفيذ JavaScript Aspose – دليل Java كامل](./enable-javascript-execution-aspose-complete-java-guide/)
+تعلم كيفية تمكين تنفيذ JavaScript باستخدام Aspose في Java من خلال دليل شامل.
+
+### [إنشاء بيئة عزل لـ HTML في Java – دليل شامل خطوة بخطوة](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+تعلم كيفية إنشاء بيئة sandbox لمعالجة HTML في Java باستخدام Aspose.HTML خطوة بخطوة.
+
+### [تنفيذ JavaScript في Java باستخدام Aspose.HTML – دليل شامل](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+تعلم كيفية تنفيذ جافا سكريبت داخل تطبيقات Java باستخدام Aspose.HTML في دليل شامل خطوة بخطوة.
+
 ---
 
 **آخر تحديث:** 2025-11-29  
@@ -207,6 +231,9 @@ weight: 20
 
 ### [استخراج HTML من MHTML – دليل Java الكامل](./extract-html-from-mhtml-complete-java-guide/)
 تعلم كيفية استخراج محتوى HTML من ملفات MHTML باستخدام Aspose.HTML for Java خطوة بخطوة.
+
+### [تنفيذ JavaScript في Java باستخدام Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+تعلم كيفية تشغيل كود JavaScript داخل تطبيقات Java باستخدام Aspose.HTML.
 
 ---
 

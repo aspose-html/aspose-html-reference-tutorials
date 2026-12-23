@@ -41,7 +41,7 @@ Ha már megtanulta a HTML-dokumentumszerkesztés alapjait, ideje feljebb lépni!
 
 ## Inline és belső CSS hozzáadása
 
-Néha a stílusokat közvetlenül a HTML-dokumentumban kell alkalmazni. Itt jön képbe az inline és a belső CSS. Az inline és a belső CSS hozzáadásával kapcsolatos oktatóanyagok tökéletesek azok számára, akik gyors és egyszerű stílusmegoldásokat keresnek. Képzelje el ezt: olyan dokumentumon dolgozik, amely speciális stílust igényel, és azt szeretné alkalmazni anélkül, hogy ez más dokumentumokat érintene. Az Inline és a belső CSS lehetővé teszi ezt. Akár egy kis projekten, akár egy nagyszabású alkalmazáson dolgozik, ezek az útmutatók segítenek a munka hatékony elvégzésében.[Olvass tovább](./add-inline-css-html-documents/) és[Olvass tovább](./implement-internal-css-html-documents/)
+Néha a stílusokat közvetlenül a HTML-dokumentumban kell alkalmazni. Itt jön képbe az inline és a belső CSS. Az inline és a belső CSS hozzáadásával kapcsolatos oktatóanyagok tökéletesek azok számára, akik gyors és egyszerű stílusmegoldásokat keresnek. Képzelje el ezt: olyan dokumentumon dolgozik, amely speciális stílust igényel, és azt szeretné alkalmazni anélkül, hogy ez más dokumentumokat érintene. Az Inline és a belső CSS lehetővé teszi ezt. Akár egy kis projekten, akár egy nagyszabású alkalmazáson dolgozik, ezek a útmutatók segítenek a munka hatékony elvégzésében.[Olvass tovább](./add-inline-css-html-documents/) és[Olvass tovább](./implement-internal-css-html-documents/)
 
 ## HTML-dokumentumok szerkesztése az Aspose.HTML for Java oktatóanyagokban
 ### [Szerkessze a HTML-dokumentumfát az Aspose.HTML for Java-ban](./edit-html-document-tree/)
@@ -77,7 +77,18 @@ Ismerje meg, hogyan oldhatja fel automatikusan a zárakat Java-ban a szálbiztos
 
 ### [HTML kinyerése Java-ban – Szöveg kinyerése és szavak kiemelése](./how-to-extract-html-in-java-extract-text-highlight-words/)
 Ismerje meg, hogyan nyerhet ki HTML-t Java-ban, szöveget és kiemelheti a szavakat egy egyszerű, lépésről lépésre útmutatóval.
+
+### [Elem attribútum lekérése Java – Teljes útmutató az SVG kiválasztáshoz és XPath-hez](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Fedezze fel, hogyan kérheti le az elem attribútumait Java-ban, SVG kiválasztással és XPath használatával.
+### [JavaScript futtatása HTML-ben az Aspose.HTML for Java segítségével – Teljes útmutató](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+Ismerje meg, hogyan futtathat JavaScript kódot HTML-dokumentumokban az Aspose.HTML for Java segítségével, lépésről lépésre útmutató.
+### [HTML sablon betöltése Java – Teljes Aspose.HTML útmutató](./load-html-template-java-complete-aspose-html-guide/)
+Ismerje meg, hogyan tölthet be HTML sablonokat Java-ban az Aspose.HTML segítségével, lépésről lépésre útmutatóval.
+### [Hogyan változtassuk meg a háttérszínt JavaScript-ben Java-val](./how-to-change-background-color-javascript-using-java/)
+Ismerje meg, hogyan módosíthatja a HTML elemek háttérszínét JavaScript kóddal Java környezetben.
+
 ### [Hogyan manipuláljuk a DOM-ot Java-val az Aspose.HTML használatával](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Tanulja meg, hogyan manipulálja a DOM-ot Java-val, és hogyan hajtson végre JavaScriptet Java-ban a dinamikus HTML feldolgozáshoz az Aspose.HTML segítségével.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

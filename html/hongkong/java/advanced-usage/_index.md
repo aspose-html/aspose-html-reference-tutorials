@@ -196,6 +196,27 @@ A: 不需要。單一的 Aspose.HTML for Java 授權即涵蓋所有輸出格式�
 ### [如何在 Java 中使用 Executor – 固定執行緒池指南](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 了解如何使用 Java Executor 建立固定大小的執行緒池，以提升併發效能並有效管理資源。
 
+### [使用 Java 將 EPUB 轉換為 DOCX – 完整步驟指南](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+說明如何使用 Aspose.HTML for Java 將 EPUB 電子書轉換為 DOCX 文件，涵蓋完整程式碼示例與設定說明。
+
+### [使用 Aspose.HTML for Java 將 SVG 轉換為 AVIF – 完整步驟指南](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+
+### [在 Java 中設定裝置 DPI – 完整沙盒指南](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+
+### [XPath 與命名空間於 Java – 完整指南：選取 SVG 元素](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+
+### [在 Java 中執行 JavaScript – 完整 Aspose.HTML 指南](./execute-javascript-in-java-complete-aspose-html-guide/)
+本指南說明如何在 Java 應用程式中使用 Aspose.HTML 執行 JavaScript，涵蓋 Rhino、Nashorn 與 GraalVM 等引擎。
+
+### [啟用 JavaScript 執行 Aspose – 完整 Java 指南](./enable-javascript-execution-aspose-complete-java-guide/)
+完整指南說明如何在 Aspose.HTML for Java 中啟用 JavaScript 執行，涵蓋設定、範例與最佳實踐。
+
+### [在 Java 中建立 HTML 沙盒 – 完整步驟指南](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+說明如何在 Java 環境中使用 Aspose.HTML 建立安全的 HTML 沙盒，完整步驟指引。
+
+### [在 Java 中使用 Aspose.HTML 執行 JavaScript – 完整指南](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+學習如何透過 Aspose.HTML for Java 在 Java 環境中執行 JavaScript 程式碼，涵蓋設定與範例。
+
 ---
 
 **最後更新日期：** 2025-11-29  
@@ -210,6 +231,8 @@ A: 不需要。單一的 Aspose.HTML for Java 授權即涵蓋所有輸出格式�
 
 ### [從 MHTML 提取 HTML – 完整 Java 指南](./extract-html-from-mhtml-complete-java-guide/)
 學習如何使用 Aspose.HTML for Java 從 MHTML 檔案中提取原始 HTML 內容，完整步驟與範例代碼。
+
+### [使用 Aspose.HTML 在 Java 中執行 JavaScript](./execute-javascript-in-java-using-aspose-html/)
 
 ---
 

@@ -76,9 +76,18 @@ Aprenda a remover scripts de documentos HTML em Java com Aspose.HTML. Guia passo
 Aprenda a realçar trechos de HTML substituindo texto por tags <mark> usando Aspose.HTML para Java.
 ### [Liberação automática de bloqueio em Java – Tutorial de edição HTML thread‑safe](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
 Aprenda como liberar bloqueios automaticamente ao editar HTML de forma segura em ambientes multithread com Aspose.HTML para Java.
-### [Como manipular o DOM com Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
-Aprenda a manipular o DOM em Java com Aspose.HTML através de um guia passo a passo.
+### [Executar JavaScript em HTML com Aspose.HTML para Java – Guia Completo](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+Aprenda a executar scripts JavaScript em documentos HTML usando Aspose.HTML para Java com este guia passo a passo.
+### [Carregar modelo HTML Java – Guia completo do Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
+Aprenda a carregar e usar modelos HTML em Java com Aspose.HTML, passo a passo, para gerar documentos dinâmicos.
+### [Como mudar a cor de fundo em JavaScript usando Java](./how-to-change-background-color-javascript-using-java/)
+Aprenda a alterar a cor de fundo usando JavaScript em projetos Java com Aspose.HTML.
 
+### [Obter Atributo de Elemento em Java – Guia Completo para Seleção SVG e XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Aprenda a obter atributos de elementos SVG usando Java, com seleção avançada via XPath neste guia completo.
+
+### [Como manipular o DOM com Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Aprenda como manipular o DOM com Java e como executar JavaScript em Java para processamento dinâmico de HTML com Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

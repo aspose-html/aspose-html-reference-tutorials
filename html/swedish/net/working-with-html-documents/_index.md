@@ -46,6 +46,9 @@ Lär dig spara HTML i C# med en anpassad resurs‑hanterare och generera komplet
 ### [Hur man sparar HTML – Komplett guide för Aspose HTMLDocument](./how-to-save-html-aspose-htmldocument-complete-guide/)
 
 Lär dig spara HTML med Aspose HTMLDocument och skapa kompletta HTML‑filer programatiskt.
+### [Hur man sparar HTML i C# – Komplett guide med anpassad output‑lagring](./how-to-save-html-in-c-complete-guide-with-custom-output-stor/)
+
+Lär dig spara HTML i C# med en anpassad output‑lagring och generera kompletta HTML‑filer programatiskt.
 
 ### [Hur du gör rubriker fetstil med CSS & C# – Komplett steg‑för‑steg‑guide](./how-to-bold-heading-with-css-c-complete-step-by-step-guide/)
 
@@ -79,6 +82,27 @@ Lär dig skapa HTML-dokument i C# med en anpassad resurs‑hanterare och generer
 ### [Skapa Zip‑arkiv för HTML – Komplett C#‑guide](./create-zip-archive-for-html-complete-c-guide/)
 
 Lär dig hur du skapar ett zip‑arkiv för HTML‑filer med C# i en komplett steg‑för‑steg‑guide.
+
+### [Spara HTML till Zip – Komplett C#‑guide för minnesarkiv](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
+
+### [Skapa ett HTML-dokument i minnet med Aspose.HTML – Komplett guide](./create-in-memory-html-document-with-aspose-html-complete-gui/)
+
+Lär dig hur du skapar HTML-dokument helt i minnet med Aspose.HTML utan att skriva till disk.
+
+### [Ladda HTML‑sträng i C# – komplett guide med anpassad hanterare](./load-html-string-in-c-complete-guide-with-custom-handler/)
+
+Lär dig hur du laddar HTML‑strängar i C# med en anpassad hanterare för smidig bearbetning.
+
+### [Skapa en anpassad resurs‑hanterare i C# för HTML‑laddning](./create-custom-resource-handler-in-c-for-html-loading/)
+
+Lär dig skapa en anpassad resurs‑hanterare i C# för att ladda HTML‑dokument.
+### [Hur man använder HtmlSaveOptions i C# med Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
+
+Lär dig hur du använder HtmlSaveOptions för att spara HTML med anpassade inställningar i C#.
+
+### [Hur man laddar HTML-dokument från fil med Aspose.HTML i C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
+
+Lär dig hur du laddar ett HTML‑dokument från en fil med Aspose.HTML i C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -174,6 +174,21 @@ Aspose.HTML for Java kullanarak SVG dosyalarını PNG'ye dönüştürürken DPI 
 Aspose.HTML for Java kullanarak Java içinde JavaScript çalıştırırken özel bir User-Agent belirlemeyi öğrenin.
 ### [Java’da Executor Kullanımı – Sabit İş Parçacığı Havuzu Rehberi](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Java’da Executor ve sabit iş parçacığı havuzu kullanarak çoklu görevleri verimli bir şekilde yönetmeyi öğrenin.
+### [Java’da EPUB’u DOCX’e Dönüştürme – Tam Adım Adım Kılavuz](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Aspose.HTML for Java kullanarak EPUB dosyalarını DOCX formatına dönüştürmeyi adım adım öğrenin.
+### [SVG'yi AVIF'e Dönüştürme – Java ile Tam Adım Adım Kılavuz](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+### [Aspose ile Java’da cihaz DPI ayarlama – Tam Sandbox Kılavuzu](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Aspose.HTML for Java kullanarak cihaz DPI değerini nasıl ayarlayacağınızı ve sandbox ortamında tam bir örnekle nasıl uygulayacağınızı öğrenin.
+### [Java’da namespace’li XPath – SVG Öğelerini Seçme Tam Kılavuzu](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Java’da namespace içeren XPath ifadeleriyle SVG öğelerini nasıl seçeceğinizi adım adım öğrenin.
+### [Java’da JavaScript Çalıştırma – Tam Aspose.HTML Kılavuzu](./execute-javascript-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java kullanarak Java içinde JavaScript kodu çalıştırmayı ve entegrasyonu öğrenin.
+### [Aspose ile JavaScript Çalıştırma – Tam Java Kılavuzu](./enable-javascript-execution-aspose-complete-java-guide/)
+Aspose.HTML for Java kullanarak Java içinde JavaScript kodunu çalıştırmayı ve tam kontrol sağlamayı öğrenin.
+### [Java’da HTML için sandbox oluşturma – Tam Adım‑Adım Kılavuz](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java kullanarak HTML sandbox'ı oluşturmayı, izole ortamda çalıştırmayı ve güvenli test senaryoları geliştirmeyi öğrenin.
+### [Java’da JavaScript Çalıştırma – Tam Kılavuz](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Aspose.HTML for Java kullanarak Java içinde JavaScript kodu çalıştırmayı ve tam entegrasyonu öğrenin.
 
 ---
 
@@ -221,6 +236,9 @@ Aspose.HTML for Java ile Java uygulamalarında JavaScript çalıştırmayı ve e
 Aspose.HTML for Java Sandbox ortamını kullanarak HTML dosyalarını güvenli bir şekilde PDF'ye dönüştürmeyi öğrenin.
 ### [Java’da Betik Çalıştırmayı Etkinleştirme – Tam Aspose.HTML Rehberi](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Aspose.HTML for Java kullanarak Java ortamında betik yürütmeyi nasıl etkinleştireceğinizi ve güvenli bir şekilde çalıştıracağınızı öğrenin.
+
+### [Java’da JavaScript Çalıştırma – Aspose.HTML Kullanarak](./execute-javascript-in-java-using-aspose-html/)
+Aspose.HTML for Java ile Java’da JavaScript yürütme ve entegrasyon adımlarını keşfedin.
 
 ---
 

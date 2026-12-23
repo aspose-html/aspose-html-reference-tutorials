@@ -36,16 +36,12 @@ url: /ar/java/css-html-form-editing/
 ### [تحديد العنصر حسب الفئة في Java – دليل شامل خطوة بخطوة](./select-element-by-class-in-java-complete-how-to-guide/)
 تعلم كيفية اختيار عناصر HTML باستخدام الفئة في Java باستخدام Aspose.HTML خطوة بخطوة.
 ### [كيفية قراءة CSS في Java – دليل شامل مع Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
+### [كيفية قراءة CSS من HTML باستخدام Aspose.HTML في Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+تعلم كيفية استخراج ملفات CSS من مستندات HTML برمجيًا باستخدام Aspose.HTML في Java.
 ### [تحليل HTML باستخدام Java: استخراج خاصية CSS والحصول على حجم الخط](./parse-html-with-java-extract-css-property-and-get-font-size/)
 تعلم كيفية استخراج خاصية CSS مثل حجم الخط من مستندات HTML برمجيًا باستخدام Aspose.HTML for Java.
 ### [كيفية الاستعلام عن HTML في Java – تحميل HTML، محدد CSS، واستخراج العناوين](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 تعلم كيفية تحميل مستند HTML واستخدام محددات CSS لاستخراج العناوين باستخدام Aspose.HTML for Java.
-
-
-
-
-
-
 
 ### [الحصول على النمط المحسوب في Java – استخراج لون الخلفية من HTML](./get-computed-style-java-extract-background-color-from-html/)
 تعلم كيفية استخراج لون الخلفية من عناصر HTML باستخدام أسلوب GetComputedStyle في Aspose.HTML for Java.
@@ -99,10 +95,29 @@ url: /ar/java/css-html-form-editing/
 تعرف على كيفية استخراج CSS من HTML باستخدام Aspose.HTML لـ Java في هذا الدليل الشامل خطوة بخطوة.
 ### [كيفية قراءة CSS في Java – دليل Aspose.HTML الكامل](./how-to-read-css-in-java-complete-aspose-html-guide/)
 
-### [كيفية قراءة CSS واستخراج لون الخلفية من ملف HTML في Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+### [الحصول على قيمة خاصية CSS في Java – دليل شامل مع Aspose.HTML](./get-css-property-value-in-java-complete-guide-with-aspose-ht/)
+### [تحديد عنصر HTML حسب الفئة في Java – دليل شامل](./select-html-element-by-class-in-java-complete-guide/)
+تعلم كيفية اختيار عناصر HTML باستخدام الفئة في Java باستخدام Aspose.HTML في دليل شامل ومفصل.
+### [محدد CSS للزر غير المعطل – دليل تحليل HTML في Java](./css-selector-not-disabled-button-java-html-parsing-guide/)
+تعلم كيفية اختيار الأزرار غير المعطلة باستخدام محددات CSS في Java مع Aspose.HTML خطوة بخطوة.
+### [كيفية الحصول على النمط المحسوب في Java – دليل برمجة كامل](./how-to-get-computed-style-java-complete-programming-guide/)
+تعرف على كيفية استخراج النمط المحسوب لعناصر HTML باستخدام Aspose.HTML for Java في هذا الدليل الشامل خطوة بخطوة.
+### [الحصول على النمط المحسوب في Java – دليل شامل لاستخراج CSS](./get-computed-style-java-complete-guide-to-css-extraction/)
+تعرف على كيفية الحصول على النمط المحسوب باستخدام Aspose.HTML لـ Java لاستخراج خصائص CSS بدقة.
+### [الحصول على خلفية CSS في Java – دليل Aspose.HTML الكامل](./get-css-background-in-java-complete-aspose-html-guide/)
+### [كيفية استخدام CSS في Java – تحميل HTML، عد الروابط وتقييم XPath](./how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+تعلم كيفية تحميل مستند HTML، استخدام CSS، عد الروابط وتطبيق تعبيرات XPath باستخدام Aspose.HTML لـ Java.
+### [نمط العنصر المحسوب في Java – دليل شامل لـ Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
+اكتشف كيفية الحصول على الأنماط المحسوبة للعناصر في Java باستخدام Aspose.HTML وتطبيقها في تطبيقاتك.
+### [الحصول على النمط المحسوب في Java – تصحيح شبكة CSS باستخدام Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+### [الحصول على قيمة عرض العنصر في Java – دليل Aspose HTML Sandbox](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+### [كيفية الحصول على CSS من عنصر HTML في Java – دليل شامل](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+
+### [كيفية قراءة CSS واستخراج لون الخلفية من ملف HTML باستخدام Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+كيفية قراءة CSS في جافا واستخراج لون الخلفية من عنصر. تعلم تحليل ملف HTML، الحصول على نمط العنصر، وقراءة لون الخلفية.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

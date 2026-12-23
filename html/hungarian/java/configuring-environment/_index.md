@@ -103,6 +103,10 @@ Ismerd meg, hogyan állítható be a felhasználói ügynök a fej nélküli HTM
 **HTML címének kinyerése Java-ban – Teljes sandbox útmutató**  
 Ismerd meg, hogyan nyerheted ki a HTML címét Java-ban biztonságos sandbox környezetben.
 
+### [Egyéni felhasználói ügynök és képernyőméretek beállítása az Aspose.HTML for Java-ban](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+
+**Ismerd meg, hogyan állítható be egyedi felhasználói ügynök és a képernyő mérete az Aspose.HTML for Java-ban a pontos rendereléshez.**
+
 ---
 
 **Last Updated:** 2025-12-03  

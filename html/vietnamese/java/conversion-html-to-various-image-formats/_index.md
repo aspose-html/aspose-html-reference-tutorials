@@ -87,11 +87,12 @@ Sử dụng Aspose.HTML for Java đơn giản hoá việc chuyển đổi tài l
 ## Chuyển đổi - Hướng dẫn HTML sang Các Định dạng Hình ảnh Khác nhau
 ### [Converting HTML to BMP](./convert-html-to-bmp/)
 ### [Converting HTML to GIF](./convert-html-to-gif/)
+Tìm hiểu cách convert HTML to GIF trong Java bằng Aspose.HTML. Một hướng dẫn chi tiết từng bước cho việc chuyển đổi HTML‑to‑GIF hiệu quả.
+### [Tạo gif động từ svg – Hướng dẫn Java từng bước](./create-animated-gif-from-svg-step-by-step-java-guide/)
+Hướng dẫn từng bước tạo GIF động từ tệp SVG bằng Aspose.HTML for Java, bao gồm mã mẫu và tùy chọn cấu hình.
 ### [Converting HTML to JPEG](./convert-html-to-jpeg/)
 ### [Converting HTML to PNG](./convert-html-to-png/)
 Tìm hiểu cách convert HTML to PNG trong Java với Aspose.HTML. Một hướng dẫn toàn diện với các bước chi tiết.
-### [Cách chuyển đổi SVG sang PNG trong Java bằng Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
-Hướng dẫn chi tiết cách chuyển đổi tệp SVG sang PNG trong Java bằng Aspose.HTML, bao gồm các bước cấu hình và mã mẫu.
 ### [Cách render HTML sang PNG trong Java – Hướng dẫn đầy đủ](./how-to-render-html-to-png-in-java-complete-guide/)
 ### [Cách render HTML sang PNG với viewport tùy chỉnh](./how-to-render-html-to-png-with-custom-viewport/)
 ### [Chuyển đổi HTML sang PNG – Hướng dẫn chuyển đổi hàng loạt](./convert-html-to-png-batch-conversion-guide/)
@@ -114,6 +115,13 @@ Hướng dẫn chi tiết cách render HTML thành PNG bằng Aspose.HTML cho Ja
 ### [Render HTML sang PNG với Aspose.HTML Sandbox – Hướng dẫn Java đầy đủ](./render-html-to-png-with-aspose-html-sandbox-full-java-guide/)
 ### [Tạo PNG Độ Phân Giải Cao từ HTML – Hướng Dẫn Java Đầy Đủ](./create-high-resolution-png-from-html-complete-java-guide/)
 Hướng dẫn chi tiết cách tạo ảnh PNG độ phân giải cao từ HTML bằng Aspose.HTML for Java.
+### [Chuyển đổi HTML sang PNG trong Java – Hướng dẫn đầy đủ Aspose.HTML](./convert-html-to-png-in-java-complete-aspose-html-guide/)
+### [convert html to png – Hướng dẫn xuất hàng loạt cho Java](./convert-html-to-png-batch-export-guide-for-java/)
+Hướng dẫn xuất hàng loạt hình PNG từ HTML trong Java bằng Aspose.HTML, tối ưu cho việc xử lý nhiều tệp cùng lúc.
+### [Cách Đặt DPI Khi Chuyển Đổi HTML sang PNG – Hướng Dẫn Đầy Đủ Aspose HTML](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+Hướng dẫn chi tiết cách cấu hình DPI khi chuyển đổi HTML sang PNG bằng Aspose.HTML for Java, tối ưu chất lượng ảnh.
+### [Hướng dẫn Html sang Image: Chuyển đổi HTML sang PNG bằng Aspose](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+### [Lưu trang HTML dưới dạng PNG với Java – Hướng dẫn đầy đủ](./save-html-page-as-png-with-java-complete-guide/)
 ### [Converting HTML to TIFF](./convert-html-to-tiff/)
 Tìm hiểu cách dễ dàng convert HTML to TIFF bằng Aspose.HTML for Java. Hướng dẫn từng bước cho việc xử lý tài liệu hiệu quả.
 ### [Cách tạo thumbnail từ HTML – Hướng dẫn Java](./how-to-generate-thumbnail-from-html-java-guide/)
@@ -171,6 +179,23 @@ Hướng dẫn render HTML sang PNG trong Java với Aspose.HTML, bao gồm các
 
 ### [Render HTML sang PNG trong Java – Hướng dẫn đầy đủ Aspose.HTML](./render-html-to-png-in-java-full-aspose-html-tutorial/)
 ### [Chuyển đổi HTML sang WebP – Hướng dẫn Java đầy đủ với Aspose.HTML](./convert-html-to-webp-complete-java-aspose-html-guide/)
+
+### [Vô hiệu hoá hình ảnh bên ngoài khi render trang web sang PNG trong Java](./disable-external-images-while-rendering-webpage-to-png-in-ja/)
+### [Chuyển đổi HTML sang AVIF với Aspose.HTML – Hướng dẫn Java đầy đủ](./convert-html-to-avif-with-aspose-html-complete-java-guide/)
+### [Tạo PNG từ HTML trong Java – Hướng dẫn đầy đủ](./create-png-from-html-in-java-full-example/)
+Hướng dẫn chi tiết cách tạo ảnh PNG từ HTML trong Java bằng Aspose.HTML, bao gồm mã mẫu và các tùy chọn cấu hình.
+### [Cách render HTML – Hướng dẫn đầy đủ Aspose HTML sang PNG](./how-to-render-html-complete-aspose-html-to-png-guide/)
+### [Chuyển đổi HTML sang TIFF trong Java – Hướng dẫn lập trình đầy đủ](./convert-html-to-tiff-in-java-complete-programming-guide/)
+### [Tạo PNG từ HTML – Hướng dẫn Java đầy đủ với độ phân giải tùy chỉnh](./create-png-from-html-complete-java-guide-with-custom-resolut/)
+Hướng dẫn chi tiết cách tạo PNG từ HTML trong Java bằng Aspose.HTML, bao gồm cách thiết lập độ phân giải tùy chỉnh.
+### [Cách Chuyển Đổi SVG sang AVIF với Java – Hướng Dẫn Từng Bước](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
+### [Chuyển đổi HTML sang WebP trong Java – Hướng dẫn đầy đủ từng bước](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+### [Chuyển đổi SVG sang WebP – Hướng dẫn Java đầy đủ cho SVG động](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+### [Render HTML sang Hình ảnh trong Java – Hướng dẫn đầy đủ Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách render HTML thành hình ảnh trong Java bằng Aspose.HTML, bao gồm các bước cấu hình và ví dụ thực tế.
+
+### [Cách chuyển đổi SVG sang PNG trong Java bằng Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Chuyển đổi SVG sang PNG trong Java với Aspose HTML. Tìm hiểu cách xuất SVG thành PNG, lưu SVG dưới dạng PNG và thực hiện chuyển đổi chỉ trong vài dòng.
 
 ## Câu hỏi thường gặp
 

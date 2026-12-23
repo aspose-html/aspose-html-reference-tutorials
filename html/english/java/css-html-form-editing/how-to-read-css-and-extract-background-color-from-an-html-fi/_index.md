@@ -287,6 +287,7 @@ public class ExtractBackgroundColor {
         try {
             // 1️⃣ Load and parse the HTML.
             Document doc = loadHtml(html
+```
 
 
 ## What Should You Learn Next?

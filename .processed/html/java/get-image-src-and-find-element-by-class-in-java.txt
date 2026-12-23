@@ -1,0 +1,7 @@
+Title: Get image src and find element by class in Java
+Slug: get-image-src-and-find-element-by-class-in-java
+Category: creating-managing-html-documents
+ProcessedDate: 2026-12-19T17:08:18.935013
+SourceRepo: AI Search API
+Keywords: get image src, find element by class, read html file java, parse html with xpath, select element xpath
+PRNumber: 342

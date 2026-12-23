@@ -108,6 +108,7 @@ Lär dig hur du implementerar sandboxing i Aspose.HTML för Java för att säker
 ### [Hur man använder sandbox – Ställ in användaragents & hämta viewport‑storlek](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 ### [Set User Style Sheet in Aspose.HTML for Java](./set-user-style-sheet/)
 ### [Skapa Aspose HTML Sandbox – Komplett Java‑guide](./create-aspose-html-sandbox-complete-java-guide/)
+### [Ställ in anpassad användaragent och skärmstorlekar i Aspose.HTML för Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
 
 ### [Hämta biblioteksversion i Java – Snabbguide för att visa biblioteksversion](./get-library-version-in-java-quick-guide-to-show-library-vers/)
 Lär dig hur du snabbt visar Aspose.HTML‑bibliotekets version i Java med en enkel kodexempel.

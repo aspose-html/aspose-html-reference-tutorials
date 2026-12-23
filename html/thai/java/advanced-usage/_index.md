@@ -194,6 +194,20 @@ Aspose.HTML ให้คุณแนบ `DomMutationObserver` ไปยังโ
 
 ### [วิธีใช้ Executor ใน Java – คู่มือ Fixed Thread Pool](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 เรียนรู้วิธีสร้าง Fixed Thread Pool ด้วย Executor ใน Java เพื่อจัดการงานหลายๆ งานพร้อมกันอย่างมีประสิทธิภาพ  
+### [แปลง EPUB เป็น DOCX ใน Java – คู่มือขั้นตอนเต็ม](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+### [แปลง SVG เป็น AVIF ด้วย Java – คู่มือขั้นตอนเต็ม](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+### [ตั้งค่า DPI ของอุปกรณ์ใน Aspose ด้วย Java – คู่มือ Sandbox ฉบับสมบูรณ์](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+เรียนรู้วิธีกำหนดค่า DPI ของอุปกรณ์ใน Aspose.HTML for Java ภายใน Sandbox อย่างละเอียดเพื่อการแปลงที่แม่นยำ  
+### [XPath พร้อมเนมสเปซใน Java – คู่มือฉบับสมบูรณ์สำหรับการเลือกองค์ประกอบ SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+เรียนรู้วิธีใช้ XPath กับเนมสเปซใน Java เพื่อเลือกและจัดการองค์ประกอบ SVG อย่างแม่นยำ  
+### [ดำเนินการ JavaScript ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์](./execute-javascript-in-java-complete-aspose-html-guide/)
+เรียนรู้วิธีดำเนินการ JavaScript ภายในแอปพลิเคชัน Java ด้วย Aspose.HTML อย่างครบถ้วน  
+### [เปิดใช้งานการทำงานของ JavaScript ด้วย Aspose – คู่มือฉบับสมบูรณ์สำหรับ Java](./enable-javascript-execution-aspose-complete-java-guide/)
+เรียนรู้วิธีเปิดใช้งานการทำงานของ JavaScript ใน Aspose.HTML for Java อย่างละเอียดในคู่มือฉบับสมบูรณ์นี้  
+### [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยละเอียด](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+เรียนรู้วิธีสร้าง sandbox เพื่อประมวลผล HTML อย่างปลอดภัยใน Java ด้วย Aspose.HTML อย่างละเอียด  
+### [รัน JavaScript ใน Java ด้วย Aspose.HTML – คู่มือฉบับสมบูรณ์](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+เรียนรู้วิธีฝังและรัน JavaScript ในแอปพลิเคชัน Java ด้วย Aspose.HTML อย่างครบถ้วน  
 
 ---
 
@@ -226,6 +240,9 @@ Aspose.HTML ให้คุณแนบ `DomMutationObserver` ไปยังโ
 เรียนรู้วิธีเปิดใช้งานการดำเนินการสคริปต์ JavaScript ในแอปพลิเคชัน Java ด้วย Aspose.HTML อย่างละเอียด  
 ### [วิธีใช้ Sandbox สำหรับแปลง HTML เป็น PDF ด้วย Java – คู่มือขั้นตอนต่อขั้นตอน](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 เรียนรู้วิธีใช้ Sandbox เพื่อแปลง HTML เป็น PDF ด้วย Java อย่างละเอียดและปลอดภัย  
+
+### [การรัน JavaScript ใน Java ด้วย Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+เรียนรู้วิธีรัน JavaScript ภายในแอปพลิเคชัน Java ด้วย Aspose.HTML อย่างละเอียด  
 
 ---
 

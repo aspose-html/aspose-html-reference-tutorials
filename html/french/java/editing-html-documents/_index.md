@@ -58,8 +58,14 @@ Découvrez comment ajouter du code CSS en ligne à des documents HTML à l'aide 
 Apprenez à gérer les propriétés HTML internes et externes dans Aspose.HTML pour Java avec ce guide étape par étape, parfait pour les développeurs Web et les créateurs de contenu.
 ### [Implémenter du CSS interne dans des documents HTML avec Aspose.HTML pour Java](./implement-internal-css-html-documents/)
 Apprenez à implémenter du CSS interne dans des documents HTML à l'aide d'Aspose.HTML pour Java avec notre didacticiel simple étape par étape.
+### [Comment changer la couleur d'arrière-plan en JavaScript avec Java](./how-to-change-background-color-javascript-using-java/)
+Apprenez à modifier la couleur d'arrière-plan d'une page via JavaScript en utilisant Aspose.HTML pour Java.
 ### [Modifier le texte h1 dans un MHTML avec Java – Guide complet étape par étape](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 Apprenez à modifier le texte h1 d'un fichier MHTML en Java grâce à un guide détaillé étape par étape.
+### [Exécuter du JavaScript dans HTML avec Aspose.HTML pour Java – Guide complet](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
+Apprenez à exécuter du JavaScript dans des documents HTML à l'aide d'Aspose.HTML pour Java grâce à ce guide complet étape par étape.
+### [Charger un modèle HTML Java – Guide complet Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
+Apprenez à charger un modèle HTML en Java avec Aspose.HTML grâce à ce guide complet, étape par étape.
 
 ### [Libération automatique du verrou en Java – Tutoriel d'édition HTML thread‑safe](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
 Apprenez à libérer automatiquement les verrous lors de l'édition HTML thread‑safe avec Aspose.HTML pour Java.
@@ -73,9 +79,12 @@ Apprenez à ajouter un nœud enfant au DOM Java avec Aspose.HTML grâce à ce gu
 ### [Comment supprimer les scripts du HTML en Java – Guide complet](./how-to-remove-scripts-from-html-in-java-complete-guide/)
 ### [Comment extraire du HTML en Java – Extraire le texte et mettre en évidence les mots](./how-to-extract-html-in-java-extract-text-highlight-words/)
 Apprenez à extraire du texte HTML et à mettre en évidence des mots dans vos documents Java avec Aspose.HTML.
-### [Comment manipuler le DOM avec Java en utilisant Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
-Apprenez à manipuler le DOM des documents HTML en Java avec Aspose.HTML grâce à ce guide étape par étape.
 
+### [Obtenir l'attribut d'élément Java – Guide complet de sélection SVG et XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
+Découvrez comment récupérer les attributs d'éléments SVG en Java en utilisant XPath, avec un guide complet étape par étape.
+
+### [Comment manipuler le DOM avec Java en utilisant Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Apprenez à manipuler le DOM avec Java et à exécuter du JavaScript en Java pour le traitement dynamique du HTML avec Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -51,6 +51,16 @@ Antes de mergulharmos nas especificidades da criação e edição de documentos 
 ### [Como salvar HTML – Guia completo do Aspose HTMLDocument](./how-to-save-html-aspose-htmldocument-complete-guide/)
 ### [Criar arquivo Zip para HTML – Guia completo em C#](./create-zip-archive-for-html-complete-c-guide/)
 
+### [Salvar HTML em Zip – Guia completo em C# para arquivos em memória](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
+### [Criar Documento HTML em Memória com Aspose.HTML – Guia Completo](./create-in-memory-html-document-with-aspose-html-complete-gui/)
+### [Como salvar HTML em C# – Guia completo com armazenamento de saída personalizado](./how-to-save-html-in-c-complete-guide-with-custom-output-stor/)
+
+### [Como carregar string HTML em C# – Guia completo com manipulador personalizado](./load-html-string-in-c-complete-guide-with-custom-handler/)
+
+### [Criar manipulador de recursos personalizado em C# para carregamento de HTML](./create-custom-resource-handler-in-c-for-html-loading/)
+### [Como usar HtmlSaveOptions em C# com Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
+### [Como carregar documento HTML a partir de arquivo com Aspose.HTML em C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

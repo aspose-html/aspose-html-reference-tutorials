@@ -42,6 +42,11 @@ Hướng dẫn chi tiết cách tạo tài liệu HTML trong C# sử dụng Trì
 ### [Cách lưu HTML trong C# – Hướng dẫn chi tiết từng bước](./how-to-save-html-in-c-complete-step-by-step-guide/)
 
 Hướng dẫn chi tiết cách lưu tài liệu HTML bằng C#, bao gồm các bước thực hiện và ví dụ mã.
+### [Cách lưu HTML trong C# – Hướng dẫn đầy đủ với lưu trữ đầu ra tùy chỉnh](./how-to-save-html-in-c-complete-guide-with-custom-output-stor/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML bằng C# sử dụng bộ lưu trữ đầu ra tùy chỉnh.
+### [Tải chuỗi HTML trong C# – hướng dẫn đầy đủ với trình xử lý tùy chỉnh](./load-html-string-in-c-complete-guide-with-custom-handler/)
+
+Hướng dẫn chi tiết cách tải một chuỗi HTML trong C# bằng Aspose.HTML sử dụng trình xử lý tùy chỉnh.
 
 ### [Cách làm tiêu đề đậm bằng CSS & C# – Hướng dẫn chi tiết từng bước](./how-to-bold-heading-with-css-c-complete-step-by-step-guide/)
 
@@ -69,6 +74,18 @@ Hướng dẫn chi tiết cách tạo tài liệu HTML từ một chuỗi văn b
 Hướng dẫn chi tiết cách tạo HTML từ chuỗi trong C# bằng Memory Stream, kèm ví dụ mã và các bước thực hiện.
 ### [Cách lưu HTML – Hướng dẫn đầy đủ Aspose HTMLDocument](./how-to-save-html-aspose-htmldocument-complete-guide/)
 ### [Tạo tệp Zip cho HTML – Hướng dẫn C# đầy đủ](./create-zip-archive-for-html-complete-c-guide/)
+
+### [Lưu HTML vào Zip – Hướng dẫn C# đầy đủ cho lưu trữ trong bộ nhớ](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
+
+Hướng dẫn chi tiết cách sử dụng CSS và C# để làm tiêu đề in đậm, kèm ví dụ mã và các bước thực hiện cụ thể.
+
+### [Tạo tài liệu HTML trong bộ nhớ với Aspose.HTML – Hướng dẫn đầy đủ](./create-in-memory-html-document-with-aspose-html-complete-gui/)
+Hướng dẫn chi tiết cách tạo tài liệu HTML trong bộ nhớ bằng Aspose.HTML, kèm ví dụ mã và các bước thực hiện.
+### [Tạo trình xử lý tài nguyên tùy chỉnh trong C# để tải HTML](./create-custom-resource-handler-in-c-for-html-loading/)
+
+### [Cách sử dụng HtmlSaveOptions trong C# với Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
+
+### [Cách tải tài liệu HTML từ tệp với Aspose.HTML trong C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

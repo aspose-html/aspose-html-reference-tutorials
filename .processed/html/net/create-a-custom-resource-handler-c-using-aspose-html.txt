@@ -1,0 +1,7 @@
+Title: Create a custom resource handler c# using Aspose.Html
+Slug: create-a-custom-resource-handler-c-using-aspose-html
+Category: advanced-features
+ProcessedDate: 2026-12-23T00:11:46.605948
+SourceRepo: AI Search API
+Keywords: custom resource handler c#
+PRNumber: 345

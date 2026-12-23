@@ -173,6 +173,19 @@ Aspose.HTML for Java を使用して、SVG を PNG に変換する際に DPI を
 Aspose.HTML for Java を使って Java から JavaScript を実行し、カスタム User-Agent を設定する方法を学びます。
 ### [JavaでExecutorを使用する方法 – 固定スレッドプールガイド](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Java の Executor と固定スレッドプールの使い方をステップバイステップで解説します。
+### [Java で EPUB を DOCX に変換 – 完全ステップバイステップガイド](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Aspose.HTML for Java を使用して、EPUB ファイルを DOCX に変換する手順を詳細に解説します。
+### [Java で SVG を AVIF に変換 – 完全ステップバイステップガイド](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+### [Java で Aspose のデバイス DPI を設定 – 完全サンドボックスガイド](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Java 環境で Aspose のデバイス DPI を設定し、サンドボックス内で正確なレンダリングを実現する手順を解説します。
+### [Java における名前空間付き XPath – SVG 要素選択の完全ガイド](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+### [Java で JavaScript を実行する – 完全 Aspose.HTML ガイド](./execute-javascript-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java を使用して、Java アプリケーション内で JavaScript を実行し、動的コンテンツやロジックを統合する方法を学びます。
+### [Aspose で JavaScript 実行を有効にする – 完全 Java ガイド](./enable-javascript-execution-aspose-complete-java-guide/)
+### [Java で HTML のサンドボックスを作成 – 完全ステップバイステップガイド](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java を使用して、HTML のサンドボックス環境を構築し、コードの安全な実行とテスト方法を学びます。
+### [Execute JavaScript in Java Using Aspose.HTML – Complete Guide](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Aspose.HTML for Java を使用して、Java アプリケーション内で JavaScript を実行し、動的コンテンツやロジックを統合する方法を学びます。
 
 ---
 
@@ -220,6 +233,9 @@ Aspose.HTML for Java を使用して、Java から JavaScript を実行し、動
 Aspose.HTML のサンドボックス環境を利用し、Java で HTML を PDF に変換する手順を詳しく解説します。
 ### [Java でスクリプト実行を有効化 – 完全 Aspose.HTML ガイド](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Aspose.HTML for Java を使用して、Java アプリケーション内で JavaScript を実行する方法をステップバイステップで解説します。
+
+### [Aspose.HTML を使用して Java で JavaScript を実行する](./execute-javascript-in-java-using-aspose-html/)
+Aspose.HTML for Java を使い、Java アプリで JavaScript を実行し、動的な機能を組み込む手順を解説します。
 
 ---
 

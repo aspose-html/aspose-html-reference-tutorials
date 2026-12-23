@@ -51,7 +51,7 @@ Aspose.HTML para .NET destaca por su simplicidad y potencia. Te permite tomar el
 ## Tutoriales de manipulación de documentos HTML
 ### [Cargar documentos HTML de forma asincrónica en .NET con Aspose.HTML](./load-html-doc-asynchronously/)
 Aprenda a utilizar Aspose.HTML para .NET para trabajar con documentos HTML. Guía paso a paso con ejemplos y preguntas frecuentes para desarrolladores.
-### [Cómo cargar documentos HTML con credenciales en .NET con Aspose.HTML](./load-html-with-credentials/)
+### [Cómo cargar documentos HTML con credenciales en .NET con Aspose.HTML](./load-html-doc-with-credentials/)
 Aprenda a potenciar su SEO con Aspose.HTML para .NET. Mejore sus clasificaciones, analice el contenido web y optimice para los motores de búsqueda.
 ### [Cargar HTML mediante un servidor remoto en .NET con Aspose.HTML](./load-html-using-remote-server/)
 Descubra el potencial de Aspose.HTML para .NET con nuestra guía completa. Aprenda a importar espacios de nombres, acceder a documentos HTML remotos y más.
@@ -95,6 +95,18 @@ Aprenda a guardar documentos HTML usando Aspose.HTML con una guía paso a paso.
 Aprenda a aplicar estilos de fuente a documentos HTML mediante código C# con Aspose.HTML.
 ### [Cómo crear HTML con texto con estilo – Guía completa en C#](./how-to-create-html-with-styled-text-complete-c-guide/)
 Aprenda a generar HTML con texto formateado usando Aspose.HTML en C#. Guía paso a paso con ejemplos completos.
+### [Crear documento HTML con Aspose.HTML – Guía completa](./create-html-document-with-aspose-html-full-guide/)
+Aprenda paso a paso a crear documentos HTML usando Aspose.HTML, con ejemplos y mejores prácticas.
+### [Establecer innerHTML de span en C# con Aspose.HTML – Guía completa](./set-span-innerhtml-in-c-with-aspose-html-complete-guide/)
+Aprenda a establecer el innerHTML de un elemento span en C# usando Aspose.HTML con esta guía completa.
+### [Cambiar estilo de párrafo en C# – Guía completa de Aspose.HTML](./change-paragraph-style-in-c-complete-aspose-html-guide/)
+Aprenda a modificar el estilo de los párrafos en C# con Aspose.HTML. Guía paso a paso con ejemplos claros.
+### [Crear fuente en negrita y cursiva en C# – Guía completa](./create-font-bold-italic-in-c-complete-guide/)
+Aprenda a generar texto con estilo negrita y cursiva en C# usando Aspose.HTML. Guía paso a paso con ejemplos claros.
+### [Crear documento HTML en memoria con Aspose.HTML – Guía completa](./create-html-document-memory-with-aspose-html-complete-guide/)
+Aprenda a crear documentos HTML en memoria usando Aspose.HTML con ejemplos paso a paso y mejores prácticas.
+### [Crear documento HTML en C# – Guía completa de programación](./create-html-document-in-c-complete-programming-guide/)
+Aprenda a crear documentos HTML en C# con Aspose.HTML mediante una guía paso a paso de programación completa.
 
 ## Conclusión
 

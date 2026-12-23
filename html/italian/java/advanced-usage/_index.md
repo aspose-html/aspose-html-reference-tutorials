@@ -145,6 +145,14 @@ R: No. Una singola licenza di Aspose.HTML for Java copre tutti i formati di outp
 ### [Come impostare DPI durante la conversione da SVG a PNG con Aspose – Guida Java](./how-to-set-dpi-when-converting-svg-to-png-with-aspose-java-g/)
 ### [Esegui JavaScript da Java – Imposta User-Agent personalizzato con Aspose.HTML](./run-javascript-from-java-set-custom-user-agent-with-aspose-h/)
 ### [Come utilizzare Executor in Java – Guida al pool di thread fisso](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
+### [Converti EPUB in DOCX in Java – Guida completa passo passo](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+### [Converti SVG in AVIF con Java – Guida completa passo passo](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+### [Imposta DPI del dispositivo con Aspose in Java – Guida completa Sandbox](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+### [XPath con Namespace in Java – Guida completa alla selezione di elementi SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+### [Esegui JavaScript in Java – Guida completa Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+### [Abilitare l'esecuzione di JavaScript con Aspose – Guida completa](./enable-javascript-execution-aspose-complete-java-guide/)
+### [Crea sandbox per HTML in Java – Guida completa passo‑a‑passo](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+### [Esegui JavaScript in Java usando Aspose.HTML – Guida completa](./execute-javascript-in-java-using-aspose-html-complete-guide/)
 
 ---
 
@@ -188,6 +196,8 @@ R: No. Una singola licenza di Aspose.HTML for Java copre tutti i formati di outp
 
 ### [Come utilizzare Sandbox per HTML‑to‑PDF Java – Guida passo‑passo](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 ### [Abilita l'esecuzione di script in Java – Guida completa Aspose.HTML](./enable-script-execution-in-java-complete-aspose-html-guide/)
+
+### [Eseguire JavaScript in Java con Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
 
 ---
 

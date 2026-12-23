@@ -186,6 +186,22 @@ Naučte se, jak pomocí Aspose.HTML spustit JavaScript v Javě a dynamicky přid
 Naučte se, jak spustit JavaScript z Javy a nastavit vlastní User-Agent při načítání zdrojů pomocí Aspose.HTML.
 ### [Jak používat Executor v Javě – Průvodce pevného poolu vláken](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Naučte se, jak vytvořit a spravovat pevný pool vláken pomocí třídy ExecutorService v Javě.
+### [Převod EPUB do DOCX v Javě – Kompletní krok‑za‑krokem průvodce](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Naučte se převést soubory EPUB do formátu DOCX pomocí Aspose.HTML pro Java s podrobným návodem.
+### [Převod SVG do AVIF pomocí Javy – Kompletní krok‑za‑krokem průvodce](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Naučte se převést soubory SVG do formátu AVIF v Javě pomocí Aspose.HTML, včetně nastavení kvality a optimalizace.
+### [Nastavení DPI zařízení v Aspose.HTML pro Java – Kompletní sandbox průvodce](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Naučte se, jak nastavit DPI zařízení při generování PDF/XPS pomocí Aspose.HTML v Javě v sandboxovém prostředí.
+### [XPath s jmennými prostory v Javě – Kompletní průvodce výběrem SVG elementů](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Naučte se používat XPath s jmennými prostory v Javě pro výběr SVG elementů a efektivní manipulaci s vektorovou grafikou.
+### [Spustit JavaScript v Javě – Kompletní Aspose.HTML průvodce](./execute-javascript-in-java-complete-aspose-html-guide/)
+Naučte se, jak spouštět JavaScript v Javě pomocí Aspose.HTML, včetně nastavení, integrace a praktických ukázek.
+### [Povolení spouštění JavaScriptu v Aspose – Kompletní průvodce pro Javu](./enable-javascript-execution-aspose-complete-java-guide/)
+Naučte se, jak povolit a spouštět JavaScript kód v Javě pomocí Aspose.HTML, včetně nastavení a praktických ukázek.
+### [Vytvořit sandbox pro HTML v Javě – Kompletní průvodce krok‑za‑krokem](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Naučte se vytvořit bezpečné sandbox prostředí pro zpracování HTML v Javě pomocí Aspose.HTML, krok za krokem.
+### [Spustit JavaScript v Javě pomocí Aspose.HTML – Kompletní průvodce](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Naučte se, jak spouštět JavaScript v Javě s Aspose.HTML, včetně integrace, nastavení a praktických příkladů.
 
 ---
 
@@ -233,6 +249,9 @@ Naučte se, jak spouštět JavaScript kód přímo z Javy pomocí Aspose.HTML, v
 Naučte se, jak využít sandbox prostředí pro bezpečnou konverzi HTML do PDF v Javě pomocí Aspose.HTML.
 ### [Povolení spouštění skriptů v Javě – Kompletní průvodce Aspose.HTML](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Naučte se, jak povolit a spouštět JavaScript v Javě pomocí Aspose.HTML, včetně nastavení, zabezpečení a praktických příkladů.
+
+### [Spuštění JavaScriptu v Javě pomocí Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+Naučte se, jak spustit JavaScript kód v Javě pomocí Aspose.HTML, včetně nastavení a praktických příkladů.
 
 ---
 

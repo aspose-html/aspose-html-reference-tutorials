@@ -130,6 +130,9 @@ A: การแซนด์บ็อกซ์จำกัด API บางอย
 เรียนรู้วิธีตั้งค่า DPI ใน sandbox ของ Aspose.HTML ด้วย Java เพื่อควบคุมความละเอียดของ PDF/PNG ที่แปลง
 ### [วิธีใช้ Sandbox – ตั้งค่า User Agent และรับขนาด Viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 
+### [ตั้งค่า user agent แบบกำหนดเองและขนาดหน้าจอใน Aspose.HTML สำหรับ Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+เรียนรู้วิธีตั้งค่า user agent แบบกำหนดเองและกำหนดขนาดหน้าจอใน Aspose.HTML for Java เพื่อควบคุมการแสดงผลและการดึงข้อมูล
+
 ---
 ### [ตั้งค่า User Agent สำหรับการเรนเดอร์ HTML แบบ Headless – คู่มือฉบับสมบูรณ์](./set-user-agent-for-headless-html-rendering-complete-guide/)
 เรียนรู้วิธีตั้งค่า User Agent ใน Aspose.HTML for Java เพื่อควบคุมการดึงข้อมูลและการเรนเดอร์ HTML แบบ headless อย่างแม่นยำ

@@ -63,6 +63,8 @@ Ismerje meg, hogyan hozhat létre HTML-dokumentumot az Aspose.HTML segítségév
 Engedje szabadjára az Aspose.HTML erejét .NET-hez. Tanuljon meg könnyedén létrehozni, manipulálni és optimalizálni HTML és SVG dokumentumokat. Fedezze fel a lépésről lépésre példákat és a GYIK-et.
 ### [HTML létrehozása Aspose-szal – Elem keresése, félkövérre állítása](./how-to-create-html-with-aspose-find-element-apply-bold/)
 Ismerje meg, hogyan hozhat létre HTML-t Aspose-szal, keressen elemet és alkalmazzon félkövér formázást.
+### [HTML-dokumentum létrehozása .NET-ben az Aspose.HTML segítségével – Teljes útmutató](./create-html-document-with-aspose-html-full-guide/)
+Ismerje meg, hogyan hozhat létre teljes körű HTML-dokumentumot az Aspose.HTML segítségével .NET környezetben.
 ### [Dokumentum szerkesztése .NET-ben az Aspose.HTML segítségével](./editing-a-document/)
 Hozzon létre lenyűgöző webes tartalmat az Aspose.HTML for .NET segítségével. Tanulja meg a HTML, CSS és egyebek kezelését.
 ### [Dokumentum mentése .NET-ben az Aspose.HTML segítségével](./saving-a-document/)
@@ -94,6 +96,16 @@ Ismerje meg, hogyan állíthat be betűstílust HTML-ben az Aspose.Html C# API-j
 Ismerje meg, hogyan alkalmazhat betűstílusokat C#-ban programozottan az Aspose.HTML segítségével.
 ### [HTML létrehozása formázott szöveggel – Teljes C# útmutató](./how-to-create-html-with-styled-text-complete-c-guide/)
 Ismerje meg, hogyan hozhat létre HTML-t formázott szöveggel C#-ban, részletes példákkal és magyarázatokkal.
+### [Span innerHTML beállítása C#-ban az Aspose.HTML segítségével – Teljes útmutató](./set-span-innerhtml-in-c-with-aspose-html-complete-guide/)
+Ismerje meg, hogyan állíthatja be a span elem innerHTML-jét C#-ban az Aspose.HTML könyvtár segítségével, lépésről lépésre útmutató.
+### [Bekezdés stílusának módosítása C#-ban – Teljes Aspose.HTML útmutató](./change-paragraph-style-in-c-complete-aspose-html-guide/)
+Tanulja meg, hogyan módosíthatja a bekezdés stílusát C#-ban az Aspose.HTML segítségével, lépésről lépésre útmutatóval.
+### [Betűtípus félkövér dőlt létrehozása C#-ban – Teljes útmutató](./create-font-bold-italic-in-c-complete-guide/)
+Ismerje meg, hogyan hozhat létre félkövér és dőlt betűtípust C#-ban az Aspose.HTML segítségével.
+### [HTML-dokumentum memória létrehozása az Aspose.HTML-lel – Teljes útmutató](./create-html-document-memory-with-aspose-html-complete-guide/)
+Ismerje meg, hogyan hozhat létre memóriában tárolt HTML-dokumentumot az Aspose.HTML segítségével, lépésről lépésre útmutató.
+### [HTML-dokumentum létrehozása C#-ban – Teljes programozási útmutató](./create-html-document-in-c-complete-programming-guide/)
+Ismerje meg, hogyan hozhat létre HTML-dokumentumot C#-ban a teljes útmutató segítségével, lépésről lépésre példákkal.
 
 ## Következtetés
 

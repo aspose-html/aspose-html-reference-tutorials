@@ -65,6 +65,8 @@ Dowiedz się, jak tworzyć dokumenty HTML i wstawiać style CSS przy użyciu Asp
 Dowiedz się, jak tworzyć dokumenty HTML, dodawać elementy i stosować style tekstu przy użyciu Aspose.HTML dla .NET.
 ### [Jak tworzyć HTML ze stylowanym tekstem – Kompletny przewodnik C#](./how-to-create-html-with-styled-text-complete-c-guide/)
 Dowiedz się, jak generować dokumenty HTML ze stylowanym tekstem w C# przy użyciu Aspose.HTML.
+### [Tworzenie dokumentu HTML za pomocą Aspose.HTML – Pełny przewodnik](./create-html-document-with-aspose-html-full-guide/)
+Kompletny przewodnik krok po kroku, jak tworzyć dokumenty HTML przy użyciu biblioteki Aspose.HTML w .NET.
 ### [Edycja dokumentu w .NET za pomocą Aspose.HTML](./editing-a-document/)
 Twórz wciągające treści internetowe za pomocą Aspose.HTML dla .NET. Dowiedz się, jak manipulować HTML, CSS i nie tylko.
 ### [Dodaj element do ciała – Kompletny przewodnik C# z Aspose.HTML](./append-element-to-body-complete-c-guide-with-aspose-html/)
@@ -95,6 +97,16 @@ Dowiedz się, jak ustawić styl czcionki w dokumencie HTML przy użyciu Aspose.H
 Dowiedz się, jak w C# łączyć style pogrubienia i kursywy w HTML, tworząc dynamiczne i atrakcyjne treści.
 ### [Zastosowanie stylu czcionki programowo – szybki przewodnik C#](./apply-font-style-programmatically-quick-c-guide/)
 Dowiedz się, jak programowo ustawiać style czcionki w dokumentach HTML przy użyciu Aspose.HTML i C#.
+### [Ustawienie innerHTML elementu span w C# przy użyciu Aspose.HTML – Kompletny przewodnik](./set-span-innerhtml-in-c-with-aspose-html-complete-guide/)
+Dowiedz się, jak w C# ustawić innerHTML elementu span przy użyciu Aspose.HTML – kompletny przewodnik krok po kroku.
+### [Zmienianie stylu akapitu w C# – Kompletny przewodnik Aspose.HTML](./change-paragraph-style-in-c-complete-aspose-html-guide/)
+Dowiedz się, jak zmienić styl akapitu w dokumentach HTML przy użyciu Aspose.HTML w C#.
+### [Tworzenie czcionki pogrubionej i kursywnej w C# – Kompletny przewodnik](./create-font-bold-italic-in-c-complete-guide/)
+Dowiedz się, jak w C# tworzyć czcionki pogrubione i kursywne przy użyciu Aspose.HTML.
+### [Tworzenie pamięci dokumentu HTML przy użyciu Aspose.HTML – Kompletny przewodnik](./create-html-document-memory-with-aspose-html-complete-guide/)
+Dowiedz się, jak tworzyć dokument HTML w pamięci przy użyciu Aspose.HTML w .NET – pełny przewodnik krok po kroku.
+### [Tworzenie dokumentu HTML w C# – Kompletny przewodnik programistyczny](./create-html-document-in-c-complete-programming-guide/)
+Dowiedz się, jak w pełni wykorzystać Aspose.HTML w C# do tworzenia dokumentów HTML od podstaw, z przykładami i praktycznymi wskazówkami.
 
 ## Wniosek
 

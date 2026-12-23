@@ -173,6 +173,22 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 Узнайте, как задать пользовательский User-Agent при выполнении JavaScript из Java с помощью Aspose.HTML.
 ### [Как использовать Executor в Java – руководство по фиксированному пулу потоков](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Узнайте, как создавать и управлять фиксированным пулом потоков с помощью Executor в Java для эффективного выполнения задач.
+### [Конвертировать EPUB в DOCX в Java – Полное пошаговое руководство](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Узнайте, как преобразовать файлы EPUB в DOCX с помощью Aspose.HTML for Java, используя пошаговые инструкции и пример кода.
+### [Конвертировать SVG в AVIF с Java – Полное пошаговое руководство](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Узнайте, как преобразовать файлы SVG в формат AVIF с помощью Aspose.HTML for Java, следуя пошаговым инструкциям.
+### [Установка DPI устройства в Aspose Java – Полное руководство по песочнице](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Узнайте, как задать DPI устройства при работе с Aspose.HTML в Java в изолированной среде.
+### [XPath с пространствами имён в Java – Полное руководство по выбору элементов SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Узнайте, как использовать XPath с пространствами имён в Java для точного выбора SVG‑элементов при работе с Aspose.HTML.
+### [Как выполнить JavaScript в Java – Полное руководство Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Узнайте, как запускать JavaScript‑код из Java‑приложений с помощью Aspose.HTML.
+### [Включение выполнения JavaScript Aspose – Полное руководство по Java](./enable-javascript-execution-aspose-complete-java-guide/)
+Узнайте, как включить выполнение JavaScript в Aspose.HTML для Java с полным руководством.
+### [Создание песочницы для HTML в Java – Полное пошаговое руководство](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Узнайте, как создать безопасную среду выполнения HTML‑кода в Java с помощью Aspose.HTML, шаг за шагом.
+### [Выполнение JavaScript в Java с использованием Aspose.HTML – Полное руководство](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Узнайте, как запускать JavaScript‑код из Java‑приложений с помощью Aspose.HTML for Java.
 
 ---
 
@@ -219,6 +235,9 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 ### [Как использовать Sandbox для конвертации HTML в PDF Java – пошаговое руководство](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Подробное руководство по использованию Sandbox в Aspose.HTML for Java для безопасного преобразования HTML в PDF.
 ### [Включение выполнения скриптов в Java – Полное руководство Aspose.HTML](./enable-script-execution-in-java-complete-aspose-html-guide/)
+
+### [Выполнение JavaScript в Java с Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+Узнайте, как запускать JavaScript‑код из Java‑приложений с помощью Aspose.HTML.
 
 ---
 

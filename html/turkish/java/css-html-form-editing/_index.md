@@ -30,7 +30,6 @@ Web geliştirmeye daldığınızda, CSS ve HTML formlarında ustalaşmak bisikle
 ### [Java için Aspose.HTML ile Gelişmiş CSS Uzantı Teknikleri](./advanced-css-extension/)
 Özel sayfa kenar boşlukları ve dinamik içerik dahil olmak üzere gelişmiş CSS tekniklerini uygulamak için Aspose.HTML for Java'yı nasıl kullanacağınızı öğrenin. Geliştiriciler için ayrıntılı, uygulamalı bir eğitim.
 ### [Aspose.HTML for Java ile HTML Form Düzenleme ve Gönderimi](./html-form-editing/)
-Bu kapsamlı adım adım kılavuzda, Aspose.HTML for Java'yı kullanarak HTML formlarını programlı olarak nasıl düzenleyeceğinizi ve göndereceğinizi öğrenin.
 ### [Java'da Hesaplanmış CSS Almak – Tam Aspose HTML Rehberi](./get-computed-css-in-java-complete-aspose-html-guide/)
 Aspose.HTML for Java ile bir öğenin hesaplanmış CSS stilini nasıl alacağınızı adım adım öğrenin.
 ### [Java’da Stil Almak – HTML Yükleme ve Sorgu Seçicisi](./how-to-get-style-in-java-load-html-query-selector/)
@@ -41,12 +40,6 @@ Aspose.HTML for Java kullanarak CSS dosyalarını nasıl okuyacağınızı ve an
 ### [Java'da HTML Sorgulama – HTML Yükleme, CSS Seçici ve Başlıkları Çıkarma](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Bu eğitimde, Java kullanarak HTML dosyasını yükleyip CSS seçicileriyle başlıkları nasıl çıkaracağınızı öğrenin.
 ### [Java ile HTML Ayrıştırma: CSS Özelliğini Çıkar ve Yazı Boyutunu Al](./parse-html-with-java-extract-css-property-and-get-font-size/)
-
-
-
-
-
-
 
 ### [Get Computed Style Java – HTML'den Arka Plan Rengini Çıkar](./get-computed-style-java-extract-background-color-from-html/)
 Aspose.HTML for Java kullanarak bir HTML öğesinin hesaplanmış stilinden arka plan rengini nasıl alacağınızı öğrenin.
@@ -110,11 +103,36 @@ Aspose.HTML for Java kullanarak HTML belgelerinden CSS stillerini nasıl çıkar
 ### [Java’da CSS Okuma – Tam Aspose.HTML Kılavuzu](./how-to-read-css-in-java-complete-aspose-html-guide/)
 Aspose.HTML for Java kullanarak CSS dosyalarını nasıl okuyacağınızı ve analiz edeceğinizi adım adım öğrenin.
 
-### [Java’da CSS okuma ve bir HTML dosyasından arka plan rengini çıkarma](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
-Aspose.HTML for Java kullanarak bir HTML dosyasından CSS okuma ve arka plan rengini çıkarma adımlarını öğrenin.
+### [Java’da CSS Özellik Değerini Alma – Aspose.HTML ile Tam Kılavuz](./get-css-property-value-in-java-complete-guide-with-aspose-ht/)
+Aspose.HTML for Java kullanarak bir CSS özelliğinin değerini nasıl alacağınızı adım adım öğrenin.
+### [Java’da sınıfa göre HTML öğesini seçme – Tam Kılavuz](./select-html-element-by-class-in-java-complete-guide/)
+Java’da sınıfa göre HTML öğelerini seçerek dinamik içerik oluşturmayı öğrenin.
+### [Devre dışı olmayan buton seçicisi – Java HTML Ayrıştırma Kılavuzu](./css-selector-not-disabled-button-java-html-parsing-guide/)
+Bu rehberde, Java ile Aspose.HTML kullanarak devre dışı olmayan butonları CSS seçicileriyle nasıl seçeceğinizi ve işleyeceğinizi öğrenin.
+### [Java’da Hesaplanmış Stil Nasıl Alınır – Tam Programlama Kılavuzu](./how-to-get-computed-style-java-complete-programming-guide/)
+Aspose.HTML for Java kullanarak bir öğenin hesaplanmış stilini programlı olarak almayı adım adım öğrenin.
+### [Java’da Hesaplanmış Stil Al – CSS Çıkarma Tam Kılavuzu](./get-computed-style-java-complete-guide-to-css-extraction/)
+Aspose.HTML for Java kullanarak bir elementin hesaplanmış stilini almayı ve CSS özelliklerini çıkarmayı adım adım öğrenin.
+### [Java’da CSS Arka Planını Al – Tam Aspose.HTML Kılavuzu](./get-css-background-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java kullanarak CSS arka planını nasıl alacağınızı ve işleyeceğinizi adım adım öğrenin.
+### [Java’da CSS Kullanımı – HTML Yükleme, Bağlantıları Sayma ve XPath Değerlendirme](./how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+Aspose.HTML for Java ile CSS'i nasıl kullanacağınızı, HTML'i nasıl yükleyeceğinizi, bağlantıları nasıl sayıp XPath'i nasıl değerlendireceğinizi öğrenin.
 
+### [Java’da Element Hesaplanmış Stili – Tam Aspose.HTML Kılavuzu](./element-computed-style-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java ile bir elementin hesaplanmış stilini alıp incelemeyi adım adım öğrenin.
+### [Java’da Hesaplanmış Stili Al – Aspose.HTML ile CSS Grid Hata Ayıklama](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Aspose.HTML for Java kullanarak bir öğenin hesaplanmış stilini alıp CSS Grid düzeninizi hata ayıklamayı öğrenin.
+### [Java’da Element Görüntüleme Değerini Al – Aspose HTML Sandbox Kılavuzu](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Aspose.HTML for Java kullanarak bir öğenin display (görünürlük) değerini almayı ve analiz etmeyi öğrenin.
+### [Java’da bir HTML öğesinden CSS nasıl alınır – Tam Kılavuz](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Aspose.HTML for Java kullanarak bir HTML öğesinin CSS stilini programatik olarak nasıl alacağınızı adım adım öğrenin.
+
+### [Java’da Aspose.HTML ile HTML’den CSS Okuma](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Aspose.HTML for Java kullanarak HTML'den CSS stillerini nasıl okuyacağınızı öğrenin.
+
+### [Java’da CSS’i okuyup bir HTML dosyasından arka plan rengini çıkarmak](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Java’da CSS nasıl okunur ve bir öğenin arka plan rengi nasıl çıkarılır. HTML dosyasını nasıl ayrıştırılır, öğenin stilini nasıl alınır ve arka plan rengi nasıl okunur.
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

@@ -40,6 +40,9 @@ Aspose.Html을 사용해 C#에서 HTML을 저장하는 방법을 단계별로 �
 ### [C#에서 HTML 저장하기 – 완전 단계별 가이드](./how-to-save-html-in-c-complete-step-by-step-guide/)
 
 C#에서 HTML을 저장하는 방법을 단계별로 자세히 안내합니다.
+### [C#에서 HTML 저장하기 – 사용자 정의 출력 저장소를 활용한 완전 가이드](./how-to-save-html-in-c-complete-guide-with-custom-output-stor/)
+
+사용자 정의 출력 저장소를 사용해 C#에서 HTML을 저장하는 방법을 단계별로 안내합니다.
 
 ### [CSS와 C#로 제목을 굵게 만드는 방법 – 완전 단계별 가이드](./how-to-bold-heading-with-css-c-complete-step-by-step-guide/)
 ### [C#에서 HTML을 ZIP으로 저장하기 – 사용자 정의 리소스 핸들러를 활용한 완전 가이드](./save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/)
@@ -71,6 +74,21 @@ C#에서 HTML을 저장하는 방법을 단계별로 자세히 안내합니다.
 ### [HTML용 Zip 아카이브 만들기 – 완전 C# 가이드](./create-zip-archive-for-html-complete-c-guide/)
 
 C#을 사용해 HTML 파일을 Zip 아카이브로 압축하는 방법을 단계별로 안내합니다.
+
+### [HTML을 Zip으로 저장 – 인‑메모리 아카이브를 위한 완전 C# 가이드](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
+
+C#에서 메모리 스트림을 사용해 HTML을 ZIP 파일로 저장하는 방법을 단계별로 안내합니다.
+
+### [Aspose.HTML을 사용하여 .NET에서 메모리 내 HTML 문서 만들기 – 완전 가이드](./create-in-memory-html-document-with-aspose-html-complete-gui/)
+
+### [C#에서 HTML 문자열 로드 – 사용자 정의 핸들러를 활용한 완전 가이드](./load-html-string-in-c-complete-guide-with-custom-handler/)
+
+### [HTML 로딩을 위한 C# 사용자 정의 리소스 핸들러 만들기](./create-custom-resource-handler-in-c-for-html-loading/)
+
+HTML 로딩 시 사용자 정의 리소스 핸들러를 구현하는 방법을 단계별로 안내합니다.
+### [C#에서 Aspose.HTML와 HtmlSaveOptions 사용 방법](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
+
+### [C#에서 Aspose.HTML를 사용하여 파일에서 HTML 문서 로드하는 방법](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

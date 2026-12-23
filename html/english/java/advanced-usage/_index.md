@@ -192,6 +192,23 @@ Learn how to run JavaScript from Java using Aspose.HTML to dynamically append el
 Learn how to set a custom User-Agent while executing JavaScript from Java with Aspose.HTML, enabling tailored web requests.
 ### [How to Use Executor in Java – Fixed Thread Pool Guide](./how-to-use-executor-in-java-fixed-thread-pool-guide/)
 Learn how to use Java's Executor with a fixed thread pool to manage concurrent tasks efficiently using Aspose.HTML.
+### [Convert EPUB to DOCX in Java – Full Step‑by‑Step Guide](./convert-epub-to-docx-in-java-full-step-by-step-guide/)
+Learn how to convert EPUB files to DOCX using Aspose.HTML for Java. Follow a complete step‑by‑step guide.
+### [Convert SVG to AVIF with Java – Complete Step‑by‑Step Guide](./convert-svg-to-avif-with-java-complete-step-by-step-guide/)
+Learn how to convert SVG images to AVIF format using Aspose.HTML for Java in this comprehensive step‑by‑step tutorial.
+### [set device dpi aspose in Java – Complete Sandbox Guide](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
+Learn how to set device DPI in Aspose.HTML for Java using the sandbox, ensuring correct rendering and PDF generation.
+
+### [XPath with Namespaces in Java – Complete Guide to Selecting SVG Elements](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+Learn how to use XPath with namespaces in Java to accurately select SVG elements using Aspose.HTML.
+### [Execute JavaScript in Java – Complete Aspose.HTML Guide](./execute-javascript-in-java-complete-aspose-html-guide/)
+Learn how to run JavaScript code within Java using Aspose.HTML, covering setup, examples, and best practices.
+### [Enable JavaScript Execution Aspose – Complete Java Guide](./enable-javascript-execution-aspose-complete-java-guide/)
+Learn how to enable and run JavaScript within Java applications using Aspose.HTML, with setup, examples, and best practices.
+### [Create sandbox for HTML in Java – Complete Step‑by‑Step Guide](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Learn how to set up a secure HTML sandbox in Java using Aspose.HTML, with step‑by‑step instructions.
+### [Execute JavaScript in Java Using Aspose.HTML – Complete Guide](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Learn how to execute JavaScript within Java using Aspose.HTML, covering setup, code examples, and best practices.
 
 ---
 
@@ -234,6 +251,9 @@ Learn how to load HTML, configure device DPI, and retrieve the background color 
 Learn how to safely sandbox JavaScript execution using Aspose.HTML for Java, preventing unsafe code from affecting your application.
 ### [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](./how-to-enable-javascript-in-java-complete-aspose-html-guide/)
 Learn how to enable JavaScript execution within Java applications using Aspose.HTML, covering setup, examples, and best practices.
+
+### [execute javascript in java using Aspose.HTML](./execute-javascript-in-java-using-aspose-html/)
+Learn how to execute JavaScript in Java using Aspose.HTML, covering setup, examples, and best practices.
 
 ---
 

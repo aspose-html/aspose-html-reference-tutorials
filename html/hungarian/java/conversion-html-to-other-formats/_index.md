@@ -84,11 +84,22 @@ Alakítsa át az SVG grafikákat XPS formátumba a készülékek közötti konzi
 ### [HTML átalakítása PDF-re](./convert-html-to-pdf/)
 ### [HTML konvertálása PDF-re Java‑ban – Gyors Aspose.HTML útmutató](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
 
+### [HTML PDF-re konvertálása Java‑ban az Aspose.HTML használatával](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
+Ismerje meg, hogyan konvertálhatja a HTML-t PDF-re Java-ban az Aspose.HTML segítségével egy egyszerű útmutatóval.
 ### [HTML PDF-re konvertálása Java‑ban – Teljes útmutató betűtípus beágyazással](./convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 Fedezze fel, hogyan ágyazhat be egyedi betűtípusokat a PDF‑be Java‑ban az Aspose.HTML segítségével, lépésről‑lépésre útmutatóval.
 Ismerje meg, hogyan hozhat létre PDF‑et HTML‑ből Java‑ban egyetlen kódsorral az Aspose.HTML segítségével.
 ### [Java HTML to PDF – PDF/A‑2b konverziós útmutató](./java-html-to-pdf-pdf-a-2b-conversion-guide/)
 Ismerje meg, hogyan hozhat létre PDF/A‑2b szabványnak megfelelő PDF‑et Java‑ban az Aspose.HTML segítségével.
+### [HTML konvertálása PDF-re Java‑ban – Teljes, magas minőségű útmutató](./convert-html-to-pdf-in-java-complete-high-quality-guide/)
+Fedezze fel, hogyan konvertálhatja a HTML‑t PDF‑re Java‑ban a legmagasabb minőség eléréséhez, részletes lépésekkel és tippekkel.
+### [HTML fájl PDF‑re konvertálása C#‑ban – Lépésről‑lépésre útmutató](./how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/)
+Ismerje meg, hogyan konvertálhatja a HTML‑t PDF‑re C#‑ban az Aspose.HTML segítségével. Készítsen magas minőségű PDF‑eket egyszerűen.
+### [Helyi HTML fájl PDF-re konvertálása – Teljes Java útmutató](./convert-local-html-file-to-pdf-complete-java-guide/)
+Ismerje meg, hogyan konvertálhat helyi HTML fájlt PDF‑re Java‑ban az Aspose.HTML segítségével, részletes lépésekkel.
+
+### [HTML fájl PDF-re konvertálása Java‑ban – lépésről‑lépésre útmutató](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
+Ismerje meg, hogyan konvertálhatja a HTML fájlt PDF‑re Java‑ban részletes, lépésről‑lépésre útmutatóval.
 ### [HTML átalakítása PDF-re – Lépésről‑lépésre útmutató oldalméret beállításokkal](./convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 Ismerje meg, hogyan konvertálhatja a HTML‑t PDF‑re Java‑ban részletesen, oldalméret beállításokkal.
 ### [HTML átalakítása PDF-re Java‑ban – Teljes útmutató papírmérettel és DPI‑val](./convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/)
@@ -108,6 +119,16 @@ Ismerje meg, hogyan konvertálhat tömegesen HTML‑t PDF‑re Java‑ban az Asp
 Tanulja meg, hogyan konvertálhatja a HTML‑t PDF‑re Java‑ban részletes, lépésről‑lépésre útmutatóval.
 ### [HTML konvertálása PDF-re Java‑ban – Oldalméret és margók beállítása](./convert-html-to-pdf-in-java-set-page-size-margins/)
 Ismerje meg, hogyan állíthatja be az oldalméretet és margókat a HTML‑PDF átalakítás során Java‑ban az Aspose.HTML‑el.
+### [HTML PDF oktatóanyag – HTML konvertálása PDF-re Java‑ban lépésről‑lépésre](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/)
+Fedezze fel, hogyan konvertálhatja a HTML‑t PDF‑re Java‑ban részletes, lépésről‑lépésre útmutatóval, a legjobb beállításokkal.
+### [Hogyan ágyazzunk be betűtípusokat PDF-be Java‑ban – Teljes útmutató](./how-to-embed-fonts-pdf-in-java-complete-guide/)
+Ismerje meg, hogyan ágyazhat be egyedi betűtípusokat PDF dokumentumokba Java‑ban az Aspose.HTML segítségével.
+### [HTML konvertálása PDF-re Java‑ban – Párhuzamos kötegelt átalakítás útmutató](./convert-html-to-pdf-in-java-parallel-batch-conversion-guide/)
+Ismerje meg, hogyan végezhet párhuzamos kötegelt HTML‑PDF átalakítást Java‑ban az Aspose.HTML segítségével.
+### [HTML átalakítása PDF-re – Párhuzamos kötegelt útmutató](./convert-html-to-pdf-in-java-parallel-batch-guide/)
+Ismerje meg, hogyan végezhet párhuzamos kötegelt HTML‑PDF átalakítást Java‑ban az Aspose.HTML segítségével a teljesítmény növeléséért.
+### [PDF/A-2b dokumentum létrehozása Aspose HTML for Java‑val – Teljes útmutató](./create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/)
+Ismerje meg, hogyan hozhat létre PDF/A-2b kompatibilis dokumentumot Java‑ban az Aspose.HTML segítségével, részletes lépésekkel.
 Könnyedén konvertálja a HTML‑t MHTML‑re az Aspose.HTML for Java segítségével. Kövesse lépésről‑lépésre útmutatónkat a hatékony HTML‑MHTML átalakításhoz.
 ### [HTML átalakítása MHTML-re az Aspose.HTML‑el – Teljes Java útmutató](./convert-html-to-mhtml-with-aspose-html-complete-java-guide/)
 Részletes útmutató az HTML MHTML-re konvertálásához Java‑ban az Aspose.HTML használatával, lépésről‑lépésre példákkal.
@@ -127,8 +148,32 @@ Ismerje meg, hogyan hozhat létre Markdown‑t HTML‑ből Java‑ban részletes
 Alakítsa a Markdown fájlokat PDF‑re Java‑ban az Aspose.HTML segítségével, részletes lépésről‑lépésre útmutatóval.
 ### [Markdown konvertálása PDF-re Java‑ban – Teljes útmutató](./convert-markdown-to-pdf-in-java-complete-guide/)
 Ismerje meg, hogyan konvertálhatja a Markdown‑t PDF‑re Java‑ban az Aspose.HTML‑el, részletes lépésekkel és beállítási tippekkel.
+### [Markdown átalakítása PDF-re Java‑ban – Teljes lépésről‑lépésre útmutató](./convert-markdown-to-pdf-in-java-full-step-by-step-guide/)
+Ismerje meg, hogyan konvertálhatja a Markdown fájlokat PDF‑re Java‑ban az Aspose.HTML segítségével, részletes lépésekkel és beállítási tippekkel.
+### [PDF létrehozása Markdownból Java‑ban – Teljes útmutató](./create-pdf-from-markdown-in-java-complete-guide/)
+Készítsen PDF-et Markdown fájlból Java‑ban az Aspose.HTML segítségével, részletes lépésekkel és tippekkel.
+### [HTML konvertálása PDF-re az Aspose HTML Converterrel Java‑ban – Teljes útmutató](./convert-html-to-pdf-with-aspose-html-converter-in-java-compl/)
+Részletes útmutató az Aspose.HTML konverterrel történő HTML‑PDF átalakításhoz Java‑ban, minden beállítás és tippek bemutatásával.
+Könnyedén konvertálja a HTML‑t MHTML‑re az Aspose.HTML for Java segítségével. Kövesse lépésről‑lépésre útmutatásunkat a hatékony HTML‑MHTML átalakításhoz.
+Ismerje meg, hogyan konvertálhatja könnyedén a HTML‑t XPS‑re az Aspose.HTML for Java használatával. Készítsen többplatformos dokumentumokat egyszerűen.
+Konvertálja a Markdown‑t HTML‑re Java‑ban zökkenőmentesen az Aspose.HTML for Java segítségével. Kövesse lépésről‑lépésre útmutatásunkat, hogy egyszerűsítse dokumentumkonverziós igényeit.
 Ismerje meg, hogyan konvertálhatja az SVG‑t képekké Java‑ban az Aspose.HTML‑el. Átfogó útmutató a magas minőségű kimenethez.
 Konvertálja az SVG‑t PDF‑re Java‑ban az Aspose.HTML‑el. Zökkenőmentes megoldás a magas minőségű dokumentumkonverzióhoz.
+### [HTML fájl PDF-re konvertálása Java-ban – Teljes útmutató](./how-to-convert-html-file-to-pdf-in-java-full-guide/)
+Részletes, lépésről‑lépéses útmutató a HTML fájlok PDF‑re konvertálásához Java‑ban az Aspose.HTML‑el.
+
+Könnyedén konvertálja a HTML‑t MHTML‑re az Aspose.HTML for Java segítségével. Kövesse lépésről‑lépésre útmutatónkat a hatékony HTML‑MHTML átalakításhoz.
+
+Ismerje meg, hogyan konvertálhatja könnyedén a HTML‑t XPS‑re az Aspose.HTML for Java használatával. Készítsen többplatformos dokumentumokat egyszerűen.
+
+Konvertálja a Markdown‑t HTML‑re Java‑ban zökkenőmentesen az Aspose.HTML for Java segítségével. Kövesse lépésről‑lépésre útmutatónkat, hogy egyszerűsítse dokumentumkonverziós igényeit.
+
+### [PDF létrehozása Markdownból Java‑ban – Teljes lépésről‑lépésre útmutató](./create-pdf-from-markdown-in-java-full-step-by-step-guide/)
+
+Ismerje meg, hogyan konvertálhatja az SVG‑t képekké Java‑ban az Aspose.HTML‑el. Átfogó útmutató a magas minőségű kimenethez.
+
+Konvertálja az SVG‑t PDF‑re Java‑ban az Aspose.HTML‑el. Zökkenőmentes megoldás a magas minőségű dokumentumkonverzióhoz.
+
 Ismerje meg, hogyan konvertálhatja az SVG‑t XPS‑re az Aspose.HTML for Java segítségével. Egyszerű, lépésről‑lépésre útmutató a zökkenőmentes átalakításokhoz.
 ### [PDF létrehozása Markdown‑ból – Gyors Java útmutató](./create-pdf-from-markdown-quick-java-guide/)
 ### [PDF létrehozása HTML‑ből Java‑ban – Egysoros Aspose útmutató](./create-pdf-from-html-in-java-one-line-aspose-guide/)
@@ -176,7 +221,7 @@ Ismerje meg, hogyan ágyazhat be betűtípusokat PDF-be Java‑ban az Aspose.HTM
 ### [PDF létrehozása HTML‑ből Java‑ban – Kötetes konverzió útmutató](./create-pdf-from-html-in-java-batch-conversion-guide/)
 Ismerje meg, hogyan konvertálhat több HTML‑fájlt egyszerre PDF‑re Java‑ban az Aspose.HTML kötegelt feldolgozási funkcióival.
 
-### [HTML átalakítása PDF-re Java‑ban – Teljes lépésről‑lépésre útmutató](./convert-html-to-pdf-in-java-complete-step-by-step-guide/)
+### [HTML‑t PDF‑re Java‑ban – Teljes lépésről‑lépésre útmutató](./convert-html-to-pdf-in-java-complete-step-by-step-guide/)
 
 ### [HTML‑ből PDF létrehozása Java‑ban – Teljes lépésről‑lépésre útmutató](./create-pdf-from-html-in-java-complete-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre PDF fájlokat HTML‑ből Java‑ban részletes, minden lépést bemutató útmutatóval.
@@ -195,6 +240,9 @@ Ismerje meg, hogyan konvertálhatja a weboldalt PDF‑re Java‑ban részletes, 
 Részletes útmutató a HTML PDF‑re konvertálásához Java‑ban az Aspose.HTML‑el, lépésről‑lépésre, beállításokkal és példakóddal.
 ### [HTML átalakítása PDF-re – Teljes útmutató a PDF Azure Blob‑ba mentéséhez](./convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/)
 ### [Hogyan ágyazzunk be képeket HTML‑ből PDF‑be az Aspose‑val – Java útmutató](./how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/)
+### [Aspose HTML PDF-re Java‑ban – teljes lépésről‑lépésre útmutató](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
+Részletes útmutató az Aspose.HTML használatához HTML PDF-re konvertálásához Java‑ban, minden lépésben.
+
 ### [HTML átalakítása MHTML-re](./convert-html-to-mhtml/)
 ### [HTML átalakítása XPS-re](./convert-html-to-xps/)
 ### [Markdown átalakítása HTML-re](./convert-markdown-to-html/)
@@ -245,15 +293,55 @@ Ismerje meg, hogyan használhat szálkezelő pool‑t és sablonokat a HTML PDF�
 Ismerje meg, hogyan hozhat létre fix szálú szálkezelőt a párhuzamos HTML‑PDF konverziókhoz Java‑ban az Aspose.HTML‑el.
 ### [HTML átalakítása Markdownra – Teljes C# útmutató](./convert-html-to-markdown-complete-c-guide/)
 Tanulja meg, hogyan alakíthatja át a HTML-t Markdown formátumba C#-ban az Aspose.HTML segítségével, lépésről‑lépésre útmutatóval.
+### [HTML PDF-re konvertálása C#‑ban – lépésről‑lépésre útmutató](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+Ismerje meg, hogyan konvertálhatja a HTML‑t PDF‑re C#‑ban az Aspose.HTML segítségével, lépésről‑lépésre útmutatóval.
 ### [PDF oldalméret beállítása Aspose HTML‑lel – Teljes Java útmutató](./set-pdf-page-size-with-aspose-html-full-java-guide/)
 ### [HTML offset beállítása Markdown konvertálásakor Java‑ban](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
 ### [HTML to PDF oktatóanyag: HTML konvertálása PDF-re Java-ban egy sorban](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
 Ismerje meg, hogyan konvertálhatja a HTML‑t PDF‑re Java‑ban egyetlen soros kóddal az Aspose.HTML segítségével.
 ### [PDF egyedi méret létrehozása HTML-ből Java-ban – Teljes útmutató](./create-pdf-custom-size-from-html-in-java-full-guide/)
-Ismerje meg, hogyan hozhat létre egyedi méretű PDF-et HTML-ből Java-ban az Aspose.HTML segítségével.
+Ismerje meg, hogyan hozhat létre egyedi méretű PDF-et HTML-ből Java‑ban az Aspose.HTML segítségével.
 ### [HTML PDF-re konvertálása Java‑ban – Párhuzamos fix szálú pool útmutató](./convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 ### [Hogyan konvertáljunk SVG-t – Teljes útmutató az Aspose HTML Converter használatával](./how-to-convert-svg-complete-guide-using-aspose-html-converte/)
 ### [HTML PDF-re konvertálása fix szálkészlettel Java – Lépésről‑lépésre útmutató](./convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
+### [HTML konvertálása PDF-re Java-ban – Párhuzamos szálkészlet útmutató](./convert-html-to-pdf-in-java-parallel-thread-pool-guide/)
+### [HTML to PDF oktatóanyag – HTML PDF-re konvertálás Aspose segítségével Java-ban](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-in-java/)
+### [HTML mentése Markdown formátumba Java‑ban – Teljes Aspose útmutató](./save-html-as-markdown-in-java-complete-aspose-guide/)
+Ismerje meg, hogyan mentheti a HTML‑t Markdown‑ként Java‑ban az Aspose.HTML segítségével, részletes lépésekkel.
+### [Aspose HtmlDocument PDF mentése – Teljes Java útmutató](./aspose-htmldocument-save-pdf-complete-java-guide/)
+### [HTML konvertálása PDF-re Java‑val – Párhuzamos kötegelt útmutató](./convert-html-to-pdf-with-java-parallel-batch-guide/)
+Ismerje meg, hogyan hajthatja végre a HTML‑PDF konvertálást párhuzamos kötegben Java‑val az Aspose.HTML segítségével.
+### [Hogyan használja a sandboxot HTML‑PDF átalakításhoz – Teljes Java útmutató](./how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/)
+Fedezze fel, hogyan használhatja a sandbox környezetet biztonságos HTML‑PDF konverzióhoz Java‑ban az Aspose.HTML‑el.
+### [Az összes CPU mag használata párhuzamos HTML‑PDF kötegelt konverzióhoz](./use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/)
+### [HTML konvertálása PDF-re az Aspose HTML for Java segítségével – Teljes útmutató](./convert-html-to-pdf-with-aspose-html-for-java-full-guide/)
+### [HTML PDF oktatóanyag: egy‑soros Aspose konverter](./html-to-pdf-tutorial-one-line-aspose-converter/)
+### [HTML átalakítása Markdownra Java‑ban – Teljes programozási útmutató](./convert-html-to-markdown-in-java-complete-programming-guide/)
+### [HTML to PDF oktatóanyag: HTML konvertálása PDF-re Java-ban](./html-to-pdf-tutorial-convert-html-to-pdf-in-java/)
+Ismerje meg, hogyan konvertálhatja a HTML-t PDF formátumba Java-ban az Aspose.HTML segítségével, részletes lépésekkel.
+### [HTML konvertálása PDF-re Java‑ban – Teljes lépésről‑lépésre útmutató](./convert-html-to-pdf-in-java-full-step-by-step-guide/)
+### [HTML átalakítása Markdown-re Java‑ban – Teljes lépésről‑lépésre útmutató](./aspose-html-to-markdown-in-java-complete-step-by-step-guide/)
+Fedezze fel, hogyan konvertálhatja a HTML‑t Markdown‑formátumba Java‑ban az Aspose.HTML segítségével, részletes lépésekkel.
+### [HTML átalakítása DOCX-re Aspose‑szal – Java HTML‑to‑DOCX útmutató](./convert-html-to-docx-with-aspose-java-html-to-docx-guide/)
+Ismerje meg, hogyan konvertálhatja a HTML‑t DOCX‑formátumba Java‑ban az Aspose.HTML segítségével.
+### [PDF létrehozása HTML-ből Java-ban – Teljes Aspose.HTML útmutató](./create-pdf-from-html-in-java-full-aspose-html-guide/)
+### [HTML PDF-re konvertálása fix szálkészlettel Java-ban](./convert-html-to-pdf-with-fixed-thread-pool-java/)
+### [Weboldal PDF-re konvertálása Java-ban – Aspose HTML útmutató](./convert-webpage-to-pdf-in-java-aspose-html-guide/)
+### [Markdown konvertálása PDF-re Java-ban – Teljes Aspose útmutató](./convert-markdown-to-pdf-in-java-complete-aspose-guide/)
+### [HTML PDF oktatóanyag – HTML PDF-re konvertálás az Aspose HTML for Java-val](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-fo/)
+### [HTML fájl PDF-re konvertálása Java-ban – Teljes útmutató](./how-to-convert-html-file-to-pdf-in-java-complete-guide/)
+### [HTML to PDF oktatóanyag: HTML konvertálása PDF-re Java-val](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
+Lépésről‑lépésre útmutató a HTML PDF-re konvertálásához Java‑ban az Aspose.HTML segítségével.
+### [HTML sablon konvertálása Aspose‑szal – lépésről‑lépésre útmutató](./convert-html-template-with-aspose-step-by-step-guide/)
+Ismerje meg, hogyan konvertálhat HTML sablonokat Aspose.HTML segítségével Java‑ban lépésről‑lépésre.
+### [Hogyan kövessük az HTML PDF oktatóanyagot Java-ban az Aspose.HTML használatával](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
+Rövid útmutató az HTML‑PDF konvertálás lépéseiről Java‑ban az Aspose.HTML‑el.
+### [PDF létrehozása HTML‑ből Java‑ban – Lépésről‑lépésre útmutató](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+Ismerje meg, hogyan hozhat létre PDF‑et HTML‑ből Java‑ban részletes, lépésről‑lépésre útmutatóval.
+
+### [Hogyan generáljunk PDF-et HTML-ből Java-val az Aspose.HTML segítségével](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+Hogyan generáljunk PDF-et HTML-ből Java-ban az Aspose.HTML segítségével – egy teljes útmutató, amely megmutatja, hogyan konvertálhatjuk az HTML-t PDF-be, lefedve a html to pdf java témát és a PDF generálását HTML-ből.
+
 ## Gyakran Ismételt Kérdések
 
 **Q: Használhatom az Aspose.HTML for Java‑t kereskedelmi alkalmazásban?**  
