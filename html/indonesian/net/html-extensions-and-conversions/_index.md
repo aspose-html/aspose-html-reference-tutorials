@@ -39,6 +39,9 @@ Aspose.HTML untuk .NET bukan sekadar pustaka; pustaka ini merupakan pengubah per
 ## Tutorial Ekstensi dan Konversi HTML
 
 
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [Konversi HTML ke PDF dalam .NET dengan Aspose.HTML](./convert-html-to-pdf/)
 ### [Cara mengonversi HTML ke PDF di C# menggunakan Aspose.HTML](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)
 ### [Buat PDF dari URL – Panduan Lengkap C#](./create-pdf-from-url-complete-c-guide/)

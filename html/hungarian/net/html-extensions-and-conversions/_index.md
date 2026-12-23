@@ -39,6 +39,9 @@ Az Aspose.HTML for .NET nem csak egy könyvtár; ez egy változás a webfejleszt
 ## HTML-kiterjesztések és -konverziók oktatóanyagok
 
 
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [PDF létrehozása URL-ből – Teljes C# útmutató](./create-pdf-from-url-complete-c-guide/)
 ### [Konvertálja a HTML-t PDF-be .NET-ben az Aspose.HTML-lel](./convert-html-to-pdf/)
 ### [HTML konvertálása PDF-be C#-ban – Teljes Aspose útmutató](./convert-html-to-pdf-in-c-full-aspose-guide/)

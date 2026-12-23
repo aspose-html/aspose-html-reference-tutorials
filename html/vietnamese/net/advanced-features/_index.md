@@ -51,6 +51,8 @@ Hướng dẫn chi tiết cách kết hợp nhiều phông chữ trong C# bằng
 Hướng dẫn nhanh cách lấy phiên bản của một assembly trong C# để xác định phiên bản thư viện đang sử dụng.
 ### [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn lưu vào stream](./custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 Hướng dẫn cách tạo trình xử lý tài nguyên tùy chỉnh trong Aspose HTML và lưu nội dung vào stream một cách hiệu quả.
+### [Tạo trình xử lý tài nguyên tùy chỉnh C# sử dụng Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
+Hướng dẫn tạo trình xử lý tài nguyên tùy chỉnh trong Aspose.HTML bằng C# để quản lý và lưu nội dung tài nguyên.
 ### [Cách nén HTML với Aspose HTML – Hướng dẫn đầy đủ](./how-to-zip-html-with-aspose-html-complete-guide/)
 Tìm hiểu cách nén các tệp HTML thành file zip bằng Aspose.HTML, bao gồm các ví dụ thực tế và hướng dẫn từng bước.
 ### [Lưu tài liệu dưới dạng PDF trong C# – Hướng dẫn đầy đủ với hỗ trợ ZIP](./save-document-as-pdf-in-c-complete-guide-with-zip-support/)

@@ -38,6 +38,9 @@ Integrace Aspose.HTML for .NET do vašich projektů .NET je bezproblémová. Kni
 
 ## Výukové programy pro generování obrázků JPG a PNG
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
 ### [Generujte obrázky JPG pomocí ImageDevice v .NET pomocí Aspose.HTML](./generate-jpg-images-by-imagedevice/)
 Naučte se vytvářet dynamické webové stránky pomocí Aspose.HTML for .NET. Tento výukový program krok za krokem pokrývá předpoklady, jmenné prostory a vykreslování HTML do obrázků.
 ### [Generujte obrázky PNG pomocí ImageDevice v .NET pomocí Aspose.HTML](./generate-png-images-by-imagedevice/)
@@ -162,6 +165,9 @@ Naučte se pomocí Aspose.HTML v C# převést HTML na PNG s podrobným návodem.
 ### [Jak vykreslit HTML do PNG v C# pomocí Aspose.HTML](./how-to-render-html-to-png-in-c-with-aspose-html/)
 ### [Jak vytvořit obrázek z HTML pomocí Aspose.HTML v C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
 Naučte se, jak pomocí Aspose.HTML v C# převést HTML na obrázek.
+
+### [Jak vytvořit PNG z HTML pomocí C# a GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+Naučte se pomocí GroupDocs.Viewer v C# převést HTML na PNG obrázek.
 
 ## Závěr
 

@@ -39,6 +39,9 @@ Aspose.HTML per .NET non è solo una libreria; è un punto di svolta nel mondo d
 ## Tutorial sulle estensioni e conversioni HTML
 
 
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [Convertire HTML in PDF in .NET con Aspose.HTML](./convert-html-to-pdf/)
 Converti HTML in PDF senza sforzo con Aspose.HTML per .NET. Segui la nostra guida passo dopo passo e libera la potenza della conversione da HTML a PDF.
 ### [Salva HTML in PDF in C# – Guida completa con i font](./save-html-as-pdf-in-c-complete-guide-with-fonts/)

@@ -39,6 +39,9 @@ Aspose.HTML for .NET 不只是一個函式庫；它還是一個函式庫。它�
 ## HTML 擴充功能與轉換教學課程
 
 
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [使用 Aspose.HTML 將 .NET 中的 HTML 轉換為 PDF](./convert-html-to-pdf/)
 ### [使用 Aspose.HTML 從 HTML 建立 PDF – 完整指南](./create-pdf-from-html-complete-guide-with-aspose-html/)
 使用 Aspose.HTML for .NET，透過完整步驟說明將 HTML 轉換為 PDF，提供範例程式碼與最佳實踐。

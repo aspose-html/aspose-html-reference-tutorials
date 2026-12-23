@@ -27,6 +27,9 @@ Mielőtt belevágnánk az oktatóanyagokba, értsük meg, miért az Aspose.HTML 
 ## Speciális funkciók oktatóanyagok
 
 A .NET fejlesztés területén a fejlett funkciók elsajátítása végtelen lehetőségek előtt nyithat ajtót. Az Aspose.HTML felvértezi Önt azokkal az eszközökkel, amelyekkel kiaknázhatja a HTML-kezelésben rejlő lehetőségeket. Ez a cikk végigvezeti Önt az oktatóanyagokon, és bemutatja, hogyan használhatja fel az Aspose.HTML-t különféle feladatokhoz.
+### [Create a custom resource handler c# using Aspose.Html](./create-a-custom-resource-handler-c-using-aspose-html/)
+
+
 ### [Környezetkonfiguráció .NET-ben Aspose.HTML-lel](./environment-configuration/)
 Tanulja meg, hogyan dolgozhat HTML-dokumentumokkal .NET-ben az Aspose.HTML használatával olyan feladatokhoz, mint a szkriptkezelés, az egyéni stílusok, a JavaScript-végrehajtás vezérlése stb. Ez az átfogó oktatóanyag lépésről lépésre bemutatja a példákat és a GYIK-et a kezdéshez.
 ### [Hozzon létre Stream Provider-t .NET-ben az Aspose.HTML segítségével](./create-stream-provider/)

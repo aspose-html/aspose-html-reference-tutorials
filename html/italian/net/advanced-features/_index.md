@@ -64,6 +64,7 @@ Impara a comprimere file HTML in un archivio ZIP usando Aspose.HTML per .NET con
 ### [Crea font grassetto corsivo in C# – guida passo‑a‑passo](./create-bold-italic-font-in-c-step-by-step-guide/)
 Impara a creare font grassetto e corsivo in C# con Aspose.HTML, passo dopo passo, con esempi pratici.
 ### [Salva HTML come ZIP con un gestore di risorse personalizzato in C#](./save-html-as-zip-with-a-custom-resource-handler-in-c/)
+### [Crea un gestore di risorse personalizzato in C# usando Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
 
 ## Conclusione
 

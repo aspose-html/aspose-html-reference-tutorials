@@ -38,6 +38,9 @@ Mengintegrasikan Aspose.HTML untuk .NET ke dalam proyek .NET Anda tidak akan mer
 
 ## Tutorial Membuat Gambar JPG dan PNG
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
 ### [Hasilkan Gambar JPG dengan ImageDevice di .NET dengan Aspose.HTML](./generate-jpg-images-by-imagedevice/)
 Pelajari cara membuat halaman web dinamis menggunakan Aspose.HTML untuk .NET. Tutorial langkah demi langkah ini mencakup prasyarat, namespace, dan rendering HTML ke gambar.
 ### [Hasilkan Gambar PNG dengan ImageDevice di .NET dengan Aspose.HTML](./generate-png-images-by-imagedevice/)
@@ -52,7 +55,6 @@ Pelajari cara merender HTML menjadi gambar PNG menggunakan Aspose.HTML untuk .NE
 Pelajari cara mengonversi HTML menjadi gambar PNG menggunakan C# dengan Aspose.HTML dalam panduan langkah demi langkah.
 ### [Buat PNG dari HTML di C# – Render HTML ke PNG](./create-png-from-html-in-c-render-html-to-png/)
 Pelajari cara mengonversi HTML menjadi gambar PNG menggunakan C# dengan Aspose.HTML.
-
 ### [Buat PNG dari HTML di C# menggunakan Aspose.HTML](./create-png-from-html-in-c-using-aspose-html/)
 Pelajari cara mengonversi HTML menjadi gambar PNG menggunakan Aspose.HTML dengan C# dalam tutorial langkah demi langkah.
 ### [Cara Mengaktifkan Antialiasing Saat Mengonversi DOCX ke PNG/JPG](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
@@ -161,9 +163,10 @@ Pelajari cara merender HTML menjadi gambar PNG menggunakan Aspose.HTML di C# den
 Pelajari cara merender HTML menjadi gambar PNG menggunakan C# dengan Aspose.HTML dalam panduan langkah demi langkah.
 ### [Cara Membuat Gambar dari HTML menggunakan Aspose.HTML di C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
 Pelajari cara mengonversi HTML menjadi gambar menggunakan Aspose.HTML dengan C# dalam tutorial langkah demi langkah.
-
 ### [Cara merender HTML ke PNG dengan Aspose.HTML di C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 Pelajari cara merender HTML menjadi gambar PNG menggunakan Aspose.HTML di C# dengan contoh kode langkah demi langkah.
+### [Cara Membuat PNG dari HTML dengan C# dan GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+Pelajari cara membuat gambar PNG dari HTML menggunakan C# dan GroupDocs.Viewer dalam tutorial langkah demi langkah.
 
 ## Kesimpulan
 

@@ -37,6 +37,9 @@ Web 開発では、HTML ドキュメントをさまざまな形式に変換す�
 Aspose.HTML for .NET は単なるライブラリではありません。Web 開発の世界に革命をもたらすものです。HTML 関連のタスクを効率化する幅広い機能とツールを提供します。これらのチュートリアルを完了すると、Aspose.HTML for .NET の可能性を最大限に引き出すための知識とスキルが身に付きます。
 
 ## HTML 拡張と変換のチュートリアル
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [Convert HTML to PDF with bold‑italic font using Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 
 

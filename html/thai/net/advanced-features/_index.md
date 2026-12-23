@@ -49,6 +49,8 @@ Aspose.HTML สำหรับ .NET เป็นเครื่องมือ�
 เรียนรู้วิธีดึงเวอร์ชันของ Assembly ใน C# อย่างรวดเร็วเพื่อระบุเวอร์ชันของไลบรารีที่ใช้งาน
 ### [ตัวจัดการทรัพยากรแบบกำหนดเองใน Aspose HTML – คู่มือบันทึกลงสตรีม](./custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 เรียนรู้วิธีใช้ตัวจัดการทรัพยากรแบบกำหนดเองใน Aspose.HTML เพื่อบันทึกเนื้อหาไปยังสตรีมอย่างง่ายดาย
+### [สร้างตัวจัดการทรัพยากรแบบกำหนดเองใน C# ด้วย Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
+เรียนรู้วิธีสร้างตัวจัดการทรัพยากรแบบกำหนดเองใน C# ด้วย Aspose.HTML เพื่อบันทึกและโหลดเนื้อหา
 ### [วิธีบีบอัด HTML ด้วย Aspose HTML – คู่มือฉบับสมบูรณ์](./how-to-zip-html-with-aspose-html-complete-guide/)
 เรียนรู้วิธีบีบอัดไฟล์ HTML เป็น ZIP ด้วย Aspose.HTML สำหรับ .NET อย่างละเอียดและครบถ้วน
 ### [บันทึก HTML เป็น ZIP ด้วย C# – สร้างไฟล์ ZIP ด้วย C# โดยใช้ Aspose](./save-html-to-zip-with-c-create-zip-archive-c-using-aspose/)

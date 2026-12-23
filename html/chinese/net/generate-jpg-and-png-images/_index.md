@@ -37,6 +37,12 @@ Aspose.HTML for .NET 提供了一种将 HTML 转换为图像的简单方法。�
 将 Aspose.HTML for .NET 集成到您的 .NET 项目中非常轻松。该库旨在与您现有的代码无缝融合，是开发人员的绝佳选择。您可以轻松使用它来增强您的应用程序的图像生成功能。
 
 ## 生成 JPG 和 PNG 图像教程
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
+### [How to create PNG from HTML with C# and GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+
+
 ### [使用 Aspose.HTML 在 .NET 中通过 ImageDevice 生成 JPG 图像](./generate-jpg-images-by-imagedevice/)
 ### [使用 Aspose.HTML 在 .NET 中通过 ImageDevice 生成 PNG 图像](./generate-png-images-by-imagedevice/)
 学习使用 Aspose.HTML for .NET 来操作 HTML 文档、将 HTML 转换为图像等。分步教程，包含常见问题解答。

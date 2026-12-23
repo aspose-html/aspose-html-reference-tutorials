@@ -316,6 +316,9 @@ Aspose.HTML for .NET 不仅仅是一个库；它是 Web 开发领域的变革者
 ### [如何在 C# 中使用 Aspose.HTML 将 HTML 保存为 zip](./how-to-save-html-as-zip-using-aspose-html-in-c/)
 使用 Aspose.HTML 在 C# 中将 HTML 保存为 zip。学习如何从 HTML 生成 zip，并在几个清晰的步骤中将 HTML 导出到 zip 存档。
 
+### [在 C# 中使用 Aspose.HTML 将 HTML 渲染为 PDF – 步骤指南](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+在 C# 中使用 Aspose.HTML 将 HTML 渲染为 PDF 的完整分步指南，提供代码示例和关键步骤。
+
 ## 结论
 
 总之，HTML 扩展和转换是现代 Web 开发的基本要素。Aspose.HTML for .NET 简化了该过程，使各个级别的开发人员都可以使用它。通过学习我们的教程，您将成为一名拥有广泛技能的熟练 Web 开发人员。

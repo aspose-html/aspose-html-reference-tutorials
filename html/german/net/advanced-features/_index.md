@@ -54,6 +54,9 @@ Erfahren Sie, wie Sie in C# die Versionsnummer einer Assembly ermitteln und in I
 ### [Benutzerdefinierter Ressourcen-Handler in Aspose HTML – Leitfaden zum Speichern in Stream](./custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 Erfahren Sie, wie Sie mit Aspose.HTML benutzerdefinierte Ressourcen-Handler implementieren und HTML-Inhalte direkt in Streams speichern.
 
+### [Erstellen Sie einen benutzerdefinierten Ressourcen-Handler in C# mit Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
+Erfahren Sie, wie Sie in C# mit Aspose.HTML einen eigenen Ressourcen-Handler implementieren, um HTML-Inhalte flexibel zu verarbeiten.
+
 ### [HTML mit Aspose HTML zippen – Vollständige Anleitung](./how-to-zip-html-with-aspose-html-complete-guide/)
 Erfahren Sie, wie Sie HTML-Dateien mit Aspose HTML komprimieren und zippen – Schritt‑für‑Schritt‑Anleitung für .NET‑Entwickler.
 ### [Dokument als PDF in C# speichern – Vollständige Anleitung mit ZIP‑Unterstützung](./save-document-as-pdf-in-c-complete-guide-with-zip-support/)
