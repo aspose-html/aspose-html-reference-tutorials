@@ -54,6 +54,8 @@ Aspose.HTML for .NET 是一個功能強大的工具，可讓開發人員以程�
 了解如何在 C# 中使用程式碼取得組件的版本資訊，快速掌握庫版本檢查方法。
 ### [Aspose HTML 中的自訂資源處理程式 – 儲存至串流指南](./custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 說明如何在 Aspose HTML 中實作自訂資源處理程式，將資源直接儲存至串流。
+### [使用 Aspose.HTML 在 C# 中建立自訂資源處理程式](./create-a-custom-resource-handler-c-using-aspose-html/)
+說明如何在 C# 中使用 Aspose.HTML 建立自訂資源處理程式，以管理資源的儲存與載入。
 ### [使用 Aspose HTML 壓縮 HTML – 完整指南](./how-to-zip-html-with-aspose-html-complete-guide/)
 了解如何使用 Aspose.HTML 將 HTML 文件壓縮為 ZIP 檔案，提供完整步驟與範例。
 ### [如何在 .NET 中啟用 Clear Type – 啟用平滑模式](./how-to-enable-clear-type-enable-smoothing-mode-in-net/)

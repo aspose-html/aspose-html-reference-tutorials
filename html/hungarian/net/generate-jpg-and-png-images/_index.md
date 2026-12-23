@@ -38,6 +38,12 @@ Az Aspose.HTML for .NET integrálása a .NET-projektekbe problémamentes. A kön
 
 ## JPG és PNG képek oktatóanyagok létrehozása
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
+### [How to create PNG from HTML with C# and GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+
+
 ### [JPG képek létrehozása ImageDevice segítségével .NET-ben az Aspose.HTML segítségével](./generate-jpg-images-by-imagedevice/)
 Ismerje meg, hogyan hozhat létre dinamikus weboldalakat az Aspose.HTML for .NET használatával. Ez a lépésenkénti oktatóanyag az előfeltételeket, a névtereket és a HTML képekben való megjelenítését ismerteti.
 ### [PNG-képek létrehozása ImageDevice segítségével .NET-ben az Aspose.HTML-lel](./generate-png-images-by-imagedevice/)

@@ -50,6 +50,8 @@ Aspose.HTML for .NET هي أداة قوية تتيح للمطورين العمل
 تعلم كيفية استخراج نسخة التجميع (Assembly Version) في C# بسهولة باستخدام دليل خطوة بخطوة.
 ### [معالج موارد مخصص في Aspose HTML – دليل حفظ إلى تدفق](./custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 تعلم كيفية إنشاء معالج موارد مخصص في Aspose HTML وحفظ المحتوى إلى تدفق.
+### [إنشاء معالج موارد مخصص في C# باستخدام Aspose.Html](./create-a-custom-resource-handler-c-using-aspose-html/)
+تعلم كيفية إنشاء معالج موارد مخصص في Aspose.HTML واستخدامه لحفظ المحتوى إلى تدفق في C#.
 ### [كيفية ضغط ملفات HTML باستخدام Aspose HTML – دليل كامل](./how-to-zip-html-with-aspose-html-complete-guide/)
 تعلم كيفية ضغط ملفات HTML إلى أرشيف ZIP باستخدام Aspose.HTML خطوة بخطوة في دليل شامل.
 ### [حفظ المستند كملف PDF في C# – دليل كامل مع دعم ZIP](./save-document-as-pdf-in-c-complete-guide-with-zip-support/)

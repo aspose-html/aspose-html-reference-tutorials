@@ -38,6 +38,9 @@ Aspose.HTML for .NET を .NET プロジェクトに統合するのは簡単で�
 
 ## JPG および PNG 画像を生成するチュートリアル
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
 ### [Aspose.HTML を使用して .NET で ImageDevice によって JPG 画像を生成する](./generate-jpg-images-by-imagedevice/)
 Aspose.HTML for .NET を使用して動的な Web ページを作成する方法を学習します。このステップ バイ ステップのチュートリアルでは、前提条件、名前空間、および HTML から画像へのレンダリングについて説明します。
 ### [Aspose.HTML を使用して .NET で ImageDevice によって PNG 画像を生成する](./generate-png-images-by-imagedevice/)
@@ -157,6 +160,7 @@ C# で Aspose.HTML を利用し、HTML を PNG 画像に変換する手順を解
 C# で Aspose.HTML を使用し、HTML から画像を生成する手順を解説します。
 ### [C# で Aspose.HTML を使用して HTML を PNG にレンダリングする方法](./how-to-render-html-to-png-with-aspose-html-in-c/)
 Aspose.HTML を利用し、C# で HTML を PNG 画像に変換する手順をステップバイステップで解説します。
+### [C# と GroupDocs.Viewer を使用して HTML から PNG を作成する方法](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
 
 ## 結論
 

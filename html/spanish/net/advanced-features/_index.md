@@ -64,6 +64,8 @@ Aprenda a guardar archivos HTML en un archivo ZIP usando C# y Aspose.HTML, con e
 Aprenda a crear fuentes en negrita y cursiva en C# con ejemplos claros y paso a paso.
 ### [Guardar HTML como ZIP con un controlador de recursos personalizado en C#](./save-html-as-zip-with-a-custom-resource-handler-in-c/)
 Aprenda a guardar HTML como archivo ZIP usando un controlador de recursos personalizado en C# con Aspose.HTML.
+### [Crear un controlador de recursos personalizado en C# usando Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
+Aprenda a crear un controlador de recursos personalizado en Aspose.HTML para C#, permitiendo guardar contenido directamente en un flujo de datos.
 
 ## Conclusión
 

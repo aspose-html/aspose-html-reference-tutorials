@@ -52,6 +52,8 @@ Lär dig hur du komprimerar HTML-filer till zip‑arkiv med Aspose HTML i en kom
 Lär dig hur du snabbt får fram versionen av ett .NET‑assembly i C# med enkla kodexempel.
 ### [Anpassad resurs‑hanterare i Aspose HTML – Guide för att spara till ström](./custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 Lär dig hur du implementerar en anpassad resurs‑hanterare i Aspose HTML för att spara HTML‑innehåll till en ström.
+### [Skapa en anpassad resurs‑hanterare i C# med Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
+Lär dig hur du skapar en anpassad resurs‑hanterare i C# med Aspose.HTML för effektiv HTML‑hantering.
 ### [Spara dokument som PDF i C# – Komplett guide med ZIP‑stöd](./save-document-as-pdf-in-c-complete-guide-with-zip-support/)
 Lär dig hur du sparar HTML som PDF i C# med stöd för ZIP‑arkiv, inklusive steg‑för‑steg‑exempel och konfigurationsalternativ.
 ### [Hur du aktiverar Clear Type – Aktivera jämningsläge i .NET](./how-to-enable-clear-type-enable-smoothing-mode-in-net/)

@@ -36,7 +36,10 @@ Het maken van afbeeldingen is slechts de eerste stap. Met Aspose.HTML voor .NET 
 
 Het integreren van Aspose.HTML voor .NET in uw .NET-projecten is probleemloos. De bibliotheek is ontworpen om naadloos te versmelten met uw bestaande code, waardoor het een uitstekende keuze is voor ontwikkelaars. U kunt het gebruiken om uw applicaties moeiteloos te verbeteren met mogelijkheden voor het genereren van afbeeldingen.
 
-## Tutorials voor het genereren van JPG- en PNG-afbeeldingen
+## Tutorials
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+ voor het genereren van JPG- en PNG-afbeeldingen
 
 ### [Genereer JPG-afbeeldingen via ImageDevice in .NET met Aspose.HTML](./generate-jpg-images-by-imagedevice/)
 Leer hoe u dynamische webpagina's maakt met Aspose.HTML voor .NET. Deze stapsgewijze tutorial behandelt vereisten, naamruimten en het renderen van HTML naar afbeeldingen.
@@ -166,6 +169,9 @@ Leer hoe u met Aspose.HTML HTML-inhoud rendert naar PNG-afbeeldingen in C#.
 ### [HTML naar PNG renderen in C# met Aspose.HTML](./how-to-render-html-to-png-in-c-with-aspose-html/)
 Leer hoe u HTML naar PNG rendert in C# met Aspose.HTML, inclusief voorbeeldcode en configuratie‑opties.
 ### [Afbeelding maken vanuit HTML met Aspose.HTML in C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
+
+### [Hoe PNG te maken van HTML met C# en GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+Leer hoe u PNG-afbeeldingen genereert vanuit HTML met C# en GroupDocs.Viewer.
 
 ## Conclusie
 

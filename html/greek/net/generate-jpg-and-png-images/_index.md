@@ -38,6 +38,12 @@ url: /el/net/generate-jpg-and-png-images/
 
 ## Δημιουργήστε εκμάθηση εικόνων JPG και PNG
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
+### [How to create PNG from HTML with C# and GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+
+
 ### [Δημιουργήστε εικόνες JPG από ImageDevice σε .NET με Aspose.HTML](./generate-jpg-images-by-imagedevice/)
 Μάθετε πώς να δημιουργείτε δυναμικές ιστοσελίδες χρησιμοποιώντας το Aspose.HTML για .NET. Αυτό το σεμινάριο βήμα προς βήμα καλύπτει τις προϋποθέσεις, τους χώρους ονομάτων και την απόδοση HTML σε εικόνες.
 ### [Δημιουργήστε εικόνες PNG από ImageDevice σε .NET με Aspose.HTML](./generate-png-images-by-imagedevice/)

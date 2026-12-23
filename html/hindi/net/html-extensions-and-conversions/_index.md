@@ -39,6 +39,9 @@ Aspose.HTML for .NET सिर्फ़ एक लाइब्रेरी न�
 ## HTML एक्सटेंशन और रूपांतरण ट्यूटोरियल
 
 
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](./convert-html-to-pdf/)
 .NET के लिए Aspose.HTML के साथ HTML को PDF में आसानी से बदलें। हमारे चरण-दर-स्टेप गाइड का पालन करें और HTML-से-PDF रूपांतरण की शक्ति को प्राप्त करें।
 ### [C# में PDF पेज आकार सेट करें – HTML को PDF में बदलें](./set-pdf-page-size-in-c-convert-html-to-pdf/)

@@ -249,6 +249,8 @@ url: /ar/net/html-extensions-and-conversions/
 ### [كيفية حفظ HTML كملف zip باستخدام Aspose.HTML في C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
 احفظ HTML كملف zip باستخدام Aspose.HTML في C#. تعلم كيفية إنشاء ملف zip من HTML وتصدير HTML إلى أرشيف zip في بضع خطوات واضحة.
 
+### [تحويل HTML إلى PDF في C# باستخدام Aspose.HTML – دليل خطوة‑ب‑خطوة](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
 ## خاتمة
 
 في الختام، تعد امتدادات HTML وتحويلاتها عناصر أساسية لتطوير الويب الحديث. يعمل Aspose.HTML for .NET على تبسيط العملية وجعلها في متناول المطورين من جميع المستويات. باتباع دروسنا التعليمية، ستكون على الطريق الصحيح لتصبح مطور ويب ماهرًا يتمتع بمجموعة واسعة من المهارات.

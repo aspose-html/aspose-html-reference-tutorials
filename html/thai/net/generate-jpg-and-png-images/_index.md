@@ -38,6 +38,12 @@ Aspose.HTML สำหรับ .NET นำเสนอวิธีการง�
 
 ## บทช่วยสอนการสร้างรูปภาพ JPG และ PNG
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
+### [How to create PNG from HTML with C# and GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+
+
 ### [สร้างรูปภาพ JPG โดย ImageDevice ใน .NET ด้วย Aspose.HTML](./generate-jpg-images-by-imagedevice/)
 เรียนรู้วิธีสร้างหน้าเว็บแบบไดนามิกโดยใช้ Aspose.HTML สำหรับ .NET บทช่วยสอนแบบทีละขั้นตอนนี้ครอบคลุมถึงข้อกำหนดเบื้องต้น เนมสเปซ และการเรนเดอร์ HTML ลงในรูปภาพ
 

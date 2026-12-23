@@ -64,6 +64,8 @@ Leer hoe u Word-documenten in C# naar PDF converteert met een duidelijke, stapâ€
 Leer hoe u een vet cursief lettertype maakt in C# met Aspose.HTML, stap voor stap.
 ### [HTML opslaan als ZIP met een aangepaste resourcehandler in C#](./save-html-as-zip-with-a-custom-resource-handler-in-c/)
 Leer hoe u HTML-documenten als ZIP-bestand opslaat met een aangepaste resourcehandler in C#, inclusief voorbeeldcode en implementatietips.
+### [Aangepaste resourcehandler maken in C# met Aspose.HTML](./create-a-custom-resource-handler-c-using-aspose-html/)
+Leer hoe u een aangepaste resourcehandler implementeert in C# met Aspose.HTML om resources flexibel te beheren.
 
 ## Conclusie
 

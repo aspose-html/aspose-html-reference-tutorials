@@ -39,6 +39,9 @@ Aspose.HTML for .NET yalnızca bir kütüphane değil; web geliştirme dünyası
 
 ## HTML Uzantıları ve Dönüşümleri Eğitimleri
 
+### [Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide](./render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide/)
+
+
 ### [Convert HTML to PDF with bold‑italic font using Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
 
 

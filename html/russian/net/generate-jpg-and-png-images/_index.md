@@ -38,6 +38,9 @@ Aspose.HTML для .NET предлагает простой метод прео�
 
 ## Учебники по созданию изображений JPG и PNG
 
+### [Convert docx to png in C# – complete programming guide](./convert-docx-to-png-in-c-complete-programming-guide/)
+
+
 ### [Генерация изображений JPG с помощью ImageDevice в .NET с Aspose.HTML](./generate-jpg-images-by-imagedevice/)
 Узнайте, как создавать динамические веб-страницы с помощью Aspose.HTML для .NET. Это пошаговое руководство охватывает предварительные условия, пространства имен и рендеринг HTML в изображения.
 ### [Генерация изображений PNG с помощью ImageDevice в .NET с Aspose.HTML](./generate-png-images-by-imagedevice/)
@@ -160,6 +163,10 @@ Aspose.HTML для .NET предлагает простой метод прео�
 ### [Как создать изображение из HTML с помощью Aspose.HTML в C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
 Узнайте, как преобразовать HTML в изображение с помощью Aspose.HTML в C#.
 ### [Как отрендерить HTML в PNG с помощью Aspose.HTML на C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
+Подробное руководство по рендерингу HTML в PNG с помощью Aspose.HTML в C#.
+### [Как создать PNG из HTML с C# и GroupDocs.Viewer](./how-to-create-png-from-html-with-c-and-groupdocs-viewer/)
+Узнайте, как с помощью GroupDocs.Viewer преобразовать HTML в PNG в C#.
+### [Как отрендерить HTML в PNG с помощью Aspose.HTML](./how-to-render-html-to-png-with-aspose-html/)
 Подробное руководство по рендерингу HTML в PNG с помощью Aspose.HTML в C#.
 
 ## Заключение
