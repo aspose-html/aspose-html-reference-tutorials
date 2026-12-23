@@ -86,6 +86,9 @@ url: /ru/java/editing-html-documents/
 ### [Как изменить цвет фона JavaScript с помощью Java](./how-to-change-background-color-javascript-using-java/)
 Узнайте, как изменить цвет фона в JavaScript с помощью кода на Java, используя Aspose.HTML.
 
+### [Как манипулировать DOM с помощью Java и Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Изучите, как работать с DOM на Java и как выполнять JavaScript в Java для динамической обработки HTML с помощью Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

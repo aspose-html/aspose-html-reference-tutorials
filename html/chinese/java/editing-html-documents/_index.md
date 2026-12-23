@@ -86,6 +86,9 @@ url: /zh/java/editing-html-documents/
 ### [获取元素属性 Java – 完整的 SVG 选择和 XPath 指南](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 了解如何使用 Aspose.HTML for Java 获取元素属性，选择 SVG 元素并通过 XPath 完整操作指南。
 
+### [使用 Aspose.HTML 在 Java 中操作 DOM](./how-to-manipulate-dom-with-java-using-aspose-html/)
+学习如何使用 Java 操作 DOM，以及如何在 Java 中执行 JavaScript，以实现使用 Aspose.HTML 的动态 HTML 处理。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

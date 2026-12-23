@@ -86,6 +86,9 @@ Scopri come ottenere gli attributi degli elementi SVG usando XPath con Aspose.HT
 ### [Esegui JavaScript in HTML con Aspose.HTML per Java – Guida completa](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Scopri come eseguire JavaScript in documenti HTML usando Aspose.HTML per Java con questa guida completa passo passo.
 
+### [Come manipolare il DOM con Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Impara a manipolare il DOM con Java e a eseguire JavaScript in Java per l'elaborazione dinamica di HTML con Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

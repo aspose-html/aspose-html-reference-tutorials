@@ -126,6 +126,9 @@ Aspose.HTML을 사용해 Java에서 요소의 display 속성 값을 추출하는
 ### [Java에서 HTML 요소의 CSS 가져오기 – 완전 가이드](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 이 가이드에서는 Java와 Aspose.HTML을 사용해 HTML 요소에서 CSS 스타일을 추출하는 방법을 단계별로 설명합니다.
 
+### [Java에서 CSS를 읽고 HTML 파일에서 배경 색상을 추출하는 방법](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Java에서 CSS를 읽고 요소의 배경색을 추출하는 방법. HTML 파일을 파싱하고, 요소 스타일을 가져와 배경색을 읽는 방법을 배웁니다.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

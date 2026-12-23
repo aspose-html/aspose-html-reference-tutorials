@@ -85,6 +85,9 @@ url: /el/java/editing-html-documents/
 ### [Πώς να αλλάξετε το χρώμα φόντου JavaScript χρησιμοποιώντας Java](./how-to-change-background-color-javascript-using-java/)
 Μάθετε πώς να αλλάξετε το χρώμα φόντου σε JavaScript χρησιμοποιώντας Aspose.HTML για Java.
 
+### [Πώς να χειριστείτε το DOM με Java χρησιμοποιώντας το Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Μάθετε πώς να χειρίζεστε το DOM με τη Java και πώς να εκτελείτε JavaScript στη Java για δυναμική επεξεργασία HTML με το Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

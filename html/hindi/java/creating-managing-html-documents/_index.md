@@ -174,6 +174,12 @@ Java और Aspose.HTML के साथ HTML टेम्पलेट को �
 ### [जावा में HTML टेम्पलेट को परिणाम फ़ाइल में कैसे बदलें](./how-to-convert-html-template-to-a-result-file-in-java/)
 जावा और JSON डेटा स्रोत का उपयोग करके HTML टेम्पलेट को अंतिम HTML फ़ाइल में बदलें। टेम्पलेट से तेज़ और भरोसेमंद तरीके से HTML उत्पन्न करना सीखें।
 
+### [Aspose.HTML का उपयोग करके जावा में HTML कैसे बनाएं और सहेजें](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aspose.HTML के साथ जावा में HTML कैसे बनाएं और सहेजें, यह सीखें, जिसमें HTML में टेक्स्ट जोड़ना, HTML जावा कोड जेनरेट करना, और पैराग्राफ एलिमेंट जोड़ने का जावा उदाहरण शामिल है।
+
+### [जावा XPath ट्यूटोरियल: HTML फ़ाइल से इमेज src निकालें](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath ट्यूटोरियल दिखाता है कि Java में HTML फ़ाइल को कैसे पढ़ें, HTML दस्तावेज़ को कैसे लोड करें, और XPath का उपयोग करके इमेज src को कैसे निकालें। पूर्ण, चलाने योग्य उदाहरण शामिल है।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

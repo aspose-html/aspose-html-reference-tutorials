@@ -190,6 +190,12 @@ Apprenez à charger des documents HTML en Java, à appliquer du CSS et à interr
 ### [Comment convertir un modèle HTML en fichier de résultat en Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Convertir le modèle HTML en un fichier HTML final en utilisant Java et une source de données JSON. Apprenez à générer du HTML à partir du modèle rapidement et de manière fiable.
 
+### [Comment créer et enregistrer du HTML avec Java en utilisant Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Apprenez à créer et enregistrer du HTML en Java avec Aspose.HTML, en couvrant comment ajouter du texte au HTML, générer du code HTML en Java et ajouter un élément paragraphe – exemple Java.
+
+### [Tutoriel Java XPath : extraire le src d’une image à partir d’un fichier HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Le tutoriel Java XPath montre comment lire un fichier HTML en Java, charger un document HTML en Java et extraire le src d’une image en Java à l’aide de XPath. Un exemple complet et exécutable est inclus.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

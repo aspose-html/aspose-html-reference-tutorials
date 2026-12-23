@@ -189,6 +189,12 @@ Dowiedz się, jak przekształcić szablon HTML w finalną stronę przy użyciu J
 ### [Jak przekształcić szablon HTML w plik wynikowy w Javie](./how-to-convert-html-template-to-a-result-file-in-java/)
 Konwertuj szablon HTML do finalnego pliku HTML przy użyciu Javy i źródła danych JSON. Naucz się szybko i niezawodnie generować HTML z szablonu.
 
+### [Jak tworzyć i zapisywać HTML w Javie przy użyciu Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Poznaj sposób tworzenia i zapisywania HTML w Javie z Aspose.HTML, obejmujący dodawanie tekstu do HTML, generowanie kodu HTML w Javie oraz przykład dodawania elementu akapitu w Javie.
+
+### [Samouczek Java XPath: wyodrębnij src obrazu z pliku HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Samouczek Java XPath pokazuje, jak odczytać plik HTML w Javie, załadować dokument HTML w Javie i wyodrębnić atrybut src obrazu w Javie przy użyciu XPath. Dołączony jest kompletny, działający przykład.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

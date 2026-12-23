@@ -260,6 +260,12 @@ Convert an HTML template into a dynamic document using Aspose.HTML for Java. Fol
 ### [How to convert HTML template to a result file in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 convert HTML template to a final HTML file using Java and a JSON data source. Learn to generate HTML from template quickly and reliably.
 
+### [How to create and save HTML with Java using Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Learn how to create and save HTML in Java with Aspose.HTML, covering how to add text to HTML, generate HTML Java code, and add a paragraph element Java example.
+
+### [Java XPath tutorial: extract image src from an HTML file](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath tutorial shows how to read HTML file Java, load HTML document Java, and extract image src Java using XPath. Complete, runnable example included.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

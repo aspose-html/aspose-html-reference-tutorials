@@ -126,6 +126,9 @@ Tanulja meg, hogyan kérheti le egy elem display értékét Java-ban az Aspose.H
 ### [Hogyan nyerjen ki CSS-t egy HTML elemből Java-ban – Teljes útmutató](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Ismerje meg, hogyan olvashatja ki egy HTML elem CSS-stílusait Java segítségével, részletes, gyakorlati útmutató.
 
+### [Hogyan olvassuk be a CSS-t, és nyerjük ki a háttérszínt egy HTML-fájlból Java-ban](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Hogyan olvassuk be a CSS-t Java-ban, és nyerjük ki egy elem háttérszínét. Tanulja meg, hogyan parse-oljon HTML-fájlt, szerezze meg az elem stílusát, és olvassa ki a háttérszínt.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

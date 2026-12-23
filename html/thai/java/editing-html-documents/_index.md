@@ -84,6 +84,9 @@ CSS ภายนอกคือจุดที่พลังที่แท้�
 
 ### [รับแอตทริบิวต์ขององค์ประกอบใน Java – คู่มือครบถ้วนสำหรับการเลือก SVG และ XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 
+### [วิธีจัดการ DOM ด้วย Java โดยใช้ Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+เรียนรู้วิธีจัดการ DOM ด้วย Java และวิธีเรียกใช้ JavaScript ใน Java เพื่อการประมวลผล HTML แบบไดนามิกด้วย Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

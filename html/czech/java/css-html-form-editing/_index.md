@@ -129,6 +129,9 @@ Naučte se, jak získat hodnotu CSS vlastnosti display pro HTML element v Javě 
 ### [Jak získat CSS z HTML elementu v Javě – kompletní průvodce](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Kompletní průvodce získáním CSS stylů z HTML elementu v Javě pomocí Aspose.HTML.
 
+### [Jak načíst CSS a získat barvu pozadí z HTML souboru v Javě](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Jak číst CSS v Javě a získat barvu pozadí z elementu. Naučte se parsovat HTML soubor, získat styl elementu a přečíst barvu pozadí.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

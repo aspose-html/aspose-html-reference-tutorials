@@ -87,6 +87,9 @@ Aprenda a ejecutar scripts JavaScript dentro de documentos HTML usando Aspose.HT
 ### [Cómo cambiar el color de fondo con JavaScript usando Java](./how-to-change-background-color-javascript-using-java/)
 Aprenda a cambiar el color de fondo de una página usando JavaScript dentro de una aplicación Java con Aspose.HTML.
 
+### [Cómo manipular el DOM con Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Aprende cómo manipular el DOM con Java y cómo ejecutar JavaScript en Java para el procesamiento dinámico de HTML con Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

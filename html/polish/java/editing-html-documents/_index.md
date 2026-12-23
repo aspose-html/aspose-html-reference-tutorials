@@ -83,6 +83,9 @@ Poznaj technikę automatycznego zwalniania blokady w Javie, zapewniającą bezpi
 ### [Jak zmienić kolor tła w JavaScript przy użyciu Javy](./how-to-change-background-color-javascript-using-java/)
 Dowiedz się, jak przy użyciu Aspose.HTML dla Java zmienić kolor tła w kodzie JavaScript w dokumencie HTML.
 
+### [Jak manipulować DOM w Javie przy użyciu Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Dowiedz się, jak manipulować DOM w Javie oraz jak wykonywać JavaScript w Javie w celu dynamicznego przetwarzania HTML przy użyciu Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

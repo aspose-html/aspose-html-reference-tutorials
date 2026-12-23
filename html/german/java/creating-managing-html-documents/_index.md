@@ -194,6 +194,12 @@ Lernen Sie, HTML‑Dokumente in Java zu laden und mit CSS‑Selektoren sowie XPa
 ### [Wie man eine HTML‑Vorlage in eine Ergebnisdatei in Java konvertiert](./how-to-convert-html-template-to-a-result-file-in-java/)
 Konvertiere HTML-Vorlage in eine endgültige HTML-Datei mit Java und einer JSON-Datenquelle. Lerne, HTML schnell und zuverlässig aus einer Vorlage zu generieren.
 
+### [Wie man HTML mit Java und Aspose.HTML erstellt und speichert](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Erfahren Sie, wie Sie HTML in Java mit Aspose.HTML erstellen und speichern, einschließlich des Hinzufügens von Text zu HTML, der Generierung von HTML‑Java‑Code und eines Java‑Beispiels zum Hinzufügen eines Absatz‑Elements.
+
+### [Java XPath‑Tutorial: Bild‑src aus einer HTML‑Datei extrahieren](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath‑Tutorial zeigt, wie man eine HTML‑Datei in Java liest, ein HTML‑Dokument in Java lädt und den Bild‑src in Java mit XPath extrahiert. Vollständiges, ausführbares Beispiel enthalten.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

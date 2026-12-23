@@ -194,6 +194,9 @@ weight: 24
 ### [เรนเดอร์ HTML เป็นภาพใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์](./render-html-to-image-in-java-complete-aspose-html-guide/)
 เรียนรู้วิธีเรนเดอร์ HTML เป็นภาพใน Java อย่างละเอียดด้วย Aspose.HTML พร้อมตัวอย่างโค้ดครบถ้วน
 
+### [วิธีแปลง SVG เป็น PNG ใน Java ด้วย Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+แปลง SVG เป็น PNG ใน Java ด้วย Aspose HTML. เรียนรู้การส่งออก SVG เป็น PNG, บันทึก SVG เป็น PNG, และจัดการการแปลงในไม่กี่บรรทัด.
+
 ## คำถามที่พบบ่อย
 
 **Q: ฉันสามารถแปลง HTML เป็น PNG ด้วย Java โดยไม่ต้องใช้ไลบรารีภาพเพิ่มเติมได้หรือไม่?**  

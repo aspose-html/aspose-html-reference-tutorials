@@ -207,6 +207,9 @@ Aspose.HTML for Java를 활용해 HTML을 이미지로 변환하는 전체 과�
 ### [HTML을 이미지로 변환 튜토리얼: Aspose를 사용하여 HTML을 PNG로 변환](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
 ### [Java로 HTML 페이지를 PNG로 저장 – 완전 가이드](./save-html-page-as-png-with-java-complete-guide/)
 
+### [Aspose를 사용하여 Java에서 SVG를 PNG로 변환하는 방법](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML을 사용하여 Java에서 SVG를 PNG로 변환합니다. SVG를 PNG로 내보내고, SVG를 PNG로 저장하며, 몇 줄의 코드로 변환을 처리하는 방법을 배워보세요.
+
 ## 자주 묻는 질문
 
 **Q: Java에서 추가 이미지 라이브러리 없이 HTML을 PNG로 변환할 수 있나요?**  

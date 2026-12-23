@@ -138,6 +138,9 @@ Apprenez à récupérer la valeur d'une propriété CSS en Java à l'aide d'Aspo
 ### [Comment lire le CSS à partir du HTML avec Aspose.HTML en Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
 Apprenez à extraire et lire les feuilles de style CSS d'un document HTML en Java à l'aide d'Aspose.HTML.
 
+### [Comment lire le CSS et extraire la couleur d’arrière‑plan d’un fichier HTML en Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Comment lire le CSS en Java et extraire la couleur de fond d’un élément. Apprenez à analyser un fichier HTML, à obtenir le style d’un élément et à lire la couleur de fond.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

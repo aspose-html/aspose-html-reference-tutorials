@@ -186,6 +186,12 @@ Scopri come trasformare un modello HTML in una pagina finale con Java e Aspose.H
 ### [Come convertire un modello HTML in un file di risultato in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Converti il modello HTML in un file HTML finale usando Java e una fonte di dati JSON. Impara a generare HTML dal modello rapidamente e in modo affidabile.
 
+### [Come creare e salvare HTML con Java usando Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Scopri come creare e salvare HTML in Java con Aspose.HTML, includendo come aggiungere testo all'HTML, generare codice HTML in Java e aggiungere un elemento paragrafo, esempio in Java.
+
+### [Tutorial Java XPath: estrarre l'attributo src dell'immagine da un file HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Il tutorial Java XPath mostra come leggere un file HTML in Java, caricare un documento HTML in Java ed estrarre l'attributo src delle immagini in Java usando XPath. Include un esempio completo e eseguibile.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -133,6 +133,9 @@ url: /el/java/css-html-form-editing/
 ### [Πώς να Λάβετε CSS από ένα Στοιχείο HTML σε Java – Πλήρης Οδηγός](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Μάθετε πώς να εξάγετε τα στυλ CSS ενός στοιχείου HTML χρησιμοποιώντας Aspose.HTML για Java σε αυτόν τον πλήρη οδηγό.
 
+### [Πώς να διαβάσετε CSS και να εξάγετε το χρώμα φόντου από ένα αρχείο HTML σε Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Πώς να διαβάσετε CSS σε Java και να εξάγετε το χρώμα φόντου από ένα στοιχείο. Μάθετε να αναλύετε αρχείο HTML, να λαμβάνετε το στυλ του στοιχείου και να διαβάζετε το χρώμα φόντου.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

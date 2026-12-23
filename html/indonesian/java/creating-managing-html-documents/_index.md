@@ -173,6 +173,12 @@ Pelajari cara mengikat data ke tabel HTML dan membuat tabel dinamis menggunakan 
 ### [Cara mengonversi templat HTML menjadi file hasil di Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Mengonversi templat HTML menjadi file HTML akhir menggunakan Java dan sumber data JSON. Pelajari cara menghasilkan HTML dari templat dengan cepat dan andal.
 
+### [Cara membuat dan menyimpan HTML dengan Java menggunakan Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Pelajari cara membuat dan menyimpan HTML di Java dengan Aspose.HTML, mencakup cara menambahkan teks ke HTML, menghasilkan kode HTML Java, dan menambahkan contoh elemen paragraf Java.
+
+### [Tutorial Java XPath: mengekstrak src gambar dari file HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Tutorial Java XPath menunjukkan cara membaca file HTML dengan Java, memuat dokumen HTML dengan Java, dan mengekstrak src gambar dengan Java menggunakan XPath. Contoh lengkap yang dapat dijalankan disertakan.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

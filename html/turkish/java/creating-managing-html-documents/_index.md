@@ -184,6 +184,12 @@ Java ve Aspose.HTML ile HTML şablonunu son sayfaya dönüştürmeyi adım adım
 ### [Java'da HTML şablonunu sonuç dosyasına nasıl dönüştürürsünüz?](./how-to-convert-html-template-to-a-result-file-in-java/)
 Java ve bir JSON veri kaynağı kullanarak HTML şablonunu son bir HTML dosyasına dönüştürün. Şablondan HTML'yi hızlı ve güvenilir bir şekilde üretmeyi öğrenin.
 
+### [Java kullanarak Aspose.HTML ile HTML nasıl oluşturulur ve kaydedilir](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aspose.HTML ile Java’da HTML oluşturmayı ve kaydetmeyi öğrenin; HTML’ye metin ekleme, HTML Java kodu oluşturma ve bir paragraf öğesi ekleme Java örneği konularını kapsar.
+
+### [Java XPath öğreticisi: bir HTML dosyasından görüntü src'sini çıkarma](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath öğreticisi, HTML dosyasını Java ile okuma, HTML belgesini Java ile yükleme ve XPath kullanarak görüntü src'sini Java ile çıkarma yöntemlerini gösterir. Tam, çalıştırılabilir örnek dahildir.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

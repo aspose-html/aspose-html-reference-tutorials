@@ -129,6 +129,9 @@ Pelajari cara mengambil nilai properti display elemen HTML menggunakan Aspose.HT
 ### [Cara Mendapatkan CSS dari Elemen HTML di Java – Panduan Lengkap](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Pelajari cara mengekstrak properti CSS dari elemen HTML menggunakan Java dengan contoh kode lengkap dan penjelasan praktis.
 
+### [Cara membaca CSS dan mengekstrak warna latar belakang dari file HTML di Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Cara membaca CSS di Java dan mengekstrak warna latar belakang dari sebuah elemen. Pelajari cara mem-parsing file HTML, mendapatkan gaya elemen, dan membaca warna latar belakang.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

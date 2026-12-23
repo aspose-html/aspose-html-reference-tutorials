@@ -129,6 +129,9 @@ Aspose.HTML for Java kullanarak bir HTML öğesinin CSS stilini programatik olar
 
 ### [Java’da Aspose.HTML ile HTML’den CSS Okuma](./how-to-read-css-from-html-with-aspose-html-in-java/)
 Aspose.HTML for Java kullanarak HTML'den CSS stillerini nasıl okuyacağınızı öğrenin.
+
+### [Java’da CSS’i okuyup bir HTML dosyasından arka plan rengini çıkarmak](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Java’da CSS nasıl okunur ve bir öğenin arka plan rengi nasıl çıkarılır. HTML dosyasını nasıl ayrıştırılır, öğenin stilini nasıl alınır ve arka plan rengi nasıl okunur.
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

@@ -131,6 +131,9 @@ Erfahren Sie, wie Sie mit Aspose.HTML den Anzeigewert eines Elements in Java aus
 ### [Wie man CSS von einem HTML-Element in Java abruft – Komplett‑Anleitung](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java das CSS eines HTML-Elements programmgesteuert auslesen und nutzen.
 
+### [Wie man CSS liest und die Hintergrundfarbe aus einer HTML‑Datei in Java extrahiert](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Wie man CSS in Java ausliest und die Hintergrundfarbe eines Elements extrahiert. Lernen Sie, eine HTML‑Datei zu parsen, den Stil eines Elements zu erhalten und die Hintergrundfarbe zu lesen.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

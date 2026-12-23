@@ -80,6 +80,9 @@ Java용 Aspose.HTML을 사용해 SVG 요소를 선택하고 XPath로 속성을 �
 ### [Aspose.HTML for Java로 HTML에서 JavaScript 실행 – 전체 가이드](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Aspose.HTML for Java를 사용하여 HTML 문서에서 JavaScript 코드를 실행하는 방법을 단계별로 안내합니다.
 
+### [Aspose.HTML를 사용하여 Java로 DOM을 조작하는 방법](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Java로 DOM을 조작하는 방법과 Java에서 JavaScript를 실행하여 Aspose.HTML을 사용한 동적 HTML 처리를 배우세요.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

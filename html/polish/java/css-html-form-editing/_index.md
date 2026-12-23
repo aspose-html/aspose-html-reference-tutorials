@@ -129,6 +129,9 @@ Dowiedz się, jak odczytać właściwość display elementu HTML w Javie przy u�
 ### [Jak uzyskać CSS z elementu HTML w Javie – Kompletny przewodnik](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Dowiedz się, jak pobrać style CSS z elementu HTML w Javie, korzystając z Aspose.HTML, w tym kompletnym przewodniku krok po kroku.
 
+### [Jak odczytać CSS i wyodrębnić kolor tła z pliku HTML w Javie](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Jak odczytać CSS w Javie i wyodrębnić kolor tła z elementu. Dowiedz się, jak parsować plik HTML, pobrać styl elementu i odczytać kolor tła.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

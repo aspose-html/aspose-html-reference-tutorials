@@ -113,6 +113,9 @@ url: /ar/java/css-html-form-editing/
 ### [الحصول على قيمة عرض العنصر في Java – دليل Aspose HTML Sandbox](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
 ### [كيفية الحصول على CSS من عنصر HTML في Java – دليل شامل](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 
+### [كيفية قراءة CSS واستخراج لون الخلفية من ملف HTML باستخدام Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+كيفية قراءة CSS في جافا واستخراج لون الخلفية من عنصر. تعلم تحليل ملف HTML، الحصول على نمط العنصر، وقراءة لون الخلفية.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

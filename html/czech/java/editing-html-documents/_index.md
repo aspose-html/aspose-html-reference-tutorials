@@ -86,6 +86,9 @@ Naučte se načíst HTML šablonu v Javě s Aspose.HTML a generovat dynamické d
 ### [Jak změnit barvu pozadí JavaScriptu pomocí Javy](./how-to-change-background-color-javascript-using-java/)
 Naučte se, jak pomocí Aspose.HTML pro Javu změnit barvu pozadí v JavaScriptu v HTML dokumentu.
 
+### [Jak manipulovat s DOM v Javě pomocí Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Naučte se, jak manipulovat s DOM pomocí Javy a jak spouštět JavaScript v Javě pro dynamické zpracování HTML s Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

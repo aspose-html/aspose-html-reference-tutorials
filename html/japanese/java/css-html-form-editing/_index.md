@@ -135,6 +135,9 @@ Aspose.HTML for Java を使用して、要素の display プロパティ値を�
 ### [JavaでHTML要素からCSSを取得する – 完全ガイド](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 このチュートリアルでは、Java と Aspose.HTML を使用して、HTML 要素から CSS スタイルを抽出する手順をステップバイステップで解説します。
 
+### [JavaでCSSを読み取り、HTMLファイルから背景色を抽出する方法](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+JavaでCSSを読み取り、要素から背景色を抽出する方法。HTMLファイルを解析し、要素のスタイルを取得して背景色を読み取る方法を学びます。
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

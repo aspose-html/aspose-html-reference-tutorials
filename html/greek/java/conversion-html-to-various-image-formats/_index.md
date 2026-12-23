@@ -202,6 +202,9 @@ weight: 24
 ### [Μετατροπή SVG σε WebP – Πλήρης Οδηγός Java για Κινούμενα SVG](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
 ### [Απόδοση HTML σε εικόνα σε Java – Πλήρης οδηγός Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
 
+### [Πώς να μετατρέψετε SVG σε PNG σε Java χρησιμοποιώντας το Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Μετατρέψτε SVG σε PNG σε Java με το Aspose HTML. Μάθετε πώς να εξάγετε SVG ως PNG, να αποθηκεύετε SVG ως PNG και να διαχειρίζεστε τη μετατροπή σε λίγες γραμμές.
+
 ## Συχνές Ερωτήσεις
 
 **Ε: Μπορώ να μετατρέψω HTML σε PNG χρησιμοποιώντας Java χωρίς πρόσθετες βιβλιοθήκες εικόνας;**  

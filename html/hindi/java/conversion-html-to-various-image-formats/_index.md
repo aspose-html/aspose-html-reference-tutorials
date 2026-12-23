@@ -282,6 +282,9 @@ Aspose.HTML for Java का उपयोग करके HTML को विभ�
 ### [HTML को PNG के रूप में सहेजना – Java के साथ पूर्ण गाइड](./save-html-page-as-png-with-java-complete-guide/)
 Aspose.HTML for Java का उपयोग करके HTML पेज को PNG फ़ाइल के रूप में सहेजने की पूरी गाइड। चरण‑दर‑चरण निर्देश।
 
+### [Aspose का उपयोग करके जावा में SVG को PNG में कैसे बदलें](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML के साथ जावा में SVG को PNG में बदलें। SVG को PNG के रूप में निर्यात करना, SVG को PNG के रूप में सहेजना, और कुछ पंक्तियों में रूपांतरण को संभालना सीखें।
+
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **प्रश्न: क्या मैं Java का उपयोग करके अतिरिक्त इमेज लाइब्रेरी के बिना HTML को PNG में बदल सकता हूँ?**  

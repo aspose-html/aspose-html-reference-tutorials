@@ -135,6 +135,9 @@ Learn how to retrieve an element's display property in Java using Aspose.HTML wi
 ### [How to Get CSS from an HTML Element in Java – Complete Guide](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Learn how to retrieve CSS styles from an HTML element using Aspose.HTML for Java in this comprehensive step‑by‑step guide.
 
+### [How to read CSS and extract background color from an HTML file in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+How to read CSS in Java and extract background color from an element. Learn to parse HTML file, get element style, and read background color.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

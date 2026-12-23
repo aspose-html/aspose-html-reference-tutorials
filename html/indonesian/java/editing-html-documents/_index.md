@@ -82,6 +82,9 @@ Pelajari cara mengambil atribut elemen dalam dokumen SVG menggunakan Java, terma
 ### [Cara mengubah warna latar belakang JavaScript dengan Java](./how-to-change-background-color-javascript-using-java/)
 Pelajari cara mengubah warna latar belakang menggunakan JavaScript dalam proyek Java dengan Aspose.HTML.
 
+### [Cara memanipulasi DOM dengan Java menggunakan Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Pelajari cara memanipulasi DOM dengan Java dan cara mengeksekusi JavaScript di Java untuk pemrosesan HTML dinamis dengan Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -98,6 +98,9 @@ Learn how to load and work with HTML templates in Java using Aspose.HTML with a 
 
 ### [Get element attribute java – complete guide to SVG selection and xPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Learn how to retrieve element attributes, select SVG elements, and use XPath with Aspose.HTML for Java in this comprehensive guide.
+
+### [How to manipulate DOM with Java using Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Learn how to manipulate DOM with Java and how to execute JavaScript in Java for dynamic HTML processing with Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

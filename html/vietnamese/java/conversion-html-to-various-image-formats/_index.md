@@ -194,6 +194,9 @@ Hướng dẫn chi tiết cách tạo PNG từ HTML trong Java bằng Aspose.HTM
 ### [Render HTML sang Hình ảnh trong Java – Hướng dẫn đầy đủ Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
 Hướng dẫn chi tiết cách render HTML thành hình ảnh trong Java bằng Aspose.HTML, bao gồm các bước cấu hình và ví dụ thực tế.
 
+### [Cách chuyển đổi SVG sang PNG trong Java bằng Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Chuyển đổi SVG sang PNG trong Java với Aspose HTML. Tìm hiểu cách xuất SVG thành PNG, lưu SVG dưới dạng PNG và thực hiện chuyển đổi chỉ trong vài dòng.
+
 ## Câu hỏi thường gặp
 
 **Q: Tôi có thể convert HTML to PNG bằng Java mà không cần thư viện hình ảnh bổ sung không?**  

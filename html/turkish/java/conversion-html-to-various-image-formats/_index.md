@@ -227,6 +227,9 @@ Aspose.HTML for Java kullanarak HTML'den PNG'ye dönüşürken DPI değerini nas
 Aspose.HTML for Java kullanarak birden çok HTML dosyasını toplu olarak PNG'ye dönüştürmeyi adım adım öğrenin.
 ### [HTML'yi Görüntüye Render Et – Java için Tam Aspose.HTML Kılavuzu](./render-html-to-image-in-java-complete-aspose-html-guide/)
 
+### [Aspose kullanarak Java'da SVG'yi PNG'ye nasıl dönüştürülür](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML ile Java’da SVG’yi PNG’ye dönüştürün. SVG’yi PNG olarak dışa aktarmayı, SVG’yi PNG olarak kaydetmeyi öğrenin ve dönüşümü birkaç satırda yönetin.
+
 ## Sıkça Sorulan Sorular
 
 **S: Java kullanarak ek bir görüntü kütüphanesi olmadan HTML'yi PNG'ye dönüştürebilir miyim?**  

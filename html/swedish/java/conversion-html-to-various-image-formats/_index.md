@@ -168,6 +168,9 @@ Skapa PNG‑bilder från HTML snabbt i batch med en trådpott. Effektiv konverte
 ### [Hur du anger DPI vid konvertering av HTML till PNG – Komplett Aspose HTML‑guide](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
 ### [Rendera HTML till bild i Java – Komplett Aspose.HTML‑guide](./render-html-to-image-in-java-complete-aspose-html-guide/)
 
+### [Hur man konverterar SVG till PNG i Java med Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Konvertera SVG till PNG i Java med Aspose HTML. Lär dig exportera SVG som PNG, spara SVG som PNG och hantera konverteringen på några rader.
+
 ## Vanliga frågor
 
 **Q: Kan jag konvertera HTML till PNG med Java utan extra bildbibliotek?**  

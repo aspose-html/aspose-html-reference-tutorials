@@ -186,6 +186,12 @@ HTML テーブルにデータをバインドし、動的に生成・更新する
 ### [JavaでHTMLテンプレートを結果ファイルに変換する方法](./how-to-convert-html-template-to-a-result-file-in-java/)
 Java と JSON データソースを使用して HTML テンプレートを最終的な HTML ファイルに変換します。テンプレートから HTML を迅速かつ確実に生成する方法を学びましょう。
 
+### [Aspose.HTML を使用して Java で HTML を作成し保存する方法](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aspose.HTML を使用して Java で HTML を作成および保存する方法を学び、HTML にテキストを追加する方法、HTML の Java コードを生成する方法、段落要素を追加する Java の例について解説します。
+
+### [Java XPath チュートリアル：HTML ファイルから画像の src を抽出する](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath チュートリアルでは、JavaでHTMLファイルを読み込む方法、HTMLドキュメントをロードする方法、XPath を使用して画像の src を抽出する方法を示します。完全な実行可能サンプルが含まれています。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

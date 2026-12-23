@@ -82,6 +82,9 @@ Lär dig hur du automatiskt släpper lås i Java för trådsäker redigering av 
 ### [Hämta elementattribut i Java – Komplett guide till SVG‑val och XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Lär dig hur du hämtar elementattribut i Java, samt använder SVG‑val och XPath för exakt elementidentifiering.
 
+### [Hur man manipulerar DOM med Java med Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Lär dig hur du manipulerar DOM med Java och hur du kör JavaScript i Java för dynamisk HTML‑behandling med Aspose.HTML.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

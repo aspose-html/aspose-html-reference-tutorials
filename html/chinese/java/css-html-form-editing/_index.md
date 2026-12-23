@@ -131,6 +131,9 @@ url: /zh/java/css-html-form-editing/
 ### [如何在 Java 中获取 HTML 元素的 CSS – 完整指南](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 本指南详细说明如何使用 Aspose.HTML for Java 从 HTML 元素中提取 CSS 样式，实现精准的样式获取与分析。
 
+### [如何在 Java 中读取 CSS 并从 HTML 文件中提取背景颜色](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+如何在 Java 中读取 CSS 并提取元素的背景颜色。学习解析 HTML 文件、获取元素样式以及读取背景颜色。
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

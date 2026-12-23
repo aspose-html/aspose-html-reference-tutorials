@@ -216,6 +216,9 @@ Naučte se nastavit DPI při převodu HTML na PNG pomocí Aspose.HTML for Java. 
 ### [Vykreslení HTML na obrázek v Javě – Kompletní průvodce Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
 Kompletní návod, jak pomocí Aspose.HTML v Javě převést HTML na různé formáty obrázků s podrobnými ukázkami kódu.
 
+### [Jak převést SVG na PNG v Javě pomocí Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+převod SVG na PNG v Javě s Aspose HTML. Naučte se exportovat SVG jako PNG, uložit SVG jako PNG a provést konverzi v několika řádcích.
+
 ## Často kladené otázky
 
 **Q: Mohu převést HTML na PNG pomocí Javy bez dalších knihoven pro obrázky?**  

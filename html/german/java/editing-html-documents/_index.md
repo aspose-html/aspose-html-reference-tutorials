@@ -86,6 +86,9 @@ Lernen Sie, wie Sie mit Aspose.HTML für Java HTML-Vorlagen laden und anpassen �
 ### [Wie man die Hintergrundfarbe mit JavaScript in Java ändert](./how-to-change-background-color-javascript-using-java/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java die Hintergrundfarbe per JavaScript ändern.
 
+### [Wie man das DOM mit Java und Aspose.HTML manipuliert](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Erfahren Sie, wie Sie das DOM mit Java manipulieren und JavaScript in Java ausführen können, um dynamische HTML‑Verarbeitung mit Aspose.HTML durchzuführen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

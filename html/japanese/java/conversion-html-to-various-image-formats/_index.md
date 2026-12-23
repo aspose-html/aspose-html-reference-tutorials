@@ -239,6 +239,9 @@ Aspose.HTML for Java を使用して HTML を画像にレンダリングする�
 **テスト環境:** Aspose.HTML for Java 24.12  
 **作者:** Aspose  
 
+### [Aspose を使用して Java で SVG を PNG に変換する方法](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML を使用して Java で SVG を PNG に変換します。SVG を PNG としてエクスポートし、SVG を PNG として保存し、数行で変換を処理する方法を学びましょう。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

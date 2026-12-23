@@ -82,6 +82,9 @@ Apprenez à extraire du texte HTML et à mettre en évidence des mots dans vos d
 
 ### [Obtenir l'attribut d'élément Java – Guide complet de sélection SVG et XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Découvrez comment récupérer les attributs d'éléments SVG en Java en utilisant XPath, avec un guide complet étape par étape.
+
+### [Comment manipuler le DOM avec Java en utilisant Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Apprenez à manipuler le DOM avec Java et à exécuter du JavaScript en Java pour le traitement dynamique du HTML avec Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

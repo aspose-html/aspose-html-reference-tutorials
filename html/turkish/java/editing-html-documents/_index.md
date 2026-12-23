@@ -85,6 +85,9 @@ Java’da öğe özniteliklerini almayı, SVG seçimini ve XPath kullanımını 
 ### [Java için Aspose.HTML ile HTML'de JavaScript Çalıştırma – Tam Kılavuz](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Java için Aspose.HTML ile HTML belgelerinde JavaScript çalıştırmayı adım adım öğrenin. Tam rehber.
 
+### [Java ile Aspose.HTML kullanarak DOM'u nasıl manipüle edersiniz](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Java ile DOM'u nasıl manipüle edeceğinizi ve Aspose.HTML ile dinamik HTML işleme için Java'da JavaScript'i nasıl çalıştıracağınızı öğrenin.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

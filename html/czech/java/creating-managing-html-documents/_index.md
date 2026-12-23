@@ -184,6 +184,12 @@ Naučte se, jak získat vypočtené CSS styly v Javě pomocí Aspose.HTML s podr
 ### [Jak převést HTML šablonu na výsledný soubor v Javě](./how-to-convert-html-template-to-a-result-file-in-java/)
 Převést HTML šablonu na finální HTML soubor pomocí Javy a JSON datového zdroje. Naučte se rychle a spolehlivě generovat HTML ze šablony.
 
+### [Jak vytvořit a uložit HTML v Javě pomocí Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Naučte se, jak vytvořit a uložit HTML v Javě pomocí Aspose.HTML, včetně toho, jak přidat text do HTML, generovat HTML kód v Javě a přidat element odstavce – příklad v Javě.
+
+### [Java XPath tutoriál: extrahovat src obrázku z HTML souboru](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath tutoriál ukazuje, jak číst HTML soubor v Javě, načíst HTML dokument v Javě a pomocí XPath extrahovat src obrázku v Javě. Kompletní, spustitelný příklad je zahrnut.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -80,6 +80,9 @@ url: /ar/java/editing-html-documents/
 
 ### [الحصول على سمة العنصر Java – دليل شامل لاختيار SVG وXPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 دليل شامل للحصول على سمة العنصر في Java باستخدام اختيار SVG وXPath.
+
+### [كيفية تعديل DOM باستخدام Java و Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+تعلم كيفية التلاعب بـ DOM باستخدام Java وكيفية تنفيذ JavaScript في Java لمعالجة HTML الديناميكية باستخدام Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

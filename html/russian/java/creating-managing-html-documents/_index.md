@@ -179,6 +179,12 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 ### [Как преобразовать HTML‑шаблон в результирующий файл на Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Конвертировать HTML‑шаблон в финальный HTML‑файл с помощью Java и JSON‑источника данных. Научитесь быстро и надёжно генерировать HTML из шаблона.
 
+### [Как создать и сохранить HTML с помощью Java и Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Узнайте, как создавать и сохранять HTML в Java с помощью Aspose.HTML, включая добавление текста в HTML, генерацию кода HTML на Java и пример добавления элемента абзаца в Java.
+
+### [Java XPath tutorial: извлечение src изображения из HTML‑файла](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Учебник по Java XPath показывает, как читать HTML‑файл в Java, загружать HTML‑документ в Java и извлекать src изображения в Java с помощью XPath. Включён полный, готовый к запуску пример.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

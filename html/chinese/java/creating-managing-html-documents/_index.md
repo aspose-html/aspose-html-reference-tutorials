@@ -193,6 +193,12 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 ### [如何在 Java 中将 HTML 模板转换为结果文件](./how-to-convert-html-template-to-a-result-file-in-java/)
 使用 Java 和 JSON 数据源将 HTML 模板转换为最终的 HTML 文件。学习快速可靠地从模板生成 HTML。
 
+### [如何使用 Aspose.HTML 在 Java 中创建和保存 HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+学习如何使用 Aspose.HTML 在 Java 中创建和保存 HTML，涵盖如何向 HTML 添加文本、生成 HTML Java 代码以及添加段落元素的 Java 示例。
+
+### [Java XPath 教程：从 HTML 文件中提取图片 src](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath 教程展示了如何使用 Java 读取 HTML 文件、加载 HTML 文档，以及使用 XPath 提取图像 src。包含完整可运行的示例。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

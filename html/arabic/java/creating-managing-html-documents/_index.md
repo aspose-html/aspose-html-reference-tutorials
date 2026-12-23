@@ -198,6 +198,12 @@ url: /ar/java/creating-managing-html-documents/
 ### [كيفية تحويل قالب HTML إلى ملف ناتج في Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 تحويل قالب HTML إلى ملف HTML نهائي باستخدام Java ومصدر بيانات JSON. تعلّم كيفية إنشاء HTML من القالب بسرعة وموثوقية.
 
+### [كيفية إنشاء وحفظ HTML باستخدام جافا و Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+تعلم كيفية إنشاء وحفظ HTML في Java باستخدام Aspose.HTML، مع تغطية كيفية إضافة نص إلى HTML، وتوليد كود HTML بلغة Java، وإضافة عنصر فقرة كمثال في Java.
+
+### [دروس XPath في Java: استخراج src الصورة من ملف HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+يظهر درس Java XPath كيفية قراءة ملف HTML باستخدام Java، وتحميل مستند HTML باستخدام Java، واستخراج مسار الصورة (src) باستخدام XPath في Java. يتضمن مثالًا كاملاً قابلاً للتنفيذ.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -190,6 +190,12 @@ Aprenda a transformar una plantilla HTML en una página final con Java y Aspose.
 ### [Cómo convertir una plantilla HTML en un archivo de resultados en Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Convierte una plantilla HTML en un archivo HTML final usando Java y una fuente de datos JSON. Aprende a generar HTML a partir de la plantilla de forma rápida y fiable.
 
+### [Cómo crear y guardar HTML con Java usando Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aprenda a crear y guardar HTML en Java con Aspose.HTML, cubriendo cómo agregar texto a HTML, generar código HTML en Java y añadir un elemento de párrafo, ejemplo en Java.
+
+### [Tutorial de XPath en Java: extraer el src de la imagen de un archivo HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+El tutorial de Java XPath muestra cómo leer un archivo HTML en Java, cargar un documento HTML en Java y extraer el atributo src de una imagen en Java usando XPath. Incluye un ejemplo completo y ejecutable.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

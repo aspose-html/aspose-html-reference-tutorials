@@ -239,6 +239,9 @@ Dowiedz się, jak łatwo konwertować HTML do TIFF przy użyciu Aspose.HTML for 
 
 ### [Renderowanie HTML do obrazu w Javie – Kompletny przewodnik Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
 
+### [Jak przekonwertować SVG na PNG w Javie przy użyciu Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+konwertuj SVG na PNG w Javie przy użyciu Aspose HTML. Dowiedz się, jak wyeksportować SVG jako PNG, zapisać SVG jako PNG i obsłużyć konwersję w kilku linijkach.
+
 ## Najczęściej zadawane pytania
 
 **Q: Czy mogę konwertować HTML do PNG w Javie bez dodatkowych bibliotek graficznych?**  

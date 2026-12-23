@@ -199,6 +199,12 @@ Leer hoe u met Handlebars een tabel genereert uit data in HTML met Aspose.HTML v
 ### [Hoe een HTML‑sjabloon omzetten naar een resultaatbestand in Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Converteer een HTML-sjabloon naar een definitief HTML‑bestand met Java en een JSON‑gegevensbron. Leer snel en betrouwbaar HTML uit een sjabloon te genereren.
 
+### [Hoe HTML te maken en op te slaan met Java met behulp van Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Leer hoe u HTML kunt maken en opslaan in Java met Aspose.HTML, met uitleg over het toevoegen van tekst aan HTML, het genereren van HTML‑Java‑code en een Java‑voorbeeld voor het toevoegen van een alinea‑element.
+
+### [Java XPath‑tutorial: afbeelding‑src uit een HTML‑bestand extraheren](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath‑tutorial laat zien hoe je een HTML‑bestand in Java leest, een HTML‑document in Java laadt en de image‑src in Java met XPath extraheert. Een volledig, uitvoerbaar voorbeeld is inbegrepen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -126,6 +126,9 @@ Leer hoe u met Aspose.HTML voor Java de weergave‑waarde van een element kunt o
 ### [Hoe CSS van een HTML-element in Java op te halen – Complete gids](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Leer hoe u met Aspose.HTML voor Java de CSS‑stijlen van een HTML‑element kunt ophalen in deze complete gids.
 
+### [Hoe CSS lezen en achtergrondkleur uit een HTML‑bestand extraheren in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Hoe CSS in Java te lezen en de achtergrondkleur van een element te extraheren. Leer een HTML‑bestand te parseren, de stijl van een element op te halen en de achtergrondkleur te lezen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

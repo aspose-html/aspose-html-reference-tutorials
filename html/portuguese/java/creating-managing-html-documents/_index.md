@@ -183,6 +183,12 @@ Aprenda a vincular dados a tabelas HTML e criar tabelas dinâmicas em Java usand
 ### [Como converter um template HTML em um arquivo de resultado em Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 converter modelo HTML em um arquivo HTML final usando Java e uma fonte de dados JSON. Aprenda a gerar HTML a partir do modelo de forma rápida e confiável.
 
+### [Como criar e salvar HTML com Java usando Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aprenda como criar e salvar HTML em Java com Aspose.HTML, abordando como adicionar texto ao HTML, gerar código Java para HTML e adicionar um elemento de parágrafo – exemplo em Java.
+
+### [Tutorial de XPath em Java: extrair src da imagem de um arquivo HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Tutorial de XPath em Java mostra como ler um arquivo HTML em Java, carregar um documento HTML em Java e extrair o src da imagem em Java usando XPath. Exemplo completo e executável incluído.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

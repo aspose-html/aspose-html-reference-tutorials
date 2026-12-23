@@ -85,6 +85,9 @@ Aprenda a alterar a cor de fundo usando JavaScript em projetos Java com Aspose.H
 
 ### [Obter Atributo de Elemento em Java – Guia Completo para Seleção SVG e XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Aprenda a obter atributos de elementos SVG usando Java, com seleção avançada via XPath neste guia completo.
+
+### [Como manipular o DOM com Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Aprenda como manipular o DOM com Java e como executar JavaScript em Java para processamento dinâmico de HTML com Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

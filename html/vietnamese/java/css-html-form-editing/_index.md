@@ -127,6 +127,9 @@ Hướng dẫn cách lấy giá trị thuộc tính display của phần tử HT
 ### [Cách lấy CSS từ một phần tử HTML trong Java – Hướng dẫn đầy đủ](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Hướng dẫn chi tiết cách truy xuất CSS của phần tử HTML trong Java bằng Aspose.HTML.
 
+### [Cách đọc CSS và trích xuất màu nền từ tệp HTML trong Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Cách đọc CSS trong Java và trích xuất màu nền từ một phần tử. Tìm hiểu cách phân tích tệp HTML, lấy style của phần tử và đọc màu nền.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -131,6 +131,9 @@ url: /th/java/css-html-form-editing/
 ### [วิธีดึง CSS จากองค์ประกอบ HTML ใน Java – คู่มือฉบับสมบูรณ์](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 เรียนรู้วิธีดึงสไตล์ CSS ขององค์ประกอบ HTML ด้วย Aspose.HTML สำหรับ Java อย่างละเอียดในคู่มือฉบับสมบูรณ์นี้
 
+### [วิธีอ่าน CSS และดึงสีพื้นหลังจากไฟล์ HTML ด้วย Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+วิธีอ่าน CSS ใน Java และดึงสีพื้นหลังจากองค์ประกอบ เรียนรู้การแยกวิเคราะห์ไฟล์ HTML, รับสไตล์ขององค์ประกอบ, และอ่านสีพื้นหลัง.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

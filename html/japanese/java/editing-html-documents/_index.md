@@ -84,6 +84,9 @@ Java を使用して JavaScript の背景色を変更する手順をステップ
 
 ### [Javaで要素属性取得 – SVG選択とXPathの完全ガイド](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Javaを使用してSVG要素の属性を取得し、XPathで選択する方法をステップバイステップで解説します。
+
+### [Java と Aspose.HTML を使用した DOM の操作方法](./how-to-manipulate-dom-with-java-using-aspose-html/)
+JavaでDOMを操作する方法と、Aspose.HTMLを使用した動的HTML処理のためにJavaでJavaScriptを実行する方法を学びましょう。
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

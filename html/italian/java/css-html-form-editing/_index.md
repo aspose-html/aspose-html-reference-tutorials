@@ -136,6 +136,9 @@ Scopri come ottenere il valore di visualizzazione di un elemento HTML in Java us
 ### [Come ottenere CSS da un elemento HTML in Java – Guida completa](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Scopri come estrarre le regole CSS da un elemento HTML usando Aspose.HTML per Java in questa guida completa passo passo.
 
+### [Come leggere il CSS ed estrarre il colore di sfondo da un file HTML in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Come leggere il CSS in Java ed estrarre il colore di sfondo da un elemento. Impara a analizzare un file HTML, ottenere lo stile dell'elemento e leggere il colore di sfondo.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

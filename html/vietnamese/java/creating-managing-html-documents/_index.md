@@ -187,6 +187,12 @@ Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành trang hoàn ch
 ### [Cách chuyển đổi mẫu HTML thành tệp kết quả trong Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Chuyển đổi mẫu HTML thành tệp HTML cuối cùng bằng Java và nguồn dữ liệu JSON. Học cách tạo HTML từ mẫu một cách nhanh chóng và đáng tin cậy.
 
+### [Cách tạo và lưu HTML bằng Java sử dụng Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Tìm hiểu cách tạo và lưu HTML trong Java bằng Aspose.HTML, bao gồm cách thêm văn bản vào HTML, tạo mã Java cho HTML và ví dụ Java thêm phần tử đoạn văn.
+
+### [Hướng dẫn Java XPath: trích xuất src hình ảnh từ tệp HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Hướng dẫn Java XPath cho thấy cách đọc tệp HTML bằng Java, tải tài liệu HTML bằng Java và trích xuất thuộc tính src của ảnh bằng Java sử dụng XPath. Bao gồm ví dụ đầy đủ, có thể chạy được.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

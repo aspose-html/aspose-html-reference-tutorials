@@ -131,6 +131,9 @@ url: /ru/java/css-html-form-editing/
 ### [Как получить CSS из HTML‑элемента в Java – Полное руководство](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Узнайте, как извлечь CSS‑стили из HTML‑элемента с помощью Aspose.HTML для Java в этом подробном руководстве.
 
+### [Как прочитать CSS и извлечь цвет фона из HTML‑файла в Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Как читать CSS в Java и извлекать цвет фона из элемента. Научитесь разбирать HTML‑файл, получать стиль элемента и считывать цвет фона.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

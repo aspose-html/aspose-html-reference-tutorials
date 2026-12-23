@@ -202,6 +202,9 @@ Panduan lengkap mengonversi file SVG animasi menjadi WebP menggunakan Aspose.HTM
 ### [Menyimpan Halaman HTML sebagai PNG dengan Java – Panduan Lengkap](./save-html-page-as-png-with-java-complete-guide/)
 ### [Tutorial Html ke Gambar: Mengonversi HTML ke PNG menggunakan Aspose](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
 
+### [Cara mengonversi SVG ke PNG di Java menggunakan Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Konversi SVG ke PNG dalam Java dengan Aspose HTML. Pelajari cara mengekspor SVG sebagai PNG, menyimpan SVG sebagai PNG, dan menangani konversi dalam beberapa baris.
+
 ## Pertanyaan yang Sering Diajukan
 
 **T: Bisakah saya mengonversi HTML ke PNG menggunakan Java tanpa perpustakaan gambar tambahan?**  

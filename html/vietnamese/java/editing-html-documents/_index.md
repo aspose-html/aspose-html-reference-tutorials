@@ -85,6 +85,9 @@ Hướng dẫn chi tiết cách thay đổi màu nền JavaScript trong tài li�
 
 ### [Lấy Thuộc tính Phần tử Java – Hướng dẫn đầy đủ về Lựa chọn SVG và XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Hướng dẫn chi tiết cách lấy thuộc tính phần tử trong Java, sử dụng SVG selection và XPath để xử lý tài liệu HTML.
+
+### [Cách thao tác DOM bằng Java sử dụng Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Tìm hiểu cách thao tác DOM bằng Java và cách thực thi JavaScript trong Java để xử lý HTML động với Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

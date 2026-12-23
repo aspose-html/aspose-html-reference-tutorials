@@ -87,6 +87,9 @@ Ismerje meg, hogyan tölthet be HTML sablonokat Java-ban az Aspose.HTML segíts�
 ### [Hogyan változtassuk meg a háttérszínt JavaScript-ben Java-val](./how-to-change-background-color-javascript-using-java/)
 Ismerje meg, hogyan módosíthatja a HTML elemek háttérszínét JavaScript kóddal Java környezetben.
 
+### [Hogyan manipuláljuk a DOM-ot Java-val az Aspose.HTML használatával](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Tanulja meg, hogyan manipulálja a DOM-ot Java-val, és hogyan hajtson végre JavaScriptet Java-ban a dinamikus HTML feldolgozáshoz az Aspose.HTML segítségével.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

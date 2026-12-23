@@ -191,6 +191,12 @@ Ismerje meg, hogyan hozhat dinamikus táblázatot HTML és Handlebars sablonokka
 ### [Hogyan konvertáljunk HTML sablont eredményfájlba Java-ban](./how-to-convert-html-template-to-a-result-file-in-java/)
 HTML sablont konvertálj végleges HTML fájlra Java és egy JSON adatforrás használatával. Tanuld meg, hogyan generálj HTML-t a sablonból gyorsan és megbízhatóan.
 
+### [HTML létrehozása és mentése Java-val az Aspose.HTML segítségével](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Tanulja meg, hogyan hozhat létre és menthet HTML-t Java-ban az Aspose.HTML segítségével, beleértve a szöveg hozzáadását a HTML-hez, a HTML Java kód generálását, valamint egy bekezdés elem hozzáadását Java példában.
+
+### [Java XPath útmutató: képek src attribútumának kinyerése egy HTML-fájlból](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+A Java XPath oktató bemutatja, hogyan olvassunk be HTML-fájlt Java-val, hogyan töltsünk be HTML-dokumentumot Java-val, és hogyan nyerjük ki a kép src attribútumát Java-val XPath használatával. Teljes, futtatható példa mellékelve.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

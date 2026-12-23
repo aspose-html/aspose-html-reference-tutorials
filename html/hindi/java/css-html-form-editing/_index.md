@@ -133,6 +133,9 @@ Java में Aspose.HTML का उपयोग करके किसी ए�
 ### [Java में HTML एलिमेंट से CSS प्राप्त करने का पूर्ण गाइड](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Java में Aspose.HTML का उपयोग करके किसी HTML एलिमेंट की CSS शैली को प्रोग्रामेटिक रूप से निकालना सीखें।
 
+### [जावा में CSS पढ़ें और HTML फ़ाइल से बैकग्राउंड रंग कैसे निकालें](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+जावा में CSS पढ़ना और किसी तत्व से बैकग्राउंड रंग निकालना। HTML फ़ाइल को पार्स करना, तत्व की शैली प्राप्त करना, और बैकग्राउंड रंग पढ़ना सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

@@ -215,6 +215,12 @@ url: /el/java/creating-managing-html-documents/
 ### [Πώς να μετατρέψετε το πρότυπο HTML σε αρχείο αποτελέσματος στη Java](./how-to-convert-html-template-to-a-result-file-in-java/)
 Μετατρέψτε το πρότυπο HTML σε ένα τελικό αρχείο HTML χρησιμοποιώντας Java και πηγή δεδομένων JSON. Μάθετε να δημιουργείτε HTML από το πρότυπο γρήγορα και αξιόπιστα.
 
+### [Πώς να δημιουργήσετε και να αποθηκεύσετε HTML με τη Java χρησιμοποιώντας το Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Μάθετε πώς να δημιουργείτε και να αποθηκεύετε HTML σε Java με το Aspose.HTML, καλύπτοντας πώς να προσθέτετε κείμενο στο HTML, να δημιουργείτε κώδικα HTML Java και να προσθέτετε ένα στοιχείο παραγράφου σε παράδειγμα Java.
+
+### [Java XPath tutorial: εξαγωγή του src της εικόνας από αρχείο HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Το σεμινάριο Java XPath δείχνει πώς να διαβάσετε αρχείο HTML με Java, να φορτώσετε έγγραφο HTML με Java και να εξάγετε το src της εικόνας με Java χρησιμοποιώντας XPath. Περιλαμβάνεται πλήρες, εκτελέσιμο παράδειγμα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

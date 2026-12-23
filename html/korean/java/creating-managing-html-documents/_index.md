@@ -192,6 +192,12 @@ Java와 Aspose.HTML을 활용해 HTML 템플릿을 로드하고 데이터를 삽
 ### [Java에서 HTML 템플릿을 결과 파일로 변환하는 방법](./how-to-convert-html-template-to-a-result-file-in-java/)
 Java와 JSON 데이터 소스를 사용하여 HTML 템플릿을 최종 HTML 파일로 변환합니다. 템플릿에서 HTML을 빠르고 신뢰성 있게 생성하는 방법을 배워보세요.
 
+### [Aspose.HTML를 사용하여 Java로 HTML 만들고 저장하는 방법](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aspose.HTML를 사용하여 Java에서 HTML을 생성하고 저장하는 방법을 배우고, HTML에 텍스트를 추가하는 방법, HTML Java 코드를 생성하는 방법, 그리고 단락 요소를 추가하는 Java 예제를 다룹니다.
+
+### [Java XPath 튜토리얼: HTML 파일에서 이미지 src 추출](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath 튜토리얼은 Java로 HTML 파일을 읽고, HTML 문서를 로드하며, XPath를 사용해 이미지 src를 추출하는 방법을 보여줍니다. 완전하고 실행 가능한 예제가 포함되어 있습니다.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 

@@ -90,6 +90,9 @@ Java में Aspose.HTML का उपयोग करके SVG तत्व�
 Aspose.HTML for Java का उपयोग करके HTML में JavaScript को एम्बेड और निष्पादित करने के चरण‑दर‑चरण पूर्ण मार्गदर्शन।
 ### [जावा के साथ जावास्क्रिप्ट का उपयोग करके बैकग्राउंड रंग बदलें](./how-to-change-background-color-javascript-using-java/)
 
+### [Aspose.HTML का उपयोग करके जावा के साथ DOM को कैसे नियंत्रित करें](./how-to-manipulate-dom-with-java-using-aspose-html/)
+जावा के साथ DOM को कैसे नियंत्रित करें और Aspose.HTML के साथ डायनेमिक HTML प्रोसेसिंग के लिए जावा में JavaScript को कैसे चलाएँ, यह सीखें।
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

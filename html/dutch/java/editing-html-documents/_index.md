@@ -84,6 +84,9 @@ Leer hoe u automatisch lockrelease implementeert in Java voor thread‑veilige H
 
 ### [Elementattribuut ophalen Java – Complete gids voor SVG-selectie en XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Leer hoe u met Aspose.HTML voor Java SVG-elementen selecteert en attributen ophaalt via XPath in deze volledige handleiding.
+
+### [Hoe de DOM te manipuleren met Java via Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Leer hoe je de DOM kunt manipuleren met Java en hoe je JavaScript in Java kunt uitvoeren voor dynamische HTML-verwerking met Aspose.HTML.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

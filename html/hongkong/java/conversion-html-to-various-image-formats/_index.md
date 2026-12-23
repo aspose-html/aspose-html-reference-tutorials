@@ -250,6 +250,9 @@ weight: 24
 
 ### [在 Java 中將 HTML 渲染為圖像 – 完整 Aspose.HTML 指南](./render-html-to-image-in-java-complete-aspose-html-guide/)
 
+### [如何在 Java 中使用 Aspose 將 SVG 轉換為 PNG](./how-to-convert-svg-to-png-in-java-using-aspose/)
+使用 Aspose HTML 在 Java 中將 SVG 轉換為 PNG。學習如何將 SVG 匯出為 PNG、將 SVG 儲存為 PNG，並在幾行程式碼內完成轉換。
+
 ## 常見問題集
 
 **Q: 我可以在 Java 中將 HTML 轉換為 PNG 而不使用額外的圖像函式庫嗎？**  
