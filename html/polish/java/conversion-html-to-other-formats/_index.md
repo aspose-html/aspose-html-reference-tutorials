@@ -82,6 +82,9 @@ Przekształcaj grafikę SVG do formatu XPS, zapewniając spójne drukowanie na r
 Podsumowując, opanowanie **html to pdf java** oraz szerszego zestawu konwersji odblokowuje potężne przepływy dokumentacyjne dla każdego programisty Java. Aspose.HTML for Java oferuje kompleksowe, łatwe do śledzenia samouczki, które pozwalają konwertować HTML, Markdown i SVG do potrzebnych formatów, zachowując wysoką jakość i pełną kontrolę.
 
 ## Konwersja - Samouczki HTML do Innych Formatów
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Converting HTML to PDF](./convert-html-to-pdf/)
 Learn how to convert HTML to PDF in Java using Aspose.HTML. Create high-quality PDFs from your HTML content effortlessly.
 ### [Konwersja dynamicznego HTML do PDF przy użyciu Aspose HTML dla Javy](./convert-dynamic-html-pdf-with-aspose-html-for-java/)

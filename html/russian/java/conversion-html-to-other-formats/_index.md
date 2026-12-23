@@ -83,6 +83,9 @@ Aspose.HTML for Java упрощает процесс конвертации HTML
 ## Конвертация - Руководства по преобразованию HTML в другие форматы
 
 
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Конвертация HTML в PDF](./convert-html-to-pdf/)
 ### [Конвертация HTML‑файла в PDF в Java – пошаговое руководство](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
 Пошаговое руководство по конвертации HTML‑файла в PDF в Java с использованием Aspose.HTML.

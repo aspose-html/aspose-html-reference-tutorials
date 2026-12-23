@@ -83,6 +83,9 @@ Produza arquivos PDF contendo gráficos vetoriais que escalam sem pixelização.
 Transforme gráficos SVG em formato XPS para impressão consistente em todos os dispositivos.
 
 ## Conversão - Tutoriais de HTML para Outros Formatos
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Convertendo HTML para PDF](./convert-html-to-pdf/)
 Aprenda como converter HTML para PDF em Java usando Aspose.HTML. Crie PDFs de alta qualidade a partir do seu conteúdo HTML sem esforço.
 ### [Criar PDF a partir de HTML com Viewport Móvel – Guia Java Completo](./create-pdf-from-html-with-mobile-viewport-complete-java-guid/)

@@ -84,6 +84,9 @@ SVG グラフィックを XPS フォーマットに変換し、デバイス間�
 結論として、**html to pdf java** とそれに付随する多様な変換を習得すれば、あらゆる Java 開発者にとって強力な文書ワークフローが実現します。Aspose.HTML for Java は包括的で分かりやすいチュートリアルを提供し、HTML、Markdown、SVG を必要なフォーマットへ高品質かつフルコントロールで変換できます。
 
 ## Conversion - HTML to Other Formats Tutorials
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Converting HTML to PDF](./convert-html-to-pdf/)
 ### [Aspose の使用方法 – Java で HTML をバッチ変換して PDF にする](./how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 Aspose.HTML を利用して、Java で複数の HTML ファイルを一括で PDF に変換する手順を解説します。

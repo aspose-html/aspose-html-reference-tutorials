@@ -85,6 +85,9 @@ Zusammenfassend eröffnet das Beherrschen von **html to pdf java** und der breit
 ## Konvertierung – HTML zu anderen Formaten Tutorials
 
 
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Konvertierung von HTML zu PDF](./convert-html-to-pdf/)
 Erfahren Sie, wie Sie HTML in Java mit Aspose.HTML zu PDF konvertieren. Erstellen Sie mühelos hochwertige PDFs aus Ihrem HTML‑Inhalt.
 ### [Aspose HTML zu PDF in Java – vollständige Schritt‑für‑Schritt‑Anleitung](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)

@@ -84,6 +84,9 @@ Aspose.HTML for Java 简化了 HTML 转 PDF 的工作流。请参阅专门的教
 总之，掌握 **html to pdf java** 以及更广泛的转换组合，为任何 Java 开发者打开强大的文档工作流。Aspose.HTML for Java 提供全面、易于遵循的教程，让您能够将 HTML、Markdown 和 SVG 转换为所需的格式，保持高质量并拥有完整控制。
 
 ## Conversion - HTML to Other Formats Tutorials
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [将 HTML 转换为 PDF](./convert-html-to-pdf/)
 了解如何使用 Aspose.HTML 在 Java 中将 HTML 转换为 PDF。轻松从 HTML 内容创建高质量 PDF。
 ### [如何使用 Aspose – 在 Java 中批量转换 HTML 为 PDF](./how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

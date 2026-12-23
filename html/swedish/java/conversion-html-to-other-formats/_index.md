@@ -80,6 +80,9 @@ Producera PDF‑filer som innehåller vektorgrafik som skalar utan pixling.
 Transformera SVG‑grafik till XPS‑format för konsekvent utskrift på olika enheter.
 
 ## Konvertering - HTML till Andra Format Handledning
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Konvertera HTML till PDF](./convert-html-to-pdf/)
 Lär dig hur du konverterar HTML till PDF i Java med Aspose.HTML. Skapa högkvalitativa PDF‑filer från ditt HTML‑innehåll utan ansträngning.
 ### [Konvertera HTML till PDF i Java – En‑rad kodexempel](./convert-html-to-pdf-in-java-one-line-code-example/)
