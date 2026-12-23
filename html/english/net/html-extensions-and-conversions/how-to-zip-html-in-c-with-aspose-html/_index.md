@@ -64,7 +64,7 @@ tags:
 - Aspose.HTML
 - C#
 - ZIP
-title: Zip HTML files in C# using Aspose.HTML
+title: How to zip HTML files in C# using Aspose.HTML
 url: /net/html-extensions-and-conversions/how-to-zip-html-in-c-with-aspose-html/
 ---
 
@@ -253,9 +253,9 @@ Feel free to adapt the code snippets to your own project structure, and enjoy th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Save HTML as ZIP in C# – Complete Aspose.HTML Guide](/html/english/net/html-extensions-and-conversions/how-to-save-html-as-zip-in-c-complete-aspose-html-guide/)
-- [How to Use ZipArchive – Save HTML and Resources to a ZIP File](/html/english/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/)
-- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [How to Save HTML as ZIP in C# – Complete Aspose.HTML Guide]({{< relref "../how-to-save-html-as-zip-in-c-complete-aspose-html-guide/_index.md" >}})
+- [How to Use ZipArchive – Save HTML and Resources to a ZIP File]({{< relref "../how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/_index.md" >}})
+- [How to Save HTML in C# – Custom Resource Handlers & ZIP]({{< relref "../../working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

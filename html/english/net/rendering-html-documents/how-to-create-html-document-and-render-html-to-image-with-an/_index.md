@@ -31,7 +31,7 @@ tags:
 - Aspose.HTML
 - C#
 - image rendering
-title: How to create an HTML document and render to image with antialiasing using Aspose.HTML in C#
+title: How to create an HTML document and render it to PNG image with antialiasing using Aspose.HTML in C#
 url: /net/rendering-html-documents/how-to-create-html-document-and-render-html-to-image-with-an/
 ---
 
@@ -39,7 +39,7 @@ url: /net/rendering-html-documents/how-to-create-html-document-and-render-html-t
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create an HTML document and render to image with antialiasing using Aspose.HTML in C#
+# How to create an HTML document and render it to PNG image with antialiasing using Aspose.HTML in C#
 
 If you need to **create HTML document** programmatically and turn it into a bitmap, this guide shows you exactly how. Using Aspose.HTML you can enable antialiasing for sharper graphics, set font weight bold, set font style italic, and finally render the page to PNG or JPEG—all in a few concise steps.
 
