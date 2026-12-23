@@ -81,6 +81,9 @@ Alakítsa át az SVG grafikákat XPS formátumba a készülékek közötti konzi
 ## Átalakítás - HTML más formátumokra oktatóanyagok
 
 
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [HTML átalakítása PDF-re](./convert-html-to-pdf/)
 ### [HTML konvertálása PDF-re Java‑ban – Gyors Aspose.HTML útmutató](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
 

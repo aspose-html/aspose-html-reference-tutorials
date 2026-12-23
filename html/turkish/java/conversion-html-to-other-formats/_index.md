@@ -83,6 +83,9 @@ SVG grafiklerini cihazlar arasında tutarlı baskı için XPS formatına dönü�
 Sonuç olarak, **html to pdf java** ve daha geniş dönüşüm setine hâkim olmak, herhangi bir Java geliştiricisi için güçlü belge iş akışlarını açar. Aspose.HTML for Java, ihtiyacınız olan formatlara HTML, Markdown ve SVG'yi yüksek kalite ve tam kontrolle dönüştürmenizi sağlayan kapsamlı, kolay takip edilebilir öğreticiler sunar.
 
 ## Dönüştürme - HTML'den Diğer Formatlara Eğitimleri
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [HTML'yi PDF'ye Dönüştürme](./convert-html-to-pdf/)
 ### [Web Sayfasını Java’da PDF’ye Dönüştürme – Adım Adım Kılavuz](./how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/)
 Aspose.HTML for Java kullanarak bir web sayfasını adım adım PDF dosyasına dönüştürmeyi öğrenin.

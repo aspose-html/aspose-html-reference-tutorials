@@ -83,6 +83,9 @@ weight: 25
 Συμπερασματικά, η εξοικείωση με **html to pdf java** και το ευρύτερο σύνολο μετατροπών ανοίγει ισχυρές ροές εργασίας εγγράφων για κάθε προγραμματιστή Java. Το Aspose.HTML for Java προσφέρει ολοκληρωμένους, εύκολους στην παρακολούθηση οδηγούς που σας επιτρέπουν να μετατρέψετε HTML, Markdown και SVG στις μορφές που χρειάζεστε, με υψηλή ποιότητα και πλήρη έλεγχο.
 
 ## Μετατροπή - HTML σε Άλλες Μορφές Μαθήματα
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Μετατροπή HTML σε PDF](./convert-html-to-pdf/)
 ### [Πώς να συμπιέσετε PDF με Aspose HTML to PDF – Οδηγός Java](./how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/)
 Μάθετε πώς να μειώσετε το μέγεθος των αρχείων PDF χρησιμοποιώντας Aspose.HTML for Java κατά τη μετατροπή.

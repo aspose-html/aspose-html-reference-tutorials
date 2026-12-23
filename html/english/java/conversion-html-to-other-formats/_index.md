@@ -99,6 +99,9 @@ Additional detailed examples for each conversion type are provided in the respec
 In conclusion, mastering **html to pdf java** and the broader set of conversions unlocks powerful document workflows for any Java developer. Aspose.HTML for Java offers comprehensive, easy‑to‑follow tutorials that let you convert HTML, Markdown, and SVG into the formats you need, with high quality and full control.
 
 ## Conversion - HTML to Other Formats Tutorials
+### [How to complete an html to pdf tutorial with C# in minutes](./how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes/)
+
+
 ### [Converting HTML to PDF](./convert-html-to-pdf/)
 ### [Create PDF from HTML in Java – Convert HTML to PDF Java](./create-pdf-from-html-in-java-convert-html-to-pdf-java/)
 Learn how to create a PDF from HTML in Java using Aspose.HTML. Follow a step‑by‑step guide for high‑quality PDF generation.
