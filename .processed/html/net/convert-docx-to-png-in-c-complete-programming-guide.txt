@@ -1,0 +1,7 @@
+Title: Convert docx to png in C# – complete programming guide
+Slug: convert-docx-to-png-in-c-complete-programming-guide
+Category: generate-jpg-and-png-images
+ProcessedDate: 2026-12-23T00:11:51.938877
+SourceRepo: AI Search API
+Keywords: convert docx to png, export word document as png, how to export word to image format
+PRNumber: 345
