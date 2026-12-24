@@ -1,30 +1,31 @@
 ---
-date: 2026-08-28
-description: 'Conversion Html to pdf java avec Aspose.HTML pour Java : apprenez comment
-  convertir HTML en PDF, exporter canvas en PDF, convertir epub en PDF, et plus encore.'
+date: 2026-12-24
+description: 'Conversion html en pdf java avec Aspose.HTML pour Java : apprenez comment
+  convertir HTML en PDF, exporter le canvas en PDF et convertir EPUB en PDF avec high
+  fidelity.'
 keywords:
-- html to pdf java
+- how to convert html to pdf java
 - export canvas to pdf
 - convert epub to pdf
-- convert html to pdf
-- html to pdf aspose
-lastmod: 2026-08-28
-linktitle: Aspose.HTML Tutoriels
-og_description: Tutoriel Html to pdf java utilisant Aspose.HTML pour Java. Convertissez
-  HTML en PDF, exportez canvas en PDF, et convertissez EPUB en PDF avec une haute
-  fidélité.
+- html to pdf java
+- aspose.html java
+lastmod: 2026-12-24
+linktitle: Tutoriels Aspose.HTML
+og_description: Comment convertir html en pdf java en utilisant Aspose.HTML pour Java.
+  Convertissez les fichiers HTML, canvas et EPUB en PDF avec high fidelity et fast
+  performance.
 og_image_alt: Developer guide showing html to pdf java conversion with Aspose.HTML
   for Java
-og_title: Html to pdf java – guide complet d'Aspose.HTML
+og_title: Comment convertir html en pdf java avec Aspose.HTML
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
+  dateModified: '2026-12-24'
   description: 'Html to pdf java conversion with Aspose.HTML for Java: learn how to
-    convert HTML to PDF, export canvas to PDF, convert epub to PDF, and more.'
-  headline: Html to pdf java – comprehensive Aspose.HTML tutorials
+    convert HTML to PDF, export canvas to PDF, and convert EPUB to PDF with high fidelity.'
+  headline: Html to pdf java – comprehensive Aspise.HTML tutorials
   type: TechArticle
 - description: 'Html to pdf java conversion with Aspose.HTML for Java: learn how to
-    convert HTML to PDF, export canvas to PDF, convert epub to PDF, and more.'
+    convert HTML to PDF, export canvas to PDF, and convert EPUB to PDF with high fidelity.'
   name: Html to pdf java – comprehensive Aspose.HTML tutorials
   steps:
   - name: '**Load the HTML source** – from a file, URL, or string.'
@@ -59,7 +60,8 @@ tags:
 - html to pdf
 - aspose.html
 - java document processing
-title: Html to pdf java – tutoriels complets d'Aspose.HTML
+- html to pdf java
+title: Comment convertir html en pdf java avec Aspose.HTML
 url: /fr/java/
 weight: 10
 ---
@@ -68,38 +70,23 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Html to pdf java – tutoriels complets Aspose.HTML
+# Comment convertir html en pdf java avec Aspose.HTML
 
-Si vous avez besoin de **html to pdf java** rapidement et de manière fiable depuis une application Java, vous êtes au bon endroit. Dans ce guide, nous parcourrons les scénarios les plus courants—allant de la conversion simple HTML‑vers‑PDF à des tâches avancées comme l’automatisation du remplissage de formulaires HTML, l’exportation d’éléments canvas, et même la conversion de fichiers EPUB en PDF. À la fin, vous aurez une compréhension solide de la façon dont Aspose.HTML for Java peut devenir la colonne vertébrale de votre pipeline de génération de documents, que vous construisiez un micro‑service ou un processeur batch à grande échelle.
+Si vous devez **how to convert html to pdf java** rapidement et de manière fiable depuis une application Java, vous êtes au bon endroit. Dans ce guide, nous parcourrons les scénarios les plus courants — allant de la conversion simple HTML‑vers‑PDF à des tâches avancées comme l’automatisation du remplissage de formulaires HTML, l’exportation d’éléments canvas, et même la conversion de fichiers EPUB en PDF. À la fin, vous maîtriserez comment Aspose.HTML for Java peut devenir la colonne vertébrale de votre pipeline de génération de documents, que vous construisiez un micro‑service ou un processeur batch à grande échelle.
 
 ## Réponses rapides
-- **Quel est l'usage principal d'Aspose.HTML for Java ?** Conversion et manipulation de HTML, y compris les conversions html to pdf java.  
+- **Quel est l'usage principal d'Aspose.HTML for Java ?** Conversion et manipulation du HTML, y compris les conversions **how to convert html to pdf java**.  
 - **Puis-je convertir du HTML en SVG avec cette bibliothèque ?** Oui – utilisez la classe `HtmlToSvgConverter`.  
 - **Le remplissage automatisé de formulaires est‑il pris en charge ?** Absolument ; la bibliothèque fournit des API pour remplir les formulaires HTML de manière programmatique.  
 - **Comment transformer un canvas HTML en PDF ?** Utilisez l’API de rendu du canvas puis enregistrez le résultat en PDF (export canvas to pdf).  
-- **Quels formats puis‑je exporter depuis HTML en plus du PDF ?** SVG, TIFF, PNG, JPEG, Markdown, XPS, et plus.  
-- **Puis‑je convertir un EPUB en PDF dans le même flux de travail ?** Oui – Aspose.HTML prend en charge la conversion epub to pdf avec un appel de méthode unique.  
-- **Une licence est‑elle requise pour la production ?** Une licence commerciale est obligatoire pour la production ; un essai gratuit est disponible pour l’évaluation.
-
-## Comment convertir html to pdf en utilisant Aspose.HTML for Java ?
-
-Chargez votre HTML, configurez la conversion et enregistrez‑le en PDF – c’est le flux complet en trois étapes concises. Vous pouvez réaliser l’opération entière en moins d’une minute pour des pages web typiques, et la bibliothèque gère automatiquement CSS3, JavaScript et les polices intégrées.
-
-**Réponse directe (40‑70 mots) :**  
-Instanciez un `HtmlDocument` (ou chargez‑le depuis une URL), créez un objet `PdfSaveOptions` pour définir la taille de la page, les marges et l’incorporation des polices, puis appelez `document.save("output.pdf", saveOptions)`. Aspose.HTML rend la page exactement comme le ferait un navigateur moderne, en préservant la mise en page, les images et les scripts interactifs, et écrit le PDF directement sur le disque sans fichiers temporaires.
-
-La classe `PdfSaveOptions` vous permet d’ajuster finement la sortie PDF.  
-*Ancre de définition :* `PdfSaveOptions` configure les paramètres spécifiques au PDF tels que les dimensions de la page, le niveau de compression et l’incorporation des polices pour le document généré.
-
-1. **Charger la source HTML** – depuis un fichier, une URL ou une chaîne.  
-2. **Configurer les options de conversion** – comme la taille de la page, les marges ou l’incorporation des polices.  
-3. **Enregistrer le résultat en PDF** – en utilisant la classe `PdfSaveOptions`.  
-
-Ces étapes vous offrent un contrôle granulaire tout en gardant le code concis et maintenable.
+- **Vers quels formats puis‑je exporter du HTML en plus du PDF ?** SVG, TIFF, PNG, JPEG, Markdown, XPS, et plus encore.  
+- **Puis‑je convertir un EPUB en PDF dans le même flux de travail ?** Oui – Aspose.HTML prend en charge **convert epub to pdf** avec un seul appel de méthode.  
+- **Une licence est‑elle requise pour la production ?** Une licence commerciale est obligatoire en production ; un essai gratuit est disponible pour l’évaluation.  
+- **Quelle est la vitesse d’une conversion typique ?** Un document HTML de 300 pages est traité en moins de 5 secondes sur un serveur standard à 8 cœurs.  
 
 ## Qu’est‑ce que “html to pdf java” ?
 
-“Html to pdf java” décrit le processus de transformation du contenu HTML en document PDF en utilisant du code Java. Aspose.HTML for Java effectue cette conversion avec une fidélité pixel‑parfait, garantissant que les mises en page CSS3, les polices web et les scripts côté client sont reproduits fidèlement dans le PDF final.
+“Html to pdf java” décrit le processus de transformation du contenu HTML en document PDF en utilisant du code Java. Aspose.HTML for Java effectue cette conversion avec une fidélité pixel‑par‑pixel, garantissant que les mises en page CSS3, les polices web et les scripts côté client sont reproduits fidèlement dans le PDF final.
 
 ## Pourquoi utiliser Aspose.HTML for Java pour les conversions ?
 
@@ -110,78 +97,46 @@ Aspose.HTML for Java offre une fidélité et des performances leader dans l’in
 - Bibliothèque Aspose.HTML for Java (téléchargement depuis le site Aspose).  
 - Une licence Aspose.HTML valide pour une utilisation en production (essai gratuit disponible).  
 
-## Personnalisation des marges de page HTML
+## Comment convertir html en pdf en utilisant Aspose.HTML for Java ?
 
-Contrôler les marges de page est essentiel lorsque vous avez besoin de PDF imprimables correspondant à l’image de marque de l’entreprise. Utilisez les propriétés de marge de `PdfSaveOptions` pour définir les décalages haut, bas, gauche et droite en points. Par exemple, une marge de 1 pouce équivaut à 72 points.
+`HtmlDocument` représente un fichier HTML, une URL ou une chaîne chargée en mémoire. `PdfSaveOptions` configure les paramètres spécifiques au PDF tels que la taille de page, les marges et l’incorporation des polices. Instanciez un `HtmlDocument` (ou chargez‑le depuis une URL), créez un objet `PdfSaveOptions`, puis appelez `document.save("output.pdf", saveOptions)`. Aspose.HTML rend la page exactement comme le ferait un navigateur moderne, en préservant la mise en page, les images et les scripts interactifs, et écrit le PDF directement sur le disque sans fichiers temporaires.
 
-## Implémentation d’un observateur de mutation du DOM
+1. **Charger la source HTML** – depuis un fichier, une URL ou une chaîne.  
+2. **Configurer les options de conversion** – comme la taille de page, les marges ou l’incorporation des polices.  
+3. **Enregistrer le résultat en PDF** – en utilisant la classe `PdfSaveOptions`.  
 
-Un observateur de mutation du DOM vous permet de réagir aux changements de la structure du document (par ex., des nœuds ajoutés par JavaScript). Aspose.HTML fournit une API pour enregistrer un rappel qui s’exécute chaque fois que le DOM est muté, vous permettant de capturer le contenu dynamique avant la conversion.
+Ces étapes vous offrent un contrôle granulaire tout en gardant le code concis et maintenable.
 
-## Manipulation du canvas HTML5
+## Comment Aspose.HTML gère‑t‑il les documents volumineux ?
 
-HTML5 Canvas est une surface de dessin puissante pour les graphiques, signatures et graphiques personnalisés. Avec Aspose.HTML, vous pouvez rendre un élément canvas dans un tampon d’image puis intégrer cette image dans un PDF, ou vous pouvez exporter directement le canvas en PDF vectoriel en utilisant la méthode intégrée canvas‑to‑PDF (export canvas to pdf).
+Aspose.HTML diffuse le contenu directement vers le fichier de sortie, ce qui signifie que l’utilisation de la mémoire reste à peu près constante quel que soit la taille de la source. Lors de la conversion d’un EPUB de 500 pages, la bibliothèque termine en moins de 10 secondes et ne charge jamais le document complet en mémoire du tas, ce qui la rend idéale pour les travaux batch à haut débit.
 
-## Automatisation du remplissage de formulaires HTML
+## Comment personnaliser les marges de page pour html to pdf java ?
 
-Remplir manuellement des formulaires HTML est sujet aux erreurs et lent. L’API `Form` vous permet de charger un document HTML, de définir les valeurs des champs de manière programmatique, puis de rendre le formulaire complété en PDF. Cela est idéal pour générer des factures, contrats ou tout document provenant d’un formulaire web.
+`PdfSaveOptions` fournit les propriétés `marginTop`, `marginBottom`, `marginLeft` et `marginRight` mesurées en points (1 pouce = 72 points). Définissez les marges ainsi `options.setMarginTop(72);` pour obtenir une zone imprimable d’un pouce qui correspond aux directives de marque de l’entreprise.
 
-## Conversion – canvas vers PDF (html canvas to pdf)
+## Comment automatiser le remplissage de formulaires HTML pour la génération massive de PDF ?
 
-Aspose.HTML simplifie la transformation d’un élément canvas en PDF de haute qualité. La bibliothèque capture les commandes de dessin du canvas et les écrit sous forme de graphiques vectoriels, préservant la scalabilité et la netteté à n’importe quel niveau de zoom.
+`Form` est l’API d’Aspose.HTML pour la manipulation programmatique des formulaires. Chargez un document HTML avec `new HtmlDocument("form.html")`, récupérez la collection `Form`, définissez la valeur de chaque champ via `form.setFieldValue("fieldName", "value")`, puis enregistrez le document en PDF. Cette approche élimine les erreurs de saisie manuelle et s’étend à des milliers de formulaires par minute.
 
-## Conversion – epub vers image et pdf
+## Comment convertir un canvas HTML en PDF vectoriel ?
 
-Vous pouvez extraire chaque page d’un EPUB sous forme d’image raster (PNG, JPEG ou TIFF) puis combiner ces images en un seul PDF. Ce processus en deux étapes est utile lorsque vous devez créer des versions imprimables d’e‑books tout en conservant la mise en page originale.
+`Canvas` représente l’élément HTML5 `<canvas>` et expose des méthodes d’exportation bitmap et vectorielle. La méthode intégrée canvas‑to‑PDF capture les commandes de dessin et les écrit sous forme de graphiques vectoriels, préservant la scalabilité à n’importe quel niveau de zoom. Appelez `canvas.exportToPdf("output.pdf")` après que le canvas ait fini de rendre ; le fichier résultant est généralement 30 % plus petit qu’une exportation basée sur le raster.
 
-## Conversion – epub vers xps
+## Comment convertir un EPUB en PDF en une seule étape ?
 
-Aspose.HTML prend également en charge la conversion de fichiers EPUB en XPS, un format à mise en page fixe utilisé dans les pipelines d’impression Windows. L’API vous permet de spécifier des fournisseurs de flux personnalisés et des options d’enregistrement XPS pour une sortie finement réglée.
+`EpubToPdfConverter` gère l’ensemble du pipeline, en préservant les polices intégrées, les images et le style CSS. Créez le convertisseur avec `new EpubToPdfConverter("book.epub")` et invoquez `converter.convert("book.pdf")`. Le PDF de sortie est interrogeable, sélectionnable et entièrement paginé.
 
-## Conversion – HTML vers divers formats d’image
+## Comment générer du SVG directement à partir de HTML ?
 
-Lorsque vous avez besoin d’une capture d’écran d’une page web, Aspose.HTML peut rendre le HTML directement en BMP, GIF, JPEG, PNG ou TIFF. La classe `ImageSaveOptions` vous permet de contrôler le DPI, la profondeur de couleur et la compression, facilitant la génération de miniatures ou d’impressions haute résolution.
-
-## Conversion – HTML vers d’autres formats
-
-Au‑delà du PDF, Aspose.HTML peut exporter le HTML vers MHTML, XPS, Markdown, SVG et plus. Chaque format possède sa propre classe d’options d’enregistrement, vous permettant d’adapter la sortie à vos exigences exactes (par ex., l’incorporation de ressources dans MHTML ou la préservation des tracés vectoriels dans SVG).
-
-## Conversion entre epub et formats d’image
-
-Si vous devez créer des ressources visuelles à partir d’un e‑book, vous pouvez convertir les pages EPUB en PNG, JPEG ou TIFF en une seule passe. Cela est pratique pour générer des images d’aperçu pour les catalogues en ligne ou pour alimenter les pages dans un flux de travail de publication.
-
-## Conversion d’epub en pdf
-
-La classe `EpubToPdfConverter` gère l’ensemble du pipeline de conversion, en préservant les polices intégrées, les images et le style CSS. Le PDF résultant est interrogeable, sélectionnable et entièrement paginé, ce qui le rend adapté à la distribution ou à l’archivage.
-
-## Conversion de html en svg (convert html to svg)
-
-La sortie SVG conserve la qualité vectorielle, essentielle pour les logos, diagrammes et maquettes UI. La classe `HtmlToSvgConverter` analyse le DOM HTML, applique le CSS et génère des graphiques vectoriels évolutifs qui peuvent être édités dans des outils comme Adobe Illustrator.
-
-## Enregistrement du html en markdown (save html as markdown)
-
-Markdown est la lingua franca des plateformes de documentation. Le `HtmlToMarkdownConverter` d’Aspose.HTML supprime le style tout en préservant les titres, listes, tableaux et blocs de code, permettant une migration fluide du contenu web vers les générateurs de sites statiques.
-
-## Conversion de html en tiff (convert html to tiff)
-
-TIFF est un format privilégié pour l’impression d’archives car il prend en charge la compression sans perte et les documents multipages. Utilisez `TiffSaveOptions` pour définir la profondeur de bits, l’algorithme de compression et si vous devez générer un TIFF à page unique ou multipage.
-
-## Html to pdf java – aperçu de toutes les conversions
-
-Voici une référence rapide des capacités de conversion couvertes dans ce guide :
-
-| Source | Formats cibles |
-|--------|----------------|
-| HTML   | PDF, SVG, TIFF, PNG, JPEG, BMP, GIF, MHTML, XPS, Markdown |
-| EPUB   | PDF, XPS, PNG, JPEG, TIFF, BMP, GIF |
-| Canvas | PDF (export canvas to pdf) |
+`HtmlToSvgConverter` analyse le DOM, applique le CSS et écrit des graphiques vectoriels évolutifs qui peuvent être édités dans des outils comme Adobe Illustrator. Utilisez `new HtmlToSvgConverter(html).convert("output.svg")` pour obtenir une représentation vectorielle sans perte de la page.
 
 ## Problèmes courants et solutions
 - **Polices manquantes dans le PDF** – Assurez‑vous que les polices requises sont installées sur le serveur ou intégrez‑les à l’aide de `PdfSaveOptions`.  
-- **Les gros fichiers EPUB provoquent une pression mémoire** – Utilisez un traitement basé sur les flux (`InputStream` → `FileOutputStream`) pour réduire l’utilisation du tas.  
-- **Le rendu du canvas apparaît vide** – Vérifiez que le canvas a été entièrement dessiné avant d’appeler l’API de conversion ; il peut être nécessaire d’appeler `canvas.flush()` ou d’attendre l’événement `onload`.  
+- **Les gros fichiers EPUB provoquent une pression mémoire** – Utilisez le traitement basé sur les flux (`InputStream` → `FileOutputStream`) pour réduire l’utilisation du tas.  
+- **Le rendu du canvas apparaît vide** – Vérifiez que le canvas a été entièrement dessiné avant d’appeler l’API de conversion ; il peut être nécessaire d’appeler `canvas.flush()` ou d’attendre l’événement `onload`.  
 - **La conversion échoue sur les mises en page CSS Grid** – Mettez à jour vers la dernière version d’Aspose.HTML (24.11) qui ajoute la prise en charge complète du CSS Grid.  
-- **Goulot d’étranglement de performance sur les jobs batch** – Réutilisez une seule instance `HtmlDocument` pour plusieurs enregistrements et activez `PdfSaveOptions.setCompress(true)`.
+- **Goulot d’étranglement de performance sur les jobs batch** – Réutilisez une seule instance `HtmlDocument` pour plusieurs sauvegardes et activez `PdfSaveOptions.setCompress(true)`.
 
 ## Questions fréquemment posées
 
@@ -192,15 +147,15 @@ R : Un essai gratuit est disponible pour l’évaluation, mais une licence com
 R : Oui, le moteur de rendu prend en charge la plupart des propriétés CSS3, y compris flexbox, grid et les transitions.
 
 **Q : Comment automatiser le remplissage de plusieurs formulaires HTML ?**  
-R : Utilisez l’API `Form` pour charger un document, définir les valeurs des champs de manière programmatique, puis enregistrer le résultat. L’API vous permet de parcourir une collection de formulaires et de générer des PDF en masse.
+R : Utilisez l’API `Form` pour charger un document, définir les valeurs des champs de façon programmatique, puis enregistrer le résultat. L’API vous permet de parcourir une collection de formulaires et de générer des PDF en masse.
 
 **Q : Est‑il possible de convertir directement une page HTML en SVG ?**  
-R : Absolument – la classe `HtmlToSvgConverter` gère cette conversion avec une haute fidélité, en préservant les tracés vectoriels et le texte.
+R : Absolument – la classe `HtmlToSvgConverter` gère cette conversion avec une haute fidélité, en préservant les chemins vectoriels et le texte.
 
 **Q : Quelle est la meilleure façon de convertir un grand canvas HTML en PDF ?**  
 R : Rendre d’abord le canvas en bitmap, puis utilisez `PdfSaveOptions` pour intégrer l’image, ou utilisez la méthode intégrée canvas‑to‑PDF pour une sortie vectorielle, ce qui produit des fichiers plus petits et un rendu plus net.
 
-**Q : Puis‑je utiliser Aspose.HTML for Java sur des conteneurs Linux ?**  
+**Q : Puis‑je utiliser Aspose.HTML for Java dans des conteneurs Linux ?**  
 R : Oui, la bibliothèque est indépendante de la plateforme et fonctionne dans tout environnement compatible Java, y compris les conteneurs Docker.
 
 **Q : Comment gérer les fichiers EPUB contenant des polices intégrées ?**  
@@ -208,38 +163,41 @@ R : Aspose.HTML extrait et intègre automatiquement ces polices lors de la con
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-12-24  
+**Testé avec :** Aspose.HTML for Java 24.11  
+**Auteur :** Aspose  
 
 ### Tutoriels Aspose.HTML for Java
 - [Utilisation avancée d'Aspose.HTML Java](./advanced-usage/)
 - [Conversion - Canvas vers PDF](./conversion-canvas-to-pdf/)
-- [Conversion - EPUB vers Image et PDF](./conversion-epub-to-image-and-pdf/)
+- [Conversion - EPUB en image et PDF](./conversion-epub-to-image-and-pdf/)
 - [Conversion - EPUB vers XPS](./conversion-epub-to-xps/)
-- [Conversion - HTML vers Divers Formats d’Image](./conversion-html-to-various-image-formats/)
-- [Conversion - HTML vers Autres Formats](./conversion-html-to-other-formats/)
-- [Conversion entre EPUB et Formats d’Image](./converting-between-epub-and-image-formats/)
-- [Conversion d’EPUB en PDF](./converting-epub-to-pdf/)
-- [Conversion d’EPUB en XPS](./converting-epub-to-xps/)
-- [Conversion HTML vers Divers Formats d’Image](./converting-html-to-various-image-formats/)
-- [Rendu HTML5 et Canvas avec Aspose.HTML for Java](./html5-canvas-rendering/)
-- [Édition CSS et Formulaires HTML avec Aspose.HTML for Java](./css-html-form-editing/)
+- [Conversion - HTML vers divers formats d'image](./conversion-html-to-various-image-formats/)
+- [Conversion - HTML vers d'autres formats](./conversion-html-to-other-formats/)
+- [Conversion entre EPUB et formats d'image](./converting-between-epub-and-image-formats/)
+- [Conversion d'EPUB en PDF](./converting-epub-to-pdf/)
+- [Conversion d'EPUB en XPS](./converting-epub-to-xps/)
+- [Conversion de HTML vers divers formats d'image](./converting-html-to-various-image-formats/)
+- [HTML5 et rendu Canvas avec Aspose.HTML for Java](./html5-canvas-rendering/)
+- [Édition CSS et formulaires HTML avec Aspose.HTML for Java](./css-html-form-editing/)
 - [Gestion des données et des flux dans Aspose.HTML for Java](./data-handling-stream-management/)
 - [Observateurs de mutation et gestionnaires dans Aspose.HTML for Java](./mutation-observers-handlers/)
 - [Schéma personnalisé et gestion des messages dans Aspose.HTML for Java](./custom-schema-message-handling/)
 - [Gestion des messages et réseau dans Aspose.HTML for Java](./message-handling-networking/)
 - [Création et gestion de documents HTML dans Aspose.HTML for Java](./creating-managing-html-documents/)
 - [Édition de documents HTML dans Aspose.HTML for Java](./editing-html-documents/)
-- [Configuration de l’environnement dans Aspose.HTML for Java](./configuring-environment/)
+- [Configuration de l'environnement dans Aspose.HTML for Java](./configuring-environment/)
 - [Enregistrement de documents HTML dans Aspose.HTML for Java](./saving-html-documents/)
 - [Gestion des fichiers ZIP dans Aspose.HTML for Java](./handling-zip-files/)
+- [Convertir HTML en PDF Java – Configuration de l'environnement dans Aspose.HTML](/html/java/configuring-environment/)
+- [Créer un PDF à partir d'un Canvas avec Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
+- [Comment convertir HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 
 ## Tutoriels associés
 
-- [Convertir HTML en PDF Java – Configuration de l’environnement dans Aspose.HTML](/html/java/configuring-environment/)
-- [Créer un PDF à partir du Canvas avec Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
-- [Comment convertir HTML en PDF Java – Définir les marges de page avec Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Configurer l'environnement pour Aspose.HTML for Java – Convertir HTML en PDF](/html/java/configuring-environment/)
+- [Exporter le Canvas en PDF avec Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-code/)
+- [Convertir EPUB en PDF et images avec Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
