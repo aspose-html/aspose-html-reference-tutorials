@@ -156,6 +156,13 @@ weight: 24
 
 ### [从 HTML 创建 PNG – 完整 Java 指南（自定义分辨率）](./create-png-from-html-complete-java-guide-with-custom-resolut/)
 
+### [将 HTML 转换为 PNG – Java 批量导出指南](./convert-html-to-png-batch-export-guide-for-java/)
+
+### [如何在将 HTML 转换为 PNG 时设置 DPI – 完整的 Aspose HTML 指南](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+学习如何在使用 Aspose.HTML for Java 将 HTML 转换为 PNG 时设置 DPI，以获得所需的分辨率和图像质量。
+
+### [Html 转图像教程：使用 Aspose 将 HTML 转换为 PNG](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+
 ### [Converting HTML to TIFF](./convert-html-to-tiff/)
 
 ### [在 Java 中将 HTML 转换为 TIFF – 完整编程指南](./convert-html-to-tiff-in-java-complete-programming-guide/)
@@ -177,6 +184,17 @@ weight: 24
 通过 Aspose.HTML for Java 将 HTML 转换为 WebP。完整的 Java 教程，助您快速生成高质量的 WebP 图像。
 
 ### [如何使用 Java 将 SVG 转换为 AVIF – 步骤指南](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
+
+### [在 Java 中将 HTML 转换为 WebP – 完整分步指南](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+使用 Aspose.HTML for Java 在 Java 环境下将 HTML 转换为 WebP，提供完整的分步指南，帮助您快速生成高质量图像。
+
+### [将 SVG 转换为 WebP – 完整的 Java 动画 SVG 指南](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+使用 Aspose.HTML for Java 将动画 SVG 转换为 WebP。完整步骤指南，帮助您轻松生成高质量的 WebP 动画图像。
+
+### [在 Java 中渲染 HTML 为图像 – 完整 Aspose.HTML 指南](./render-html-to-image-in-java-complete-aspose-html-guide/)
+学习使用 Aspose.HTML for Java 将 HTML 渲染为多种图像格式，提供完整的代码示例和步骤说明。
+
+### [使用 Java 将 HTML 页面保存为 PNG – 完整指南](./save-html-page-as-png-with-java-complete-guide/)
 
 ## 常见问题解答
 
@@ -242,6 +260,9 @@ weight: 24
 **Last Updated:** 2025-12-19  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
+
+### [如何在 Java 中使用 Aspose 将 SVG 转换为 PNG](./how-to-convert-svg-to-png-in-java-using-aspose/)
+使用 Aspose HTML 在 Java 中将 SVG 转换为 PNG。学习如何将 SVG 导出为 PNG、将 SVG 保存为 PNG，并在几行代码中处理转换。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

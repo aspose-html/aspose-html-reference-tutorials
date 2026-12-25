@@ -42,8 +42,6 @@ Aspose.HTML для .NET выделяется как лучший выбор дл
 
 ### [Рендеринг HTML как PNG в .NET с помощью Aspose.HTML](./render-html-as-png/)
 Научитесь работать с Aspose.HTML для .NET: манипулируйте HTML, конвертируйте в различные форматы и многое другое. Погрузитесь в этот всеобъемлющий учебник!
-### [Рендеринг HTML в PNG на C# – Полное пошаговое руководство](./render-html-to-png-in-c-complete-step-by-step-guide/)
-Научитесь конвертировать HTML в PNG в C# с помощью Aspose.HTML, следуя подробному пошаговому руководству.
 ### [Как отрендерить HTML в PNG — Полное пошаговое руководство](./how-to-render-html-to-png-complete-step-by-step-guide/)
 Подробное руководство по рендерингу HTML в PNG с использованием Aspose.HTML для .NET, включающее все необходимые шаги и примеры.
 ### [Как отрендерить HTML в PNG – Полное руководство C#](./how-to-render-html-as-png-complete-c-guide/)
@@ -56,6 +54,9 @@ Aspose.HTML для .NET выделяется как лучший выбор дл
 Подробный пошаговый гайд по рендерингу HTML в PNG с использованием Aspose.HTML в C#.
 ### [Как использовать Aspose для рендеринга HTML в PNG на C#](./how-to-use-aspose-to-render-html-to-png-in-c/)
 Узнайте, как использовать Aspose для рендеринга HTML в PNG на C# с подробными примерами и настройками.
+
+### [Как включить сглаживание при рендеринге HTML в PNG](./how-to-enable-antialiasing-while-rendering-html-to-png/)
+Узнайте, как включить сглаживание при рендеринге HTML в PNG с помощью Aspose.HTML.
 
 ### [Рендеринг EPUB как XPS в .NET с помощью Aspose.HTML](./render-epub-as-xps/)
 Узнайте, как создавать и отображать HTML-документы с помощью Aspose.HTML для .NET в этом всеобъемлющем руководстве. Погрузитесь в мир манипуляций HTML, веб-скрапинга и многого другого.
@@ -73,7 +74,7 @@ Aspose.HTML для .NET выделяется как лучший выбор дл
 Откройте для себя мощь Aspose.HTML для .NET! Узнайте, как легко визуализировать SVG Doc как PNG. Погрузитесь в пошаговые примеры и часто задаваемые вопросы. Начните прямо сейчас!
 ### [Как рендерить HTML в C# – Полное руководство по стилизации абзацев](./how-to-render-html-in-c-complete-guide-to-styling-paragraphs/)
 Узнайте, как рендерить HTML в C# и стилизовать абзацы с помощью Aspose.HTML. Пошаговое руководство и практические примеры.
-### [Как отрендерить HTML — Полное руководство с пользовательским обработчиком ресурсов](./how-to-render-html-complete-guide-with-custom-resource-handl/)
+### [Как отрендерить HTML – Полное руководство с пользовательским обработчиком ресурсов](./how-to-render-html-complete-guide-with-custom-resource-handl/)
 Узнайте, как полностью настроить рендеринг HTML, используя собственный обработчик ресурсов в Aspose.HTML для .NET.
 ### [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](./how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 Подробный пошаговый учебник по использованию Aspose.HTML для конвертации HTML в PNG в .NET.
@@ -177,6 +178,25 @@ Aspose.HTML для .NET выделяется как лучший выбор дл
 
 ### [Рендеринг HTML в изображение с Aspose.HTML – Полное руководство C#](./render-html-to-image-with-aspose-html-complete-c-guide/)
 Подробный учебник по конвертации HTML в изображения с использованием Aspose.HTML и C#.
+### [Рендеринг HTML в PNG на C# – Полное пошаговое руководство](./render-html-to-png-in-c-complete-step-by-step-guide/)
+Подробный пошаговый учебник по рендерингу HTML в PNG с использованием Aspose.HTML в C#.
+
+### [Как включить сглаживание при рендеринге HTML в PNG – Полное руководство](./how-to-enable-antialiasing-when-rendering-html-to-png-comple/)
+Подробное руководство по включению сглаживания при конвертации HTML в PNG с помощью Aspose.HTML для .NET.
+
+### [Как включить сглаживание при рендеринге HTML в PNG](./how-to-enable-antialiasing-rendering-html-to-png/)
+Узнайте, как активировать антиалиасинг при конвертации HTML в PNG с помощью Aspose.HTML для .NET.
+
+### [Рендеринг HTML в изображение на C# – Полное руководство](./render-html-to-image-in-c-complete-guide/)
+Подробный учебник по конвертации HTML в различные форматы изображений с помощью Aspose.HTML в C#.
+### [Как отрендерить HTML в C# – Полное руководство](./how-to-render-html-in-c-with-aspose-html-full-guide/)
+Подробный пошаговый учебник по рендерингу HTML в C# с использованием Aspose.HTML, включая примеры кода и настройки.
+
+### [Как включить сглаживание при рендеринге HTML‑изображений в C#](./how-to-enable-antialiasing-for-html-image-rendering-in-c/)
+Узнайте, как включить сглаживание при рендеринге HTML‑изображений в C# с помощью Aspose.HTML.
+
+### [Как улучшить четкость текста в Aspose.HTML с помощью хинтинга](./how-to-improve-text-clarity-in-aspose-html-with-hinting/)
+Узнайте, как улучшить четкость текста с помощью хинтинга в Aspose.HTML.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

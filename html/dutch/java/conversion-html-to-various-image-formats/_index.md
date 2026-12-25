@@ -131,14 +131,16 @@ Leer hoe je HTML naar PNG converteert met aangepaste achtergrondkleur en resolut
 Leer hoe je HTML‑tabellen omzet naar PNG‑afbeeldingen met Aspose.HTML for Java in een eenvoudige stap‑voor‑stap gids.
 ### [HTML naar PNG renderen met Aspose.HTML – Complete Java-gids](./render-html-to-png-with-aspose-html-complete-java-guide/)
 Leer hoe je HTML naar PNG rendert met Aspose.HTML in Java. Een volledige stap‑voor‑stap gids voor optimale resultaten.
-### [HTML naar PNG converteren in Java – Complete stap‑voor‑stap gids](./convert-html-to-png-in-java-complete-step-by-step-guide/)
-Leer hoe je HTML naar PNG kunt converteren in Java met Aspose.HTML. Een volledige stap‑voor‑stap gids.
 ### [Hoe DPI in te stellen bij het converteren van SVG naar PNG – Java-gids](./how-to-set-dpi-when-converting-svg-to-png-java-guide/)
 Leer hoe je de DPI-waarde kunt aanpassen bij het omzetten van SVG naar PNG met Aspose.HTML for Java.
 ### [HTML renderen naar PNG in Java – Volledige Aspose HTML‑tutorial](./render-html-to-png-in-java-full-aspose-html-tutorial/)
 Leer hoe je HTML naar PNG rendert in Java met Aspose.HTML. Een volledige stap‑voor‑stap gids.
 ### [HTML naar PNG converteren in Java – Complete Aspose.HTML-gids](./convert-html-to-png-in-java-complete-aspose-html-guide/)
 Leer hoe je HTML naar PNG kunt converteren in Java met Aspose.HTML. Een volledige gids met stap‑voor‑stap instructies.
+### [HTML naar PNG converteren – Batch‑exportgids voor Java](./convert-html-to-png-batch-export-guide-for-java/)
+Leer hoe je met Aspose.HTML for Java meerdere HTML‑pagina's in één batch naar PNG‑afbeeldingen exporteert.
+### [Hoe DPI in te stellen bij het converteren van HTML naar PNG – Complete Aspose HTML-gids](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+### [Html naar afbeelding tutorial: HTML naar PNG converteren met Aspose](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
 ### [HTML naar TIFF converteren](./convert-html-to-tiff/)
 Leer hoe je HTML eenvoudig naar TIFF kunt converteren met Aspose.HTML for Java. Stap‑voor‑stap gids voor efficiënte documentafhandeling.
 ### [HTML naar TIFF converteren in Java – Complete programmeergids](./convert-html-to-tiff-in-java-complete-programming-guide/)
@@ -222,6 +224,21 @@ Leer hoe je met Aspose.HTML for Java een geanimeerde GIF genereert vanuit een SV
 Leer hoe je PNG‑afbeeldingen met aangepaste resolutie kunt genereren vanuit HTML met Aspose.HTML for Java.
 ### [Hoe SVG naar AVIF converteren met Java – Stapsgewijze gids](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
 Leer hoe je SVG‑bestanden naar AVIF‑afbeeldingen converteert met Aspose.HTML for Java in een eenvoudige stap‑voor‑stap handleiding.
+### [HTML naar WebP converteren in Java – Complete stapsgewijze gids](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Converteer HTML naar WebP met Aspose.HTML for Java. Een uitgebreide tutorial om HTML‑documenten moeiteloos om te zetten naar WebP‑afbeeldingen met Aspose.HTML for Java.
+### [svg naar webp converteren – Volledige Java-gids voor geanimeerde SVG's](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+Leer hoe je geanimeerde SVG's naar WebP kunt converteren met Aspose.HTML for Java in een volledige stap‑voor‑stap gids.
+
+### [HTML naar afbeelding renderen in Java – Complete Aspose.HTML-gids](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Leer hoe je HTML naar verschillende afbeeldingsformaten rendert in Java met een volledige Aspose.HTML-gids.
+
+### [HTML naar PNG converteren in Java – Complete stap‑voor‑stap gids](./convert-html-to-png-in-java-complete-step-by-step-guide/)
+Ontdek een volledige stap‑voor‑stap handleiding om HTML naar PNG te converteren met Aspose.HTML for Java.
+### [HTML-pagina opslaan als PNG met Java – Complete gids](./save-html-page-as-png-with-java-complete-guide/)
+Leer hoe je een HTML‑pagina volledig kunt renderen en opslaan als PNG‑bestand met Aspose.HTML for Java.
+
+### [Hoe SVG naar PNG te converteren in Java met Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Converteer SVG naar PNG in Java met Aspose HTML. Leer hoe je SVG exporteert als PNG, SVG opslaat als PNG, en de conversie in een paar regels afhandelt.
 
 ## Veelgestelde vragen
 

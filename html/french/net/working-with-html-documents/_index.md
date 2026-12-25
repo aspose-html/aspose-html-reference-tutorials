@@ -42,6 +42,9 @@ Apprenez à enregistrer du HTML en C# en utilisant un gestionnaire de ressources
 ### [Créer un document HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](./create-html-document-c-complete-guide-with-custom-resource-h/)
 
 Apprenez à créer un document HTML en C# en utilisant un gestionnaire de ressources personnalisé pour contrôler le flux de sortie et les ressources liées.
+### [Comment enregistrer du HTML en C# – Guide complet avec un stockage de sortie personnalisé](./how-to-save-html-in-c-complete-guide-with-custom-output-stor/)
+
+Apprenez à enregistrer du HTML en C# en utilisant un stockage de sortie personnalisé pour gérer le flux et les ressources associées.
 
 ### [Comment mettre en gras un titre avec CSS & C# – Guide complet étape par étape](./how-to-bold-heading-with-css-c-complete-step-by-step-guide/)
 ### [Comment zipper du HTML en C# – Guide complet pour créer une archive ZIP](./how-to-zip-html-in-c-complete-guide-to-create-zip-archive/)
@@ -75,6 +78,18 @@ Apprenez à enregistrer du HTML en utilisant Aspose.HTMLDocument, avec des optio
 ### [Créer une archive Zip pour HTML – Guide complet C#](./create-zip-archive-for-html-complete-c-guide/)
 
 ### [Enregistrer du HTML dans un Zip – Guide complet C# pour les archives en mémoire](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
+
+### [Créer un document HTML en mémoire avec Aspose.HTML – Guide complet](./create-in-memory-html-document-with-aspose-html-complete-gui/)
+
+### [Charger une chaîne HTML en C# – guide complet avec gestionnaire personnalisé](./load-html-string-in-c-complete-guide-with-custom-handler/)
+
+### [Créer un gestionnaire de ressources personnalisé en C# pour le chargement du HTML](./create-custom-resource-handler-in-c-for-html-loading/)
+
+Apprenez à créer un gestionnaire de ressources personnalisé en C# pour charger du HTML de manière contrôlée.
+
+### [Comment utiliser HtmlSaveOptions en C# avec Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
+
+### [Comment charger un document HTML depuis un fichier avec Aspose.HTML en C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

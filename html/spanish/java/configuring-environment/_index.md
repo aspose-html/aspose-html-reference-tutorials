@@ -132,15 +132,17 @@ Aprende a configurar el agente de usuario para renderizado HTML sin cabeza en As
 Aprende a configurar la resolución DPI en el sandbox de Aspose.HTML usando Java para obtener PDFs y PNGs de alta calidad.
 ### [Cómo usar Sandbox – Establecer agente de usuario y obtener tamaño del viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Aprende cómo usar Sandbox para establecer el agente de usuario y obtener el tamaño del viewport en Aspose.HTML para Java.
-
-### [Cómo crear un entorno sandbox para renderizado HTML en Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-Aprende cómo crear un entorno sandbox para renderizar HTML en Java de forma segura y eficiente.
+### [Establecer agente de usuario personalizado y dimensiones de pantalla en Aspose.HTML para Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Aprende a configurar un agente de usuario personalizado y definir dimensiones de pantalla en Aspose.HTML para Java, mejorando la renderización de páginas web.
 
 ---
 
 **Last Updated:** 2025-12-03  
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
+
+### [Cómo crear un entorno sandbox para la renderización de HTML en Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Crear un entorno sandbox en Java y establecer el tamaño del viewport para renderizar HTML. Aprende cómo cargar archivos HTML de forma segura con código paso a paso.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -108,11 +108,11 @@ Lär dig hur du implementerar sandboxing i Aspose.HTML för Java för att säker
 ### [Hur man använder sandbox – Ställ in användaragents & hämta viewport‑storlek](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 ### [Set User Style Sheet in Aspose.HTML for Java](./set-user-style-sheet/)
 ### [Skapa Aspose HTML Sandbox – Komplett Java‑guide](./create-aspose-html-sandbox-complete-java-guide/)
+### [Ställ in anpassad användaragent och skärmstorlekar i Aspose.HTML för Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
 
 ### [Hämta biblioteksversion i Java – Snabbguide för att visa biblioteksversion](./get-library-version-in-java-quick-guide-to-show-library-vers/)
 Lär dig hur du snabbt visar Aspose.HTML‑bibliotekets version i Java med en enkel kodexempel.
 ### [How to Create Sandbox in Java – Full Guide](./how-to-create-sandbox-in-java-full-guide/)
-### [Hur man skapar sandbox‑miljö för HTML‑rendering i Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 ### [Ställ in User Agent för huvudlös HTML-rendering – Komplett guide](./set-user-agent-for-headless-html-rendering-complete-guide/)
 Lär dig hur du konfigurerar User Agent för huvudlös HTML-rendering i Aspose.HTML för Java för att säkerställa korrekt resurshämtning.
 ### [Extrahera titel från HTML i Java – Komplett sandbox‑guide](./extract-title-from-html-in-java-complete-sandbox-guide/)
@@ -125,6 +125,9 @@ Lär dig hur du konfigurerar DPI‑inställningar i Aspose.HTML Sandbox för Jav
 **Senast uppdaterad:** 2025-12-03  
 **Testat med:** Aspose.HTML för Java 24.12 (senaste)  
 **Författare:** Aspose
+
+### [Hur man skapar en sandlådemiljö för HTML-rendering i Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Skapa en sandlådemiljö i Java och ställ in viewportens storlek för att rendera HTML. Lär dig hur du laddar HTML‑filer säkert med steg‑för‑steg‑kod.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -118,6 +118,9 @@ Aspose.HTML for Java를 사용해 인증이 필요한 웹 페이지를 Bearer �
 ### [Java에서 HTML을 PNG로 렌더링 – 전체 Aspose HTML 튜토리얼](./render-html-to-png-in-java-full-aspose-html-tutorial/)
 ### [HTML을 PNG로 변환 – 사용자 지정 해상도를 포함한 완전한 Java 가이드](./create-png-from-html-complete-java-guide-with-custom-resolut/)
 Aspose.HTML for Java를 사용해 HTML을 PNG로 변환하고 해상도를 직접 지정하는 단계별 완전 가이드입니다.
+### [HTML을 PNG로 변환 – Java 배치 내보내기 가이드](./convert-html-to-png-batch-export-guide-for-java/)
+Aspose.HTML for Java를 사용해 여러 HTML 파일을 한 번에 PNG 이미지로 배치 변환하는 방법을 단계별로 안내합니다.
+### [HTML을 PNG로 변환할 때 DPI 설정 방법 – 완전한 Aspose HTML 가이드](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
 ### [HTML을 TIFF로 변환](./convert-html-to-tiff/)
 Aspose.HTML for Java를 사용해 HTML을 TIFF로 쉽게 변환하는 방법을 배웁니다. 효율적인 문서 처리를 위한 단계별 가이드입니다.
 ### [HTML을 TIFF로 변환 – Java 완전 프로그래밍 가이드](./convert-html-to-tiff-in-java-complete-programming-guide/)
@@ -195,6 +198,17 @@ Aspose.HTML for Java를 사용해 렌더링 중 외부 이미지를 차단하고
 Aspose.HTML를 사용해 HTML을 PNG 이미지로 렌더링하는 전체 단계별 가이드.
 ### [Java로 SVG를 AVIF로 변환](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
 Aspose.HTML for Java를 사용해 SVG를 AVIF 이미지로 변환하는 단계별 가이드입니다.
+### [HTML을 WebP로 변환 – Java 완전 단계별 가이드](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java를 사용해 HTML을 WebP 이미지로 변환하는 단계별 가이드입니다.
+### [SVG를 WebP로 변환 – 애니메이션 SVG용 전체 Java 가이드](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+Aspose.HTML for Java를 사용해 애니메이션 SVG를 WebP 이미지로 변환하는 방법을 단계별로 안내합니다.
+### [Java에서 HTML을 이미지로 렌더링 – Aspose.HTML 완전 가이드](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java를 활용해 HTML을 이미지로 변환하는 전체 과정을 단계별로 설명합니다.
+### [HTML을 이미지로 변환 튜토리얼: Aspose를 사용하여 HTML을 PNG로 변환](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+### [Java로 HTML 페이지를 PNG로 저장 – 완전 가이드](./save-html-page-as-png-with-java-complete-guide/)
+
+### [Aspose를 사용하여 Java에서 SVG를 PNG로 변환하는 방법](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML을 사용하여 Java에서 SVG를 PNG로 변환합니다. SVG를 PNG로 내보내고, SVG를 PNG로 저장하며, 몇 줄의 코드로 변환을 처리하는 방법을 배워보세요.
 
 ## 자주 묻는 질문
 

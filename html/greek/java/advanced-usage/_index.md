@@ -173,6 +173,14 @@ weight: 20
 Μάθετε πώς να μετατρέψετε αρχεία SVG σε μορφή AVIF χρησιμοποιώντας το Aspose.HTML for Java, βήμα‑βήμα με παραδείγματα κώδικα.
 ### [Ορισμός DPI συσκευής Aspose σε Java – Πλήρης Οδηγός Sandbox](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
 ### [XPath με Ονοματοχώρους σε Java – Πλήρης Οδηγός για την Επιλογή Στοιχείων SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+### [Εκτέλεση JavaScript σε Java – Πλήρης Οδηγός Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Μάθετε πώς να τρέχετε κώδικα JavaScript σε εφαρμογές Java με τη βοήθεια του Aspose.HTML.
+### [Ενεργοποίηση Εκτέλεσης JavaScript με Aspose – Πλήρης Οδηγός Java](./enable-javascript-execution-aspose-complete-java-guide/)
+Μάθετε πώς να ενεργοποιήσετε και να εκτελέσετε κώδικα JavaScript σε εφαρμογές Java χρησιμοποιώντας το Aspose.HTML.
+### [Δημιουργία sandbox για HTML σε Java – Πλήρης Οδηγός Βήμα‑βήμα](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Μάθετε πώς να δημιουργήσετε ένα ασφαλές sandbox για HTML σε Java, βήμα‑βήμα, χρησιμοποιώντας το Aspose.HTML.
+### [Εκτέλεση JavaScript σε Java χρησιμοποιώντας Aspose.HTML – Πλήρης Οδηγός](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Μάθετε πώς να εκτελείτε κώδικα JavaScript σε εφαρμογές Java με το Aspose.HTML for Java.
 
 ---
 

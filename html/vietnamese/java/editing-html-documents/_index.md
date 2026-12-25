@@ -78,11 +78,19 @@ Hướng dẫn chi tiết cách xóa các thẻ script khỏi tài liệu HTML b
 Học cách tự động giải phóng khóa trong Java để chỉnh sửa HTML một cách an toàn khi đa luồng.
 ### [Cách trích xuất HTML trong Java – Trích xuất văn bản & Đánh dấu từ](./how-to-extract-html-in-java-extract-text-highlight-words/)
 Hướng dẫn cách sử dụng Aspose.HTML cho Java để trích xuất nội dung HTML, lấy văn bản và làm nổi bật các từ khóa.
+### [Tải mẫu HTML Java – Hướng dẫn đầy đủ Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách tải và sử dụng mẫu HTML trong Java với Aspose.HTML.
+### [Cách thay đổi màu nền JavaScript bằng Java](./how-to-change-background-color-javascript-using-java/)
+Hướng dẫn chi tiết cách thay đổi màu nền JavaScript trong tài liệu HTML bằng Java.
+
 ### [Lấy Thuộc tính Phần tử Java – Hướng dẫn đầy đủ về Lựa chọn SVG và XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Hướng dẫn chi tiết cách lấy thuộc tính phần tử trong Java, sử dụng SVG selection và XPath để xử lý tài liệu HTML.
-### [Cách mở liên kết trong tab mới bằng Java](./how-to-open-links-in-a-new-tab-with-java/)
-Hướng dẫn chi tiết cách mở các liên kết trong tab mới khi làm việc với HTML bằng Java.
 
+### [Cách thao tác DOM bằng Java sử dụng Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Tìm hiểu cách thao tác DOM bằng Java và cách thực thi JavaScript trong Java để xử lý HTML động với Aspose.HTML.
+
+### [Cách mở liên kết trong tab mới bằng Java](./how-to-open-links-in-a-new-tab-with-java/)
+Học cách mở liên kết trong tab mới bằng cách phân tích HTML trong Java, tìm các liên kết ngoài và thêm thuộc tính target="_blank".
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

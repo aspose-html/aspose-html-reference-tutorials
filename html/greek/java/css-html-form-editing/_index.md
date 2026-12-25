@@ -37,16 +37,12 @@ url: /el/java/css-html-form-editing/
 Μάθετε πώς να επιλέγετε στοιχεία HTML με συγκεκριμένη κλάση χρησιμοποιώντας Aspose.HTML για Java σε αυτόν τον ολοκληρωμένο οδηγό.
 ### [Πώς να διαβάσετε CSS σε Java – Πλήρης Οδηγός με Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Μάθετε πώς να διαβάζετε και να επεξεργάζεστε αρχεία CSS σε Java χρησιμοποιώντας το Aspose.HTML σε αυτόν τον πλήρη οδηγό.
+### [Πώς να διαβάσετε CSS από HTML με Aspose.HTML σε Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Μάθετε πώς να διαβάζετε και να επεξεργάζεστε αρχεία CSS από HTML χρησιμοποιώντας Aspose.HTML για Java.
 ### [Ανάλυση HTML με Java: Εξαγωγή ιδιότητας CSS και λήψη μεγέθους γραμματοσειράς](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Μάθετε πώς να αναλύετε HTML με Java, να εξάγετε ιδιότητες CSS και να εντοπίζετε το μέγεθος γραμματοσειράς.
 ### [Πώς να ερωτήσετε HTML σε Java – φόρτωση HTML, CSS selector και εξαγωγή επικεφαλίδων](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Μάθετε πώς να φορτώνετε HTML, να χρησιμοποιείτε CSS selectors και να εξάγετε επικεφαλίδες σε Java με Aspose.HTML.
-
-
-
-
-
-
 
 ### [Λήψη Υπολογιζόμενου Στυλ Java – Εξαγωγή Χρώματος Φόντου από HTML](./get-computed-style-java-extract-background-color-from-html/)
 Μάθετε πώς να χρησιμοποιείτε το Aspose.HTML για Java για να εξάγετε το υπολογιζόμενο χρώμα φόντου ενός στοιχείου HTML.
@@ -130,9 +126,17 @@ url: /el/java/css-html-form-editing/
 Μάθετε πώς να φορτώνετε HTML, να μετράτε συνδέσμους και να αξιολογείτε XPath χρησιμοποιώντας CSS με Aspose.HTML για Java.
 ### [Στυλ Υπολογιζόμενου Στοιχείου σε Java – Πλήρης Οδηγός Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
 Μάθετε πώς να λαμβάνετε και να χρησιμοποιείτε το υπολογιζόμενο στυλ ενός στοιχείου HTML σε Java με το Aspose.HTML σε αυτόν τον πλήρη οδηγό.
+### [Απόκτηση Υπολογιζόμενου Στυλ σε Java – Εντοπισμός Σφαλμάτων CSS Grid με Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Μάθετε πώς να λαμβάνετε το υπολογιζόμενο στυλ στοιχείων και να εντοπίζετε σφάλματα σε CSS Grid χρησιμοποιώντας Aspose.HTML για Java.
+### [Λήψη τιμής εμφάνισης στοιχείου σε Java – Οδηγός Sandbox Aspose.HTML](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Μάθετε πώς να αποκτήσετε την τιμή display ενός στοιχείου HTML χρησιμοποιώντας Aspose.HTML για Java σε αυτόν τον πρακτικό οδηγό sandbox.
+### [Πώς να Λάβετε CSS από ένα Στοιχείο HTML σε Java – Πλήρης Οδηγός](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Μάθετε πώς να εξάγετε τα στυλ CSS ενός στοιχείου HTML χρησιμοποιώντας Aspose.HTML για Java σε αυτόν τον πλήρη οδηγό.
+
+### [Πώς να διαβάσετε CSS και να εξάγετε το χρώμα φόντου από ένα αρχείο HTML σε Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Πώς να διαβάσετε CSS σε Java και να εξάγετε το χρώμα φόντου από ένα στοιχείο. Μάθετε να αναλύετε αρχείο HTML, να λαμβάνετε το στυλ του στοιχείου και να διαβάζετε το χρώμα φόντου.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

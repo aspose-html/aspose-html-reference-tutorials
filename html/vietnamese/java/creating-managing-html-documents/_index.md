@@ -8,7 +8,9 @@ url: /vi/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # Tạo và quản lý tài liệu HTML trong Aspose.HTML cho Java
@@ -57,26 +59,33 @@ Tìm hiểu cách tải, thao tác và lưu tài liệu HTML bằng Aspose.HTML 
 Tìm hiểu cách tải tài liệu HTML từ luồng bằng Aspose.HTML cho Java. Hướng dẫn này cung cấp hướng dẫn từng bước để thao tác HTML liền mạch.
 ### [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](./create-html-documents-from-string/)
 Tìm hiểu cách tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java với hướng dẫn từng bước này.
+### [Cách tạo phần tử HTML trong Java bằng Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Hướng dẫn tạo phần tử HTML trong Java bằng Aspose.HTML một cách nhanh chóng và chi tiết.
 ### [Tạo tài liệu HTML với Java – Lấy JSON và tạo nội dung](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Hướng dẫn cách lấy dữ liệu JSON và tạo nội dung HTML động trong Java bằng Aspose.HTML.
 ### [Chuyển đổi Markdown sang HTML trong Java – Hướng dẫn nhanh với Aspose](./convert-markdown-to-html-in-java-quick-guide-with-aspose/)
 Hướng dẫn nhanh cách chuyển đổi tài liệu Markdown thành HTML trong Java bằng Aspose.HTML.
 ### [Tạo tài liệu HTML với JavaScript nhúng – Ví dụ Java](./create-html-document-with-embedded-javascript-java-example/)
 Hướng dẫn tạo tài liệu HTML có chứa JavaScript nhúng trong Java bằng Aspose.HTML, kèm ví dụ chi tiết.
+### [Cách chuyển đổi mẫu thành HTML bằng công cụ mẫu Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
+Hướng dẫn chi tiết cách sử dụng công cụ mẫu Java để chuyển đổi template thành tài liệu HTML trong Aspose.HTML cho Java.
 ### [Tải tài liệu HTML từ URL trong Aspose.HTML cho Java](./load-html-documents-from-url/)
 Khám phá cách dễ dàng tải tài liệu HTML từ URL trong Java bằng Aspose.HTML. Có kèm hướng dẫn từng bước.
 ### [Lặp qua NodeList trong Java – Đọc HTML và Lấy src ảnh](./iterate-nodelist-java-read-html-get-image-src/)
 Học cách duyệt NodeList trong Java để đọc HTML và trích xuất thuộc tính src của ảnh trong hướng dẫn chi tiết.
 ### [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Hướng dẫn chi tiết cách tải tài liệu HTML trong Java, sử dụng XPath và CSS để truy vấn và thao tác nội dung.
-### [Trích xuất văn bản từ HTML trong Java – Hướng dẫn lập trình đầy đủ](./extract-text-from-html-in-java-complete-programming-guide/)
-Khám phá cách trích xuất nội dung văn bản từ tài liệu HTML trong Java bằng Aspose.HTML qua hướng dẫn chi tiết từng bước.
+### [Tải HTML từ URL trong Java – Hướng dẫn đầy đủ với CSS & XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+Hướng dẫn chi tiết cách tải tài liệu HTML từ URL trong Java, kèm ví dụ sử dụng CSS và XPath để truy vấn nội dung.
 ### [Tạo tài liệu HTML mới bằng Aspose.HTML cho Java](./generate-new-html-documents/)
 Tìm hiểu cách tạo tài liệu HTML mới bằng Aspose.HTML cho Java với hướng dẫn từng bước dễ dàng này. Bắt đầu tạo nội dung HTML động.
+### [Tạo HTML từ mẫu với Aspose.HTML cho Java](./generate-html-from-a-template-with-aspose-html-for-java/)
 ### [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](./handle-document-load-events/)
 Học cách xử lý các sự kiện tải tài liệu trong Aspose.HTML cho Java với hướng dẫn từng bước này. Nâng cao ứng dụng web của bạn.
 ### [Tạo và quản lý tài liệu SVG trong Aspose.HTML cho Java](./create-manage-svg-documents/)
 Học cách tạo và quản lý tài liệu SVG bằng Aspose.HTML cho Java! Hướng dẫn toàn diện này bao gồm mọi thứ từ việc tạo cơ bản đến thao tác nâng cao.
+### [Hướng dẫn ràng buộc dữ liệu bảng HTML – tạo bảng HTML động](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+Khám phá cách tạo bảng HTML động với ràng buộc dữ liệu trong Java bằng Aspose.HTML. Hướng dẫn chi tiết từng bước.
 ### [Tạo sandbox cho HTML trong Java – Hướng dẫn từng bước](./create-sandbox-for-html-in-java-step-by-step-guide/)
 Hướng dẫn chi tiết cách tạo môi trường sandbox cho HTML trong Java, giúp bạn thử nghiệm và phát triển an toàn.
 ### [Cách truy vấn HTML trong Java – Hướng dẫn đầy đủ](./how-to-query-html-in-java-complete-tutorial/)
@@ -87,21 +96,15 @@ Tìm hiểu cách tải tài liệu HTML, truy vấn và đếm các phần tử
 Học cách thực thi JavaScript bất đồng bộ trong Java bằng Aspose.HTML với hướng dẫn chi tiết từng bước.
 ### [đếm ký tự HTML trong Java – Hướng dẫn đầy đủ với Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Tìm hiểu cách đếm số ký tự HTML trong Java bằng Aspose.HTML qua hướng dẫn chi tiết từng bước.
-
-
-
-
-
-
+### [Cách chọn các phần tử theo lớp trong Java bằng querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Hướng dẫn cách sử dụng querySelectorAll để chọn phần tử HTML theo lớp trong Java với Aspose.HTML.
+### [Cách đếm phần tử HTML trong Java bằng XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Hướng dẫn chi tiết cách đếm các phần tử HTML trong tài liệu bằng XPath trong Java sử dụng Aspose.HTML.
 
 ### [Tạo HTML từ JavaScript trong Java – Hướng dẫn chi tiết từng bước](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Tìm hiểu cách tạo HTML từ JavaScript trong Java bằng Aspose.HTML với hướng dẫn chi tiết từng bước.
 
-
-
-
-
-
+### [Cách liên kết dữ liệu tới bảng HTML động với các cột Họ và Tên trong Aspose.HTML cho Java](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
 ### [Lặp qua NodeList trong Java – Hướng dẫn đầy đủ](./iterate-over-nodelist-java-complete-guide/)
 Tìm hiểu cách lặp qua NodeList trong Java bằng Aspose.HTML với hướng dẫn chi tiết và ví dụ thực tế.
@@ -161,10 +164,37 @@ Hướng dẫn chi tiết cách tải dữ liệu JSON bằng Fetch trong Java, 
 Học cách lấy tiêu đề trang HTML trong Java bằng Aspose.HTML qua hướng dẫn chi tiết từng bước.
 ### [Cách bắt đầu thread trong Java – Hướng dẫn đầy đủ](./how-to-start-thread-in-java-complete-guide/)
 Hướng dẫn chi tiết cách tạo và quản lý thread trong Java, bao gồm các ví dụ thực tế và mẹo tối ưu.
+### [Đọc tệp HTML trong Java – Hướng dẫn đầy đủ sử dụng Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
+Hướng dẫn chi tiết cách đọc tệp HTML trong Java bằng Aspose.HTML, bao gồm các ví dụ thực tế và mẹo tối ưu.
+### [Trích xuất văn bản từ HTML trong Java – Hướng dẫn lập trình đầy đủ](./extract-text-from-html-in-java-complete-programming-guide/)
+Khám phá cách trích xuất văn bản từ tài liệu HTML trong Java bằng Aspose.HTML với hướng dẫn chi tiết và đầy đủ.
+### [Lấy computed style trong Java – Hướng dẫn lập trình đầy đủ](./get-computed-style-java-complete-programming-guide/)
+Khám phá cách lấy computed style trong Java bằng Aspose.HTML với hướng dẫn chi tiết từng bước.
+### [Tạo tài liệu HTML với Aspose.HTML - Hướng dẫn Java đầy đủ](./create-html-document-with-aspose-html-complete-java-guide/)
+Khám phá hướng dẫn toàn diện để tạo tài liệu HTML bằng Aspose.HTML trong Java, bao gồm các bước chi tiết và mẹo thực tiễn.
+### [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với CSS & XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Khám phá cách tải tài liệu HTML trong Java, kèm hướng dẫn chi tiết sử dụng CSS và truy vấn XPath để xử lý nội dung hiệu quả.
+### [Chuyển đổi mẫu HTML – hướng dẫn từng bước cho nhà phát triển Java](./convert-html-template-step-by-step-guide-for-java-developers/)
+Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành tài liệu trong Java bằng Aspose.HTML.
+
+
+### [Cách tạo bảng từ dữ liệu bằng HTML và Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Hướng dẫn tạo bảng HTML từ dữ liệu sử dụng Handlebars trong Java.
+
+### [Cách chuyển đổi mẫu HTML thành trang cuối cùng bằng Java và Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành trang hoàn chỉnh bằng Java và Aspose.HTML.
+
+### [Cách chuyển đổi mẫu HTML thành tệp kết quả trong Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Chuyển đổi mẫu HTML thành tệp HTML cuối cùng bằng Java và nguồn dữ liệu JSON. Học cách tạo HTML từ mẫu một cách nhanh chóng và đáng tin cậy.
+
+### [Cách tạo và lưu HTML bằng Java sử dụng Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Tìm hiểu cách tạo và lưu HTML trong Java bằng Aspose.HTML, bao gồm cách thêm văn bản vào HTML, tạo mã Java cho HTML và ví dụ Java thêm phần tử đoạn văn.
+
+### [Hướng dẫn Java XPath: trích xuất src hình ảnh từ tệp HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Hướng dẫn Java XPath cho thấy cách đọc tệp HTML bằng Java, tải tài liệu HTML bằng Java và trích xuất thuộc tính src của ảnh bằng Java sử dụng XPath. Bao gồm ví dụ đầy đủ, có thể chạy được.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
+{{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}

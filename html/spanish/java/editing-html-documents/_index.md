@@ -62,6 +62,8 @@ Aprenda a buscar texto en documentos HTML y resaltarlo usando la etiqueta <mark>
 Aprenda a implementar CSS interno en documentos HTML usando Aspose.HTML para Java con nuestro sencillo tutorial paso a paso.
 ### [Crear nuevo elemento HTML con Java – Guía completa de Aspose.HTML](./create-new-html-element-with-java-full-aspose-html-guide/)
 Aprenda a crear nuevos elementos HTML en Java usando Aspose.HTML con una guía paso a paso.
+### [Cargar plantilla HTML en Java – Guía completa de Aspose.HTML](./load-html-template-java-complete-aspose-html-guide/)
+Aprenda a cargar una plantilla HTML en Java usando Aspose.HTML con esta guía paso a paso.
 ### [Pool de hilos fijo en Java – Limpieza paralela de HTML con ExecutorService](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 Aprenda a usar un pool de hilos fijo y ExecutorService para limpiar HTML en paralelo con Aspose.HTML para Java.
 ### [Agregar un hijo al cuerpo en Java – Tutorial completo de Aspose.HTML](./append-child-to-body-in-java-full-aspose-html-tutorial/)
@@ -82,8 +84,14 @@ Descubra cómo extraer texto de documentos HTML y resaltar palabras clave usando
 Aprenda a obtener atributos de elementos SVG usando Java, con selección mediante XPath en esta guía paso a paso.
 ### [Ejecutar JavaScript en HTML con Aspose.HTML para Java – Guía completa](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Aprenda a ejecutar scripts JavaScript dentro de documentos HTML usando Aspose.HTML para Java con esta guía paso a paso.
+### [Cómo cambiar el color de fondo con JavaScript usando Java](./how-to-change-background-color-javascript-using-java/)
+Aprenda a cambiar el color de fondo de una página usando JavaScript dentro de una aplicación Java con Aspose.HTML.
+
+### [Cómo manipular el DOM con Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Aprende cómo manipular el DOM con Java y cómo ejecutar JavaScript en Java para el procesamiento dinámico de HTML con Aspose.HTML.
+
 ### [Cómo abrir enlaces en una nueva pestaña con Java](./how-to-open-links-in-a-new-tab-with-java/)
-Aprenda a abrir enlaces en una nueva pestaña usando Aspose.HTML para Java.
+Aprende cómo abrir enlaces en una nueva pestaña analizando HTML en Java, encontrando enlaces externos y añadiendo target="_blank".
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

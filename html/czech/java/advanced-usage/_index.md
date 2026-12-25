@@ -194,6 +194,14 @@ Naučte se převést soubory SVG do formátu AVIF v Javě pomocí Aspose.HTML, v
 Naučte se, jak nastavit DPI zařízení při generování PDF/XPS pomocí Aspose.HTML v Javě v sandboxovém prostředí.
 ### [XPath s jmennými prostory v Javě – Kompletní průvodce výběrem SVG elementů](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
 Naučte se používat XPath s jmennými prostory v Javě pro výběr SVG elementů a efektivní manipulaci s vektorovou grafikou.
+### [Spustit JavaScript v Javě – Kompletní Aspose.HTML průvodce](./execute-javascript-in-java-complete-aspose-html-guide/)
+Naučte se, jak spouštět JavaScript v Javě pomocí Aspose.HTML, včetně nastavení, integrace a praktických ukázek.
+### [Povolení spouštění JavaScriptu v Aspose – Kompletní průvodce pro Javu](./enable-javascript-execution-aspose-complete-java-guide/)
+Naučte se, jak povolit a spouštět JavaScript kód v Javě pomocí Aspose.HTML, včetně nastavení a praktických ukázek.
+### [Vytvořit sandbox pro HTML v Javě – Kompletní průvodce krok‑za‑krokem](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Naučte se vytvořit bezpečné sandbox prostředí pro zpracování HTML v Javě pomocí Aspose.HTML, krok za krokem.
+### [Spustit JavaScript v Javě pomocí Aspose.HTML – Kompletní průvodce](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Naučte se, jak spouštět JavaScript v Javě s Aspose.HTML, včetně integrace, nastavení a praktických příkladů.
 
 ---
 

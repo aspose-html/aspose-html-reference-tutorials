@@ -194,6 +194,17 @@ Pelajari cara mengonversi file SVG menjadi format gambar AVIF menggunakan Aspose
 ### [XPath dengan Namespace di Java – Panduan Lengkap Memilih Elemen SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
 Pelajari cara menggunakan XPath dengan namespace di Java untuk memilih elemen SVG secara akurat.
 
+### [Jalankan JavaScript di Java – Panduan Lengkap Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Pelajari cara mengeksekusi kode JavaScript dalam aplikasi Java menggunakan Aspose.HTML secara menyeluruh.
+
+### [Mengaktifkan Eksekusi JavaScript Aspose – Panduan Lengkap Java](./enable-javascript-execution-aspose-complete-java-guide/)
+Pelajari cara mengaktifkan eksekusi JavaScript dalam aplikasi Java menggunakan Aspose.HTML secara menyeluruh.
+
+### [Buat sandbox untuk HTML di Java – Panduan Lengkap Langkah‑per‑Langkah](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+
+### [Menjalankan JavaScript di Java Menggunakan Aspose.HTML – Panduan Lengkap](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Panduan lengkap mengeksekusi JavaScript di dalam aplikasi Java menggunakan Aspose.HTML untuk Java.
+
 ---
 
 **Terakhir Diperbarui:** 2025-11-29  

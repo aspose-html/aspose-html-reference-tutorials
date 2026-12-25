@@ -54,6 +54,8 @@ CSS ภายนอกคือจุดที่พลังที่แท้�
 เรียนรู้ศิลปะการแก้ไข CSS ภายนอกด้วย Aspose.HTML สำหรับ Java คำแนะนำทีละขั้นตอนโดยละเอียดนี้จะแนะนำคุณตลอดกระบวนการสร้างเอกสาร HTML แบบไดนามิก
 ### [เพิ่ม CSS แบบอินไลน์ลงในเอกสาร HTML ใน Aspose.HTML สำหรับ Java](./add-inline-css-html-documents/)
 เรียนรู้วิธีการเพิ่ม CSS แบบอินไลน์ลงในเอกสาร HTML โดยใช้ Aspose.HTML สำหรับ Java คำแนะนำทีละขั้นตอนนี้จะช่วยให้คุณกำหนดรูปแบบ HTML และแปลงเป็น PDF ได้อย่างง่ายดาย
+### [วิธีเปลี่ยนสีพื้นหลังของ JavaScript ด้วย Java](./how-to-change-background-color-javascript-using-java/)
+เรียนรู้วิธีเปลี่ยนสีพื้นหลังของสคริปต์ JavaScript ผ่านโค้ด Java ด้วย Aspose.HTML อย่างง่ายและรวดเร็ว
 ### [จัดการคุณสมบัติ HTML ภายในและภายนอกใน Aspose.HTML สำหรับ Java](./manage-inner-outer-html-properties/)
 เรียนรู้วิธีจัดการคุณสมบัติ HTML ภายในและภายนอกใน Aspose.HTML สำหรับ Java ด้วยคู่มือทีละขั้นตอนนี้ ซึ่งเหมาะสำหรับนักพัฒนาเว็บและผู้สร้างเนื้อหา
 ### [นำ CSS ภายในไปใช้ในเอกสาร HTML ด้วย Aspose.HTML สำหรับ Java](./implement-internal-css-html-documents/)
@@ -70,6 +72,8 @@ CSS ภายนอกคือจุดที่พลังที่แท้�
 เรียนรู้วิธีดึงข้อมูลจากไฟล์ HTML ด้วย Java พร้อมการสกัดข้อความและไฮไลท์คำสำคัญในเอกสาร
 ### [เรียกใช้ JavaScript ใน HTML ด้วย Aspose.HTML สำหรับ Java – คู่มือเต็ม](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 เรียนรู้วิธีการรัน JavaScript ในเอกสาร HTML ด้วย Aspose.HTML สำหรับ Java ผ่านคู่มือขั้นตอนเต็มรูปแบบ
+### [โหลดเทมเพลต HTML ด้วย Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์](./load-html-template-java-complete-aspose-html-guide/)
+เรียนรู้วิธีโหลดเทมเพลต HTML ใน Java ด้วย Aspose.HTML พร้อมขั้นตอนการใช้งานอย่างละเอียด
 ### [Fixed thread pool Java – การทำความสะอาด HTML แบบขนานด้วย ExecutorService](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 ### [เพิ่ม child ไปยัง body ใน Java – บทช่วยสอนเต็ม Aspose.HTML](./append-child-to-body-in-java-full-aspose-html-tutorial/)
 เรียนรู้วิธีเพิ่ม child element ลงใน body ของเอกสาร HTML ด้วย Aspose.HTML สำหรับ Java อย่างละเอียด
@@ -80,8 +84,11 @@ CSS ภายนอกคือจุดที่พลังที่แท้�
 
 ### [รับแอตทริบิวต์ขององค์ประกอบใน Java – คู่มือครบถ้วนสำหรับการเลือก SVG และ XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 
+### [วิธีจัดการ DOM ด้วย Java โดยใช้ Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+เรียนรู้วิธีจัดการ DOM ด้วย Java และวิธีเรียกใช้ JavaScript ใน Java เพื่อการประมวลผล HTML แบบไดนามิกด้วย Aspose.HTML.
+
 ### [วิธีเปิดลิงก์ในแท็บใหม่ด้วย Java](./how-to-open-links-in-a-new-tab-with-java/)
-เรียนรู้วิธีเปิดลิงก์ในแท็บใหม่ด้วย Java
+เรียนรู้วิธีเปิดลิงก์ในแท็บใหม่โดยการแยกวิเคราะห์ HTML ด้วย Java ค้นหาลิงก์ภายนอกและเพิ่ม target="_blank
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

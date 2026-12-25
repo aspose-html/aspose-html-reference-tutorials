@@ -132,6 +132,14 @@ Aspose.HTML for Java を使用し、Bearer トークンとカスタムヘッダ�
 ### [HTML を PNG にレンダリング – 完全な Aspose HTML チュートリアル](./render-html-to-png-in-java-full-aspose-html-tutorial/)
 Aspose.HTML を使用して Java で HTML を PNG にレンダリングする完全ガイドです。ステップバイステップで解説します。
 ### [HTML を PNG に変換 – Aspose.HTML を使用した完全な Java ガイド](./convert-html-to-png-in-java-complete-aspose-html-guide/)
+### [HTML を PNG に変換 – バッチエクスポートガイド（Java）](./convert-html-to-png-batch-export-guide-for-java/)
+
+### [HTML を PNG に変換する際の DPI 設定方法 – 完全な Aspose HTML ガイド](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+HTML を PNG に変換する際の DPI 設定手順を詳しく解説します。高品質な画像出力のための設定方法を学びましょう。
+### [HTML を画像に変換するチュートリアル: Aspose を使用して HTML を PNG に変換](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+Aspose を使用して HTML を PNG 画像に変換する手順を詳しく解説したチュートリアルです。
+
+### [Java で HTML ページを PNG として保存 – 完全ガイド](./save-html-page-as-png-with-java-complete-guide/)
 
 ### [HTML を TIFF に変換](./convert-html-to-tiff/)
 
@@ -192,6 +200,10 @@ Aspose.HTML for Java を使用して、HTML を PNG に変換する際に DPI �
 ### [Java で HTML ページを PNG に保存 – 完全チュートリアル](./save-html-page-as-png-in-java-complete-tutorial/)
 ### [Java で SVG から GIF を作成 – 完全ステップバイステップガイド](./create-gif-from-svg-with-java-full-step-by-step-guide/)
 Aspose.HTML for Java を使用して、SVG ファイルを GIF アニメーションに変換する手順を詳しく解説します。
+### [HTML を WebP に変換 – 完全ステップバイステップガイド（Java）](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java を使用して HTML を WebP に変換する方法を学びます。完全なステップバイステップガイドです。
+
+### [SVG を WebP に変換 – アニメーション SVG 用の完全 Java ガイド](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
 
 ### [サンドボックスを使用してウェブページのスクリーンショットを取得する方法](./how-to-use-sandbox-to-capture-webpage-screenshot/)
 ### [Java で SVG からマルチページ TIFF を作成 – ステップバイステップガイド](./create-multipage-tiff-from-svg-in-java-step-by-step-guide/)
@@ -218,12 +230,17 @@ Aspose.HTML for Java を使用して SVG を PNG に変換する際に DPI を�
 ### [HTML を AVIF に変換 – Aspose.HTML を使用した完全な Java ガイド](./convert-html-to-avif-with-aspose-html-complete-java-guide/)
 
 ### [HTML を TIFF に変換 – 完全な Java ガイド](./convert-html-to-tiff-in-java-complete-programming-guide/)
+### [Java で HTML を画像にレンダリング – 完全な Aspose.HTML ガイド](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java を使用して HTML を画像にレンダリングする完全ガイドです。ステップバイステップで解説します。
 
 ---
 
 **最終更新日:** 2025-12-19  
 **テスト環境:** Aspose.HTML for Java 24.12  
 **作者:** Aspose  
+
+### [Aspose を使用して Java で SVG を PNG に変換する方法](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML を使用して Java で SVG を PNG に変換します。SVG を PNG としてエクスポートし、SVG を PNG として保存し、数行で変換を処理する方法を学びましょう。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

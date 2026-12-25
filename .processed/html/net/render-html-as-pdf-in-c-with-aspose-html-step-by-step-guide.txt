@@ -1,0 +1,7 @@
+Title: Render HTML as PDF in C# with Aspose.HTML – step‑by‑step guide
+Slug: render-html-as-pdf-in-c-with-aspose-html-step-by-step-guide
+Category: html-extensions-and-conversions
+ProcessedDate: 2026-12-23T00:11:54.382572
+SourceRepo: AI Search API
+Keywords: render html as pdf, convert html to pdf, html to pdf c#, how to convert html, save html as pdf
+PRNumber: 345

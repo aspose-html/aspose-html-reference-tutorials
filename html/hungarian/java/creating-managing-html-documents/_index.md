@@ -8,7 +8,9 @@ url: /hu/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML-dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban
@@ -43,7 +45,6 @@ Ha új HTML-dokumentumokról van szó, az Aspose.HTML for Java robusztus megold�
 
 ## HTML-dokumentumok létrehozása és kezelése az Aspose.HTML for Java oktatóanyagban
 
-
 ### [Hozzon létre HTML-dokumentumokat aszinkron módon az Aspose.HTML for Java-ban](./create-html-documents-async/)
 Elsz... (description)
 ### [Aszinkron JavaScript végrehajtása Java-ban – Teljes lépésről‑lépésre útmutató](./execute-async-javascript-in-java-complete-step-by-step-guide/)
@@ -55,7 +56,7 @@ Fedezze fel a HTML-kezelés erejét az Aspose.HTML for Java segítségével. Ism
 ### [Speciális fájlbetöltés HTML-dokumentumokhoz az Aspose.HTML for Java-ban](./advanced-file-loading-html-documents/)
 Ebből a lépésről lépésre szóló útmutatóból megtudhatja, hogyan tölthet be, kezelhet és menthet el HTML-dokumentumokat az Aspose.HTML for Java használatával. Oldja fel a fejlett HTML-feldolgozást a Java-projektekben.
 ### [Töltsön be HTML dokumentumokat a Streamből az Aspose.HTML for Java segítségével](./load-html-documents-from-stream/)
-Ismerje meg, hogyan tölthet be HTML-dokumentumokat adatfolyamokból az Aspose.HTML for Java használatával. Ez az útmutató lépésről lépésre ismerteti a zökkenőmentes HTML-kezelést.
+Ismerje meg, hogyan tölthet be HTML dokumentumokat adatfolyamokból az Aspose.HTML for Java használatával. Ez az útmutató lépésről lépésre ismerteti a zökkenőmentes HTML-kezelést.
 ### [Hozzon létre HTML-dokumentumokat a Stringből az Aspose.HTML for Java-ban](./create-html-documents-from-string/)
 Ebből a lépésről szóló útmutatóból megtudhatja, hogyan hozhat létre HTML-dokumentumokat karakterláncokból az Aspose.HTML for Java programban.
 ### [Töltsön be HTML dokumentumokat az Aspose.HTML for Java-ban található URL-ből](./load-html-documents-from-url/)
@@ -65,14 +66,15 @@ Ismerje meg, hogyan tölthet be HTML-dokumentumot és kérdezheti le az oldal c�
 Ismerje meg, hogyan tölthet be HTML-t Java-ban, és hasonlítsa össze az XPath és a CSS szelektorok használatát a hatékony adatkinyeréshez.
 ### [HTML lekérdezése Java-ban – Teljes útmutató](./how-to-query-html-in-java-complete-tutorial/)
 Ismerje meg, hogyan kérdezhet le HTML-t Java használatával, lépésről lépésre útmutató a hatékony adatkinyeréshez.
+### [Hogyan válasszon ki elemeket osztály szerint Java-ban a querySelectorAll használatával](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Ismerje meg, hogyan használhatja a querySelectorAll metódust osztályok alapján elemek kiválasztására Java-ban az Aspose.HTML segítségével.
 ### [HTML elem betöltése, lekérdezése és számlálása Java-ban](./how-to-parse-html-java-load-query-count-elements/)
 Ismerje meg, hogyan tölthet be, kérdezhet le és számolhat meg HTML elemeket Java nyelven az Aspose.HTML segítségével.
 ### [HTML-dokumentum betöltése Java-ban – Teljes útmutató XPath és CSS használatával](./load-html-document-java-complete-guide-with-xpath-css/)
 Fedezze fel, hogyan tölthet be HTML-dokumentumokat Java-ban, és használhatja az XPath és CSS szelektorokat a tartalom lekérdezéséhez.
-### [HTML szöveg kinyerése Java-ban – Teljes programozási útmutató](./extract-text-from-html-in-java-complete-programming-guide/)
-Ismerje meg, hogyan nyerhet ki szöveget HTML-ből Java használatával, lépésről lépésre útmutató a hatékony adatkinyeréshez.
+### [HTML sablon konvertálása végleges oldalra Java és Aspose.HTML használatával](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 ### [HTML lekérdezése Java-ban – Képek URL-jeinek kinyerése](./how-to-query-html-in-java-extract-image-urls/)
-Ismerje meg, hogyan nyerheti ki a képek URL-jeit HTML-ből Java használatával, lépésről lépésre útmutató.
+Ismerje meg, hogyan nyerheti ki a képek URL-jeit HTML-ből Java használatával, lépésről‑lépésre útmutató.
 ### [HTML elemzése Java-ban – Szöveg kinyerése HTML cikkekből](./how-to-parse-html-in-java-extract-text-from-html-articles/)
 Ismerje meg, hogyan nyerhet ki szöveget HTML cikkekből Java használatával, lépésről lépésre útmutató.
 ### [XPath lekérdezése Java-ban az Aspose segítségével – Lépésről‑lépésre útmutató](./how-to-query-xpath-in-java-with-aspose-step-by-step-guide/)
@@ -88,24 +90,38 @@ Ismerje meg, hogyan kereshet HTML tartalomban az Aspose Java segítségével, l�
 Ismerje meg, hogyan lehet JSON-t lekérni JavaScript‑ben, és teljes körűen létrehozni HTML-dokumentumot Java segítségével.
 ### [HTML oldal címének kinyerése Java-val – Teljes útmutató az Aspose.HTML használatával](./extract-page-title-with-java-full-guide-using-aspose-html/)
 Ismerje meg, hogyan nyerheti ki egy HTML oldal címét Java és az Aspose.HTML könyvtár segítségével, lépésről lépésre.
+### [HTML betöltése URL-ről Java-ban – Teljes útmutató CSS és XPath használatával](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+Ismerje meg, hogyan tölthet be HTML-t URL-ről Java-ban, és használhat CSS‑szelektorokat és XPath‑kifejezéseket a tartalom feldolgozásához.
+### [Computed Style lekérése Java-ban – Teljes programozási útmutató](./get-computed-style-java-complete-programming-guide/)
+Fedezze fel, hogyan kérheti le egy HTML elem számított stílusát Java-ban az Aspose.HTML segítségével, részletes, lépésről‑lépésre útmutatóval.
+### [HTML-dokumentum betöltése Java-ban – Teljes útmutató CSS és XPath lekérdezésekkel](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Fedezze fel, hogyan tölthet be HTML-dokumentumot Java-ban, és végezhet CSS‑ és XPath‑lekérdezéseket lépésről‑lépésre.
+### [HTML sablon konvertálása – lépésről‑lépésre útmutató Java fejlesztőknek](./convert-html-template-step-by-step-guide-for-java-developers/)
+Ismerje meg, hogyan konvertálhat HTML sablonokat Java-ban az Aspose.HTML segítségével, részletes lépésekkel.
+### [HTML táblázat adatkapcsolás – dinamikus HTML táblázat létrehozása](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+Ismerje meg, hogyan kötheti össze az adatokat egy dinamikus HTML táblázattal Java-ban az Aspose.HTML segítségével.
 ### [Új HTML-dokumentumok létrehozása az Aspose.HTML for Java használatával](./generate-new-html-documents/)
 Ebből az egyszerű, lépésenkénti útmutatóból megtudhatja, hogyan hozhat létre új HTML-dokumentumokat az Aspose.HTML for Java használatával. Kezdje el a dinamikus HTML-tartalom generálását.
 ### [HTML-dokumentum létrehozása Java-ban – Lépésről‑lépésre útmutató az Aspose.HTML használatával](./create-html-document-java-step-by-step-guide-with-aspose-htm/)
 Tanulja meg, hogyan hozhat létre HTML-dokumentumot Java-ban az Aspose.HTML segítségével egy részletes, lépésről‑lépésre útmutatóban.
 ### [Kezelje a dokumentumbetöltési eseményeket az Aspose.HTML for Java-ban](./handle-document-load-events/)
-Ezzel a lépésről lépésre útmutatóval ismerkedjen meg a dokumentumbetöltési események kezelésével az Aspose.HTML for Java programban. Bővítse webalkalmazásait.
+Ezzel a lépésről‑lépésre útmutatóval ismerkedjen meg a dokumentumbetöltési események kezelésével az Aspose.HTML for Java programban. Bővítse webalkalmazásait.
 ### [Hozzon létre és kezeljen SVG-dokumentumokat az Aspose.HTML for Java-ban](./create-manage-svg-documents/)
 Ismerje meg az SVG dokumentumok létrehozását és kezelését az Aspose.HTML for Java segítségével! Ez az átfogó útmutató az alapvető alkotástól a haladó manipulációig mindent lefed.
 ### [HTML karakterek számlálása Java-ban – Teljes útmutató az Aspose HTML-lel](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Ismerje meg, hogyan számolhatja meg a HTML karaktereket Java-ban az Aspose.HTML segítségével, részletes, lépésről‑lépésre útmutatóval.
+### [HTML-dokumentum létrehozása az Aspose.HTML segítségével – Teljes Java útmutató](./create-html-document-with-aspose-html-complete-java-guide/)
+Lépésről‑lépésre bemutató, amely részletesen ismerteti, hogyan hozhat létre HTML-dokumentumot az Aspose.HTML Java könyvtárral.
 ### [HTML sandbox létrehozása Java-ban – Lépésről‑lépésre útmutató](./create-sandbox-for-html-in-java-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre biztonságos sandbox környezetet HTML feldolgozáshoz Java-ban, részletes lépésekkel.
-### [HTML-dokumentum létrehozása Java-val – JSON lekérése és tartalom generálása](./create-html-document-with-java-fetch-json-and-generate-conte/)
+### [HTML-dokumentum létrehozása Java-val – JSON lekérése és tartalom generálása](./create-html-document-with-java-fetch-json-and-conte/)
 Ismerje meg, hogyan hozhat létre HTML-dokumentumot Java-ban JSON adatok lekérésével és dinamikus tartalom generálásával.
+### [HTML elem létrehozása Java-ban az Aspose.HTML használatával](./how-to-create-html-element-in-java-using-aspose-html/)
+### [HTML elemek számlálása Java-ban XPath használatával](./how-to-count-html-elements-in-java-with-xpath/)
+Ismerje meg, hogyan számolhatja meg a HTML elemeket Java-ban XPath használatával.
 
-
-
-
+### [HTML generálása sablonból az Aspose.HTML for Java-val](./generate-html-from-a-template-with-aspose-html-for-java/)
+Ismerje meg, hogyan hozhat létre HTML-t előre definiált sablonok alapján az Aspose.HTML for Java segítségével.
 
 
 
@@ -118,8 +134,13 @@ Ismerje meg, hogyan generálhat HTML-t JavaScript kódból Java alkalmazásban, 
 
 
 
+### [Hogyan konvertáljon sablont HTML-re Java sablonmotorral](./how-to-convert-template-to-html-with-a-java-template-engine/)
+Ismerje meg, hogyan alakíthatja át a sablonokat HTML-re Java sablonmotor segítségével, lépésről‑lépésre útmutató.
+### [Hogyan kössön adatot egy dinamikus HTML táblázathoz, amely első- és utolsónév oszlopokat tartalmaz](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
+Tanulja meg, hogyan kössön adatot egy dinamikus HTML táblázathoz, amely első- és utolsónév oszlopokat tartalmaz.
+
 ### [NodeList bejárása Java – HTML olvasása és képek src lekérése](./iterate-nodelist-java-read-html-get-image-src/)
-Tanulja meg, hogyan járhatja be a NodeList-et Java-ban, olvashat HTML-t és szerezheti meg a képek src attribútumát lépésről lépésre.
+Tanulja meg, hogyan járhatja be a NodeList-et Java-ban, olvashat HTML-t és szerezheti meg a képek src attribútumát lépésről‑lépésre.
 ### [HTML-ből szöveg kinyerése Java-val – Teljes lépésről‑lépésre útmutató](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Fedezze fel, hogyan nyerhet ki szöveget HTML-ből Java használatával, részletes, lépésről‑lépésre útmutató.
 ### [NodeList bejárása Java-ban – Teljes útmutató](./iterate-over-nodelist-java-complete-guide/)
@@ -160,6 +181,21 @@ Ismerje meg, hogyan kérhet le JSON adatot JavaScript használatával Java alkal
 Ismerje meg, hogyan használja a Fetch API-t JSON adatok betöltésére Java alkalmazásokban, részletes, lépésről‑lépésre útmutató.
 ### [Hogyan indítsunk szálat Java-ban – Teljes útmutató](./how-to-start-thread-in-java-complete-guide/)
 Ismerje meg, hogyan hozhat létre és indíthat el szálakat Java-ban lépésről lépésre, a teljes útmutatóban.
+### [HTML fájl olvasása Java – Teljes útmutató az Aspose.HTML használatával](./read-html-file-java-complete-guide-using-aspose-html/)
+Fedezze fel, hogyan olvashat be HTML fájlokat Java-ban az Aspose.HTML segítségével, részletes, lépésről‑lépésre útmutató.
+### [HTML-ből szöveg kinyerése Java-ban – Teljes programozási útmutató](./extract-text-from-html-in-java-complete-programming-guide/)
+Fedezze fel, hogyan nyerhet ki szöveget HTML-dokumentumokból Java használatával az Aspose.HTML segítségével, lépésről lépésre útmutató.
+### [Táblázat generálása adatokból HTML és Handlebars segítségével](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Ismerje meg, hogyan hozhat dinamikus táblázatot HTML és Handlebars sablonokkal Java-ban.
+
+### [Hogyan konvertáljunk HTML sablont eredményfájlba Java-ban](./how-to-convert-html-template-to-a-result-file-in-java/)
+HTML sablont konvertálj végleges HTML fájlra Java és egy JSON adatforrás használatával. Tanuld meg, hogyan generálj HTML-t a sablonból gyorsan és megbízhatóan.
+
+### [HTML létrehozása és mentése Java-val az Aspose.HTML segítségével](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Tanulja meg, hogyan hozhat létre és menthet HTML-t Java-ban az Aspose.HTML segítségével, beleértve a szöveg hozzáadását a HTML-hez, a HTML Java kód generálását, valamint egy bekezdés elem hozzáadását Java példában.
+
+### [Java XPath útmutató: képek src attribútumának kinyerése egy HTML-fájlból](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+A Java XPath oktató bemutatja, hogyan olvassunk be HTML-fájlt Java-val, hogyan töltsünk be HTML-dokumentumot Java-val, és hogyan nyerjük ki a kép src attribútumát Java-val XPath használatával. Teljes, futtatható példa mellékelve.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

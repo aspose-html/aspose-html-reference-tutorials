@@ -8,7 +8,9 @@ url: /cs/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # Vytváření a správa HTML dokumentů v Aspose.HTML pro Java
@@ -46,7 +48,6 @@ Rychlý návod, jak převést Markdown na HTML v Javě pomocí Aspose.HTML.
 
 ## Vytváření a správa HTML dokumentů v Aspose.HTML pro Java tutoriály
 
-
 ### [Vytvářejte dokumenty HTML asynchronně v Aspose.HTML pro Java](./create-html-documents-async/)
 Hlavní vytváření HTML dokumentů asynchronně s Aspose.HTML pro Java. Součástí je podrobný průvodce, tipy a často kladené otázky pro rychlé učení.
 ### [Spusťte asynchronní JavaScript v Javě – Kompletní průvodce krok za krokem](./execute-async-javascript-in-java-complete-step-by-step-guide/)
@@ -57,14 +58,22 @@ Naučte se vytvářet prázdné HTML dokumenty v Javě pomocí Aspose.HTML s na�
 Odemkněte sílu manipulace s HTML pomocí Aspose.HTML pro Java. Naučte se načítat dokumenty HTML ze souborů pomocí výukových programů krok za krokem.
 ### [Jak načíst soubor XHTML v Javě – příklad s XPath a jmenným prostorem](./how-to-read-xhtml-file-in-java-xpath-namespace-example/)
 Naučte se načíst soubor XHTML v Javě pomocí XPath s podporou jmenných prostorů v tomto praktickém příkladu.
+### [Načtěte HTML soubor v Javě – Kompletní průvodce pomocí Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
+Kompletní průvodce načítáním HTML souboru v Javě pomocí Aspose.HTML, s praktickými ukázkami a tipy.
 ### [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](./advanced-file-loading-html-documents/)
 V tomto podrobném průvodci se dozvíte, jak načítat, manipulovat a ukládat dokumenty HTML pomocí Aspose.HTML for Java. Odemkněte pokročilé zpracování HTML ve svých projektech Java.
+### [Převod HTML šablony – krok‑za‑krokem průvodce pro vývojáře Java](./convert-html-template-step-by-step-guide-for-java-developers/)
+Naučte se převádět HTML šablony v Javě pomocí Aspose.HTML pomocí podrobného průvodce krok za krokem.
 ### [Načtěte HTML dokumenty ze Stream pomocí Aspose.HTML pro Java](./load-html-documents-from-stream/)
 Naučte se načítat HTML dokumenty ze streamů pomocí Aspose.HTML for Java. Tato příručka poskytuje podrobný návod pro bezproblémovou manipulaci s HTML.
 ### [Vytvořte HTML dokumenty z String v Aspose.HTML pro Java](./create-html-documents-from-string/)
 Naučte se vytvářet HTML dokumenty z řetězců v Aspose.HTML pro Java pomocí tohoto podrobného průvodce.
+### [Jak vytvořit HTML prvek v Javě pomocí Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Naučte se vytvářet HTML elementy v Javě s Aspose.HTML pomocí praktického průvodce.
 ### [Vytvořte HTML dokument v Javě – načtěte JSON a generujte obsah](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Naučte se v Javě načíst JSON a generovat dynamický HTML obsah pomocí Aspose.HTML.
+### [Jak vygenerovat tabulku z dat pomocí HTML a Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Naučte se vytvořit tabulku z dat pomocí HTML a šablon Handlebars.
 ### [Načtěte HTML dokumenty z URL v Aspose.HTML pro Java](./load-html-documents-from-url/)
 Objevte, jak snadno načíst HTML dokumenty z URL v Javě pomocí Aspose.HTML. Včetně návodu krok za krokem.
 ### [Vytvořte HTML dokument s vloženým JavaScriptem – příklad v Javě](./create-html-document-with-embedded-javascript-java-example/)
@@ -73,12 +82,18 @@ Naučte se vytvořit HTML dokument s vloženým JavaScriptem v Javě pomocí Asp
 Ukázkový průvodce, jak v Javě vytvořit element div s přiřazenou třídou pomocí Aspose.HTML.
 ### [Načtěte JSON pomocí Fetch v Javě – Kompletní průvodce](./load-json-with-fetch-in-java-complete-guide/)
 Kompletní průvodce načítáním JSON dat pomocí Fetch API v Javě s Aspose.HTML, včetně příkladů a tipů.
+### [Vytvořte HTML dokument s Aspose.HTML – kompletní průvodce pro Javu](./create-html-document-with-aspose-html-complete-java-guide/)
+Kompletní průvodce vytvářením HTML dokumentu v Javě pomocí Aspose.HTML, krok za krokem s ukázkami kódu.
+### [Načtěte HTML z URL v Javě – Kompletní průvodce s CSS a XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+Kompletní průvodce načítáním HTML z URL v Javě pomocí Aspose.HTML, včetně práce s CSS a XPath dotazy.
 ### [Generujte nové HTML dokumenty pomocí Aspose.HTML pro Java](./generate-new-html-documents/)
 Naučte se vytvářet nové HTML dokumenty pomocí Aspose.HTML for Java pomocí tohoto jednoduchého průvodce krok za krokem. Začněte generovat dynamický obsah HTML.
 ### [Generujte HTML z JavaScriptu v Javě – Kompletní průvodce krok za krokem](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Naučte se generovat HTML pomocí JavaScriptu v Javě pomocí podrobného průvodce krok za krokem.
 ### [Převod Markdownu na HTML v Javě – krok‑za‑krokem průvodce](./convert-markdown-to-html-in-java-step-by-step-guide/)
 Naučte se převádět Markdown na HTML v Javě pomocí Aspose.HTML s podrobným návodem krok za krokem.
+### [Generujte HTML ze šablony pomocí Aspose.HTML pro Java](./generate-html-from-a-template-with-aspose-html-for-java/)
+Naučte se generovat HTML ze šablony pomocí Aspose.HTML pro Java s podrobným krok‑za‑krokem návodem.
 ### [Zvládejte události načítání dokumentu v Aspose.HTML pro Java](./handle-document-load-events/)
 Naučte se zvládat události načítání dokumentů v Aspose.HTML pro Java pomocí tohoto podrobného průvodce. Vylepšete své webové aplikace.
 ### [Spuštění JavaScriptu v Javě – Spusťte JS na HTML a přidejte elementy](./execute-javascript-java-run-js-on-html-append-elements/)
@@ -87,22 +102,25 @@ Naučte se spouštět JavaScript v Aspose.HTML pro Java, manipulovat s HTML a p�
 Naučte se, jak vytvořit sandboxové prostředí pro bezpečnou manipulaci s HTML v Javě pomocí Aspose.HTML.
 ### [Vytvářejte a spravujte dokumenty SVG v Aspose.HTML pro Javu](./create-manage-svg-documents/)
 Naučte se vytvářet a spravovat dokumenty SVG pomocí Aspose.HTML pro Javu! Tento komplexní průvodce pokrývá vše od základní tvorby až po pokročilou manipulaci.
+### [Načtení HTML dokumentu v Javě – Kompletní průvodce s CSS a XPath dotazy](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Kompletní návod, jak načíst HTML dokument v Javě pomocí Aspose.HTML, včetně CSS a XPath dotazů.
 ### [Jak dotazovat HTML v Javě – Kompletní tutoriál](./how-to-query-html-in-java-complete-tutorial/)
 Kompletní průvodce, jak v Javě dotazovat a získávat data z HTML pomocí Aspose.HTML, včetně příkladů a tipů.
+### [Jak vybrat prvky podle třídy v Javě pomocí querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Naučte se vybrat HTML prvky podle třídy v Javě pomocí querySelectorAll v Aspose.HTML.
 ### [Jak parsovat HTML v Javě – načíst, dotazovat a počítat prvky](./how-to-parse-html-java-load-query-count-elements/)
 Naučte se načíst HTML, dotazovat jej a počítat elementy v Javě pomocí Aspose.HTML v tomto podrobném průvodci.
 ### [Načtení HTML dokumentu v Javě – Kompletní průvodce s XPath a CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Kompletní návod, jak načíst HTML dokument v Javě pomocí Aspose.HTML, včetně použití XPath a CSS selektorů.
+### [Jak počítat HTML elementy v Javě pomocí XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Naučte se pomocí XPath v Aspose.HTML pro Java počítat počet HTML elementů v dokumentu.
 ### [Počítání znaků HTML v Javě – Kompletní průvodce s Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Naučte se, jak pomocí Aspose.HTML v Javě spočítat počet znaků v HTML dokumentu, včetně praktických příkladů a tipů.
 ### [Extrahujte text z HTML v Javě – Kompletní programovací průvodce](./extract-text-from-html-in-java-complete-programming-guide/)
 Naučte se extrahovat text z HTML v Javě pomocí Aspose.HTML s podrobným krok‑za‑krokem průvodcem.
 
-
-
-
-
-
+### [Jak převést šablonu na HTML pomocí Java šablonového enginu](./how-to-convert-template-to-html-with-a-java-template-engine/)
+### [Jak svázat data s dynamickou HTML tabulkou se sloupci jména a příjmení](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
 ### [Iterace NodeList v Javě – čtení HTML a získání src obrázku](./iterate-nodelist-java-read-html-get-image-src/)
 Naučte se, jak iterovat přes NodeList v Javě, číst HTML a získat atribut src obrázku pomocí Aspose.HTML.
@@ -157,10 +175,23 @@ Kompletní průvodce, jak načíst JSON pomocí JavaScriptu v Javě pomocí Aspo
 Naučte se, jak pomocí Aspose.HTML v Javě extrahovat název stránky z HTML dokumentu v tomto podrobném průvodci.
 ### [Jak spustit vlákno v Javě – Kompletní průvodce](./how-to-start-thread-in-java-complete-guide/)
 Naučte se, jak spustit vlákno v Javě pomocí podrobného průvodce krok za krokem.
+### [Získání vypočteného stylu v Javě – Kompletní programovací průvodce](./get-computed-style-java-complete-programming-guide/)
+Naučte se, jak získat vypočtené CSS styly v Javě pomocí Aspose.HTML s podrobným krok‑za‑krokem průvodcem.
+### [Tutoriál vazby dat tabulky HTML – vytvoření dynamické HTML tabulky](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+
+### [Jak převést HTML šablonu na finální stránku pomocí Javy a Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+
+### [Jak převést HTML šablonu na výsledný soubor v Javě](./how-to-convert-html-template-to-a-result-file-in-java/)
+Převést HTML šablonu na finální HTML soubor pomocí Javy a JSON datového zdroje. Naučte se rychle a spolehlivě generovat HTML ze šablony.
+
+### [Jak vytvořit a uložit HTML v Javě pomocí Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Naučte se, jak vytvořit a uložit HTML v Javě pomocí Aspose.HTML, včetně toho, jak přidat text do HTML, generovat HTML kód v Javě a přidat element odstavce – příklad v Javě.
+
+### [Java XPath tutoriál: extrahovat src obrázku z HTML souboru](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath tutoriál ukazuje, jak číst HTML soubor v Javě, načíst HTML dokument v Javě a pomocí XPath extrahovat src obrázku v Javě. Kompletní, spustitelný příklad je zahrnut.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
+{{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}

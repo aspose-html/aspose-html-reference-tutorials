@@ -132,14 +132,17 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java den Dokumenttitel aus HTML extra
 Erfahren Sie, wie Sie die DPI‑Einstellungen in der Aspose.HTML Sandbox für Java konfigurieren, um hochauflösende PDFs zu erzeugen.
 ### [Wie man Sandbox verwendet – User‑Agent setzen & Viewport‑Größe ermitteln](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Erfahren Sie, wie Sie in der Sandbox den User‑Agent setzen und die Viewport‑Größe ermitteln, um das Rendering zu steuern.
-### [Wie man eine Sandbox‑Umgebung für HTML‑Rendering in Java erstellt](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-Erfahren Sie, wie Sie eine Sandbox‑Umgebung für das HTML‑Rendering in Java einrichten.
+### [Benutzerdefinierten User-Agent und Bildschirmabmessungen in Aspose.HTML für Java festlegen](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Erfahren Sie, wie Sie einen benutzerdefinierten User-Agent und die Bildschirmgröße festlegen, um HTML‑zu‑PDF‑Konvertierungen zu steuern.
 
 ---
 
 **Zuletzt aktualisiert:** 2025-12-03  
 **Getestet mit:** Aspose.HTML for Java 24.12 (latest)  
 **Autor:** Aspose
+
+### [Wie man eine Sandbox‑Umgebung für die HTML‑Renderung in Java erstellt](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Erstelle eine Sandbox‑Umgebung in Java und setze die Viewport‑Größe, um HTML zu rendern. Lerne, wie man HTML‑Dateien sicher mit Schritt‑für‑Schritt‑Code lädt.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

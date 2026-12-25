@@ -65,8 +65,8 @@ url: /ar/java/editing-html-documents/
 تعلم استخراج محتوى HTML، استخراج النص وتظليل الكلمات باستخدام Aspose.HTML for Java في دليل خطوة بخطوة.
 ### [تشغيل JavaScript في HTML باستخدام Aspose.HTML للـ Java – دليل كامل](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 تعلم كيفية تنفيذ JavaScript داخل مستندات HTML باستخدام Aspose.HTML للـ Java خطوة بخطوة.
-### [كيفية فتح الروابط في علامة تبويب جديدة باستخدام Java](./how-to-open-links-in-a-new-tab-with-java/)
-تعلم كيفية تعديل مستندات HTML لفتح الروابط في علامة تبويب جديدة باستخدام Aspose.HTML for Java.
+### [تحميل قالب HTML في Java – دليل Aspose.HTML الكامل](./load-html-template-java-complete-aspose-html-guide/)
+تعلم كيفية تحميل قالب HTML في Java باستخدام Aspose.HTML خطوة بخطوة لإنشاء مستندات ديناميكية.
 ### [مجموعة مؤشرات ثابتة Java – تنظيف HTML متوازي باستخدام ExecutorService](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 ### [إضافة عنصر فرعي إلى الجسم في Java – دليل Aspose.HTML الكامل](./append-child-to-body-in-java-full-aspose-html-tutorial/)
 ### [كيفية إلحاق عنصر فرعي في DOM Java – دليل Aspose.HTML الكامل](./how-to-append-child-in-java-dom-complete-aspose-html-guide/)
@@ -75,9 +75,17 @@ url: /ar/java/editing-html-documents/
 ### [كيفية إزالة السكريبتات من HTML في Java – دليل شامل](./how-to-remove-scripts-from-html-in-java-complete-guide/)
 تعلم كيفية حذف جميع عناصر `<script>` من مستندات HTML باستخدام Aspose.HTML for Java خطوة بخطوة.
 ### [إصدار القفل التلقائي في Java – دليل تحرير HTML الآمن عبر الخيوط](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
+### [كيفية تغيير لون الخلفية باستخدام JavaScript في Java](./how-to-change-background-color-javascript-using-java/)
+دليل خطوة بخطوة لتغيير لون خلفية صفحة الويب باستخدام JavaScript داخل تطبيق Java.
 
 ### [الحصول على سمة العنصر Java – دليل شامل لاختيار SVG وXPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 دليل شامل للحصول على سمة العنصر في Java باستخدام اختيار SVG وXPath.
+
+### [كيفية تعديل DOM باستخدام Java و Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+تعلم كيفية التلاعب بـ DOM باستخدام Java وكيفية تنفيذ JavaScript في Java لمعالجة HTML الديناميكية باستخدام Aspose.HTML.
+
+### [كيفية فتح الروابط في علامة تبويب جديدة باستخدام جافا](./how-to-open-links-in-a-new-tab-with-java/)
+تعلم كيفية فتح الروابط في علامة تبويب جديدة عن طريق تحليل HTML في جافا، والعثور على الروابط الخارجية وإضافة `target="_blank"`.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

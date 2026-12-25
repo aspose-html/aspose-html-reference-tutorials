@@ -73,17 +73,23 @@ Leer hoe u specifieke tekst in een HTML-document kunt zoeken en markeren met de 
 Leer hoe u HTML kunt extraheren, tekst kunt ophalen en specifieke woorden kunt markeren met Aspose.HTML voor Java.
 ### [JavaScript uitvoeren in HTML met Aspose.HTML voor Java – volledige gids](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Leer hoe u JavaScript in HTML-documenten kunt uitvoeren met Aspose.HTML voor Java via een stapsgewijze volledige handleiding.
+### [HTML-sjabloon laden in Java – Complete Aspose.HTML-gids](./load-html-template-java-complete-aspose-html-guide/)
+Leer hoe u een HTML-sjabloon laadt met Aspose.HTML voor Java. Een volledige stap‑voor‑stap gids.
 ### [Fixed thread pool Java – Parallelle HTML-reiniging met ExecutorService](./fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 ### [Kind toevoegen aan body in Java – volledige Aspose.HTML-tutorial](./append-child-to-body-in-java-full-aspose-html-tutorial/)
 Leer hoe u een kind-element aan de body van een HTML-document toevoegt met Aspose.HTML voor Java.
 ### [Automatische lockrelease in Java – Thread‑veilige HTML-bewerkingshandleiding](./automatic-lock-release-in-java-thread-safe-html-editing-tuto/)
 Leer hoe u automatisch lockrelease implementeert in Java voor thread‑veilige HTML-bewerking met Aspose.HTML.
-
-### [Hoe links in een nieuw tabblad openen met Java](./how-to-open-links-in-a-new-tab-with-java/)
-Leer hoe u met Aspose.HTML voor Java links in een nieuw tabblad opent via een eenvoudige stapsgewijze handleiding.
+### [Hoe de achtergrondkleur te wijzigen met JavaScript in Java](./how-to-change-background-color-javascript-using-java/)
 
 ### [Elementattribuut ophalen Java – Complete gids voor SVG-selectie en XPath](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 Leer hoe u met Aspose.HTML voor Java SVG-elementen selecteert en attributen ophaalt via XPath in deze volledige handleiding.
+
+### [Hoe de DOM te manipuleren met Java via Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Leer hoe je de DOM kunt manipuleren met Java en hoe je JavaScript in Java kunt uitvoeren voor dynamische HTML-verwerking met Aspose.HTML.
+
+### [Hoe links in een nieuw tabblad te openen met Java](./how-to-open-links-in-a-new-tab-with-java/)
+Leer hoe je links in een nieuw tabblad kunt openen door HTML te parseren in Java, externe links te vinden en target="_blank" toe te voegen.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

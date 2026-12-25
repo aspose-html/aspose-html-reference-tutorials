@@ -44,6 +44,8 @@ Aspose.HTML for Java का उपयोग करके किसी तत्�
 
 ### [Java में CSS पढ़ना – Aspose.HTML के साथ पूर्ण गाइड](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Aspose.HTML का उपयोग करके Java में CSS फ़ाइलों को पढ़ने और पार्स करने की पूरी प्रक्रिया सीखें।
+### [Java में Aspose.HTML के साथ HTML से CSS पढ़ें](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Java में Aspose.HTML का उपयोग करके HTML दस्तावेज़ से CSS पढ़ने की प्रक्रिया सीखें।
 ### [Java के साथ HTML पार्स करें: CSS प्रॉपर्टी निकालें और फ़ॉन्ट आकार प्राप्त करें](./parse-html-with-java-extract-css-property-and-get-font-size/)
 इस ट्यूटोरियल में Java का उपयोग करके HTML से CSS प्रॉपर्टी निकालना और फ़ॉन्ट साइज प्राप्त करना सीखें।
 ### [Java में HTML क्वेरी कैसे करें – HTML लोड करें, CSS सेलेक्टर, और हेडिंग्स निकालें](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
@@ -54,8 +56,6 @@ Java में Aspose.HTML का उपयोग करके HTML को क�
 Java में Aspose.HTML का उपयोग करके CSS स्टाइल्स को निकालने की पूरी प्रक्रिया सीखें।
 ### [Java में CSS पढ़ने का तरीका – चरण‑दर‑चरण गाइड](./how-to-read-css-in-java-step-by-step-guide/)
 Java में Aspose.HTML का उपयोग करके CSS फ़ाइलों को पढ़ने और विश्लेषण करने की चरण‑दर‑चरण प्रक्रिया सीखें।
-
-
 
 
 
@@ -126,9 +126,17 @@ Java में Aspose.HTML का उपयोग करके CSS बैकग�
 Java में Aspose.HTML का उपयोग करके CSS लागू करना, HTML लोड करना, लिंक गिनना और XPath अभिव्यक्तियों का मूल्यांकन करना सीखें।
 ### [जावा में एलिमेंट का कम्प्यूटेड स्टाइल – पूर्ण Aspose.HTML गाइड](./element-computed-style-in-java-complete-aspose-html-guide/)
 Aspose.HTML for Java का उपयोग करके एलिमेंट के कम्प्यूटेड स्टाइल को प्राप्त करने और विश्लेषण करने की पूरी प्रक्रिया सीखें।
+### [Java में गणना किया गया स्टाइल प्राप्त करें – Aspose.HTML के साथ CSS ग्रिड डिबग करें](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Aspose.HTML for Java का उपयोग करके CSS ग्रिड की गणना किए गए स्टाइल को प्राप्त करें और डिबगिंग के लिए विश्लेषण करें।
+### [Java में एलिमेंट डिस्प्ले वैल्यू प्राप्त करें – Aspose HTML सैंडबॉक्स गाइड](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Java में Aspose.HTML का उपयोग करके किसी एलिमेंट का डिस्प्ले मान कैसे प्राप्त करें, इस गाइड में सीखें।
+### [Java में HTML एलिमेंट से CSS प्राप्त करने का पूर्ण गाइड](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Java में Aspose.HTML का उपयोग करके किसी HTML एलिमेंट की CSS शैली को प्रोग्रामेटिक रूप से निकालना सीखें।
+
+### [जावा में CSS पढ़ें और HTML फ़ाइल से बैकग्राउंड रंग कैसे निकालें](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+जावा में CSS पढ़ना और किसी तत्व से बैकग्राउंड रंग निकालना। HTML फ़ाइल को पार्स करना, तत्व की शैली प्राप्त करना, और बैकग्राउंड रंग पढ़ना सीखें।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

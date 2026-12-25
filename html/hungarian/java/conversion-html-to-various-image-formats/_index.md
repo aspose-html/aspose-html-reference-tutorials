@@ -71,6 +71,14 @@ Ha **HTML‑t JPEG‑be** kell konvertálni fotó‑szerű megjelenítés vagy r
 A HTML PNG képekké alakítása ideális veszteségmentes grafikákhoz, képernyőképekhez vagy átlátszóság szükségessége esetén. Részletes útmutatónk világos instrukciókat nyújt a zökkenőmentes konverzióhoz.
 
 ### [SVG konvertálása PNG‑be Java‑ban – Kötetes konverziós útmutató](./convert-svg-to-png-in-java-batch-conversion-guide/)
+### [HTML átalakítása PNG‑be – Kötegelt export útmutató Java‑ban](./convert-html-to-png-batch-export-guide-for-java/)
+Ismerje meg, hogyan exportálhat HTML‑t PNG‑ként kötegelt módon Java‑ban az Aspose.HTML segítségével.
+### [HTML átalakítása PNG‑be – DPI beállítása (Teljes útmutató)](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+Ismerje meg, hogyan állíthatja be a DPI‑t HTML‑t PNG‑be konvertáláskor az Aspose.HTML használatával. Részletes, lépésről‑lépésre útmutató.
+
+
+### [HTML oldal mentése PNG‑ként Java‑val – Teljes útmutató](./save-html-page-as-png-with-java-complete-guide/)
+Ismerje meg, hogyan menthet HTML oldalt PNG‑ként Java‑ban az Aspose.HTML használatával. Részletes, lépésről‑lépésre útmutató.
 
 ## HTML átalakítása TIFF‑be
 
@@ -136,6 +144,8 @@ Ismerje meg, hogyan konvertálhat HTML‑t PNG‑be Java‑ban az Aspose.HTML‑
 Ismerje meg, hogyan renderelhet HTML‑t PNG‑képpé az Aspose.HTML segítségével részletes, lépésről‑lépés útmutatóval.
 ### [PNG létrehozása HTML‑ből – Teljes Java útmutató egyedi felbontással](./create-png-from-html-complete-java-guide-with-custom-resolut/)
 Ismerje meg, hogyan hozhat létre egyedi felbontású PNG képeket HTML‑ből Java‑ban az Aspose.HTML segítségével.
+### [HTML‑kép oktatóanyag: HTML konvertálása PNG‑be az Aspose‑szal](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+Ismerje meg, hogyan konvertálhat HTML‑t PNG‑be az Aspose segítségével Java‑ban.
 ### [HTML átalakítása TIFF‑be](./convert-html-to-tiff/)
 Tanulja meg, hogyan konvertálhat HTML‑t TIFF‑be az Aspose.HTML for Java segítségével. Lépésről‑lépésre útmutató a hatékony dokumentumkezeléshez.
 ### [HTML konvertálása TIFF‑be Java‑ban – Teljes programozási útmutató](./convert-html-to-tiff-in-java-complete-programming-guide/)
@@ -219,6 +229,14 @@ Fedezze fel, hogyan konvertálhat HTML‑t AVIF‑formátumba Java‑ban az Aspo
 Ismerje meg, hogyan hozhat létre PNG képet HTML‑ből Java‑ban egy részletes, teljes példán keresztül.
 ### [SVG konvertálása AVIF‑be Java‑val – Lépésről‑lépésre útmutató](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
 Ismerje meg, hogyan konvertálhat SVG‑t AVIF‑be Java‑ban az Aspose.HTML használatával. Részletes, lépésről‑lépésre útmutató a hatékony konverzióhoz.
+### [HTML konvertálása WebP‑be Java‑ban – Teljes lépésről‑lépésre útmutató](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Ismerje meg, hogyan konvertálhat HTML‑t WebP‑be Java‑ban az Aspose.HTML segítségével. Részletes, lépésről‑lépésre útmutató a WebP konverzióhoz.
+### [SVG konvertálása WebP‑be – Teljes Java útmutató animált SVG‑khez](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+### [HTML renderelése képpé Java‑ban – Teljes Aspose.HTML útmutató](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Ismerje meg, hogyan renderelhet HTML‑t képként Java‑ban az Aspose.HTML teljes útmutatója segítségével.
+
+### [Hogyan konvertáljunk SVG-t PNG-re Java-ban az Aspose használatával](./how-to-convert-svg-to-png-in-java-using-aspose/)
+SVG konvertálása PNG-re Java-ban az Aspose HTML segítségével. Tanulja meg, hogyan exportálhatja az SVG-t PNG-ként, hogyan mentheti el SVG-t PNG formátumban, és néhány sorban kezelheti a konverziót.
 
 ## Gyakran ismételt kérdések
 

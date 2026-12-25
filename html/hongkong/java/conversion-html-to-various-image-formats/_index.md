@@ -145,9 +145,6 @@ weight: 24
 ### [使用 Aspose.HTML 沙盒將 HTML 渲染為 PNG – 完整 Java 指南](./render-html-to-png-with-aspose-html-sandbox-full-java-guide/)
 使用 Aspose.HTML 沙盒在 Java 中將 HTML 渲染為 PNG，提供完整步驟與範例代碼，快速上手高品質圖像輸出。
 
-### [將 HTML 轉換為 PNG（完整步驟指南）](./convert-html-to-png-in-java-complete-step-by-step-guide/)
-提供完整步驟指南，教您在 Java 中使用 Aspose.HTML 將 HTML 轉換為 PNG 圖像。
-
 ### [如何使用 Aspose 執行 JavaScript 並將 HTML 渲染為 PNG](./how-to-run-javascript-and-render-html-to-png-with-aspose/)
 說明如何在 Java 中執行 JavaScript，並使用 Aspose.HTML 產生 PNG 圖像。
 
@@ -173,6 +170,19 @@ weight: 24
 ### [從 HTML 建立 PNG – 完整 Java 指南，含自訂解析度](./create-png-from-html-complete-java-guide-with-custom-resolut/)
 學習如何使用 Aspose.HTML for Java 從 HTML 產生 PNG，並自訂解析度以符合不同需求的完整指南。
 
+### [將 HTML 轉換為 PNG – Java 批次匯出指南](./convert-html-to-png-batch-export-guide-for-java/)
+說明如何使用 Aspose.HTML for Java 批次將多個 HTML 檔案轉換為 PNG 圖像，提高效率。
+
+### [將 HTML 轉換為 PNG 時設定 DPI – 完整 Aspose HTML 指南](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+說明如何在使用 Aspose.HTML for Java 時，設定輸出 PNG 圖像的 DPI 以獲得所需解析度。
+
+### [在 Java 中將 HTML 轉換為 PNG – 完整步驟指南](./convert-html-to-png-in-java-complete-step-by-step-guide/)
+本完整指南說明如何使用 Aspose.HTML for Java 將 HTML 渲染並儲存為 PNG 圖像，提供完整程式碼範例與最佳化建議。
+
+### [HTML 轉圖教學：使用 Aspose 將 HTML 轉換為 PNG](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+
+### [使用 Java 將 HTML 頁面另存為 PNG – 完整指南](./save-html-page-as-png-with-java-complete-guide/)
+
 ### [將 HTML 轉換為 WebP](./convert-html-to-webp-complete-java-guide-with-aspose-html/)
 ### [將 HTML 轉換為 WebP（完整步驟指南）](./how-to-convert-html-to-webp-in-java-complete-step-by-step-gu/)
 完整的 Java 教學，說明如何使用 Aspose.HTML 將 HTML 轉換為 WebP 圖像，提供程式碼範例與最佳化技巧。
@@ -185,6 +195,8 @@ weight: 24
 ### [如何使用 Java 將 SVG 轉換為 AVIF – 步驟指南](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
 本教學說明如何使用 Aspose.HTML for Java 將 SVG 圖形轉換為高效的 AVIF 圖像，提供完整步驟與範例程式碼。
 
+### [將 HTML 轉換為 WebP（Java）完整步驟指南](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+### [將 SVG 轉換為 WebP – 完整 Java 動畫 SVG 教學](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
 ### [將 HTML 轉換為 TIFF](./convert-html-to-tiff/)
 了解如何使用 Aspose.HTML for Java 輕鬆將 HTML 轉換為 TIFF。提供高效的文件處理步驟說明。
 ### [將長頁面 HTML 轉換為 PNG](./render-html-java-convert-long-page-to-png/)
@@ -235,6 +247,11 @@ weight: 24
 ### [將 HTML 轉換為 TIFF（Java 完整程式設計指南）](./convert-html-to-tiff-in-java-complete-programming-guide/)
 
 完整指南說明如何在 Java 中使用 Aspose.HTML 將 HTML 轉換為 TIFF，提供完整程式碼範例與最佳化技巧。
+
+### [在 Java 中將 HTML 渲染為圖像 – 完整 Aspose.HTML 指南](./render-html-to-image-in-java-complete-aspose-html-guide/)
+
+### [如何在 Java 中使用 Aspose 將 SVG 轉換為 PNG](./how-to-convert-svg-to-png-in-java-using-aspose/)
+使用 Aspose HTML 在 Java 中將 SVG 轉換為 PNG。學習如何將 SVG 匯出為 PNG、將 SVG 儲存為 PNG，並在幾行程式碼內完成轉換。
 
 ## 常見問題集
 

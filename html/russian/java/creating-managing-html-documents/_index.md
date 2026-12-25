@@ -8,7 +8,9 @@ url: /ru/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # Создание и управление HTML-документами в Aspose.HTML для Java
@@ -27,7 +29,7 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 
 ## Загрузка HTML из файлов и потоков
 
- Как только вы освоите создание документов, пора перейти к более сложным задачам, научившись загружать HTML-документы из файлов и потоков. Эти руководства снабдят вас знаниями о том, как извлекать HTML-контент из различных источников, что даст вам большую гибкость в ваших проектах. Независимо от того, работаете ли вы с локальными файлами или потоковыми данными, Aspose.HTML для Java поможет вам.[Читать далее](./load-html-documents-from-file/) [Читать далее](./load-html-documents-from-stream/)
+ Как как только вы освоите создание документов, пора перейти к более сложным задачам, научившись загружать HTML-документы из файлов и потоков. Эти руководства снабдят вас знаниями о том, как извлекать HTML-контент из различных источников, что даст вам большую гибкость в ваших проектах. Независимо от того, работаете ли вы с локальными файлами или потоковыми данными, Aspose.HTML для Java поможет вам.[Читать далее](./load-html-documents-from-file/) [Читать далее](./load-html-documents-from-stream/)
 
 ## Создание HTML-документов из строк и URL-адресов
 
@@ -41,7 +43,7 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 
  Наконец, для тех, кто хочет еще больше продвинуть свои навыки, есть множество продвинутых тем для изучения. Узнайте, как управлять документами SVG или обрабатывать события загрузки документов для создания адаптивных и динамических веб-приложений. Эти руководства выведут вас за рамки HTML, погрузившись в тонкости масштабируемой векторной графики (SVG) и событийно-управляемого программирования.[Читать далее](./create-manage-svg-documents/)
 
-## Создание и управление HTML-документами в Aspose.HTML для Java Tutorials
+## Создание и управлением HTML-документами в Aspose.HTML для Java Tutorials
 
 ### [Асинхронное создание HTML-документов в Aspose.HTML для Java](./create-html-documents-async/)
 Освойте асинхронное создание HTML-документов с помощью Aspose.HTML для Java. Пошаговое руководство, советы и часто задаваемые вопросы включены для быстрого обучения.
@@ -49,12 +51,18 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 Узнайте, как создавать пустые HTML документы на Java с помощью Aspose.HTML, с помощью нашего подробного пошагового руководства, которое идеально подойдет разработчикам всех уровней.
 ### [Загрузка HTML-документов из файла в Aspose.HTML для Java](./load-html-documents-from-file/)
 Откройте для себя мощь манипуляции HTML с Aspose.HTML для Java. Научитесь загружать HTML-документы из файлов с помощью пошаговых руководств.
+### [Чтение HTML-файла в Java – Полное руководство с использованием Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
+Узнайте, как читать HTML-файлы в Java с помощью Aspose.HTML, следуя пошаговому полному руководству.
 ### [Расширенная загрузка файлов для HTML-документов в Aspose.HTML для Java](./advanced-file-loading-html-documents/)
 Узнайте, как загружать, изменять и сохранять HTML-документы с помощью Aspose.HTML для Java в этом пошаговом руководстве. Откройте для себя расширенную обработку HTML в своих проектах Java.
 ### [Загрузка HTML-документов из потока с помощью Aspose.HTML для Java](./load-html-documents-from-stream/)
 Узнайте, как загружать HTML документы из потоков с помощью Aspose.HTML для Java. Это руководство содержит пошаговое руководство по бесшовной обработке HTML.
 ### [Создание HTML-документов из строки в Aspose.HTML для Java](./create-html-documents-from-string/)
 Узнайте, как создавать HTML документы из строк в Aspose.HTML для Java с помощью этого пошагового руководства.
+### [Как создать HTML‑элемент в Java с помощью Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Узнайте, как создавать HTML‑элементы в Java с помощью Aspose.HTML, используя пошаговое руководство.
+### [Как конвертировать HTML‑шаблон в готовую страницу с помощью Java и Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Узнайте, как преобразовать HTML‑шаблон в готовую страницу, используя Java и Aspose.HTML, шаг за шагом.
 ### [Создание HTML-документа с Java – получение JSON и генерация контента](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Узнайте, как получать JSON в Java и генерировать HTML‑контент с помощью Aspose.HTML, пошаговое руководство.
 ### [Создание HTML из Markdown в Java – Полное пошаговое руководство](./create-html-from-markdown-in-java-full-step-by-step-guide/)
@@ -70,15 +78,19 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 ### [Загрузка JSON с помощью Fetch в Java — полное руководство](./load-json-with-fetch-in-java-complete-guide/)
 Узнайте, как загружать JSON-данные с помощью Fetch API в Java, пошаговое полное руководство.
 ### [Создание новых HTML-документов с помощью Aspose.HTML для Java](./generate-new-html-documents/)
-Узнайте, как создавать новые HTML документы с помощью Aspose.HTML для Java с помощью этого простого пошагового руководства. Начните создавать динамический HTML-контент.
 ### [Как загрузить HTML в Java – сравнение XPath и CSS‑селекторов](./how-to-load-html-in-java-compare-xpath-and-css-selector/)
 Узнайте, как загружать HTML в Java и сравните использование XPath и CSS‑селекторов для выбора элементов.
 ### [Создание HTML‑элемента с помощью Java ExecutorService – демонстрация потокобезопасности](./create-html-element-with-java-executorservice-thread-safe-de/)
 Показано, как безопасно создавать HTML‑элементы в многопоточной среде Java с использованием ExecutorService.
+### [Создание HTML-документа с Aspose.HTML – Полное руководство Java](./create-html-document-with-aspose-html-complete-java-guide/)
+Полное пошаговое руководство по созданию HTML-документа с использованием Aspose.HTML в Java.
+### [Генерация HTML из шаблона с помощью Aspose.HTML для Java](./generate-html-from-a-template-with-aspose-html-for-java/)
 ### [Обработка событий загрузки документа в Aspose.HTML для Java](./handle-document-load-events/)
 Изучите обработку событий загрузки документов в Aspose.HTML для Java с помощью этого пошагового руководства. Улучшите свои веб-приложения.
 ### [Как использовать XPath в Java – чтение HTML и извлечение текста](./how-to-use-xpath-in-java-read-html-and-extract-text/)
 Узнайте, как применять XPath в Java для чтения HTML‑документов и извлечения нужного текста с помощью Aspose.HTML.
+### [Как сгенерировать таблицу из данных с помощью HTML и Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Узнайте, как создавать таблицы из данных, используя HTML и шаблонизатор Handlebars в Java.
 ### [Создание и управление документами SVG в Aspose.HTML для Java](./create-manage-svg-documents/)
 Научитесь создавать и управлять документами SVG с помощью Aspose.HTML для Java! Это всеобъемлющее руководство охватывает все: от базового создания до продвинутой манипуляции.
 ### [Как парсить HTML в Java – загрузка, запрос и подсчет элементов](./how-to-parse-html-java-load-query-count-elements/)
@@ -94,20 +106,19 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 Узнайте, как создать HTML‑документ с встроенным JavaScript в Java, используя Aspose.HTML, с пошаговыми инструкциями и примерами.
 ### [Извлечение заголовка страницы с Java – Полное руководство с использованием Aspose.HTML](./extract-page-title-with-java-full-guide-using-aspose-html/)
 Узнайте, как извлечь заголовок HTML‑страницы в Java с помощью Aspose.HTML в полном пошаговом руководстве.
+### [Загрузка HTML-документа Java – Полное руководство с CSS и XPath запросами](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Узнайте, как загружать HTML-документы в Java с помощью Aspose.HTML и выполнять запросы CSS и XPath в полном руководстве.
 ### [Создание песочницы для HTML в Aspose.HTML для Java – пошаговое руководство](./create-sandbox-for-html-in-java-step-by-step-guide/)
 ### [Как прочитать файл XHTML в Java – пример XPath с пространством имён](./how-to-read-xhtml-file-in-java-xpath-namespace-example/)
 Узнайте, как загрузить XHTML‑файл в Java и выполнить запросы XPath с учётом пространств имён.
 ### [Как выполнять запросы к HTML в Java – полное руководство](./how-to-query-html-in-java-complete-tutorial/)
+Узнайте, как выполнять запросы к HTML в Java с помощью Aspose.HTML, следуя подробному пошаговому руководству.
+### [Как выбрать элементы по классу в Java с помощью querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Узнайте, как использовать querySelectorAll для выбора элементов по классу в HTML‑документах Java с Aspose.HTML.
 ### [Выполнение асинхронного JavaScript в Java – Полное пошаговое руководство](./execute-async-javascript-in-java-complete-step-by-step-guide/)
-Узнайте, как выполнять асинхронный JavaScript в Java с помощью Aspose.HTML, следуя подробному пошаговому руководству.
 ### [Подсчет символов HTML в Java – Полное руководство с Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Узнайте, как подсчитать количество символов HTML в Java с помощью Aspose.HTML, следуя пошаговому полному руководству.
-
-
-
-
-
-
+### [Как подсчитать HTML‑элементы в Java с помощью XPath](./how-to-count-html-elements-in-java-with-xpath/)
 
 ### [Генерация HTML из JavaScript в Java — Полное пошаговое руководство](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Узнайте, как генерировать HTML из JavaScript в Java с помощью Aspose.HTML, следуя полному пошаговому руководству.
@@ -117,6 +128,9 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 
 
 
+
+### [Как преобразовать шаблон в HTML с помощью Java‑шаблонизатора](./how-to-convert-template-to-html-with-a-java-template-engine/)
+### [Как привязать данные к динамической HTML-таблице с колонками имени и фамилии](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
 ### [Итерация по NodeList в Java – Полное руководство](./iterate-over-nodelist-java-complete-guide/)
 Узнайте, как эффективно перебрать элементы NodeList в Java с помощью Aspose.HTML, шаг за шагом.
@@ -156,6 +170,20 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 Узнайте, как получать JSON-данные с помощью JavaScript в Java, используя Aspose.HTML, с подробными шагами и примерами.
 ### [Как запустить поток в Java – Полное руководство](./how-to-start-thread-in-java-complete-guide/)
 Подробное руководство по запуску потоков в Java, включающее примеры и лучшие практики.
+### [Получить вычисленный стиль Java – Полное руководство по программированию](./get-computed-style-java-complete-programming-guide/)
+### [Загрузка HTML из URL в Aspose.HTML для Java – Полное руководство с CSS и XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+### [Учебник по привязке данных таблицы HTML – создание динамической HTML‑таблицы](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+Узнайте, как привязывать данные к HTML‑таблице и создавать динамические таблицы в Java с помощью Aspose.HTML.
+### [Конвертировать HTML‑шаблон — пошаговое руководство для разработчиков Java](./convert-html-template-step-by-step-guide-for-java-developers/)
+
+### [Как преобразовать HTML‑шаблон в результирующий файл на Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Конвертировать HTML‑шаблон в финальный HTML‑файл с помощью Java и JSON‑источника данных. Научитесь быстро и надёжно генерировать HTML из шаблона.
+
+### [Как создать и сохранить HTML с помощью Java и Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Узнайте, как создавать и сохранять HTML в Java с помощью Aspose.HTML, включая добавление текста в HTML, генерацию кода HTML на Java и пример добавления элемента абзаца в Java.
+
+### [Java XPath tutorial: извлечение src изображения из HTML‑файла](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Учебник по Java XPath показывает, как читать HTML‑файл в Java, загружать HTML‑документ в Java и извлекать src изображения в Java с помощью XPath. Включён полный, готовый к запуску пример.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

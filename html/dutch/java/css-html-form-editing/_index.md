@@ -41,12 +41,7 @@ Ontdek hoe u CSS-bestanden in Java kunt lezen en verwerken met Aspose.HTML in de
 Leer hoe u HTML kunt parseren met Java, CSS‑eigenschappen kunt extraheren en de lettergrootte van elementen kunt bepalen.
 ### [HTML opvragen in Java – HTML laden, CSS-selectors gebruiken en koppen extraheren](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Leer hoe u HTML kunt laden, CSS-selectors kunt toepassen en kopteksten kunt extraheren met Java.
-
-
-
-
-
-
+### [Hoe CSS lezen vanuit HTML met Aspose.HTML in Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
 
 ### [Computed Style ophalen in Java – Achtergrondkleur uit HTML extraheren](./get-computed-style-java-extract-background-color-from-html/)
 Leer hoe u met Aspose.HTML voor Java de berekende stijl van een element kunt ophalen en de achtergrondkleur uit HTML kunt extraheren.
@@ -124,9 +119,17 @@ Leer hoe u met Aspose.HTML voor Java de CSS‑achtergrond van elementen kunt oph
 Leer hoe u CSS in Java kunt toepassen, HTML laadt, links telt en XPath‑expressies evalueert met Aspose.HTML.
 ### [Element berekende stijl in Java – Complete Aspose.HTML-gids](./element-computed-style-in-java-complete-aspose-html-guide/)
 Leer hoe u met Aspose.HTML voor Java de berekende stijl van een element kunt ophalen en gebruiken in uw webtoepassingen.
+### [Berekende stijl ophalen in Java – CSS‑grid debuggen met Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Leer hoe u met Aspose.HTML voor Java de berekende CSS‑stijlen van elementen kunt ophalen om CSS‑grid lay-outs te debuggen.
+### [Elementweergavewaarde ophalen in Java – Aspose HTML Sandbox‑gids](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Leer hoe u met Aspose.HTML voor Java de weergave‑waarde van een element kunt ophalen in de sandbox‑omgeving.
+### [Hoe CSS van een HTML-element in Java op te halen – Complete gids](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Leer hoe u met Aspose.HTML voor Java de CSS‑stijlen van een HTML‑element kunt ophalen in deze complete gids.
+
+### [Hoe CSS lezen en achtergrondkleur uit een HTML‑bestand extraheren in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Hoe CSS in Java te lezen en de achtergrondkleur van een element te extraheren. Leer een HTML‑bestand te parseren, de stijl van een element op te halen en de achtergrondkleur te lezen.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

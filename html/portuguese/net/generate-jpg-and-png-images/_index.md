@@ -53,6 +53,8 @@ Aprenda a converter HTML em PNG usando C# e Aspose.HTML com este guia completo p
 ### [Criar PNG a partir de HTML em C# – Renderizar HTML para PNG](./create-png-from-html-in-c-render-html-to-png/)
 Aprenda a gerar imagens PNG a partir de HTML usando C# e Aspose.HTML, com passo a passo e exemplos de renderização.
 
+### [Criar PNG a partir de HTML com Aspose.HTML – Guia .NET](./create-png-from-html-with-aspose-html-net-guide/)
+Aprenda a gerar arquivos PNG a partir de HTML usando Aspose.HTML para .NET em um tutorial passo a passo.
 ### [Como habilitar antialiasing ao converter DOCX para PNG/JPG](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 Aprenda a ativar antialiasing ao converter documentos DOCX em imagens PNG ou JPG usando Aspose.HTML para .NET.
 ### [Como desativar antialiasing ao converter HTML para PNG](./how-to-disable-antialiasing-when-converting-html-to-png/)
@@ -139,6 +141,25 @@ Aprenda a gerar imagens PNG a partir de HTML usando Aspose.HTML, com instruçõe
 Aprenda a renderizar HTML em C# usando Aspose.HTML, com um guia passo a passo detalhado.
 ### [Como renderizar HTML como PNG com Aspose.HTML](./how-to-render-html-as-png-with-aspose-html/)
 Aprenda a renderizar HTML como PNG usando Aspose.HTML para .NET em um tutorial passo a passo.
+### [Criar PNG a partir de HTML – Guia Completo do Aspose.HTML](./create-png-from-html-complete-aspose-html-guide/)
+Aprenda passo a passo como gerar arquivos PNG a partir de HTML usando Aspose.HTML, cobrindo todas as opções e melhores práticas.
+### [Manipulador de Recursos Personalizado em C# – Converter Word para PNG de Forma Eficiente](./custom-resource-handler-in-c-convert-word-to-png-efficiently/)
+Aprenda a usar um manipulador de recursos personalizado em C# para converter documentos Word em imagens PNG de maneira rápida e eficiente com Aspose.HTML.
+### [Criar JPEG a partir de Word – Guia Completo em C#](./create-jpeg-from-word-complete-c-guide/)
+Aprenda a converter documentos Word em imagens JPEG usando C# e Aspose.HTML, passo a passo, com exemplos completos.
+### [Renderizar HTML para PNG – Guia Completo Passo a Passo](./render-html-to-png-complete-step-by-step-guide/)
+Aprenda a renderizar HTML em imagens PNG com um guia completo passo a passo usando Aspose.HTML para .NET.
+### [Criar PNG a partir de HTML com Aspose.HTML – Guia Completo em C#](./create-png-from-html-with-aspose-html-complete-c-guide/)
+Aprenda passo a passo como gerar arquivos PNG a partir de HTML usando Aspose.HTML em C#.
+### [Renderizar HTML para PNG em C# – guia completo](./render-html-to-png-in-c-complete-guide/)
+### [Criar PNG a partir de HTML em C# usando Aspose.HTML](./create-png-from-html-in-c-using-aspose-html/)
+### [Como usar Aspose para renderizar HTML em PNG em C#](./how-to-use-aspose-to-render-html-to-png-in-c/)
+### [Renderizar HTML para PNG em C# com Aspose.HTML](./how-to-render-html-to-png-in-c-with-aspose-html/)
+Aprenda a renderizar HTML em PNG usando C# e Aspose.HTML, passo a passo com exemplos de código.
+### [Como criar imagem a partir de HTML usando Aspose.HTML em C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
+Aprenda a gerar imagens a partir de HTML em C# usando Aspose.HTML, passo a passo com exemplos de código.
+### [Como renderizar HTML para PNG com Aspose.HTML em C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
+Aprenda a renderizar HTML em PNG usando C# e Aspose.HTML, passo a passo, com exemplos de código.
 
 ## Conclusão
 

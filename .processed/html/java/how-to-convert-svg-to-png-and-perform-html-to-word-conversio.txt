@@ -1,0 +1,7 @@
+Title: How to convert svg to png and perform html to word conversion in C#
+Slug: how-to-convert-svg-to-png-and-perform-html-to-word-conversio
+Category: conversion-html-to-other-formats
+ProcessedDate: 2026-12-19T17:08:23.675787
+SourceRepo: AI Search API
+Keywords: convert svg to png, html to word conversion, vector to raster conversion, how to convert xhtml, how to convert svg
+PRNumber: 342

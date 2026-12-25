@@ -1,0 +1,7 @@
+Title: How to complete an html to pdf tutorial with C# in minutes
+Slug: how-to-complete-an-html-to-pdf-tutorial-with-c-in-minutes
+Category: conversion-html-to-other-formats
+ProcessedDate: 2026-12-23T00:54:59.154548
+SourceRepo: AI Search API
+Keywords: html to pdf tutorial, generate pdf from html, convert html file pdf, convert html to pdf, html to pdf conversion
+PRNumber: 346

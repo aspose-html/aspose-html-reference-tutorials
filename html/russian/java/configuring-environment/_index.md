@@ -118,6 +118,8 @@ Learn how to implement sandboxing in Aspose.HTML for Java to securely control sc
 
 ### [Set User Style Sheet in Aspose.HTML for Java](./set-user-style-sheet/)
 Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing your document styling and converting HTML to PDF with ease.
+### [Установить пользовательский агент и размеры экрана в Aspose.HTML для Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Узнайте, как задать пользовательский агент и размеры экрана в Aspose.HTML for Java.
 ### [Создание песочницы Aspose HTML – Полное руководство Java](./create-aspose-html-sandbox-complete-java-guide/)
 Подробный пошаговый гид по созданию безопасной песочницы Aspose HTML в Java для изоляции выполнения скриптов.
 ### [Получить версию библиотеки в Java – Быстрое руководство по отображению версии библиотеки](./get-library-version-in-java-quick-guide-to-show-library-vers/)
@@ -125,8 +127,6 @@ Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing you
 
 ### [Как создать песочницу в Java – Полное руководство](./how-to-create-sandbox-in-java-full-guide/)
 Узнайте, как настроить песочницу в Aspose.HTML для Java, обеспечивая безопасное выполнение скриптов и безопасные преобразования HTML.
-### [Как создать среду песочницы для рендеринга HTML в Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-Узнайте, как создать безопасную среду песочницы для рендеринга HTML в Java с Aspose.HTML.
 ### [Set User Agent for Headless HTML Rendering – Complete Guide](./set-user-agent-for-headless-html-rendering-complete-guide/)
 Узнайте, как задать пользовательский User‑Agent для безголового рендеринга HTML в Aspose.HTML for Java, обеспечивая корректную загрузку ресурсов и обход блокировок.
 
@@ -142,6 +142,9 @@ Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing you
 **Last Updated:** 2025-12-03  
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
+
+### [Как создать песочницу для рендеринга HTML в Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Создайте песочницу в Java и задайте размер области просмотра для рендеринга HTML. Узнайте, как безопасно загружать HTML‑файлы с пошаговым кодом.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

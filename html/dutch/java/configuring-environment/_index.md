@@ -123,17 +123,20 @@ Leer hoe je een aangepaste gebruikers‑agent instelt in Aspose.HTML voor Java o
 ### [Titel extraheren uit HTML in Java – Complete Sandbox-gids](./extract-title-from-html-in-java-complete-sandbox-guide/)
 Leer hoe je met Aspose.HTML voor Java de titel uit een HTML‑document haalt binnen een veilige sandbox‑omgeving.
 ### [DPI instellen in Aspose.HTML Sandbox – Complete Java-gids](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
-Leer hoe je de DPI‑instelling in de Aspose.HTML Sandbox configureert voor nauwkeurige PDF‑ en PNG‑conversies in Java.
+Leer hoe je de DPI-instelling in de Aspose.HTML Sandbox configureert voor nauwkeurige PDF- en PNG-conversies in Java.
 ### [Hoe Sandbox te gebruiken – User‑agent instellen en viewport‑grootte ophalen](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
 Leer hoe je in Aspose.HTML voor Java de sandbox configureert om een user‑agent in te stellen en de viewport‑grootte te verkrijgen.
-### [Hoe een sandbox‑omgeving te maken voor HTML‑rendering in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-Leer hoe je een sandbox‑omgeving instelt voor veilige HTML‑rendering in Java met Aspose.HTML.
+### [Aangepaste user‑agent en schermafmetingen instellen in Aspose.HTML voor Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Leer hoe je een aangepaste user‑agent en schermgrootte configureert in Aspose.HTML voor Java voor nauwkeurige conversies.
 
 ---
 
 **Last Updated:** 2025-12-03  
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
+
+### [Hoe een sandbox‑omgeving te creëren voor HTML‑rendering in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Maak een sandbox‑omgeving in Java en stel de viewportgrootte in om HTML te renderen. Leer hoe je HTML‑bestanden veilig kunt laden met stap‑voor‑stap code.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

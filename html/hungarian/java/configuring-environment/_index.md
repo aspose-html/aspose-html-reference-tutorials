@@ -92,12 +92,8 @@ Ismerd meg, hogyan állítható be egy egyedi felhasználói stíluslap az Aspos
 Ismerd meg, hogyan hozhatsz létre biztonságos sandboxot az Aspose.HTML for Java-ban, részletes lépésekkel és példakóddal.
 ### [How to Create Sandbox in Java – Full Guide](./how-to-create-sandbox-in-java-full-guide/)
 
-**Hogyan hozhatsz létre sandbox környezetet Java-ban a biztonságos HTML konverziókhoz.**
-
-### [How to create sandbox environment for HTML rendering in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-
-**Hogyan hozhatsz létre sandbox környezetet HTML rendereléshez Java-ban.**
-
+**Hogyan hozhatsz létre sandbox környezetet Java-ban – Teljes útmutató**  
+Ismerd meg, hogyan hozhatsz létre sandbox környezetet Java-ban a biztonságos HTML konverziókhoz.
 ### [Set User Agent for Headless HTML Rendering – Complete Guide](./set-user-agent-for-headless-html-rendering-complete-guide/)
 
 **Felhasználói ügynök beállítása fej nélküli HTML rendereléshez – Teljes útmutató**  
@@ -107,11 +103,18 @@ Ismerd meg, hogyan állítható be a felhasználói ügynök a fej nélküli HTM
 **HTML címének kinyerése Java-ban – Teljes sandbox útmutató**  
 Ismerd meg, hogyan nyerheted ki a HTML címét Java-ban biztonságos sandbox környezetben.
 
+### [Egyéni felhasználói ügynök és képernyőméretek beállítása az Aspose.HTML for Java-ban](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+
+**Ismerd meg, hogyan állítható be egyedi felhasználói ügynök és a képernyő mérete az Aspose.HTML for Java-ban a pontos rendereléshez.**
+
 ---
 
 **Last Updated:** 2025-12-03  
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
+
+### [Hogyan hozhatunk létre sandbox környezetet HTML rendereléshez Java-ban](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Hozzon létre egy sandbox környezetet Java‑ban, és állítsa be a nézetablak méretét a HTML megjelenítéséhez. Tanulja meg, hogyan tölthet be HTML‑fájlokat biztonságosan lépésről‑lépésre kóddal.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

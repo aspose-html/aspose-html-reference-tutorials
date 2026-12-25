@@ -42,11 +42,9 @@ Most, hogy be van állítva az Aspose.HTML for .NET, itt az ideje, hogy felfedez
 
 ### [Rendelje meg a HTML-t PNG-ként .NET-ben az Aspose.HTML-lel](./render-html-as-png/)
 Tanulja meg az Aspose.HTML for .NET használatát: Manipuláljon HTML-t, konvertáljon különféle formátumokba stb. Merüljön el ebben az átfogó oktatóanyagban!
-### [HTML renderelése PNG-ként C#‑ban – Teljes lépésről‑lépésre útmutató](./render-html-to-png-in-c-complete-step-by-step-guide/)
-Tanulja meg, hogyan renderelhet HTML-t PNG formátumba C#‑ban az Aspose.HTML segítségével, részletes lépésről‑lépésre útmutatóval.
 ### [HTML renderelése PNG‑ként – Teljes lépésről‑lépésre útmutató](./how-to-render-html-to-png-complete-step-by-step-guide/)
 Tanulja meg, hogyan renderelhet HTML-t PNG formátumba az Aspose.HTML for .NET segítségével, részletes útmutatóval.
-### [HTML renderelése PNG-ként – Teljes C# útmutató](./how-to-render-html-as-png-complete-c-guide/)
+### [HTML renderelése PNG‑ként – Teljes C# útmutató](./how-to-render-html-as-png-complete-c-guide/)
 Ismerje meg, hogyan renderelhet HTML-t PNG formátumba C#-ban az Aspose.HTML segítségével, lépésről lépésre útmutató.
 ### [HTML renderelése PNG-ként C#-ban – Lépésről‑lépésre útmutató](./how-to-render-html-to-png-in-c-step-by-step-guide/)
 Tanulja meg, hogyan renderelhet HTML-t PNG formátumba C#-ban az Aspose.HTML for .NET használatával.
@@ -62,6 +60,8 @@ Tanulja meg, hogyan renderelhet HTML-t PNG formátumba lépésről lépésre az 
 Ismerje meg, hogyan renderelhet HTML-t PNG formátumba C#-ban gyorsan és megbízhatóan az Aspose.HTML segítségével.
 ### [HTML képpé renderelése az Aspose.HTML segítségével – Teljes C# útmutató](./render-html-to-image-with-aspose-html-complete-c-guide/)
 Tanulja meg, hogyan renderelhet HTML-t képként az Aspose.HTML segítségével C#-ban, lépésről lépésre útmutató.
+### [HTML renderelése képként C#-ban – Teljes útmutató](./render-html-to-image-in-c-complete-guide/)
+Tanulja meg, hogyan renderelhet HTML-t képpé C#-ban az Aspose.HTML segítségével, részletes, lépésről‑lépésre útmutató.
 ### [Az EPUB megjelenítése XPS-ként .NET-ben az Aspose.HTML segítségével](./render-epub-as-xps/)
 Ebben az átfogó oktatóanyagban megtudhatja, hogyan hozhat létre és jeleníthet meg HTML-dokumentumokat az Aspose.HTML for .NET segítségével. Merüljön el a webkaparás és egyebek világában.
 ### [Renderelési időtúllépés .NET-ben az Aspose.HTML-lel](./rendering-timeout/)
@@ -69,7 +69,7 @@ Ismerje meg, hogyan szabályozhatja hatékonyan a megjelenítési időtúllépé
 ### [Rendelje meg az MHTML-t XPS-ként .NET-ben az Aspose.HTML-lel](./render-mhtml-as-xps/)
  Tanulja meg az MHTML-t XPS-ként renderelni .NET-ben az Aspose.HTML segítségével. Növelje HTML-kezelési készségeit, és lendítse fel webfejlesztési projektjeit!
 ### [Több dokumentum megjelenítése .NET-ben az Aspose.HTML segítségével](./render-multiple-documents/)
-Tanuljon meg több HTML-dokumentumot renderelni az Aspose.HTML for .NET használatával. Növelje dokumentumfeldolgozási képességeit ezzel a hatékony könyvtárrel.
+Tanuljon meg több HTML-dokumentumot renderelni az Aspose.HTML for .NET használatával. Növelje dokumentumfeldolgozási képességeit ezzel a hatékony könyvtárral.
 ### [Jelenítse meg az SVG-dokumentumot PNG-ként .NET-ben az Aspose.HTML-lel](./render-svg-doc-as-png/)
 Oldja fel az Aspose.HTML erejét .NET-hez! Tanulja meg, hogyan lehet könnyedén renderelni az SVG-dokumentumot PNG-ként. Merüljön el a lépésről lépésre bemutatott példákban és a GYIK-ben. Kezdje el most!
 ### [HTML renderelése C#-ban – Teljes útmutató a bekezdések stílusozásához](./how-to-render-html-in-c-complete-guide-to-styling-paragraphs/)
@@ -140,6 +140,19 @@ Tanulja meg, hogyan renderelhet HTML-t képpé C#-ban az Aspose.HTML segítség�
 Tanulja meg, hogyan aktiválhatja az antialiasingot az Aspose.HTML for .NET használatával HTML PNG-re történő rendereléskor.
 ### [HTML tömörítése és PNG-ként való renderelése – Teljes C# útmutató](./how-to-zip-html-and-render-it-as-png-complete-c-guide/)
 Tanulja meg, hogyan tömöríthet HTML-fájlokat, majd renderelheti őket PNG-ként C#-ban az Aspose.HTML segítségével.
+### [HTML renderelése PNG-be C#-ban – Teljes lépésről lépésre útmutató](./render-html-to-png-in-c-complete-step-by-step-guide/)
+Ismerje meg, hogyan renderelhet HTML-t PNG formátumba C#-ban az Aspose.HTML segítségével, részletes, lépésről lépésre útmutató.
+### [Hogyan engedélyezzük az antialiasingot HTML PNG-be rendereléskor – Teljes útmutató](./how-to-enable-antialiasing-when-rendering-html-to-png-comple/)
+Tanulja meg, hogyan aktiválhatja az antialiasingot az Aspose.HTML segítségével HTML PNG-be történő rendereléskor.
+### [Hogyan engedélyezzük az antialiasingot a HTML PNG-re renderelés során](./how-to-enable-antialiasing-rendering-html-to-png/)
+Ismerje meg, hogyan aktiválhatja az antialiasingot az Aspose.HTML for .NET használatával a HTML PNG formátumba történő rendereléshez.
+### [HTML renderelése C#‑ban az Aspose.Html‑val – teljes útmutató](./how-to-render-html-in-c-with-aspose-html-full-guide/)
+Ismerje meg, hogyan renderelhet HTML-t C#‑ban az Aspose.Html segítségével, részletes, lépésről‑lépésre útmutatóval.
+### [Hogyan engedélyezzük az antialiasingot a HTML kép rendereléséhez C#-ban](./how-to-enable-antialiasing-for-html-image-rendering-in-c/)
+Ismerje meg, hogyan kapcsolhatja be az antialiasingot a HTML képek renderelésekor C#-ban az Aspose.HTML használatával.
+### [Hogyan javítható a szöveg tisztasága az Aspose.HTML-ben hinteléssel](./how-to-improve-text-clarity-in-aspose-html-with-hinting/)
+Ismerje meg, hogyan növelheti a szöveg élességét az Aspose.HTML hintelés funkciójával.
+### [Hogyan engedélyezzük az antialiasingot HTML PNG-re rendereléskor](./how-to-enable-antialiasing-while-rendering-html-to-png/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -179,6 +179,13 @@ Aspose.HTML for Java を使用して、EPUB ファイルを DOCX に変換する
 ### [Java で Aspose のデバイス DPI を設定 – 完全サンドボックスガイド](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
 Java 環境で Aspose のデバイス DPI を設定し、サンドボックス内で正確なレンダリングを実現する手順を解説します。
 ### [Java における名前空間付き XPath – SVG 要素選択の完全ガイド](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
+### [Java で JavaScript を実行する – 完全 Aspose.HTML ガイド](./execute-javascript-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java を使用して、Java アプリケーション内で JavaScript を実行し、動的コンテンツやロジックを統合する方法を学びます。
+### [Aspose で JavaScript 実行を有効にする – 完全 Java ガイド](./enable-javascript-execution-aspose-complete-java-guide/)
+### [Java で HTML のサンドボックスを作成 – 完全ステップバイステップガイド](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java を使用して、HTML のサンドボックス環境を構築し、コードの安全な実行とテスト方法を学びます。
+### [Execute JavaScript in Java Using Aspose.HTML – Complete Guide](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Aspose.HTML for Java を使用して、Java アプリケーション内で JavaScript を実行し、動的コンテンツやロジックを統合する方法を学びます。
 
 ---
 

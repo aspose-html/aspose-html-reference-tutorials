@@ -60,6 +60,8 @@ url: /zh-hant/java/editing-html-documents/
 透過我們簡單的逐步教程，學習使用 Aspose.HTML for Java 在 HTML 文件中實現內部 CSS。
 ### [使用 Java 在 MHTML 中更改 h1 文本 – 完整步驟指南](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 本指南逐步說明如何使用 Aspose.HTML for Java 在 MHTML 文件中修改 h1 標題文字。
+### [使用 Java 更改 JavaScript 背景顏色](./how-to-change-background-color-javascript-using-java/)
+本指南說明如何使用 Aspose.HTML for Java 透過 Java 程式碼更改 JavaScript 背景顏色。
 ### [使用 Java 建立新 HTML 元素 – 完整 Aspose.HTML 指南](./create-new-html-element-with-java-full-aspose-html-guide/)
 了解如何使用 Aspose.HTML for Java 在 HTML 文件中建立新元素，並將其轉換為 PDF 的完整步驟指南。
 ### [如何在 Java DOM 中追加子節點 – 完整 Aspose.HTML 指南](./how-to-append-child-in-java-dom-complete-aspose-html-guide/)
@@ -77,13 +79,17 @@ url: /zh-hant/java/editing-html-documents/
 了解如何在 Java 中自動釋放鎖，以確保 HTML 編輯過程的執行緒安全，提升效能與穩定性。
 ### [如何在 Java 中提取 HTML – 提取文字並突出顯示關鍵詞](./how-to-extract-html-in-java-extract-text-highlight-words/)
 了解如何在 Java 中使用 Aspose.HTML 提取 HTML 文字並高亮顯示指定詞彙的逐步指南。
+### [載入 HTML 範本 Java – 完整 Aspose.HTML 指南](./load-html-template-java-complete-aspose-html-guide/)
+了解如何在 Java 中使用 Aspose.HTML 載入 HTML 範本，並完成完整的操作與示例指南。
 
 ### [取得元素屬性 Java – 完整的 SVG 選取與 XPath 指南](./get-element-attribute-java-complete-guide-to-svg-selection-a/)
 了解如何使用 Aspose.HTML for Java 取得 SVG 元素屬性，並透過 XPath 進行精確選取的完整步驟指南。
 
-### [如何使用 Java 在新分頁中開啟連結](./how-to-open-links-in-a-new-tab-with-java/)
-本指南說明如何使用 Aspose.HTML for Java 在 HTML 中將連結設定為於新分頁開啟的完整步驟。
+### [如何在 Java 中使用 Aspose.HTML 操作 DOM](./how-to-manipulate-dom-with-java-using-aspose-html/)
+學習如何以 Java 操作 DOM，並在 Java 中執行 JavaScript，以使用 Aspose.HTML 進行動態 HTML 處理。
 
+### [如何使用 Java 在新分頁中開啟連結](./how-to-open-links-in-a-new-tab-with-java/)
+學習如何透過 Java 解析 HTML，找出外部連結並加入 target="_blank" 以在新分頁開啟連結。
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

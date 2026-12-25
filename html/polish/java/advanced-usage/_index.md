@@ -181,6 +181,14 @@ Dowiedz się, jak konwertować pliki SVG do formatu AVIF w Javie, korzystając z
 Dowiedz się, jak skonfigurować DPI urządzenia w Aspose.HTML dla Javy w środowisku sandbox, aby uzyskać wysoką jakość renderowania.
 ### [XPath z przestrzeniami nazw w Javie – Kompletny przewodnik po wybieraniu elementów SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
 Poznaj, jak używać XPath z przestrzeniami nazw w Javie, aby precyzyjnie wybierać elementy SVG w dokumentach HTML.
+### [Wykonaj JavaScript w Javie – Kompletny przewodnik Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Poznaj, jak uruchamiać kod JavaScript w aplikacji Java przy użyciu Aspose.HTML, od konfiguracji po wywołanie skryptu.
+### [Włącz wykonywanie JavaScript w Aspose – Kompletny przewodnik Java](./enable-javascript-execution-aspose-complete-java-guide/)
+Dowiedz się, jak włączyć i uruchomić kod JavaScript w aplikacji Java przy użyciu Aspose.HTML, krok po kroku, od konfiguracji po wykonanie skryptu.
+### [Utwórz piaskownicę dla HTML w Javie – Kompletny przewodnik krok po kroku](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Dowiedz się, jak stworzyć bezpieczną piaskownicę dla HTML w Javie, krok po kroku, wykorzystując Aspose.HTML.
+### [Wykonaj JavaScript w Javie przy użyciu Aspose.HTML – Kompletny przewodnik](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Kompletny przewodnik po uruchamianiu skryptów JavaScript w Javie przy pomocy Aspose.HTML, z przykładami i najlepszymi praktykami.
 
 ---
 

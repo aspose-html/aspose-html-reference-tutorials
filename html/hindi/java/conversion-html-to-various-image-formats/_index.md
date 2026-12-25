@@ -90,6 +90,8 @@ Aspose.HTML for Java का उपयोग करके HTML को PNG मे�
 Aspose.HTML for Java का उपयोग करके HTML को PNG इमेज में बदलने का विस्तृत चरण‑दर‑चरण उदाहरण।
 ### [HTML से PNG बनाएं – कस्टम रिज़ॉल्यूशन के साथ पूर्ण Java गाइड](./create-png-from-html-complete-java-guide-with-custom-resolut/)
 Aspose.HTML for Java का उपयोग करके कस्टम रिज़ॉल्यूशन के साथ HTML को PNG इमेज में बदलने के चरण‑दर‑चरण निर्देश।
+### [HTML को इमेज ट्यूटोरियल: Aspose का उपयोग करके HTML को PNG में बदलें](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+Aspose.HTML for Java का उपयोग करके HTML को PNG इमेज में बदलने की विस्तृत गाइड।
 
 ## HTML को TIFF में बदलना
 
@@ -116,10 +118,10 @@ Aspose.HTML for Java का उपयोग करके HTML दस्ताव
 Aspose.HTML for Java के साथ HTML को BMP में बदलें। एक व्यापक ट्यूटोरियल जो Aspose.HTML for Java का उपयोग करके HTML दस्तावेज़ों को BMP इमेज में सहजता से बदलने की प्रक्रिया बताता है।
 
 ### [HTML को GIF में बदलना](./convert-html-to-gif/)
-Aspose.HTML का उपयोग करके Java में HTML को GIF में कैसे बदलें सीखें। प्रभावी HTML‑to‑GIF रूपांतरण के लिए एक व्यापक चरण‑दर‑चरण गाइड।
+Aspose.HTML का उपयोग करके Java में HTML को GIF में कैसे बदलें सीखें। प्रभावी HTML‑to‑GIF रूपांतरण के लिए एक व्यापक चरण‑दर‑स्टेप गाइड।
 
 ### [HTML को JPEG में बदलना](./convert-html-to-jpeg/)
-Aspose.HTML for Java के साथ HTML को JPEG में कैसे बदलें सीखें। सहज दस्तावेज़ प्रोसेसिंग के लिए चरण‑दर‑चरण गाइड।
+Aspose.HTML for Java के साथ HTML को JPEG में कैसे बदलें सीखें। सहज दस्तावेज़ प्रोसेसिंग के लिए चरण‑दर‑स्टेप गाइड।
 
 ### [HTML को PNG में बदलना](./convert-html-to-png/)
 Aspose.HTML के साथ Java में HTML को PNG इमेज में कैसे बदलें सीखें। चरण‑दर‑क्रम निर्देशों के साथ एक व्यापक गाइड।
@@ -147,14 +149,16 @@ Aspose.HTML for Java का उपयोग करके बियरर टो�
 ### [SVG को PNG में बदलते समय DPI सेट कैसे करें – Java गाइड](./how-to-set-dpi-when-converting-svg-to-png-java-guide/)
 Aspose.HTML for Java का उपयोग करके SVG को PNG में बदलते समय DPI कैसे सेट करें, इस गाइड में सीखें।
 
-### [Java में HTML को PNG में बदलें – पूर्ण चरण‑दर‑चरण गाइड](./convert-html-to-png-in-java-complete-step-by-step-guide/)
 ### [HTML को हाई रिज़ॉल्यूशन PNG बनाना – पूर्ण Java गाइड](./create-high-resolution-png-from-html-complete-java-guide/)
 Aspose.HTML for Java का उपयोग करके HTML से उच्च‑रिज़ॉल्यूशन PNG इमेज बनाने की पूरी प्रक्रिया।
 ### [Java में HTML को PNG में रेंडर करें – पूर्ण Aspose HTML ट्यूटोरियल](./render-html-to-png-in-java-full-aspose-html-tutorial/)
 Aspose.HTML for Java के साथ HTML को PNG इमेज में रेंडर करने के पूर्ण चरण‑दर‑चरण गाइड।
 
+### [Java में HTML को PNG में बदलें – पूर्ण चरण‑दर‑चरण गाइड](./convert-html-to-png-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java का उपयोग करके HTML को PNG इमेज में बदलने के सभी चरणों को विस्तृत रूप से सीखें।
+
 ### [HTML को TIFF में बदलना](./convert-html-to-tiff/)
-Aspose.HTML for Java का उपयोग करके HTML को TIFF में आसानी से कैसे बदलें सीखें। प्रभावी दस्तावेज़ हैंडलिंग के लिए चरण‑दर‑चरण गाइड।
+Aspose.HTML for Java का उपयोग करके HTML को TIFF में आसानी से कैसे बदलें सीखें। प्रभावी दस्तावेज़ हैंडलिंग के लिए चरण‑दर‑स्टेप गाइड।
 
 ### [HTML को WebP में बदलना](./convert-html-to-webp-complete-java-guide/)
 Aspose.HTML for Java का उपयोग करके HTML को WebP इमेज में बदलने के चरण‑दर‑स्टेप निर्देश।
@@ -260,6 +264,26 @@ Aspose.HTML for Java के साथ HTML को PNG में रेंडर 
 
 ### [Java के साथ SVG को AVIF में बदलने का चरण‑दर‑चरण गाइड](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
 Aspose.HTML for Java का उपयोग करके Java में SVG को AVIF इमेज में बदलने के चरण‑दर‑चरण निर्देश।
+### [Java में HTML को WebP में बदलना – पूर्ण चरण‑दर‑चरण गाइड](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Aspose.HTML for Java का उपयोग करके HTML को WebP इमेज में बदलने के विस्तृत चरण‑दर‑चरण निर्देश।
+
+### [SVG को WebP में बदलना – एनिमेटेड SVGs के लिए पूर्ण Java गाइड](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+Aspose.HTML for Java का उपयोग करके एनिमेटेड SVG को WebP इमेज में बदलने के पूर्ण चरण‑दर‑स्टेप गाइड।
+
+### [HTML को PNG में बदलते समय DPI कैसे सेट करें – Aspose HTML पूर्ण गाइड](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+Aspose.HTML for Java का उपयोग करके HTML को PNG में बदलते समय DPI सेट करने के चरण‑दर‑चरण निर्देश।
+
+### [HTML को PNG में बदलना – जावा के लिए बैच एक्सपोर्ट गाइड](./convert-html-to-png-batch-export-guide-for-java/)
+Aspose.HTML for Java का उपयोग करके कई HTML फ़ाइलों को एक साथ PNG इमेज में बैच रूप में बदलने की प्रक्रिया सीखें।
+
+### [Java में HTML को इमेज में रेंडर करें – पूर्ण Aspose.HTML गाइड](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Aspose.HTML for Java का उपयोग करके HTML को विभिन्न इमेज फ़ॉर्मैट में रेंडर करने की पूरी प्रक्रिया सीखें।
+
+### [HTML को PNG के रूप में सहेजना – Java के साथ पूर्ण गाइड](./save-html-page-as-png-with-java-complete-guide/)
+Aspose.HTML for Java का उपयोग करके HTML पेज को PNG फ़ाइल के रूप में सहेजने की पूरी गाइड। चरण‑दर‑चरण निर्देश।
+
+### [Aspose का उपयोग करके जावा में SVG को PNG में कैसे बदलें](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Aspose HTML के साथ जावा में SVG को PNG में बदलें। SVG को PNG के रूप में निर्यात करना, SVG को PNG के रूप में सहेजना, और कुछ पंक्तियों में रूपांतरण को संभालना सीखें।
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

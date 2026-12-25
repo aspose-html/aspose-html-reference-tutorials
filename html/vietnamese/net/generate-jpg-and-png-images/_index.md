@@ -55,6 +55,8 @@ Hướng dẫn cách tạo ảnh PNG từ HTML bằng C# sử dụng Aspose.HTML
 
 ### [Kết xuất hình ảnh HTML trong C# – Hướng dẫn đầy đủ Aspose.HTML](./render-html-image-in-c-complete-aspose-html-guide/)
 Hướng dẫn chi tiết cách sử dụng Aspose.HTML trong C# để chuyển đổi HTML thành hình ảnh, bao gồm các bước cấu hình và ví dụ thực tế.
+### [Tạo PNG từ HTML với Aspose.HTML – Hướng dẫn .NET](./create-png-from-html-with-aspose-html-net-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML thành ảnh PNG bằng Aspose.HTML cho .NET, bao gồm các bước cấu hình và ví dụ mã.
 ### [Cách bật khử răng cưa khi chuyển đổi DOCX sang PNG/JPG](./how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 Hướng dẫn chi tiết cách bật khử răng cưa để cải thiện chất lượng hình ảnh khi chuyển đổi tài liệu DOCX sang PNG hoặc JPG bằng Aspose.HTML.
 ### [Chuyển đổi DOCX sang PNG – tạo tệp ZIP bằng C# – Hướng dẫn](./convert-docx-to-png-create-zip-archive-c-tutorial/)
@@ -139,6 +141,28 @@ Hướng dẫn toàn diện cách chuyển đổi HTML thành hình ảnh PNG b�
 Hướng dẫn chi tiết cách render HTML trong C# bằng Aspose.HTML, bao gồm các bước cấu hình và tối ưu hoá.
 ### [Cách chuyển đổi HTML thành PNG với Aspose.HTML](./how-to-render-html-as-png-with-aspose-html/)
 Hướng dẫn chi tiết cách chuyển đổi HTML thành ảnh PNG bằng Aspose.HTML cho .NET.
+### [Tạo PNG từ HTML – Hướng dẫn đầy đủ Aspose.HTML](./create-png-from-html-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách tạo PNG từ HTML bằng Aspose.HTML, bao gồm các bước cấu hình và tối ưu hoá.
+### [Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi Word sang PNG một cách hiệu quả](./custom-resource-handler-in-c-convert-word-to-png-efficiently/)
+Hướng dẫn tạo trình xử lý tài nguyên tùy chỉnh trong C# để chuyển đổi tài liệu Word sang PNG nhanh chóng và tối ưu.
+### [Tạo JPEG từ Word – Hướng dẫn C# đầy đủ](./create-jpeg-from-word-complete-c-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tài liệu Word sang ảnh JPEG bằng C# và Aspose.HTML, bao gồm các bước cài đặt và mã mẫu.
+### [Kết xuất HTML sang PNG – Hướng dẫn chi tiết từng bước](./render-html-to-png-complete-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML thành PNG bằng Aspose.HTML cho .NET, bao gồm các bước cấu hình và tối ưu hoá.
+### [Tạo PNG từ HTML với Aspose.Html – Hướng dẫn C# đầy đủ](./create-png-from-html-with-aspose-html-complete-c-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML thành ảnh PNG bằng Aspose.Html trong C# từ đầu đến cuối.
+### [Kết xuất HTML sang PNG trong C# – hướng dẫn đầy đủ](./render-html-to-png-in-c-complete-guide/)
+Hướng dẫn chi tiết cách kết xuất HTML thành hình ảnh PNG bằng C# sử dụng Aspose.HTML.
+### [Tạo PNG từ HTML trong C# bằng Aspose.HTML](./create-png-from-html-in-c-using-aspose-html/)
+Hướng dẫn chi tiết cách tạo ảnh PNG từ mã HTML bằng C# và Aspose.HTML.
+### [Cách sử dụng Aspose để render HTML thành PNG trong C#](./how-to-use-aspose-to-render-html-to-png-in-c/)
+Hướng dẫn chi tiết cách sử dụng Aspose để chuyển đổi HTML sang PNG trong C#.
+### [Cách render HTML sang PNG trong C# với Aspose.HTML](./how-to-render-html-to-png-in-c-with-aspose-html/)
+Hướng dẫn chi tiết cách chuyển đổi HTML thành ảnh PNG trong C# bằng Aspose.HTML.
+### [Cách tạo hình ảnh từ HTML bằng Aspose.HTML trong C#](./how-to-create-image-from-html-using-aspose-html-in-c/)
+Hướng dẫn cách tạo hình ảnh từ HTML bằng Aspose.HTML trong C#.
+
+### [Cách render HTML sang PNG với Aspose.HTML trong C#](./how-to-render-html-to-png-with-aspose-html-in-c/)
 
 ## Phần kết luận
 

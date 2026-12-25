@@ -39,16 +39,10 @@ Java용 Aspose.HTML을 사용해 HTML을 로드하고 쿼리 선택자로 스타
 ### [Java에서 클래스별 select 요소 선택 – 완전 가이드](./select-element-by-class-in-java-complete-how-to-guide/)
 ### [Java에서 CSS 읽기 – Aspose.HTML을 활용한 완전 가이드](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Aspose.HTML을 사용하여 Java에서 CSS 파일을 읽고 파싱하는 방법을 단계별로 안내합니다.
+### [Java에서 Aspose.HTML을 사용해 HTML에서 CSS 읽기](./how-to-read-css-from-html-with-aspose-html-in-java/)
 ### [Java로 HTML 파싱: CSS 속성 추출 및 글꼴 크기 가져오기](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Java를 사용해 HTML을 파싱하고 CSS 속성을 추출하여 글꼴 크기를 확인하는 방법을 배웁니다.
 ### [Java에서 HTML 쿼리하는 방법 – HTML 로드, CSS 선택자, 헤딩 추출](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
-Java를 사용해 HTML을 로드하고 CSS 선택자를 이용해 헤딩을 추출하는 방법을 배웁니다.
-
-
-
-
-
-
 
 ### [Java에서 계산된 스타일 가져오기 – HTML에서 배경 색상 추출](./get-computed-style-java-extract-background-color-from-html/)
 Java용 Aspose.HTML을 사용해 HTML 요소의 계산된 스타일을 얻고 배경 색상을 추출하는 방법을 단계별로 안내합니다.
@@ -125,9 +119,18 @@ Java용 Aspose.HTML을 사용하여 요소의 계산된 CSS 스타일을 추출�
 Java용 Aspose.HTML을 사용해 CSS를 적용하고 HTML을 로드한 뒤, 링크 수를 세고 XPath를 평가하는 방법을 단계별로 안내합니다.
 ### [Java에서 요소 계산된 스타일 – 완전 Aspose.HTML 가이드](./element-computed-style-in-java-complete-aspose-html-guide/)
 이 가이드를 통해 Java용 Aspose.HTML로 요소의 계산된 스타일을 가져오고 활용하는 방법을 단계별로 배웁니다.
+### [Java에서 계산된 스타일 가져오기 – Aspose.HTML으로 CSS Grid 디버그](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Aspose.HTML을 사용해 Java에서 계산된 스타일을 가져와 CSS Grid 레이아웃을 효과적으로 디버깅하는 방법을 배웁니다.
+### [Java에서 요소 표시 값을 가져오기 – Aspose HTML 샌드박스 가이드](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Aspose.HTML을 사용해 Java에서 요소의 display 속성 값을 추출하는 방법을 단계별로 안내합니다.
+### [Java에서 HTML 요소의 CSS 가져오기 – 완전 가이드](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+이 가이드에서는 Java와 Aspose.HTML을 사용해 HTML 요소에서 CSS 스타일을 추출하는 방법을 단계별로 설명합니다.
+
+### [Java에서 CSS를 읽고 HTML 파일에서 배경 색상을 추출하는 방법](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Java에서 CSS를 읽고 요소의 배경색을 추출하는 방법. HTML 파일을 파싱하고, 요소 스타일을 가져와 배경색을 읽는 방법을 배웁니다.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

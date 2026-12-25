@@ -8,7 +8,9 @@ url: /el/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # Δημιουργία και διαχείριση εγγράφων HTML στο Aspose.HTML για Java
@@ -37,6 +39,9 @@ url: /el/java/creating-managing-html-documents/
 
 Όταν πρόκειται για τη δημιουργία νέων εγγράφων HTML, το Aspose.HTML για Java προσφέρει μια ισχυρή λύση που σας δίνει τη δυνατότητα να δημιουργήσετε πλούσιο περιεχόμενο ιστού από την αρχή. Είτε εργάζεστε σε ένα σύστημα διαχείρισης περιεχομένου είτε χρειάζεται να δημιουργήσετε αναφορές σε μορφή HTML, η κατανόηση του τρόπου δημιουργίας και διαχείρισης νέων εγγράφων HTML είναι ζωτικής σημασίας. Επιπλέον, οι προηγμένες τεχνικές φόρτωσης αρχείων σάς επιτρέπουν να εργάζεστε με πολύπλοκα έγγραφα HTML, διασφαλίζοντας ότι μπορείτε να χειρίζεστε έργα μεγάλης κλίμακας με ευκολία. Αυτά τα σεμινάρια σας καθοδηγούν σε κάθε βήμα, διασφαλίζοντας ότι είστε εξοπλισμένοι για να αντιμετωπίσετε οποιαδήποτε πρόκληση που σχετίζεται με την HTML.[Διαβάστε περισσότερα](./generate-new-html-documents/)
 
+### [Μετατροπή προτύπου HTML – οδηγός βήμα‑βήμα για προγραμματιστές Java](./convert-html-template-step-by-step-guide-for-java-developers/)
+Μάθετε πώς να μετατρέψετε πρότυπα HTML σε προσαρμοσμένα έγγραφα χρησιμοποιώντας Aspose.HTML για Java, βήμα‑βήμα.
+
 ## Διαχείριση εγγράφων SVG και χειρισμός συμβάντων
 
  Τέλος, για όσους θέλουν να προωθήσουν ακόμη περισσότερο τις δεξιότητές τους, υπάρχει πληθώρα προηγμένων θεμάτων προς εξερεύνηση. Μάθετε πώς να διαχειρίζεστε έγγραφα SVG ή να χειρίζεστε συμβάντα φόρτωσης εγγράφων για να δημιουργείτε αποκριτικές και δυναμικές εφαρμογές web. Αυτά τα σεμινάρια σας πηγαίνουν πέρα από την HTML, βουτώντας στις περιπλοκές των κλιμακούμενων διανυσματικών γραφικών (SVG) και του προγραμματισμού που βασίζεται σε εκδηλώσεις.[Διαβάστε περισσότερα](./create-manage-svg-documents/)
@@ -50,7 +55,8 @@ url: /el/java/creating-managing-html-documents/
 
 ### [Φόρτωση εγγράφων HTML από το αρχείο στο Aspose.HTML για Java](./load-html-documents-from-file/)
 Ξεκλειδώστε τη δύναμη του χειρισμού HTML με το Aspose.HTML για Java. Μάθετε να φορτώνετε έγγραφα HTML από αρχεία με οδηγίες βήμα προς βήμα.
-
+### [Ανάγνωση αρχείου HTML Java – Πλήρης οδηγός με χρήση Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
+Μάθετε πώς να διαβάζετε αρχεία HTML σε Java χρησιμοποιώντας το Aspose.HTML με βήμα‑βήμα οδηγίες.
 ### [Σύνθετη φόρτωση αρχείων για έγγραφα HTML στο Aspose.HTML για Java](./advanced-file-loading-html-documents/)
 Μάθετε πώς να φορτώνετε, να χειρίζεστε και να αποθηκεύετε έγγραφα HTML χρησιμοποιώντας το Aspose.HTML για Java σε αυτόν τον οδηγό βήμα προς βήμα. Ξεκλειδώστε την προηγμένη επεξεργασία HTML στα έργα σας Java.
 
@@ -58,9 +64,13 @@ url: /el/java/creating-managing-html-documents/
 Μάθετε πώς να φορτώνετε έγγραφα HTML από ροές χρησιμοποιώντας το Aspose.HTML για Java. Αυτός ο οδηγός παρέχει έναν οδηγό βήμα προς βήμα για απρόσκοπτη επεξεργασία HTML.
 
 ### [Δημιουργήστε έγγραφα HTML από το String στο Aspose.HTML για Java](./create-html-documents-from-string/)
-Μάθετε πώς να δημιουργείτε έγγραφα HTML από συμβολοσειρές στο Aspose.HTML για Java με αυτόν τον οδηγό βήμα προς βήμα.
 ### [Δημιουργία εγγράφου HTML με Java – Λήψη JSON και δημιουργία περιεχομένου](./create-html-document-with-java-fetch-json-and-generate-conte/)
+### [Πώς να δημιουργήσετε πίνακα από δεδομένα με HTML και Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Μάθετε πώς να δημιουργήσετε πίνακα HTML από δεδομένα με Handlebars σε Java, βήμα‑βήμα οδηγός.
+
+### [Δημιουργία εγγράφου HTML με Java – Λήψη JSON και δημιουργία περιεχομένου](./create-html-document-with-java-fetch-json-and-conte/)
 Μάθετε πώς να δημιουργήσετε ένα έγγραφο HTML σε Java, λαμβάνοντας δεδομένα JSON και δημιουργώντας δυναμικό περιεχόμενο HTML με οδηγίες βήμα‑βήμα.
+
 ### [Δημιουργία HTML από Markdown σε Java – Πλήρης οδηγός βήμα‑βήμα](./create-html-from-markdown-in-java-full-step-by-step-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία Markdown σε HTML σε Java με αναλυτικές οδηγίες βήμα‑βήμα.
 ### [Δημιουργία div με κλάση java – Πλήρες Παράδειγμα Χρήσης Aspose.HTML](./create-div-with-class-java-full-example-using-aspose-html/)
@@ -69,11 +79,13 @@ url: /el/java/creating-managing-html-documents/
 Μάθετε πώς να δημιουργήσετε ένα έγγραφο HTML με ενσωματωμένο JavaScript χρησιμοποιώντας Aspose.HTML για Java σε αυτόν τον βήμα‑βήμα οδηγό.
 ### [Φόρτωση εγγράφων HTML από τη διεύθυνση URL στο Aspose.HTML για Java](./load-html-documents-from-url/)
 Ανακαλύψτε πώς να φορτώνετε εύκολα έγγραφα HTML από μια διεύθυνση URL σε Java με το Aspose.HTML. Περιλαμβάνεται σεμινάριο βήμα προς βήμα.
+
 ### [Φόρτωση εγγράφου HTML σε Java – Πλήρης οδηγός με XPath & CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Μάθετε πώς να φορτώνετε έγγραφα HTML σε Java χρησιμοποιώντας Aspose.HTML, με πλήρη κάλυψη XPath και CSS για ακριβή ερωτήματα.
 
 ### [Πώς να φορτώσετε HTML σε Java – Οδηγός βήμα‑βήμα](./how-to-load-html-in-java-step-by-step-guide/)
 Μάθετε πώς να φορτώνετε HTML σε Java με αυτόν τον αναλυτικό οδηγό βήμα‑βήμα.
+
 ### [Φόρτωση εγγράφων HTML με Aspose – Γρήγορος Οδηγός Java για Ανάκτηση Τίτλου Σελίδας](./load-html-document-aspose-quick-java-guide-to-retrieve-page/)
 Μάθετε πώς να φορτώνετε ένα έγγραφο HTML με Aspose και να εξάγετε τον τίτλο της σελίδας σε Java με αυτόν τον σύντομο οδηγό.
 ### [Πώς να φορτώσετε HTML σε Java – Σύγκριση XPath και CSS Selector](./how-to-load-html-in-java-compare-xpath-and-css-selector/)
@@ -83,41 +95,57 @@ url: /el/java/creating-managing-html-documents/
 ### [Δημιουργήστε νέα έγγραφα HTML χρησιμοποιώντας το Aspose.HTML για Java](./generate-new-html-documents/)
 Μάθετε πώς να δημιουργείτε νέα έγγραφα HTML χρησιμοποιώντας το Aspose.HTML για Java με αυτόν τον εύκολο, βήμα προς βήμα οδηγό. Ξεκινήστε τη δημιουργία δυναμικού περιεχομένου HTML.
 
+### [Φόρτωση HTML από URL σε Java – Πλήρης οδηγός με CSS & XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+Μάθετε πώς να φορτώνετε HTML από URL, να εφαρμόζετε CSS και να εκτελείτε ερωτήματα XPath με το Aspose.HTML για Java.
+### [Δημιουργία εγγράφου HTML με Aspose.HTML - Πλήρης οδηγός Java](./create-html-document-with-aspose-html-complete-java-guide/)
+Μάθετε πώς να δημιουργήσετε ένα έγγραφο HTML χρησιμοποιώντας το Aspose.HTML σε Java με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
 ### [Δημιουργία sandbox για HTML σε Java – Οδηγός βήμα‑βήμα](./create-sandbox-for-html-in-java-step-by-step-guide/)
 Μάθετε πώς να δημιουργήσετε ένα sandbox HTML σε Java με οδηγίες βήμα‑βήμα, για ασφαλή και απομονωμένη επεξεργασία HTML.
 ### [Εκτέλεση πολλαπλών νημάτων στην Java – χρήση try‑with‑resources](./run-multiple-threads-java-use-try-with-resources-java/)
 Μάθετε πώς να εκτελείτε πολλαπλά νήματα στην Java χρησιμοποιώντας τη δήλωση try‑with‑resources για ασφαλή διαχείριση πόρων.
 ### [Χειριστείτε συμβάντα φόρτωσης εγγράφου στο Aspose.HTML για Java](./handle-document-load-events/)
 Μάθετε να χειρίζεστε συμβάντα φόρτωσης εγγράφων στο Aspose.HTML για Java με αυτόν τον οδηγό βήμα προς βήμα. Βελτιώστε τις διαδικτυακές εφαρμογές σας.
+
 ### [javascript settimeout async: Εκτέλεση JavaScript σε Java και ενημέρωση HTML](./javascript-settimeout-async-run-javascript-in-java-and-updat/)
 Μάθετε πώς να χρησιμοποιήσετε setTimeout ασύγχρονα για να εκτελέσετε κώδικα JavaScript σε Java και να ενημερώσετε το HTML.
+
 ### [Δημιουργία και διαχείριση εγγράφων SVG στο Aspose.HTML για Java](./create-manage-svg-documents/)
 Μάθετε να δημιουργείτε και να διαχειρίζεστε έγγραφα SVG χρησιμοποιώντας το Aspose.HTML για Java! Αυτός ο περιεκτικός οδηγός καλύπτει τα πάντα, από τη βασική δημιουργία έως την προηγμένη χειραγώγηση.
 
+### [Πώς να δημιουργήσετε στοιχείο HTML σε Java χρησιμοποιώντας το Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Μάθετε πώς να δημιουργήσετε ένα στοιχείο HTML σε Java με το Aspose.HTML, βήμα‑βήμα οδηγίες για αρχάριους και προχωρημένους.
+
 ### [Πώς να ερωτήσετε HTML σε Java – Πλήρης οδηγός](./how-to-query-html-in-java-complete-tutorial/)
 Μάθετε πώς να εκτελείτε ερωτήματα σε έγγραφα HTML με Java χρησιμοποιώντας το Aspose.HTML, βήμα‑βήμα οδηγίες και παραδείγματα.
+
+### [Πώς να μετρήσετε στοιχεία HTML σε Java με XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Μάθετε πώς να μετράτε στοιχεία HTML σε Java χρησιμοποιώντας XPath με βήμα‑βήμα οδηγίες.
+
 ### [Εξαγωγή κειμένου από HTML σε Java – Πλήρης οδηγός](./extract-text-from-html-in-java-complete-programming-guide/)
 Μάθετε πώς να εξάγετε κείμενο από έγγραφα HTML σε Java με το Aspose.HTML, βήμα‑βήμα οδηγίες και παραδείγματα.
 
 ### [Καταμέτρηση χαρακτήρων HTML σε Java – Πλήρης οδηγός με Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Μάθετε πώς να μετράτε τους χαρακτήρες HTML σε εφαρμογές Java χρησιμοποιώντας το Aspose.HTML, βήμα‑βήμα οδηγός.
 
-
-
-
-
-
+### [Πώς να επιλέξετε στοιχεία κατά κλάση σε Java χρησιμοποιώντας querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Μάθετε πώς να επιλέγετε στοιχεία HTML με συγκεκριμένη κλάση σε Java μέσω querySelectorAll, βήμα‑βήμα οδηγός.
 
 ### [Δημιουργία HTML από JavaScript σε Java – Πλήρης Οδηγός Βήμα‑βήμα](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Μάθετε πώς να δημιουργείτε HTML από κώδικα JavaScript σε εφαρμογές Java χρησιμοποιώντας το Aspose.HTML, με αναλυτικό βήμα‑βήμα οδηγό.
+
 ### [Επανάληψη NodeList σε Java – Ανάγνωση HTML & Λήψη src εικόνας](./iterate-nodelist-java-read-html-get-image-src/)
 Μάθετε πώς να διατρέχετε έναν NodeList σε Java, να διαβάζετε HTML και να εξάγετε τη διεύθυνση src των εικόνων.
+
 ### [Πώς να αναλύσετε HTML σε Java – Φόρτωση, ερώτημα και καταμέτρηση στοιχείων](./how-to-parse-html-java-load-query-count-elements/)
 Μάθετε πώς να φορτώνετε, ερωτάτε και μετράτε στοιχεία HTML σε Java με το Aspose.HTML, βήμα‑βήμα οδηγός.
+
 ### [Εκτέλεση ασύγχρονης JavaScript σε Java – Πλήρης οδηγός βήμα‑βήμα](./execute-async-javascript-in-java-complete-step-by-step-guide/)
-Μάθετε πώς να εκτελείτε κώδικα JavaScript ασύγχρονα σε εφαρμογές Java με το Aspose.HTML, βήμα‑βήμα οδηγίες.
-
-
+### [Πώς να μετατρέψετε πρότυπο σε HTML με μηχανή προτύπων Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
+Μάθετε πώς να μετατρέπετε πρότυπα σε HTML χρησιμοποιώντας μια μηχανή προτύπων Java με το Aspose.HTML.
+### [Πώς να δεσμεύσετε δεδομένα σε έναν δυναμικό πίνακα HTML με στήλες ονόματος και επωνύμου](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
+Μάθετε πώς να δεσμεύσετε δεδομένα σε έναν δυναμικό πίνακα HTML με στήλες πρώτου ονόματος και επωνύμου.
+### [Δημιουργία HTML από πρότυπο με Aspose.HTML για Java](./generate-html-from-a-template-with-aspose-html-for-java/)
+Μάθετε πώς να δημιουργείτε HTML χρησιμοποιώντας πρότυπο με Aspose.HTML για Java σε βήμα‑βήμα οδηγό.
 
 
 
@@ -125,12 +153,16 @@ url: /el/java/creating-managing-html-documents/
 
 ### [Επανάληψη NodeList σε Java – Πλήρης Οδηγός](./iterate-over-nodelist-java-complete-guide/)
 Μάθετε πώς να επαναλαμβάνετε NodeList σε Java χρησιμοποιώντας το Aspose.HTML με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
+
 ### [Εξαγωγή κειμένου από HTML με Java – Πλήρης οδηγός βήμα‑βήμα](./extract-text-from-html-with-java-complete-step-by-step-guide/)
 Μάθετε πώς να εξάγετε κείμενο από έγγραφα HTML σε Java χρησιμοποιώντας το Aspose.HTML με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
+
 ### [Πώς να χρησιμοποιήσετε XPath σε Java – Διαβάστε HTML και εξάγετε κείμενο](./how-to-use-xpath-in-java-read-html-and-extract-text/)
 Μάθετε πώς να χρησιμοποιείτε XPath σε Java για ανάγνωση HTML και εξαγωγή κειμένου με οδηγίες βήμα‑βήμα.
+
 ### [Πώς να ερωτήσετε HTML σε Java – Εξαγωγή URL εικόνων](./how-to-query-html-in-java-extract-image-urls/)
 Μάθετε πώς να εξάγετε URLs εικόνων από έγγραφα HTML σε Java με το Aspose.HTML, βήμα‑βήμα οδηγίες.
+
 ### [Πώς να αναλύσετε HTML σε Java – Εξαγωγή κειμένου από άρθρα HTML](./how-to-parse-html-in-java-extract-text-from-html-articles/)
 Μάθετε πώς να εξάγετε κείμενο από άρθρα HTML σε Java χρησιμοποιώντας το Aspose.HTML, με βήμα‑βήμα οδηγίες.
 ### [Εκτέλεση JavaScript σε Java – Εκτέλεση JS σε HTML & Προσθήκη Στοιχείων](./execute-javascript-java-run-js-on-html-append-elements/)
@@ -169,10 +201,28 @@ url: /el/java/creating-managing-html-documents/
 Μάθετε πώς να εξάγετε τον τίτλο μιας σελίδας HTML σε Java με το Aspose.HTML, βήμα‑βήμα οδηγός.
 ### [Πώς να ξεκινήσετε νήμα σε Java – Πλήρης οδηγός](./how-to-start-thread-in-java-complete-guide/)
 Μάθετε πώς να ξεκινήσετε και να διαχειριστείτε νήματα σε Java με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
+### [Απόκτηση Υπολογισμένου Στυλ Java – Πλήρης Οδηγός Προγραμματισμού](./get-computed-style-java-complete-programming-guide/)
+Μάθετε πώς να λαμβάνετε το υπολογισμένο στυλ στοιχείων HTML σε Java με το Aspose.HTML, βήμα‑βήμα πλήρης οδηγός προγραμματισμού.
+### [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με ερωτήματα CSS & XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Μάθετε πώς να φορτώνετε έγγραφα HTML σε Java και να εκτελείτε ερωτήματα CSS και XPath με το Aspose.HTML, βήμα‑βήμα οδηγίες.
+### [Σεμινάριο σύνδεσης δεδομένων πίνακα HTML – δημιουργία δυναμικού πίνακα HTML](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+Μάθετε πώς να συνδέσετε δεδομένα με πίνακες HTML και να δημιουργήσετε δυναμικούς πίνακες σε Java χρησιμοποιώντας Aspose.HTML.
+
+
+### [Πώς να μετατρέψετε πρότυπο HTML σε τελική σελίδα χρησιμοποιώντας Java και Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Μάθετε πώς να μετατρέψετε ένα HTML πρότυπο σε πλήρη τελική σελίδα με Java και Aspose.HTML, βήμα‑βήμα οδηγός.
+
+### [Πώς να μετατρέψετε το πρότυπο HTML σε αρχείο αποτελέσματος στη Java](./how-to-convert-html-template-to-a-result-file-in-java/)
+Μετατρέψτε το πρότυπο HTML σε ένα τελικό αρχείο HTML χρησιμοποιώντας Java και πηγή δεδομένων JSON. Μάθετε να δημιουργείτε HTML από το πρότυπο γρήγορα και αξιόπιστα.
+
+### [Πώς να δημιουργήσετε και να αποθηκεύσετε HTML με τη Java χρησιμοποιώντας το Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Μάθετε πώς να δημιουργείτε και να αποθηκεύετε HTML σε Java με το Aspose.HTML, καλύπτοντας πώς να προσθέτετε κείμενο στο HTML, να δημιουργείτε κώδικα HTML Java και να προσθέτετε ένα στοιχείο παραγράφου σε παράδειγμα Java.
+
+### [Java XPath tutorial: εξαγωγή του src της εικόνας από αρχείο HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Το σεμινάριο Java XPath δείχνει πώς να διαβάσετε αρχείο HTML με Java, να φορτώσετε έγγραφο HTML με Java και να εξάγετε το src της εικόνας με Java χρησιμοποιώντας XPath. Περιλαμβάνεται πλήρες, εκτελέσιμο παράδειγμα.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
+{{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}

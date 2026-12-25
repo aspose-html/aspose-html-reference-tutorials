@@ -205,6 +205,18 @@ weight: 20
 ### [XPath مع مساحات الأسماء في Java – دليل كامل لاختيار عناصر SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
 تعلم كيفية استخدام XPath مع مساحات الأسماء في Java لاختيار ومعالجة عناصر SVG بدقة في مستندات HTML.
 
+### [تنفيذ JavaScript في Java – دليل Aspose.HTML الكامل](./execute-javascript-in-java-complete-aspose-html-guide/)
+تعلم كيفية تشغيل كود JavaScript داخل تطبيقات Java باستخدام Aspose.HTML خطوة بخطوة.
+
+### [تمكين تنفيذ JavaScript Aspose – دليل Java كامل](./enable-javascript-execution-aspose-complete-java-guide/)
+تعلم كيفية تمكين تنفيذ JavaScript باستخدام Aspose في Java من خلال دليل شامل.
+
+### [إنشاء بيئة عزل لـ HTML في Java – دليل شامل خطوة بخطوة](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+تعلم كيفية إنشاء بيئة sandbox لمعالجة HTML في Java باستخدام Aspose.HTML خطوة بخطوة.
+
+### [تنفيذ JavaScript في Java باستخدام Aspose.HTML – دليل شامل](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+تعلم كيفية تنفيذ جافا سكريبت داخل تطبيقات Java باستخدام Aspose.HTML في دليل شامل خطوة بخطوة.
+
 ---
 
 **آخر تحديث:** 2025-11-29  

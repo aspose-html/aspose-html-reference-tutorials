@@ -53,6 +53,9 @@ weight: 29
 
 [了解如何在 Aspose.HTML for Java 中设置网络服务。](./setup-network-service/)
 
+### [在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+了解如何在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸，以控制渲染行为。
+
 ## 如何配置运行时服务
 
 动态 HTML 通常包含在渲染前必须运行的脚本。运行时服务控制脚本执行，允许您限制 CPU 使用率、设置超时并防止无限循环——这对于实现稳定、高性能的转换至关重要。
@@ -108,6 +111,9 @@ A: 沙箱会限制某些 API（例如 `window.open`），但普通的 DOM 操作
 ### [在 Aspose.HTML for Java 中设置网络服务](./setup-network-service/)
 了解如何在 Aspose.HTML for Java 中设置网络服务，管理网络资源，并使用自定义错误处理将 HTML 转换为 PNG。
 
+### [在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+了解如何在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸，以控制渲染行为。
+
 ### [在 Aspose.HTML for Java 中配置运行时服务](./configure-runtime-service/)
 了解如何在 Aspose.HTML for Java 中配置 Runtime Service，以优化脚本执行，防止无限循环并提升应用性能。
 
@@ -116,9 +122,6 @@ A: 沙箱会限制某些 API（例如 `window.open`），但普通的 DOM 操作
 
 ### [创建 Aspose HTML 沙箱 – 完整 Java 指南](./create-aspose-html-sandbox-complete-java-guide/)
 了解如何在 Aspose.HTML for Java 中创建完整的沙箱环境，以安全地执行 HTML 转换并防止恶意脚本。
-
-### [在 Java 中创建 HTML 渲染沙箱环境](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-了解如何在 Java 中为 HTML 渲染创建沙箱环境，确保安全且可靠的转换过程。
 
 ### [在 Aspose.HTML for Java 中设置用户样式表](./set-user-style-sheet/)
 了解如何在 Aspose.HTML for Java 中设置自定义用户样式表，提升文档样式并轻松将 HTML 转换为 PDF。
@@ -140,6 +143,9 @@ A: 沙箱会限制某些 API（例如 `window.open`），但普通的 DOM 操作
 **最后更新：** 2025-12-03  
 **测试环境：** Aspose.HTML for Java 24.12 (latest)  
 **作者：** Aspose
+
+### [如何在 Java 中创建用于 HTML 渲染的沙盒环境](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+在 Java 中创建沙盒环境并设置视口大小以渲染 HTML。学习如何使用逐步代码安全地加载 HTML 文件。
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

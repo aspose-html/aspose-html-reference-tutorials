@@ -40,17 +40,12 @@ Ismerje meg, hogyan tölthet be HTML-t Java-ban, és használhatja a query selec
 Ismerje meg, hogyan válassza ki a kívánt elemet osztály alapján Java-ban az Aspose.HTML segítségével.
 ### [CSS olvasása Java-ban – Teljes útmutató az Aspose.HTML segítségével](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Ismerje meg, hogyan olvashat és elemezhet CSS-fájlokat Java-ban az Aspose.HTML segítségével, részletes példákkal és tippekkel.
-
+### [CSS olvasása HTML-ből Java-ban – Aspose.HTML használatával](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Ismerje meg, hogyan olvashat CSS‑stílusokat HTML‑dokumentumból Java‑ban az Aspose.HTML segítségével.
 ### [HTML elemzése Java-val: CSS tulajdonság kinyerése és betűméret lekérése](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Ismerje meg, hogyan lehet Java-val HTML-t elemezni, CSS‑tulajdonságokat kinyerni és a betűméretet meghatározni.
 ### [HTML lekérdezése Java-val – HTML betöltése, CSS szelektor, és címsorok kinyerése](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Ismerje meg, hogyan tölthet be HTML-t Java-ban, használhat CSS szelektorokat, és nyerheti ki a címsorokat.
-
-
-
-
-
-
 ### [Számított stílus Java – Háttérszín kinyerése HTML-ből](./get-computed-style-java-extract-background-color-from-html/)
 Ismerje meg, hogyan nyerheti ki a háttérszínt egy HTML-elemből a Java GetComputedStyle metódusával.
 
@@ -124,9 +119,18 @@ Ismerje meg, hogyan szerezheti meg a CSS háttér értékét Java-ban az Aspose.
 Ismerje meg, hogyan tölthet be HTML-t, számolhatja meg a linkeket és értékelheti ki az XPath kifejezéseket Java-ban az Aspose.HTML segítségével.
 ### [Elem számított stílus Java-ban – Teljes Aspose.HTML útmutató](./element-computed-style-in-java-complete-aspose-html-guide/)
 Ismerje meg, hogyan érheti el és használhatja az elemek számított stílusát Java-ban az Aspose.HTML segítségével.
+### [Számított stílus lekérése Java-ban – CSS Grid hibakeresése az Aspose.HTML segítségével](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Tanulja meg, hogyan kérheti le a számított stílusokat Java-ban, és hibakeresse a CSS Grid elrendezéseket az Aspose.HTML használatával.
+### [Elem megjelenítési érték lekérése Java-ban – Aspose HTML Sandbox útmutató](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Tanulja meg, hogyan kérheti le egy elem display értékét Java-ban az Aspose.HTML Sandbox segítségével.
+### [Hogyan nyerjen ki CSS-t egy HTML elemből Java-ban – Teljes útmutató](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Ismerje meg, hogyan olvashatja ki egy HTML elem CSS-stílusait Java segítségével, részletes, gyakorlati útmutató.
+
+### [Hogyan olvassuk be a CSS-t, és nyerjük ki a háttérszínt egy HTML-fájlból Java-ban](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Hogyan olvassuk be a CSS-t Java-ban, és nyerjük ki egy elem háttérszínét. Tanulja meg, hogyan parse-oljon HTML-fájlt, szerezze meg az elem stílusát, és olvassa ki a háttérszínt.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

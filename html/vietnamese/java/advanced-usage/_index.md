@@ -122,7 +122,7 @@ Tìm hiểu cách sử dụng Aspose.HTML for Java để triển khai DOM Mutati
 Học cách thao tác HTML5 Canvas bằng Aspose.HTML for Java. Tạo đồ họa tương tác với hướng dẫn chi tiết.
 ### [Thao tác HTML5 Canvas với Aspose.HTML for Java](./html5-canvas-manipulation-using-javascript/)
 Học cách thao tác HTML5 Canvas bằng JavaScript sử dụng Aspose.HTML for Java. Tạo đồ họa động và chuyển đổi sang PDF.
-### [Tự động điền biểu mẫu HTML với Aspose.HTML for Java](./html-form-editor-filling-submitting-forms/)
+### [Tự động điền biểu mẫu HTML với Aspose.HTML cho Java](./html-form-editor-filling-submitting-forms/)
 Tìm hiểu cách tự động điền và gửi biểu mẫu HTML bằng Aspose.HTML for Java. Đơn giản hoá tương tác web với tutorial này.
 ### [Điều chỉnh kích thước trang PDF với Aspose.HTML cho Java](./adjust-pdf-page-size/)
 Học cách điều chỉnh kích thước trang PDF với Aspose.HTML for Java. Tạo PDF chất lượng cao từ HTML một cách dễ dàng. Kiểm soát kích thước trang hiệu quả.
@@ -180,6 +180,14 @@ Hướng dẫn chi tiết cách chuyển đổi tệp SVG sang định dạng AV
 Hướng dẫn chi tiết cách thiết lập DPI cho thiết bị khi sử dụng Aspose.HTML trong Java, bao gồm các bước trong môi trường Sandbox.
 ### [XPath với Namespaces trong Java – Hướng dẫn toàn diện để chọn các phần tử SVG](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
 Tìm hiểu cách sử dụng XPath với namespaces trong Java để chọn và thao tác các phần tử SVG một cách chính xác.
+### [Thực thi JavaScript trong Java – Hướng dẫn toàn diện Aspose.HTML](./execute-javascript-in-java-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách thực thi mã JavaScript trong ứng dụng Java bằng Aspose.HTML, bao gồm thiết lập môi trường và ví dụ thực tế.
+### [Kích hoạt thực thi JavaScript Aspose – Hướng dẫn toàn diện cho Java](./enable-javascript-execution-aspose-complete-java-guide/)
+Hướng dẫn chi tiết cách bật và chạy JavaScript trong Aspose.HTML for Java, bao gồm cấu hình môi trường và ví dụ thực tế.
+### [Tạo sandbox cho HTML trong Java – Hướng dẫn chi tiết từng bước](./create-sandbox-for-html-in-java-complete-step-by-step-guide/)
+Hướng dẫn toàn diện cách tạo môi trường sandbox cho HTML trong Java, giúp chạy và kiểm thử mã an toàn.
+### [Thực thi JavaScript trong Java bằng Aspose.HTML – Hướng dẫn toàn diện](./execute-javascript-in-java-using-aspose-html-complete-guide/)
+Hướng dẫn chi tiết cách chạy JavaScript trong Java bằng Aspose.HTML, bao gồm cấu hình, API và ví dụ thực tế.
 
 ---
 

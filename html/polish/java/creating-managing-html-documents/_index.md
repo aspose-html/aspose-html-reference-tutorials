@@ -8,7 +8,9 @@ url: /pl/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # Tworzenie i zarządzanie dokumentami HTML w Aspose.HTML dla Java
@@ -43,7 +45,6 @@ Jeśli chodzi o generowanie nowych dokumentów HTML, Aspose.HTML for Java oferuj
 
 ## Tworzenie i zarządzanie dokumentami HTML w samouczkach Aspose.HTML dla języka Java
 
-
 ### [Twórz dokumenty HTML asynchronicznie w Aspose.HTML dla Java](./create-html-documents-async/)
 Opanuj asynchroniczne tworzenie dokumentów HTML za pomocą Aspose.HTML dla Java. Przewodnik krok po kroku, wskazówki i FAQ dołączone do szybkiej nauki.
 ### [Utwórz puste dokumenty HTML w Aspose.HTML dla Java](./create-empty-html-documents/)
@@ -52,6 +53,8 @@ Dowiedz się, jak tworzyć puste dokumenty HTML w języku Java za pomocą Aspose
 Dowiedz się, jak w prosty sposób utworzyć dokument HTML w Javie przy użyciu Aspose.HTML, krok po kroku.
 ### [Załaduj dokumenty HTML z pliku w Aspose.HTML dla Java](./load-html-documents-from-file/)
 Odblokuj moc manipulacji HTML za pomocą Aspose.HTML dla Java. Naucz się ładować dokumenty HTML z plików za pomocą samouczków krok po kroku.
+### [Odczyt pliku HTML w Javie – kompletny przewodnik z użyciem Aspose.HTML](./read-html-file-java-complete-guide-using-aspose-html/)
+Dowiedz się, jak odczytać plik HTML w Javie przy pomocy Aspose.HTML, krok po kroku, z praktycznymi przykładami.
 ### [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Java](./advanced-file-loading-html-documents/)
 Dowiedz się, jak ładować, manipulować i zapisywać dokumenty HTML za pomocą Aspose.HTML dla Java w tym przewodniku krok po kroku. Odblokuj zaawansowane przetwarzanie HTML w swoich projektach Java.
 ### [Ładowanie dokumentów HTML ze strumienia za pomocą Aspose.HTML dla Java](./load-html-documents-from-stream/)
@@ -70,10 +73,16 @@ Dowiedz się, jak szybko pobrać tytuł strony z dokumentu HTML przy użyciu Asp
 Kompletny przewodnik krok po kroku, jak wyodrębnić HTML z plików MHTML w Javie przy użyciu Aspose.HTML.
 ### [Ładowanie JSON za pomocą Fetch w Javie – Kompletny przewodnik](./load-json-with-fetch-in-java-complete-guide/)
 Dowiedz się, jak używać Fetch do pobierania danych JSON w Javie, krok po kroku, z praktycznymi przykładami.
+### [Ładowanie HTML z adresu URL w Javie – Kompletny przewodnik z CSS i XPath](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+Dowiedz się, jak ładować dokumenty HTML z adresu URL i przetwarzać je przy użyciu CSS i XPath w Javie z Aspose.HTML.
+### [Utwórz dokument HTML za pomocą Aspose.HTML – Kompletny przewodnik Java](./create-html-document-with-aspose-html-complete-java-guide/)
+Dowiedz się, jak utworzyć dokument HTML przy użyciu Aspose.HTML w Javie, krok po kroku.
 ### [Generuj nowe dokumenty HTML za pomocą Aspose.HTML dla Java](./generate-new-html-documents/)
 Dowiedz się, jak tworzyć nowe dokumenty HTML za pomocą Aspose.HTML dla Java dzięki temu prostemu przewodnikowi krok po kroku. Zacznij generować dynamiczną zawartość HTML.
 ### [Utwórz dokument HTML w Javie – pobierz JSON i wygeneruj zawartość](./create-html-document-with-java-fetch-json-and-generate-conte/)
 Dowiedz się, jak pobrać dane JSON i dynamicznie wygenerować dokument HTML w Javie przy użyciu Aspose.HTML.
+### [Generuj HTML z szablonu przy użyciu Aspose.HTML dla Java](./generate-html-from-a-template-with-aspose-html-for-java/)
+Dowiedz się, jak generować dokumenty HTML z gotowych szablonów przy użyciu Aspose.HTML dla Java w prostym przewodniku krok po kroku.
 ### [Obsługa zdarzeń ładowania dokumentów w Aspose.HTML dla Java](./handle-document-load-events/)
 Naucz się obsługiwać zdarzenia ładowania dokumentów w Aspose.HTML dla Java dzięki temu przewodnikowi krok po kroku. Ulepsz swoje aplikacje internetowe.
 ### [Wykonaj asynchroniczny JavaScript w Javie – Kompletny przewodnik krok po kroku](./execute-async-javascript-in-java-complete-step-by-step-guide/)
@@ -88,37 +97,33 @@ Dowiedz się, jak skonfigurować bezpieczną piaskownicę HTML w Javie, aby test
 Dowiedz się, jak ładować dokumenty HTML w Javie i porównać XPath z selektorami CSS.
 ### [Jak zapytać HTML w Javie – Kompletny samouczek](./how-to-query-html-in-java-complete-tutorial/)
 Dowiedz się, jak efektywnie zapytać i przetwarzać dokumenty HTML w Javie przy użyciu Aspose.HTML.
+### [Jak wybrać elementy po klasie w Javie przy użyciu querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Dowiedz się, jak wybierać elementy HTML po klasie w Javie przy użyciu metody querySelectorAll w Aspose.HTML.
 ### [Jak parsować HTML w Javie – ładowanie, zapytania i liczenie elementów](./how-to-parse-html-java-load-query-count-elements/)
 Dowiedz się, jak ładować dokumenty HTML, wykonywać zapytania i liczyć elementy przy użyciu Aspose.HTML dla Java.
 ### [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](./load-html-document-java-complete-guide-with-xpath-css/)
 Poznaj pełny przewodnik, jak ładować dokumenty HTML w Javie, wykorzystując XPath i selektory CSS w Aspose.HTML.
+
+### [Jak liczyć elementy HTML w Javie przy użyciu XPath](./how-to-count-html-elements-in-java-with-xpath/)
+Dowiedz się, jak liczyć elementy HTML w Javie przy użyciu XPath, korzystając z tego przewodnika krok po kroku.
+
 ### [Policz znaki HTML w Javie – Kompletny przewodnik z Aspose HTML](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Dowiedz się, jak liczyć znaki w dokumentach HTML przy użyciu Aspose.HTML w Javie. Praktyczny przewodnik krok po kroku.
 ### [Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik programistyczny](./extract-text-from-html-in-java-complete-programming-guide/)
 Dowiedz się, jak skutecznie wyodrębniać tekst z dokumentów HTML w Javie przy użyciu Aspose.HTML, krok po kroku.
-
-
-
-
-
-
+### [Jak utworzyć element HTML w Javie przy użyciu Aspose.HTML](./how-to-create-html-element-in-java-using-aspose-html/)
+Dowiedz się, jak w Javie tworzyć elementy HTML przy użyciu biblioteki Aspose.HTML.
 
 ### [Generowanie HTML z JavaScript w Javie – Kompletny przewodnik krok po kroku](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Dowiedz się, jak generować HTML z kodu JavaScript w aplikacji Java, korzystając z pełnego przewodnika krok po kroku.
 
-
-
-
-
-
-
 ### [Iteruj NodeList w Javie – Odczytaj HTML i pobierz src obrazu](./iterate-nodelist-java-read-html-get-image-src/)
 Dowiedz się, jak iterować NodeList w Javie, odczytywać HTML i wyodrębniać atrybut src obrazów.
 
-
-
-
-
+### [Jak przekonwertować szablon na HTML przy użyciu silnika szablonów Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
+Dowiedz się, jak przy użyciu silnika szablonów Java przekształcić szablon w gotowy dokument HTML.
+### [Jak powiązać dane z dynamiczną tabelą HTML z kolumnami imienia i nazwiska](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
+Dowiedz się, jak dynamicznie wypełnić tabelę HTML danymi, tworząc kolumny imienia i nazwiska.
 
 ### [Iterowanie po NodeList w Javie – Kompletny przewodnik](./iterate-over-nodelist-java-complete-guide/)
 Poznaj, jak iterować po NodeList w Javie przy użyciu Aspose.HTML, krok po kroku, z praktycznymi przykładami.
@@ -167,10 +172,31 @@ Dowiedz się, jak pobierać dane JSON przy użyciu JavaScript w aplikacjach Java
 Dowiedz się, jak wyodrębnić tytuł strony HTML w Javie przy użyciu Aspose.HTML w tym kompletnym przewodniku krok po kroku.
 ### [Jak uruchomić wątek w Javie – Kompletny przewodnik](./how-to-start-thread-in-java-complete-guide/)
 Dowiedz się, jak uruchomić wątek w Javie, krok po kroku, z praktycznymi przykładami i najlepszymi praktykami.
+### [Pobierz styl obliczony w Javie – Kompletny przewodnik programistyczny](./get-computed-style-java-complete-programming-guide/)
+Dowiedz się, jak uzyskać obliczony styl elementu HTML w Javie przy użyciu Aspose.HTML. Przewodnik krok po kroku.
+### [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z zapytaniami CSS i XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Kompletny przewodnik, jak ładować dokumenty HTML w Javie oraz wykonywać zapytania CSS i XPath w Aspose.HTML.
+### [Samouczek wiązania danych tabeli HTML – tworzenie dynamicznej tabeli HTML](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+Dowiedz się, jak powiązać dane z tabelą HTML i dynamicznie generować jej zawartość w Javie przy użyciu Aspose.HTML.
+### [Konwertuj szablon HTML – przewodnik krok po kroku dla programistów Java](./convert-html-template-step-by-step-guide-for-java-developers/)
+Dowiedz się, jak konwertować szablony HTML w Javie przy użyciu Aspose.HTML, krok po kroku, z praktycznymi przykładami.
+### [Jak wygenerować tabelę z danych przy użyciu HTML i Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
+Dowiedz się, jak przy użyciu Handlebars i HTML generować dynamiczne tabele z danych w Javie.
+
+### [Jak przekonwertować szablon HTML na gotową stronę przy użyciu Javy i Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Dowiedz się, jak przekształcić szablon HTML w finalną stronę przy użyciu Javy i biblioteki Aspose.HTML, krok po kroku.
+
+### [Jak przekształcić szablon HTML w plik wynikowy w Javie](./how-to-convert-html-template-to-a-result-file-in-java/)
+Konwertuj szablon HTML do finalnego pliku HTML przy użyciu Javy i źródła danych JSON. Naucz się szybko i niezawodnie generować HTML z szablonu.
+
+### [Jak tworzyć i zapisywać HTML w Javie przy użyciu Aspose.HTML](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Poznaj sposób tworzenia i zapisywania HTML w Javie z Aspose.HTML, obejmujący dodawanie tekstu do HTML, generowanie kodu HTML w Javie oraz przykład dodawania elementu akapitu w Javie.
+
+### [Samouczek Java XPath: wyodrębnij src obrazu z pliku HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Samouczek Java XPath pokazuje, jak odczytać plik HTML w Javie, załadować dokument HTML w Javie i wyodrębnić atrybut src obrazu w Javie przy użyciu XPath. Dołączony jest kompletny, działający przykład.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
+{{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}

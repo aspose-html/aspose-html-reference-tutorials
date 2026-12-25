@@ -8,7 +8,9 @@ url: /hi/java/creating-managing-html-documents/
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/pf/main-container >}}
+
 {{< blocks/products/pf/tutorial-page-section >}}
 
 # Java के लिए Aspose.HTML में HTML दस्तावेज़ बनाना और प्रबंधित करना
@@ -64,6 +66,12 @@ Aspose.HTML for Java का उपयोग करके HTML में JavaScri
 Java ExecutorService का उपयोग करके थ्रेड‑सेफ़ तरीके से HTML तत्व बनाना सीखें। चरण‑दर‑चरण डेमो।
 ### [fetch json जावास्क्रिप्ट – HTML दस्तावेज़ बनाने के लिए पूर्ण जावा गाइड](./fetch-json-javascript-complete-java-guide-to-create-html-doc/)
 Java में Aspose.HTML का उपयोग करके JSON डेटा फ़ेच कर HTML दस्तावेज़ बनाने की पूरी चरण‑दर‑चरण गाइड।
+### [Java में URL से HTML लोड करें – CSS और XPath के साथ पूर्ण गाइड](./load-html-from-url-in-java-complete-guide-with-css-xpath/)
+CSS और XPath का उपयोग करके Java में URL से HTML लोड करने की पूरी चरण‑दर‑चरण मार्गदर्शिका।
+### [Aspose.HTML के साथ HTML दस्तावेज़ बनाना - पूर्ण जावा गाइड](./create-html-document-with-aspose-html-complete-java-guide/)
+Aspose.HTML का उपयोग करके जावा में HTML दस्तावेज़ बनाने की पूरी मार्गदर्शिका। चरण‑दर‑चरण निर्देश, कोड उदाहरण और सर्वोत्तम प्रथाएँ।
+### [Java के लिए Aspose.HTML में HTML तत्व कैसे बनाएं](./how-to-create-html-element-in-java-using-aspose-html/)
+HTML तत्वों को Java में Aspose.HTML का उपयोग करके बनाने की प्रक्रिया सीखें।
 ### [Java के लिए Aspose.HTML का उपयोग करके नए HTML दस्तावेज़ बनाएं](./generate-new-html-documents/)
 नए HTML दस्तावेज़ बनाना सीखें। गतिशील सामग्री बनाना शुरू करें।
 ### [Java के लिए Aspose.HTML में HTML दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](./create-html-document-java-step-by-step-guide-with-aspose-htm/)
@@ -73,47 +81,34 @@ Aspose.HTML का उपयोग करके Java में HTML दस्त
 ### [Java के लिए Aspose.HTML में SVG दस्तावेज़ बनाएँ और प्रबंधित करें](./create-manage-svg-documents/)
 SVG दस्तावेज़ बनाना और प्रबंधित करना सीखें। बुनियादी से उन्नत हेरफेर तक।
 ### [Java में HTML के लिए सैंडबॉक्स बनाएं – चरण‑दर‑चरण गाइड](./create-sandbox-for-html-in-java-step-by-step-guide/)
-Java में HTML सैंडबॉक्स बनाने की प्रक्रिया सीखें, सुरक्षित परीक्षण और विकास के लिए चरण‑दर‑...
 ### [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](./how-to-query-html-in-java-complete-tutorial/)
 ### [Java में XPath का उपयोग कैसे करें – HTML पढ़ें और टेक्स्ट निकालें](./how-to-use-xpath-in-java-read-html-and-extract-text/)
 Java में Aspose.HTML का उपयोग करके XPath के माध्यम से HTML से टेक्स्ट निकालने की चरण‑दर‑चरण मार्गदर्शिका।
-
+### [Java में querySelectorAll का उपयोग करके क्लास द्वारा तत्व चुनें](./how-to-select-elements-by-class-in-java-using-queryselectora/)
+Java में querySelectorAll का उपयोग करके क्लास द्वारा HTML तत्वों को चुनने की सरल गाइड।
 ### [Java में HTML अक्षरों की गिनती – Aspose HTML के साथ पूर्ण गाइड](./count-html-characters-in-java-full-guide-with-aspose-html/)
 Aspose.HTML for Java का उपयोग करके HTML दस्तावेज़ में अक्षरों की संख्या कैसे गिनें, चरण‑दर‑चरण पूर्ण मार्गदर्शिका।
-
 ### [HTML दस्तावेज़ लोड करें जावा – XPath और CSS के साथ पूर्ण गाइड](./load-html-document-java-complete-guide-with-xpath-css/)
+
+### [Java में XPath के साथ HTML तत्वों की गिनती कैसे करें](./how-to-count-html-elements-in-java-with-xpath/)
 
 ### [Java के लिए Aspose.HTML में JSON प्राप्त करके सामग्री उत्पन्न करके HTML दस्तावेज़ बनाएं](./create-html-document-with-java-fetch-json-and-generate-conte/)
 ### [Java में HTML से टेक्स्ट निकालें – पूर्ण प्रोग्रामिंग गाइड](./extract-text-from-html-in-java-complete-programming-guide/)
 Aspose.HTML for Java का उपयोग करके HTML से टेक्स्ट निकालने की पूरी मार्गदर्शिका, चरण‑दर‑चरण उदाहरण और सर्वोत्तम प्रथाएँ।
 
-
-
-
-
-
-
 ### [Java में असिंक्रोनस जावास्क्रिप्ट निष्पादित करें – पूर्ण चरण‑दर‑चरण गाइड](./execute-async-javascript-in-java-complete-step-by-step-guide/)
 Java में असिंक्रोनस जावास्क्रिप्ट चलाने के लिए चरण‑दर‑चरण मार्गदर्शिका, टिप्स और सर्वोत्तम प्रथाएँ।
 ### [Java में HTML को पार्स करना – लोड, क्वेरी और तत्वों की गिनती](./how-to-parse-html-java-load-query-count-elements/)
-Aspose.HTML for Java का उपयोग करके HTML को लोड, क्वेरी और तत्वों की गिनती करने की चरण‑दर‑चरण मार्गदर्शिका।
+### [डायनामिक HTML तालिका में प्रथम और अंतिम नाम कॉलम के साथ डेटा बाइंड करना कैसे करें](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
-
-
-
-
-
+### [Java टेम्पलेट इंजन के साथ टेम्पलेट को HTML में कैसे बदलें](./how-to-convert-template-to-html-with-a-java-template-engine/)
+### [HTML और Handlebars के साथ डेटा से तालिका बनाना कैसे करें](./how-to-generate-table-from-data-with-html-and-handlebars/)
+HTML और Handlebars का उपयोग करके डेटा से तालिका उत्पन्न करने की चरण‑दर‑चरण गाइड।
 
 ### [Java में JavaScript से HTML उत्पन्न करें – पूर्ण चरण‑दर‑चरण गाइड](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Java में JavaScript को निष्पादित करके HTML उत्पन्न करने की पूरी चरण‑दर‑चरण गाइड। कोड उदाहरण और सर्वोत्तम प्रथाएँ शामिल हैं।
 ### [NodeList को इटररेट करें Java – HTML पढ़ें और इमेज src प्राप्त करें](./iterate-nodelist-java-read-html-get-image-src/)
-Java में NodeList को इटररेट करके HTML से इमेज src निकालना सीखें। चरण-दर-चरण मार्गदर्शिका और कोड उदाहरण।
-
-
-
-
-
-
+Java में NodeList को इटररेट करके HTML से इमेज src निकालना सीखें। चरण‑दर‑चरण मार्गदर्शिका और कोड उदाहरण।
 
 ### [Java में NodeList पर इटरेट करना – पूर्ण गाइड](./iterate-over-nodelist-java-complete-guide/)
 Aspose.HTML for Java का उपयोग करके NodeList को इटरेट करने की पूरी प्रक्रिया सीखें, कोड उदाहरण और सर्वोत्तम प्रथाएँ।
@@ -162,10 +157,31 @@ Java में Fetch API का उपयोग करके JSON डेटा �
 Aspose.HTML for Java का उपयोग करके HTML पृष्ठ से शीर्षक निकालने की पूरी प्रक्रिया सीखें। चरण‑दर‑चरण मार्गदर्शिका।
 ### [Java में थ्रेड कैसे शुरू करें – पूर्ण गाइड](./how-to-start-thread-in-java-complete-guide/)
 Java में थ्रेड शुरू करने की पूरी प्रक्रिया सीखें, चरण‑दर‑चरण मार्गदर्शिका और सर्वोत्तम प्रथाएँ।
+### [Java के लिए Aspose.HTML में HTML फ़ाइल पढ़ें – पूर्ण गाइड](./read-html-file-java-complete-guide-using-aspose-html/)
+### [Java में Computed Style प्राप्त करें – पूर्ण प्रोग्रामिंग गाइड](./get-computed-style-java-complete-programming-guide/)
+Java में Computed Style प्राप्त करने के लिए चरण‑दर‑चरण मार्गदर्शिका, विस्तृत कोड उदाहरण और सर्वोत्तम प्रथाएँ।
+### [Java में HTML दस्तावेज़ लोड करें – CSS और XPath क्वेरी के साथ पूर्ण गाइड](./load-html-document-java-complete-guide-with-css-xpath-querie/)
+Aspose.HTML के साथ Java में HTML दस्तावेज़ लोड करना सीखें, CSS सेलेक्टर और XPath क्वेरी के साथ उन्नत डेटा निकालें।
+### [HTML तालिका डेटा बाइंडिंग ट्यूटोरियल – गतिशील HTML तालिका बनाएं](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
+### [Java के लिए Aspose.HTML में HTML टेम्प्लेट रूपांतरण – चरण‑दर‑चरण गाइड](./convert-html-template-step-by-step-guide-for-java-developers/)
+### [Java के लिए Aspose.HTML में टेम्पलेट से HTML उत्पन्न करें](./generate-html-from-a-template-with-aspose-html-for-java/)
+Aspose.HTML for Java का उपयोग करके टेम्पलेट से डायनामिक HTML बनाना सीखें। चरण‑दर‑चरण मार्गदर्शिका।
+
+
+### [Java और Aspose.HTML का उपयोग करके HTML टेम्पलेट को अंतिम पृष्ठ में बदलना](./how-to-convert-html-template-to-a-final-page-using-java-and/)
+Java और Aspose.HTML के साथ HTML टेम्पलेट को पूर्ण वेब पेज में परिवर्तित करने की चरण‑दर‑चरण गाइड।
+
+### [जावा में HTML टेम्पलेट को परिणाम फ़ाइल में कैसे बदलें](./how-to-convert-html-template-to-a-result-file-in-java/)
+जावा और JSON डेटा स्रोत का उपयोग करके HTML टेम्पलेट को अंतिम HTML फ़ाइल में बदलें। टेम्पलेट से तेज़ और भरोसेमंद तरीके से HTML उत्पन्न करना सीखें।
+
+### [Aspose.HTML का उपयोग करके जावा में HTML कैसे बनाएं और सहेजें](./how-to-create-and-save-html-with-java-using-aspose-html/)
+Aspose.HTML के साथ जावा में HTML कैसे बनाएं और सहेजें, यह सीखें, जिसमें HTML में टेक्स्ट जोड़ना, HTML जावा कोड जेनरेट करना, और पैराग्राफ एलिमेंट जोड़ने का जावा उदाहरण शामिल है।
+
+### [जावा XPath ट्यूटोरियल: HTML फ़ाइल से इमेज src निकालें](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
+Java XPath ट्यूटोरियल दिखाता है कि Java में HTML फ़ाइल को कैसे पढ़ें, HTML दस्तावेज़ को कैसे लोड करें, और XPath का उपयोग करके इमेज src को कैसे निकालें। पूर्ण, चलाने योग्य उदाहरण शामिल है।
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
+{{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}

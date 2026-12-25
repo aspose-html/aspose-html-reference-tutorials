@@ -39,6 +39,7 @@ url: /ru/java/css-html-form-editing/
 ### [Выбор элемента по классу в Java – Полное руководство](./select-element-by-class-in-java-complete-how-to-guide/)
 Узнайте, как выбрать элементы по классу в Java с помощью Aspose.HTML, пошаговое руководство от начала до конца.
 ### [Как прочитать CSS в Java – Полное руководство с Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
+### [Как прочитать CSS из HTML с Aspose.HTML в Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
 ### [Разбор HTML с Java: извлечение свойства CSS и получение размера шрифта](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Узнайте, как с помощью Aspose.HTML для Java извлекать свойства CSS из HTML и определять размер шрифта элементов.
 ### [Как выполнить запрос HTML в Java – загрузка HTML, CSS‑селектор и извлечение заголовков](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
@@ -52,8 +53,6 @@ url: /ru/java/css-html-form-editing/
 ### [Как получить CSS в Java – Полное руководство по извлечению стилей с Aspose.HTML](./how-to-get-css-in-java-complete-guide-to-extract-styles-with/)
 ### [Как читать CSS в Java – пошаговое руководство](./how-to-read-css-in-java-step-by-step-guide/)
 Узнайте, как программно считывать CSS‑файлы в Java с помощью Aspose.HTML, следуя пошаговым инструкциям.
-
-
 
 
 
@@ -125,9 +124,17 @@ url: /ru/java/css-html-form-editing/
 Узнайте, как загрузить HTML, подсчитать ссылки и выполнить XPath запросы с помощью CSS в Java, используя Aspose.HTML.
 ### [Вычисленный стиль элемента в Java – Полное руководство Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
 Узнайте, как получить вычисленные стили элементов в Java с помощью Aspose.HTML, в полном пошаговом руководстве.
+### [Получить вычисленный стиль в Java – отладка CSS‑Grid с Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Узнайте, как получить вычисленные стили элементов и отлаживать сетки CSS Grid в Java с помощью Aspose.HTML.
+### [Получить значение display элемента в Java – Руководство по песочнице Aspose HTML](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Узнайте, как получить значение свойства display у HTML‑элементов в Java с помощью песочницы Aspose.HTML.
+### [Как получить CSS из HTML‑элемента в Java – Полное руководство](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Узнайте, как извлечь CSS‑стили из HTML‑элемента с помощью Aspose.HTML для Java в этом подробном руководстве.
+
+### [Как прочитать CSS и извлечь цвет фона из HTML‑файла в Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Как читать CSS в Java и извлекать цвет фона из элемента. Научитесь разбирать HTML‑файл, получать стиль элемента и считывать цвет фона.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

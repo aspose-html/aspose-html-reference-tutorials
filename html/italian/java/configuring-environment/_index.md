@@ -110,6 +110,9 @@ Scopri come usare i gestori di messaggi in Aspose.HTML per Java per gestire imma
 ### [Configura il servizio di rete in Aspose.HTML per Java](./setup-network-service/)
 Scopri come configurare un servizio di rete in Aspose.HTML per Java, gestire le risorse di rete e convertire HTML in PNG con gestione personalizzata degli errori.
 
+### [Imposta user agent personalizzato e dimensioni dello schermo in Aspose.HTML per Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Scopri come impostare un user agent personalizzato e definire le dimensioni dello schermo per le conversioni HTML in PDF con Aspose.HTML per Java.
+
 ### [Configura il servizio di runtime in Aspose.HTML per Java](./configure-runtime-service/)
 Scopri come configurare il Runtime Service in Aspose.HTML per Java per ottimizzare l'esecuzione degli script, prevenire loop infiniti e migliorare le prestazioni dell'applicazione.
 
@@ -133,16 +136,15 @@ Scopri come estrarre il titolo da un documento HTML in Java utilizzando il sandb
 ### [Come impostare DPI in Aspose.HTML Sandbox – Guida completa Java](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
 Scopri come impostare la risoluzione DPI nel sandbox di Aspose.HTML per Java, garantendo rendering di alta qualità per PDF e PNG.
 ### [Come utilizzare il sandbox – Imposta User Agent e ottieni la dimensione della viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
-Scopri come impostare l'User Agent e ottenere la dimensione della viewport nel sandbox di Aspose.HTML per Java, migliorando il controllo del rendering.
-
-### [Come creare un ambiente sandbox per il rendering HTML in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-Scopri come configurare un sandbox per il rendering sicuro di HTML in Java con Aspose.HTML.
 
 ---
 
 **Ultimo aggiornamento:** 2025-12-03  
 **Testato con:** Aspose.HTML for Java 24.12 (latest)  
 **Autore:** Aspose
+
+### [Come creare un ambiente sandbox per il rendering HTML in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Crea un ambiente sandbox in Java e imposta la dimensione della viewport per renderizzare HTML. Impara come caricare file HTML in modo sicuro con codice passo‑passo.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

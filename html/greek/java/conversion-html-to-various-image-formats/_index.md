@@ -116,6 +116,10 @@ weight: 24
 Μάθετε πώς να μετατρέπετε HTML σε PNG σε Java με το Aspose.HTML. Πλήρης οδηγός βήμα‑βήμα.
 ### [Δημιουργία PNG Υψηλής Ανάλυσης από HTML – Πλήρης Οδηγός Java](./create-high-resolution-png-from-html-complete-java-guide/)
 Μάθετε πώς να δημιουργείτε PNG υψηλής ανάλυσης από HTML σε Java με Aspose.HTML. Οδηγός βήμα‑βήμα για βέλτιστη ποιότητα.
+### [Οδηγός Html σε Εικόνα: Μετατροπή HTML σε PNG με Aspose](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+Μάθετε πώς να μετατρέπετε HTML σε PNG με το Aspose.HTML. Οδηγός βήμα‑βήμα για γρήγορη και ακριβή απόδοση.
+### [Αποθήκευση σελίδας HTML ως PNG με Java – Πλήρης Οδηγός](./save-html-page-as-png-with-java-complete-guide/)
+Μάθετε πώς να αποθηκεύσετε μια σελίδα HTML ως PNG χρησιμοποιώντας Java και Aspose.HTML – πλήρης οδηγός βήμα‑βήμα.
 ### [Μετατροπή HTML σε TIFF](./convert-html-to-tiff/)
 Μάθετε πώς να μετατρέπετε εύκολα HTML σε TIFF χρησιμοποιώντας το Aspose.HTML για Java. Οδηγός βήμα‑βήμα για αποτελεσματική διαχείριση εγγράφων.
 ### [Μετατροπή SVG σε GIF σε Java – Πλήρης Οδηγός Βήμα‑βήμα](./svg-to-gif-conversion-in-java-complete-step-by-step-guide/)
@@ -130,6 +134,10 @@ weight: 24
 ### [Μετατροπή HTML σε PNG – Πλήρης Οδηγός Java με Aspose.HTML](./convert-html-to-png-in-java-complete-aspose-html-guide/)
 ### [Μετατροπή HTML σε TIFF σε Java – Πλήρης Οδηγός Προγραμματισμού](./convert-html-to-tiff-in-java-complete-programming-guide/)
 Μάθετε πώς να μετατρέπετε HTML σε TIFF σε Java με έναν πλήρη προγραμματιστικό οδηγό βήμα‑βήμα.
+### [Μετατροπή HTML σε PNG – Οδηγός Μαζικής Εξαγωγής για Java](./convert-html-to-png-batch-export-guide-for-java/)
+Μάθετε πώς να εξάγετε μαζικά HTML σε PNG με το Aspose.HTML for Java – βήμα‑βήμα οδηγός για αυτοματοποιημένη επεξεργασία.
+### [Ορισμός DPI κατά τη μετατροπή HTML σε PNG – Πλήρης οδηγός Aspose HTML](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+Μάθετε πώς να ορίζετε το DPI κατά τη μετατροπή HTML σε PNG με το Aspose.HTML for Java. Οδηγός βήμα‑βήμα για υψηλής ποιότητας εικόνες.
 ### [Μετατροπή HTML σε WebP – Πλήρης Οδηγός Java με Aspose.HTML](./convert-html-to-webp-complete-java-guide-with-aspose-html/)
 ### [Μετατροπή HTML σε WebP – Πλήρης Οδηγός Java](./convert-html-to-webp-complete-java-guide/)
 ### [Δημιουργία HTML Banner και Απόδοση σε PNG – Πλήρης Οδηγός Java](./create-html-banner-and-render-to-png-full-java-guide/)
@@ -188,6 +196,14 @@ weight: 24
 ### [Δημιουργία animated gif από SVG – Οδηγός βήμα‑βήμα Java](./create-animated-gif-from-svg-step-by-step-java-guide/)
 ### [Δημιουργία PNG από HTML – Πλήρης Οδηγός Java με Προσαρμοσμένη Ανάλυση](./create-png-from-html-complete-java-guide-with-custom-resolut/)
 ### [Πώς να μετατρέψετε SVG σε AVIF με Java – Οδηγός βήμα‑βήμα](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
+
+### [Μετατροπή HTML σε WebP σε Java – Πλήρης Οδηγός Βήμα‑βήμα](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+
+### [Μετατροπή SVG σε WebP – Πλήρης Οδηγός Java για Κινούμενα SVG](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+### [Απόδοση HTML σε εικόνα σε Java – Πλήρης οδηγός Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
+
+### [Πώς να μετατρέψετε SVG σε PNG σε Java χρησιμοποιώντας το Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+Μετατρέψτε SVG σε PNG σε Java με το Aspose HTML. Μάθετε πώς να εξάγετε SVG ως PNG, να αποθηκεύετε SVG ως PNG και να διαχειρίζεστε τη μετατροπή σε λίγες γραμμές.
 
 ## Συχνές Ερωτήσεις
 

@@ -41,12 +41,6 @@ Aspose.HTML for Java kullanarak CSS dosyalarını nasıl okuyacağınızı ve an
 Bu eğitimde, Java kullanarak HTML dosyasını yükleyip CSS seçicileriyle başlıkları nasıl çıkaracağınızı öğrenin.
 ### [Java ile HTML Ayrıştırma: CSS Özelliğini Çıkar ve Yazı Boyutunu Al](./parse-html-with-java-extract-css-property-and-get-font-size/)
 
-
-
-
-
-
-
 ### [Get Computed Style Java – HTML'den Arka Plan Rengini Çıkar](./get-computed-style-java-extract-background-color-from-html/)
 Aspose.HTML for Java kullanarak bir HTML öğesinin hesaplanmış stilinden arka plan rengini nasıl alacağınızı öğrenin.
 
@@ -126,8 +120,19 @@ Aspose.HTML for Java ile CSS'i nasıl kullanacağınızı, HTML'i nasıl yükley
 
 ### [Java’da Element Hesaplanmış Stili – Tam Aspose.HTML Kılavuzu](./element-computed-style-in-java-complete-aspose-html-guide/)
 Aspose.HTML for Java ile bir elementin hesaplanmış stilini alıp incelemeyi adım adım öğrenin.
-{{< /blocks/products/pf/tutorial-page-section >}}
+### [Java’da Hesaplanmış Stili Al – Aspose.HTML ile CSS Grid Hata Ayıklama](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Aspose.HTML for Java kullanarak bir öğenin hesaplanmış stilini alıp CSS Grid düzeninizi hata ayıklamayı öğrenin.
+### [Java’da Element Görüntüleme Değerini Al – Aspose HTML Sandbox Kılavuzu](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Aspose.HTML for Java kullanarak bir öğenin display (görünürlük) değerini almayı ve analiz etmeyi öğrenin.
+### [Java’da bir HTML öğesinden CSS nasıl alınır – Tam Kılavuz](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Aspose.HTML for Java kullanarak bir HTML öğesinin CSS stilini programatik olarak nasıl alacağınızı adım adım öğrenin.
 
+### [Java’da Aspose.HTML ile HTML’den CSS Okuma](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Aspose.HTML for Java kullanarak HTML'den CSS stillerini nasıl okuyacağınızı öğrenin.
+
+### [Java’da CSS’i okuyup bir HTML dosyasından arka plan rengini çıkarmak](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Java’da CSS nasıl okunur ve bir öğenin arka plan rengi nasıl çıkarılır. HTML dosyasını nasıl ayrıştırılır, öğenin stilini nasıl alınır ve arka plan rengi nasıl okunur.
+{{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

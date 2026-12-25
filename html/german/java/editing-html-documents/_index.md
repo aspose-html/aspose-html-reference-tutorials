@@ -70,7 +70,6 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java ein Kind-Element zum Body hinzuf
 ### [Ändern Sie den h1-Text in MHTML mit Java – Vollständige Schritt‑für‑Schritt‑Anleitung](./change-h1-text-in-mhtml-with-java-full-step-by-step-guide/)
 Erfahren Sie, wie Sie den h1-Text in MHTML-Dateien mit Aspose.HTML für Java ändern – detaillierte Schritt‑für‑Schritt‑Anleitung.
 ### [Neues HTML-Element mit Java erstellen – Vollständige Aspose.HTML-Anleitung](./create-new-html-element-with-java-full-aspose-html-guide/)
-Erfahren Sie, wie Sie mit Aspose.HTML für Java ein neues HTML-Element erstellen – Schritt-für-Schritt-Anleitung.
 ### [Entfernen Sie Skripte aus HTML in Java – Komplettanleitung](./how-to-remove-scripts-from-html-in-java-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java alle Skripte aus HTML-Dateien entfernen – Schritt-für-Schritt-Anleitung.
 ### [Wie man HTML hervorhebt – Text suchen & mit <mark> ersetzen](./how-to-highlight-html-search-text-replace-with-mark/)
@@ -82,8 +81,16 @@ Entdecken Sie, wie Sie mit Aspose.HTML für Java HTML extrahieren, Text auslesen
 Erfahren Sie, wie Sie mit Aspose.HTML für Java Elementattribute aus SVGs auswählen und per XPath abfragen – Schritt für Schritt.
 ### [JavaScript in HTML mit Aspose.HTML für Java ausführen – Vollständige Anleitung](./run-javascript-in-html-with-aspose-html-for-java-full-guide/)
 Erfahren Sie, wie Sie JavaScript in HTML-Dokumenten mit Aspose.HTML für Java ausführen – Schritt-für-Schritt-Anleitung.
-### [Wie man Links in Java in einem neuen Tab öffnet](./how-to-open-links-in-a-new-tab-with-java/)
-Erfahren Sie, wie Sie mit Java Links in einem neuen Tab öffnen.
+### [HTML-Vorlage laden in Java – Vollständige Aspose.HTML-Anleitung](./load-html-template-java-complete-aspose-html-guide/)
+Lernen Sie, wie Sie mit Aspose.HTML für Java HTML-Vorlagen laden und anpassen – ein umfassendes Schritt-für-Schritt-Tutorial.
+### [Wie man die Hintergrundfarbe mit JavaScript in Java ändert](./how-to-change-background-color-javascript-using-java/)
+Erfahren Sie, wie Sie mit Aspose.HTML für Java die Hintergrundfarbe per JavaScript ändern.
+
+### [Wie man das DOM mit Java und Aspose.HTML manipuliert](./how-to-manipulate-dom-with-java-using-aspose-html/)
+Erfahren Sie, wie Sie das DOM mit Java manipulieren und JavaScript in Java ausführen können, um dynamische HTML‑Verarbeitung mit Aspose.HTML durchzuführen.
+
+### [Wie man Links mit Java in einem neuen Tab öffnet](./how-to-open-links-in-a-new-tab-with-java/)
+Lernen Sie, wie Sie Links in einem neuen Tab öffnen, indem Sie HTML in Java parsen, externe Links finden und `target="_blank"` hinzufügen.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

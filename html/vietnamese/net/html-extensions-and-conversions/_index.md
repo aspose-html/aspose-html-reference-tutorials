@@ -41,6 +41,10 @@ Aspose.HTML for .NET không chỉ là một thư viện; mà còn là một côn
 
 ### [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](./convert-html-to-pdf/)
 Chuyển đổi HTML sang PDF dễ dàng với Aspose.HTML cho .NET. Làm theo hướng dẫn từng bước của chúng tôi và giải phóng sức mạnh của việc chuyển đổi HTML sang PDF.
+
+### [Cách chuyển đổi HTML sang PDF trong C# bằng Aspose.HTML](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong C# bằng thư viện Aspose.HTML.
+
 ### [Tạo PDF từ URL – Hướng dẫn C# đầy đủ](./create-pdf-from-url-complete-c-guide/)
 Hướng dẫn chi tiết cách tạo PDF từ URL bằng C# và Aspose.HTML, bao gồm các bước cấu hình và ví dụ mã nguồn.
 ### [Aspose HTML sang PDF trong C# – Hướng dẫn đầy đủ với tệp ZIP](./aspose-html-to-pdf-in-c-complete-guide-with-zip-archive/)
@@ -59,8 +63,6 @@ Chuyển đổi nhanh URL thành PDF chỉ với một dòng mã bằng Aspose.H
 Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong C# bằng Aspose, bao gồm các bước thực hiện và tùy chọn tùy chỉnh.
 ### [Tạo PDF từ HTML trong C# – Nhúng phông chữ & Chuyển đổi sang PDF](./create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/)
 Hướng dẫn chi tiết cách nhúng phông chữ khi tạo PDF từ HTML trong C# bằng Aspose.HTML, đảm bảo nội dung hiển thị chính xác.
-### [Tạo PDF từ HTML trong C# – Hướng dẫn chi tiết từng bước](./create-pdf-from-html-in-c-complete-step-by-step-guide/)
-Hướng dẫn chi tiết cách tạo PDF từ HTML bằng C# và Aspose.HTML, bao gồm các bước thực hiện, ví dụ mã và tùy chọn cấu hình.
 ### [Chuyển đổi HTML sang PDF với Aspose – Hướng dẫn từng bước](./convert-html-to-pdf-with-aspose-step-by-step-guide/)
 Hướng dẫn chi tiết từng bước để chuyển đổi HTML sang PDF bằng Aspose, tối ưu hoá quy trình và nâng cao hiệu quả phát triển.
 ### [Hướng dẫn HTML sang PDF – Chuyển đổi HTML sang PDF với Aspose](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/)
@@ -71,6 +73,12 @@ Chuyển đổi HTML sang PDF trong .NET bằng C#. Hướng dẫn chi tiết t�
 Hướng dẫn chi tiết cách chuyển đổi HTML thành PDF trong C# bằng Aspose.HTML, bao gồm các bước cấu hình và mã mẫu.
 ### [Chuyển đổi HTML sang PDF trong C# – Hướng dẫn đầy đủ với mẹo làm rõ văn bản](./convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/)
 Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong C# cùng các mẹo cải thiện độ rõ nét của văn bản.
+### [Render HTML sang PDF trong C# – Hướng dẫn đầy đủ Aspose.HTML](./render-html-to-pdf-in-c-full-aspose-html-guide/)
+Hướng dẫn chi tiết cách kết xuất HTML sang PDF bằng C# và Aspose.HTML, bao gồm các bước, ví dụ mã và tùy chọn cấu hình.
+### [Chuyển đổi HTML sang PDF – Hướng dẫn C# đầy đủ với tùy chỉnh Rendering](./convert-html-to-pdf-complete-c-guide-with-custom-rendering/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF trong .NET bằng C#, bao gồm tùy chỉnh quá trình render để đạt kết quả tối ưu.
+### [Chuyển đổi HTML sang PDF trong C# – thiết lập kiểu phông chữ bằng mã](./convert-html-to-pdf-in-c-set-font-style-programmatically/)
+Thiết lập kiểu phông chữ khi chuyển đổi HTML sang PDF bằng C# và Aspose.HTML.
 ### [Chuyển đổi EPUB sang hình ảnh trong .NET với Aspose.HTML](./convert-epub-to-image/)
 Tìm hiểu cách chuyển đổi EPUB sang hình ảnh bằng Aspose.HTML cho .NET. Hướng dẫn từng bước với các ví dụ về mã và tùy chọn có thể tùy chỉnh.
 ### [Chuyển đổi EPUB sang PDF trong .NET với Aspose.HTML](./convert-epub-to-pdf/)
@@ -143,18 +151,20 @@ Hướng dẫn chi tiết cách tạo PDF từ HTML trong .NET bằng Aspose, ba
 Hướng dẫn chi tiết tạo PDF từ HTML trong .NET bằng Aspose.HTML, bao gồm các bước thực hiện và ví dụ mã đầy đủ.
 ### [Tạo PDF từ HTML – Hướng dẫn C# đầy đủ với khử răng cưa](./create-pdf-from-html-full-c-guide-with-antialiasing/)
 Hướng dẫn chi tiết cách tạo PDF từ HTML trong C# với khử răng cưa, bao gồm ví dụ mã và các tùy chọn cấu hình.
+### [Tạo PDF từ HTML trong C# – Hướng dẫn lập trình đầy đủ](./create-pdf-from-html-in-c-complete-programming-guide/)
+Hướng dẫn lập trình chi tiết, đầy đủ các bước tạo PDF từ HTML trong C# bằng Aspose.HTML.
 ### [Lưu HTML dưới dạng ZIP – Hướng dẫn C# hoàn chỉnh](./save-html-as-zip-complete-c-tutorial/)
 Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP bằng Aspose.HTML cho .NET với C#.
+### [Lưu HTML dưới dạng ZIP trong C# – hướng dẫn từng bước](./save-html-as-zip-in-c-step-by-step-guide/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP bằng C# và Aspose.HTML cho .NET.
 ### [Lưu HTML thành ZIP trong C# – Ví dụ Toàn bộ trong Bộ nhớ](./save-html-to-zip-in-c-complete-in-memory-example/)
 Hướng dẫn lưu tài liệu HTML vào tệp ZIP trong C# bằng Aspose.HTML, sử dụng bộ nhớ tạm và không tạo file tạm trên đĩa.
 ### [Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi HTML thành tệp ZIP từ bộ nhớ](./custom-resource-handler-in-c-convert-html-to-zip-archive-fro/)
 Hướng dẫn tạo trình xử lý tài nguyên tùy chỉnh trong C# để chuyển đổi HTML thành tệp ZIP trực tiếp trong bộ nhớ.
 ### [Xử lý tài nguyên tùy chỉnh trong C# – Hướng dẫn chuyển đổi HTML sang ZIP](./custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 Hướng dẫn chi tiết cách sử dụng Custom Resource Handler trong C# để chuyển đổi HTML thành tệp ZIP bằng Aspose.HTML.
-### [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn chi tiết từng bước](./convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-Chuyển đổi HTML sang PDF nhanh chóng với Aspose.HTML cho .NET. Hướng dẫn chi tiết từng bước giúp bạn thực hiện dễ dàng.
-### [Tạo tệp zip C# – Hướng dẫn từng bước để nén HTML trong bộ nhớ](./create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/)
-Hướng dẫn chi tiết cách tạo file zip trong C# để nén HTML trực tiếp trong bộ nhớ.
+### [Cách lưu HTML dưới dạng ZIP bằng Aspose.HTML trong C#](./how-to-save-html-as-zip-archive-using-aspose-html-in-c/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP trong C# bằng Aspose.HTML, bao gồm các bước cấu hình và ví dụ mã nguồn.
 ### [Chuyển đổi HTML sang ZIP trong C# – Hướng dẫn toàn diện](./convert-html-to-zip-in-c-complete-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tài liệu HTML thành file ZIP trong C# bằng Aspose.HTML, bao gồm các bước và tùy chọn cấu hình.
 ### [Lưu HTML dưới dạng ZIP trong C# – Hướng dẫn chi tiết từng bước](./save-html-as-zip-in-c-complete-step-by-step-guide/)
@@ -166,7 +176,6 @@ Hướng dẫn chi tiết cách lưu tài liệu HTML vào tệp ZIP trong C# b�
 ### [Aspose HTML Save Options: Lưu HTML vào Stream trong C#](./aspose-html-save-options-save-html-to-stream-in-c/)
 Hướng dẫn cách sử dụng Aspose.HTML để lưu HTML trực tiếp vào stream trong C#.
 ### [Cách sử dụng handler trong Aspose.HTML – Tải HTML, Lưu dưới dạng ZIP](./how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-Hướng dẫn chi tiết cách sử dụng handler trong Aspose.HTML để tải tài liệu HTML và lưu lại dưới dạng tệp ZIP.
 ### [Tạo tài liệu HTML và lưu dưới dạng zip – Hướng dẫn C# hoàn chỉnh](./create-html-document-and-save-as-zip-complete-c-guide/)
 Hướng dẫn chi tiết cách tạo tài liệu HTML và lưu nó dưới dạng tệp ZIP bằng C# và Aspose.HTML cho .NET.
 ### [Trình xử lý tài nguyên tùy chỉnh trong C# – Tải HTML và Lưu dưới dạng ZIP](./custom-resource-handler-in-c-load-html-and-save-as-zip/)
@@ -224,12 +233,62 @@ Hướng dẫn chi tiết cách sử dụng ZipHandler để nén trang web thà
 Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP bằng Aspose.HTML cho .NET, bao gồm ví dụ mã và tùy chọn cấu hình.
 ### [Chuyển đổi HTML sang ZIP trong C# – Hướng dẫn chi tiết từng bước](./convert-html-to-zip-in-c-complete-step-by-step-guide/)
 Hướng dẫn chi tiết cách chuyển đổi HTML thành tệp ZIP trong C# bằng Aspose.HTML, bao gồm ví dụ mã và các tùy chọn cấu hình.
+### [Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi HTML sang Stream](./custom-resource-handler-in-c-convert-html-to-stream/)
+Hướng dẫn cách tạo trình xử lý tài nguyên tùy chỉnh trong C# để chuyển đổi HTML thành luồng dữ liệu bằng Aspose.HTML.
+### [Lưu HTML thành ZIP trong C# – Hướng dẫn đầy đủ về lưu trữ tùy chỉnh](./save-html-as-zip-in-c-complete-guide-to-custom-storage/)
+Hướng dẫn chi tiết cách lưu HTML vào tệp ZIP trong C# với tùy chọn lưu trữ tùy chỉnh, bao gồm ví dụ mã và cấu hình.
+### [Lưu HTML thành ZIP với Aspose.HTML – Hướng dẫn C# hoàn chỉnh](./save-html-as-zip-with-aspose-html-complete-c-guide/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP bằng Aspose.HTML trong C#, bao gồm các tùy chọn và ví dụ mã.
+### [Chuyển đổi tệp HTML cục bộ sang PDF với C# – hướng dẫn từng bước](./convert-local-html-file-to-pdf-with-c-step-by-step-guide/)
+Hướng dẫn chi tiết cách chuyển đổi tệp HTML cục bộ sang PDF bằng C# và Aspose.HTML, bao gồm các bước và ví dụ mã.
+### [Cách bật khử răng cưa trong chuyển đổi Aspose HTML sang PDF (C#)](./how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/)
+Hướng dẫn bật khử răng cưa trong quá trình chuyển đổi HTML sang PDF bằng Aspose.HTML cho .NET (C#).
+### [Lưu HTML thành ZIP với Aspose – Hướng dẫn đầy đủ](./save-html-to-zip-with-aspose-complete-guide/)
+Hướng dẫn chi tiết cách lưu HTML thành tệp ZIP bằng Aspose.HTML cho .NET, bao gồm ví dụ mã và tùy chọn cấu hình.
+### [Chuyển đổi HTML sang PDF trong C# – Hướng dẫn đầy đủ Aspose](./convert-html-to-pdf-in-c-complete-aspose-guide/)
+Hướng dẫn chi tiết cách chuyển đổi HTML sang PDF bằng C# sử dụng Aspose.HTML, bao gồm ví dụ mã và các tùy chọn cấu hình.
+### [Tạo PDF từ HTML trong C# – Hướng dẫn đầy đủ từng bước](./create-pdf-from-html-in-c-complete-step-by-step-guide/)
+Hướng dẫn chi tiết toàn bộ quy trình tạo PDF từ HTML trong C# bằng Aspose.HTML, bao gồm các bước và tùy chọn cấu hình.
+### [Kết xuất HTML sang PDF trong C# – Cải thiện chất lượng văn bản PDF](./render-html-to-pdf-in-c-improve-pdf-text-quality/)
+Cải thiện chất lượng văn bản khi chuyển đổi HTML sang PDF bằng C# và Aspose.HTML. Hướng dẫn chi tiết các bước tối ưu.
+
+### [Kết xuất HTML sang PDF trong C# – hướng dẫn chuyển đổi chuỗi HTML thành PDF](./render-html-to-pdf-in-c-html-string-to-pdf-guide/)
+Hướng dẫn chi tiết cách chuyển đổi chuỗi HTML thành tệp PDF trong C# bằng Aspose.HTML, bao gồm ví dụ mã và các tùy chọn cấu hình.
+### [Cách lưu HTML thành ZIP – Hướng dẫn đầy đủ Aspose.HTML](./how-to-save-html-as-zip-complete-aspose-html-guide/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP bằng Aspose.HTML, bao gồm ví dụ mã và tùy chọn cấu hình.
+### [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn chi tiết từng bước](./convert-html-to-pdf-with-aspose-html-complete-step-by-step-g/)
+Hướng dẫn chi tiết từng bước để chuyển đổi HTML sang PDF bằng Aspose.HTML cho .NET, bao gồm mã mẫu và các tùy chọn cấu hình.
+### [Tạo tài liệu từ HTML – Hướng dẫn đầy đủ để xuất HTML có hình ảnh và lưu dưới dạng ZIP](./create-document-from-html-full-guide-to-export-html-with-ima/)
+Hướng dẫn chi tiết cách tạo tài liệu HTML, xuất ra với hình ảnh và lưu dưới dạng tệp ZIP bằng Aspose.HTML cho .NET.
+### [Trình xử lý tài nguyên tùy chỉnh trong C# – Cách tạo ZIP của HTML](./custom-resource-handler-in-c-how-to-create-zip-of-html/)
+Hướng dẫn chi tiết cách tạo trình xử lý tài nguyên tùy chỉnh trong C# để nén HTML thành tệp ZIP bằng Aspose.HTML.
+### [Chuyển đổi HTML sang ZIP với Aspose.HTML – Hướng dẫn C# hoàn chỉnh](./convert-html-to-zip-with-aspose-html-complete-c-guide/)
+Hướng dẫn chi tiết cách nén HTML thành tệp ZIP bằng Aspose.HTML trong C#, bao gồm ví dụ mã và tùy chọn cấu hình.
+### [Lưu HTML thành ZIP với Aspose.HTML – hướng dẫn đầy đủ](./save-html-to-zip-with-aspose-html-complete-guide/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML vào tệp ZIP bằng Aspose.HTML trong .NET, bao gồm ví dụ mã và tùy chọn cấu hình.
+### [Cách lưu HTML thành gói ZIP bằng Aspose.HTML trong C#](./how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML thành gói ZIP bằng Aspose.HTML trong C#.
+### [Cách chuyển đổi HTML thành byte trong C# bằng Aspose.Html](./how-to-convert-html-to-bytes-in-c-using-aspose-html/)
+Hướng dẫn chi tiết cách chuyển đổi HTML thành mảng byte trong C# sử dụng Aspose.Html.
+### [Lưu HTML dưới dạng ZIP với Aspose.HTML trong C#](./save-html-as-zip-with-aspose-html-in-c/)
+Hướng dẫn chi tiết cách lưu tài liệu HTML thành tệp ZIP trong C# bằng Aspose.HTML, bao gồm các bước và ví dụ mã.
+### [Lưu HTML dưới dạng ZIP trong C# – Hướng dẫn chi tiết từng bước](./how-to-save-html-as-zip-with-aspose-html-in-c/)
+### [Chuyển đổi HTML sang PDF với phông chữ in đậm‑nghiêng bằng Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
+Chuyển đổi HTML sang PDF với phông chữ in đậm và nghiêng bằng Aspose.HTML.
 
 ## Phần kết luận
 
 Tóm lại, phần mở rộng và chuyển đổi HTML là những yếu tố thiết yếu của phát triển web hiện đại. Aspose.HTML cho .NET đơn giản hóa quy trình và giúp các nhà phát triển ở mọi cấp độ có thể tiếp cận. Bằng cách làm theo hướng dẫn của chúng tôi, bạn sẽ tiến gần đến mục tiêu trở thành một nhà phát triển web thành thạo với bộ kỹ năng rộng.
 
 Vậy, bạn còn chờ gì nữa? Hãy bắt đầu hành trình thú vị này để khám phá các tiện ích mở rộng và chuyển đổi HTML bằng Aspose.HTML cho .NET. Các dự án phát triển web của bạn sẽ không bao giờ giống nhau!
+### [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn chi tiết từng bước](./convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+Chuyển đổi HTML sang PDF nhanh chóng bằng Aspose.HTML. Tìm hiểu cách lưu HTML dưới dạng PDF, bật khử răng cưa subpixel và tạo PDF với phông chữ trong C#.
+### [Tạo file zip C# – Hướng dẫn từng bước để nén HTML trong bộ nhớ](./create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/)
+Tạo tệp zip C# nhanh chóng và học cách chuyển đổi HTML sang zip, lưu HTML vào zip, và ghi tệp zip dưới dạng byte với Aspose.HTML.
+
+### [Cách lưu HTML dưới dạng zip bằng Aspose.HTML trong C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
+Lưu HTML dưới dạng zip với Aspose.HTML trong C#. Học cách tạo zip từ HTML và xuất HTML ra tệp zip trong vài bước rõ ràng.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

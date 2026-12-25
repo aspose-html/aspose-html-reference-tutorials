@@ -1,0 +1,7 @@
+Title: How to create and save html document with Aspose.HTML in C#
+Slug: how-to-create-and-save-html-document-with-aspose-html-in-c
+Category: creating-managing-html-documents
+ProcessedDate: 2026-12-19T17:08:13.872382
+SourceRepo: AI Search API
+Keywords: create and save html document
+PRNumber: 342

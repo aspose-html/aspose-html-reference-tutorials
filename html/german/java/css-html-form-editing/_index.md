@@ -42,16 +42,12 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS aus HTML-Dokumenten extrahie
 Erfahren Sie, wie Sie mit Aspose.HTML für Java Elemente anhand ihrer CSS‑Klasse auswählen und verarbeiten – Schritt‑für‑Schritt‑Anleitung.
 ### [Wie man CSS in Java liest – Komplett‑Anleitung mit Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS-Dateien programmgesteuert lesen und verarbeiten – Schritt‑für‑Schritt‑Anleitung.
-### [HTML mit Java parsen: CSS-Eigenschaft extrahieren und Schriftgröße ermitteln](./parse-html-with-java-extract-css-property-and-get-font-size/)
-Lernen Sie, wie Sie mit Aspose.HTML für Java HTML analysieren, CSS-Eigenschaften auslesen und die Schriftgröße von Elementen bestimmen.
-### [Wie man HTML in Java abfragt – HTML laden, CSS-Selektor verwenden und Überschriften extrahieren](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
-Erfahren Sie, wie Sie mit Aspose.HTML für Java HTML laden, CSS-Selektoren nutzen und Überschriften programmgesteuert extrahieren.
-
-
-
-
-
-
+### [HTML mit Java parsen: CSS‑Eigenschaft extrahieren und Schriftgröße ermitteln](./parse-html-with-java-extract-css-property-and-get-font-size/)
+Lernen Sie, wie Sie mit Aspose.HTML für Java HTML analysieren, CSS‑Eigenschaften auslesen und die Schriftgröße von Elementen bestimmen.
+### [Wie man HTML in Java abfragt – HTML laden, CSS‑Selektor verwenden und Überschriften extrahieren](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
+Erfahren Sie, wie Sie mit Aspose.HTML für Java HTML laden, CSS‑Selektoren nutzen und Überschriften programmgesteuert extrahieren.
+### [Wie man CSS aus HTML mit Aspose.HTML in Java liest](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS aus einer HTML‑Datei auslesen und verarbeiten können – Schritt‑für‑Schritt‑Anleitung.
 
 ### [Ermitteln des berechneten Stils in Java – Hintergrundfarbe aus HTML extrahieren](./get-computed-style-java-extract-background-color-from-html/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten Stil eines Elements auslesen und die Hintergrundfarbe aus HTML extrahieren.
@@ -64,7 +60,7 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten Stil eines Eleme
 
 ### [Ermitteln des berechneten Stils eines Elements in Java – Vollständige Schritt‑für‑Schritt‑Anleitung](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Lernen Sie, wie Sie mit Aspose.HTML für Java den berechneten CSS‑Stil eines Elements ermitteln und nutzen – ein vollständiger Leitfaden.
-### [Wie man getComputedStyle in Java verwendet – Hintergrundfarbe und weitere CSS-Eigenschaften extrahieren](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
+### [Wie man getComputedStyle in Java verwendet – Hintergrundfarbe und weitere CSS‑Eigenschaften extrahieren](./how-to-use-getcomputedstyle-in-java-extract-background-color/)
 Lernen Sie, wie Sie mit Aspose.HTML für Java getComputedStyle nutzen, um Hintergrundfarbe und weitere CSS‑Eigenschaften programmgesteuert zu ermitteln.
 ### [HTML in Java abfragen – Elemente auswählen, nach Attribut filtern und Textinhalt erhalten](./how-to-query-html-in-java-select-elements-filter-by-attribut/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java HTML‑Dokumente abfragen, Elemente nach Attribut filtern und deren Textinhalt extrahieren.
@@ -128,9 +124,18 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java den CSS‑Hintergrund einer Seit
 Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS laden, HTML einlesen, Links zählen und XPath‑Ausdrücke auswerten.
 ### [Element berechneter Stil in Java – Komplett‑Anleitung](./element-computed-style-in-java-complete-aspose-html-guide/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten Stil von Elementen auslesen und nutzen – Schritt‑für‑Schritt‑Anleitung.
+### [Berechneten Stil in Java abrufen – CSS‑Grid debuggen mit Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Lernen Sie, wie Sie mit Aspose.HTML den berechneten CSS‑Stil auslesen und CSS‑Grids effektiv debuggen können.
+### [Anzeige‑Wert des Elements in Java abrufen – Aspose HTML Sandbox‑Leitfaden](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Erfahren Sie, wie Sie mit Aspose.HTML den Anzeigewert eines Elements in Java auslesen – Schritt‑für‑Schritt‑Anleitung.
+### [Wie man CSS von einem HTML-Element in Java abruft – Komplett‑Anleitung](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Erfahren Sie, wie Sie mit Aspose.HTML für Java das CSS eines HTML-Elements programmgesteuert auslesen und nutzen.
+
+### [Wie man CSS liest und die Hintergrundfarbe aus einer HTML‑Datei in Java extrahiert](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Wie man CSS in Java ausliest und die Hintergrundfarbe eines Elements extrahiert. Lernen Sie, eine HTML‑Datei zu parsen, den Stil eines Elements zu erhalten und die Hintergrundfarbe zu lesen.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

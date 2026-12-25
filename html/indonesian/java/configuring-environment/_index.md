@@ -116,9 +116,6 @@ Pelajari cara mengkonfigurasi Runtime Service di Aspose.HTML untuk Java untuk me
 ### [Implement Sandboxing in Aspose.HTML for Java](./implement-sandboxing/)
 Pelajari cara menerapkan sandboxing di Aspose.HTML untuk Java untuk mengontrol eksekusi skrip secara aman dalam dokumen HTML Anda dan mengonversinya ke PDF.
 
-### [Cara Membuat Lingkungan Sandbox untuk Rendering HTML di Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
-Pelajari cara membuat lingkungan sandbox untuk merender HTML secara aman di Java menggunakan Aspose.HTML.
-
 ### [Membuat Sandbox Aspose HTML – Panduan Lengkap Java](./create-aspose-html-sandbox-complete-java-guide/)
 Pelajari cara membuat sandbox Aspose HTML secara menyeluruh di Java untuk mengamankan proses konversi HTML ke PDF.
 
@@ -133,12 +130,17 @@ Pelajari cara mengatur User Agent pada Aspose.HTML untuk Java saat merender HTML
 ### [Ekstrak judul dari HTML di Java – Panduan Sandbox Lengkap](./extract-title-from-html-in-java-complete-sandbox-guide/)
 ### [Cara Mengatur DPI di Aspose.HTML Sandbox – Panduan Java Lengkap](./how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/)
 ### [Cara Menggunakan Sandbox – Atur User Agent & Dapatkan Ukuran Viewport](./how-to-use-sandbox-set-user-agent-get-viewport-size/)
+### [Atur agen pengguna khusus dan dimensi layar di Aspose.HTML untuk Java](./set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/)
+Pelajari cara mengatur user agent khusus dan ukuran layar untuk konversi HTML yang akurat.
 
 ---
 
 **Terakhir Diperbarui:** 2025-12-03  
 **Diuji Dengan:** Aspose.HTML for Java 24.12 (terbaru)  
 **Penulis:** Aspose
+
+### [Cara membuat lingkungan sandbox untuk rendering HTML di Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Buat lingkungan sandbox di Java dan atur ukuran viewport untuk merender HTML. Pelajari cara memuat file HTML dengan aman menggunakan kode langkah demi langkah.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

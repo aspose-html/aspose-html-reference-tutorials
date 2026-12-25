@@ -71,6 +71,8 @@ Learn how to create an HTML document in C# using Aspose.HTML with a clear, step�
 Comprehensive guide to creating HTML documents using Aspose.HTML for .NET, with step-by-step examples and best practices.
 ### [Create Font Bold Italic in C# – Complete Guide](./create-font-bold-italic-in-c-complete-guide/)
 Learn how to apply bold and italic fonts in HTML using Aspose.HTML for .NET with C# examples.
+### [Create HTML Document Memory with Aspose.HTML – Complete Guide](./create-html-document-memory-with-aspose-html-complete-guide/)
+Learn how to create an HTML document directly in memory using Aspose.HTML for .NET with comprehensive examples and best practices.
 ### [Create HTML from String in C# – Custom Resource Handler Guide](./create-html-from-string-in-c-custom-resource-handler-guide/)
 Learn how to generate HTML from a string using a custom resource handler in C# with Aspose.HTML for .NET.
 ### [Make Text Bold Italic in C# – Quick Guide to Styling HTML](./make-text-bold-italic-in-c-quick-guide-to-styling-html/)
@@ -105,6 +107,8 @@ Learn how to create HTML with styled text in C# using Aspose.HTML, featuring ste
 Learn how to set the innerHTML of a span element using Aspose.HTML in C#. Step-by-step guide with code examples.
 ### [Change Paragraph Style in C# – Complete Aspose.HTML Guide](./change-paragraph-style-in-c-complete-aspose-html-guide/)
 Learn how to modify paragraph styles programmatically using Aspose.HTML for .NET in C#. Step-by-step guide with examples.
+### [Create HTML Document in C# – Complete Programming Guide](./create-html-document-in-c-complete-programming-guide/)
+Learn how to create HTML documents in C# using Aspose.HTML with a step-by-step programming guide.
 
 ## Conclusion
 

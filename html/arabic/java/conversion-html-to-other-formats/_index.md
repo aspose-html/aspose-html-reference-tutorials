@@ -22,7 +22,7 @@ weight: 25
 - **هل يمكنني تحويل SVG إلى صورة باستخدام Java؟** نعم – يدعم Aspose.HTML تحويل SVG إلى PNG/JPEG.  
 - **هل يدعم التحويل من Markdown إلى HTML؟** بالتأكيد، باستخدام نفس API الخاص بـ Aspose.HTML.  
 - **هل أحتاج إلى ترخيص للاستخدام في الإنتاج؟** يتطلب ترخيص تجاري للنشر غير التجريبي.  
-- **ما إصدارات Java المتوافقة؟** Java 8 وما بعدها مدعومة بالكامل.
+- **ما إصدارات Java المت compatibles؟** Java 8 وما بعدها مدعومة بالكامل.
 
 ## ما هو HTML to PDF Java؟
 تحويل HTML إلى PDF في بيئة Java يعني أخذ التعليمات البرمجية المصممة للويب وتحويلها إلى مستند مُرقّم وجاهز للطباعة. العملية تحافظ على تنسيق CSS والخطوط والتخطيط، وتنتج PDF بدقة بكسلية مثالية يمكن مشاركته أو طباعته أو أرشفته.
@@ -81,6 +81,7 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 
 ## التحويل - دروس تحويل HTML إلى صيغ أخرى
 ### [تحويل HTML إلى PDF](./convert-html-to-pdf/)
+### [كيفية تحويل HTML إلى PDF في Java باستخدام Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
 ### [تحويل HTML إلى PDF في Java – دليل كامل مع تضمين الخطوط](./convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 دليل شامل لتحويل HTML إلى PDF في Java مع تضمين الخطوط لضمان عرض النصوص بشكل صحيح.
 ### [تحويل HTML إلى PDF في Java – مثال سطر واحد](./convert-html-to-pdf-in-java-one-line-code-example/)
@@ -93,8 +94,14 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 تعلم كيفية تحويل عدة ملفات HTML إلى PDF في وقت واحد باستخدام Aspose.HTML for Java لزيادة الأداء.
 ### [إنشاء PDF بحجم A4 باستخدام Java – دليل كامل خطوة بخطوة](./create-pdf-a4-size-with-java-full-step-by-step-guide/)
 تعلم كيفية إنشاء ملف PDF بحجم A4 في Java خطوة بخطوة باستخدام Aspose.HTML.
-### [تحويل HTML إلى PDF مع Java – دليل الدفعات المتوازية](./convert-html-to-pdf-with-java-parallel-batch-guide/)
+### [تحويل HTML إلى PDF باستخدام Java – دليل الدفعات المتوازية](./convert-html-to-pdf-with-java-parallel-batch-guide/)
 تعلم كيفية تحويل ملفات HTML إلى PDF في Java باستخدام معالجة دفعات متوازية لزيادة السرعة والكفاءة.
+### [إنشاء PDF من HTML في Java – دليل Aspose.HTML الكامل](./create-pdf-from-html-in-java-full-aspose-html-guide/)
+دليل شامل لإنشاء ملفات PDF من HTML في Java باستخدام Aspose.HTML مع شرح كامل للخيارات والإعدادات.
+### [دروس HTML إلى PDF: تحويل HTML إلى PDF باستخدام Java](./html-to-pdf-tutorial-convert-html-to-pdf-with-java/)
+دليل شامل لتحويل HTML إلى PDF باستخدام Aspose.HTML في Java خطوة بخطوة.
+### [تحويل HTML إلى PDF باستخدام محول Aspose HTML في Java – دليل كامل](./convert-html-to-pdf-with-aspose-html-converter-in-java-compl/)
+دليل شامل لتحويل HTML إلى PDF باستخدام محول Aspose HTML في Java.
 ### [تحويل HTML إلى MHTML](./convert-html-to-mhtml/)
 حوّل HTML إلى MHTML بسهولة باستخدام Aspose.HTML for Java. اتبع دليلنا خطوة بخطوة لتحويل HTML إلى MHTML بكفاءة.
 ### [إنشاء ملف MHTML من HTML – دليل Java كامل](./create-mhtml-file-from-html-complete-java-guide/)
@@ -112,6 +119,7 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 تعلم كيفية تحويل ملفات Markdown إلى PDF في Java باستخدام Aspose.HTML خطوة بخطوة.
 ### [تحويل HTML إلى Markdown في Java – دليل برمجة كامل](./convert-html-to-markdown-in-java-complete-programming-guide/)
 دليل شامل يشرح كيفية تحويل HTML إلى Markdown في Java باستخدام Aspose.HTML خطوة بخطوة.
+### [تحويل Markdown إلى PDF في Java – دليل Aspose الكامل](./convert-markdown-to-pdf-in-java-complete-aspose-guide/)
 ### [تحويل SVG إلى صورة](./convert-svg-to-image/)
 ### [تحويل SVG إلى PDF](./convert-svg-to-pdf/)
 ### [تحويل SVG إلى XPS](./convert-svg-to-xps/)
@@ -119,6 +127,10 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 تعلم كيفية إنشاء ملفات PDF بحجم صفحة مخصص وتضمين الخطوط باستخدام Aspose.HTML for Java.
 ### [دمج الخطوط في PDF – دليل Java كامل باستخدام Aspose.HTML](./embed-fonts-in-pdf-complete-java-guide-using-aspose-html/)
 تعلم كيفية تضمين الخطوط داخل ملفات PDF في Java باستخدام Aspose.HTML لضمان عرض النصوص بشكل صحيح.
+### [تحويل HTML إلى PDF – تحويل HTML إلى PDF باستخدام Aspose HTML لـ Java](./html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-fo/)
+تعلم خطوة بخطوة كيفية تحويل ملفات HTML إلى PDF باستخدام مكتبة Aspose HTML في بيئة Java.
+### [كيفية تحويل ملف HTML إلى PDF في Java – دليل شامل](./how-to-convert-html-file-to-pdf-in-java-complete-guide/)
+تعلم كيفية تحويل ملف HTML إلى PDF في Java باستخدام Aspose.HTML خطوة بخطوة.
 ### [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة مع إعدادات حجم الصفحة](./convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 تعلم تحويل HTML إلى PDF في Java مع إعدادات حجم الصفحة خطوة بخطوة باستخدام Aspose.HTML.
 ### [دروس Aspose HTML PDF/A: تحويل HTML إلى PDF/A‑2b باستخدام Java](./aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/)
@@ -212,15 +224,23 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 ### [دروس HTML إلى PDF – تحويل HTML إلى PDF بسطر واحد باستخدام Java](./html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/)
 ### [إنشاء PDF من HTML باستخدام خيوط Java – دليل كامل](./create-pdf-from-html-with-java-threads-full-guide/)
 ### [html إلى pdf java: دليل كامل لتحويل صفحة الويب إلى PDF بسطر واحد](./html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/)
-تعلم كيفية تحويل صفحة ويب إلى PDF في Java باستخدام سطر واحد فقط من كود Aspose.HTML.
+تعلم كيفية تحويل صفحة ويب إلى PDF في Java باستخدام سطر واحد من الكود عبر Aspose.HTML.
+
 ### [كيفية ضغط PDF باستخدام Aspose HTML إلى PDF – دليل Java](./how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/)
 تعلم كيفية تقليل حجم ملف PDF باستخدام Aspose.HTML إلى PDF في Java مع إرشادات خطوة بخطوة.
+
 ### [تحويل HTML ديناميكي إلى PDF باستخدام Aspose HTML for Java](./convert-dynamic-html-pdf-with-aspose-html-for-java/)
 تعلم كيفية تحويل صفحات HTML الديناميكية إلى ملفات PDF باستخدام Aspose HTML for Java.
+
 ### [كيفية استخدام Aspose – تحويل دفعة HTML إلى PDF في Java](./how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 تعلم كيفية تحويل مجموعة من ملفات HTML إلى PDF دفعة واحدة باستخدام Aspose.HTML for Java.
+
+### [تحويل ملف HTML إلى PDF في Java – دليل خطوة بخطوة](./convert-html-file-to-pdf-in-java-step-by-step-guide/)
+دليل شامل يشرح كيفية تحويل ملف HTML إلى PDF في Java باستخدام Aspose.HTML خطوة بخطوة.
 ### [تحويل HTML إلى PDF في سطر واحد](./html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+### [تحويل HTML إلى PDF في سطر واحد](./html-to-pdf-tutorial-convert-html-to-pdf-in-one-line/)
 تعلم كيفية تحويل HTML إلى PDF في Java باستخدام سطر برمجي واحد فقط.
+### [كيفية متابعة درس HTML PDF في Java باستخدام Aspose.HTML](./how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/)
 ### [إنشاء PDF بحجم مخصص من HTML في Java – دليل كامل](./create-pdf-custom-size-from-html-in-java-full-guide/)
 تعلم كيفية إنشاء ملفات PDF بأحجام مخصصة من HTML باستخدام Aspose.HTML for Java خطوة بخطوة.
 ### [تحويل HTML إلى PDF باستخدام مجموعة الخيوط الثابتة في Java – دليل خطوة بخطوة](./convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
@@ -232,6 +252,7 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 تعلم كيفية حفظ HTML كملف PDF في Java باستخدام مجموعة الخيوط والقوالب لتحقيق أداء عالي وإدارة موارد فعّالة.
 ### [تحويل HTML إلى PDF: تحويل صفحات الويب إلى PDF باستخدام Java](./html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 ### [تعيين حجم صفحة PDF في Java – دليل كامل لتحويل HTML إلى PDF](./set-pdf-page-size-in-java-complete-html-to-pdf-guide/)
+
 ### [تعيين حجم صفحة PDF باستخدام Aspose HTML – دليل Java كامل](./set-pdf-page-size-with-aspose-html-full-java-guide/)
 تعلم كيفية ضبط حجم صفحة PDF أثناء التحويل باستخدام Aspose.HTML في Java خطوة بخطوة.
 ### [كيفية تعيين الإزاحة عند تحويل HTML إلى Markdown في Java](./how-to-set-offset-when-converting-html-to-markdown-in-java/)
@@ -262,12 +283,41 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 دليل شامل يشرح خطوة بخطوة كيفية تحويل ملفات HTML إلى PDF باستخدام Aspose.HTML for Java.
 ### [تحويل HTML إلى PDF في Java – دليل التحويل المتوازي للدفعات](./convert-html-to-pdf-in-java-parallel-batch-conversion-guide/)
 تعلم كيفية تحويل عدة ملفات HTML إلى PDF في Java بشكل متوازي لزيادة الأداء وتقليل وقت المعالجة.
-### [دروس HTML إلى PDF – محول Aspose في سطر واحد](./html-to-pdf-tutorial-one-line-aspose-converter/)
+### [دروس HTML إلى PDF: محول Aspose في سطر واحد](./html-to-pdf-tutorial-one-line-aspose-converter/)
 ### [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة](./html-to-pdf-tutorial-convert-html-to-pdf-in-java/)
 تعلم كيفية تحويل HTML إلى PDF في Java باستخدام Aspose.HTML. دليل شامل لإنشاء ملفات PDF عالية الجودة.
 ### [تحويل HTML إلى PDF في Java – دليل كامل خطوة بخطوة](./convert-html-to-pdf-in-java-full-step-by-step-guide/)
+### [إنشاء مستند PDF/A-2b باستخدام Aspose HTML لـ Java – دليل كامل](./create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/)
+### [تحويل HTML إلى PDF في Java – دليل الدفعات المتوازية](./convert-html-to-pdf-in-java-parallel-batch-guide/)
+### [Aspose HTML إلى Markdown في Java – دليل خطوة بخطوة كامل](./aspose-html-to-markdown-in-java-complete-step-by-step-guide/)
+### [تحويل HTML إلى DOCX باستخدام Aspose – دليل Java لتحويل HTML إلى DOCX](./convert-html-to-docx-with-aspose-java-html-to-docx-guide/)
+### [كيفية تحويل ملف HTML إلى PDF في Java – دليل شامل](./how-to-convert-html-file-to-pdf-in-java-full-guide/)
+دليل شامل لتحويل ملف HTML إلى PDF في Java باستخدام Aspose.HTML. خطوة بخطوة لإنشاء ملفات PDF عالية الجودة.
+### [إنشاء PDF من Markdown في Java – دليل شامل خطوة بخطوة](./create-pdf-from-markdown-in-java-full-step-by-step-guide/)
+### [تحويل HTML إلى PDF في Java – دليل عالي الجودة كامل](./convert-html-to-pdf-in-java-complete-high-quality-guide/)
+دليل شامل وعالي الجودة لتحويل HTML إلى PDF في Java باستخدام Aspose.HTML، يغطي جميع الإعدادات المتقدمة.
+### [إنشاء PDF من Markdown في Java – دليل كامل](./create-pdf-from-markdown-in-java-complete-guide/)
+### [تحويل صفحة ويب إلى PDF في Java – دليل Aspose HTML](./convert-webpage-to-pdf-in-java-aspose-html-guide/)
+تعلم تحويل صفحة ويب إلى PDF في Java باستخدام Aspose.HTML بخطوات بسيطة وجودة عالية.
+### [تحويل HTML إلى PDF باستخدام مجموعة الخيوط الثابتة في Java](./convert-html-to-pdf-with-fixed-thread-pool-java/)
+تعلم كيفية تحويل HTML إلى PDF في Java باستخدام مجموعة خيوط ثابتة لتحسين الأداء وإدارة المهام المتعددة.
+### [كيفية تحويل ملف HTML إلى PDF في C# – دليل خطوة بخطوة](./how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/)
+تعلم كيفية تحويل ملف HTML إلى PDF في C# باستخدام Aspose.HTML. اتبع دليلًا خطوة بخطوة.
+### [تحويل ملف HTML محلي إلى PDF – دليل Java كامل](./convert-local-html-file-to-pdf-complete-java-guide/)
+تعلم تحويل ملف HTML محلي إلى PDF في Java باستخدام Aspose.HTML. دليل كامل خطوة بخطوة لإنتاج ملفات PDF عالية الجودة.
+### [تحويل قالب HTML باستخدام Aspose – دليل خطوة بخطوة](./convert-html-template-with-aspose-step-by-step-guide/)
+### [Aspose HTML إلى PDF في Java – دليل خطوة بخطوة كامل](./aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
+
+### [كيفية تحويل HTML إلى PDF في C# – دليل خطوة بخطوة](./how-to-convert-html-to-pdf-in-c-step-by-step-guide/)
+دليل خطوة بخطوة لتحويل HTML إلى PDF باستخدام C# مع Aspose.HTML.
+### [كيفية إنشاء PDF من HTML في Java – دليل خطوة بخطوة](./how-to-create-pdf-from-html-in-java-step-by-step-guide/)
+كيفية إنشاء PDF من HTML في Java – دليل خطوة بخطوة
+
+### [كيفية إنشاء ملف PDF من HTML في جافا باستخدام Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
+كيفية إنشاء ملف PDF من HTML في جافا باستخدام Aspose.HTML – دليل كامل يوضح لك كيفية تحويل HTML إلى PDF، ويغطي تحويل HTML إلى PDF في جافا وإنشاء PDF من HTML.
 
 ### [كيفية قراءة HTML واستخراج النص في Java – دليل خطوة بخطوة](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+كيفية قراءة HTML في جافا واستخراج النص من ملفات HTML. تعلم تحويل HTML إلى نص باستخدام Jsoup، مع تغطية تقنيات قراءة HTML من ملف وتحويل HTML إلى نص في جافا.
 
 ## الأسئلة المتكررة
 

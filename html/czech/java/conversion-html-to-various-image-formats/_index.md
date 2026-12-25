@@ -72,6 +72,11 @@ Naučte se převést HTML na PNG obrázky v Javě pomocí Aspose.HTML. Komplexn�
 Naučte se, jak nastavit DPI při převodu HTML do PNG pomocí Aspose.HTML for Java pro lepší kvalitu výstupu.
 ### [Render HTML v Javě: Převod dlouhé stránky na PNG](./render-html-java-convert-long-page-to-png/)
 Naučte se, jak pomocí Aspose.HTML for Java převést dlouhou HTML stránku na PNG obrázek s vysokým rozlišením.
+### [Převod HTML do PNG – Průvodce hromadným exportem pro Javu](./convert-html-to-png-batch-export-guide-for-java/)
+Naučte se hromadně exportovat HTML do PNG v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+
+## Převod HTML do TIFF
+Převod HTML do TIFF je ideální pro tisk ve vysokém rozlišení nebo archivní ukládání. Tento tutoriál popisuje přesné kroky k efektivnímu vytvoření TIFF souborů pomocí Aspose.HTML for Java.
 
 ### [Jak renderovat HTML do PNG – Kompletní průvodce pro Javu](./how-to-render-html-to-png-complete-java-guide/)
 Naučte se renderovat HTML do PNG v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
@@ -126,6 +131,11 @@ Naučte se snadno převést HTML do TIFF pomocí Aspose.HTML for Java. Krok‑za
 ### [Převod HTML do TIFF v Javě – Kompletní programovací průvodce](./convert-html-to-tiff-in-java-complete-programming-guide/)
 Kompletní průvodce převodem HTML do TIFF v Javě pomocí Aspose.HTML, včetně nastavení, optimalizace a ukázek kódu.
 ### [Převod HTML do WebP](./convert-html-to-webp-complete-java-guide-with-aspose-html/)
+### [Html na obrázek – Převod HTML na PNG pomocí Aspose](./html-to-image-tutorial-convert-html-to-png-using-aspose/)
+Naučte se převést HTML na PNG pomocí Aspose.HTML v Javě. Kompletní krok‑za‑krokem průvodce s ukázkovým kódem.
+### [Uložení HTML stránky jako PNG v Javě – Kompletní průvodce](./save-html-page-as-png-with-java-complete-guide/)
+Naučte se, jak uložit HTML stránku jako PNG soubor v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Převod HTML do WebP](./convert-html-to-webp-complete-java-guide-with-aspose/)
 Naučte se převést HTML do formátu WebP v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
 ### [Jak nastavit DPI při převodu SVG na PNG v Javě](./how-to-set-dpi-when-converting-svg-to-png-with-java/)
 Naučte se nastavit DPI při převodu SVG souborů na PNG v Javě pomocí Aspose.HTML, aby obrázky měly požadovanou kvalitu a rozlišení.
@@ -197,6 +207,17 @@ Naučte se, jak při převodu HTML na PNG v Javě zabránit načítání extern�
 ### [Jak převést SVG na AVIF pomocí Javy – krok za krokem průvodce](./how-to-convert-svg-to-avif-with-java-step-by-step-guide/)
 Naučte se převést SVG soubory do formátu AVIF v Javě pomocí Aspose.HTML, s podrobnými kroky a ukázkovým kódem.
 ### [Vytvoření PNG z HTML – Kompletní průvodce pro Javu s vlastním rozlišením](./create-png-from-html-complete-java-guide-with-custom-resolut/)
+### [Převod HTML do WebP v Javě – Kompletní krok‑za‑krokem průvodce](./convert-html-to-webp-in-java-complete-step-by-step-guide/)
+Naučte se převést HTML do WebP v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Převod SVG do WebP – Kompletní průvodce v Javě pro animované SVG](./convert-svg-to-webp-full-java-guide-for-animated-svgs/)
+Naučte se převést animované SVG soubory do formátu WebP v Javě pomocí Aspose.HTML. Kompletní krok‑za‑krokem průvodce.
+### [Jak nastavit DPI při převodu HTML na PNG – Kompletní průvodce Aspose HTML](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
+Naučte se nastavit DPI při převodu HTML na PNG pomocí Aspose.HTML for Java. Kompletní krok‑za‑krokem průvodce.
+### [Vykreslení HTML na obrázek v Javě – Kompletní průvodce Aspose.HTML](./render-html-to-image-in-java-complete-aspose-html-guide/)
+Kompletní návod, jak pomocí Aspose.HTML v Javě převést HTML na různé formáty obrázků s podrobnými ukázkami kódu.
+
+### [Jak převést SVG na PNG v Javě pomocí Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+převod SVG na PNG v Javě s Aspose HTML. Naučte se exportovat SVG jako PNG, uložit SVG jako PNG a provést konverzi v několika řádcích.
 
 ## Často kladené otázky
 

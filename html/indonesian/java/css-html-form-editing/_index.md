@@ -39,16 +39,12 @@ Pelajari cara memuat dokumen HTML dan mengambil gaya menggunakan selector di Jav
 Pelajari cara memilih elemen <select> berdasarkan kelas di Java dengan contoh kode lengkap dan penjelasan praktis.
 ### [Cara Membaca CSS di Java – Panduan Lengkap dengan Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Pelajari cara membaca file CSS di Java menggunakan Aspose.HTML dalam panduan lengkap ini.
+### [Cara membaca CSS dari HTML dengan Aspose.HTML di Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Pelajari cara membaca CSS dari dokumen HTML menggunakan Aspose.HTML di Java dalam panduan praktis ini.
 ### [Menganalisis HTML dengan Java: Ekstrak Properti CSS dan Dapatkan Ukuran Font](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Pelajari cara mem-parsing HTML menggunakan Java untuk mengekstrak properti CSS dan menentukan ukuran font secara programatis.
 ### [Cara Menanyakan HTML di Java – Memuat HTML, Selektor CSS, dan Mengekstrak Heading](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Pelajari cara memuat dokumen HTML, menggunakan selektor CSS, dan mengekstrak heading secara programatis dengan Java.
-
-
-
-
-
-
 
 ### [Dapatkan Gaya Terhitung Java – Ekstrak Warna Latar Belakang dari HTML](./get-computed-style-java-extract-background-color-from-html/)
 Pelajari cara menggunakan Aspose.HTML untuk Java guna mengambil gaya terhitung dan mengekstrak warna latar belakang dari elemen HTML.
@@ -126,9 +122,18 @@ Pelajari cara mendapatkan latar belakang CSS di Java menggunakan Aspose.HTML dal
 Pelajari cara memuat HTML, menghitung tautan, dan mengevaluasi XPath menggunakan CSS di Java dengan Aspose.HTML.
 ### [Gaya Computed Elemen di Java – Panduan Lengkap Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
 Pelajari cara mendapatkan dan menggunakan gaya computed elemen di Java dengan Aspose.HTML dalam panduan lengkap ini.
+### [Dapatkan Gaya Terhitung di Java – Debug CSS Grid dengan Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Pelajari cara mengambil gaya terhitung elemen untuk men-debug tata letak CSS Grid menggunakan Aspose.HTML di Java.
+### [Dapatkan Nilai Display Elemen di Java – Panduan Sandbox Aspose HTML](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Pelajari cara mengambil nilai properti display elemen HTML menggunakan Aspose.HTML di Java dalam lingkungan sandbox.
+### [Cara Mendapatkan CSS dari Elemen HTML di Java – Panduan Lengkap](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Pelajari cara mengekstrak properti CSS dari elemen HTML menggunakan Java dengan contoh kode lengkap dan penjelasan praktis.
+
+### [Cara membaca CSS dan mengekstrak warna latar belakang dari file HTML di Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Cara membaca CSS di Java dan mengekstrak warna latar belakang dari sebuah elemen. Pelajari cara mem-parsing file HTML, mendapatkan gaya elemen, dan membaca warna latar belakang.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

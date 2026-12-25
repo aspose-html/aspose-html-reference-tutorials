@@ -37,25 +37,15 @@ Aprenda a recuperar o CSS computado de elementos usando Aspose.HTML para Java ne
 Aprenda a selecionar elementos por classe em Java com Aspose.HTML neste guia completo e prático.
 ### [Como ler CSS em Java – Guia completo com Aspose.HTML](./how-to-read-css-in-java-complete-guide-with-aspose-html/)
 Aprenda a ler CSS em Java usando Aspose.HTML neste guia completo e prático.
+### [Como ler CSS de HTML com Aspose.HTML em Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
+Aprenda a ler CSS de documentos HTML usando Aspose.HTML para Java neste guia passo a passo.
 ### [Analisar HTML com Java: Extrair Propriedade CSS e Obter Tamanho da Fonte](./parse-html-with-java-extract-css-property-and-get-font-size/)
 Aprenda a analisar documentos HTML em Java, extrair propriedades CSS e determinar o tamanho da fonte de elementos.
 ### [Como consultar HTML em Java – carregar HTML, seletor CSS e extrair cabeçalhos](./how-to-query-html-in-java-load-html-css-selector-and-extract/)
 Aprenda a carregar documentos HTML, usar seletores CSS e extrair títulos usando Aspose.HTML para Java.
 
-
-
-
-
-
-
 ### [Obter Estilo Computado Java – Extrair Cor de Fundo do HTML](./get-computed-style-java-extract-background-color-from-html/)
-Aprenda a usar Aspose.HTML para Java e obter estilos computados, extraindo a cor de fundo de elementos HTML de forma programática.
-
-
-
-
-
-
+Aprenda a usar Aspose.HTML para Java e obter estilos computados, extrair a cor de fundo de elementos HTML de forma programática.
 
 ### [Obter o estilo computado do elemento em Java – Guia completo passo a passo](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Aprenda a recuperar o estilo computado de um elemento usando Aspose.HTML para Java neste tutorial detalhado passo a passo.
@@ -128,9 +118,18 @@ Aprenda a recuperar e manipular imagens de fundo CSS em Java usando Aspose.HTML 
 Aprenda a carregar HTML, contar links e avaliar expressões XPath usando CSS em Java com Aspose.HTML.
 ### [Estilo Computado de Elemento em Java – Guia Completo Aspose.HTML](./element-computed-style-in-java-complete-aspose-html-guide/)
 Aprenda a obter e analisar o estilo computado de elementos HTML usando Aspose.HTML para Java neste guia completo.
+### [Obter estilo computado em Java – Depurar CSS Grid com Aspose.HTML](./get-computed-style-in-java-debug-css-grid-with-aspose-html/)
+Aprenda a obter estilos computados e depurar layouts CSS Grid usando Aspose.HTML para Java neste tutorial prático.
+### [Obter valor de exibição do elemento em Java – Guia de sandbox do Aspose.HTML](./get-element-display-value-in-java-aspose-html-sandbox-guide/)
+Aprenda a obter o valor de exibição de um elemento usando Aspose.HTML para Java neste tutorial prático.
+### [Como obter CSS de um elemento HTML em Java – Guia completo](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
+Aprenda a extrair estilos CSS de um elemento HTML usando Aspose.HTML para Java neste guia completo.
+
+### [Como ler CSS e extrair a cor de fundo de um arquivo HTML em Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
+Como ler CSS em Java e extrair a cor de fundo de um elemento. Aprenda a analisar um arquivo HTML, obter o estilo do elemento e ler a cor de fundo.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

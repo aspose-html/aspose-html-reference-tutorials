@@ -1,0 +1,7 @@
+Title: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
+Slug: how-to-load-html-in-python-with-aspose-html-step-by-step-gui
+Category: general
+ProcessedDate: 2026-12-19T17:47:38.114798
+SourceRepo: AI Search API
+Keywords: how to load html, read html file python, how to read html, open html document python
+PRNumber: 343
