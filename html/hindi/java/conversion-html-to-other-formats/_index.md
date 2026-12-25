@@ -425,6 +425,9 @@ Aspose.HTML का उपयोग करके C# में HTML को PDF म
 ### [Java में Aspose.HTML के साथ HTML से PDF कैसे बनाएं](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Aspose.HTML के साथ जावा में HTML से PDF कैसे बनाएं – एक पूर्ण गाइड जो आपको दिखाता है कि HTML को PDF में कैसे बदलें, जिसमें HTML से PDF जावा और HTML से PDF जनरेट करना शामिल है।
 
+### [जावा में HTML पढ़ें और टेक्स्ट निकालें – चरण-दर-चरण गाइड](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+जावा में HTML पढ़ना और HTML फ़ाइलों से टेक्स्ट निकालना कैसे करें। Jsoup के साथ HTML को टेक्स्ट में बदलना सीखें, जिसमें फ़ाइल से HTML पढ़ना और जावा तकनीकों के माध्यम से HTML को टेक्स्ट में परिवर्तित करना शामिल है।
+
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **Q: क्या मैं Aspose.HTML for Java को व्यावसायिक एप्लिकेशन में उपयोग कर सकता हूँ?**  

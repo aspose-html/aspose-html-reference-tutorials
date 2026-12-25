@@ -89,6 +89,9 @@ Scopri come eseguire JavaScript in documenti HTML usando Aspose.HTML per Java co
 ### [Come manipolare il DOM con Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Impara a manipolare il DOM con Java e a eseguire JavaScript in Java per l'elaborazione dinamica di HTML con Aspose.HTML.
 
+### [Come aprire i collegamenti in una nuova scheda con Java](./how-to-open-links-in-a-new-tab-with-java/)
+Impara come aprire i collegamenti in una nuova scheda analizzando l'HTML in Java, trovando i link esterni e aggiungendo target blank.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

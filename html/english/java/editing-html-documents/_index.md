@@ -101,6 +101,9 @@ Learn how to retrieve element attributes, select SVG elements, and use XPath wit
 
 ### [How to manipulate DOM with Java using Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Learn how to manipulate DOM with Java and how to execute JavaScript in Java for dynamic HTML processing with Aspose.HTML.
+
+### [How to open links in a new tab with Java](./how-to-open-links-in-a-new-tab-with-java/)
+Learn how to open links in a new tab by parsing HTML in Java, finding external links and adding target blank.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

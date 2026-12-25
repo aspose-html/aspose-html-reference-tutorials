@@ -148,6 +148,9 @@ Apprenez à configurer la résolution DPI dans le sandbox Aspose.HTML pour Java 
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
 
+### [Comment créer un environnement sandbox pour le rendu HTML en Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Créer un environnement sandbox en Java et définir la taille du viewport pour rendre le HTML. Apprenez comment charger des fichiers HTML en toute sécurité avec un code étape par étape.
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

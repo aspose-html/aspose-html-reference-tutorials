@@ -87,6 +87,9 @@ Leer hoe u met Aspose.HTML voor Java SVG-elementen selecteert en attributen opha
 
 ### [Hoe de DOM te manipuleren met Java via Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Leer hoe je de DOM kunt manipuleren met Java en hoe je JavaScript in Java kunt uitvoeren voor dynamische HTML-verwerking met Aspose.HTML.
+
+### [Hoe links in een nieuw tabblad te openen met Java](./how-to-open-links-in-a-new-tab-with-java/)
+Leer hoe je links in een nieuw tabblad kunt openen door HTML te parseren in Java, externe links te vinden en target="_blank" toe te voegen.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

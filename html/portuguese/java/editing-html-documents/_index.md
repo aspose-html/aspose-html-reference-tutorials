@@ -88,6 +88,9 @@ Aprenda a obter atributos de elementos SVG usando Java, com seleção avançada 
 
 ### [Como manipular o DOM com Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Aprenda como manipular o DOM com Java e como executar JavaScript em Java para processamento dinâmico de HTML com Aspose.HTML.
+
+### [Como abrir links em uma nova aba com Java](./how-to-open-links-in-a-new-tab-with-java/)
+Aprenda a abrir links em uma nova aba analisando HTML em Java, encontrando links externos e adicionando target="_blank".
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

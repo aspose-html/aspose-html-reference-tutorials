@@ -89,6 +89,9 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java die Hintergrundfarbe per JavaScr
 ### [Wie man das DOM mit Java und Aspose.HTML manipuliert](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Erfahren Sie, wie Sie das DOM mit Java manipulieren und JavaScript in Java ausführen können, um dynamische HTML‑Verarbeitung mit Aspose.HTML durchzuführen.
 
+### [Wie man Links mit Java in einem neuen Tab öffnet](./how-to-open-links-in-a-new-tab-with-java/)
+Lernen Sie, wie Sie Links in einem neuen Tab öffnen, indem Sie HTML in Java parsen, externe Links finden und `target="_blank"` hinzufügen.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

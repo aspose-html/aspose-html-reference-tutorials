@@ -141,6 +141,9 @@ Erfahren Sie, wie Sie einen benutzerdefinierten User-Agent und die Bildschirmgr�
 **Getestet mit:** Aspose.HTML for Java 24.12 (latest)  
 **Autor:** Aspose
 
+### [Wie man eine Sandbox‑Umgebung für die HTML‑Renderung in Java erstellt](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Erstelle eine Sandbox‑Umgebung in Java und setze die Viewport‑Größe, um HTML zu rendern. Lerne, wie man HTML‑Dateien sicher mit Schritt‑für‑Schritt‑Code lädt.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

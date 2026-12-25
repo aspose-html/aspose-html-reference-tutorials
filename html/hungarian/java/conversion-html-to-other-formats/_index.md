@@ -342,6 +342,9 @@ Ismerje meg, hogyan hozhat létre PDF‑et HTML‑ből Java‑ban részletes, l�
 ### [Hogyan generáljunk PDF-et HTML-ből Java-val az Aspose.HTML segítségével](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Hogyan generáljunk PDF-et HTML-ből Java-ban az Aspose.HTML segítségével – egy teljes útmutató, amely megmutatja, hogyan konvertálhatjuk az HTML-t PDF-be, lefedve a html to pdf java témát és a PDF generálását HTML-ből.
 
+### [HTML beolvasása és szöveg kinyerése Java-ban – lépésről lépésre útmutató](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Hogyan olvassuk be a HTML-t Java-ban, és nyerjünk ki szöveget HTML-fájlokból. Tanulja meg, hogyan konvertáljon HTML-t szöveggé a Jsoup segítségével, bemutatva a HTML fájlból való olvasást és a HTML‑szöveg Java technikákat.
+
 ## Gyakran Ismételt Kérdések
 
 **Q: Használhatom az Aspose.HTML for Java‑t kereskedelmi alkalmazásban?**  

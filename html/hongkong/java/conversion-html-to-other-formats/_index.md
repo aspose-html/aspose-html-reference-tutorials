@@ -371,6 +371,9 @@ Aspose.HTML for Java 簡化了 HTML‑to‑PDF 工作流程。請參考專屬教
 ### [如何在 Java 中使用 Aspose.HTML 從 HTML 產生 PDF](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 如何使用 Aspose.HTML 在 Java 中從 HTML 產生 PDF – 完整指南，示範如何將 HTML 轉換為 PDF，涵蓋 Java 的 HTML 轉 PDF 以及從 HTML 產生 PDF。
 
+### [在 Java 中讀取 HTML 並提取文字的逐步指南](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+如何在 Java 中讀取 HTML 並從 HTML 檔案中提取文字。學習使用 Jsoup 將 HTML 轉換為文字，涵蓋從檔案讀取 HTML 以及 Java 中的 HTML 轉文字技術。
+
 ## 常見問題
 
 **Q: Can I use Aspose.HTML for Java in a commercial application?**  

@@ -89,6 +89,9 @@ url: /ru/java/editing-html-documents/
 ### [Как манипулировать DOM с помощью Java и Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Изучите, как работать с DOM на Java и как выполнять JavaScript в Java для динамической обработки HTML с помощью Aspose.HTML.
 
+### [Как открыть ссылки в новой вкладке с помощью Java](./how-to-open-links-in-a-new-tab-with-java/)
+Узнайте, как открывать ссылки в новой вкладке, разбирая HTML на Java, находя внешние ссылки и добавляя target="_blank".
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -114,6 +114,9 @@ weight: 29
 **Δοκιμάστηκε Με:** Aspose.HTML for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose
 
+### [Πώς να δημιουργήσετε περιβάλλον sandbox για την απόδοση HTML σε Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Δημιουργήστε περιβάλλον sandbox σε Java και ορίστε το μέγεθος του viewport για την απόδοση HTML. Μάθετε πώς να φορτώνετε αρχεία HTML με ασφάλεια, βήμα προς βήμα, με κώδικα.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

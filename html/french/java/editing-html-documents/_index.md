@@ -85,6 +85,9 @@ Découvrez comment récupérer les attributs d'éléments SVG en Java en utilisa
 
 ### [Comment manipuler le DOM avec Java en utilisant Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Apprenez à manipuler le DOM avec Java et à exécuter du JavaScript en Java pour le traitement dynamique du HTML avec Aspose.HTML.
+
+### [Comment ouvrir des liens dans un nouvel onglet avec Java](./how-to-open-links-in-a-new-tab-with-java/)
+Apprenez à ouvrir les liens dans un nouvel onglet en analysant le HTML en Java, à identifier les liens externes et à ajouter target='_blank'.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

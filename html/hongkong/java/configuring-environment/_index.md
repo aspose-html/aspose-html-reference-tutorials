@@ -138,6 +138,9 @@ A: 沙盒會限制某些 API（例如 `window.open`），但一般的 DOM 操作
 **測試環境：** Aspose.HTML for Java 24.12（最新）  
 **作者：** Aspose
 
+### [如何在 Java 中建立 HTML 渲染的沙盒環境](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+在 Java 中建立沙盒環境，並設定視口大小以渲染 HTML。學習如何使用逐步程式碼安全載入 HTML 檔案。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -85,6 +85,9 @@ Pelajari cara mengubah warna latar belakang menggunakan JavaScript dalam proyek 
 ### [Cara memanipulasi DOM dengan Java menggunakan Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Pelajari cara memanipulasi DOM dengan Java dan cara mengeksekusi JavaScript di Java untuk pemrosesan HTML dinamis dengan Aspose.HTML.
 
+### [Cara membuka tautan di tab baru dengan Java](./how-to-open-links-in-a-new-tab-with-java/)
+Pelajari cara membuka tautan di tab baru dengan mem‑parsing HTML di Java, menemukan tautan eksternal, dan menambahkan target='_blank'.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

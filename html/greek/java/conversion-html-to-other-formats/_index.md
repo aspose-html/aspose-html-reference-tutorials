@@ -330,6 +330,9 @@ weight: 25
 ### [Πώς να δημιουργήσετε PDF από HTML σε Java με το Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Πώς να δημιουργήσετε PDF από HTML σε Java με το Aspose.HTML – ένας πλήρης οδηγός που σας δείχνει πώς να μετατρέψετε HTML σε PDF, καλύπτοντας τη μετατροπή html σε pdf java και τη δημιουργία PDF από HTML.
 
+### [Πώς να διαβάσετε HTML και να εξάγετε κείμενο σε Java – ένας βήμα‑βήμα οδηγός](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Πώς να διαβάσετε HTML σε Java και να εξάγετε κείμενο από αρχεία HTML. Μάθετε να μετατρέπετε HTML σε κείμενο με το Jsoup, καλύπτοντας τεχνικές ανάγνωσης HTML από αρχείο και μετατροπής HTML σε κείμενο σε Java.
+
 ## Συχνές Ερωτήσεις
 
 **Q: Μπορώ να χρησιμοποιήσω το Aspose.HTML for Java σε εμπορική εφαρμογή;**  

@@ -141,6 +141,9 @@ A: การแซนด์บ็อกซ์จำกัด API บางอย
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
 
+### [วิธีสร้างสภาพแวดล้อมแซนด์บ็อกซ์สำหรับการเรนเดอร์ HTML ใน Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+สร้างสภาพแวดล้อม sandbox ใน Java และตั้งค่าขนาด viewport เพื่อเรนเดอร์ HTML เรียนรู้วิธีโหลดไฟล์ HTML อย่างปลอดภัยด้วยโค้ดขั้นตอนต่อขั้นตอน.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

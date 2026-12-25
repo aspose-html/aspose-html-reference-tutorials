@@ -83,6 +83,9 @@ url: /ar/java/editing-html-documents/
 
 ### [كيفية تعديل DOM باستخدام Java و Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 تعلم كيفية التلاعب بـ DOM باستخدام Java وكيفية تنفيذ JavaScript في Java لمعالجة HTML الديناميكية باستخدام Aspose.HTML.
+
+### [كيفية فتح الروابط في علامة تبويب جديدة باستخدام جافا](./how-to-open-links-in-a-new-tab-with-java/)
+تعلم كيفية فتح الروابط في علامة تبويب جديدة عن طريق تحليل HTML في جافا، والعثور على الروابط الخارجية وإضافة `target="_blank"`.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

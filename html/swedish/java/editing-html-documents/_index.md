@@ -85,6 +85,9 @@ Lär dig hur du hämtar elementattribut i Java, samt använder SVG‑val och XPa
 ### [Hur man manipulerar DOM med Java med Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Lär dig hur du manipulerar DOM med Java och hur du kör JavaScript i Java för dynamisk HTML‑behandling med Aspose.HTML.
 
+### [Hur man öppnar länkar i en ny flik med Java](./how-to-open-links-in-a-new-tab-with-java/)
+Lär dig hur du öppnar länkar i en ny flik genom att analysera HTML i Java, hitta externa länkar och lägga till target="_blank".
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

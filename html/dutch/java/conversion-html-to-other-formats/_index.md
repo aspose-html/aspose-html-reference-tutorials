@@ -360,6 +360,9 @@ Leer stap‑voor‑stap hoe u PDF's maakt van HTML in Java met Aspose.HTML.
 ### [Hoe PDF te genereren vanuit HTML in Java met Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Hoe PDF genereren vanuit HTML in Java met Aspose.HTML – een complete gids die laat zien hoe je HTML naar PDF converteert, met aandacht voor html naar pdf java en PDF genereren vanuit HTML.
 
+### [Hoe HTML te lezen en tekst te extraheren in Java – een stap‑voor‑stap gids](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Hoe HTML in Java te lezen en tekst uit HTML‑bestanden te extraheren. Leer HTML naar tekst te converteren met Jsoup, met uitleg over het lezen van HTML uit een bestand en HTML‑naar‑tekst‑technieken in Java.
+
 ## Veelgestelde Vragen
 
 **V: Kan ik Aspose.HTML for Java gebruiken in een commerciële applicatie?**  

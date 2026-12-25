@@ -88,6 +88,9 @@ Hướng dẫn chi tiết cách lấy thuộc tính phần tử trong Java, sử
 
 ### [Cách thao tác DOM bằng Java sử dụng Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Tìm hiểu cách thao tác DOM bằng Java và cách thực thi JavaScript trong Java để xử lý HTML động với Aspose.HTML.
+
+### [Cách mở liên kết trong tab mới bằng Java](./how-to-open-links-in-a-new-tab-with-java/)
+Học cách mở liên kết trong tab mới bằng cách phân tích HTML trong Java, tìm các liên kết ngoài và thêm thuộc tính target="_blank".
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -88,6 +88,9 @@ url: /el/java/editing-html-documents/
 ### [Πώς να χειριστείτε το DOM με Java χρησιμοποιώντας το Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Μάθετε πώς να χειρίζεστε το DOM με τη Java και πώς να εκτελείτε JavaScript στη Java για δυναμική επεξεργασία HTML με το Aspose.HTML.
 
+### [Πώς να ανοίξετε συνδέσμους σε νέα καρτέλα με τη Java](./how-to-open-links-in-a-new-tab-with-java/)
+Μάθετε πώς να ανοίγετε συνδέσμους σε νέα καρτέλα αναλύοντας HTML σε Java, εντοπίζοντας εξωτερικούς συνδέσμους και προσθέτοντας target='_blank'.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

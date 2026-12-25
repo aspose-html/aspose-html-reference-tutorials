@@ -125,6 +125,9 @@ Dowiedz się, jak ustawić nagłówek User‑Agent w sandboxie i odczytać rozmi
 **Testowano z:** Aspose.HTML for Java 24.12 (latest)  
 **Autor:** Aspose
 
+### [Jak utworzyć środowisko piaskownicy do renderowania HTML w Javie](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Utwórz środowisko sandbox w Javie i ustaw rozmiar widoku, aby renderować HTML. Dowiedz się, jak bezpiecznie ładować pliki HTML, korzystając z kodu krok po kroku.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

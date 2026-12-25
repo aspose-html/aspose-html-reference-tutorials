@@ -87,6 +87,9 @@ Javaを使用してSVG要素の属性を取得し、XPathで選択する方法�
 
 ### [Java と Aspose.HTML を使用した DOM の操作方法](./how-to-manipulate-dom-with-java-using-aspose-html/)
 JavaでDOMを操作する方法と、Aspose.HTMLを使用した動的HTML処理のためにJavaでJavaScriptを実行する方法を学びましょう。
+
+### [Javaでリンクを新しいタブで開く方法](./how-to-open-links-in-a-new-tab-with-java/)
+JavaでHTMLを解析し、外部リンクを見つけて target="_blank" を追加することで、リンクを新しいタブで開く方法を学びましょう。
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

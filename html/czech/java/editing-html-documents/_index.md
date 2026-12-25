@@ -89,6 +89,9 @@ Naučte se, jak pomocí Aspose.HTML pro Javu změnit barvu pozadí v JavaScriptu
 ### [Jak manipulovat s DOM v Javě pomocí Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Naučte se, jak manipulovat s DOM pomocí Javy a jak spouštět JavaScript v Javě pro dynamické zpracování HTML s Aspose.HTML.
 
+### [Jak otevřít odkazy v nové kartě pomocí Javy](./how-to-open-links-in-a-new-tab-with-java/)
+Naučte se otevírat odkazy v novém panelu parsováním HTML v Javě, vyhledáváním externích odkazů a přidáním atributu target="_blank".
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

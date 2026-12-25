@@ -139,6 +139,9 @@ Pelajari cara mengatur user agent khusus dan ukuran layar untuk konversi HTML ya
 **Diuji Dengan:** Aspose.HTML for Java 24.12 (terbaru)  
 **Penulis:** Aspose
 
+### [Cara membuat lingkungan sandbox untuk rendering HTML di Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Buat lingkungan sandbox di Java dan atur ukuran viewport untuk merender HTML. Pelajari cara memuat file HTML dengan aman menggunakan kode langkah demi langkah.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

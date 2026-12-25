@@ -373,6 +373,9 @@ Java’da HTML’den PDF oluşturmayı adım adım gösteren kapsamlı rehber.
 ### [Java'da Aspose.HTML ile HTML'den PDF nasıl oluşturulur](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Java’da Aspose.HTML ile HTML’den PDF oluşturma – HTML’yi PDF’ye dönüştürmeyi gösteren kapsamlı bir rehber, html to pdf java ve HTML’den PDF oluşturma konularını kapsar.
 
+### [Java'da HTML'yi okuma ve metin çıkarma – adım adım rehber](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Java'da HTML nasıl okunur ve HTML dosyalarından metin nasıl çıkarılır. Jsoup ile HTML'yi metne dönüştürmeyi öğrenin; dosyadan HTML okuma ve Java'da HTML'den metne dönüşüm tekniklerini kapsar.
+
 ## Sıkça Sorulan Sorular
 
 **S: Aspose.HTML for Java'ı ticari bir uygulamada kullanabilir miyim?**  

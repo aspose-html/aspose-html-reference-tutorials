@@ -352,6 +352,9 @@ Aprenda passo a passo a gerar PDFs a partir de arquivos HTML em Java usando Aspo
 ### [Como gerar PDF a partir de HTML em Java com Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Como gerar PDF a partir de HTML em Java com Aspose.HTML – um guia completo que mostra como converter HTML para PDF, abordando html para pdf java e gerar PDF a partir de HTML.
 
+### [Como ler HTML e extrair texto em Java – um guia passo a passo](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Como ler HTML em Java e extrair texto de arquivos HTML. Aprenda a converter HTML em texto com Jsoup, abordando a leitura de HTML a partir de arquivos e técnicas de HTML para texto em Java.
+
 
 ## Perguntas Frequentes
 

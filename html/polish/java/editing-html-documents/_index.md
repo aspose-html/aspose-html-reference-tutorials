@@ -86,6 +86,9 @@ Dowiedz się, jak przy użyciu Aspose.HTML dla Java zmienić kolor tła w kodzie
 ### [Jak manipulować DOM w Javie przy użyciu Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Dowiedz się, jak manipulować DOM w Javie oraz jak wykonywać JavaScript w Javie w celu dynamicznego przetwarzania HTML przy użyciu Aspose.HTML.
 
+### [Jak otworzyć linki w nowej karcie w Javie](./how-to-open-links-in-a-new-tab-with-java/)
+Dowiedz się, jak otwierać linki w nowej karcie, parsując HTML w Javie, znajdując linki zewnętrzne i dodając atrybut target="_blank".
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

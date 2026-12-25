@@ -138,6 +138,9 @@ Tìm hiểu cách trích xuất tiêu đề từ tài liệu HTML trong Java và
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
 
+### [Cách tạo môi trường sandbox cho việc render HTML trong Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Tạo môi trường sandbox trong Java và đặt kích thước viewport để hiển thị HTML. Tìm hiểu cách tải các tệp HTML một cách an toàn với mã từng bước.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -144,6 +144,9 @@ HTML الديناميكي غالبًا ما يحتوي على سكريبتات �
 **تم الاختبار مع:** Aspose.HTML for Java 24.12 (latest)  
 **المؤلف:** Aspose
 
+### [كيفية إنشاء بيئة عزل لعرض HTML في Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+إنشاء بيئة عزل (sandbox) في جافا وتحديد حجم نافذة العرض لعرض HTML. تعلم كيفية تحميل ملفات HTML بأمان باستخدام كود خطوة بخطوة.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

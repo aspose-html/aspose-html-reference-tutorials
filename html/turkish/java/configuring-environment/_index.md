@@ -141,6 +141,9 @@ Sandbox içinde kullanıcı aracısını ayarlamayı ve görünüm boyutunu alma
 **Test Edilen Versiyon:** Aspose.HTML for Java 24.12 (latest)  
 **Yazar:** Aspose
 
+### [Java'da HTML renderleme için sandbox ortamı nasıl oluşturulur](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Java'da bir sandbox ortamı oluşturun ve HTML'i render etmek için görünüm alanı boyutunu ayarlayın. Adım adım kodlarla HTML dosyalarını güvenli bir şekilde nasıl yükleyeceğinizi öğrenin.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

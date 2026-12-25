@@ -143,6 +143,9 @@ Learn how to set a custom user stylesheet in Aspose.HTML for Java, enhancing you
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose
 
+### [Как создать песочницу для рендеринга HTML в Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Создайте песочницу в Java и задайте размер области просмотра для рендеринга HTML. Узнайте, как безопасно загружать HTML‑файлы с пошаговым кодом.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

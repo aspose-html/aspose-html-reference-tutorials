@@ -90,6 +90,9 @@ Aprenda a cambiar el color de fondo de una página usando JavaScript dentro de u
 ### [Cómo manipular el DOM con Java usando Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Aprende cómo manipular el DOM con Java y cómo ejecutar JavaScript en Java para el procesamiento dinámico de HTML con Aspose.HTML.
 
+### [Cómo abrir enlaces en una nueva pestaña con Java](./how-to-open-links-in-a-new-tab-with-java/)
+Aprende cómo abrir enlaces en una nueva pestaña analizando HTML en Java, encontrando enlaces externos y añadiendo target="_blank".
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

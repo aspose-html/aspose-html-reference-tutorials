@@ -316,6 +316,9 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 ### [كيفية إنشاء ملف PDF من HTML في جافا باستخدام Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 كيفية إنشاء ملف PDF من HTML في جافا باستخدام Aspose.HTML – دليل كامل يوضح لك كيفية تحويل HTML إلى PDF، ويغطي تحويل HTML إلى PDF في جافا وإنشاء PDF من HTML.
 
+### [كيفية قراءة HTML واستخراج النص في Java – دليل خطوة بخطوة](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+كيفية قراءة HTML في جافا واستخراج النص من ملفات HTML. تعلم تحويل HTML إلى نص باستخدام Jsoup، مع تغطية تقنيات قراءة HTML من ملف وتحويل HTML إلى نص في جافا.
+
 ## الأسئلة المتكررة
 
 **س: هل يمكنني استخدام Aspose.HTML for Java في تطبيق تجاري؟**  

@@ -90,6 +90,9 @@ Ismerje meg, hogyan módosíthatja a HTML elemek háttérszínét JavaScript kó
 ### [Hogyan manipuláljuk a DOM-ot Java-val az Aspose.HTML használatával](./how-to-manipulate-dom-with-java-using-aspose-html/)
 Tanulja meg, hogyan manipulálja a DOM-ot Java-val, és hogyan hajtson végre JavaScriptet Java-ban a dinamikus HTML feldolgozáshoz az Aspose.HTML segítségével.
 
+### [Hogyan nyissunk meg linkeket új lapon Java-val](./how-to-open-links-in-a-new-tab-with-java/)
+Tanulja meg, hogyan nyisson meg linkeket új lapon Java-ban HTML elemzésével, külső linkek megtalálásával és a target='_blank' hozzáadásával.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

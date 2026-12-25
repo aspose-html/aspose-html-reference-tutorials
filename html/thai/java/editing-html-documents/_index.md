@@ -87,6 +87,9 @@ CSS ภายนอกคือจุดที่พลังที่แท้�
 ### [วิธีจัดการ DOM ด้วย Java โดยใช้ Aspose.HTML](./how-to-manipulate-dom-with-java-using-aspose-html/)
 เรียนรู้วิธีจัดการ DOM ด้วย Java และวิธีเรียกใช้ JavaScript ใน Java เพื่อการประมวลผล HTML แบบไดนามิกด้วย Aspose.HTML.
 
+### [วิธีเปิดลิงก์ในแท็บใหม่ด้วย Java](./how-to-open-links-in-a-new-tab-with-java/)
+เรียนรู้วิธีเปิดลิงก์ในแท็บใหม่โดยการแยกวิเคราะห์ HTML ด้วย Java ค้นหาลิงก์ภายนอกและเพิ่ม target="_blank
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

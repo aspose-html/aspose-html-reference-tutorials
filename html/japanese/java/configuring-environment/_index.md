@@ -145,6 +145,9 @@ Aspose.HTML for Java でカスタムユーザーエージェントと画面寸�
 **テスト環境:** Aspose.HTML for Java 24.12 (latest)  
 **作者:** Aspose
 
+### [JavaでHTMLレンダリング用のサンドボックス環境を作成する方法](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Javaでサンドボックス環境を作成し、HTMLをレンダリングするためにビューポートサイズを設定します。ステップバイステップのコードでHTMLファイルを安全に読み込む方法を学びましょう。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

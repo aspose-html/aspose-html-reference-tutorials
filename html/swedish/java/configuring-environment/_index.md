@@ -126,6 +126,9 @@ Lär dig hur du konfigurerar DPI‑inställningar i Aspose.HTML Sandbox för Jav
 **Testat med:** Aspose.HTML för Java 24.12 (senaste)  
 **Författare:** Aspose
 
+### [Hur man skapar en sandlådemiljö för HTML-rendering i Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Skapa en sandlådemiljö i Java och ställ in viewportens storlek för att rendera HTML. Lär dig hur du laddar HTML‑filer säkert med steg‑för‑steg‑kod.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

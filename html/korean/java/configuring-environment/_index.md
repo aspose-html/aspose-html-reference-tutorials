@@ -132,6 +132,9 @@ Aspose.HTML for Java에서 샌드박스 내 사용자 에이전트를 지정하�
 **테스트 대상:** Aspose.HTML for Java 24.12 (최신)  
 **작성자:** Aspose
 
+### [Java에서 HTML 렌더링을 위한 샌드박스 환경 만드는 방법](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
+Java에서 샌드박스 환경을 만들고 HTML을 렌더링하기 위해 뷰포트 크기를 설정합니다. 단계별 코드로 HTML 파일을 안전하게 로드하는 방법을 배워보세요.
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

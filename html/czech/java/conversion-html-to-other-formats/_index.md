@@ -362,6 +362,9 @@ Naučte se převést HTML do PDF v Javě pomocí knihovny Aspose.HTML.
 ### [Jak vygenerovat PDF z HTML v Javě pomocí Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Jak generovat PDF z HTML v Javě s Aspose.HTML – kompletní průvodce, který vám ukáže, jak převést HTML na PDF, zahrnující html na pdf java a generování PDF z HTML.
 
+### [Jak číst HTML a extrahovat text v Javě – průvodce krok po kroku](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Jak číst HTML v Javě a extrahovat text z HTML souborů. Naučte se převádět HTML na text pomocí Jsoup, zahrnující čtení HTML ze souboru a techniky převodu HTML na text v Javě.
+
 ## Často kladené otázky
 
 **Q: Mohu použít Aspose.HTML for Java v komerční aplikaci?**  

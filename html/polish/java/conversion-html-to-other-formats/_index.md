@@ -380,6 +380,9 @@ Dowiedz się, jak w Javie przekonwertować plik HTML na PDF, korzystając z Aspo
 ### [Jak wygenerować PDF z HTML w Javie przy użyciu Aspose.HTML](./how-to-generate-pdf-from-html-in-java-with-aspose-html/)
 Jak generować PDF z HTML w Javie przy użyciu Aspose.HTML – kompletny przewodnik, który pokazuje, jak konwertować HTML na PDF, obejmujący html to pdf java oraz generowanie PDF z HTML.
 
+### [Jak czytać HTML i wyodrębniać tekst w Javie – przewodnik krok po kroku](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
+Jak odczytać HTML w Javie i wyodrębnić tekst z plików HTML. Dowiedz się, jak konwertować HTML na tekst przy użyciu Jsoup, obejmując techniki odczytu HTML z pliku oraz konwersji HTML na tekst w Javie.
+
 ## Często zadawane pytania
 
 **P: Czy mogę używać Aspose.HTML for Java w aplikacji komercyjnej?**

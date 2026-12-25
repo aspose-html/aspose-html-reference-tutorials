@@ -89,6 +89,9 @@ url: /zh/java/editing-html-documents/
 ### [使用 Aspose.HTML 在 Java 中操作 DOM](./how-to-manipulate-dom-with-java-using-aspose-html/)
 学习如何使用 Java 操作 DOM，以及如何在 Java 中执行 JavaScript，以实现使用 Aspose.HTML 的动态 HTML 处理。
 
+### [如何使用 Java 在新标签页中打开链接](./how-to-open-links-in-a-new-tab-with-java/)
+学习如何通过在 Java 中解析 HTML、查找外部链接并添加 target="_blank" 来在新标签页打开链接。
+
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
