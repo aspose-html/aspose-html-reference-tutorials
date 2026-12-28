@@ -133,7 +133,7 @@ Aspose.HTML は **50+ input and output formats** をサポートし、HTML、XML
 
 ## Aspose HTML を使用してドキュメントをロードおよびフィルタリングする方法
 
-この見出しは **primary keyword** を SEO ルールが要求する場所に正確に配置しています。以下では、プロセスを小さなステップに分割し、各ステップは自然に **secondary keyword** を含むサブ見出しを持ちます。
+以下では、プロセスを小さなステップに分割し、各ステップは自然に **secondary keyword** を含むサブ見出しを持ちます。
 
 ### Aspose HTML for Java のセットアップ方法
 

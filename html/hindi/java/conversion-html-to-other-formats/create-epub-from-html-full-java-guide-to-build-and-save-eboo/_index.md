@@ -81,8 +81,6 @@ public class HtmlToEpub {
 
 ![नमूना ईबुक का कवर – HTML से EPUB बनाएं](/images/epub-cover.png "HTML से EPUB बनाने के ट्यूटोरियल के लिए कवर इमेज")
 
-*Image alt text includes the primary keyword to help SEO.*
-
 ## Step 4 – Set Metadata (Title, Author, Language)
 
 मेटाडेटा वह जानकारी है जो रीडर की लाइब्रेरी व्यू में दिखाई देती है। यह वही डेटा है जिसे सर्च इंजन आपके EPUB को इंडेक्स करते समय क्रॉल करता है।

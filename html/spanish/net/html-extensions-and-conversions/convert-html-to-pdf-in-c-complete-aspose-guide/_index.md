@@ -154,8 +154,6 @@ Si algo se ve incorrecto, verifica lo siguiente:
 2. **Disponibilidad de fuentes:** Las fuentes web personalizadas deben estar incrustadas en el HTML mediante `@font-face` o instaladas en la máquina.  
 3. **Ejecución de JavaScript:** Aspose.HTML tiene soporte limitado de JavaScript; los scripts complejos pueden necesitar preprocesamiento del lado del servidor.
 
-A continuación hay una captura rápida de una conversión exitosa (el texto alternativo incluye la palabra clave principal para SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ## Temas avanzados – Renderizar HTML como PDF con configuraciones personalizadas

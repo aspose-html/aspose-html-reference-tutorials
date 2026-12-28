@@ -182,7 +182,7 @@ Biên dịch lớp, thực thi nó, và mở `output.pdf`. Bạn sẽ thấy HTM
 - **DPI không mong muốn** – Kiểm tra lại rằng bạn không ghi đè độ phân giải ở bước sau trong pipeline (ví dụ, qua một công cụ xử lý PDF).
 
 ## Tham chiếu hình ảnh
-Dưới đây là một ảnh chụp nhanh của PDF đã tạo (A5 dọc). Văn bản alt cố ý chứa từ khóa chính để mục đích SEO.
+Dưới đây là một ảnh chụp nhanh của PDF đã tạo (A5 dọc).
 
 ## Tóm tắt: những gì chúng ta đã đạt được
 Chúng tôi **đã tạo một chương trình Java chuyển HTML sang PDF**, **đặt kích thước trang tùy chỉnh**, và **tăng DPI** để có đầu ra sắc nét hơn. Giải pháp tự chứa, chỉ sử dụng Aspose.HTML, và có thể đưa vào bất kỳ dự án Maven nào.

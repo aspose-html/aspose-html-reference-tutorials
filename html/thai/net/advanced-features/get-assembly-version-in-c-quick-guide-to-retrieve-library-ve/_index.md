@@ -223,8 +223,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="ขั้นตอนการรับเวอร์ชัน Assembly ใน C#"}
 
-*ข้อความ alt ของรูปภาพมีคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับ SEO*
-
 ---
 
 ## สรุป

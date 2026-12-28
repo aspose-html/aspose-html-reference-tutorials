@@ -210,8 +210,6 @@ Most már van egy **retrieve library version** segédprogramod, amelyet bármely
 
 ![Diagram a C#‑ban az assembly verzió lekérésének lépéseiről](/images/get-assembly-version-diagram.png){: .align-center alt="Assembly verzió lekérésének munkafolyamata"}
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót, ami megfelel az SEO‑nak.*
-
 ## Összegzés
 
 Mindezt lefedtük, ami a **get assembly version** lekéréséhez C#‑ban szükséges – a assembly megszerzését egy ismert típuson keresztül, a `Version` kinyerését, és opcionálisan a fájl verzió megjelenítését egy kifinomult **display library version** kimenethez. Emellett megtanultad, hogyan kezeld azokat a helyzeteket, amikor csak egy fájl útvonala áll rendelkezésre, hogyan olvasd le a saját végrehajtható fájlod verzióját, és hogyan csomagold a logikát egy újrahasználható segédfüggvénybe.

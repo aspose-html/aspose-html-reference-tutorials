@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Tóm tắt trực quan
 
-*Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
-
 ---
 
 ## Kết luận

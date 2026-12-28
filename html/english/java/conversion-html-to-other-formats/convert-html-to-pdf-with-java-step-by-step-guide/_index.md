@@ -140,7 +140,7 @@ After running the program, you’ll find `output.pdf` in the same folder you poi
 
 ## Image Illustration  
 
-Below is a quick screenshot of the generated PDF (placeholder image). The **alt** attribute uses the primary keyword, helping both SEO and accessibility.
+Below is a quick screenshot of the generated PDF (placeholder image).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="convert html to pdf example showing A4 page with margins">
 

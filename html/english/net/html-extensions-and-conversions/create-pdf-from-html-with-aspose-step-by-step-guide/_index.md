@@ -95,8 +95,6 @@ Open `styled.pdf` and you’ll see the phrase **Cross‑platform text** rendered
 
 ![Styled PDF output after creating PDF from HTML](/images/styled-pdf.png)
 
-> *Image alt text includes the primary keyword, satisfying SEO requirements.*
-
 ## Load HTML from a String
 
 Why load HTML from a string instead of a file? In many real‑world scenarios the markup is generated on the server, pulled from a database, or assembled from user input. Using `HtmlDocument.Open(string, string)` lets you feed that markup directly into Aspose without touching the file system.

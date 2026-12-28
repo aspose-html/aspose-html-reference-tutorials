@@ -115,8 +115,6 @@ Dưới đây là một ảnh chụp mẫu của PNG đã tạo (hình chỉ man
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Văn bản thay thế: “ví dụ chuyển đổi docx sang png – một trang Word được render và lưu dưới dạng PNG”* – thuộc tính alt này đáp ứng yêu cầu SEO cho từ khóa chính.
-
 ---
 
 ## Câu hỏi thường gặp & Trường hợp đặc biệt

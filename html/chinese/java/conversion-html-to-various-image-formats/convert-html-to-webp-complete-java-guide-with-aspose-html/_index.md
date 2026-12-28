@@ -132,8 +132,6 @@ public class ImageConvertDemo {
 
 ![从 HTML 生成的 WebP 图像截图 – convert html to webp](/images/webp-sample.png "将 html 转换为 webp")
 
-（图像 alt 文本包含主要关键词，以利 SEO。）
-
 ## 如何在将 HTML 保存为 WebP 时控制图像质量？
 不同项目的带宽限制各不相同，因此您可能需要在 60 到 95 之间尝试质量值。较低的数值可显著缩小文件大小，但会产生视觉伪影；较高的数值保留细节但会增大文件。请在 60‑95 范围内实验，以找到适合您特定使用场景的最佳平衡，同时测试视觉质量和文件大小。
 

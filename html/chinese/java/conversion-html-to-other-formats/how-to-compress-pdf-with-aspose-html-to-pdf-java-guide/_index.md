@@ -187,8 +187,6 @@ A: 在调用 `convert` 之前使用 `PdfConversionOptions.setPdfACompliance(PdfA
 
 ## 可视化概览
 
-*Alt 文本包含主要关键词，以满足 SEO 要求。*
-
 ## 结论
 
 我们已经介绍了在 Java 中使用 Aspose.HTML 将 HTML 转换为 PDF 时 **如何压缩 pdf**，演示了 **convert html to pdf** 的完整工作流，并展示了如何 **set custom screen** 以实现移动友好的布局。上面的完整代码片段已可直接运行，解释部分帮助你理解每行代码背后的“为什么”，从而能够将该方案迁移到自己的项目中。

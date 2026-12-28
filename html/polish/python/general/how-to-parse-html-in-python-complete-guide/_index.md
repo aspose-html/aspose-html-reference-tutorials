@@ -228,8 +228,6 @@ Uruchomienie skryptu daje ten sam wynik co wcześniej, ale teraz jest elegancko 
 
 ![Jak parsować HTML – diagram przepływu pokazujący: załaduj plik → selektor CSS → XPath contains → pobierz atrybut href](how-to-parse-html-flow.png "Jak parsować HTML – diagram przepływu")
 
-*Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
-
 ---
 
 ## Zakończenie

@@ -133,7 +133,7 @@ Mentsd el a következő kódrészletet `catalog.html`‑ként egy `YOUR_DIRECTOR
 
 ## Hogyan használjuk az Aspose HTML-t a dokumentum betöltéséhez és szűréséhez
 
-Ez a cím pontosan a **elsődleges kulcsszót** tartalmazza, ahol az SEO szabályok megkövetelik. Alább a folyamatot apró lépésekre bontjuk, mindegyik saját alfejezettel, amely természetesen egy **másodlagos kulcsszót** tartalmaz.
+Alább a folyamatot apró lépésekre bontjuk, mindegyik saját alfejezettel, amely természetesen egy **másodlagos kulcsszót** tartalmaz.
 
 ### Hogyan állítsuk be az Aspose HTML for Java-t
 

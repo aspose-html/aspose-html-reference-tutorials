@@ -173,8 +173,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * Enhetliga marginaler runt innehållet.
 * CSS tillämpad som om sidan skrevs ut (tack vare `setMediaType("print")`).
 
-*Bildens alt‑text innehåller det primära nyckelordet för SEO.*
-
 ## Vanliga edge‑case & hur du hanterar dem
 
 | Problem | Symptom | Lösning |

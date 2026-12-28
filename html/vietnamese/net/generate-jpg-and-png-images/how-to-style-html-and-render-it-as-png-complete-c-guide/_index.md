@@ -137,8 +137,6 @@ Khi bạn mở `styled.png` bạn sẽ thấy **“Sample text”** được ren
 
 ![ví dụ cách tạo kiểu html hiển thị văn bản Arial in đậm‑nghiêng được render thành PNG](styled-html-example.png "cách tạo kiểu html")
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
-
 ## Những Cạm Bẫy Thường Gặp & Mẹo Chuyên Nghiệp
 
 | Vấn đề | Điều gì xảy ra | Cách khắc phục |

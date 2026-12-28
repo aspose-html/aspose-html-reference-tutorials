@@ -166,8 +166,6 @@ HtmlConverter.ConvertToPdf(htmlDoc, pdfPath, pdfOptions);
 2. **字体可用性：** 自定义网页字体需通过 `@font-face` 嵌入 HTML，或已安装在机器上。  
 3. **JavaScript 执行：** Aspose.HTML 对 JavaScript 的支持有限；复杂脚本可能需要在服务器端预处理。
 
-下面是一张成功转换的快速截图（alt 文本已包含主要关键词以利 SEO）：
-
 ![将 HTML 转换为 PDF 的输出示例](output-example.png "将 HTML 转换为 PDF 的输出预览")
 
 ---

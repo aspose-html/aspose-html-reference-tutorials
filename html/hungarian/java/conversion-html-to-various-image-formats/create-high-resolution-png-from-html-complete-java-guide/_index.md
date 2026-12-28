@@ -273,8 +273,6 @@ Miután már tudja, **hogyan állítsa be a png felbontását**, és megbízhat�
 * **Webszolgáltatás integrálása** – tegye a konverziót REST‑végpontra, ahol az ügyfelek HTML‑t tölthetnek fel, és helyben kapnak egy nagy felbontású PNG‑t.  
 * **PDF generálás felfedezése** – az Aspose.HTML ugyanazzal a DPI‑vezérléssel **convert html to pdf** is képes, ami nyomtatható jelentésekhez hasznos.
 
-Ezek a témák természetesen magukban foglalják a másodlagos kulcsszavakat – **convert html to png**, **export html as png**, és **how to set png resolution** – így az SEO lendületet megtartva bővítheti tudását.
-
 ---
 
 ## Összegzés

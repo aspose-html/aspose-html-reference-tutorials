@@ -215,7 +215,7 @@ Spuštěním tohoto programu získáte PNG, který vypadá přesně jako origin�
 
 ![příklad renderování html do PNG](/images/render-html-png.png "renderování html do PNG – náhled výstupního obrázku")
 
-*Screenshot výše ukazuje PNG vygenerované výše uvedeným kódem. Alt text obsahuje hlavní klíčové slovo, což splňuje SEO pro obrázky.*
+*Screenshot výše ukazuje PNG vygenerované výše uvedeným kódem.
 
 ---
 

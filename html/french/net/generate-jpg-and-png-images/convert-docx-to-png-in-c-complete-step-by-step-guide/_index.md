@@ -115,8 +115,6 @@ Voici une capture d’écran d’exemple du PNG généré (l’image est uniquem
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Texte alternatif : “convert docx to png example – a rendered Word page saved as PNG”* – cet attribut alt satisfait l’exigence SEO pour le mot‑clé principal.
-
 ---
 
 ## Questions fréquentes & Cas particuliers

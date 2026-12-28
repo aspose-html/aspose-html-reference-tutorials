@@ -167,8 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Gördükleriniz:** `YOUR_DIRECTORY` altında `out.png` adlı bir PNG dosyası, tarayıcının HTML’i render ettiği gibi görünecek, ancak daha önce ayarladığımız kalın‑eğik stil de uygulanmış olacak.
 
-*Görsel alt metni, SEO gereği birincil anahtar kelimeyi içerir.*
-
 ## Sık Sorulan Sorular & Dikkat Edilmesi Gerekenler
 
 | Soru | Cevap |

@@ -133,7 +133,7 @@ Guarda el siguiente fragmento como `catalog.html` en una carpeta llamada `YOUR_D
 
 ## Cómo usar Aspose HTML para cargar y filtrar el documento
 
-Este encabezado contiene la **palabra clave principal** exactamente donde las reglas SEO lo exigen. A continuación desglosamos el proceso en pasos pequeños, cada uno con su propio sub‑encabezado que incorpora de forma natural una **palabra clave secundaria**.
+A continuación desglosamos el proceso en pasos pequeños, cada uno con su propio sub‑encabezado que incorpora de forma natural una **palabra clave secundaria**.
 
 ### Cómo configurar Aspose HTML para Java
 

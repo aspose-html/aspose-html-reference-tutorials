@@ -95,8 +95,6 @@ Otwórz `styled.pdf` i zobaczysz frazę **Cross‑platform text** wyświetloną 
 
 ![Wynik PDF po stworzeniu PDF z HTML](/images/styled-pdf.png)
 
-> *Tekst alternatywny obrazu zawiera główne słowo kluczowe, spełniając wymagania SEO.*
-
 ## Ładowanie HTML z łańcucha znaków
 
 Dlaczego ładować HTML z łańcucha znaków zamiast z pliku? W wielu rzeczywistych scenariuszach znacznik jest generowany na serwerze, pobierany z bazy danych lub składany z danych wprowadzonych przez użytkownika. Użycie `HtmlDocument.Open(string, string)` pozwala wprowadzić ten znacznik bezpośrednio do Aspose, bez ingerencji w system plików.

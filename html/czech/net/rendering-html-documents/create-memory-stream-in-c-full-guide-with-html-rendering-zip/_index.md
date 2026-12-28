@@ -167,8 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Co uvidíte:** PNG soubor pojmenovaný `out.png` ve složce `YOUR_DIRECTORY`, který vypadá přesně jako prohlížeč by vykreslil HTML, ale s tučně‑kurzívním stylem, který jsme nastavili dříve.
 
-*Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
-
 ## Časté otázky a úskalí
 
 | Otázka | Odpověď |

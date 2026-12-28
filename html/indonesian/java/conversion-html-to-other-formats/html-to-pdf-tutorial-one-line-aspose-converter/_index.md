@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Buka PDF dan Anda akan melihat HTML yang dirender persis seperti yang Anda desain.
 
-*Teks alt gambar mencakup kata kunci utama, memenuhi kebutuhan SEO.*
-
 ## Kesimpulan
 
 Anda baru saja menyelesaikan **tutorial html ke pdf** yang menunjukkan cara termudah untuk **menghasilkan pdf dari html** menggunakan **Aspose HTML Converter**. Dengan memanfaatkan metode satu‑baris `Converter.convert`, Anda dapat **mengonversi file html ke pdf** dalam hitungan detik, dan kini Anda memahami **cara mengonversi html** dengan opsi kustom tambahan bila diperlukan.

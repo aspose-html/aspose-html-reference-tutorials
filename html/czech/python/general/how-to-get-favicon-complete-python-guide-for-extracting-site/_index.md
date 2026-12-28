@@ -263,8 +263,6 @@ Tato malá úprava často vyřeší „how to get favicon“ na přísnějších
 
 ![Diagram ukazující tok získávání faviconu z webové stránky – načtení HTML, parsování odkazových značek, extrakce href, volitelné stažení](how-to-get-favicon-diagram.png "Diagram toku získávání faviconu")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, což splňuje SEO požadavky pro obrázky.*
-
 ## Závěr  
 
 Prošli jsme **how to get favicon** krok za krokem: načtení HTML z URL,

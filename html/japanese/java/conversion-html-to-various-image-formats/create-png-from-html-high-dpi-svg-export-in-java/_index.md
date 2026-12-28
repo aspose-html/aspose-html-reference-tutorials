@@ -113,8 +113,6 @@ Aspose.HTML は複数のラスタ形式に対応しています。今回の主�
 
 ![SVG を含む HTML から生成された高 DPI PNG – create png from html example](/images/highdpi-example.png)
 
-*画像の alt テキストは主要キーワードを含めて SEO 対策しています。*
-
 ---
 
 ## よくある質問

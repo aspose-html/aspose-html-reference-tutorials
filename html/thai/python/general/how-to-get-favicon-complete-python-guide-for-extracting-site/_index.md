@@ -263,8 +263,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 ![แผนภาพแสดงขั้นตอนการดึง favicon จากเว็บไซต์ – โหลด HTML, แยกวิเคราะห์แท็ก link, ดึง href, ดาวน์โหลดแบบเลือกได้](how-to-get-favicon-diagram.png "แผนภาพการทำงานของการดึง favicon")
 
-*ข้อความ alt ของภาพมีคีย์เวิร์ดหลักเพื่อสนับสนุน SEO สำหรับรูปภาพ*
-
 ## สรุป  
 
 เราได้เดินผ่าน **วิธีการดึง favicon** ทีละขั้นตอน: โหลด HTML จาก URL,

@@ -167,8 +167,6 @@ Markdown itself doesn’t carry CSS, but Aspose can embed inline styles as HTML 
 
 ## ビジュアル概要
 
-*The image’s alt text contains the primary keyword, satisfying SEO requirements.*
-
 ---
 
 ## スムーズに進めるためのプロティップス

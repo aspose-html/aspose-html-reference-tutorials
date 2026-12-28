@@ -195,8 +195,6 @@ htmlDoc.RenderTo(imageDevice);
 
 ![渲染后的 PNG 文件截图，展示 render html to image 过程的输出](/images/rendered_page_example.png "render html to image 示例")
 
-*（Alt 文本使用主要关键词以提升 SEO。）*
-
 ## 常见问题与边缘情况
 
 - **如果页面包含 JavaScript 会怎样？**  

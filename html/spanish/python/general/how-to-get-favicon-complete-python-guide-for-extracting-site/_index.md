@@ -264,8 +264,6 @@ Ese pequeño cambio suele resolver “how to get favicon” en dominios más res
 
 ![Diagrama que muestra el flujo de cómo obtener el favicon de un sitio web – cargar HTML, analizar etiquetas link, extraer href, descarga opcional](how-to-get-favicon-diagram.png "diagrama del flujo de cómo obtener el favicon")
 
-*El texto alternativo de la imagen contiene la palabra clave principal, cumpliendo con el SEO para imágenes.*
-
 ## Conclusión  
 
 Hemos recorrido **how to get favicon** paso a paso: cargar HTML desde una URL,

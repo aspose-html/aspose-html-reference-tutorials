@@ -224,8 +224,6 @@ Poniżej szybki podgląd PDF (twój rzeczywisty plik będzie wyglądał identycz
 
 ![przykładowy wynik eksportu html](image.png "podgląd eksportu html")
 
-*Alt text includes the primary keyword for SEO compliance.*
-
 ## Często zadawane pytania i pułapki
 
 | Pytanie | Odpowiedź |

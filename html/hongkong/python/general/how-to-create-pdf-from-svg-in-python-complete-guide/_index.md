@@ -83,8 +83,6 @@ pip install aspose-svg-net
 
 ## 使用 Aspose.SVG for Python 從 SVG 建立 PDF
 
-此 H2 標題包含主要關鍵字 **create pdf from svg**, 符合 SEO 要求。
-
 ```python
 # step_01_load_svg.py
 import os

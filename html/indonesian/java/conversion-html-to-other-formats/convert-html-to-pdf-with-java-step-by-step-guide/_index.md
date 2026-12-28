@@ -142,7 +142,7 @@ Setelah menjalankan program, Anda akan menemukan `output.pdf` di folder yang sam
 
 ## Ilustrasi Gambar  
 
-Berikut adalah tangkapan layar cepat dari PDF yang dihasilkan (gambar placeholder). Atribut **alt** menggunakan kata kunci utama, membantu SEO dan aksesibilitas.
+Berikut adalah tangkapan layar cepat dari PDF yang dihasilkan (gambar placeholder).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="convert html to pdf example showing A4 page with margins">
 

@@ -216,7 +216,7 @@ Exécuter ce programme génère un PNG qui ressemble exactement à la page origi
 
 ![comment rendre du html en PNG exemple](/images/render-html-png.png "comment rendre du html en PNG – aperçu de l'image générée")
 
-*La capture d’écran ci‑dessus montre le PNG généré par le code ci‑dessus. Le texte alternatif contient le mot‑clé principal, répondant aux exigences SEO pour les images.*
+*La capture d’écran ci‑dessus montre le PNG généré par le code ci‑dessus.
 
 ---
 

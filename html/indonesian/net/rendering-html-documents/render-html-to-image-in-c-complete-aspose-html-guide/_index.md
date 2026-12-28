@@ -197,8 +197,6 @@ Setelah menjalankan program, Anda akan menemukan `rendered_page.png` di dalam fo
 
 ![Tangkapan layar file PNG yang dirender menunjukkan output proses render html ke gambar](/images/rendered_page_example.png "contoh render html ke gambar")
 
-*(Teks alt menggunakan kata kunci utama untuk SEO.)*
-
 ## Pertanyaan Umum & Kasus Tepi
 
 - **Bagaimana jika halaman berisi JavaScript?**  

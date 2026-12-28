@@ -223,8 +223,6 @@ Di seguito trovi una rapida anteprima del PDF (il tuo file reale avrà lo stesso
 
 ![esempio di output di come esportare html](image.png "anteprima di come esportare html")
 
-*Il testo alternativo include la parola chiave principale per la conformità SEO.*
-
 ## Domande comuni e problemi
 
 | Domanda | Risposta |

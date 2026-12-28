@@ -219,8 +219,6 @@ public class ConvertHtmlToPdfOneLine {
 PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 ```
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, což splňuje SEO.*
-
 ## Závěr
 
 Právě jste dokončili **html to pdf tutorial**, který ukazuje nejjednodušší způsob, jak **generate pdf from html** pomocí **Aspose HTML Converter**. Využitím jednorázové metody `Converter.convert` můžete **convert html file pdf** během několika sekund a nyní rozumíte **how to convert html** s volitelnými vlastními nastaveními.

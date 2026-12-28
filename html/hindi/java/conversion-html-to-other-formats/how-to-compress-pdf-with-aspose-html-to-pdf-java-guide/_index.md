@@ -189,8 +189,6 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 
 ## Visual overview
 
-*Alt text includes the primary keyword to satisfy SEO requirements.*
-
 ## Conclusion
 
 हमने **PDF को संकुचित** करने के तरीके को कवर किया, Java में **HTML को PDF में बदलने** की पूरी वर्कफ़्लो Aspose.HTML के साथ दिखायी, और **कस्टम स्क्रीन** सेट करने का तरीका बताया जिससे मोबाइल‑फ़्रेंडली लेआउट बनता है। ऊपर दिया गया पूरा कोड स्निपेट रन करने के लिए तैयार है, और प्रत्येक लाइन के पीछे का “क्यों” समझाने वाले विवरण आपको अपने प्रोजेक्ट्स में इसे अनुकूलित करने में मदद करेंगे।

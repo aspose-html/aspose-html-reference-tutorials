@@ -142,7 +142,7 @@ Después de ejecutar el programa, encontrarás `output.pdf` en la misma carpeta 
 
 ## Ilustración de imagen  
 
-A continuación se muestra una captura rápida del PDF generado (imagen de marcador). El atributo **alt** utiliza la palabra clave principal, ayudando tanto al SEO como a la accesibilidad.
+A continuación se muestra una captura rápida del PDF generado (imagen de marcador).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="convert html to pdf example showing A4 page with margins">
 

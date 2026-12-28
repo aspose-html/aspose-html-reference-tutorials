@@ -93,7 +93,7 @@ Crearemos una pequeña clase Java que obtenga `https://example.com`, aplique con
 
 ## Implementación paso a paso
 
-A continuación dividimos la solución en pasos lógicos. Cada paso está envuelto en un encabezado H2, y al menos un H2 contiene la **palabra clave principal** para satisfacer SEO.
+A continuación dividimos la solución en pasos lógicos.
 
 ### 1. Configurar el proyecto y añadir la dependencia Aspose.HTML
 

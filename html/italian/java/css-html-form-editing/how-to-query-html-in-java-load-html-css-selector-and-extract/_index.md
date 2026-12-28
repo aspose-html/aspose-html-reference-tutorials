@@ -164,8 +164,6 @@ Se i conteggi sono zero, ricontrolla la sintassi del selettore e il contenuto HT
 
 ## Bonus: Panoramica visiva (Immagine)
 
-*Il testo alternativo include la parola chiave principale, soddisfacendo la SEO per le immagini.*
-
 ## Conclusione
 
 Abbiamo appena coperto **how to query html** in Java usando Aspose.HTML—da **load html java**, passando per un **css selector java**, fino a **how to extract headings** con XPath, e infine **select by data attribute**. L'esempio completo viene eseguito in pochi secondi, stampa i conteggi e elenca anche ogni titolo così puoi verificare i risultati immediatamente.

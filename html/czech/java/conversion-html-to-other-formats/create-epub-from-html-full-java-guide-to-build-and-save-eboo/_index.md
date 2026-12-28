@@ -81,8 +81,6 @@ Obálkový obrázek bude většinou e‑readery používán jako miniatura knihy
 
 ![Cover of the sample eBook – create EPUB from HTML](/images/epub-cover.png "Cover image for create EPUB from HTML tutorial")
 
-*Alt text obrázku obsahuje primární klíčové slovo pro zlepšení SEO.*
-
 ## Krok 4 – Nastavení metadat (Title, Author, Language)
 
 Metadata jsou informace, které se zobrazují v knihovním přehledu čtečky. Jsou také daty, která prohledávače indexují při procházení vašeho EPUB.

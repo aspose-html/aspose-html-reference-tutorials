@@ -140,7 +140,7 @@ public class HtmlToPdfTutorial {
 
 ## 画像イラスト  
 
-以下は生成された PDF のスクリーンショット（プレースホルダー画像）です。**alt** 属性には主要キーワードを使用し、SEO とアクセシビリティの両方に配慮しています。
+以下は生成された PDF のスクリーンショット（プレースホルダー画像）です。**
 
 <img src="placeholder-convert-html-to-pdf.png" alt="convert html to pdf example showing A4 page with margins">
 

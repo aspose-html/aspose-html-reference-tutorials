@@ -205,7 +205,7 @@ namespace HtmlToPngDemo
 
 ![HTMLをPNGにレンダリングする例](/images/render-html-png.png "HTMLをPNGにレンダリングする方法 – 出力画像のプレビュー")
 
-*上のスクリーンショットは、上記コードで生成された PNG を示しています。alt テキストには主要キーワードが含まれており、画像の SEO に貢献しています。*
+*上のスクリーンショットは、上記コードで生成された PNG を示しています。
 
 ## Conclusion
 

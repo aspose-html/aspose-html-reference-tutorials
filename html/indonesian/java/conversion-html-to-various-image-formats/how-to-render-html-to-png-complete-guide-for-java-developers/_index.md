@@ -150,8 +150,6 @@ public class JsExecution {
 
 Menjalankan program akan menghasilkan PNG yang kira‑kira terlihat seperti ini:
 
-*Teks alt gambar: “contoh screenshot cara merender html”* – catat kata kunci utama muncul di atribut alt, memenuhi SEO untuk gambar.
-
 ## Variasi Umum & Kasus Edge
 
 ### Merender Halaman Kompleks

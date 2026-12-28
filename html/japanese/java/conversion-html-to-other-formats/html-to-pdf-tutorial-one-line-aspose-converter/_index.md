@@ -220,8 +220,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 PDF を開くと、設計した通りの HTML がそのままレンダリングされていることが確認できます。
 
-*画像の代替テキストは主要キーワードを含み、SEO 要件を満たしています。*
-
 ## 結論
 
 これで **html to pdf tutorial** の最もシンプルな方法、**generate pdf from html** を **Aspose HTML Converter** のワンライン `Converter.convert` メソッドで実現する手順が完了しました。数秒で **convert html file pdf** ができ、オプションのカスタム設定を加えて **how to convert html** を自在にコントロールできるようになりました。

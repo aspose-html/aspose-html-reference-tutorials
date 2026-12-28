@@ -112,8 +112,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 ![ตัวอย่างการแปลง docx เป็น png – หน้ากระดาษ Word ที่เรนเดอร์แล้วบันทึกเป็น PNG](/images/convert-docx-to-png-example.png)
 
-*ข้อความแทนภาพ: “ตัวอย่างการแปลง docx เป็น png – หน้ากระดาษ Word ที่เรนเดอร์แล้วบันทึกเป็น PNG”* – แอตทริบิวต์ alt นี้ตอบสนองความต้องการ SEO สำหรับคีย์เวิร์ดหลัก  
-
 ---
 
 ## Common Questions & Edge Cases

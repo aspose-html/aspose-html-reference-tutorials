@@ -170,8 +170,6 @@ Markdown sám o sobě nepřenáší CSS, ale Aspose může vložit inline styly 
 
 ## Vizualizace
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, splňující SEO požadavky.*
-
 ---
 
 ## Pro tipy pro plynulý průběh

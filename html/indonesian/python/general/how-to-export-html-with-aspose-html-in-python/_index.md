@@ -225,8 +225,6 @@ Di bawah ini adalah visual cepat pratinjau PDF (file Anda yang sebenarnya akan t
 
 ![contoh output cara mengekspor html](image.png "pratinjau cara mengekspor html")
 
-*Alt text mencakup kata kunci utama untuk kepatuhan SEO.*
-
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai
 
 | Pertanyaan | Jawaban |

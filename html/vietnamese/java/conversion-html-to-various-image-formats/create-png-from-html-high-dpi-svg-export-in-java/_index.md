@@ -115,8 +115,6 @@ Mở tệp đã tạo bằng bất kỳ trình xem ảnh nào. Bạn sẽ thấy
 
 ![High‑DPI PNG generated from HTML containing SVG – create png from html example](/images/highdpi-example.png)
 
-*Văn bản thay thế ảnh bao gồm từ khóa chính để đáp ứng SEO.*
-
 ---
 
 ## Frequently Asked Questions

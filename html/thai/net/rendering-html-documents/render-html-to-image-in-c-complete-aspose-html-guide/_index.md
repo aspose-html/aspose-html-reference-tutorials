@@ -197,8 +197,6 @@ htmlDoc.RenderTo(imageDevice);
 
 ![ภาพหน้าจอของไฟล์ PNG ที่เรนเดอร์แสดงผลลัพธ์ของกระบวนการ render html to image](/images/rendered_page_example.png "ตัวอย่าง render html to image")
 
-*(ข้อความ Alt ใช้คีย์เวิร์ดหลักสำหรับ SEO.)*
-
 ## คำถามทั่วไป & กรณีขอบ
 
 - **ถ้าหน้าเว็บมี JavaScript จะทำอย่างไร?**  

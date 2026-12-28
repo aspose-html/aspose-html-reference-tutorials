@@ -149,8 +149,6 @@ htmlDoc.Save(outputPath);
 
 Abre `styled.html` en cualquier navegador. Deberías ver todo el texto renderizado **negrita y cursiva** (a menos que sea sobrescrito por CSS más específico). Si añadiste una regla para `h1`, solo esos encabezados mostrarán el estilo combinado.
 
-*El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
-
 ---
 
 ## Ejemplo completo y funcional

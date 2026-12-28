@@ -93,7 +93,7 @@ Kami akan membuat kelas Java kecil yang mengambil `https://example.com`, menerap
 
 ## Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi solusi menjadi langkah‑langkah logis. Setiap langkah dibungkus dalam heading H2, dan setidaknya satu H2 berisi **kata kunci utama** untuk memenuhi SEO.
+Di bawah ini kami membagi solusi menjadi langkah‑langkah logis.
 
 ### 1. Siapkan Proyek dan Tambahkan Dependensi Aspose.HTML
 

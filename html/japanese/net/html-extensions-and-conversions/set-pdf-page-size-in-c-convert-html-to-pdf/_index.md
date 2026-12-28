@@ -173,8 +173,6 @@ ConvertHtmlToPdf(
 
 ![HTML コンテンツが Aspose.HTML に流れ込み、TextOptions でレンダリングされ、指定したページサイズで PDF として保存される様子](/images/set-pdf-page-size-diagram.png)
 
-*画像の alt テキストには主要キーワードが含まれ、SEO 効果を高めます。*
-
 ## 結論
 
 Aspose.HTML を使用して C# で **HTML を PDF に変換** する際の **PDF ページサイズの設定** 手順をすべて解説しました。**HTML を PDF として保存**、テキストヒンティングで出力を鮮明にし、正確な寸法で **A4 PDF を生成** する方法を学びました。再利用可能なヘルパーメソッドは、プロジェクト間で **C# HTML to PDF** 変換をシンプルに行う手段を提供します。

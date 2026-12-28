@@ -231,8 +231,6 @@ Agora que o básico funciona, considere os próximos passos:
 * **Integração com CI/CD** – Adicione o script a uma GitHub Action que gera automaticamente documentos Markdown a partir do seu site a cada push.  
 * **Registro de erros** – Envolva a chamada de conversão em um bloco `try/except` e registre URLs que falharam em um arquivo para revisão posterior.  
 
-Todas essas ideias incorporam naturalmente as palavras‑chave secundárias **converter html url para markdown** e **como converter html para markdown python**, reforçando a pegada SEO do tutorial sem soar forçado.
-
 ## Conclusão
 
 Percorremos um caminho completo, pronto para produção, de **converter html para markdown** em Python, demonstramos como **converter html url para markdown** com Aspose.HTML e explicamos **como converter html para markdown python** passo a passo. O código está totalmente funcional, as opções foram explicadas, e agora você tem uma base sólida para adaptar o processo a fluxos de trabalho maiores.

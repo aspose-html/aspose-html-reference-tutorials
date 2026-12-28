@@ -187,8 +187,6 @@ A: 在呼叫 `convert` 之前，使用 `PdfConversionOptions.setPdfACompliance(P
 
 ## Visual overview
 
-*此替代文字包含主要關鍵字，以符合 SEO 要求。*
-
 ## Conclusion
 
 我們已說明在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF 時，如何 **how to compress pdf**，展示 **convert html to pdf** 的完整工作流程，並示範 **set custom screen** 以取得行動友善的版面。上方的完整程式碼已可直接執行，說明則提供每行程式背後的「為什麼」，讓你能依需求自行調整。

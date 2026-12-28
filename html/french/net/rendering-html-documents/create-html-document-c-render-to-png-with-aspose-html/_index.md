@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Ce que vous verrez :** Après cet appel, `imageRenderer` contient une représentation bitmap du HTML. Vous pouvez l’inspecter, la manipuler, ou l’écrire directement dans un flux.
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.*
-
 ## Étape 5 – Enregistrer l’image rendue  
 
 La dernière pièce du puzzle consiste à persister le bitmap sur le disque. C’est ici que **save rendered image** entre en jeu.

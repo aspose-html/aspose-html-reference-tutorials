@@ -131,8 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Po spuštění programu (`dotnet run`) byste měli vidět soubor pojmenovaný **hello.png** ve složce projektu. Po otevření zobrazí bílý plátno s velkým nadpisem „Hello, world!“ vykresleným v Arial 24 pt.
 
-*(Text alt obrázku obsahuje hlavní klíčové slovo pro SEO.)*
-
 ## Krok 5: Ověřte výstup a řešte běžné okrajové případy
 
 ### Rychlé ověření

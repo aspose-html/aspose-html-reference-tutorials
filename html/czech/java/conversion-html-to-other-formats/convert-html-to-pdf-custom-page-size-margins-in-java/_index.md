@@ -172,8 +172,6 @@ Otevřete výsledné PDF v libovolném prohlížeči (Adobe Reader, Chrome nebo 
 * Jednotné okraje kolem obsahu.
 * CSS aplikované, jako by stránka byla tištěna (díky `setMediaType("print")`).
 
-*Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
-
 ## Běžné okrajové případy a jak je řešit
 
 | Problém | Příznak | Řešení |

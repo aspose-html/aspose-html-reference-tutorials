@@ -159,8 +159,6 @@ Si quelque chose semble incorrect, revérifiez les points suivants :
 2. **Disponibilité des polices :** Les polices web personnalisées doivent être soit intégrées dans le HTML via `@font-face`, soit installées sur la machine.  
 3. **Exécution du JavaScript :** Aspose.HTML a un support limité du JavaScript ; les scripts complexes peuvent nécessiter un pré‑traitement côté serveur.  
 
-Ci‑dessous, une capture d’écran rapide d’une conversion réussie (le texte alternatif inclut le mot‑clé principal pour le SEO) :
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ## Sujets avancés – Rendre le HTML en PDF avec des paramètres personnalisés

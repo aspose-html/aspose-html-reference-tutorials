@@ -135,8 +135,6 @@ Het uitvoeren van het programma maakt `output.webp` aan naast je bronbestand. Op
 
 ![Schermafbeelding van een WebP‑afbeelding gegenereerd vanuit HTML – convert html to webp](/images/webp-sample.png "convert html naar webp")
 
-*(De alt‑tekst van de afbeelding bevat het primaire trefwoord voor SEO.)*
-
 ## Hoe kun je de beeldkwaliteit regelen wanneer je HTML opslaat als WebP?
 Verschillende projecten hebben verschillende bandbreedte‑beperkingen, dus je moet mogelijk experimenteren met kwaliteitswaarden tussen 60 en 95. Lagere waarden verkleinen het bestand drastisch ten koste van visuele artefacten; hogere waarden behouden detail maar vergroten de bestandsgrootte. Experimenteer met waarden in het bereik 60‑95 om de beste afweging voor jouw specifieke use‑case te vinden, en test zowel visuele kwaliteit als bestandsgrootte.
 

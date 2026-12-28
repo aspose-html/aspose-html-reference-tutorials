@@ -133,7 +133,7 @@ Lưu đoạn mã sau dưới dạng `catalog.html` trong thư mục có tên `YO
 
 ## Cách sử dụng Aspose HTML để tải và lọc tài liệu
 
-Tiêu đề này chứa **từ khóa chính** chính xác ở vị trí mà các quy tắc SEO yêu cầu. Dưới đây chúng tôi chia quá trình thành các bước nhỏ, mỗi bước có tiêu đề phụ riêng tự nhiên bao gồm **từ khóa phụ**.
+Dưới đây chúng tôi chia quá trình thành các bước nhỏ, mỗi bước có tiêu đề phụ riêng tự nhiên bao gồm **từ khóa phụ**.
 
 ### Cách thiết lập Aspose HTML cho Java
 

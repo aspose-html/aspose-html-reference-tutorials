@@ -133,7 +133,7 @@ Simpan potongan berikut sebagai `catalog.html` dalam folder bernama `YOUR_DIRECT
 
 ## Cara menggunakan Aspose HTML untuk memuat dan memfilter dokumen
 
-Judul ini berisi **kata kunci utama** tepat di tempat yang diharuskan oleh aturan SEO. Di bawah ini kami memecah proses menjadi langkah‑langkah kecil, masing‑masing dengan sub‑judul yang secara alami menyertakan **kata kunci sekunder**.
+Di bawah ini kami memecah proses menjadi langkah‑langkah kecil, masing‑masing dengan sub‑judul yang secara alami menyertakan **kata kunci sekunder**.
 
 ### Cara menyiapkan Aspose HTML untuk Java
 

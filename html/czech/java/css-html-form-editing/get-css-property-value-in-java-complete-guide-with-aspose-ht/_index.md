@@ -115,7 +115,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Krok‑za‑krokem implementace
 
-Níže rozdělujeme proces do pěti jasných kroků. Každý krok má vlastní H2, který obsahuje primární klíčové slovo, čímž splňujeme SEO požadavek.
+Níže rozdělujeme proces do pěti jasných kroků.
 
 ### Krok 1: Vytvoření HTML dokumentu pro **Get CSS Property Value**
 

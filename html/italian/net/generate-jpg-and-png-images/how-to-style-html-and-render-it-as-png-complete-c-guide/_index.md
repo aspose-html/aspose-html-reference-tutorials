@@ -137,8 +137,6 @@ Quando apri `styled.png` vedrai **“Sample text”** renderizzato in **Arial 24
 
 ![esempio di come stilizzare html che mostra testo Arial grassetto‑corsivo renderizzato come PNG](styled-html-example.png "come stilizzare html")
 
-*Il testo alternativo dell'immagine include la parola chiave principale per la SEO.*
-
 ## Problemi comuni e consigli professionali
 
 | Problema | Cosa succede | Come risolvere |

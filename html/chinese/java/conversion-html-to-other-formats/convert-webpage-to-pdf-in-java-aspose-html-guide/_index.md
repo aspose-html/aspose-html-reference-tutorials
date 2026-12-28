@@ -91,7 +91,7 @@ url: /zh/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-as
 
 ## 步骤实现
 
-下面我们将解决方案拆分为若干逻辑步骤。每一步均使用 H2 标题，其中至少有一个 H2 包含 **主要关键词** 以满足 SEO 要求。
+下面我们将解决方案拆分为若干逻辑步骤。
 
 ### 1. 设置项目并添加 Aspose.HTML 依赖
 

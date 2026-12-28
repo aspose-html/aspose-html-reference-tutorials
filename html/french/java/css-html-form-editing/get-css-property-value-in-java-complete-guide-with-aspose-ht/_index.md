@@ -115,7 +115,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Implémentation étape par étape
 
-Ci‑dessous, nous décomposons le processus en cinq étapes claires. Chaque étape possède un H2 dédié contenant le mot‑clé principal, afin de satisfaire les exigences SEO.
+Ci‑dessous, nous décomposons le processus en cinq étapes claires.
 
 ### Étape 1 : Créer un document HTML pour **obtenir la valeur d'une propriété CSS**
 

@@ -132,8 +132,6 @@ Running the program creates `output.webp` alongside your source file. Open it in
 
 ![HTML から生成された WebP 画像のスクリーンショット – convert html to webp](/images/webp-sample.png "convert html to webp")
 
-*(Image alt text includes the primary keyword for SEO.)*
-
 ## How can you control image quality when you save HTML as WebP?
 Different projects have different bandwidth constraints, so you may need to experiment with quality values between 60 and 95. Lower values dramatically shrink file size at the cost of visual artifacts; higher values preserve detail but increase bytes. Experiment with values in the 60‑95 range to find the best trade‑off for your specific use case, testing both visual quality and file size.
 

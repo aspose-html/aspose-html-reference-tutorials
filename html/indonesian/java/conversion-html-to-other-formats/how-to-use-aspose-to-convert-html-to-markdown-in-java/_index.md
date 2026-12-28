@@ -172,8 +172,6 @@ Markdown sendiri tidak menyertakan CSS, tetapi Aspose dapat menyematkan gaya inl
 
 ## Gambaran Visual
 
-*​Teks alt gambar mengandung kata kunci utama, memenuhi persyaratan SEO.*
-
 ---
 
 ## Tips Pro untuk Pengalaman Lancar

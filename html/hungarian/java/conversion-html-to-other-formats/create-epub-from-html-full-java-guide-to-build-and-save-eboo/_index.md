@@ -82,8 +82,6 @@ The cover image will be used by most e‑readers as the book thumbnail. Make sur
 
 ![A minta e-könyv borítója – EPUB létrehozása HTML-ből](/images/epub-cover.png "Borítókép a 'EPUB létrehozása HTML-ből' útmutatóhoz")
 
-*Image alt text includes the primary keyword to help SEO.*
-
 ## 4. lépés – Metaadatok beállítása (cím, szerző, nyelv)
 
 Metadata is the information that appears in the reader’s library view. It’s also the data that search engines crawl when they index your EPUB.

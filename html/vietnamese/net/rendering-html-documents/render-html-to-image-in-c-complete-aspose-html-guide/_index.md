@@ -199,8 +199,6 @@ Sau khi chạy chương trình, bạn sẽ thấy file `rendered_page.png` trong
 
 ![Ảnh chụp màn hình file PNG đã render hiển thị kết quả của quá trình render html to image](/images/rendered_page_example.png "ví dụ render html to image")
 
-*(Văn bản thay thế (alt) sử dụng từ khóa chính cho SEO.)*
-
 ## Câu hỏi thường gặp & Các trường hợp đặc biệt
 
 - **Nếu trang chứa JavaScript thì sao?**  

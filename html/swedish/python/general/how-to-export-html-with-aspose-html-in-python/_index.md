@@ -223,8 +223,6 @@ Nedan är en snabb visuell av PDF‑förhandsgranskningen (din faktiska fil komm
 
 ![exempel på export av html](image.png "förhandsgranskning av export av html")
 
-*Alt‑texten innehåller det primära nyckelordet för SEO‑efterlevnad.*
-
 ## Vanliga frågor & fallgropar
 
 | Fråga | Svar |

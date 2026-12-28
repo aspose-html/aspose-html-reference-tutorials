@@ -148,8 +148,6 @@ htmlDoc.Save(outputPath);
 
 Ouvrez `styled.html` dans n’importe quel navigateur. Vous devriez voir chaque morceau de texte rendu **gras et italique** (sauf s’il est écrasé par un CSS plus spécifique). Si vous avez ajouté une règle pour `h1`, seuls ces titres afficheront le style combiné.
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.*
-
 ---
 
 ## Exemple complet fonctionnel

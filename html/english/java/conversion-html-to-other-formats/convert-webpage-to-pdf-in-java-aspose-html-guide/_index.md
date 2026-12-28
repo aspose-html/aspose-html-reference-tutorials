@@ -92,7 +92,7 @@ We’ll create a small Java class that pulls `https://example.com`, applies cust
 
 ## Step‑by‑Step Implementation
 
-Below we break the solution into logical steps. Each step is wrapped in an H2 heading, and at least one H2 contains the **primary keyword** to satisfy SEO.
+Below we break the solution into logical steps.
 
 ### 1. Set Up the Project and Add Aspose.HTML Dependency
 

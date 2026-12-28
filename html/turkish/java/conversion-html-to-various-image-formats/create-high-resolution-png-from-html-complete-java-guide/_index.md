@@ -263,8 +263,6 @@ Artık **png çözünürlüğünün nasıl ayarlanacağını** biliyor ve **html
 * **Web servisi entegrasyonu** – dönüşümü bir REST uç noktası olarak sunun; istemciler HTML yükleyip anında yüksek çözünürlüklü PNG alabilsin.  
 * **PDF üretimini keşfedin** – Aspose.HTML aynı DPI kontrolüyle **html'yi pdf'ye dönüştürmenize** de olanak tanır; bu, yazdırılabilir raporlar için faydalıdır.
 
-Bu konular doğal olarak ikincil anahtar kelimelerimizi—**convert html to png**, **export html as png**, ve **how to set png resolution**—içerir, böylece SEO ivmenizi korurken becerilerinizi genişletirsiniz.
-
 ## Sonuç
 
 HTML'den Java kullanarak **yüksek çözünürlüklü png** dosyaları oluşturmak için ihtiyacınız olan her şeyi ele aldık. Doğru `ImageSaveOptions` ile başlayıp `Converter.convert` çağrısını yapıp çıktıyı doğrulamak size…

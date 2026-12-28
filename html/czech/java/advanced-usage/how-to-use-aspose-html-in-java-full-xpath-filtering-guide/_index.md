@@ -133,7 +133,7 @@ Uložte následující úryvek jako `catalog.html` do složky nazvané `YOUR_DIR
 
 ## Jak použít Aspose HTML k načtení a filtrování dokumentu
 
-Tento nadpis obsahuje **primární klíčové slovo** přesně tam, kde to SEO pravidla vyžadují. Níže rozdělíme proces na malé kroky, z nichž každý má vlastní podnadpis, který přirozeně zahrnuje **sekundární klíčové slovo**.
+Níže rozdělíme proces na malé kroky, z nichž každý má vlastní podnadpis, který přirozeně zahrnuje **sekundární klíčové slovo**.
 
 ### Jak nastavit Aspose HTML pro Javu
 

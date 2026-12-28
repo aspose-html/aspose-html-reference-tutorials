@@ -211,8 +211,6 @@ A: Ya. Gunakan `PdfSaveOptions.setDpi(300)` sebelum konversi. DPI yang lebih tin
 Berikut ilustrasi halaman PDF akhir (viewport mobile disimulasikan).  
 ![Tangkapan layar PDF yang dihasilkan oleh demo create pdf from html menampilkan tata letak berukuran iPhone]  
 
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ## Kesimpulan
 
 Anda kini memiliki alur kerja **create pdf from html** yang solid, menghormati breakpoint mobile, mensimulasikan layar iPhone, dan memberi Anda kontrol penuh atas dimensi halaman. Dengan menyesuaikan `HtmlLoadOptions` Anda dapat menjawab “**how to set screen**” untuk perangkat apa pun, dan dengan menggunakan `Converter.convertDocument` Anda telah menguasai **how to convert html** dalam Java.

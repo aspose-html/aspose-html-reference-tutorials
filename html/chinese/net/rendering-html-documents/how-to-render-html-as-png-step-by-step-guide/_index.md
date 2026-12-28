@@ -205,7 +205,7 @@ namespace HtmlToPngDemo
 
 ![how to render html to PNG example](/images/render-html-png.png "how to render html to PNG – preview of output image")
 
-*上方的截图展示了上述代码生成的 PNG。Alt 文本包含主要关键词，满足图片的 SEO 要求。*
+*上方的截图展示了上述代码生成的 PNG。
 
 ## 结论
 

@@ -93,7 +93,7 @@ Chúng ta sẽ tạo một lớp Java nhỏ, tải `https://example.com`, áp d�
 
 ## Thực Hiện Bước‑Theo‑Bước
 
-Dưới đây chúng tôi chia giải pháp thành các bước logic. Mỗi bước được bọc trong một tiêu đề H2, và ít nhất một H2 chứa **từ khóa chính** để đáp ứng SEO.
+Dưới đây chúng tôi chia giải pháp thành các bước logic.
 
 ### 1. Thiết Lập Dự Án và Thêm Phụ Thuộc Aspose.HTML
 

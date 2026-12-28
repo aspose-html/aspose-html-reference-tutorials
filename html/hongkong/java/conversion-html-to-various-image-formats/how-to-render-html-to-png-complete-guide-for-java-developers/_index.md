@@ -148,8 +148,6 @@ public class JsExecution {
 
 執行程式會產生大致如下的 PNG：
 
-*Image alt text: “如何渲染 html 範例截圖”* – 主要關鍵字出現在 alt 屬性中，符合影像 SEO 要求。
-
 ## 常見變化與邊緣案例
 
 ### 渲染複雜頁面

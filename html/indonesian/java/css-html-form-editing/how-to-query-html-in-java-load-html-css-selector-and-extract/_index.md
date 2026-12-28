@@ -163,8 +163,6 @@ Jika jumlahnya nol, periksa kembali sintaks selector Anda dan konten HTML yang s
 
 ## Bonus: Gambaran Visual (Gambar)
 
-*Teks alt mencakup kata kunci utama, memenuhi SEO untuk gambar.*
-
 ## Kesimpulan
 
 Kami baru saja membahas **how to query html** di Java menggunakan Aspose.HTML—dari **load html java**, melalui **css selector java**, hingga **how to extract headings** dengan XPath, dan akhirnya **select by data attribute**. Contoh lengkap berjalan dalam hitungan detik, mencetak jumlah, dan bahkan menampilkan setiap heading sehingga Anda dapat memverifikasi hasil secara langsung.

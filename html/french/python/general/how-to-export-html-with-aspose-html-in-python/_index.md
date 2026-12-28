@@ -223,8 +223,6 @@ Voici un aperçu rapide du rendu PDF (votre fichier réel sera identique, bien s
 
 ![how to export html example output](image.png "how to export html preview")
 
-*Le texte alternatif inclut le mot‑clé principal pour la conformité SEO.*
-
 ## Questions fréquentes & pièges
 
 | Question | Réponse |

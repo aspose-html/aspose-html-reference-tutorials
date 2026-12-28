@@ -96,8 +96,6 @@ Buka `styled.pdf` dan Anda akan melihat frasa **Cross‑platform text** ditampil
 
 ![Output PDF yang Diformat setelah Membuat PDF dari HTML](/images/styled-pdf.png)
 
-> *Teks alt gambar mencakup kata kunci utama, memenuhi persyaratan SEO.*
-
 ## Memuat HTML dari String
 
 Mengapa memuat HTML dari string alih‑alih file? Dalam banyak skenario dunia nyata markup dihasilkan di server, diambil dari basis data, atau dirakit dari masukan pengguna. Menggunakan `HtmlDocument.Open(string, string)` memungkinkan Anda memberi markup tersebut langsung ke Aspose tanpa menyentuh sistem file.

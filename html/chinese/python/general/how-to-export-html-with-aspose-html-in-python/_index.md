@@ -224,8 +224,6 @@ python export_html.py
 
 ![how to export html example output](image.png "how to export html preview")
 
-*Alt text includes the primary keyword for SEO compliance.*
-
 ## 常见问题与注意事项
 
 | Question | Answer |

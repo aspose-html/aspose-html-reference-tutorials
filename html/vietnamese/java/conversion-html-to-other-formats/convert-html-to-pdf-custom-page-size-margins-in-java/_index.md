@@ -174,8 +174,6 @@ Mở PDF kết quả bằng bất kỳ trình xem nào (Adobe Reader, Chrome, ho
 * Lề đồng đều quanh nội dung.  
 * CSS được áp dụng như thể trang đang được in (nhờ `setMediaType("print")`).
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
-
 ## Các trường hợp đặc biệt thường gặp & cách xử lý
 
 | Vấn đề | Triệu chứng | Cách khắc phục |

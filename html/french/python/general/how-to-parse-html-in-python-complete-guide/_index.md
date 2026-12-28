@@ -230,8 +230,6 @@ L’exécution du script produit la même sortie qu’auparavant, mais maintenan
 
 ![Diagramme du flux de comment analyser le HTML montrant charger le fichier → sélecteur CSS → XPath contains → obtenir l'attribut href](how-to-parse-html-flow.png "Diagramme du flux de comment analyser le HTML")
 
-*Le texte alternatif inclut le mot‑clé principal pour satisfaire le SEO.*
-
 ---
 
 ## Conclusion

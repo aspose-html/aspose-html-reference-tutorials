@@ -273,8 +273,6 @@ Nyní, když víte **jak nastavit rozlišení png** a můžete spolehlivě **exp
 * **Integrace s webovou službou** – vystavte převod jako REST endpoint, který klientům umožní nahrát HTML a okamžitě získat vysoce rozlišené PNG.  
 * **Prozkoumejte generování PDF** – Aspose.HTML vám také umožní **convert html to pdf** s kontrolou DPI, což je užitečné pro tisknutelné zprávy.
 
-Každé z těchto témat přirozeně zahrnuje naše sekundární klíčová slova — **convert html to png**, **export html as png** a **how to set png resolution** — takže si udržíte SEO momentum a zároveň rozšíříte své dovednosti.
-
 ---
 
 ## Závěr

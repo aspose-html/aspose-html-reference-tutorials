@@ -137,8 +137,6 @@ Lorsque vous ouvrez `styled.png`, vous voyez **« Sample text »** rendu en 
 
 ![how to style html example showing bold‑italic Arial text rendered as PNG](styled-html-example.png "how to style html")
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.*
-
 ## Pièges courants & astuces professionnelles
 
 | Problème | Ce qui se passe | Comment corriger |

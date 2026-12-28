@@ -142,7 +142,7 @@ Après avoir exécuté le programme, vous trouverez `output.pdf` dans le même d
 
 ## Illustration d'image  
 
-Voici une capture d’écran rapide du PDF généré (image factice). L’attribut **alt** utilise le mot‑clé principal, aidant à la fois le SEO et l’accessibilité.
+Voici une capture d’écran rapide du PDF généré (image factice).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="exemple de conversion html en pdf montrant une page A4 avec marges">
 

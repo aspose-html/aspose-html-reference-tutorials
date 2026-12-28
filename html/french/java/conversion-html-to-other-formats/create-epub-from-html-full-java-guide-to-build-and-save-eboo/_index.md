@@ -83,8 +83,6 @@ L’image de couverture sera utilisée par la plupart des liseuses comme vignett
 
 ![Couverture de l'eBook d'exemple – créer un EPUB à partir de HTML](/images/epub-cover.png "Image de couverture pour le tutoriel créer un EPUB à partir de HTML")
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour aider le SEO.*
-
 ## Étape 4 – Définir les métadonnées (Titre, Auteur, Langue)
 
 Les métadonnées sont les informations qui apparaissent dans la vue de bibliothèque du lecteur. Ce sont également les données que les moteurs de recherche parcourent lorsqu’ils indexent votre EPUB.

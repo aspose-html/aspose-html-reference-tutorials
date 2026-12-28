@@ -131,8 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Efter att du kört programmet (`dotnet run`) bör du se en fil med namnet **hello.png** i projektmappen. När du öppnar den visas en vit canvas med en stor “Hello, world!”‑rubrik renderad i Arial 24 pt.
 
-*(Bildens alt‑text innehåller det primära nyckelordet för SEO.)*
-
 ## Steg 5: Verifiera resultatet och hantera vanliga edge‑cases
 
 ### Snabb verifiering

@@ -137,8 +137,6 @@ Po otwarciu `styled.png` zobaczysz **„Sample text”** wyrenderowany w **Arial
 
 ![przykład jak stylować html pokazujący pogrubiony‑pochylony tekst Arial wyrenderowany jako PNG](styled-html-example.png "jak stylować html")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.*
-
 ## Typowe problemy i wskazówki
 
 | Problem | Co się dzieje | Jak naprawić |

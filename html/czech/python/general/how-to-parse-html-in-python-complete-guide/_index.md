@@ -228,8 +228,6 @@ Spuštění skriptu poskytne stejný výstup jako dříve, ale nyní je elegantn
 
 ![Diagram průběhu parsování HTML ukazující načtení souboru → CSS selektor → XPath contains → získání atributu href](how-to-parse-html-flow.png "Diagram průběhu parsování HTML")
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ---
 
 ## Závěr

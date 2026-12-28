@@ -134,8 +134,6 @@ class Program
 
 ![如何為 HTML 設計樣式範例，顯示粗斜體 Arial 文字渲染為 PNG](styled-html-example.png "如何為 HTML 設計樣式")
 
-*圖片的 alt 文字包含主要關鍵字，有助於 SEO。*
-
 ## 常見問題與專業技巧
 
 | 問題 | 會發生什麼 | 解決方法 |

@@ -223,8 +223,6 @@ Now you’ve got a **retrieve library version** utility you can drop into any pr
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="Get assembly version workflow"}
 
-*The image’s alt text contains the primary keyword, satisfying SEO.*
-
 ---
 
 ## Conclusion

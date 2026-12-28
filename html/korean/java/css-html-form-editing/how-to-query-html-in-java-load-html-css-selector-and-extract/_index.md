@@ -175,8 +175,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## Bonus: Visual Overview (Image)
 
-*Alt text includes the primary keyword, satisfying SEO for images.*
-
 ---
 
 ## Conclusion

@@ -185,7 +185,7 @@ Compile the class, execute it, and open `output.pdf`. You should see the HTML re
 - **Unexpected DPI** – Double‑check that you’re not overriding the resolution later in the pipeline (e.g., via a PDF post‑processor).  
 
 ## Visual reference
-Below is a quick screenshot of the generated PDF (A5 portrait). The alt text deliberately contains the primary keyword for SEO purposes.
+Below is a quick screenshot of the generated PDF (A5 portrait).
 
 ## Recap: what we achieved
 We **created a Java program that converts HTML to PDF**, explicitly **sets a custom page size**, and **increases the DPI** for sharper output. The solution is self‑contained, uses only Aspose.HTML, and can be dropped into any Maven‑based project.

@@ -216,7 +216,7 @@ Eseguendo questo programma otterrai un PNG identico alla pagina originale, ma or
 
 ![come renderizzare html in PNG esempio](/images/render-html-png.png "come renderizzare html in PNG – anteprima dell'immagine di output")
 
-*Lo screenshot sopra mostra il PNG generato dal codice precedente. Il testo alternativo contiene la parola chiave principale, soddisfacendo la SEO per le immagini.*
+*Lo screenshot sopra mostra il PNG generato dal codice precedente.
 
 ---
 

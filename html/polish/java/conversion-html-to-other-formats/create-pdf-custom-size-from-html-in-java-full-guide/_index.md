@@ -184,7 +184,7 @@ Skompiluj klasę, uruchom ją i otwórz `output.pdf`. Powinieneś zobaczyć HTML
 - **Nieoczekiwane DPI** – Sprawdź dokładnie, czy nie nadpisujesz rozdzielczości później w pipeline (np. za pomocą post‑procesora PDF).  
 
 ## Odniesienie wizualne
-Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (portret A5). Tekst alternatywny celowo zawiera główne słowo kluczowe dla celów SEO.
+Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (portret A5).
 
 ## Podsumowanie: co osiągnęliśmy
 Stworzyliśmy **program Java, który konwertuje HTML do PDF**, wyraźnie **ustawia niestandardowy rozmiar strony** oraz **zwiększa DPI** dla wyraźniejszego wyniku. Rozwiązanie jest samodzielne, używa wyłącznie Aspose.HTML i może być wstawione do dowolnego projektu opartego na Maven.

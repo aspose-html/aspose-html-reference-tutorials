@@ -264,8 +264,6 @@ Perubahan kecil ini sering menyelesaikan “how to get favicon” pada domain ya
 
 ![Diagram showing the flow of how to get favicon from a website – load HTML, parse link tags, extract href, optional download](how-to-get-favicon-diagram.png "how to get favicon flow diagram")
 
-*Teks alt gambar berisi kata kunci utama, memenuhi kebutuhan SEO untuk gambar.*
-
 ## Conclusion  
 
 Kami telah menelusuri **how to get favicon** langkah demi langkah: memuat HTML dari sebuah URL,

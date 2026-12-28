@@ -264,8 +264,6 @@ Bây giờ bạn đã biết **cách đặt độ phân giải png** và có th�
 * **Tích hợp với dịch vụ web** – cung cấp chuyển đổi dưới dạng endpoint REST, cho phép khách hàng tải lên HTML và nhận PNG độ phân giải cao ngay lập tức.
 * **Khám phá tạo PDF** – Aspose.HTML cũng cho phép bạn **convert html to pdf** với cùng kiểm soát DPI, hữu ích cho các báo cáo có thể in.
 
-Mỗi chủ đề này tự nhiên bao gồm các từ khóa phụ của chúng tôi—**convert html to png**, **export html as png**, và **how to set png resolution**—do đó bạn sẽ duy trì đà SEO trong khi mở rộng kỹ năng.
-
 ## Kết Luận
 
 Chúng tôi vừa trình bày mọi thứ bạn cần để **tạo png độ phân giải cao** từ HTML bằng Java. Bắt đầu với `ImageSaveOptions` phù hợp, gọi `Converter.convert`, và xác nhận đầu ra sẽ cho bạn

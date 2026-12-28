@@ -174,8 +174,6 @@ Buka PDF yang dihasilkan di penampil apa pun (Adobe Reader, Chrome, atau pratinj
 * Margin seragam di sekitar konten.
 * CSS diterapkan seolah halaman dicetak (berkat `setMediaType("print")`).
 
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ## Kasus Edge Umum & Cara Menanganinya
 
 | Masalah | Gejala | Solusi |

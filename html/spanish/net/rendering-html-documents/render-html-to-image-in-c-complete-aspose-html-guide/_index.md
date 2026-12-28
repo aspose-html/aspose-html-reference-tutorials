@@ -197,8 +197,6 @@ Después de ejecutar el programa, encontrarás `rendered_page.png` dentro de la 
 
 ![Captura de pantalla del archivo PNG renderizado que muestra el resultado del proceso de render html to image](/images/rendered_page_example.png "ejemplo de render html to image")
 
-*(El texto alternativo utiliza la palabra clave principal para SEO.)*
-
 ## Preguntas Frecuentes y Casos Especiales
 
 - **¿Qué pasa si la página contiene JavaScript?**  

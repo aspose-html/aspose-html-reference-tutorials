@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Open the PDF and you’ll see the rendered HTML exactly as you designed it.
 
-*Image alt text includes the primary keyword, satisfying SEO.*
-
 ## Conclusion
 
 You’ve just completed an **html to pdf tutorial** that shows the simplest way to **generate pdf from html** using the **Aspose HTML Converter**. By leveraging the one‑line `Converter.convert` method, you can **convert html file pdf** in seconds, and you now understand **how to convert html** with optional custom settings.

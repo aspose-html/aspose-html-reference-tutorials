@@ -262,8 +262,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 ![Diagram showing the flow of how to get favicon from a website – load HTML, parse link tags, extract href, optional download](how-to-get-favicon-diagram.png "how to get favicon flow diagram")
 
-*画像の alt テキストには主要キーワードが含まれており、画像 SEO を満たしています。*
-
 ## Conclusion  
 
 **how to get favicon** の手順を順を追って解説しました：URL から HTML をロードし、…

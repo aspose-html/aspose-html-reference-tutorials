@@ -229,8 +229,6 @@ Eseguire lo script produce lo stesso output di prima, ma ora è confezionato ord
 
 ![Come analizzare HTML diagramma di flusso che mostra carica file → selettore CSS → XPath contains → ottieni attributo href](how-to-parse-html-flow.png "Come analizzare HTML diagramma di flusso")
 
-*Il testo alternativo include la parola chiave principale per soddisfare la SEO.*
-
 ---
 
 ## Conclusione

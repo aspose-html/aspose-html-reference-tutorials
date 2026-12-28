@@ -82,8 +82,6 @@ Poniższe sekcje rozkładają każdy krok, wyjaśniają *dlaczego* kod jest napi
 
 ## Tworzenie PDF z SVG przy użyciu Aspose.SVG for Python
 
-Ten nagłówek H2 zawiera główne słowo kluczowe **create pdf from svg**, spełniając wymóg SEO.
-
 ```python
 # step_01_load_svg.py
 import os

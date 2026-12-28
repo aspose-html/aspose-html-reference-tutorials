@@ -93,7 +93,7 @@ Vi kommer att skapa en liten Java‑klass som hämtar `https://example.com`, til
 
 ## Steg‑för‑steg‑implementation
 
-Nedan delar vi upp lösningen i logiska steg. Varje steg är omslutet av en H2‑rubrik, och minst en H2 innehåller det **primära nyckelordet** för att uppfylla SEO.
+Nedan delar vi upp lösningen i logiska steg.
 
 ### 1. Ställ in projektet och lägg till Aspose.HTML‑beroendet
 

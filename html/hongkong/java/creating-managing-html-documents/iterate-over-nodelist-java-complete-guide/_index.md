@@ -122,8 +122,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Conclusion

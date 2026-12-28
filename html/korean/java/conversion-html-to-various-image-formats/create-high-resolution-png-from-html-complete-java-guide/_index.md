@@ -271,8 +271,6 @@ File size: 842312 bytes
 * **웹 서비스와 통합** – 변환 기능을 REST 엔드포인트로 노출해 클라이언트가 HTML을 업로드하고 즉시 고해상도 PNG를 받아볼 수 있게 합니다.  
 * **PDF 생성 탐색** – Aspose.HTML은 동일한 DPI 제어를 사용해 **html을 pdf로 변환**도 지원하므로, 인쇄용 보고서 제작에 유용합니다.
 
-이러한 주제들은 모두 **convert html to png**, **export html as png**, **how to set png resolution**이라는 보조 키워드를 자연스럽게 포함하므로 SEO 효과를 유지하면서 기술 역량을 확장할 수 있습니다.
-
 ---
 
 ## Conclusion

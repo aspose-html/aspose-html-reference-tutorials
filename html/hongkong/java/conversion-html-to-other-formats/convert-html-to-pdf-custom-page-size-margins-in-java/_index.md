@@ -171,8 +171,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * 內容四周均勻的邊距。
 * 如同列印時的 CSS 效果（感謝 `setMediaType("print")`）。
 
-*圖片的 alt 文字包含主要關鍵字以利 SEO。*
-
 ## 常見邊緣情況與處理方式
 
 | 問題 | 症狀 | 解決方案 |

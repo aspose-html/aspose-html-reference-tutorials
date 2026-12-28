@@ -229,8 +229,6 @@ Betik çalıştırıldığında öncekiyle aynı çıktı elde edilir, ancak şi
 
 ![HTML nasıl ayrıştırılır akış diyagramı, dosya yükleme → CSS seçici → XPath contains → href özniteliğini alma](how-to-parse-html-flow.png "HTML nasıl ayrıştırılır akış diyagramı")
 
-*Alt metin, SEO'yu karşılamak için birincil anahtar kelimeyi içerir.*
-
 ---
 
 ## Sonuç

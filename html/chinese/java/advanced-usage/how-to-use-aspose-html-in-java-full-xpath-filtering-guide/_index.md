@@ -129,7 +129,7 @@ Aspose.HTML 支持 **50+ input and output formats**，包括 HTML、XML、PDF �
 
 ## 如何使用 Aspose HTML 加载并过滤文档
 
-此标题正好在 SEO 规则要求的位置包含了 **primary keyword**。下面我们将过程拆分为若干小步骤，每个步骤都有自己的子标题，自然地融入了 **secondary keyword**。
+下面我们将过程拆分为若干小步骤，每个步骤都有自己的子标题，自然地融入了 **secondary keyword**。
 
 ### 如何为 Java 设置 Aspose HTML
 

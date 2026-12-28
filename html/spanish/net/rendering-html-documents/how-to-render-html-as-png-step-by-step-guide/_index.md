@@ -215,7 +215,7 @@ Ejecutar este programa genera un PNG que se ve exactamente como la página origi
 
 ![how to render html to PNG example](/images/render-html-png.png "how to render html to PNG – preview of output image")
 
-*La captura de pantalla anterior muestra el PNG generado por el código anterior. El texto alternativo contiene la palabra clave principal, cumpliendo con SEO para imágenes.*
+*La captura de pantalla anterior muestra el PNG generado por el código anterior.
 
 ---
 

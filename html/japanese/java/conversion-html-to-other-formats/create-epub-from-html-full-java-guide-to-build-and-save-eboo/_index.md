@@ -86,8 +86,6 @@ The cover image will be used by most e‑readers as the book thumbnail. Make sur
 
 ![サンプルeBookのカバー – HTMLからEPUBを作成](/images/epub-cover.png "HTMLからEPUBを作成チュートリアル用カバー画像")
 
-*画像の alt テキストには主要キーワードが含まれ、SEO に役立ちます。*
-
 ## ステップ4 – メタデータの設定（タイトル、著者、言語）
 
 Metadata is the information that appears in the reader’s library view. It’s also the data that search engines crawl when they index your EPUB.

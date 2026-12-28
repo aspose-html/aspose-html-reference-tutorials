@@ -146,8 +146,6 @@ htmlDoc.Save(outputPath);
 
 Abra `styled.html` em qualquer navegador. Você deverá ver todo o texto renderizado **negrito e itálico** (a menos que seja sobrescrito por CSS mais específico). Se você adicionou uma regra para `h1`, somente esses cabeçalhos mostrarão o estilo combinado.
 
-*Image alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Exemplo completo em funcionamento

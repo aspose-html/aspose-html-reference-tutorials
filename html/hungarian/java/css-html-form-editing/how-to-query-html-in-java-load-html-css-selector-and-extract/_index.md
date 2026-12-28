@@ -165,8 +165,6 @@ Ha a darabszámok nulla, ellenőrizd újra a szelektor szintaxisát és a tényl
 
 ## Bónusz: Vizuális áttekintés (Kép)
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel SEO szempontból megfelelő a képekhez.*
-
 ## Összegzés
 
 Most lefedtük, hogyan **how to query html** Java‑ban az Aspose.HTML segítségével – a **load html java**‑tól a **css selector java**‑ig, majd a **how to extract headings** XPath‑szel, és végül a **select by data attribute**‑et. A teljes példa néhány másodperc alatt lefut, kiírja a darabszámokat, és még minden címsort felsorol, így azonnal ellenőrizheted az eredményeket.

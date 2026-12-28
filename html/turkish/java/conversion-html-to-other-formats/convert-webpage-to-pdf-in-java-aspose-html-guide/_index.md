@@ -94,7 +94,7 @@ Bu öğreticide, **converts a live web page to PDF** yapan gerçek bir örnek ü
 
 ## Adım‑Adım Uygulama
 
-Aşağıda çözümü mantıksal adımlara ayırıyoruz. Her adım bir H2 başlığı içinde yer alıyor ve en az bir H2 **primary keyword** içeriyor, SEO gereksinimini karşılamak için.
+Aşağıda çözümü mantıksal adımlara ayırıyoruz.
 
 ### 1. Projeyi Kurun ve Aspose.HTML Bağımlılığını Ekleyin
 

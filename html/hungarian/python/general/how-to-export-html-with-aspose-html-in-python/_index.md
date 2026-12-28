@@ -223,8 +223,6 @@ Alább egy gyors vizuális előnézet a PDF‑ről (a tényleges fájl természe
 
 ![hogyan exportáljunk html példa kimenet](image.png "hogyan exportáljunk html előnézet")
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO megfelelés érdekében.*
-
 ## Gyakori kérdések és buktatók
 
 | Kérdés | Válasz |

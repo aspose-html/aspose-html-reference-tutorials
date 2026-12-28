@@ -221,8 +221,6 @@ Teraz masz narzędzie **retrieve library version**, które możesz dodać do dow
 
 ![Diagram przedstawiający kroki pobierania wersji zestawu w C#](/images/get-assembly-version-diagram.png){: .align-center alt="Diagram przedstawiający kroki pobierania wersji zestawu w C#"}
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, spełniając wymagania SEO.*
-
 ---
 
 ## Zakończenie

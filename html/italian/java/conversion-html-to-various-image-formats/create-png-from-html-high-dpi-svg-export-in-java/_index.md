@@ -115,8 +115,6 @@ Apri il file generato con qualsiasi visualizzatore di immagini. Dovresti vedere 
 
 ![PNG ad alta DPI generato da HTML contenente SVG – esempio di creazione png da html](/images/highdpi-example.png)
 
-*Il testo alternativo dell'immagine include la parola chiave principale per soddisfare la SEO.*
-
 ---
 
 ## Domande frequenti

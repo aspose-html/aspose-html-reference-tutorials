@@ -167,8 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **What you’ll see:** `YOUR_DIRECTORY` के अंतर्गत `out.png` नाम की एक PNG फ़ाइल होगी जो बिल्कुल उसी तरह दिखेगी जैसे ब्राउज़र HTML को रेंडर करता है, लेकिन पहले सेट किए गए बोल्ड‑इटैलिक स्टाइल के साथ।
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ## सामान्य प्रश्न और समस्याएँ
 
 | Question | Answer |

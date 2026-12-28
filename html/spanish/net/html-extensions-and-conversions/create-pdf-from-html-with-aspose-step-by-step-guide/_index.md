@@ -96,8 +96,6 @@ Abre `styled.pdf` y verás la frase **Cross‑platform text** renderizada en **n
 
 ![Styled PDF output after creating PDF from HTML](/images/styled-pdf.png)
 
-> *El texto alternativo de la imagen incluye la palabra clave principal, cumpliendo con los requisitos SEO.*
-
 ## Cargar HTML desde una cadena
 
 ¿Por qué cargar HTML desde una cadena en lugar de un archivo? En muchos escenarios reales el marcado se genera en el servidor, se extrae de una base de datos o se ensambla a partir de la entrada del usuario. Usar `HtmlDocument.Open(string, string)` te permite alimentar ese marcado directamente a Aspose sin tocar el sistema de archivos.

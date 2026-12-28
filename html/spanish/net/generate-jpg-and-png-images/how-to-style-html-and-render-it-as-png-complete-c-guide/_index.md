@@ -137,8 +137,6 @@ Al abrir `styled.png` verás **“Sample text”** renderizado en **Arial 24 p
 
 ![cómo aplicar estilo a html ejemplo que muestra texto Arial en negrita‑cursiva renderizado como PNG](styled-html-example.png "cómo aplicar estilo a html")
 
-*El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
-
 ## Problemas comunes y consejos profesionales
 
 | Problema | Qué ocurre | Cómo solucionarlo |

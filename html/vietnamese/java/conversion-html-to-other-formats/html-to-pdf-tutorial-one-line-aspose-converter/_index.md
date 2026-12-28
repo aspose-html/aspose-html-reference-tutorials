@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Mở PDF và bạn sẽ thấy HTML được render chính xác như thiết kế.
 
-*Image alt text includes the primary keyword, satisfying SEO.*
-
 ## Conclusion
 
 Bạn vừa hoàn thành một **html to pdf tutorial** cho thấy cách đơn giản nhất để **generate pdf from html** bằng **Aspose HTML Converter**. Nhờ phương thức một‑dòng `Converter.convert`, bạn có thể **convert html file pdf** trong vài giây, và giờ bạn đã hiểu **how to convert html** với các tùy chỉnh tùy chọn.

@@ -115,8 +115,6 @@ A continuación se muestra una captura de pantalla de ejemplo del PNG generado (
 
 ![convertir docx a png ejemplo – una página de Word renderizada y guardada como PNG](/images/convert-docx-to-png-example.png)
 
-*Texto alternativo: “convertir docx a png ejemplo – una página de Word renderizada y guardada como PNG”* – este atributo alt satisface el requisito SEO para la palabra clave principal.
-
 ---
 
 ## Preguntas frecuentes y casos especiales

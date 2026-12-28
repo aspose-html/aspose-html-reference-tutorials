@@ -197,8 +197,6 @@ Po spuštění programu najdete `rendered_page.png` ve složce `output`. Otevře
 
 ![Snímek obrazovky vygenerovaného PNG souboru zobrazujícího výstup procesu renderování HTML do obrázku](/images/rendered_page_example.png "příklad renderování html do obrázku")
 
-*(Alt text používá primární klíčové slovo pro SEO.)*
-
 ## Časté otázky a okrajové případy
 
 - **Co když stránka obsahuje JavaScript?**  

@@ -167,8 +167,6 @@ HtmlConverter.ConvertToPdf(htmlDoc, pdfPath, pdfOptions);
 2. **フォントの可用性:** カスタム Web フォントは `@font-face` で HTML に埋め込むか、マシンにインストールしておく必要があります。  
 3. **JavaScript の実行:** Aspose.HTML の JavaScript サポートは限定的です。複雑なスクリプトはサーバー側で事前に処理しておくと良いでしょう。
 
-以下は成功した変換のスクリーンショット例です（SEO 用に主要キーワードを alt テキストに含めています）：
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ---

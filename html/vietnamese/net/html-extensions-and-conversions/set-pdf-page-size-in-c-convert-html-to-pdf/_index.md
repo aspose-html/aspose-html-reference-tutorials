@@ -175,8 +175,6 @@ ConvertHtmlToPdf(
 
 ![Sơ đồ cho thấy cách nội dung HTML chảy vào Aspose.HTML, được render với TextOptions, và cuối cùng được lưu thành PDF với kích thước trang đã chỉ định](/images/set-pdf-page-size-diagram.png)
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính để hỗ trợ SEO.*
-
 ## Kết Luận
 
 Chúng tôi đã hướng dẫn toàn bộ quy trình để **đặt kích thước pdf page** khi bạn **chuyển đổi html sang pdf** bằng Aspose.HTML trong C#. Bạn đã học cách **lưu html as pdf**, bật gợi ý văn bản để có đầu ra sắc nét hơn, và **tạo a4 pdf** với kích thước chính xác. Phương thức trợ giúp tái sử dụng cho thấy cách sạch sẽ để thực hiện các chuyển đổi **c# html to pdf** trong các dự án.

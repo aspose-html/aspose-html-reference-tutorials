@@ -137,8 +137,6 @@ Saat Anda membuka `styled.png` Anda akan melihat **“Sample text”** dirender 
 
 ![contoh cara menata html menampilkan teks Arial tebal‑miring yang dirender sebagai PNG](styled-html-example.png "cara menata html")
 
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ## Kesalahan Umum & Tips Pro
 
 | Masalah | Apa yang Terjadi | Cara Memperbaiki |

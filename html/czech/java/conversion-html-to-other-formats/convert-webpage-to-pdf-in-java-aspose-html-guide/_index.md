@@ -93,7 +93,7 @@ Vytvoříme malou třídu v Javě, která načte `https://example.com`, použije
 
 ## Implementace krok za krokem
 
-Níže rozdělíme řešení do logických kroků. Každý krok je zabalen v nadpisu H2 a alespoň jeden H2 obsahuje **primární klíčové slovo** pro SEO.
+Níže rozdělíme řešení do logických kroků.
 
 ### 1. Nastavení projektu a přidání závislosti Aspose.HTML
 

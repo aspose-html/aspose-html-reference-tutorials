@@ -225,8 +225,6 @@ python export_html.py
 
 ![HTML 내보내기 예시 출력](image.png "HTML 내보내기 미리보기")
 
-*Alt 텍스트는 SEO 준수를 위해 주요 키워드를 포함합니다.*
-
 ## 자주 묻는 질문 및 주의 사항
 
 | Question | Answer |

@@ -140,7 +140,7 @@ public class HtmlToPdfTutorial {
 
 ## 圖片說明  
 
-以下為產生的 PDF 快照（佔位圖）。**alt** 屬性使用主要關鍵字，有助於 SEO 與可及性。
+以下為產生的 PDF 快照（佔位圖）。**
 
 <img src="placeholder-convert-html-to-pdf.png" alt="convert html to pdf example showing A4 page with margins">
 

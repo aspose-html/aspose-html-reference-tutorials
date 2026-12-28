@@ -115,8 +115,6 @@ Berikut adalah contoh tangkapan layar PNG yang dihasilkan (gambar hanya untuk il
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Teks alt: “convert docx to png example – a rendered Word page saved as PNG”* – atribut alt ini memenuhi persyaratan SEO untuk kata kunci utama.
-
 ---
 
 ## Pertanyaan Umum & Kasus Tepi

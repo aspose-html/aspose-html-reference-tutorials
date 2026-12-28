@@ -137,8 +137,6 @@ class Program
 
 ![how to style html example showing bold‑italic Arial text rendered as PNG](styled-html-example.png "how to style html")
 
-*Image alt text includes the primary keyword for SEO.*
-
 ## Common Pitfalls & Pro Tips
 
 | Issue | What Happens | How to Fix |

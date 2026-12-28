@@ -223,8 +223,6 @@ Níže je rychlý náhled PDF (váš skutečný soubor bude samozřejmě vypadat
 
 ![how to export html example output](image.png "how to export html preview")
 
-*Alt text obsahuje primární klíčové slovo pro SEO soulad.*
-
 ## Časté otázky a úskalí
 
 | Otázka | Odpověď |

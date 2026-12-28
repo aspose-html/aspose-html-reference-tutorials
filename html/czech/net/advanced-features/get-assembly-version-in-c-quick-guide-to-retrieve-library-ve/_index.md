@@ -209,8 +209,6 @@ Nyní máte utility **získat verzi knihovny**, kterou můžete vložit do libov
 
 ![Diagram zobrazující kroky k získání verze sestavení v C#](/images/get-assembly-version-diagram.png){: .align-center alt="Pracovní postup získání verze sestavení"}
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, což vyhovuje SEO.*
-
 ## Závěr
 
 Probrali jsme vše, co potřebujete k **získání verze sestavení** v C# — od získání sestavení pomocí známého typu, extrakce `Version` a volitelně zobrazení verze souboru pro vylepšený výstup **zobrazit verzi knihovny**. Také jste se naučili, jak řešit scénáře, kdy máte jen cestu k souboru, jak přečíst verzi vlastního spustitelného souboru a jak zabalit logiku do znovupoužitelné pomocné metody.

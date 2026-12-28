@@ -177,8 +177,6 @@ If the counts are zero, double‑check your selector syntax and the actual HTML 
 
 ## Bonus: Visual Overview (Image)
 
-*Alt text includes the primary keyword, satisfying SEO for images.*
-
 ---
 
 ## Conclusion

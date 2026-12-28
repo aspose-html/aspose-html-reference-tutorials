@@ -158,8 +158,6 @@ Als iets er niet goed uitziet, controleer dan het volgende:
 2. **Lettertype‑beschikbaarheid:** Aangepaste webfonts moeten ofwel in de HTML via `@font-face` worden ingebed of op de machine geïnstalleerd zijn.  
 3. **JavaScript‑uitvoering:** Aspose.HTML heeft beperkte JavaScript‑ondersteuning; complexe scripts kunnen server‑side preprocessing vereisen.
 
-Hieronder zie je een snelle screenshot van een succesvolle conversie (alt‑tekst bevat het primaire trefwoord voor SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ## Geavanceerde onderwerpen – HTML renderen als PDF met aangepaste instellingen

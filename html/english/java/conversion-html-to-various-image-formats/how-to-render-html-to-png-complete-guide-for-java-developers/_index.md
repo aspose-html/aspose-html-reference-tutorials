@@ -149,8 +149,6 @@ public class JsExecution {
 
 Running the program will produce a PNG that looks roughly like this:
 
-*Image alt text: “how to render html example screenshot”* – note the primary keyword appears in the alt attribute, satisfying SEO for images.
-
 ## Common Variations & Edge Cases
 
 ### Rendering Complex Pages

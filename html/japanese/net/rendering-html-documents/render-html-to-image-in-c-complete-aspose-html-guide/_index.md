@@ -195,8 +195,6 @@ htmlDoc.RenderTo(imageDevice);
 
 ![Screenshot of the rendered PNG file showing the output of render html to image process](/images/rendered_page_example.png "render html to image example")
 
-*(Alt text uses the primary keyword for SEO.)*
-
 ## よくある質問とエッジケース
 
 - **ページに JavaScript が含まれている場合は？**  

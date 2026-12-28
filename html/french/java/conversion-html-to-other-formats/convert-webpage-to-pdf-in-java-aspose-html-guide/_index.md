@@ -94,7 +94,7 @@ Nous créerons une petite classe Java qui récupère `https://example.com`, appl
 
 ## Implémentation étape par étape
 
-Ci‑dessous, nous décomposons la solution en étapes logiques. Chaque étape est encapsulée dans un titre H2, et au moins un H2 contient le **mot‑clé principal** pour satisfaire le SEO.
+Ci‑dessous, nous décomposons la solution en étapes logiques.
 
 ### 1. Configurer le projet et ajouter la dépendance Aspose.HTML
 

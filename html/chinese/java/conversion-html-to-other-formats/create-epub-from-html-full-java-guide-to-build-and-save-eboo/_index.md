@@ -80,8 +80,6 @@ public class HtmlToEpub {
 
 ![示例电子书封面 – 创建 EPUB 从 HTML](/images/epub-cover.png "创建 EPUB 从 HTML 教程的封面图片")
 
-*图片 alt 文本包含主要关键词，有助于 SEO。*
-
 ## 第四步 – 设置元数据（标题、作者、语言）
 
 元数据是显示在阅读器库视图中的信息，也是搜索引擎在索引你的 EPUB 时抓取的数据。

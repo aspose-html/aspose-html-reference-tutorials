@@ -80,8 +80,6 @@ Kiểu dáng quyết định trải nghiệm đọc. Bạn có thể **add cover
 
 ![Bìa của eBook mẫu – tạo EPUB từ HTML](/images/epub-cover.png "Ảnh bìa cho hướng dẫn tạo EPUB từ HTML")
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính để hỗ trợ SEO.*
-
 ## Bước 4 – Đặt Siêu Dữ Liệu (Tiêu Đề, Tác Giả, Ngôn Ngữ)
 
 Siêu dữ liệu là thông tin xuất hiện trong giao diện thư viện của người đọc. Nó cũng là dữ liệu mà các công cụ tìm kiếm thu thập khi lập chỉ mục EPUB của bạn.

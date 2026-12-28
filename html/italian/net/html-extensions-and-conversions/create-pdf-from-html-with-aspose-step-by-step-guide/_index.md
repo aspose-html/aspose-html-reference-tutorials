@@ -95,8 +95,6 @@ Apri `styled.pdf` e vedrai la frase **Cross‑platform text** resa **grassetto**
 
 ![Styled PDF output after creating PDF from HTML](/images/styled-pdf.png)
 
-> *Il testo alternativo dell'immagine include la parola chiave principale, soddisfacendo i requisiti SEO.*
-
 ## Carica HTML da una Stringa
 
 Perché caricare HTML da una stringa invece che da un file? In molti scenari reali il markup è generato sul server, prelevato da un database o assemblato da input dell'utente. Usare `HtmlDocument.Open(string, string)` ti permette di fornire quel markup direttamente ad Aspose senza toccare il file system.

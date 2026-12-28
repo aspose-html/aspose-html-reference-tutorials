@@ -273,8 +273,6 @@ Ahora que sabes **cómo establecer la resolución png** y puedes **exportar html
 * **Integrar con un servicio web** – expón la conversión como un endpoint REST, permitiendo que los clientes suban HTML y reciban un PNG de alta resolución al instante.  
 * **Explorar generación de PDF** – Aspose.HTML también te permite **convertir html a pdf** con el mismo control de DPI, útil para informes imprimibles.
 
-Cada uno de estos temas incorpora naturalmente nuestras palabras clave secundarias—**convertir html a png**, **exportar html como png** y **cómo establecer la resolución png**—para que mantengas el impulso SEO mientras amplías tus habilidades.
-
 ---
 
 ## Conclusión

@@ -133,7 +133,7 @@ Zapisz poniższy fragment jako `catalog.html` w folderze o nazwie `YOUR_DIRECTOR
 
 ## Jak używać Aspose HTML do ładowania i filtrowania dokumentu
 
-Ten nagłówek zawiera **główne słowo kluczowe** dokładnie tam, gdzie wymaga tego SEO. Poniżej dzielimy proces na małe kroki, każdy z własnym podnagłówkiem, który naturalnie włącza **drugorzędne słowo kluczowe**.
+Poniżej dzielimy proces na małe kroki, każdy z własnym podnagłówkiem, który naturalnie włącza **drugorzędne słowo kluczowe**.
 
 ### Jak skonfigurować Aspose HTML dla Javy
 

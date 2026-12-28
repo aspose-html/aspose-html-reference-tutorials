@@ -131,8 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 A program futtatása után (`dotnet run`) egy **hello.png** nevű fájlt kell látnod a projekt mappájában. Megnyitva egy fehér vászon látható, amelyen egy nagy „Hello, world!” felirat jelenik meg Arial 24 pt betűtípussal.
 
-*(A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO‑hoz.)*
-
 ## 5. lépés: Kimenet ellenőrzése és gyakori szélsőséges esetek kezelése
 
 ### Gyors ellenőrzés

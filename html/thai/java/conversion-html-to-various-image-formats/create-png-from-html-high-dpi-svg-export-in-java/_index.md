@@ -114,8 +114,6 @@ Aspose.HTML รองรับหลายรูปแบบเรสเตอ�
 
 ![High‑DPI PNG generated from HTML containing SVG – create png from html example](/images/highdpi-example.png)
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Frequently Asked Questions

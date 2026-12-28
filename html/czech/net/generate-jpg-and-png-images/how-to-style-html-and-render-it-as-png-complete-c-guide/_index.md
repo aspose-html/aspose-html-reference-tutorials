@@ -137,8 +137,6 @@ Když otevřete `styled.png`, uvidíte **„Sample text“** vykreslený v **Ari
 
 ![příklad jak stylovat html ukazující tučný‑kurzívní text Arial vykreslený jako PNG](styled-html-example.png "jak stylovat html")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Časté problémy a tipy
 
 | Problém | Co se stane | Jak opravit |

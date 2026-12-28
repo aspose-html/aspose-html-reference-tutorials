@@ -112,8 +112,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 ![docx を png に変換した例 – レンダリングされた Word ページを PNG として保存](/images/convert-docx-to-png-example.png)
 
-*Alt text: “docx を png に変換した例 – レンダリングされた Word ページを PNG として保存”* – この alt 属性は主要キーワードの SEO 要件を満たします。
-
 ---
 
 ## よくある質問とエッジケース

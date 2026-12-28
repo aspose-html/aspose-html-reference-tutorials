@@ -135,8 +135,6 @@ Menjalankan program akan membuat `output.webp` di samping file sumber Anda. Buka
 
 ![Screenshot of a WebP image generated from HTML – convert html to webp](/images/webp-sample.png "convert html to webp")
 
-*(Teks alt gambar mencakup kata kunci utama untuk SEO.)*
-
 ## Bagaimana Anda dapat mengontrol kualitas gambar saat menyimpan HTML sebagai WebP?
 Berbagai proyek memiliki batasan bandwidth yang berbeda, sehingga Anda mungkin perlu bereksperimen dengan nilai kualitas antara 60 dan 95. Nilai yang lebih rendah secara dramatis mengurangi ukuran file dengan mengorbankan artefak visual; nilai yang lebih tinggi mempertahankan detail tetapi meningkatkan ukuran byte. Bereksperimenlah dengan nilai 60‑95 untuk menemukan kompromi terbaik bagi kasus penggunaan spesifik Anda, menguji baik kualitas visual maupun ukuran file.
 

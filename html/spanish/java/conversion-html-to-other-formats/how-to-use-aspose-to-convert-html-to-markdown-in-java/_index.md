@@ -172,8 +172,6 @@ El markdown en sí no lleva CSS, pero Aspose puede incrustar estilos en línea c
 
 ## Visión general visual
 
-*El texto alternativo de la imagen contiene la palabra clave principal, cumpliendo con los requisitos de SEO.*
-
 ---
 
 ## Consejos profesionales para una experiencia fluida

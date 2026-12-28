@@ -265,8 +265,6 @@ Questa piccola modifica risolve spesso il “come ottenere il favicon” su domi
 
 ![Diagramma che mostra il flusso di come ottenere il favicon da un sito web – carica HTML, analizza i tag link, estrae href, download opzionale](how-to-get-favicon-diagram.png "diagramma del flusso di come ottenere il favicon")
 
-*Il testo alternativo dell'immagine contiene la parola chiave principale, soddisfacendo la SEO per le immagini.*
-
 ## Conclusione  
 
 Abbiamo percorso **come ottenere il favicon** passo dopo passo: caricamento dell'HTML da un URL,

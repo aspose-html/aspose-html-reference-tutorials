@@ -265,8 +265,6 @@ Ta mała zmiana często rozwiązuje problem „how to get favicon” na bardziej
 
 ![Diagram przedstawiający przepływ procesu uzyskiwania favicon z witryny – wczytanie HTML, parsowanie tagów link, wyodrębnienie href, opcjonalne pobranie](how-to-get-favicon-diagram.png "diagram przepływu uzyskiwania favicon")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, spełniając wymogi SEO dla obrazów.*
-
 ## Zakończenie  
 
 Przeszliśmy krok po kroku przez **how to get favicon**: wczytywanie HTML z URL,

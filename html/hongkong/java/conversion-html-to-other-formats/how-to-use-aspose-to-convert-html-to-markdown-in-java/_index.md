@@ -160,8 +160,6 @@ Markdown 本身不支援 CSS，但 Aspose 可以將內聯樣式嵌入為 HTML �
 
 ## 視覺概覽
 
-*圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
-
 ## 專業提示：順暢體驗
 
 - **版本鎖定** – 在 `pom.xml` 或 `build.gradle` 中固定 Aspose 版本。未經測試的升級可能會導致 markdown 輸出產生細微變化。

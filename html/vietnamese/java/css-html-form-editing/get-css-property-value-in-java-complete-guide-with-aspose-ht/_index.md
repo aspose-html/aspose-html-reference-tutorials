@@ -115,7 +115,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Triển Khai Bước‑Theo‑Bước
 
-Dưới đây chúng tôi chia quy trình thành năm bước rõ ràng. Mỗi bước có một tiêu đề H2 riêng chứa từ khóa chính, đảm bảo đáp ứng yêu cầu SEO.
+Dưới đây chúng tôi chia quy trình thành năm bước rõ ràng.
 
 ### Bước 1: Tạo Tài Liệu HTML để **Get CSS Property Value**
 

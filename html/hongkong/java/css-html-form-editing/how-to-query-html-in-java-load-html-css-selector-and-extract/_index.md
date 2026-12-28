@@ -160,8 +160,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## 加分：視覺概覽（圖片）
 
-*Alt 文字包含主要關鍵字，符合圖片 SEO 要求。*
-
 ## 結論
 
 我們剛剛介紹了在 Java 中使用 Aspose.HTML **how to query html**——從 **load html java**、透過 **css selector java**、再到使用 XPath **how to extract headings**，最後 **select by data attribute**。完整範例在數秒內執行完畢，列印計數，甚至列出每個標題，讓你即時驗證結果。

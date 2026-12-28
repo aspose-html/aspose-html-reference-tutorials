@@ -80,8 +80,6 @@ Obraz okładki będzie używany przez większość e‑readerów jako miniaturka
 
 ![Cover of the sample eBook – create EPUB from HTML](/images/epub-cover.png "Cover image for create EPUB from HTML tutorial")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, aby pomóc SEO.*
-
 ## Krok 4 – Ustaw Metadane (Tytuł, Autor, Język)
 
 Metadane to informacje wyświetlane w widoku biblioteki czytnika. Są to także dane, które przeglądarki wyszukiwarek indeksują, gdy przetwarzają Twój EPUB.

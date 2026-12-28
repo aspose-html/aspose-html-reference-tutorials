@@ -132,8 +132,6 @@ Running the program creates `output.webp` alongside your source file. Open it in
 
 ![HTML에서 생성된 WebP 이미지의 스크린샷 – HTML을 WebP로 변환](/images/webp-sample.png "HTML을 WebP로 변환")
 
-*(Image alt text includes the primary keyword for SEO.)*
-
 ## HTML을 WebP로 저장할 때 이미지 품질을 어떻게 제어할 수 있나요?
 Different projects have different bandwidth constraints, so you may need to experiment with quality values between 60 and 95. Lower values dramatically shrink file size at the cost of visual artifacts; higher values preserve detail but increase bytes. Experiment with values in the 60‑95 range to find the best trade‑off for your specific use case, testing both visual quality and file size.
 

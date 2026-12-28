@@ -125,8 +125,6 @@ https://example.com/page2
 
 ## Bonus – Vizualizovaný přehled
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ---
 
 ## Závěr

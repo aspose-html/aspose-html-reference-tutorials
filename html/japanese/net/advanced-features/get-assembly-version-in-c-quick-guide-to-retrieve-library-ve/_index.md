@@ -221,8 +221,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="Get assembly version workflow"}
 
-*画像の alt テキストには主要キーワードが含まれており、SEO 要件を満たしています。*
-
 ---
 
 ## まとめ

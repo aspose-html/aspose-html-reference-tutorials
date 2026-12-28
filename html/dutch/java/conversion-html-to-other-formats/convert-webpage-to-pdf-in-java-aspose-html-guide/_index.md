@@ -93,7 +93,7 @@ We maken een kleine Java‑klasse die `https://example.com` ophaalt, aangepaste 
 
 ## Stapsgewijze implementatie
 
-Hieronder splitsen we de oplossing op in logische stappen. Elke stap staat onder een H2‑kop, en minstens één H2 bevat het **primaire trefwoord** om aan SEO‑vereisten te voldoen.
+Hieronder splitsen we de oplossing op in logische stappen.
 
 ### 1. Het project opzetten en Aspose.HTML‑dependency toevoegen
 

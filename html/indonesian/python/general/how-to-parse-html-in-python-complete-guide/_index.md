@@ -228,8 +228,6 @@ Menjalankan skrip menghasilkan output yang sama seperti sebelumnya, tetapi kini 
 
 ![Diagram alur cara mem‑parse HTML yang menunjukkan memuat file → CSS selector → XPath contains → mengambil atribut href](how-to-parse-html-flow.png "Diagram alur cara mem‑parse HTML")
 
-*Alt text mencakup kata kunci utama untuk memenuhi SEO.*
-
 ---
 
 ## Conclusion

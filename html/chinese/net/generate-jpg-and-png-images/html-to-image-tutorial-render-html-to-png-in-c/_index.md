@@ -130,8 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 运行程序（`dotnet run`）后，你应该在项目文件夹中看到一个名为 **hello.png** 的文件。打开它会显示一个白色画布，上面渲染着 Arial 24 pt 的大号 “Hello, world!” 标题。
 
-*(图片 alt 文本已包含主要关键词以利 SEO。)*
-
 ## 第五步：验证输出并处理常见边缘情况
 
 ### 快速验证

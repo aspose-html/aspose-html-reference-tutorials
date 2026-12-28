@@ -222,8 +222,6 @@ Files.list(Paths.get("html_folder"))
 下面是最终 PDF 页面（模拟移动视口）的示例图。  
 ![由 create pdf from html 示例生成的 PDF 截图，展示 iPhone 大小的布局]  
 
-*图片 alt 文本包含主要关键词以利 SEO。*
-
 ---
 
 ## 结论

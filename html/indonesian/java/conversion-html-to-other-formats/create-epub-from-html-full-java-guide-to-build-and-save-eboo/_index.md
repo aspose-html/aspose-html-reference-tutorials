@@ -82,8 +82,6 @@ Gambar sampul akan digunakan oleh sebagian besar e‑reader sebagai thumbnail bu
 
 ![Sampul eBook contoh – create EPUB from HTML](/images/epub-cover.png "Gambar sampul untuk tutorial create EPUB from HTML")
 
-*Teks alt gambar mencakup kata kunci utama untuk membantu SEO.*
-
 ## Langkah 4 – Atur Metadata (Judul, Penulis, Bahasa)
 
 Metadata adalah informasi yang muncul di tampilan perpustakaan pembaca. Ini juga data yang di‑crawl mesin pencari saat mengindeks EPUB Anda.

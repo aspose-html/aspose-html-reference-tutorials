@@ -214,7 +214,7 @@ namespace HtmlToPngDemo
 
 ![如何將 html 轉換為 PNG 範例](/images/render-html-png.png "如何將 html 轉換為 PNG – 輸出影像預覽")
 
-*上圖顯示上述程式碼產生的 PNG。替代文字包含主要關鍵字，符合影像 SEO 要求。*
+*上圖顯示上述程式碼產生的 PNG。
 
 ---
 

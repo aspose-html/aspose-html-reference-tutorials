@@ -81,8 +81,6 @@ The following sections break each step down, explain *why* the code is written t
 
 ## Aspose.SVG for Python을 사용해 SVG에서 PDF 만들기
 
-This H2 header contains the primary keyword **create pdf from svg**, satisfying the SEO requirement.
-
 ```python
 # step_01_load_svg.py
 import os

@@ -212,8 +212,6 @@ Ora hai a disposizione un'utilità per **recuperare la versione della libreria**
 
 ![Diagramma che mostra i passaggi per ottenere la versione dell'assembly in C#](/images/get-assembly-version-diagram.png){: .align-center alt="Flusso di lavoro per ottenere la versione dell'assembly"}
 
-*Il testo alternativo dell'immagine contiene la parola chiave principale, soddisfacendo la SEO.*
-
 ## Conclusione
 
 Abbiamo coperto tutto ciò di cui hai bisogno per **ottenere la versione dell'assembly** in C# — dal recuperare l'assembly tramite un tipo noto, estrarre la `Version` e, facoltativamente, mostrare la versione del file per un output di **visualizzare la versione della libreria** più curato. Hai anche imparato a gestire scenari in cui hai solo un percorso file, a leggere la versione del tuo eseguibile e a incapsulare la logica in un helper riutilizzabile.

@@ -229,8 +229,6 @@ For more details, visit [our documentation](https://example.com/docs).
 * **CI/CD 集成** – 将脚本添加到 GitHub Action，在每次推送时自动从站点生成 Markdown 文档。
 * **错误日志** – 将转换调用包装在 `try/except` 块中，并将失败的 URL 记录到文件以供后续审查。
 
-所有这些想法自然地融合了次要关键词 **convert html url to markdown** 和 **how to convert html to markdown python**，在不显得生硬的情况下强化了教程的 SEO 足迹。
-
 ## 结论
 
 我们已经演示了一种完整、可用于生产的方式，在 Python 中**将 html 转换为 markdown**，展示了如何使用 Aspose.HTML **将 html url 转换为 markdown**，并一步步解释了 **how to convert html to markdown python**。代码功能完整，选项已说明，您现在拥有坚实的基础，可将此过程适配到更大的工作流中。

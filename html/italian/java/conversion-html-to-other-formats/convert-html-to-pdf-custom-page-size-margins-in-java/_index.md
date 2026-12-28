@@ -176,8 +176,6 @@ Apri il PDF risultante in qualsiasi visualizzatore (Adobe Reader, Chrome o l’a
 * Margini uniformi attorno al contenuto.  
 * CSS applicato come se la pagina fosse stampata (grazie a `setMediaType("print")`).
 
-*Il testo alternativo dell’immagine include la parola chiave principale per la SEO.*
-
 ## Casi Limite Comuni e Come Gestirli
 
 | Problema | Sintomo | Soluzione |

@@ -226,8 +226,6 @@ Ahora tienes una utilidad de **recuperar versión de la biblioteca** que puedes 
 
 ![Diagrama que muestra los pasos para obtener la versión del ensamblado en C#](/images/get-assembly-version-diagram.png){: .align-center alt="Fl de obtención de la versión del ensamblado"}
 
-*El texto alternativo de la imagen contiene la palabra clave principal, cumpliendo con SEO.*
-
 ---
 
 ## Conclusión

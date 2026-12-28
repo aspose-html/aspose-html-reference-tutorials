@@ -133,7 +133,7 @@ Enregistrez l'extrait suivant sous le nom `catalog.html` dans un dossier appelé
 
 ## Comment utiliser Aspose HTML pour charger et filtrer le document
 
-Ce titre contient le **mot‑clé principal** exactement où les règles SEO l'exigent. Ci‑dessous, nous décomposons le processus en étapes faciles, chacune avec son sous‑titre qui intègre naturellement un **mot‑clé secondaire**.
+Ci‑dessous, nous décomposons le processus en étapes faciles, chacune avec son sous‑titre qui intègre naturellement un **mot‑clé secondaire**.
 
 ### Comment configurer Aspose HTML pour Java
 

@@ -92,8 +92,6 @@ url: /th/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-as
 
 ## การดำเนินการแบบขั้นตอน
 
-ด้านล่างเราจะแบ่งวิธีแก้เป็นขั้นตอนตามลำดับ แต่ละขั้นจะอยู่ในหัวข้อ H2 และอย่างน้อยหนึ่ง H2 จะมี **คีย์เวิร์ดหลัก** เพื่อสนับสนุน SEO
-
 ### 1. ตั้งค่าโปรเจกต์และเพิ่ม Aspose.HTML Dependency
 
 สร้างโปรเจกต์ Maven ใหม่ (หรือ Gradle หากคุณชอบ) แล้วเพิ่ม dependency ต่อไปนี้ใน `pom.xml`:

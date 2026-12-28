@@ -190,8 +190,6 @@ A: Usa `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` antes de
 
 ## Visión general visual
 
-*El texto alternativo incluye la palabra clave principal para cumplir con los requisitos de SEO.*
-
 ## Conclusión
 
 Hemos cubierto **cómo comprimir pdf** archivos mientras convertimos HTML a PDF en Java, demostrado el flujo de trabajo **convertir html a pdf** con Aspose.HTML, y mostrado cómo **establecer pantalla personalizada** dimensiones para diseños adaptados a móviles. El fragmento de código completo arriba está listo para ejecutarse, y las explicaciones te dan el “por qué” detrás de cada línea, para que puedas adaptar la solución a tus propios proyectos.

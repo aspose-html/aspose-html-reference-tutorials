@@ -111,8 +111,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 ![convert docx to png 範例 – 已渲染的 Word 頁面儲存為 PNG](/images/convert-docx-to-png-example.png)
 
-*Alt text: “convert docx to png example – a rendered Word page saved as PNG”* – 此 alt 屬性符合主要關鍵字的 SEO 要求。
-
 ---
 
 ## 常見問題與邊緣情況

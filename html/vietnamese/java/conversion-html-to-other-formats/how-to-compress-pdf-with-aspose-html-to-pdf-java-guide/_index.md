@@ -189,8 +189,6 @@ A: Sử dụng `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` 
 
 ## Tổng quan trực quan
 
-*Văn bản thay thế bao gồm từ khóa chính để đáp ứng yêu cầu SEO.*
-
 ## Kết luận
 
 Chúng tôi đã trình bày cách **nén pdf** khi chuyển đổi HTML sang PDF trong Java, minh họa quy trình **chuyển đổi html sang pdf** với Aspose.HTML, và cho bạn thấy cách **đặt màn hình tùy chỉnh** để có bố cục thân thiện với di động. Đoạn mã đầy đủ ở trên đã sẵn sàng chạy, và các giải thích cung cấp “tại sao” cho mỗi dòng — để bạn có thể điều chỉnh giải pháp cho dự án của mình.

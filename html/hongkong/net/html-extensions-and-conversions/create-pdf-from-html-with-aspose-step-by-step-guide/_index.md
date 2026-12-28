@@ -95,8 +95,6 @@ class Program
 
 ![從 HTML 建立 PDF 後的樣式化 PDF 輸出](/images/styled-pdf.png)
 
-> *圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
-
 ## 從字串載入 HTML
 
 為什麼要從字串載入 HTML 而不是從檔案？在許多實務情境中，標記是由伺服器產生、從資料庫取出，或由使用者輸入組合而成。使用 `HtmlDocument.Open(string, string)` 可以直接把這段標記送入 Aspose，而不必觸碰檔案系統。

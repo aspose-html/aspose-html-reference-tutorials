@@ -176,8 +176,6 @@ Jedná se o kompaktní způsob, jak **c# html to pdf**, aniž byste pokaždé p�
 
 ![Diagram ukazující, jak HTML obsah proudí do Aspose.HTML, je vykreslen s TextOptions a nakonec uložen jako PDF se specifikovanou velikostí stránky](/images/set-pdf-page-size-diagram.png)
 
-*Image alt text includes the primary keyword to help SEO.*
-
 ## Závěr
 
 Prošli jsme celý proces, jak **nastavit velikost stránky PDF** při **konverzi HTML na PDF** pomocí Aspose.HTML v C#. Naučili jste se, jak **uložit HTML jako PDF**, povolit textové hintování pro ostřejší výstup a **vygenerovat PDF formátu A4** s přesnými rozměry. Znovupoužitelná metoda pomocníka ukazuje čistý způsob, jak provádět **c# html to pdf** konverze napříč projekty.

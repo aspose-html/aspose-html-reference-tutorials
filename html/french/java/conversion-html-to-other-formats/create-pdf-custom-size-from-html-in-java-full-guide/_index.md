@@ -186,7 +186,7 @@ Compilez la classe, exécutez‑la, puis ouvrez `output.pdf`. Vous devriez voir 
 - **DPI inattendu** – Vérifiez que vous ne surchargez pas la résolution plus tard dans le pipeline (par ex., via un post‑processeur PDF).  
 
 ## Référence visuelle
-Voici une capture d’écran rapide du PDF généré (portrait A5). Le texte alternatif contient délibérément le mot‑clé principal à des fins SEO.
+Voici une capture d’écran rapide du PDF généré (portrait A5).
 
 ## Récapitulatif : ce que nous avons réalisé
 Nous **avons créé un programme Java qui convertit du HTML en PDF**, en définissant explicitement **une taille de page personnalisée**, et **en augmentant le DPI** pour une sortie plus nette. La solution est autonome, utilise uniquement Aspose.HTML, et peut être intégrée dans n’importe quel projet basé sur Maven.

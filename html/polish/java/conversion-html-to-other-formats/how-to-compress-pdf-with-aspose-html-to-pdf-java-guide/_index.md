@@ -191,8 +191,6 @@ Aspose.HTML rozwiązuje względne adresy URL na podstawie lokalizacji pliku HTML
 
 ## Przegląd wizualny
 
-*Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
-
 ## Zakończenie
 
 Omówiliśmy **jak skompresować pdf** podczas konwertowania HTML do PDF w Javie, przedstawiliśmy przepływ **convert html to pdf** z użyciem Aspose.HTML oraz pokazaliśmy, jak **ustawić niestandardowy ekran** dla układów przyjaznych urządzeniom mobilnym. Pełny fragment kodu powyżej jest gotowy do uruchomienia, a wyjaśnienia dostarczają „dlaczego” każdej linii — dzięki czemu możesz dostosować rozwiązanie do własnych projektów.

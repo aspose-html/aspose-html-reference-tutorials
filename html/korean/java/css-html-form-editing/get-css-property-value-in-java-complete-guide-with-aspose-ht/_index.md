@@ -113,7 +113,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Step‑by‑Step Implementation
 
-아래에서는 전체 과정을 다섯 단계로 나누어 설명합니다. 각 단계는 주요 키워드를 포함한 H2 제목으로 구성돼 SEO 요구사항을 만족합니다.
+아래에서는 전체 과정을 다섯 단계로 나누어 설명합니다.
 
 ### Step 1: Create an HTML Document to **Get CSS Property Value**
 

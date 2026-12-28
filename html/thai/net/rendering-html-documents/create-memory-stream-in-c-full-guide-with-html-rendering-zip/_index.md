@@ -165,8 +165,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **สิ่งที่คุณจะเห็น:** ไฟล์ PNG ชื่อ `out.png` อยู่ใน `YOUR_DIRECTORY` ที่ดูเหมือนกับการเรนเดอร์ของเบราว์เซอร์, พร้อมสไตล์ bold‑italic ที่ตั้งค่าไว้ก่อนหน้า
 
-*ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลักเพื่อรองรับ SEO*
-
 ## Common Questions & Gotchas
 
 | Question | Answer |

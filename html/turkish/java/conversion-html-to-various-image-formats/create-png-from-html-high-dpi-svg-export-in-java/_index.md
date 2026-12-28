@@ -116,8 +116,6 @@ Open the generated file in any image viewer. You should see a crisp green circle
 
 ![HTML içinde SVG içeren yüksek DPI PNG – HTML'den PNG oluşturma örneği](/images/highdpi-example.png)
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Sıkça Sorulan Sorular

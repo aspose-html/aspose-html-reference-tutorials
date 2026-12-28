@@ -263,8 +263,6 @@ That small change often solves “how to get favicon” on stricter domains.
 
 ![Diagram showing the flow of how to get favicon from a website – load HTML, parse link tags, extract href, optional download](how-to-get-favicon-diagram.png "how to get favicon flow diagram")
 
-*The image’s alt text contains the primary keyword, satisfying SEO for images.*
-
 ## Conclusion  
 
 We’ve walked through **how to get favicon** step by step: loading HTML from a URL,

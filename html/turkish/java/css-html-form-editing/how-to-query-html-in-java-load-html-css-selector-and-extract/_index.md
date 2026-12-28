@@ -177,8 +177,6 @@ Sayılar sıfır ise, seçici sözdiziminizi ve gerçek HTML içeriğini tekrar 
 
 ## Bonus: Görsel Genel Bakış (Resim)
 
-*Alt metin, birincil anahtar kelimeyi içerir ve SEO için resim açıklaması sağlar.*
-
 ---
 
 ## Sonuç

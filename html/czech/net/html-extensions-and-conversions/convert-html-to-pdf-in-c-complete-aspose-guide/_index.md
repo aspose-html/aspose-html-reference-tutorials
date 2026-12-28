@@ -169,8 +169,6 @@ Pokud něco vypadá špatně, zkontrolujte následující:
 2. **Dostupnost fontů:** Vlastní webové fonty musí být buď vloženy v HTML pomocí `@font-face`, nebo nainstalovány na stroji.  
 3. **Spouštění JavaScriptu:** Aspose.HTML má omezenou podporu JavaScriptu; složité skripty mohou vyžadovat předzpracování na serveru.
 
-Níže je rychlý screenshot úspěšného převodu (alt text obsahuje primární klíčové slovo pro SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ---

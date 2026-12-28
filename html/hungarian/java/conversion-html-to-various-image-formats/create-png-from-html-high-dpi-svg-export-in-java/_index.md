@@ -116,8 +116,6 @@ Nyisd meg a generált fájlt bármely képnézőben. Egy éles zöld körnek kel
 
 ![High‑DPI PNG generálva HTML‑ből, amely SVG‑t tartalmaz – create png from html példa](/images/highdpi-example.png)
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO érdekében.*
-
 ---
 
 ## Frequently Asked Questions

@@ -227,8 +227,6 @@ if __name__ == "__main__":
 
 ![How to parse HTML flow diagram showing load file → CSS selector → XPath contains → get href attribute](how-to-parse-html-flow.png "How to parse HTML flow diagram")
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Conclusion

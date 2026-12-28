@@ -187,8 +187,6 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 
 ## Visual overview
 
-*Alt text includes the primary keyword to satisfy SEO requirements.*
-
 ## Conclusion
 
 We’ve covered **how to compress pdf** files while converting HTML to PDF in Java, demonstrated the **convert html to pdf** workflow with Aspose.HTML, and shown you how to **set custom screen** dimensions for mobile‑friendly layouts. The full code snippet above is ready to run, and the explanations give you the “why” behind each line—so you can adapt the solution to your own projects.

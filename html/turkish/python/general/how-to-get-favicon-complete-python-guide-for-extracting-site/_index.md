@@ -265,8 +265,6 @@ Bu küçük değişiklik, daha katı alanlarda “how to get favicon” sorununu
 
 ![Bir web sitesinden favicon alma akışını gösteren diyagram – HTML yükleme, link etiketlerini ayrıştırma, href çıkarma, isteğe bağlı indirme](how-to-get-favicon-diagram.png "favicon alma akış diyagramı")
 
-*Görselin alt metni birincil anahtar kelimeyi içerir, görseller için SEO'yu karşılar.*
-
 ## Sonuç  
 
 **how to get favicon**'ı adım adım ele aldık: bir URL'den HTML yükleme,

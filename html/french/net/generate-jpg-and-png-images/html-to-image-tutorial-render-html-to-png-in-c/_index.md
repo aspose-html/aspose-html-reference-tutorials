@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Après avoir exécuté le programme (`dotnet run`), vous devriez voir un fichier nommé **hello.png** dans le dossier du projet. L’ouvrir affichera un canevas blanc avec un grand titre “Hello, world!” rendu en Arial 24 pt.
 
-*(Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.)*
-
 ## Étape 5 : Vérifiez le résultat et gérez les cas limites courants
 
 ### Vérification rapide

@@ -94,7 +94,7 @@ Létrehozunk egy kis Java osztályt, amely lekéri a `https://example.com` oldal
 
 ## Lépésről‑lépésre megvalósítás
 
-Az alábbiakban a megoldást logikai lépésekre bontjuk. Minden lépés egy H2 címmel van körülvéve, és legalább egy H2 tartalmazza az **elsődleges kulcsszót** a SEO érdekében.
+Az alábbiakban a megoldást logikai lépésekre bontjuk.
 
 ### 1. A projekt beállítása és az Aspose.HTML függőség hozzáadása
 

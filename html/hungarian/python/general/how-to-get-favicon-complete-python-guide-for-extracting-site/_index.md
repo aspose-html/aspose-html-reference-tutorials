@@ -265,8 +265,6 @@ Ez a kis módosítás gyakran megoldja a “how to get favicon” problémát sz
 
 ![Diagram, amely bemutatja a favicon lekérésének folyamatát egy weboldalról – HTML betöltése, link címkék elemzése, href kinyerése, opcionális letöltés](how-to-get-favicon-diagram.png "favicon lekérésének folyamatábrája")
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót, ezzel SEO‑szempontból optimalizálva a képet.*
-
 ## Következtetés  
 
 Áttekintettük a **how to get favicon** lépéseit: HTML betöltése egy URL‑ről,

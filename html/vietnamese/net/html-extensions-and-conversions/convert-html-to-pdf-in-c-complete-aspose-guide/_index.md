@@ -168,8 +168,6 @@ Nếu có gì không ổn, hãy kiểm tra lại các mục sau:
 2. **Khả dụng font:** Các web font tùy chỉnh cần được nhúng trong HTML qua `@font-face` hoặc cài đặt trên máy.  
 3. **Thực thi JavaScript:** Aspose.HTML hỗ trợ JavaScript hạn chế; các script phức tạp có thể cần tiền xử lý phía server.
 
-Dưới đây là một ảnh chụp nhanh của quá trình chuyển đổi thành công (văn bản thay thế bao gồm từ khóa chính cho SEO):
-
 ![Ví dụ đầu ra chuyển đổi HTML sang PDF](output-example.png "Xem trước đầu ra chuyển đổi HTML sang PDF")
 
 ---

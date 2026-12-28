@@ -150,8 +150,6 @@ public class JsExecution {
 
 Chạy chương trình sẽ tạo ra một PNG trông giống như sau:
 
-*Văn bản alt: “Ví dụ screenshot render html”* – lưu ý từ khóa chính xuất hiện trong thuộc tính alt, đáp ứng SEO cho hình ảnh.
-
 ## Các Biến Thể Thông Thường & Trường Hợp Cạnh
 
 ### Render Các Trang Phức Tạp

@@ -142,7 +142,7 @@ Po uruchomieniu programu znajdziesz plik `output.pdf` w tym samym folderze, któ
 
 ## Ilustracja graficzna  
 
-Poniżej szybki zrzut ekranu wygenerowanego PDF (obraz zastępczy). Atrybut **alt** wykorzystuje główne słowo kluczowe, co pomaga zarówno SEO, jak i dostępności.
+Poniżej szybki zrzut ekranu wygenerowanego PDF (obraz zastępczy).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="przykład konwersji html do pdf pokazujący stronę A4 z marginesami">
 

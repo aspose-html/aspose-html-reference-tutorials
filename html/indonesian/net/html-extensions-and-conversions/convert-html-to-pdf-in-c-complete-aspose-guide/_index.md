@@ -169,8 +169,6 @@ Jika ada yang tampak tidak beres, periksa hal berikut:
 2. **Ketersediaan Font:** Font web khusus harus di‑embed dalam HTML via `@font-face` atau diinstal di mesin.  
 3. **Eksekusi JavaScript:** Aspose.HTML memiliki dukungan JavaScript terbatas; skrip kompleks mungkin memerlukan pra‑pemrosesan di sisi server.
 
-Berikut contoh screenshot konversi yang berhasil (teks alt mencakup kata kunci utama untuk SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ---

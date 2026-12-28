@@ -130,8 +130,6 @@ public class ImageConvertDemo {
 
 ![從 HTML 產生的 WebP 圖像螢幕截圖 – convert html to webp](/images/webp-sample.png "convert html to webp")
 
-（圖片的 alt 文字包含主要關鍵字以利 SEO。）
-
 ## 如何在將 HTML 儲存為 WebP 時控制影像品質？
 不同專案的頻寬限制各異，您可能需要在 60 至 95 之間嘗試品質數值。較低的數值可大幅縮小檔案大小，但會產生視覺雜訊；較高的數值則保留細節卻會增加檔案容量。請在 60‑95 範圍內測試，以找出最適合您使用情境的平衡點，同時檢視視覺品質與檔案大小。
 

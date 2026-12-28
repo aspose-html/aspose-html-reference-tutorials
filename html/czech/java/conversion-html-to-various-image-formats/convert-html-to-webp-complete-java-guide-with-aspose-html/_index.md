@@ -134,8 +134,6 @@ Po spuštění programu se vytvoří soubor `output.webp` vedle vašeho zdrojov�
 
 ![Snímek WebP obrázku vygenerovaného z HTML – convert html to webp](/images/webp-sample.png "convert html to webp")
 
-*(Alt text obrázku obsahuje primární klíčové slovo pro SEO.)*
-
 ## Jak můžete ovládat kvalitu obrázku při ukládání HTML jako WebP?
 Různé projekty mají různé omezení šířky pásma, takže možná budete muset experimentovat s hodnotami kvality mezi 60 a 95. Nižší hodnoty dramaticky zmenší velikost souboru na úkor vizuálních artefaktů; vyšší hodnoty zachovají detaily, ale zvětší velikost. Vyzkoušejte hodnoty v rozmezí 60‑95 a najděte nejlepší kompromis pro váš konkrétní případ, testujte jak vizuální kvalitu, tak velikost souboru.
 

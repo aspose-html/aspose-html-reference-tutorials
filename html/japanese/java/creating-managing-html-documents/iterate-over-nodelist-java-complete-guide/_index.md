@@ -123,8 +123,6 @@ https://example.com/page2
 
 ## Bonus – ビジュアルサマリー
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## 結論

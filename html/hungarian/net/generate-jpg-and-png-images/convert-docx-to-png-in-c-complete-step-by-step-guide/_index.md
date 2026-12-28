@@ -115,8 +115,6 @@ Az alábbiakban egy minta képernyőképet láthatsz a generált PNG-ről (a ké
 
 ![convert docx to png példa – egy renderelt Word oldal PNG-ként mentve](/images/convert-docx-to-png-example.png)
 
-*Alt szöveg: “convert docx to png példa – egy renderelt Word oldal PNG-ként mentve”* – ez az alt attribútum megfelel az elsődleges kulcsszó SEO követelményének.
-
 ---
 
 ## Gyakori kérdések és speciális esetek

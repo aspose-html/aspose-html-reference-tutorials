@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Co zobaczysz:** Po tym wywołaniu `imageRenderer` zawiera bitmapową reprezentację HTML. Możesz ją przeglądać, modyfikować lub bezpośrednio zapisać do strumienia.
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.*
-
 ## Krok 5 – Zapisz wyrenderowany obraz  
 
 Ostatnim elementem układanki jest zapisanie bitmapy na dysku. Wtedy wkracza w grę **save rendered image**.

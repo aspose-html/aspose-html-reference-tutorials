@@ -216,7 +216,7 @@ Chạy chương trình này sẽ tạo ra một PNG trông giống hệt trang g
 
 ![ví dụ render html sang PNG](/images/render-html-png.png "render html sang PNG – xem trước hình ảnh đầu ra")
 
-*Ảnh chụp màn hình trên hiển thị PNG được tạo bởi đoạn mã trên. Văn bản alt chứa từ khóa chính, đáp ứng SEO cho hình ảnh.*
+*Ảnh chụp màn hình trên hiển thị PNG được tạo bởi đoạn mã trên.
 
 ---
 

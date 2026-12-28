@@ -263,8 +263,6 @@ Ora che sai **how to set png resolution** e puoi affidabilmente **export html as
 * **Integra con un servizio web** – espone la conversione come endpoint REST, consentendo ai client di caricare HTML e ricevere un PNG ad alta risoluzione al volo.  
 * **Esplora la generazione PDF** – Aspose.HTML ti permette anche di **convert html to pdf** con lo stesso controllo DPI, utile per report stampabili.
 
-Ognuno di questi argomenti incorpora naturalmente le nostre parole chiave secondarie—**convert html to png**, **export html as png**, e **how to set png resolution**—così manterrai lo slancio SEO mentre espandi le tue competenze.
-
 ## Conclusione
 
 Abbiamo appena coperto tutto ciò di cui hai bisogno per **create high resolution png** file da HTML usando Java. Iniziando con le corrette `ImageSaveOptions`, chiamando `Converter.convert` e confermando l'output ti fornisce

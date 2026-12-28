@@ -132,8 +132,6 @@ Programı çalıştırdığınızda kaynak dosyanızın yanında `output.webp` o
 
 ![HTML'den oluşturulan bir WebP görüntüsünün ekran görüntüsü – html'yi webp'ye dönüştür](/images/webp-sample.png "html'yi webp'ye dönüştür")
 
-*(Görsel alt metni SEO için birincil anahtar kelimeyi içerir.)*
-
 ## HTML'yi WebP olarak kaydederken görüntü kalitesini nasıl kontrol edebilirsiniz?
 Farklı projelerin farklı bant genişliği kısıtlamaları vardır, bu yüzden kalite değerleriyle 60 ile 95 arasında deneme yapmanız gerekebilir. Daha düşük değerler dosya boyutunu büyük ölçüde küçültür ancak görsel bozulmalara yol açar; daha yüksek değerler detayları korur ancak bayt sayısını artırır. 60‑95 aralığında değerlerle deneyerek belirli kullanım durumunuz için en iyi dengeyi bulun, hem görsel kaliteyi hem de dosya boyutunu test edin.
 

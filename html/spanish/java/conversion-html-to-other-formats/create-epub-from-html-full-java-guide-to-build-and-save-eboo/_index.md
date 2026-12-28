@@ -82,8 +82,6 @@ La imagen de portada será usada por la mayoría de los lectores electrónicos c
 
 ![Portada del eBook de ejemplo – crear EPUB a partir de HTML](/images/epub-cover.png "Imagen de portada para el tutorial de crear EPUB a partir de HTML")
 
-*El texto alternativo de la imagen incluye la palabra clave principal para ayudar al SEO.*
-
 ## Paso 4 – Establecer metadatos (Título, Autor, Idioma)
 
 Los metadatos son la información que aparece en la vista de biblioteca del lector. También son los datos que los motores de búsqueda rastrean cuando indexan tu EPUB.

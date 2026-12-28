@@ -116,8 +116,6 @@ Buka file yang dihasilkan dengan penampil gambar apa pun. Anda harus melihat lin
 
 ![PNG High‑DPI yang dihasilkan dari HTML yang berisi SVG – contoh create png from html](/images/highdpi-example.png)
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Pertanyaan yang Sering Diajukan

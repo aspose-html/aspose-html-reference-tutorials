@@ -113,8 +113,6 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Step‑by‑Step Implementation
 
-ด้านล่างเราจะแบ่งกระบวนการออกเป็นห้าขั้นตอนชัดเจน แต่ละขั้นมี H2 ที่มีคีย์เวิร์ดหลักเพื่อให้ตรงตามข้อกำหนด SEO
-
 ### Step 1: Create an HTML Document to **Get CSS Property Value**
 
 เราจะเริ่มด้วยการป้อนสตริง HTML ขั้นต่ำเข้า `HTMLDocument` แท็ก `<style>` ภายในกำหนดกล่องที่ความกว้างเป็นเปอร์เซ็นต์ นี่เป็นตัวอย่างที่ดีสำหรับการสาธิต **get element width java** ต่อไป

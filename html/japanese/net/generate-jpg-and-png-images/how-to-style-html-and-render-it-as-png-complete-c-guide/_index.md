@@ -134,8 +134,6 @@ class Program
 
 ![HTMLのスタイル設定例：太字‑斜体のArialテキストがPNGとしてレンダリングされた画像](styled-html-example.png "HTMLのスタイル設定例：太字‑斜体のArialテキストがPNGとしてレンダリングされた画像")
 
-*画像の alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ## よくある落とし穴とプロのコツ
 
 | Issue | What Happens | How to Fix |

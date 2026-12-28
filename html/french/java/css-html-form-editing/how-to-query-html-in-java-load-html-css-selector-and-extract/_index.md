@@ -178,8 +178,6 @@ Si les décomptes sont à zéro, revérifiez la syntaxe de votre sélecteur et l
 
 ## Bonus : Vue d'ensemble visuelle (Image)
 
-*Le texte alternatif inclut le mot‑clé principal, satisfaisant le SEO pour les images.*
-
 ---
 
 ## Conclusion

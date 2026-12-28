@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Setelah menjalankan program (`dotnet run`), Anda akan melihat file bernama **hello.png** di folder proyek. Membukanya akan menampilkan kanvas putih dengan judul “Hello, world!” berukuran besar yang dirender dalam Arial 24 pt.
 
-*(Teks alt gambar mencakup kata kunci utama untuk SEO.)*
-
 ## Langkah 5: Verifikasi Output dan Tangani Kasus Edge Umum
 
 ### Verifikasi Cepat

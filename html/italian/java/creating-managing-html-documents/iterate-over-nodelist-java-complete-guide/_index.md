@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Riepilogo visivo
 
-*Il testo alternativo include la parola chiave principale per soddisfare la SEO.*
-
 ---
 
 ## Conclusione

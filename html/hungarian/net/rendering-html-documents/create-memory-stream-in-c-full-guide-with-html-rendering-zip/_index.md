@@ -169,8 +169,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Ami látható lesz:** Egy `out.png` nevű PNG‑fájl a `YOUR_DIRECTORY` könyvtárban, amely pontosan úgy néz ki, mint a böngésző által renderelt HTML, de a korábban beállított félkövér‑dőlt stílussal.
 
-*Az alt‑szöveg tartalmazza az elsődleges kulcsszót a SEO‑igényeknek megfelelően.*
-
 ## Gyakori kérdések és buktatók
 
 | Kérdés | Válasz |

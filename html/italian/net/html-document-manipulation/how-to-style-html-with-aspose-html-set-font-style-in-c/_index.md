@@ -149,8 +149,6 @@ htmlDoc.Save(outputPath);
 
 Apri `styled.html` in qualsiasi browser. Dovresti vedere ogni blocco di testo renderizzato **grassetto e corsivo** (a meno che non sia sovrascritto da CSS più specifico). Se hai aggiunto una regola per `h1`, solo quei titoli mostreranno lo stile combinato.
 
-*Il testo alternativo dell'immagine include la parola chiave principale per SEO.*
-
 ---
 
 ## Esempio completo funzionante

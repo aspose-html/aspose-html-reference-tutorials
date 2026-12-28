@@ -113,8 +113,6 @@ Below is a sample screenshot of the generated PNG (the image is for illustration
 
 ![docx를 png로 변환 예시 – 렌더링된 Word 페이지를 PNG로 저장](/images/convert-docx-to-png-example.png)
 
-*Alt text: “docx를 png로 변환 예시 – 렌더링된 Word 페이지를 PNG로 저장”* – 이 alt 속성은 주요 키워드에 대한 SEO 요구 사항을 충족합니다.
-
 ---
 
 ## 일반적인 질문 및 엣지 케이스

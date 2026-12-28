@@ -135,8 +135,6 @@ L’exécution du programme crée `output.webp` à côté de votre fichier sourc
 
 ![Screenshot of a WebP image generated from HTML – convert html to webp](/images/webp-sample.png "convert html to webp")
 
-*(Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.)*
-
 ## Comment contrôler la qualité d’image lors de l’enregistrement du HTML en WebP ?
 Différents projets ont des contraintes de bande passante variées, vous devrez donc expérimenter avec des valeurs de qualité comprises entre 60 et 95. Des valeurs plus basses réduisent drastiquement la taille du fichier au prix d’artéfacts visuels ; des valeurs plus hautes préservent les détails mais augmentent le poids. Testez les valeurs dans la fourchette 60‑95 pour trouver le meilleur compromis pour votre cas d’utilisation, en évaluant à la fois la qualité visuelle et la taille du fichier.
 

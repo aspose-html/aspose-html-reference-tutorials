@@ -168,8 +168,6 @@ If something looks off, double‑check the following:
 2. **Font Availability:** Custom web fonts need to be either embedded in the HTML via `@font-face` or installed on the machine.  
 3. **JavaScript Execution:** Aspose.HTML has limited JavaScript support; complex scripts may need server‑side preprocessing.
 
-Below is a quick screenshot of a successful conversion (alt text includes the primary keyword for SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ---

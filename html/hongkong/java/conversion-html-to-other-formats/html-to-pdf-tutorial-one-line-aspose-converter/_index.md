@@ -220,8 +220,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 開啟 PDF，即可看到與設計稿完全相同的 HTML 呈現。
 
-*圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
-
 ## 結論
 
 你剛完成一篇 **html to pdf tutorial**，展示了使用 **Aspose HTML Converter** 以最簡單方式 **generate pdf from html**。透過單行的 `Converter.convert` 方法，你可以在數秒內 **convert html file pdf**，同時也了解了 **how to convert html** 的可選自訂設定。

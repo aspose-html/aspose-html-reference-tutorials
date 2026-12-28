@@ -190,8 +190,6 @@ A: Použijte `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` p�
 
 ## Vizualní přehled
 
-*Alt text obsahuje primární klíčové slovo pro splnění SEO požadavků.*
-
 ## Závěr
 
 Probrali jsme **jak komprimovat pdf** soubory při převodu HTML do PDF v Javě, předvedli **převod html do pdf** workflow s Aspose.HTML a ukázali, jak **nastavit vlastní obrazovku** pro mobilně‑přátelská rozvržení. Výše uvedený kód je připravený k spuštění a vysvětlení vám poskytují „proč“ za každým řádkem — takže můžete řešení přizpůsobit svým projektům.

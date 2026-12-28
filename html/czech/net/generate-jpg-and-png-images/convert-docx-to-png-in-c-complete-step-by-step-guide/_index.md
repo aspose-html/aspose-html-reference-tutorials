@@ -113,8 +113,6 @@ Níže je ukázkový snímek vygenerovaného PNG (obrázek slouží pouze k ilus
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Alt text: “convert docx to png example – a rendered Word page saved as PNG”* — tento alt atribut splňuje SEO požadavek na primární klíčové slovo.
-
 ---
 
 ## Časté otázky a okrajové případy

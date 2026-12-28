@@ -174,8 +174,6 @@ Nyisd meg a keletkezett PDF‑et bármely nézőben (Adobe Reader, Chrome vagy a
 * Egységes margók a tartalom körül.
 * A CSS alkalmazva, mintha a lap nyomtatásra lenne (köszönhetően a `setMediaType("print")`-nek).
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO‑hoz.*
-
 ## Gyakori szélsőséges esetek és megoldások
 
 | Probléma | Tünet | Megoldás |

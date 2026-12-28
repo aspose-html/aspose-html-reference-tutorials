@@ -174,8 +174,6 @@ Ouvrez le PDF résultant dans n’importe quel visualiseur (Adobe Reader, Chrome
 * Des marges uniformes autour du contenu.
 * Le CSS appliqué comme si la page était imprimée (grâce à `setMediaType("print")`).
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.*
-
 ## Cas limites courants et comment les gérer
 
 | Problème | Symptôme | Solution |

@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Bạn sẽ thấy gì:** Sau lệnh này, `imageRenderer` chứa một biểu diễn bitmap của HTML. Bạn có thể kiểm tra, chỉnh sửa, hoặc ghi trực tiếp nó vào một stream.
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
-
 ## Bước 5 – Lưu hình ảnh đã render  
 
 Phần cuối cùng của quá trình là ghi bitmap ra đĩa. Đây là lúc **save rendered image** phát huy tác dụng.

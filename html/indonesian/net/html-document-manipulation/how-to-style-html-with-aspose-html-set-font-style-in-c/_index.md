@@ -138,8 +138,6 @@ htmlDoc.Save(outputPath);
 
 Buka `styled.html` di browser apa pun. Anda akan melihat setiap potongan teks ditampilkan **tebal dan miring** (kecuali ditimpa oleh CSS yang lebih spesifik). Jika Anda menambahkan aturan untuk `h1`, hanya judul‑judul tersebut yang akan menampilkan gaya gabungan.
 
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ## Contoh Program Lengkap
 
 Menggabungkan semua langkah, berikut program lengkap yang dapat Anda salin‑tempel ke aplikasi konsol:

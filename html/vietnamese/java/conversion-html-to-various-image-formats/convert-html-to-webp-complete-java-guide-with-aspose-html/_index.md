@@ -135,8 +135,6 @@ Chạy chương trình sẽ tạo `output.webp` bên cạnh tệp nguồn của 
 
 ![Ảnh chụp màn hình của ảnh WebP được tạo từ HTML – convert html to webp](/images/webp-sample.png "chuyển đổi html sang webp")
 
-*(Văn bản thay thế của hình ảnh bao gồm từ khóa chính cho SEO.)*
-
 ## Làm sao kiểm soát chất lượng ảnh khi lưu HTML dưới dạng WebP?
 Các dự án khác nhau có các hạn chế băng thông khác nhau, vì vậy bạn có thể cần thử nghiệm các giá trị chất lượng từ 60 đến 95. Giá trị thấp giảm đáng kể kích thước tệp nhưng gây hiện tượng lỗi hình ảnh; giá trị cao giữ chi tiết nhưng tăng kích thước. Thử nghiệm các giá trị trong khoảng 60‑95 để tìm sự cân bằng tốt nhất cho trường hợp sử dụng cụ thể của bạn, kiểm tra cả chất lượng hình ảnh và kích thước tệp.
 

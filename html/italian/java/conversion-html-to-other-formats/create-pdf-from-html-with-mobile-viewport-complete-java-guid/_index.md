@@ -224,8 +224,6 @@ R: Sì. Usa `PdfSaveOptions.setDpi(300)` prima della conversione. Un DPI più al
 Di seguito è illustrata la pagina PDF finale (viewport mobile simulato).  
 ![Screenshot del PDF generato dal demo create pdf from html che mostra layout dimensione iPhone]  
 
-*Il testo alt dell'immagine include la parola chiave principale per SEO.*
-
 ---
 
 ## Conclusione

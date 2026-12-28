@@ -133,7 +133,7 @@ Salva lo snippet seguente come `catalog.html` in una cartella chiamata `YOUR_DIR
 
 ## Come usare Aspose HTML per caricare e filtrare il documento
 
-Questo titolo contiene la **parola chiave primaria** esattamente dove le regole SEO lo richiedono. Di seguito suddividiamo il processo in passaggi di dimensioni ridotte, ognuno con il proprio sottotitolo che incorpora naturalmente una **parola chiave secondaria**.
+Di seguito suddividiamo il processo in passaggi di dimensioni ridotte, ognuno con il proprio sottotitolo che incorpora naturalmente una **parola chiave secondaria**.
 
 ### Come configurare Aspose HTML per Java
 

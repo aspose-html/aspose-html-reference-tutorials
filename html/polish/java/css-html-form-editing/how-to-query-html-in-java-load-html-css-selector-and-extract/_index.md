@@ -177,8 +177,6 @@ Jeśli liczby wynoszą zero, sprawdź ponownie składnię selektora i rzeczywist
 
 ## Bonus: Przegląd wizualny (obraz)
 
-*Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymogi SEO dla obrazów.*
-
 ---
 
 ## Zakończenie

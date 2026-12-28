@@ -140,7 +140,7 @@ public class HtmlToPdfTutorial {
 
 ## 图片示例  
 
-下面是一张生成的 PDF 的快速截图（占位图）。**alt** 属性使用了主要关键词，有助于 SEO 与可访问性。
+下面是一张生成的 PDF 的快速截图（占位图）。**
 
 <img src="placeholder-convert-html-to-pdf.png" alt="convert html to pdf example showing A4 page with margins">
 

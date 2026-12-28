@@ -97,8 +97,6 @@ Ouvrez `styled.pdf` et vous verrez la phrase **Cross‑platform text** rendue en
 
 ![Sortie PDF stylisée après création du PDF à partir de HTML](/images/styled-pdf.png)
 
-> *Le texte alternatif de l'image inclut le mot‑clé principal, répondant aux exigences SEO.*
-
 ## Charger du HTML depuis une chaîne
 
 Pourquoi charger du HTML depuis une chaîne plutôt que depuis un fichier ? Dans de nombreux scénarios réels, le balisage est généré sur le serveur, récupéré depuis une base de données, ou assemblé à partir d'entrées utilisateur. Utiliser `HtmlDocument.Open(string, string)` vous permet d'alimenter ce balisage directement dans Aspose sans toucher au système de fichiers.

@@ -221,8 +221,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![顯示取得 C# 中 Assembly 版本步驟的圖示](/images/get-assembly-version-diagram.png){: .align-center alt="取得 Assembly 版本工作流程"}
 
-*圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
-
 ---
 
 ## 結論

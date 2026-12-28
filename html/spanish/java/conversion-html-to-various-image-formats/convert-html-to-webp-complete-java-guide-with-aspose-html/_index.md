@@ -134,8 +134,6 @@ Ejecutar el programa crea `output.webp` junto a su archivo fuente. Ábralo en cu
 
 ![Captura de pantalla de una imagen WebP generada a partir de HTML – convertir html a webp](/images/webp-sample.png "convertir html a webp")
 
-*(El texto alternativo de la imagen incluye la palabra clave principal para SEO.)*
-
 ## ¿Cómo puede controlar la calidad de la imagen al guardar HTML como WebP?
 Diferentes proyectos tienen distintas limitaciones de ancho de banda, por lo que puede necesitar experimentar con valores de calidad entre 60 y 95. Los valores más bajos reducen drásticamente el tamaño del archivo a costa de artefactos visuales; los valores más altos preservan el detalle pero aumentan los bytes. Experimente con valores en el rango 60‑95 para encontrar el mejor compromiso para su caso de uso específico, probando tanto la calidad visual como el tamaño del archivo.
 

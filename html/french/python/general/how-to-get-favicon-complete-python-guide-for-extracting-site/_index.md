@@ -266,8 +266,6 @@ Ce petit changement résout souvent le problème “how to get favicon” sur le
 
 ![Diagramme montrant le flux de how to get favicon depuis un site web – charger le HTML, analyser les balises link, extraire le href, téléchargement optionnel](how-to-get-favicon-diagram.png "how to get favicon flow diagram")
 
-*Le texte alternatif de l’image contient le mot‑clé principal, satisfaisant le SEO pour les images.*
-
 ## Conclusion  
 
 Nous avons parcouru **how to get favicon** étape par étape : charger le HTML depuis une URL,

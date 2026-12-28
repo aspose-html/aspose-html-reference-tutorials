@@ -124,8 +124,6 @@ https://example.com/page2
 
 ## Bonus – Ringkasan Visual
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Kesimpulan

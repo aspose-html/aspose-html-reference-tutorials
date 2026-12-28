@@ -177,8 +177,6 @@ To zwięzły sposób na **c# html to pdf** bez konieczności przepisywania szabl
 
 ![Diagram przedstawiający przepływ treści HTML do Aspose.HTML, renderowanie z TextOptions i ostateczne zapisanie jako PDF z określonym rozmiarem strony](/images/set-pdf-page-size-diagram.png)
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, aby pomóc SEO.*
-
 ## Zakończenie
 
 Przeszliśmy cały proces **ustawiania rozmiaru strony PDF** podczas **konwersji html do pdf** przy użyciu Aspose.HTML w C#. Nauczyłeś się, jak **zapisać html jako pdf**, włączyć hintowanie tekstu dla ostrzejszego wyniku oraz **wygenerować pdf a4** o dokładnych wymiarach. Metoda pomocnicza pokazuje czysty sposób wykonywania **c# html to pdf** w różnych projektach.

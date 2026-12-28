@@ -225,8 +225,6 @@ A continuación tienes una vista rápida del previsualizador del PDF (tu archivo
 
 ![ejemplo de salida de cómo exportar html](image.png "previsualización de cómo exportar html")
 
-*El texto alternativo incluye la palabra clave principal para cumplir con SEO.*
-
 ## Preguntas frecuentes y trucos
 
 | Pregunta | Respuesta |

@@ -115,8 +115,6 @@ Aşağıda oluşturulan PNG'nin örnek bir ekran görüntüsü yer alıyor (gör
 
 ![convert docx to png example – bir Word sayfasının PNG olarak kaydedilmiş hali](/images/convert-docx-to-png-example.png)
 
-*Alt metin: “convert docx to png example – a rendered Word page saved as PNG”* – bu alt özniteliği birincil anahtar kelime için SEO gereksinimini karşılar.
-
 ---
 
 ## Common Questions & Edge Cases

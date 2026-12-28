@@ -224,8 +224,6 @@ A: Có. Sử dụng `PdfSaveOptions.setDpi(300)` trước khi chuyển đổi. D
 Dưới đây là minh họa của trang PDF cuối cùng (đã giả lập viewport di động).  
 ![Ảnh chụp màn hình PDF được tạo bởi demo create pdf from html, hiển thị bố cục kích thước iPhone]  
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
-
 ---
 
 ## Kết luận

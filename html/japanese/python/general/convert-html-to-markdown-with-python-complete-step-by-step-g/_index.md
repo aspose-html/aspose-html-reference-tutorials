@@ -229,8 +229,6 @@ For more details, visit [our documentation](https://example.com/docs).
 * **CI/CD への統合** – GitHub Actions に組み込み、プッシュごとにサイトから Markdown ドキュメントを自動生成。  
 * **エラーロギング** – 変換呼び出しを `try/except` で囲み、失敗した URL をファイルに記録して後でレビュー。
 
-これらのアイデアはすべて **HTML URL を Markdown に変換** と **Python で HTML を Markdown に変換** という二次キーワードを自然に含み、チュートリアルの SEO 効果を高めつつ無理なく実装できます。
-
 ## 結論
 
 Python で **HTML を Markdown に変換**する完全なプロダクション向け手順を示し、Aspose.HTML を使った **HTML URL を Markdown に変換** と **Python で HTML を Markdown に変換** の流れを段階的に解説しました。コードはそのまま動作し、オプションの意味も理解できたはずです。ぜひ自分のページで試し、デモ URL を社内 Wiki に置き換えて機能リストを調整し、Markdown が生成される様子を確認してください。問題が出たら `ResourceHandlingOptions` の設定を見直すのが鍵です。

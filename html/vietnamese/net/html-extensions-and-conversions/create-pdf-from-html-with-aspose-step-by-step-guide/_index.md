@@ -95,8 +95,6 @@ Mở `styled.pdf` và bạn sẽ thấy cụm từ **Cross‑platform text** đ�
 
 ![Kết quả PDF đã định dạng sau khi tạo PDF từ HTML](/images/styled-pdf.png)
 
-> *Văn bản thay thế của hình ảnh bao gồm từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ## Tải HTML từ Một Chuỗi
 
 Tại sao lại tải HTML từ một chuỗi thay vì từ tệp? Trong nhiều trường hợp thực tế, markup được tạo trên máy chủ, lấy từ cơ sở dữ liệu, hoặc ghép từ đầu vào của người dùng. Sử dụng `HtmlDocument.Open(string, string)` cho phép bạn đưa markup đó trực tiếp vào Aspose mà không cần chạm tới hệ thống tệp.

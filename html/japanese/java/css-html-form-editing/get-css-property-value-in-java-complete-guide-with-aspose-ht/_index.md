@@ -112,7 +112,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## ステップバイステップ実装
 
-以下の 5 つのステップに分けて解説します。各ステップは主要キーワードを含む H2 見出しで構成し、SEO 要件を満たしています。
+以下の 5 つのステップに分けて解説します。
 
 ### Step 1: **Get CSS Property Value** 用の HTML ドキュメント作成
 

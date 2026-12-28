@@ -210,8 +210,6 @@ Sekarang Anda memiliki utilitas **retrieve library version** yang dapat Anda sis
 
 ![Diagram yang menunjukkan langkah-langkah untuk mendapatkan versi assembly di C#](/images/get-assembly-version-diagram.png){: .align-center alt="Alur mendapatkan versi assembly"}
 
-*Teks alt gambar berisi kata kunci utama, memenuhi kebutuhan SEO.*
-
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **mendapatkan versi assembly** di C#—dari mengambil assembly melalui tipe yang dikenal, mengekstrak `Version`, dan secara opsional menampilkan versi file untuk output **display library version** yang rapi. Anda juga belajar cara menangani skenario di mana Anda hanya memiliki jalur file, cara membaca versi eksekutabel Anda sendiri, dan cara membungkus logika ke dalam pembantu yang dapat digunakan kembali.

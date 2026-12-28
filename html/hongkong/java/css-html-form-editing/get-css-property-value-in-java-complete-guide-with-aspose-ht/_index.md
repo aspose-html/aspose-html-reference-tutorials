@@ -112,7 +112,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## 步驟實作
 
-以下我們將流程分為五個清晰步驟。每個步驟都有對應的 H2，內含主要關鍵字，以符合 SEO 要求。
+以下我們將流程分為五個清晰步驟。
 
 ### 步驟 1：建立 HTML 文件以 **Get CSS Property Value**
 

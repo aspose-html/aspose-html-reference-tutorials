@@ -171,8 +171,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * コンテンツ周囲の均一な余白。  
 * `setMediaType("print")` により、印刷時と同様に CSS が適用されていること。
 
-*画像の alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ## よくあるエッジケースと対処方法
 
 | 問題 | 症状 | 対処法 |

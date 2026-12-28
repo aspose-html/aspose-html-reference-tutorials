@@ -95,8 +95,6 @@ Otevřete `styled.pdf` a uvidíte frázi **Cross‑platform text** vykreslenou *
 
 ![Výstup stylovaného PDF po vytvoření PDF z HTML](/images/styled-pdf.png)
 
-> *Alt text obrázku obsahuje primární klíčové slovo, splňující požadavky SEO.*
-
 ## Načtení HTML ze řetězce
 
 Proč načíst HTML ze řetězce místo ze souboru? V mnoha reálných scénářích je značkování generováno na serveru, načítáno z databáze nebo sestavováno z uživatelského vstupu. Použití `HtmlDocument.Open(string, string)` vám umožní předat toto značkování přímo do Aspose, aniž byste se dotýkali souborového systému.

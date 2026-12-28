@@ -216,7 +216,7 @@ Menjalankan program ini menghasilkan PNG yang persis sama dengan halaman asli, n
 
 ![how to render html to PNG example](/images/render-html-png.png "how to render html to PNG – preview of output image")
 
-*Tangkap layar di atas menunjukkan PNG yang dihasilkan oleh kode di atas. Teks alt berisi kata kunci utama, memenuhi SEO untuk gambar.*
+*Tangkap layar di atas menunjukkan PNG yang dihasilkan oleh kode di atas.
 
 ---
 

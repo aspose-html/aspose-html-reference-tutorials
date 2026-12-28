@@ -163,8 +163,6 @@ Si los recuentos son cero, verifica nuevamente la sintaxis de tu selector y el c
 
 ## Bonus: Vista general visual (Imagen)
 
-*El texto alternativo incluye la palabra clave principal, cumpliendo con SEO para imágenes.*
-
 ## Conclusión
 
 Acabamos de cubrir **how to query html** en Java usando Aspose.HTML—desde **load html java**, pasando por un **css selector java**, hasta **how to extract headings** con XPath, y finalmente **select by data attribute**. El ejemplo completo se ejecuta en segundos, imprime los recuentos e incluso lista cada encabezado para que puedas verificar los resultados al instante.

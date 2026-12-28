@@ -97,8 +97,6 @@ Nyisd meg a `styled.pdf`-et, és láthatod a **Cross‑platform text** kifejezé
 
 ![Stílusos PDF kimenet HTML-ből PDF létrehozása után](/images/styled-pdf.png)
 
-> *A kép alt szövege tartalmazza az elsődleges kulcsszót, megfelelve az SEO követelményeknek.*
-
 ## HTML betöltése karakterláncból
 
 Miért töltsünk be HTML-t egy karakterláncból a fájl helyett? Sok valós helyzetben a jelölőnyelv a szerveren generálódik, adatbázisból kerül be, vagy felhasználói bemenetből áll össze. A `HtmlDocument.Open(string, string)` használatával közvetlenül az Aspose-nek adhatod át a jelölőnyelvet anélkül, hogy a fájlrendszert érintenéd.

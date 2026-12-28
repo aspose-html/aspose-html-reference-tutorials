@@ -114,8 +114,6 @@ Aspose.HTML 支援多種點陣圖格式。因為我們的主要目標是 **how t
 
 ![High‑DPI PNG 由包含 SVG 的 HTML 產生 – create png from html example](/images/highdpi-example.png)
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Frequently Asked Questions

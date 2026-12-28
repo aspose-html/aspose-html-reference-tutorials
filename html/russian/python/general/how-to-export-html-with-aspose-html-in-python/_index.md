@@ -225,8 +225,6 @@ python export_html.py
 
 ![пример вывода экспорта html](image.png "предпросмотр экспорта html")
 
-*Alt text includes the primary keyword for SEO compliance.*
-
 ## Часто задаваемые вопросы и подводные камни
 
 | Вопрос | Ответ |

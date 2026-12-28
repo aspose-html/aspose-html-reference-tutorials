@@ -266,8 +266,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 ![展示如何從網站取得 favicon 流程的圖示 – 載入 HTML、解析 link 標籤、抽取 href、可選下載](how-to-get-favicon-diagram.png "how to get favicon 流程圖")
 
-*圖片的 alt 文字包含主要關鍵字，符合圖像 SEO 的需求。*
-
 ## 結論  
 
 我們已一步步說明 **how to get favicon**：從 URL 載入 HTML、解析 `<link>` 標籤、抽取 href，並可選擇下載圖示檔案，最終得到可靠的圖示取得流程。

@@ -172,8 +172,6 @@ Open the resulting PDF in any viewer (Adobe Reader, Chrome, or your OS’s previ
 * Uniform margins around the content.
 * CSS applied as if the page were printed (thanks to `setMediaType("print")`).
 
-*Image alt text includes the primary keyword for SEO.*
-
 ## Common Edge Cases & How to Handle Them
 
 | Issue | Symptom | Fix |

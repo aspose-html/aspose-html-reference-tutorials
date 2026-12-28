@@ -115,8 +115,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 ![convert docx को png उदाहरण – एक रेंडर किया गया Word पेज PNG के रूप में सहेजा गया](/images/convert-docx-to-png-example.png)
 
-*Alt text: “convert docx to png example – a rendered Word page saved as PNG”* – यह alt एट्रिब्यूट प्राथमिक कीवर्ड के SEO आवश्यकता को पूरा करता है।
-
 ## सामान्य प्रश्न और किनारे के मामलों
 
 ### यदि दस्तावेज़ में एम्बेडेड फ़ॉन्ट्स हों तो क्या?

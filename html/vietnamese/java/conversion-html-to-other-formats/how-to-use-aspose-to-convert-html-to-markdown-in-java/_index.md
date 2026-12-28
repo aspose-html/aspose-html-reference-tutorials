@@ -170,8 +170,6 @@ Markdown tự nó không chứa CSS, nhưng Aspose có thể nhúng kiểu inlin
 
 ## Tổng Quan Hình Ảnh
 
-*Văn bản alt của hình ảnh chứa từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ---
 
 ## Mẹo Chuyên Nghiệp Để Trải Nghiệm Mượt Mà

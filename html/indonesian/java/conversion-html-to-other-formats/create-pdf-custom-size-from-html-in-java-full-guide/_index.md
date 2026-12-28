@@ -182,7 +182,7 @@ Kompilasi kelas, jalankan, dan buka `output.pdf`. Anda akan melihat HTML dirende
 - **DPI tidak sesuai harapan** – Periksa kembali bahwa Anda tidak menimpa resolusi di tahap selanjutnya dalam pipeline (misalnya, melalui post‑processor PDF).  
 
 ## Referensi visual
-Berikut adalah tangkapan layar cepat PDF yang dihasilkan (potret A5). Teks alt sengaja memuat kata kunci utama untuk keperluan SEO.
+Berikut adalah tangkapan layar cepat PDF yang dihasilkan (potret A5).
 
 ## Ringkasan: apa yang kami capai
 Kami **membuat program Java yang mengonversi HTML ke PDF**, secara eksplisit **menetapkan ukuran halaman khusus**, dan **meningkatkan DPI** untuk output yang lebih tajam. Solusi ini mandiri, hanya menggunakan Aspose.HTML, dan dapat dimasukkan ke proyek berbasis Maven mana pun.

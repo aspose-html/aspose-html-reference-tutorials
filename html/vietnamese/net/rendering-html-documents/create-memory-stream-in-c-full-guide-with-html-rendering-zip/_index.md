@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **What you’ll see:** Một file PNG tên `out.png` nằm trong `YOUR_DIRECTORY` trông giống hệt như trình duyệt sẽ render HTML, nhưng với kiểu bold‑italic mà chúng ta đã thiết lập trước đó.
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính để đáp ứng SEO.*
-
 ## Common Questions & Gotchas
 
 | Question | Answer |

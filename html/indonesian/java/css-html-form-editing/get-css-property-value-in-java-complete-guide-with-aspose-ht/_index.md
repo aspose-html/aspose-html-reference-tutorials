@@ -115,7 +115,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi proses menjadi lima langkah jelas. Setiap langkah memiliki H2 khusus yang berisi kata kunci utama, memastikan persyaratan SEO terpenuhi.
+Di bawah ini kami membagi proses menjadi lima langkah jelas.
 
 ### Langkah 1: Buat Dokumen HTML untuk **Get CSS Property Value**
 

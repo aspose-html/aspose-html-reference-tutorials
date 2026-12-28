@@ -189,8 +189,6 @@ J: Gunakan `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` sebe
 
 ## Gambaran visual
 
-*Alt text mencakup kata kunci utama untuk memenuhi persyaratan SEO.*
-
 ## Kesimpulan
 
 Kami telah membahas **cara mengompres pdf** saat mengonversi HTML ke PDF di Java, mendemonstrasikan alur kerja **convert html to pdf** dengan Aspose.HTML, dan menunjukkan **cara mengatur layar khusus** untuk tata letak yang ramah seluler. Potongan kode lengkap di atas siap dijalankan, dan penjelasan memberikan “mengapa” di balik setiap baris—sehingga Anda dapat menyesuaikan solusi ini untuk proyek Anda sendiri.

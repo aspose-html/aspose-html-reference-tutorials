@@ -226,8 +226,6 @@ Vous avez maintenant un utilitaire **retrieve library version** que vous pouvez 
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="Get assembly version workflow"}
 
-*Le texte alternatif de l'image contient le mot‑clé principal, satisfaisant le SEO.*
-
 ---
 
 ## Conclusion

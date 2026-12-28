@@ -197,8 +197,6 @@ Dopo aver eseguito il programma, troverai `rendered_page.png` nella cartella `ou
 
 ![Screenshot of the rendered PNG file showing the output of render html to image process](/images/rendered_page_example.png "render html to image example")
 
-*(Il testo alternativo utilizza la parola chiave principale per SEO.)*
-
 ## Domande Frequenti & Casi Limite
 
 - **E se la pagina contiene JavaScript?**  

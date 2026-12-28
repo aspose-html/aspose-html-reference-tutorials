@@ -95,8 +95,6 @@ class Program
 
 ![HTML에서 PDF를 만든 후 스타일이 적용된 PDF 출력](/images/styled-pdf.png)
 
-> *이미지 alt 텍스트에 주요 키워드가 포함되어 SEO 요구 사항을 충족합니다.*
-
 ## 문자열에서 HTML 로드하기
 
 파일 대신 문자열에서 HTML을 로드하는 이유는 무엇일까요? 실제 상황에서는 마크업이 서버에서 생성되거나 데이터베이스에서 가져오거나 사용자 입력으로 조합되는 경우가 많습니다. `HtmlDocument.Open(string, string)`을 사용하면 파일 시스템을 거치지 않고 해당 마크업을 직접 Aspose에 전달할 수 있습니다.

@@ -198,8 +198,6 @@ After running the program, you’ll find `rendered_page.png` inside the `output`
 
 ![Screenshot of the rendered PNG file showing the output of render html to image process](/images/rendered_page_example.png "render html to image example")
 
-*(Alt text uses the primary keyword for SEO.)*
-
 ## Common Questions & Edge Cases
 
 - **What if the page contains JavaScript?**  

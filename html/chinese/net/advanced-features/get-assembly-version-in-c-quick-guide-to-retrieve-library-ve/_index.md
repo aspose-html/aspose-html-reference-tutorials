@@ -221,8 +221,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="获取程序集版本工作流"}
 
-*图片的 alt 文本包含主要关键词，满足 SEO 要求。*
-
 ---
 
 ## 结论

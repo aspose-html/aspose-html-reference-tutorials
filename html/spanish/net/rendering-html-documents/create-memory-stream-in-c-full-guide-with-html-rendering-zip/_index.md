@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Lo que verás:** Un archivo PNG llamado `out.png` bajo `YOUR_DIRECTORY` que se ve exactamente como el navegador renderizaría el HTML, pero con el estilo negrita‑cursiva que establecimos antes.
 
-*El texto alternativo de la imagen incluye la palabra clave principal para satisfacer SEO.*
-
 ## Preguntas Frecuentes y Trucos
 
 | Pregunta | Respuesta |

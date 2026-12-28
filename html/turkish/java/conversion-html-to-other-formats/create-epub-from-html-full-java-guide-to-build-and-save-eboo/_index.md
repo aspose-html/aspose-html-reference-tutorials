@@ -83,8 +83,6 @@ The cover image will be used by most e‑readers as the book thumbnail. Make sur
 
 ![Örnek eKitabın Kapak Görseli – HTML'den EPUB Oluşturma](/images/epub-cover.png "HTML'den EPUB Oluşturma öğreticisi için kapak görseli")
 
-*Image alt text includes the primary keyword to help SEO.*
-
 ## Step 4 – Set Metadata (Title, Author, Language)
 
 Metadata is the information that appears in the reader’s library view. It’s also the data that search engines crawl when they index your EPUB.

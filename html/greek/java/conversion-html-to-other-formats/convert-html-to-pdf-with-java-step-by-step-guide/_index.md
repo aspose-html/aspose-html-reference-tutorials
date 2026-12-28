@@ -142,7 +142,7 @@ public class HtmlToPdfTutorial {
 
 ## Image Illustration  
 
-Below is a quick screenshot of the generated PDF (placeholder image). The **alt** attribute uses the primary keyword, helping both SEO and accessibility.
+Below is a quick screenshot of the generated PDF (placeholder image).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="παράδειγμα μετατροπής html σε pdf που δείχνει σελίδα A4 με περιθώρια">
 

@@ -175,8 +175,6 @@ ConvertHtmlToPdf(
 
 ![แผนภาพแสดงการไหลของเนื้อหา HTML ไปยัง Aspose.HTML, ถูกเรนเดอร์ด้วย TextOptions, และสุดท้ายบันทึกเป็น PDF ด้วยขนาดหน้าที่ระบุ](/images/set-pdf-page-size-diagram.png)
 
-*ข้อความแทนภาพรวมถึงคีย์เวิร์ดหลักเพื่อช่วย SEO.*
-
 ## สรุป
 
 เราได้เดินผ่านกระบวนการทั้งหมดเพื่อ **set pdf page size** เมื่อคุณ **convert html to pdf** ด้วย Aspose.HTML ใน C# คุณได้เรียนรู้วิธี **save html as pdf**, เปิดใช้งาน text hinting เพื่อให้ผลลัพธ์คมชัดขึ้น, และ **generate a4 pdf** ด้วยขนาดที่แม่นยำ เมธอดช่วยเหลือที่ใช้ซ้ำได้แสดงวิธีสะอาดในการทำ **c# html to pdf** ข้ามโปรเจกต์

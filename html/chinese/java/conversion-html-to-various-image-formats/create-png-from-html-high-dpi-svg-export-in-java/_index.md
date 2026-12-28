@@ -114,8 +114,6 @@ Aspose.HTML 支持多种光栅格式。由于我们的主要目标是 **how to e
 
 ![高 DPI PNG，由包含 SVG 的 HTML 生成 – create png from html 示例](/images/highdpi-example.png)
 
-*图像 alt 文本包含主要关键词，以满足 SEO 要求。*
-
 ---
 
 ## 常见问题

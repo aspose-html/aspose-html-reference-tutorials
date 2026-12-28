@@ -115,7 +115,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Implementación paso a paso
 
-A continuación desglosamos el proceso en cinco pasos claros. Cada paso tiene un H2 dedicado que contiene la palabra clave principal, cumpliendo con el requisito SEO.
+A continuación desglosamos el proceso en cinco pasos claros.
 
 ### Paso 1: Crear un documento HTML para **Obtener el valor de una propiedad CSS**
 

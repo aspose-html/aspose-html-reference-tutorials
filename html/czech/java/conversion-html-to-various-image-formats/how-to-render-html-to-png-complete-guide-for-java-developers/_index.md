@@ -150,8 +150,6 @@ public class JsExecution {
 
 Po spuštění programu vznikne PNG, který vypadá zhruba takto:
 
-*Alternativní text obrázku: “Ukázka snímku obrazovky renderování HTML”* – všimněte si, že primární klíčové slovo se nachází v atributu alt, což splňuje SEO požadavky pro obrázky.
-
 ## Běžné varianty a okrajové případy
 
 ### Renderování složitých stránek

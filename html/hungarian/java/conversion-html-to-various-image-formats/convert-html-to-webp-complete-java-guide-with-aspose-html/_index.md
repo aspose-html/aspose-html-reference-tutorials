@@ -136,8 +136,6 @@ A program futtatása létrehozza az `output.webp` fájlt a forrásfájl mellett.
 
 ![Képernyőkép egy HTML‑ből generált WebP képről – convert html to webp](/images/webp-sample.png "HTML‑t WebP‑re konvertálás")
 
-*(Image alt text includes the primary keyword for SEO.)*
-
 ## Hogyan szabályozhatja a képminőséget, amikor HTML‑t WebP‑ként ment?
 Különböző projekteknek eltérő sávszélesség‑korlátjaik vannak, ezért érdemes a 60‑95 közötti minőségi értékekkel kísérletezni. Az alacsonyabb értékek drámaian csökkentik a fájlméretet a vizuális hibák árán; a magasabb értékek megőrzik a részleteket, de növelik a bájtok számát. Kísérletezzen a 60‑95 tartományban, hogy megtalálja a legjobb egyensúlyt az adott felhasználási esethez, tesztelve mind a vizuális minőséget, mind a fájlméretet.
 

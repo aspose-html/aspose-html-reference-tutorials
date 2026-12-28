@@ -225,8 +225,6 @@ Dưới đây là một hình ảnh nhanh của bản xem trước PDF (file th�
 
 ![ví dụ xuất html](image.png "bản xem trước xuất html")
 
-*Văn bản thay thế bao gồm từ khóa chính để tuân thủ SEO.*
-
 ## Câu hỏi thường gặp & Lưu ý
 
 | Câu hỏi | Trả lời |

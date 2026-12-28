@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-*El texto alternativo incluye la palabra clave principal para satisfacer SEO.*
-
 ---
 
 ## Conclusión

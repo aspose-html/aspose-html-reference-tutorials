@@ -150,8 +150,6 @@ public class JsExecution {
 
 L’exécution du programme produira un PNG qui ressemble approximativement à ceci :
 
-*Texte alternatif de l’image : “how to render html example screenshot”* – notez que le mot‑clé principal apparaît dans l’attribut alt, satisfaisant le SEO pour les images.
-
 ## Variations courantes & cas limites
 
 ### Rendu de pages complexes

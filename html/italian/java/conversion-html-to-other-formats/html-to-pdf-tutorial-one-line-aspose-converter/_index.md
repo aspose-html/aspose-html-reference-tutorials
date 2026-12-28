@@ -219,8 +219,6 @@ public class ConvertHtmlToPdfOneLine {
 PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 ```
 
-*Il testo alternativo dell'immagine include la parola chiave principale, soddisfacendo la SEO.*
-
 ## Conclusione
 
 Hai appena completato un **html to pdf tutorial** che mostra il modo più semplice per **generate pdf from html** usando l'**Aspose HTML Converter**. Sfruttando il metodo a una riga `Converter.convert`, puoi **convert html file pdf** in pochi secondi, e ora comprendi **how to convert html** con impostazioni personalizzabili opzionali.

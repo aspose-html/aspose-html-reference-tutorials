@@ -82,8 +82,6 @@ L'immagine di copertina sarà usata dalla maggior parte degli e‑reader come mi
 
 ![Copertina dell'eBook di esempio – create EPUB from HTML](/images/epub-cover.png "Immagine di copertina per il tutorial create EPUB from HTML")
 
-*Il testo alt dell'immagine include la parola chiave principale per aiutare la SEO.*
-
 ## Passo 4 – Imposta i Metadati (Titolo, Autore, Lingua)
 
 I metadati sono le informazioni che appaiono nella vista della libreria del lettore. Sono anche i dati che i motori di ricerca analizzano quando indicizzano il tuo EPUB.

@@ -172,8 +172,6 @@ Le Markdown lui‑même ne supporte pas le CSS, mais Aspose peut intégrer les s
 
 ## Vue d’ensemble visuelle
 
-*Le texte alternatif de l’image contient le mot‑clé principal, répondant aux exigences SEO.*
-
 ---
 
 ## Astuces pro pour une expérience fluide

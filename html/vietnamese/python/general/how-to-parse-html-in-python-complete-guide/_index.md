@@ -228,8 +228,6 @@ Chạy script sẽ cho ra cùng kết quả như trước, nhưng bây giờ nó
 
 ![Sơ đồ luồng cách phân tích HTML cho thấy tải tệp → CSS selector → XPath contains → lấy thuộc tính href](how-to-parse-html-flow.png "Sơ đồ luồng cách phân tích HTML")
 
-*Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
-
 ---
 
 ## Kết Luận

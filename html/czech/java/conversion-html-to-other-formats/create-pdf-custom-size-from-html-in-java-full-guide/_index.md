@@ -182,7 +182,7 @@ Zkompilujte třídu, spusťte ji a otevřete `output.pdf`. Měli byste vidět HT
 - **Unexpected DPI** – Zkontrolujte, že později v pipeline (např. pomocí PDF post‑processoru) nepřepisujete rozlišení.  
 
 ## Vizuální reference
-Níže je rychlý snímek vygenerovaného PDF (A5 portrét). Alt text úmyslně obsahuje hlavní klíčové slovo pro SEO účely.
+Níže je rychlý snímek vygenerovaného PDF (A5 portrét).
 
 ## Shrnutí: co jsme dosáhli
 **Vytvořili jsme Java program, který převádí HTML na PDF**, explicitně **nastavuje vlastní velikost stránky** a **zvyšuje DPI** pro ostřejší výstup. Řešení je samostatné, používá pouze Aspose.HTML a lze jej vložit do libovolného Maven‑based projektu.

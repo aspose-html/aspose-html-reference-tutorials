@@ -219,8 +219,6 @@ python export_html.py
 
 ![html エクスポート例の出力](image.png "html エクスポートプレビュー")
 
-*Alt テキストには SEO 適合のための主要キーワードが含まれています。*
-
 ## よくある質問と落とし穴
 
 | Question | Answer |

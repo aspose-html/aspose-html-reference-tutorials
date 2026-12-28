@@ -222,8 +222,6 @@ Files.list(Paths.get("html_folder"))
 ด้านล่างเป็นภาพประกอบของหน้า PDF สุดท้าย (จำลอง mobile viewport).  
 ![ภาพหน้าจอของ PDF ที่สร้างจากการสาธิต create pdf from html แสดงเลย์เอาต์ขนาด iPhone]  
 
-*ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลักสำหรับ SEO.*
-
 ---
 
 ## Conclusion

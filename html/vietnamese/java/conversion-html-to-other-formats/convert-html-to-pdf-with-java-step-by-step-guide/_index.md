@@ -141,7 +141,7 @@ Sau khi chạy chương trình, bạn sẽ thấy `output.pdf` trong cùng thư 
 
 ## Minh hoạ hình ảnh  
 
-Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình placeholder). Thuộc tính **alt** sử dụng từ khóa chính, hỗ trợ SEO và khả năng truy cập.
+Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình placeholder).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="ví dụ chuyển đổi html sang pdf hiển thị trang A4 với lề">
 

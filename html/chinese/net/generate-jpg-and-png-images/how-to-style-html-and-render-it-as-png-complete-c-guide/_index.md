@@ -134,8 +134,6 @@ class Program
 
 ![展示粗斜体 Arial 文本渲染为 PNG 的 how to style html 示例](styled-html-example.png "how to style html")
 
-*图片的 alt 文本包含了主要关键词，以利于 SEO。*
-
 ## 常见问题 & 专业技巧
 
 | 问题 | 会发生什么 | 如何解决 |

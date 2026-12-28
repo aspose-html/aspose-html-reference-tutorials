@@ -228,8 +228,6 @@ if __name__ == "__main__":
 
 ![如何解析 HTML 的流程图，展示加载文件 → CSS 选择器 → XPath contains → 获取 href 属性](how-to-parse-html-flow.png "如何解析 HTML 的流程图")
 
-*Alt 文本包含主要关键词以满足 SEO。*
-
 ---
 
 ## 结论

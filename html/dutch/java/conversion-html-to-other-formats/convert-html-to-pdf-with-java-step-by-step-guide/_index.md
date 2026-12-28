@@ -141,7 +141,7 @@ Na het uitvoeren van het programma vind je `output.pdf` in dezelfde map die je h
 
 ## Illustratie  
 
-Hieronder een snelle screenshot van de gegenereerde PDF (placeholder‑afbeelding). Het **alt**‑attribuut gebruikt het primaire trefwoord, wat zowel SEO als toegankelijkheid ten goede komt.
+Hieronder een snelle screenshot van de gegenereerde PDF (placeholder‑afbeelding).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="voorbeeld van html naar pdf met A4-pagina en marges">
 

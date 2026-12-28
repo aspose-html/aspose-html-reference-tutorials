@@ -135,7 +135,7 @@ Save the following snippet as `catalog.html` in a folder called `YOUR_DIRECTORY`
 
 ## How to use Aspose HTML to load and filter the document
 
-This heading contains the **primary keyword** exactly where the SEO rules demand it. Below we break the process into bite‑size steps, each with its own sub‑heading that naturally incorporates a **secondary keyword**.
+Below we break the process into bite‑size steps, each with its own sub‑heading that naturally incorporates a **secondary keyword**.
 
 ### How to set up Aspose HTML for Java
 

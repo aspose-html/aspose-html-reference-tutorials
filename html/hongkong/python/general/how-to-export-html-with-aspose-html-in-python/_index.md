@@ -222,8 +222,6 @@ python export_html.py
 
 ![如何匯出 html 範例輸出](image.png "如何匯出 html 預覽")
 
-*Alt 文字包含主要關鍵字，以符合 SEO 規範。*
-
 ## 常見問題與注意事項
 
 | Question | Answer |

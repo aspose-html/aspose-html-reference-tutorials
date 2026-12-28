@@ -264,8 +264,6 @@ Sự thay đổi nhỏ này thường giải quyết “how to get favicon” tr
 
 ![Sơ đồ mô tả luồng cách lấy favicon từ một website – tải HTML, phân tích thẻ link, trích xuất href, tùy chọn tải xuống](how-to-get-favicon-diagram.png "luồng cách lấy favicon")
 
-*Văn bản alt của hình ảnh chứa từ khóa chính, đáp ứng SEO cho hình ảnh.*
-
 ## Kết luận  
 
 Chúng tôi đã đi qua **how to get favicon** từng bước: tải HTML từ một URL,

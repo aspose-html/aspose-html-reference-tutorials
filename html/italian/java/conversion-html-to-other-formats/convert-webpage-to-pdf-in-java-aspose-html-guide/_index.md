@@ -94,7 +94,7 @@ Creeremo una piccola classe Java che recupera `https://example.com`, applica imp
 
 ## Implementazione Passo‑per‑Passo
 
-Di seguito suddividiamo la soluzione in passaggi logici. Ogni passaggio è racchiuso in un'intestazione H2, e almeno un H2 contiene la **parola chiave primaria** per soddisfare la SEO.
+Di seguito suddividiamo la soluzione in passaggi logici.
 
 ### 1. Configura il Progetto e Aggiungi la Dipendenza Aspose.HTML
 

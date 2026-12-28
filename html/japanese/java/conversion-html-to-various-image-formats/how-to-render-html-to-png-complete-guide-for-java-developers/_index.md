@@ -147,8 +147,6 @@ public class JsExecution {
 
 プログラムを実行すると、概ね以下のような PNG が生成されます。
 
-*Image alt text: “HTML をレンダリングした例のスクリーンショット”* – 主要キーワードが alt 属性に含まれているため、画像の SEO が向上します。
-
 ## Common Variations & Edge Cases
 
 ### Rendering Complex Pages

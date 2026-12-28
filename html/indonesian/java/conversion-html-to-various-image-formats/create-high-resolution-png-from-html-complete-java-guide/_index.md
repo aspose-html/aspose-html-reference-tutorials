@@ -271,8 +271,6 @@ Sekarang Anda tahu **how to set png resolution** dan dapat dengan andal **export
 * **Integrate with a web service** – ekspos konversi sebagai endpoint REST, memungkinkan klien mengunggah HTML dan menerima PNG resolusi tinggi secara langsung.  
 * **Explore PDF generation** – Aspose.HTML juga memungkinkan Anda **convert html to pdf** dengan kontrol DPI yang sama, berguna untuk laporan yang dapat dicetak.  
 
-Setiap topik ini secara alami menggabungkan kata kunci sekunder kami—**convert html to png**, **export html as png**, dan **how to set png resolution**—sehingga Anda tetap mempertahankan momentum SEO sambil memperluas keahlian.
-
 ---
 
 ## Kesimpulan

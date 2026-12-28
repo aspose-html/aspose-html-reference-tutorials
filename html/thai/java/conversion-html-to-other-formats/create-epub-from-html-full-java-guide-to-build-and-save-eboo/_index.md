@@ -80,8 +80,6 @@ public class HtmlToEpub {
 
 ![หน้าปกของ eBook ตัวอย่าง – create EPUB from HTML](/images/epub-cover.png "Cover image for create EPUB from HTML tutorial")
 
-*ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลักเพื่อช่วย SEO.*
-
 ## ขั้นตอนที่ 4 – ตั้งค่าเมตาดาต้า (หัวเรื่อง, ผู้เขียน, ภาษา)
 
 เมตาดาต้าเป็นข้อมูลที่ปรากฏในมุมมองไลบรารีของผู้อ่าน อีกทั้งเป็นข้อมูลที่เครื่องมือค้นหาใช้เมื่อทำดัชนี EPUB ของคุณ

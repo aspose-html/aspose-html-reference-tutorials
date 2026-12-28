@@ -95,8 +95,6 @@ class Program
 
 ![创建 PDF（来自 HTML）后的已样式 PDF 输出](/images/styled-pdf.png)
 
-> *图片 alt 文本包含主要关键词，满足 SEO 要求。*
-
 ## 从字符串加载 HTML
 
 为什么要从字符串而不是文件加载 HTML？在许多实际场景中，标记是由服务器生成、从数据库取出或由用户输入拼装而成的。使用 `HtmlDocument.Open(string, string)` 可以直接将这些标记喂给 Aspose，而无需触碰文件系统。

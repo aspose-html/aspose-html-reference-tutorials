@@ -224,8 +224,6 @@ Bây giờ bạn đã có một tiện ích **truy xuất phiên bản thư vi�
 
 ![Sơ đồ mô tả các bước để lấy phiên bản assembly trong C#](/images/get-assembly-version-diagram.png){: .align-center alt="Quy trình lấy phiên bản assembly"}
 
-*Văn bản alt của hình ảnh chứa từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ---
 
 ## Kết Luận

@@ -133,7 +133,7 @@ Aşağıdaki snippet'i `catalog.html` adıyla `YOUR_DIRECTORY` klasörüne kayde
 
 ## Aspose HTML ile belgeyi yükleme ve filtreleme
 
-Bu başlık, **primary keyword** tam olarak SEO kurallarının istediği yerde içerir. Aşağıda süreci, doğal olarak **secondary keyword** içeren alt‑başlıklarla adım adım bölüyoruz.
+Aşağıda süreci, doğal olarak **secondary keyword** içeren alt‑başlıklarla adım adım bölüyoruz.
 
 ### Aspose HTML for Java nasıl kurulur
 

@@ -228,8 +228,6 @@ Ejecutar el script produce la misma salida que antes, pero ahora está ordenadam
 
 ![Diagrama de flujo de cómo analizar HTML mostrando cargar archivo → selector CSS → XPath contains → obtener atributo href](how-to-parse-html-flow.png "How to parse HTML flow diagram")
 
-*El texto alternativo incluye la palabra clave principal para satisfacer SEO.*
-
 ---
 
 ## Conclusión

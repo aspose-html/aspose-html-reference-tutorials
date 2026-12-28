@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **What you’ll see:** Plik PNG o nazwie `out.png` w katalogu `YOUR_DIRECTORY`, który wygląda dokładnie tak, jak przeglądarka renderowałaby HTML, ale z wcześniej ustawionym stylem pogrubienie‑pochylenie.
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe w celu spełnienia wymagań SEO.*
-
 ## Częste pytania i pułapki
 
 | Question | Answer |

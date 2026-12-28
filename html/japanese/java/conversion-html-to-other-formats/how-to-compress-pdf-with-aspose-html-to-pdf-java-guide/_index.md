@@ -187,8 +187,6 @@ A: `convert` を呼び出す前に `PdfConversionOptions.setPdfACompliance(PdfAC
 
 ## ビジュアル概要
 
-*Alt テキストには SEO 要件を満たすための主要キーワードが含まれています。*
-
 ## 結論
 
 本稿では、Java で HTML を PDF に変換しながら **how to compress pdf** ファイルを圧縮する方法、Aspose.HTML を用いた **convert html to pdf** ワークフロー、そしてモバイルフレンドリーなレイアウトのために **set custom screen** の寸法を設定する方法を解説しました。上記の完全なコードスニペットはすぐに実行可能で、各行の背後にある「なぜ」を説明しているため、独自のプロジェクトに応用できます。

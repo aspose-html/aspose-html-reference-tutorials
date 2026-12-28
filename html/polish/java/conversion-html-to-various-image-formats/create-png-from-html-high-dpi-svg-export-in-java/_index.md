@@ -126,8 +126,6 @@ Otwórz wygenerowany plik w dowolnym **image viewer**. Powinieneś zobaczyć wyr
 
 ![High‑DPI PNG wygenerowany z HTML zawierającego SVG – create png from html example](/images/highdpi-example.png)
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Frequently Asked Questions

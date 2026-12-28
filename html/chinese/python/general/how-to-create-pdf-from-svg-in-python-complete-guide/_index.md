@@ -81,8 +81,6 @@ The conversion consists of three simple steps:
 
 ## 使用 Aspose.SVG for Python 从 SVG 创建 PDF
 
-此 H2 标题包含主要关键词 **create pdf from svg**, 满足 SEO 要求。
-
 ```python
 # step_01_load_svg.py
 import os

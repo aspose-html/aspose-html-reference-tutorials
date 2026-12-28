@@ -135,8 +135,6 @@ htmlDoc.Save(outputPath);
 
 Mở `styled.html` trong bất kỳ trình duyệt nào. Bạn sẽ thấy mọi đoạn văn bản được hiển thị **đậm và nghiêng** (trừ khi bị ghi đè bởi CSS cụ thể hơn). Nếu bạn thêm quy tắc cho `h1`, chỉ các tiêu đề đó sẽ hiển thị kiểu kết hợp.
 
-*Image alt text includes the primary keyword for SEO.*
-
 ## Ví dụ Hoạt động Đầy đủ
 
 Kết hợp mọi thứ lại, đây là chương trình hoàn chỉnh mà bạn có thể sao chép‑dán vào một ứng dụng console:

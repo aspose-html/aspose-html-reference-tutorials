@@ -94,7 +94,7 @@ Stworzymy małą klasę w Javie, która pobierze `https://example.com`, zastosuj
 
 ## Implementacja krok po kroku
 
-Poniżej dzielimy rozwiązanie na logiczne kroki. Każdy krok jest otoczony nagłówkiem H2, a przynajmniej jeden H2 zawiera **główne słowo kluczowe**, aby spełnić wymagania SEO.
+Poniżej dzielimy rozwiązanie na logiczne kroki.
 
 ### 1. Konfiguracja projektu i dodanie zależności Aspose.HTML
 

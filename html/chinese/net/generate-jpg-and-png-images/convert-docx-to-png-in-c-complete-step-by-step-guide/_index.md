@@ -111,8 +111,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Alt text: “convert docx to png example – a rendered Word page saved as PNG”* – 该 alt 属性满足主要关键词的 SEO 要求。
-
 ---
 
 ## 常见问题与边缘情况

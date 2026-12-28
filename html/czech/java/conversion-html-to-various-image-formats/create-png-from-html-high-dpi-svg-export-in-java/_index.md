@@ -115,8 +115,6 @@ Otevřete vygenerovaný soubor v libovolném prohlížeči obrázků. Měli byst
 
 ![High‑DPI PNG vygenerovaný z HTML obsahujícího SVG – příklad create png from html](/images/highdpi-example.png)
 
-*Text alt obrázku obsahuje primární klíčové slovo pro SEO.*
-
 ---
 
 ## Často kladené otázky

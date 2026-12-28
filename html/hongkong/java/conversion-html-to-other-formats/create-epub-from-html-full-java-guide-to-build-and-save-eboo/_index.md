@@ -80,8 +80,6 @@ public class HtmlToEpub {
 
 ![樣本電子書封面 – create EPUB from HTML](/images/epub-cover.png "create EPUB from HTML 教程的封面圖片")
 
-*圖片的 alt 文字包含主要關鍵字，有助於 SEO。*
-
 ## 步驟 4 – 設定中繼資料（標題、作者、語言）
 
 中繼資料是顯示在閱讀器圖書館視圖中的資訊，同時也是搜尋引擎在索引你的 EPUB 時會抓取的資料。

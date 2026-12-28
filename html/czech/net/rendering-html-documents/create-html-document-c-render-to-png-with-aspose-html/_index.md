@@ -97,8 +97,6 @@ imageRenderer.Render();
 
 > **Co uvidíte:** Po tomto volání `imageRenderer` obsahuje bitmapovou reprezentaci HTML. Můžete ji prohlédnout, upravit nebo přímo zapsat do proudu.
 
-*Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
-
 ## Krok 5 – Uložení vykresleného obrázku  
 
 Poslední část skládačky je uložení bitmapy na disk. Zde vstupuje do hry **save rendered image**.

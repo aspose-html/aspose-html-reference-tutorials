@@ -177,8 +177,6 @@ Pokud jsou počty nula, zkontrolujte syntaxi selektoru a skutečný obsah HTML.
 
 ## Bonus: Vizualizace (obrázek)
 
-*Alt text obsahuje primární klíčové slovo, čímž splňuje SEO požadavky na obrázky.*
-
 ---
 
 ## Závěr

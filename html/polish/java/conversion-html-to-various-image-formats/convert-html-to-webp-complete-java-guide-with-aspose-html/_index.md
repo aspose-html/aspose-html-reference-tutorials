@@ -134,8 +134,6 @@ Uruchomienie programu tworzy `output.webp` obok pliku źródłowego. Otwórz go 
 
 ![Zrzut ekranu obrazu WebP wygenerowanego z HTML – konwersja html do webp](/images/webp-sample.png "konwersja html do webp")
 
-*(Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.)*
-
 ## Jak kontrolować jakość obrazu przy zapisie HTML jako WebP?
 Różne projekty mają różne ograniczenia przepustowości, więc możesz potrzebować eksperymentować z wartościami jakości od 60 do 95. Niższe wartości znacznie zmniejszają rozmiar pliku kosztem artefaktów wizualnych; wyższe wartości zachowują szczegóły, ale zwiększają liczbę bajtów. Eksperymentuj z wartościami w przedziale 60‑95, aby znaleźć najlepszy kompromis dla konkretnego zastosowania, testując zarówno jakość wizualną, jak i rozmiar pliku.
 
