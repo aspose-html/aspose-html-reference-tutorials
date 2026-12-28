@@ -46,10 +46,6 @@ title: Hoe iconen uit HTML te extraheren met Python – Complete gids
 url: /nl/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe icoontjes uit HTML te extraheren met Python – Complete gids
 
 Heb je je ooit afgevraagd **hoe je iconen** uit een webpagina kunt extraheren zonder een browser te openen? Misschien bouw je een site‑catalogus, een SEO‑audittool, of ben je gewoon nieuwsgierig naar die kleine favicons die in tabbladen verschijnen. Het goede nieuws is dat je het in een paar regels Python kunt doen—geen Selenium, geen headless Chrome, alleen een platte‑tekst HTML‑bestand.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

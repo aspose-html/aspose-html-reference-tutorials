@@ -56,10 +56,6 @@ url: /ja/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムPDFページサイズ：EPUBからPDFへのPDF保存オプションの指定
 
 ## はじめに
@@ -202,10 +198,3 @@ A: [Aspose.HTML フォーラム](https://forum.aspose.com/) で質問への回�
 - [Aspose.HTML for Java で PDF ページサイズを調整する](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Java で EPUB を PDF に変換する方法 – Aspose.HTML を使用](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose.HTML for Java で EPUB を PDF と画像に変換する](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

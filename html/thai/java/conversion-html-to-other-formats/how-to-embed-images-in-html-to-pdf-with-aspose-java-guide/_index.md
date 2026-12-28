@@ -21,10 +21,6 @@ title: วิธีฝังรูปภาพใน HTML ไปเป็น PDF
 url: /th/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพใน HTML ไปเป็น PDF ด้วย Aspose – คำแนะนำสำหรับ Java
 
 เคยสงสัย **วิธีฝังรูปภาพ** เมื่อคุณ แปลง HTML เป็น PDF ใน Java หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อ HTML ของพวกเขาอ้างอิงรูปภาพที่อยู่ภายใน JAR หรือบนเซิร์ฟเวอร์ส่วนตัว และการแปลงจะได้เพียงที่ว่างเปล่า ข่าวดีคือ? Aspose HTML for Java ให้คุณใส่ **custom resource handler** เพื่อให้รูปภาพ, CSS หรือสคริปต์ทุกอย่างสามารถแก้ไขได้ตามที่คุณต้องการ
@@ -270,8 +266,3 @@ public class CustomResourceHandler {
 ---  
 
 ![ตัวอย่างการฝังรูปภาพ](placeholder.png "การฝังรูปภาพในกระบวนการแปลง PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Jak povolit antialiasing při převodu HTML do PNG – krok za krokem
 url: /cs/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing při renderování HTML do PNG – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak povolit antialiasing**, když renderujete HTML do PNG? Možná jste zkusili rychlý snímek obrazovky a text vypadal zubatě, nebo linky byly trochu drsné na okrajích. To je častý problém, zejména když potřebujete ostrou grafiku pro zprávy nebo marketingové materiály. V tomto tutoriálu si projdeme čistý, připravený na produkci způsob, jak **renderovat HTML do PNG** s hladkými okraji, vlastními rozměry a jedním řádkem pro uložení.
@@ -281,7 +277,6 @@ Pokud narazíte na potíže nebo máte nápady na rozšíření, neváhejte zane
 
 ![Snímek obrazovky ukazující antialiasovaný PNG výstup z renderování HTML – jak povolit antialiasing](assets/antialiasing-demo.png "Jak povolit antialiasing při renderování HTML do PNG")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -289,8 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

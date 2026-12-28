@@ -22,10 +22,6 @@ title: วิธีอ่าน CSS ใน Java – จำลองหน้า�
 url: /th/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน CSS ใน Java – จำลองหน้าจอมือถือและทดสอบ Media Queries
 
 เคยสงสัย **วิธีอ่าน CSS** จากเอกสาร HTML ที่ทำงานอยู่ขณะจำลองว่าคุณกำลังใช้โทรศัพท์หรือไม่? บางทีคุณอาจกำลังปรับแบนเนอร์ฮีโร่แบบตอบสนองและต้องการตรวจสอบสีพื้นหลังที่ media query สร้างขึ้น ในบทเรียนนี้เราจะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ซึ่งทำให้คุณ **จำลองหน้าจอมือถือ**, **ตั้งค่า device pixel ratio**, **ดึงสไตล์ขององค์ประกอบ**, และ **ทดสอบ media queries**—ทั้งหมดด้วย Aspose HTML for Java.
@@ -188,8 +184,3 @@ public class SandboxTutorial {
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองดึงคุณสมบัติที่คำนวณอื่น ๆ (ขนาดฟอนต์, margin, ฯลฯ), วนลูปผ่านรายการ selector, หรือฝังตรรกะนี้ลงในชุดทดสอบ JUnit แบบเดียวกัน รูปแบบนี้ใช้ได้กับคอมโพเนนต์ตอบสนองใด ๆ ที่คุณต้องการตรวจสอบ
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและขอให้ media queries ของคุณทำงานตามที่ตั้งใจเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: كيفية إنشاء خيارات معالجة الموارد لتحمي
 url: /ar/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء خيارات معالجة الموارد لتحميل مستندات HTML الكبيرة في بايثون
 
 إذا كنت بحاجة إلى **إنشاء خيارات معالجة الموارد** لملف HTML ضخم، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. تحميل مستندات HTML الكبيرة يمكن أن يستهلك الذاكرة بسرعة أو يتجاوز حدود الاستدعاء المتكرر، ولكن من خلال تكوين الخيارات الصحيحة يمكنك الحفاظ على استقرار العملية وأدائها.
@@ -259,8 +255,3 @@ with FileStream(document_path, FileStream.READ) as stream:
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة بخطوة](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

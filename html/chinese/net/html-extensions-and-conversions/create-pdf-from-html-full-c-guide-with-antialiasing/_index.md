@@ -22,10 +22,6 @@ title: 从HTML创建PDF – 完整的C#指南（含抗锯齿）
 url: /zh/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PDF – 完整 C# 教程
 
 是否曾经需要**从 HTML 创建 PDF**，但不确定哪个库能提供清晰的文字和流畅的图形？你并不孤单。许多开发者在将网页转换为可打印的 PDF 时，都在努力保持布局、字体和图像质量。
@@ -298,8 +294,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 还有其他问题吗？欢迎留言，尝试各种选项，祝编码愉快！ 
 
 ![显示从 HTML 文件 → Aspose.HTML 引擎 → PDF 文件（create pdf from html）流程的图示](image-placeholder.png "创建 PDF 从 HTML 的转换流程")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

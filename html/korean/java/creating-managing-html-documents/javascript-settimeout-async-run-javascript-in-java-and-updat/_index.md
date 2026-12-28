@@ -23,10 +23,6 @@ title: 'javascript settimeout async: Java에서 JavaScript 실행 및 HTML 업�
 url: /ko/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – Java에서 JavaScript 실행 및 HTML 업데이트
 
 Java‑호스트 페이지 안에서 스크립트를 일시 중지해야 할 때 **javascript settimeout async**가 어떻게 동작하는지 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 *run javascript in java*를 시도하면서 동시에 **load html document java**를 수행하고, 시뮬레이션된 지연 후에 **update page content javascript**를 하려다 벽에 부딪히곤 합니다.  
@@ -211,8 +207,3 @@ try (ScriptEngine scriptEngine = new ScriptEngine()) {
 이 튜토리얼이 도움이 되었다면 공유하고, 댓글을 남기거나 Aspose.HTML 문서를 더 깊이 파고들어 보세요. 즐거운 코딩 되시고, 여러분의 async 스크립트가 언제나 제때 해결되길 바랍니다!  
 
 ![Java에서 javascript settimeout async 흐름을 나타낸 일러스트](/images/js-settimeout-async-java.png "javascript settimeout async 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

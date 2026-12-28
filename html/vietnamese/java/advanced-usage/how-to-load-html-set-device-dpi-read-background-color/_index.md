@@ -82,10 +82,6 @@ title: Cách chuyển đổi HTML sang PDF trong Java và đọc màu nền
 url: /vi/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PDF trong Java và đọc màu nền
 
 Nếu bạn cần **chuyển đổi HTML sang PDF trong Java** đồng thời kiểm tra các giá trị CSS một cách lập trình, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách tải một tệp HTML bằng Aspose.HTML, mô phỏng DPI thiết bị cụ thể, xác định kích thước màn hình ảo, và cuối cùng đọc màu nền đã tính toán của bất kỳ phần tử nào—hoàn hảo cho việc tạo PDF, tự động chụp màn hình, hoặc kiểm thử UI. Khi kết thúc, bạn sẽ có một đoạn mã Java sẵn sàng chạy để in ra giá trị màu nền chính xác.
@@ -256,11 +252,6 @@ A: Có, giấy phép thương mại của Aspose.HTML loại bỏ giới hạn �
 **Kiểm tra với:** Aspose.HTML for Java 23.9  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -270,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Chuyển đổi Html sang Pdf trong Java Đặt kích thước trang PDF và độ phân giải](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

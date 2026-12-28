@@ -29,10 +29,6 @@ title: How to Use SaveOptions in Python – Trim HTML Pages
 url: /python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SaveOptions in Python – Trim HTML Pages
 
 Ever wondered **how to use SaveOptions** to shrink a massive HTML file without breaking anything? You're not the only one. When you pull in a page that includes dozens of nested resources—think CSS, JS, or even other HTML snippets—your output can balloon out of control.  
@@ -227,14 +223,8 @@ We’ve covered the entire lifecycle of trimming an HTML page in Python: **how t
 
 Give it a spin, experiment with different `max_handling_depth` values, and let the trimmed pages do the heavy lifting for you. If you hit any snags, drop a comment below—happy coding!
 
-
 ## Related Tutorials
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

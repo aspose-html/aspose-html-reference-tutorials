@@ -49,10 +49,6 @@ title: 如何使用 Aspose.HTML 在 Java 中从 HTML 创建 PDF/A
 url: /zh/java/conversion-html-to-other-formats/aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML PDF/A 教程 – 将 HTML 转换为 PDF/A‑2b（Java）
 
 Ever wondered how to turn a plain HTML invoice into a PDF/A‑2b file that passes archival checks? You’re not the only one. In this **aspose html pdfa tutorial** we’ll walk through the exact steps you need, from setting up the environment to verifying compliance, all with ready‑to‑run Java code. **How to create PDF/A** from HTML is a common requirement for long‑term document storage, and this guide shows you a production‑ready way to achieve it.
@@ -318,10 +314,3 @@ Aspose.HTML 支持 **30+ 输入格式**，并能生成最大 **2 GB** 的 PDF/
 - [将 HTML 转换为 PDF Java – 在 Aspose.HTML 中配置环境](/html/java/configuring-environment/)
 - [如何将 HTML 转换为 PDF Java – 使用 Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何将 HTML 转换为 PDF Java - 使用 Aspose.HTML 设置页面边距](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

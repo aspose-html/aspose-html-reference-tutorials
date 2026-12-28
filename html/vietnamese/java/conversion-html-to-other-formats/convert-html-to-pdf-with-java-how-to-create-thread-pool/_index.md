@@ -66,10 +66,6 @@ title: Cách tạo thread pool java để chuyển đổi HTML sang PDF
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo thread pool java để chuyển đổi HTML sang PDF
 
 Nếu bạn cần **convert html to pdf** trên một máy chủ xử lý hàng chục tài liệu cùng lúc, bạn sẽ muốn một giải pháp mở rộng mà không làm cạn kiệt bộ nhớ. Hướng dẫn này cho bạn cách **create thread pool java** bằng cách sử dụng `ExecutorService` tiêu chuẩn, cung cấp cho nó danh sách các tệp HTML, và tắt executor một cách sạch sẽ sau khi mọi chuyển đổi hoàn thành. Bạn cũng sẽ thấy cách Aspose HTML for Java xử lý chuyển đổi HTML‑to‑PDF hàng loạt với độ chính xác cao.
@@ -293,11 +289,3 @@ All conversions completed.
 - [Hướng dẫn Fixed Thread Pool song song chuyển đổi Html sang Pdf trong Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Chuyển đổi Html sang Pdf với Fixed Thread Pool Java từng bước](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Tạo Fixed Thread Pool cho chuyển đổi Html sang Pdf song song](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan zipeljünk HTML-t C#-ban – Teljes útmutató ZIP archívum létr
 url: /hu/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zipeljünk HTML-t C#-ban – Teljes útmutató ZIP archívum létrehozásához
 
 Valaha is elgondolkodtál már azon, **hogyan zipeljünk HTML** fájlokat közvetlenül a C# alkalmazásodból anélkül, hogy előbb ki kellene nyerned őket? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy HTML oldalt kell egyetlen hordozható csomagban szállítani a képekkel, CSS-sel és szkriptekkel együtt. A jó hír? Néhány kódsorral pontosan ezt megteheted – a **how to zip HTML** egyszerű feladat lesz.
@@ -243,8 +239,3 @@ A: A beépített `ZipArchive` nem támogat titkosítást. Ehhez egy harmadik‑f
 Most már egy teljes, production‑ready megoldással rendelkezel a **how to zip HTML** C#-ban. Egy egyedi `ResourceHandler` használatával **c# create zip archive**, **save html as zip**, és elérheted a **optimális zip tömörítést** anélkül, hogy a fájlrendszert többször érintenéd. A minta elég rugalmas ahhoz, hogy többoldalas weboldalakat, szelektív kizárásokat és egyedi elnevezési sémákat kezeljen – csak finomhangold a handler logikát.
 
 Készen állsz a következő lépésre
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Thay đổi văn bản phần tử trong HTML bằng Python – hướng 
 url: /vi/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi nội dung phần tử trong HTML bằng Python – hướng dẫn chi tiết
 
 Nếu bạn cần **thay đổi nội dung phần tử** trong một tài liệu HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Python. Dù bạn đang sửa thẻ `<title>` cũ kỹ hay cập nhật bất kỳ phần tử nào khác, bạn sẽ học cách **tải tệp HTML**, chỉnh sửa nội dung và **cập nhật tiêu đề HTML** (hoặc bất kỳ phần tử nào) một cách an toàn.
@@ -222,8 +218,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

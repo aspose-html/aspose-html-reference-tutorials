@@ -65,10 +65,6 @@ title: Lấy kiểu đã tính toán trong Java – Gỡ lỗi CSS Grid với As
 url: /vi/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Computed Style trong Java – Gỡ lỗi CSS Grid với Aspose.HTML
 
 Bạn đã bao giờ cần **get computed style** của một phần tử CSS Grid khi đang gỡ lỗi bố cục chưa? Đó là một điểm khó khăn phổ biến—đặc biệt khi công cụ dev của trình duyệt không đủ cho các kiểm tra tự động. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tải tài liệu HTML, lấy một phần tử theo ID và cuối cùng hiển thị các đường lưới, khoảng cách và vị trí ngay trong console của bạn.
@@ -277,8 +273,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Thêm CSS – CSS Nội tuyến vào Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cách Chỉnh sửa Cây Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cách Chỉnh sửa CSS - Chỉnh sửa CSS Ngoại vi Nâng cao với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

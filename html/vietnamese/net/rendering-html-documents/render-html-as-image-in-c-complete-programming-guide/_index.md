@@ -23,10 +23,6 @@ title: Chuyển đổi HTML thành hình ảnh trong C# – Hướng dẫn lập
 url: /vi/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML as Image in C# – Complete Programming Guide
 
 Bạn đã bao giờ cần **render html as image** nhưng không chắc nên chọn thư viện nào? Bạn không phải là người duy nhất—nhiều lập trình viên gặp khó khăn khi cần tạo thumbnail cho một trang web, xem trước PDF, hoặc banner email được tạo ngay lập tức.  
@@ -277,8 +273,3 @@ Chúng ta vừa trình bày cách **render html as image** bằng Aspose.HTML, b
 - Chơi với `ImageRenderingOptions.BackgroundColor` để tạo ảnh với nền tùy chỉnh.  
 
 Nếu gặp bất kỳ vấn đề nào—như thiếu phông chữ hoặc tài nguyên bên ngoài—hãy quay lại phần “Common Questions” hoặc để lại bình luận bên dưới. Chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

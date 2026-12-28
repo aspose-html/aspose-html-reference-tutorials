@@ -65,10 +65,6 @@ url: /ja/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webページのロード（Java） – Aspose.HTML を使用した URL からの HTML ドキュメントのロード
 
 ## はじめに
@@ -203,15 +199,8 @@ A: Aspose コミュニティフォーラムで迅速なサポートが受けら�
 **テスト環境:** Aspose.HTML for Java 24.10  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.HTML for Java でファイルから HTML ドキュメントをロード](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java でストリームから HTML ドキュメントをロード](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java でドキュメントロードイベントを処理](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -26,10 +26,6 @@ title: Ustaw nagłówek autoryzacji w Javie – Kompletny przewodnik ładowania 
 url: /pl/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw nagłówek autoryzacji – Ładowanie HTML z URL przy użyciu Aspose.HTML
 
 Czy kiedykolwiek potrzebowałeś **ustawić nagłówek autoryzacji** przy pobieraniu chronionej strony internetowej w Javie? Być może pobierasz raport z wewnętrznego API lub skrobiesz pulpit, który może odblokować tylko Twój token usługowy. Dobrą wiadomością jest to, że nie musisz składać niskopoziomowego kodu `HttpURLConnection`. Dzięki Aspose.HTML możesz dołączyć własne nagłówki HTTP — *w tym* niezwykle ważny nagłówek `Authorization` — bezpośrednio do ładowarki dokumentu.
@@ -210,8 +206,3 @@ Teraz wiesz, jak **ustawić nagłówek autoryzacji**, **ustawić nagłówek acce
 Następnie możesz chcieć **dodawać nagłówki HTTP w Java** dla żądań POST, parsować pobrany DOM lub zintegrować ten fragment kodu z większym frameworkiem do web‑scrapingu. Cokolwiek wybierzesz, wzorzec pozostaje ten sam: zbuduj mapę nagłówków, dołącz ją za pomocą `HTMLDocumentLoadOptions` i pozwól Aspose.HTML wykonać ciężką pracę.
 
 Szczęśliwego kodowania i niech Twoje wywołania HTTP zawsze zwracają potrzebne dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Nonaktifkan Gambar Eksternal Saat Merender Halaman Web ke PNG di Java
 url: /id/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nonaktifkan Gambar Eksternal Saat Merender Halaman Web ke PNG dalam Java
 
 Pernah perlu **menonaktifkan gambar eksternal** saat Anda merender halaman web ke PNG dalam Java? Mungkin Anda sedang membangun layanan thumbnail yang harus tetap terisolasi dari internet publik, atau Anda hanya ingin memastikan tidak ada gambar pihak ketiga yang bocor selama konversi. Bagaimanapun, Anda berada di tempat yang tepat.
@@ -262,8 +258,3 @@ Selamat coding, dan jangan lupa bagikan kisah sukses Anda di kolom komentar!
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

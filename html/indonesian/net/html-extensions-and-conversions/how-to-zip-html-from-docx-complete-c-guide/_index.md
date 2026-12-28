@@ -26,10 +26,6 @@ title: Cara Mengompres HTML dari DOCX – Panduan Lengkap C#
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML dari DOCX – Panduan Lengkap C# 
 
 Pernah bertanya-tanya **how to zip html** yang Anda hasilkan dari dokumen Word? Mungkin Anda membutuhkan satu arsip untuk dikirim ke klien atau disimpan di cloud, dan Anda tidak ingin folder penuh file terpisah. Dalam tutorial ini kami akan membahas cara mengonversi file .docx ke HTML, mengemas hasilnya ke dalam file ZIP, dan kemudian merender dokumen yang sama ke gambar PNG dengan ukuran khusus dan teks tebal. Sepanjang jalan kami juga akan membahas *convert docx to html*, *set image size*, *export word to png*, dan *how to set bold font*—semua dalam satu contoh yang kohesif.
@@ -289,8 +285,3 @@ Tentu saja. Aspose.Words bersifat lintas‑platform; pastikan Anda memiliki runt
 | `OutOfMemoryException` selama render PNG | Dokumen sangat besar atau dimensi gambar sangat besar | Kurangi `Width`/`Height` atau render halaman secara individual (`ImageRenderer.Render(pageIndex)`). |
 | ZIP berisi folder `document_files` kosong | `MyResourceHandler` mengembalikan nama file berbeda atau melempar pengecualian | Pastikan `ResourceSaving` tidak membatalkan penyimpanan (`args.Cancel = false`). |
 | Text not bold in PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 渲染 HTML（Java）：将长页面转换为 PNG
 url: /zh/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染 HTML Java – 将长页面转换为 PNG
 
 是否曾经需要**渲染 HTML Java**并得到一张清晰的 PNG 文件，但页面却无限延伸？当你有一份长报告、发票列表或需要截图用于邮件或归档的滚动博客文章时，这是一种常见的困扰。  
@@ -218,8 +214,3 @@ A: 渲染器会将内容缩放以适应指定宽度，保持宽高比。如果�
 ## 总结
 
 我们刚刚**渲染 HTML Java**为 PNG 图像，将长页面切割为可管理的块，并介绍了最常用的调整方法。无论你是为 CMS 生成缩略图
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 如何在 C# 中壓縮 HTML – 自訂資源處理程式指南
 url: /zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中壓縮 HTML – 自訂資源處理程式指南
 
 有沒有想過 **如何直接在 C# 程式碼中壓縮 HTML**，而不必先把檔案寫到磁碟？你並不孤單。許多開發者在需要將 HTML 頁面與其 CSS、圖片、字型等資源一起打包成離線可用的檔案時，往往會卡在必須自行編寫臨時檔案系統程式碼，結果很快變成難以維護的惡夢。
@@ -238,8 +234,3 @@ namespace ZipHtmlDemo
 ## 常見變形與邊緣案例
 
 | 情況
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

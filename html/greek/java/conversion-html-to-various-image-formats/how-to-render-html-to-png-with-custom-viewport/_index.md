@@ -26,10 +26,6 @@ title: Πώς να αποδώσετε HTML σε PNG με προσαρμοσμέ�
 url: /el/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε html σε PNG με προσαρμοσμένο viewport
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε html** και να αποκτήσετε ένα pixel‑perfect PNG για σχεδίαση mobile‑first; Δεν είστε οι μόνοι. Είτε δημιουργείτε αυτοματοποιημένες δοκιμές οπτικής παλινδρόμησης, είτε παράγετε μικρογραφίες για ένα CMS, είτε απλώς χρειάζεστε μια γρήγορη λήψη στιγμιότυπου μιας ανταποκρινόμενης σελίδας, η δυνατότητα **μετατροπής html σε png** επί τόπου είναι πραγματικός ενισχυτής παραγωγικότητας.
@@ -154,8 +150,3 @@ public class SandboxExample {
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αποδώσετε PDF αντί για PNG, ή πειραματιστείτε με CSS media queries για λήψη τόσο πορτραίτου όσο και τοπίου. Οι ίδιες μηχανισμοί sandbox ισχύουν, οπότε είστε ήδη έτοιμοι για μια ολόκληρη σειρά εργασιών δημιουργίας εικόνων.
 
 Αν αντιμετωπίσετε πρόβλημα, ελέγξτε ξανά ότι χρησιμοποιείτε τις πιο πρόσφατες JAR του Aspose.HTML και ότι η Java runtime σας ταιριάζει με τις απαιτήσεις της βιβλιοθήκης. Καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

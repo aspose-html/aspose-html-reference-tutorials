@@ -23,10 +23,6 @@ title: så här tar du en skärmdump av en webbsida med Aspose HTML – Java‑g
 url: /sv/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man tar en skärmdump av en webbsida med Aspose HTML – Java‑guide
 
 Har du någonsin funderat **hur man tar en skärmdump** av en dynamisk webbsida utan att öppna en webbläsare? Du är inte ensam. I många projekt—testning, övervakning eller arkivering av innehåll—behövs ett pålitligt sätt att omvandla HTML till en bitmap‑fil. Den goda nyheten? Aspose.HTML för Java gör det till en barnlek.
@@ -161,8 +157,3 @@ Känn dig fri att experimentera: ändra DPI för tryckkvalitet, byt PNG mot JPEG
 Har du frågor om **how to convert html** i andra miljöer, eller behöver hjälp med autentiseringsknep? Lämna en kommentar nedan, och lycka till med kodandet!  
 
 ![hur man tar en skärmdump av en webbsida med Aspose HTML Java](https://example.com/assets/screenshot-demo.png "hur man tar en skärmdump av en webbsida med Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

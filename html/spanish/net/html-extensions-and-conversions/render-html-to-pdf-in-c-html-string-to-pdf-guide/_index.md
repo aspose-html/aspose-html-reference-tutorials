@@ -31,10 +31,6 @@ title: Renderizar HTML a PDF en C# – guía de cadena HTML a PDF
 url: /es/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF in C# – Full Walkthrough
 
 ¿Alguna vez necesitaste **renderizar HTML a PDF** a partir de una cadena pero no querías tocar el sistema de archivos? No estás solo. En muchos escenarios de micro‑servicios o server‑less tienes que producir un PDF **sin crear nunca un archivo físico**, y ahí es donde un **manejador de recursos personalizado** se vuelve un salvavidas.
@@ -282,17 +278,10 @@ R: Proporciona una URI base al llamar a `Open`, por ejemplo `doc.Open(html, new 
 
 **
 
-
 ## What Should You Learn Next?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

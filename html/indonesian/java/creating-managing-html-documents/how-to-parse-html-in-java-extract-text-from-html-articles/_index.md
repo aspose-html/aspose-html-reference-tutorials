@@ -24,10 +24,6 @@ title: Cara Mengurai HTML di Java – Mengekstrak Teks dari Artikel HTML
 url: /id/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mem‑Parse HTML di Java – Mengekstrak Teks dari Artikel HTML
 
 Pernah bertanya‑tanya **cara mem‑parse HTML** ketika Anda membutuhkan teks artikel mentah untuk pipeline data atau audit konten cepat? Anda tidak sendirian—para pengembang terus‑menerus menemui kesulitan saat membaca file HTML, mengambil artikel utama, dan mengubahnya menjadi teks biasa.  
@@ -246,8 +242,3 @@ Dengan pola ini Anda kini dapat memasukkan isi artikel ke dalam indeks pencarian
 Masih ada pertanyaan tentang **read html file java** atau butuh bantuan meng‑scale solusi? Tinggalkan komentar di bawah, dan selamat mem‑parse! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

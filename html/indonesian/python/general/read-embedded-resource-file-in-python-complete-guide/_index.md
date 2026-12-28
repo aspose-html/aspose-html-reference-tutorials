@@ -75,10 +75,6 @@ title: Membaca File Sumber Daya Tersemat di Python – Panduan Lengkap
 url: /id/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca File Sumber Daya Tersemat di Python – Panduan Lengkap
 
 Pernahkah Anda perlu **membaca file sumber daya tersemat** di Python tetapi tidak yakin modul mana yang harus digunakan? Anda tidak sendirian. Baik Anda mengemas lisensi, gambar, atau file data kecil di dalam wheel Anda, mengekstrak sumber daya tersebut saat runtime dapat terasa seperti memecahkan teka-teki.  
@@ -310,14 +306,8 @@ Masih ada pertanyaan tentang sumber daya tersemat atau lisensi? Tinggalkan komen
 
 ![Diagram contoh membaca file sumber daya tersemat](read-embedded-resource.png "Diagram yang menunjukkan alur membaca file sumber daya tersemat di Python")
 
-
 ## Tutorial Terkait
 
 - [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

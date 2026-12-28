@@ -50,10 +50,6 @@ title: HTML लोडिंग के लिए C# में कस्टम र
 url: /hi/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML लोडिंग के लिए C# में कस्टम रिसोर्स हैंडलर बनाएं
 
 यदि आपको **कस्टम रिसोर्स हैंडलर** HTML फ़ाइलों के लिए बनाना है, तो यह गाइड आपको ठीक‑ठीक दिखाएगा। आप सीखेंगे कि कैसे HTML दस्तावेज़ लोड करते समय इमेज, CSS और अन्य एसेट्स को इंटरसेप्ट किया जाए, `HTMLLoadOptions` और मेमोरी‑आधारित स्ट्रीम का उपयोग करके।
@@ -292,8 +288,3 @@ All resources processed.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

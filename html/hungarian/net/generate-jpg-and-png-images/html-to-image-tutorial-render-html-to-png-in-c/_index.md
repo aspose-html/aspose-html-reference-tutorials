@@ -23,10 +23,6 @@ title: HTML képre konvertálás útmutató – HTML renderelése PNG-be C#-ban
 url: /hu/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑kép oktató – HTML renderelése PNG‑ként C#‑ban
 
 Valaha is elgondolkodtál azon, hogyan lehet egy HTML‑darabot éles PNG‑fájllá alakítani böngésző megnyitása nélkül? Nem vagy egyedül. Ebben a **html to image tutorial** lépésről lépésre végigvezetünk a **render html to png**, **save html as image**, és még a **save bitmap as png** folyamatokon, az Aspose.HTML könyvtár használatával C#‑ban.  
@@ -246,8 +242,3 @@ A következő lépéseket érdemes felfedezni:
 - **Haladó stílusozás** – külső CSS, SVG grafikák vagy akár JavaScript‑vezérelt animációk beépítése (az Aspose korlátozott szkriptelést támogat).  
 
 Nyugodtan módosítsd az `ImageRenderingOptions`‑t a projekted igényei szerint, és ne habozz kommentet írni, ha elakadsz. Boldog kódolást, és élvezd a HTML‑kép konvertálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

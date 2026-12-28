@@ -25,10 +25,6 @@ title: Как рендерить HTML в PNG с пользовательским
 url: /ru/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отрендерить HTML в PNG с пользовательским viewport
 
 Когда‑нибудь задавались вопросом **как отрендерить html** и получить пиксельно‑точный PNG для mobile‑first дизайна? Вы не одиноки. Независимо от того, создаёте ли вы автоматизированные визуальные регрессионные тесты, генерируете миниатюры для CMS или просто нуждаетесь в быстром снимке откликающейся страницы, возможность **конвертировать html в png** «на лету» действительно повышает продуктивность.
@@ -153,8 +149,3 @@ public class SandboxExample {
 Готовы к следующему вызову? Попробуйте отрендерить PDF вместо PNG или поэкспериментировать с CSS‑медиа‑запросами, чтобы захватить как портретную, так и ландшафтную ориентацию. Те же механики sandbox применимы, так что вы уже подготовлены к целому набору задач по генерации изображений.
 
 Если возникнут проблемы, дважды проверьте, что вы используете последние JAR‑файлы Aspose.HTML и что ваша среда Java соответствует требованиям библиотеки. Приятного рендеринга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

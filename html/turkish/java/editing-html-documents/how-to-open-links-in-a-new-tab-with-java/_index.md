@@ -35,10 +35,6 @@ title: Java ile bağlantıları yeni sekmede nasıl açılır
 url: /tr/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile yeni sekmede linkleri nasıl açılır
 
 Statik bir HTML dosyasından **linkleri yeni bir sekmede açmanız** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. **Java'da HTML ayrıştırmayı**, **dış linkleri bulmayı**, **target blank eklemeyi** ve **değiştirilmiş HTML'i kaydetmeyi** IDE'nizden çıkmadan öğreneceksiniz.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java'da CSS Kullanımı – HTML Yükleme, Bağlantı Sayma ve XPath Değerlendirme](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Java'da HTML Ayrıştırma – HTML Makalelerinden Metin Çıkarma](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Java ile yeni HTML öğesi oluşturma – Tam Aspose.HTML Kılavuzu](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

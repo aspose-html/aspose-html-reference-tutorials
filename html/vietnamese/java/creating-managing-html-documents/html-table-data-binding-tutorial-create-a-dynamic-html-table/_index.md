@@ -71,10 +71,6 @@ title: Hướng dẫn ràng buộc dữ liệu bảng HTML – tạo bảng HTML
 url: /vi/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **html table data binding** để chuyển một danh sách JSON thành bảng HTML động, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ học cách hợp nhất dữ liệu, lặp qua một bộ sưu tập, và **hiển thị tên** cùng các trường khác mà không phải viết mã lặp lại.
@@ -276,8 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีเปิดใช้งานแอนตี้เอเล�
 url: /th/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing สำหรับ HTML‑to‑PDF ใน C#
 
 เคยสงสัย **วิธีเปิดใช้งาน antialiasing** เมื่อแปลงหน้า HTML เป็น PDF หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อผลลัพธ์ออกมาดูเป็นเหลี่ยม ๆ โดยเฉพาะใน pipeline CI ที่ใช้ Linux ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของโค้ด Aspose.Html คุณก็สามารถทำให้ขอบเรียบขึ้น, ใส่สไตล์ตัวหนา, และได้ PDF ที่สะอาดตาโดยไม่ต้องพยายามมาก
@@ -185,8 +181,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 เราได้อธิบาย **วิธีเปิดใช้งาน antialiasing** เมื่อ **render HTML PDF** ด้วย C#, แสดง **วิธีใส่สไตล์ตัวหนา**, และเดินผ่าน **วิธีแปลง HTML** ด้วย Aspose.Html โค้ดเต็มที่อยู่ด้านบนพร้อมใช้งานในโปรเจกต์ .NET ใดก็ได้ ส่วนตัวแปรเพิ่มเติมให้พื้นฐานที่มั่นคงสำหรับสถานการณ์ที่ซับซ้อนกว่า เช่น การสตรีมหรือการสร้างบน Docker
 
 ขั้นตอนต่อไป? ลองเปลี่ยน `PdfSaveOptions` เป็น `PngSaveOptions` เพื่อสร้างสกรีนช็อตความละเอียดสูง, หรือทดลองใช้ CSS กำหนดแบรนด์แบบไดนามิก หากคุณสนใจผลลัพธ์อื่น ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak získat vypočtený styl v Javě – Kompletní průvodce Aspose.HTML
 url: /cs/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat vypočtený styl v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamysleli **jak získat vypočtený styl** pro uzel DOM při práci s Javou? Možná vytváříte generátor PDF, web‑scraper, nebo jen potřebujete ověřit finální vzhled stránky — ať už je to jakkoli, budete potřebovat přesné hodnoty CSS po provedení kaskády.  
@@ -224,8 +220,3 @@ Dále můžete zkusit:
 - Kombinace Aspose.HTML s konverzí do PDF pro vložení stylovaného obsahu přímo do PDF.
 
 Vyzkoušejte to, upravte selektor, načtěte různé vlastnosti a sledujte, jak se vypočtené hodnoty přizpůsobují. Šťastné kódování a neváhejte zanechat komentář, pokud narazíte na potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

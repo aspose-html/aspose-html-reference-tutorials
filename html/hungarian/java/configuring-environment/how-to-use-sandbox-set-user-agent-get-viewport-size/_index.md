@@ -26,10 +26,6 @@ title: Hogyan használjuk a Sandboxot – Felhasználói ügynök beállítása 
 url: /hu/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a Sandboxot – Felhasználói ügynök beállítása és a nézetablak méretének lekérése
 
 Gondolkodtál már azon, **hogyan használjuk a sandboxot** HTML rendereléskor az Aspose.HTML for Java-val? Lehet, hogy elakadtál egy adott képernyőméret szimulálásánál, vagy egy user‑agent karakterláncot kellene hamisítanod, hogy az oldal úgy viselkedjen, mintha egy mobil böngészőből érkezne.  
@@ -205,8 +201,3 @@ Igen. Minden `DocumentSandbox` példány független, így létrehozhatsz egy sz�
 Abszolút. A magasabb DPI több eszközpixelhez rendeli egy CSS pixelt, ami a nagy felbontású képek élesebb megjelenését eredményezheti. Ha retina‑stílusú asseteket tesztelsz, próbáld ki a `sandbox.setDeviceDpi(144)` beállítást.
 
 ### Hogyan kezeljem a saját aláírású HTTPS tanúsítványokat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

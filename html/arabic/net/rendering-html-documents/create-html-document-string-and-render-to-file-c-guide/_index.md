@@ -21,10 +21,6 @@ title: إنشاء سلسلة مستند HTML وتصديرها إلى ملف – 
 url: /ar/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء سلسلة مستند HTML وتصديرها إلى ملف – دليل C#  
 
 هل احتجت يومًا إلى **create html document string** في الوقت الفعلي وتساءلت كيف تحصل على ملف حقيقي منها؟ لست وحدك. في العديد من سيناريوهات أتمتة الويب أو إنشاء التقارير تبدأ بقطعة صغيرة من HTML، ثم تحتاج إلى **render html to file** حتى يتمكن المتصفحات، عملاء البريد الإلكتروني، أو الخدمات المت downstream من استهلاكها.  
@@ -273,8 +269,3 @@ Verification passed – heading is present.
 ## الخلاصة  
 
 أنت الآن تعرف **how to create html document string**، وتغذيتها إلى Aspose.HTML، و**render html to file** مع الحفاظ على CSS والصور. غطى الدرس كل شيء من الـ  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

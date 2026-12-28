@@ -65,10 +65,6 @@ url: /hu/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása JPEG‑re és memóriaáram mentése fájlba az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -178,18 +174,11 @@ Most már megtanulta, hogyan **konvertálja a HTML‑t JPEG‑re** az Aspose.HTM
 **Tested With:** Aspose.HTML 23.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Adatkezelés és áramkezelés az Aspose.HTML for Java-ban](/html/java/data-handling-stream-management/)
 - [HTML konvertálása PNG‑re Aspose.HTML üzenetkezelőkkel Java‑ban](/html/java/configuring-environment/use-message-handlers/)
 - [HTML dokumentum mentése fájlba az Aspose.HTML for Java‑ban](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

@@ -25,10 +25,6 @@ title: Schriftstil programmgesteuert anwenden – Schnelle C#‑Anleitung
 url: /de/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftstil programmgesteuert anwenden – Schnell‑Guide für C#
 
 Haben Sie schon einmal **Schriftstil** auf ein UI‑Element anwenden müssen, wussten aber nicht, wo Sie anfangen sollten? Sie sind nicht allein – die meisten Entwickler stoßen darauf, wenn sie das erste Mal mit dynamischer Textformatierung experimentieren. Die gute Nachricht? In nur wenigen Minuten wissen Sie genau, wie Sie das Aussehen eines Labels ändern, Unterstreichungen entfernen und Text fett formatieren können, ohne endlos in der Dokumentation zu suchen.
@@ -234,8 +230,3 @@ Wenn Ihnen dieses **text formatting tutorial** gefallen hat, hinterlassen Sie ge
 ---
 
 ![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

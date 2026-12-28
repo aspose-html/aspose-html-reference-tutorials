@@ -22,10 +22,6 @@ title: C#でHTMLを画像に変換する – 完全ステップバイステッ�
 url: /ja/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image – Complete C# Tutorial
 
 HTML を画像に **レンダリング**したいが、どのライブラリを選べば良いか分からないことはありませんか？ 多くの Web 自動化やレポート作成シナリオで、ライブページを PNG、JPEG、あるいは BMP として保存したくなることがあります。Aspose.HTML を使えば、数行のコードで **webpage を PNG に変換**でき、まさに楽勝です。
@@ -278,8 +274,3 @@ Aspose.HTML を使った **HTML の画像へのレンダリング** 手順をす
 ---
 
 ![Screenshot of a rendered page showing the result of render html to image](/images/render-html-to-image-example.png "render html to image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

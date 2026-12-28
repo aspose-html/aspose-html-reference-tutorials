@@ -34,10 +34,6 @@ title: วิธีสร้างสภาพแวดล้อมแซนด�
 url: /th/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างสภาพแวดล้อม sandbox สำหรับการเรนเดอร์ HTML ใน Java
 
 หากคุณต้องการ **สร้างสภาพแวดล้อม sandbox** สำหรับการเรนเดอร์หน้าเว็บ คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด โดยเมื่ออ่านจบคุณจะสามารถ **ตั้งค่าขนาด viewport**, โหลดไฟล์ HTML ภายในเครื่องใดก็ได้ และแยกกระบวนการเรนเดอร์ออกจากส่วนอื่นของแอปพลิเคชันของคุณ
@@ -196,8 +192,3 @@ Rendered image size: 1024×768
 - [วิธีใช้ Sandbox – ตั้งค่า User Agent & รับขนาด Viewport](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [วิธีสร้าง Aspose sandbox java – คู่มือเต็ม](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [วิธีใช้ Sandbox สำหรับ HTML ไป PDF Java – คู่มือขั้นตอนต่อขั้นตอน](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

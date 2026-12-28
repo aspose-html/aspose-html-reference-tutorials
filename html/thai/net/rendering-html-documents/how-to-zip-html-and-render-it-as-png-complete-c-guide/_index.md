@@ -50,10 +50,6 @@ title: วิธีบีบอัด HTML เป็น Zip แล้วแป�
 url: /th/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP และแปลงเป็น PNG – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบีบอัด HTML** ไฟล์แล้วยังสามารถดูตัวอย่างเป็นภาพได้หรือไม่? บางทีคุณอาจกำลังสร้างเอนจินรายงานที่ต้องการแพค HTML ที่มีสไตล์พร้อมกับภาพตัวอย่าง PNG อย่างรวดเร็ว ในบทแนะนำนี้เราจะพาคุณทำขั้นตอนนั้น—สร้างส่วน HTML ที่มีสไตล์, ใส่การจัดรูปแบบ **ขีดเส้นใต้หนา**, บันทึกทั้งหมดเป็นไฟล์ ZIP, แล้วสุดท้ายเราจะเรนเดอร์ HTML เป็น PNG เพื่อให้คุณตรวจสอบการแสดงผลแบบ antialiasing และ hinting
@@ -240,8 +236,3 @@ using (var ms = new MemoryStream())
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

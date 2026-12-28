@@ -26,10 +26,6 @@ title: Как использовать Sandbox — установить User Age
 url: /ru/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Sandbox – задать User Agent и получить размер Viewport
 
 Когда‑нибудь задумывались **как использовать sandbox** при рендеринге HTML с Aspose.HTML for Java? Возможно, вы столкнулись с проблемой имитации конкретного размера экрана или захотели подменить строку user‑agent, чтобы страница вела себя так, как будто её открывает мобильный браузер.  
@@ -205,8 +201,3 @@ Viewport: 1280×800
 Однозначно. Более высокий DPI заставляет один CSS‑пиксель соответствовать большему количеству физических пикселей, из‑за чего изображения высокого разрешения выглядят более чёткими. Если тестируете ретина‑стиль ресурсы, попробуйте `sandbox.setDeviceDpi(144)`.
 
 ### Как обрабатывать HTTPS‑сертификаты, которые являются самоподписанными
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

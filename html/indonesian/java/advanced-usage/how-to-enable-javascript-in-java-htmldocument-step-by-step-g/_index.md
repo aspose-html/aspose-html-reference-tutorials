@@ -25,10 +25,6 @@ title: Cara Mengaktifkan JavaScript di Java HTMLDocument – Panduan Langkah dem
 url: /id/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan JavaScript dalam Java HTMLDocument – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan JavaScript** saat Anda memuat file HTML dari Java? Mungkin Anda sedang membangun generator laporan, web‑scraper, atau mesin pratinjau headless dan Anda memerlukan logika sisi‑klien halaman untuk dijalankan. Kabar baik? Dengan Aspose.HTML Anda dapat mengubah “mungkin” itu menjadi “ya, berhasil”.
@@ -244,8 +240,3 @@ Setiap topik tersebut dibangun langsung di atas fondasi **load html with javascr
 ### Pemikiran Akhir
 
 Anda baru saja mempelajari **cara mengaktifkan JavaScript** dalam Java HTMLDocument, mengeksekusi skrip halaman, dan mengambil hasilnya kembali ke aplikasi Anda. Ini adalah pola sederhana yang membuka banyak fungsionalitas tersembunyi dalam file HTML yang biasanya statis. Jangan ragu untuk mengubah contoh, bereksperimen dengan skrip berbeda, dan mengintegrasikan pendekatan ini ke dalam proyek yang lebih besar. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

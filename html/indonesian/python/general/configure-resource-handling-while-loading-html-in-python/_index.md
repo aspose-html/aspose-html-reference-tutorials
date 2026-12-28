@@ -35,10 +35,6 @@ title: Konfigurasikan penanganan sumber daya saat memuat HTML di Python
 url: /id/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan penanganan sumber daya saat memuat HTML di Python
 
 Jika Anda perlu **mengonfigurasi penanganan sumber daya** untuk pipeline konversi HTML, panduan ini menunjukkan secara tepat cara melakukannya di Python menggunakan Aspose.HTML. Anda juga akan mempelajari cara paling andal untuk **memuat dokumen HTML di Python**, sehingga kode Anda berjalan aman bahkan ketika sumbernya berisi banyak sumber daya eksternal.
@@ -183,8 +179,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menggunakan opsi sumber daya dengan Aspose.HTML untuk Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [Cara Menyimpan Dokumen HTML dengan Batas Sumber Daya – Panduan Python Lengkap](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Cara Menetapkan max_handling_depth di Aspose.HTML Python – Panduan Lengkap](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak spočítat HTML elementy v Javě pomocí XPath
 url: /cs/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak počítat HTML elementy v Javě pomocí XPath
 
 Pokud potřebujete **how to count HTML elements** na webové stránce z Java aplikace, tento průvodce vám poskytne kompletní, připravené řešení. Po přečtení prvních dvou vět přesně víte, jak načíst HTML dokument, **select nodes with XPath** a získat seznam uzlů, který můžete spočítat.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

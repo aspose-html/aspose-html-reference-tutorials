@@ -49,10 +49,6 @@ title: HTML 로딩을 위한 C# 사용자 정의 리소스 핸들러 만들기
 url: /ko/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 로딩을 위한 맞춤 리소스 핸들러 만들기
 
 HTML 파일에 대해 **맞춤 리소스 핸들러**를 만들어야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. `HTMLLoadOptions`와 메모리 기반 스트림을 사용해 HTML 문서를 로드하면서 이미지, CSS 및 기타 자산을 가로채는 방법을 배울 수 있습니다.
@@ -291,8 +287,3 @@ All resources processed.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

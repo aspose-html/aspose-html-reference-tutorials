@@ -22,10 +22,6 @@ title: Cách trích xuất HTML trong Java – Trích xuất văn bản & Đánh
 url: /vi/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất HTML trong Java – Trích Xuất Văn Bản & Tô Đậm Từ
 
 Bạn có bao giờ tự hỏi **cách trích xuất html** từ một tệp khổng lồ mà không muốn rối bời không? Bạn không phải là người duy nhất. Khi cần lấy văn bản thuần từ các trang cụ thể, đánh dấu mọi lần xuất hiện của một từ, rồi lưu lại phiên bản đã được tô đậm, quá trình có thể giống như việc tung dao.  
@@ -202,8 +198,3 @@ Hiểu rõ những tinh tế này sẽ làm cho quy trình **cách trích xuất
 Chúng ta vừa khám phá **cách trích xuất html** bằng Aspose.HTML for Java, đã chỉ cho bạn cách **trích xuất văn bản từ html**, trình bày một cách sạch sẽ để **tô đậm từ trong html**, và giải thích **cách tìm kiếm html** cho bất kỳ thuật ngữ nào bạn quan tâm. Ví dụ hoàn chỉnh gắn kết mọi thứ lại, vì vậy bạn có thể sao chép, dán và chạy ngay lập tức.
 
 Bước tiếp theo? Hãy thử thay đổi màu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

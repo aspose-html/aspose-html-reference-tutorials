@@ -53,10 +53,6 @@ title: HTML‑to‑PDF रूपांतरण के लिए सैंडब
 url: /hi/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑PDF रूपांतरण के लिए सैंडबॉक्स का उपयोग कैसे करें – पूर्ण जावा गाइड
 
 क्या आपने कभी **सैंडबॉक्स का उपयोग कैसे करें** इस बारे में सोचा है जब आपको वेब पेज को PDF में बदलना हो और अपने मुख्य एप्लिकेशन को जोखिमपूर्ण स्क्रिप्ट्स से बचाना हो? आप अकेले नहीं हैं। कई डेवलपर्स को **HTML को PDF में बदलने** की कोशिश करते समय दिक्कत होती है और वे दुर्भावनापूर्ण JavaScript या अनपेक्षित नेटवर्क कॉल्स के बारे में चिंतित रहते हैं।  
@@ -240,8 +236,3 @@ public class SandboxExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

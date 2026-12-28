@@ -52,10 +52,6 @@ title: Jak vložit písma do PDF v Javě – kompletní průvodce
 url: /cs/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do PDF v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli nad **how to embed fonts pdf**, aby vaše dokumenty vypadaly na každém počítači stejně? Pokud píšete kód v Javě a potřebujete převést HTML reporty na profesionální PDF, jste na správném místě. V tomto tutoriálu vám také ukážeme, jak **convert HTML to PDF Java**, vybrat správné rozměry stránky a vytvořit PDF/A‑1b kompatibilní výstup – vše pomocí Aspose.HTML.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

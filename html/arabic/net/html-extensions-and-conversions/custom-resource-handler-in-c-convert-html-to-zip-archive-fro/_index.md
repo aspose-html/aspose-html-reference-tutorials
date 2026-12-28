@@ -24,10 +24,6 @@ title: معالج موارد مخصص في C# – تحويل HTML إلى أرش�
 url: /ar/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص – تحويل HTML إلى أرشيف ZIP من الذاكرة
 
 هل احتجت يومًا إلى **معالج موارد مخصص** لالتقاط كل صورة، ملف CSS، أو سكريبت تُحمّله صفحة HTML، ثم ضغط كل ذلك دون لمس القرص؟ لست الوحيد. في العديد من سيناريوهات أتمتة الويب أو قوالب البريد الإلكتروني تريد أن تكون الصفحة بأكملها مُجمّعة كحزمة واحدة محمولة، وتفضّل الاحتفاظ بكل شيء في الذاكرة (RAM) للسرعة والأمان.
@@ -264,8 +260,3 @@ class Program
 ---
 
 *هل أنت مستعد للارتقاء؟* بعد ذلك، استكشف كيفية **تحويل HTML إلى PDF** باستخدام Aspose.HTML، أو جرب تشفير الـ ZIP لمزيد من الأمان. السماء هي الحد عندما تتقن البث في الذاكرة في C#. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

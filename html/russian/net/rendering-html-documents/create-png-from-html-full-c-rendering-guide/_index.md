@@ -23,10 +23,6 @@ title: Создать PNG из HTML – Полное руководство п�
 url: /ru/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML – Полное руководство по рендерингу на C#  
 
 Когда‑нибудь вам нужно было **создать PNG из HTML**, но вы не знали, какую библиотеку выбрать? Вы не одиноки. Многие разработчики сталкиваются с тем же, когда им нужен пиксельно‑точный снимок веб‑страницы для отчетов, электронных писем или миниатюр.  
@@ -247,8 +243,3 @@ Aspose.Html автоматически разрешает относительн
 * Добавление водяных знаков или наложений после рендеринга.  
 
 Попробуйте, настройте параметры и позвольте библиотеке выполнить тяжёлую работу. Если столкнётесь с какими‑либо особенностями, оставьте комментарий — приятного рендеринга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

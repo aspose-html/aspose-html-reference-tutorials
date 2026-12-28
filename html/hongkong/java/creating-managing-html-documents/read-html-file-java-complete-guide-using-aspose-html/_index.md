@@ -47,10 +47,6 @@ title: Java 讀取 HTML 檔案 – 使用 Aspose.HTML 的完整指南
 url: /zh-hant/java/creating-managing-html-documents/read-html-file-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 閱讀 HTML 檔案 Java – 使用 Aspose.HTML 的完整指南
 
 有沒有想過如何 **read HTML file Java** 並在不編寫自訂解析器的情況下抽取特定連結？你並不是唯一有此疑問的人。在許多實務專案中——例如網路爬蟲、SEO 工具或自動化測試——能夠載入 HTML 文件並查詢其元素是每日的需求。  
@@ -283,8 +279,3 @@ public class CssSelectorDemo {
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [在 Aspose.HTML for Java 中的進階 HTML 文件檔案載入](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

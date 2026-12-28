@@ -61,10 +61,6 @@ title: HTML konvertálása Markdownra a GitLab változat használatával Pythonb
 url: /hu/python/general/convert-html-to-markdown-using-gitlab-flavor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown‑ra a GitLab változat használatával Pythonban
 
 Ha **HTML‑t szeretnél Markdown‑ra konvertálni**, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. A útmutató végére képes leszel **HTML‑t Markdown‑ként menteni** és **HTML‑t Markdown‑ra exportálni** a GitLab markdown‑változattal, mindezt egy rövid Python szkriptből.
@@ -189,17 +185,10 @@ A következő lépések, amiket érdemes felfedezni:
 
 Nyugodtan kísérletezz a beállításokkal, adaptáld a szkriptet kötegelt feldolgozáshoz, vagy kombináld statikus weboldalkészítőkkel. Boldog konvertálást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

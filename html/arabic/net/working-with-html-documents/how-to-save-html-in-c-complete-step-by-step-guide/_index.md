@@ -22,10 +22,6 @@ title: كيفية حفظ HTML في C# – دليل كامل خطوة بخطوة
 url: /ar/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML في C# – دليل شامل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية حفظ html** من `HTMLDocument` دون لمس نظام الملفات؟ ربما تقوم بإنشاء خدمة ويب تحتاج إلى إرجاع العلامات المولدة كاستجابة، أو تريد ببساطة الاحتفاظ بكل شيء في الذاكرة للاختبار. في كلتا الحالتين، أنت في المكان الصحيح.
@@ -237,8 +233,3 @@ class SaveHtmlToMemory
 هل لديك سيناريوهات أخرى ترغب في استكشافها؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة! 
 
 ![مثال على حفظ HTML](/images/save-html.png "رسم توضيحي لكيفية حفظ html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

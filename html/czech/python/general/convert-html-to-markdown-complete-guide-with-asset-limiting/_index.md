@@ -51,10 +51,6 @@ title: Převod HTML na Markdown – Kompletní průvodce s omezením zdrojů
 url: /cs/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown – Kompletní průvodce s omezením zdrojů
 
 Už jste někdy potřebovali **převést HTML na Markdown**, ale zamotali jste se do obrázků, skriptů nebo hluboce vnořených zdrojů? Nejste v tom sami. V mnoha projektech—generátorech statických stránek, dokumentačních pipelinech nebo rychlých migracích obsahu—je získání čistého Markdownu z bohatého HTML každodenní bolestivý bod.  
@@ -297,8 +293,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown na HTML v Javě – převod s Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

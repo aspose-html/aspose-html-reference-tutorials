@@ -24,10 +24,6 @@ title: HTML konvertálása PDF-be C#-ban az Aspose segítségével – Teljes ú
 url: /hu/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-be C#-ban az Aspose segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **convert HTML to PDF** anélkül, hogy alacsony szintű PDF primitívekkel küzdenél? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor *save HTML as PDF*-et kell készítenie számlákhoz, jelentésekhez vagy e‑könyvekhez, és végül a kerék újra feltalálásával végződik.  
@@ -232,8 +228,3 @@ Mindegyik az általunk bemutatott alapokra épül, és segít egy egyszerű *sav
 ### TL;DR
 
 Végigmentünk egy teljes **convert html to pdf** példán az Aspose HTML használatával C#-ban. A HTML betöltésével, a `PdfSaveOptions` konfigurálásával (beleértve a **how to set font**, kép anti‑aliasing és szövegjavaslat beállításokat), és végül a `Save` hívásával egy magas minőségű PDF-et kapsz, amely készen áll a terjesztésre. A kód production‑ready, Windows, macOS és Linux rendszereken működik, és beágyazható
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

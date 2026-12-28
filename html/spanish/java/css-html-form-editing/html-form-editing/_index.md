@@ -97,10 +97,6 @@ url: /es/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enviar formulario HTML Java – Edición, envío y verificación de envío de formulario con Aspose.HTML para Java
 
 ## Introducción
@@ -280,10 +276,3 @@ A: `result.isSuccess()` devuelve `false`; puede obtener el código de estado HTT
 - [Verificar envío de formulario - Edición y envío de formularios HTML con Aspose.HTML para Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automatizar el llenado de formularios HTML con Aspose.HTML para Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Edición de formularios CSS y HTML con Aspose.HTML para Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

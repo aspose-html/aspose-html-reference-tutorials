@@ -23,10 +23,6 @@ title: Tải tài liệu HTML Aspose – Hướng dẫn nhanh Java để lấy t
 url: /vi/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – Hướng dẫn Java để Lấy tiêu đề trang
 
 Bạn đã bao giờ cần **load html document aspose** trong một ứng dụng Java nhưng không chắc các script nhúng có được thực thi không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi phát hiện rằng chỉ đọc một tệp HTML không thực thi JavaScript của nó, khiến DOM ở trạng thái chưa hoàn thiện.  
@@ -199,8 +195,3 @@ Chúng tôi đã hướng dẫn toàn bộ quy trình **load html document aspos
 Sẵn sàng cho bước tiếp theo? Hãy thử tải một trang lấy dữ liệu từ API, hoặc thử nghiệm `document.querySelectorAll` để thu thập danh sách các phần tử. Mẫu tương tự áp dụng — tải, để Aspose thực thi, rồi đọc.
 
 Chúc lập trình vui vẻ, và đừng ngần ngại để lại bình luận nếu gặp khó khăn. Phản hồi của bạn giúp duy trì hướng dẫn này luôn mới mẻ và hữu ích cho cộng đồng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

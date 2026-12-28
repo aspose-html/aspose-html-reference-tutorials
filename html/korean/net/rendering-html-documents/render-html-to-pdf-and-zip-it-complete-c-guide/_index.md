@@ -23,10 +23,6 @@ title: HTML을 PDF로 변환하고 압축하기 – 완전한 C# 가이드
 url: /ko/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 렌더링하고 압축하기 – 완전한 C# 가이드
 
 실시간으로 **HTML을 PDF로 렌더링**하고 그 파일을 단일 아카이브로 클라이언트에게 전송해야 했던 적이 있나요? 라이브 웹 페이지를 가져와 PDF로 변환하고 결과를 ZIP에 저장해 쉽게 다운로드할 수 있는 보고 서비스를 구축하고 있을지도 모릅니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다—원격 웹 페이지를 PDF로 렌더링하고, **ZIP으로 PDF를 압축**하여 디스크에 저장하지 않는 방법을 다룹니다.
@@ -225,8 +221,3 @@ class Program
 ## 마무리
 
 이제 **HTML을 PDF로 렌더링**, **URL을 PDF로 변환**, **웹사이트에서 PDF 생성**, 그리고 최종적으로 **PDF 파일을 ZIP**하는 방법을 깔끔한 메모리 내 워크플로우로 보여드렸습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Controlador de recursos personalizado en Aspose HTML – Guía para gua
 url: /es/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlador de recursos personalizado – Capturar salida HTML con Aspose HTML
 
 ¿Alguna vez necesitaste un **custom resource handler** para interceptar cada archivo que Aspose HTML escribe durante una conversión? Tal vez querías canalizar HTML, imágenes o CSS directamente a la memoria en lugar de al disco. Ese es un escenario muy común cuando estás construyendo un servicio web que debe permanecer sin estado o cuando simplemente deseas **save HTML to stream** para su procesamiento posterior.
@@ -282,8 +278,3 @@ A continuación, podrías explorar:
 - **Streaming directly to an HTTP response** en ASP.NET Core para descarga instantánea.
 
 Pruébalos y verás cuán poderoso puede ser un **custom resource handler** adaptado en escenarios del mundo real. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

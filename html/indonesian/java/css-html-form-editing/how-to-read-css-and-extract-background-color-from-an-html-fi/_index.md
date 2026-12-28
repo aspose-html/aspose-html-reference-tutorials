@@ -49,10 +49,6 @@ title: Cara membaca CSS dan mengekstrak warna latar belakang dari file HTML di J
 url: /id/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca CSS dan Mengekstrak Warna Latar Belakang dari File HTML di Java
 
 Jika Anda perlu **cara membaca css** dari dokumen HTML statis, panduan ini memberikan solusi lengkap yang dapat dijalankan. Anda akan belajar cara **mengurai file html**, menemukan elemen berdasarkan ID-nya, mengambil gaya yang dihitung, dan **mengekstrak warna latar belakang** tanpa meninggalkan kode Java Anda.
@@ -258,8 +254,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Langkah 4: Menyusun Semua – Contoh Lengkap yang Dapat Dijalankan
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -267,8 +261,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Get CSS Property in Java – Read Element Background Color](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

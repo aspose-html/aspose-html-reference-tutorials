@@ -25,10 +25,6 @@ title: Учебник по пулу потоков Java – Конвертаци
 url: /ru/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java thread pool tutorial – Параллельное преобразование HTML‑to‑PDF
 
 Задумывались ли вы когда‑нибудь, как ускорить **java thread pool tutorial**‑стильные преобразования, когда у вас есть дюжина HTML‑отчетов, ожидающих превращения в PDF? Вы не одиноки. Во многих бэк‑офисных конвейерах последовательное преобразование HTML в PDF по одному файлу просто не справляется — особенно когда нужно *convert html to pdf* для партии счетов или панелей мониторинга.
@@ -181,8 +177,3 @@ A: Это отдельная задача — Aspose.PDF for Java предост
 Не стесняйтесь экспериментировать с этими идеями, и пусть **java thread pool tutorial** станет переиспользуемым строительным блоком в ваших собственных сервисах обработки документов.
 
 Удачной разработки! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

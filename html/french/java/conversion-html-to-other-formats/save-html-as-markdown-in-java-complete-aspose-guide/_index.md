@@ -76,10 +76,6 @@ title: Enregistrer le HTML au format Markdown en Java – Guide complet d'Aspose
 url: /fr/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer du HTML en Markdown en Java – Guide complet Aspose
 
 Vous êtes‑vous déjà demandé comment **enregistrer du HTML en markdown** sans perdre la tête ? Vous n'êtes pas le seul. Que vous migriez un blog, sauvegardiez de la documentation, ou que vous ayez simplement besoin d'une copie propre de Markdown pour le contrôle de version, convertir du HTML en Markdown peut donner l'impression de décoder un langage secret.  
@@ -267,7 +263,6 @@ Got a twist you’d like to share? Drop a comment, or fork the example on GitHub
 
 ![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -275,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convertir HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML en Markdown avec Aspose.HTML pour Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: 在 Java 中將 HTML 儲存為 Markdown – 完整 Aspose 指南
 url: /zh-hant/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 儲存為 Markdown（Java） – 完整 Aspose 指南
 
 有沒有想過要 **將 HTML 儲存為 markdown** 卻不想抓狂？你並不是唯一有此困擾的人。無論是搬遷部落格、備份文件，或只是需要一份乾淨的 Markdown 版以便版本控制，將 HTML 轉成 Markdown 常常感覺像在破解密語。
@@ -265,7 +261,6 @@ A: 使用 `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`。Aspose 內建支援�
 
 ![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能，或探索其他實作方式：
@@ -273,8 +268,3 @@ A: 使用 `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`。Aspose 內建支援�
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

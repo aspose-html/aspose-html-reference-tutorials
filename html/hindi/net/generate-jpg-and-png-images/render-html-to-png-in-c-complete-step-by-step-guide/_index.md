@@ -24,10 +24,6 @@ title: C# में HTML को PNG में रेंडर करें – �
 url: /hi/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PNG में रेंडर करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML को PNG में रेंडर** करने की ज़रूरत पड़ी, लेकिन यह नहीं पता चला कि कौन‑सी लाइब्रेरी चुनें? आप अकेले नहीं हैं—कई डेवलपर्स को थंबनेल, ई‑मेल प्रीव्यू या लाइव वेबपेज से PDF बनाने की ज़रूरत पड़ने पर यही दिक्कत आती है। अच्छी खबर? Aspose.HTML के साथ आप सिर्फ कुछ लाइनों में वेबपेज को इमेज में बदल सकते हैं, और साथ ही बैकग्राउंड कलर, इमेज डाइमेंशन और टेक्स्ट रेंडरिंग पर बारीकी से नियंत्रण पा सकते हैं।
@@ -187,8 +183,3 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 इसे आज़माएँ: डाइमेंशन बदलें, अलग URL ट्राय करें, या JPEG आउटपुट चुनें। वही पैटर्न PDFs, SVGs, या मल्टी‑पेज TIFFs के लिए भी काम करता है—सिर्फ रेंडरर क्लास बदलें।  
 
 यदि आपको कोई समस्या आती है या आप हेडलेस जावास्क्रिप्ट एक्सीक्यूशन जैसे एडवांस्ड सीनारियो एक्सप्लोर करना चाहते हैं, तो Aspose की आधिकारिक डॉक्यूमेंटेशन देखें या नीचे कमेंट करें। Happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

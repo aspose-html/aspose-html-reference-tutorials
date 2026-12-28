@@ -43,10 +43,6 @@ title: Převod HTML na PDF pomocí Javy – Průvodce paralelním dávkováním
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF pomocí Javy – Průvodce paralelním dávkováním
 
 Už jste někdy potřebovali **převést HTML do PDF**, ale uvízli jste v honbě za desítkami souborů? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku při tvorbě generátorů reportů nebo exportérů faktur. Dobrá zpráva? S několika řádky Javy a chytrým thread pool můžete **dávkově převádět HTML do PDF** během chvilky, **uložit HTML dokument jako PDF** a dokonce **ukončit ExecutorService elegantně**, až když je práce hotová.
@@ -208,8 +204,6 @@ Pokud očekáváte velmi velké PDF nebo pomalý renderovací engine, prodlužte
 
 Níže je celý program, který můžete zkopírovat do jediného souboru `HtmlToPdfBatch.java`. Stačí přidat závislost OpenHTMLtoPDF (nebo vaši preferovanou knihovnu) do `pom.xml` nebo Gradle build a můžete spustit.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
@@ -217,8 +211,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

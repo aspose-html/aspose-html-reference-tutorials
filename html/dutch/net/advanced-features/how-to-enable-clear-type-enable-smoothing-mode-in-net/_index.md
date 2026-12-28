@@ -48,10 +48,6 @@ title: Hoe Clear Type in te schakelen – Smoothing-modus inschakelen in .NET
 url: /nl/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Clear Type Inschakelen – Smoothing Mode Inschakelen in .NET
 
 Heb je je ooit afgevraagd **hoe je Clear Type** voor je .NET‑UI kunt inschakelen en tekst razendscherp kunt laten lijken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de labels van hun app wazig lijken op high‑DPI‑schermen, en de oplossing is verrassend simpel. In deze tutorial lopen we stap voor stap door de exacte stappen om Clear Type **en** Smoothing Mode in te schakelen zodat je graphics die gepolijste afwerking krijgen.
@@ -207,8 +203,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Hieronder vind je een zelfstandige WinForms‑project‑snippet die je in een nieuwe form‑klasse kunt plakken. Het bevat alle onderdelen die we hebben besproken, van using‑directives tot de `OnPaint`‑methode.
 
-
-
 ## Wat Moet Je Hierna Leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -216,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Antialiasing Inschakelen in C# – Gladde Randen](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Hoe Antialiasing Inschakelen bij het Converteren van DOCX naar PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Hoe HTML Renderen als PNG – Complete C# Gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

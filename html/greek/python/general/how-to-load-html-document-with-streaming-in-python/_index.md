@@ -59,10 +59,6 @@ title: Πώς να φορτώσετε έγγραφο HTML με ροή στην P
 url: /el/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε έγγραφο html με streaming σε Python
 
 Αν χρειάζεστε να **φορτώσετε έγγραφο html** αρχεία που είναι αρκετές εκατοντάδες megabytes ή μεγαλύτερα, θα αντιμετωπίσετε γρήγορα προβλήματα χρήσης μνήμης. Αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση που χρησιμοποιεί **HTML streaming** για να διατηρεί τη χρήση μνήμης χαμηλή, ενώ σας παρέχει πλήρη πρόσβαση στα περιεχόμενα του εγγράφου.
@@ -230,8 +226,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Πώς να ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη κειμένου](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

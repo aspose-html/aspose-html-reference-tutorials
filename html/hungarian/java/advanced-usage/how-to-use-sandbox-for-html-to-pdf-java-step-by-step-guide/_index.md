@@ -25,10 +25,6 @@ title: Hogyan használjuk a Sandboxot HTML‑PDF Java konvertáláshoz – Lép�
 url: /hu/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a Sandboxot HTML → PDF Java konverzióhoz – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan használjuk a sandboxot**, amikor egy HTML oldalt PDF‑vé kell konvertálni Java‑val? Nem vagy egyedül – sok fejlesztő akad el, ha a HTML szkriptekre vagy egy adott böngésző ujjlenyomatára támaszkodik, és a konverzió egyáltalán nem hasonlít az eredetihez.  
@@ -221,8 +217,3 @@ public class SandboxExample {
 Ha készen állsz a alapok túllépésére, próbáld megcserélni az eszközméretet, engedélyezni a hálózati hozzáférést, vagy kísérletezni különböző PDF beállításokkal, például tömörítési szintekkel. Ugyanez a minta működik több HTML fájl kötegelt konvertálásához, vagy akár dinamikusan generált jelentések rendereléséhez.
 
 Van kérdésed a szélhelyzetekkel kapcsolatban, vagy szeretnéd látni, hogyan ágyazz be betűtípusokat nemzetközi PDF-ekhez? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

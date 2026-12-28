@@ -37,10 +37,6 @@ title: Como habilitar antialiasing na renderização de imagens HTML em C#
 url: /pt/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar antialiasing para renderização de imagens HTML em C#
 
 Se você precisa **como habilitar antialiasing** ao converter conteúdo web em um bitmap, este tutorial oferece uma solução completa e pronta‑para‑executar. A renderização de imagens de alta qualidade é importante quando você gera miniaturas, PDFs ou capturas de tela que precisam ter aparência nítida em qualquer exibição. Ao final deste guia, você será capaz de renderizar HTML em imagem com bordas suaves e sem artefatos serrilhados.
@@ -229,7 +225,6 @@ class Program
         Console.Write
 ```
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -237,8 +232,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como renderizar html para uma imagem com C# – Guia Completo](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [Tutorial HTML para Imagem – Renderizar HTML para PNG em C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan hozzunk létre HTML dokumentumot, és szerkesszük annak tartalmá
 url: /hu/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre html dokumentumot és szerkesszük tartalmát Pythonban
 
 Ha **create html document**-t kell létrehoznod a semmiből, és programozott módon módosítani szeretnéd az elemeit, ez az útmutató pontosan megmutatja, hogyan. Egy rövid, futtatható szkriptet fogsz látni, amely létrehoz egy fájlt, egy CSS szelektorral kiválaszt egy bekezdést, frissíti a szöveget, és visszaírja az eredményt a lemezre.
@@ -234,8 +230,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

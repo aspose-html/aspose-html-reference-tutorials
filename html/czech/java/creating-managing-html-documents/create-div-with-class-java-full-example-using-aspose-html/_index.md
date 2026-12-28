@@ -46,10 +46,6 @@ title: Vytvořte div s třídou java – Kompletní příklad s použitím Aspos
 url: /cs/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření div s třídou java – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli, jak **create div with class java** vytvořit bez zápasu se spojováním řetězců? Nejste v tom sami. Ať už stavíte dashboardovou kartu, znovupoužitelný widget nebo jen pohráváte s generováním HTML, Fluent API od Aspose.HTML dělá práci jako procházku v parku.
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit prázdné HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Přidat element do těla s Aspose.HTML pro Java pomocí DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

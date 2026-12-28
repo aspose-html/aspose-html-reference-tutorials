@@ -45,10 +45,6 @@ title: Načtení HTML dokumentu v Javě – Kompletní průvodce s CSS a XPath d
 url: /cs/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML dokumentu v Javě – Kompletní průvodce s CSS a XPath dotazy
 
 Už jste někdy potřebovali **load HTML document java**, ale nebyli jste si jisti, která API vám poskytne jak sílu CSS‑selektorů, tak flexibilitu XPath? Nejste v tom sami. V mnoha projektech – scraperů, generátorů reportů nebo jednoduchých validátorů obsahu – získání DOMu, který můžete dotazovat, se zdá jako první velká překážka.  
@@ -250,7 +246,6 @@ Pokud narazíte na nějaké potíže nebo máte nápady, jak tento vzor rozší�
 
 ![Příklad načtení HTML dokumentu v Javě](/images/load-html-document-java.png "diagram načtení HTML dokumentu v Javě")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -258,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení HTML dokumentů z URL v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Načtení HTML dokumentů ze streamu s Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

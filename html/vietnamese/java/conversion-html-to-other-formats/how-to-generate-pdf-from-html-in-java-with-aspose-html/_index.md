@@ -72,10 +72,6 @@ title: Cách tạo PDF từ HTML trong Java bằng Aspose.HTML
 url: /vi/java/conversion-html-to-other-formats/how-to-generate-pdf-from-html-in-java-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ HTML trong Java với Aspose.HTML
 
 Nếu bạn cần **cách tạo pdf** từ một trang HTML trong ứng dụng Java, hướng dẫn này sẽ cho bạn một giải pháp thực tế, từ đầu đến cuối. Bạn sẽ học cách **chuyển đổi HTML sang PDF** bằng thư viện Aspose.HTML for Java, một lựa chọn đáng tin cậy cho các tài liệu cấp sản xuất.
@@ -280,8 +276,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách chuyển đổi HTML sang PDF với Aspose HTML – Hướng dẫn Java bất đồng bộ](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
 - [Cách sử dụng Aspose – Chuyển đổi hàng loạt HTML sang PDF trong Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

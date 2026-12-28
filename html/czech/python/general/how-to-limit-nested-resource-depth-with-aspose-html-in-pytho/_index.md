@@ -62,10 +62,6 @@ title: Jak omezit hloubku vnořených zdrojů pomocí Aspose.HTML v Pythonu
 url: /cs/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit hloubku vnořených zdrojů pomocí Aspose.HTML v Pythonu
 
 Pokud potřebujete **omezit hloubku vnořených zdrojů** při konverzi HTML pomocí Aspose.HTML, tento průvodce vám přesně ukáže, jak to provést v Pythonu. Řízení vlastnosti `max_handling_depth` zabraňuje nekontrolované rekurzi, když stránka obsahuje hluboce vnořené zdroje, jako jsou rámy nebo propojené styly.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní manipulátor zdrojů v Aspose HTML – průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

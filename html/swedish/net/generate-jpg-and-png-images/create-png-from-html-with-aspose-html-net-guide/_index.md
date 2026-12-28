@@ -55,10 +55,6 @@ title: Skapa PNG från HTML med Aspose.HTML – .NET‑guide
 url: /sv/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-net-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG från HTML med Aspose.HTML – .NET Guide
 
 Har du någonsin undrat hur man **skapar PNG från HTML** utan att kämpa med headless‑webbläsare eller pilla med kommandoradsverktyg? Du är inte ensam. I många webb‑centrerade appar behöver du en snabb ögonblicksbild av en sida—tänk e‑post‑miniatyrer, PDF‑rapporter eller förhandsvisningar för sociala medier. Den goda nyheten är att Aspose.HTML får hela processen att kännas som en promenad i parken.
@@ -242,8 +238,6 @@ Att vara medveten om dessa edge‑cases håller din **convert html to image**‑
 
 Nedan är det slutgiltiga, självständiga programmet som du kan kopiera och klistra in i `Program.cs`. Det innehåller kommentarer som fungerar som dokumentation, vilket gör det enklare för framtida dig (eller en kollega) att förstå flödet.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -251,8 +245,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Rendera HTML som PNG i .NET med Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [Konvertera HTML till PNG i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

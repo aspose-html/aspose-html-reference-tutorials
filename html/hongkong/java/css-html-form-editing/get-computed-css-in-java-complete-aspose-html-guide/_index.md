@@ -21,10 +21,6 @@ title: 在 Java 中取得計算後的 CSS – 完整 Aspose HTML 指南
 url: /zh-hant/java/css-html-form-editing/get-computed-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中取得計算後的 CSS – 完整 Aspose HTML 指南
 
 有沒有需要在 Java 中為 DOM 元素 **取得計算後的 CSS**？也許你在抓取網頁、測試 UI 元件，或只是想了解層疊後的最終樣式。在本教學中，我們將示範一個實用範例，說明如何 **find element by id**、**retrieve computed style**，甚至使用 Aspose HTML **load html string java**——全部只需幾個簡單步驟。
@@ -208,8 +204,3 @@ public class ComputedStyleDemo {
 接下來可以怎麼做？嘗試將內嵌的 `<style>` 區塊換成外部樣式表、實驗媒體查詢，或將此邏輯整合到更大的測試框架中。此技術具備良好擴充性，無論是驗證 UI 元件或打造輕量級 CSS 檢查工具都相當適合。
 
 如果遇到任何問題，歡迎留下評論，或分享你在專案中擴充此範例的經驗。祝開發順利，盡情體驗以程式方式 **get computed css** 的強大力量！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: HTML से मार्कडाउन बनाएं – बोल्�
 url: /hi/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से Markdown बनाएं – HTML को Markdown में बदलने की त्वरित गाइड
 
 क्या आपको **HTML से Markdown बनाना** जल्दी है? इस ट्यूटोरियल में आप सीखेंगे कि **HTML को Markdown में कैसे बदलें** जबकि बोल्ड टेक्स्ट, लिंक और सूची संरचनाओं को बरकरार रखें। चाहे आप एक स्थैतिक साइट जेनरेटर बना रहे हों या सिर्फ एक‑बार की रूपांतरण की जरूरत हो, नीचे दिए गए चरण आपको बिना झंझट के वही हासिल करने में मदद करेंगे।
@@ -253,8 +249,3 @@ print(f"✅ Markdown successfully created at: {output_path}")
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

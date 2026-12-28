@@ -23,10 +23,6 @@ title: كيفية الحصول على النمط في جافا – استرجا�
 url: /ar/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النمط في جافا – استرجاع CSS المحسوب باستخدام Aspose.HTML
 
 هل تساءلت يومًا **كيف تحصل على النمط** لعنصر محدد أثناء معالجة HTML في جافا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى CSS المُعرض بدقة—مثل لون الخلفية لعنصر div مميز—دون تشغيل متصفح.  
@@ -209,8 +205,3 @@ String fontSize = computedStyle.getPropertyValue("font-size");
 برمجة سعيدة، ولتكن عملية استخراج CSS دقيقة دائمًا! 
 
 ![How to get style in Java screenshot](/images/how-to-get-style-java.png "how to get style in Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

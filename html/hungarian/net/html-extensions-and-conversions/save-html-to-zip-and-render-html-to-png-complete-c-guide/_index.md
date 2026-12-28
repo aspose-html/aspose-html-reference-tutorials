@@ -24,10 +24,6 @@ title: HTML mentése ZIP-be és HTML renderelése PNG-be – Teljes C# útmutat�
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be és HTML renderelése PNG-be – Teljes C# útmutató
 
 Valaha szükséged volt **HTML mentése ZIP-be**, de nem tudtad, hogyan tartsd a folyamatot teljesen memória‑alapúan, és mégis egy rendezett archívumot kapj? Nem vagy egyedül. Sok fejlesztő ütközik ebbe a problémába, amikor web‑eszközöket próbál csomagolni anélkül, hogy kétszer érintené a lemezt.  
@@ -263,8 +259,3 @@ Ha megnyitod a `output.zip`-et, láthatod benne a `input.html`-t; a `output.png`
 | **Hozzáadhatok több HTML fájlt ugyanahhoz a ZIP-hez?** | Természetesen. Hozz létre további `HTMLDocument` példányokat, és minden egyeshez hívd meg a `Save(zipHandler)`-t. Minden hívás egy új bejegyzést hoz létre a dokumentum eredeti fájlnevével. |
 | **Mi van, ha a HTML külső képekre hivatkozik?** | Győződj meg arról, hogy ezek a képek relatív útvonalakon keresztül elérhetők, és a renderelés előtt másold őket a zip-be, vagy ágyazd be őket base‑64 adat‑URI‑ként. |
 | **A `Font` osztály platformfüggetlen?** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

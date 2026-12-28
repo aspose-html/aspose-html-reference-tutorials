@@ -31,10 +31,6 @@ title: Wyodrębnij SVG z HTML przy użyciu Pythona – Kompletny przewodnik
 url: /pl/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie SVG z HTML przy użyciu Pythona – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić SVG z HTML** bez ręcznego kopiowania kodu? Nie jesteś sam — programiści często muszą wyciągać grafiki wektorowe ze stron internetowych do ponownego użycia, raportowania lub drobnych poprawek projektowych. Dobra wiadomość jest taka, że kilka linijek Pythona i biblioteka Aspose.HTML pozwalają zautomatyzować cały proces, **zapisać SVG jako plik**, a nawet traktować każdą grafikę jako odrębny dokument.
@@ -233,8 +229,3 @@ Masz pytania o **how to export SVG files** w innym środowisku lub potrzebujesz 
 - [Konwertuj SVG na obraz w .NET przy użyciu Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Konwertuj SVG na PDF w .NET przy użyciu Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

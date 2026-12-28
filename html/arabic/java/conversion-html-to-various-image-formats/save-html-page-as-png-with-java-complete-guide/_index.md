@@ -55,10 +55,6 @@ title: حفظ صفحة HTML كصورة PNG باستخدام Java – دليل ش
 url: /ar/java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صفحة HTML كـ PNG باستخدام Java – دليل كامل
 
 هل تساءلت يومًا كيف **تحفظ صفحة HTML كـ PNG** باستخدام Java دون التعامل مع المتصفحات بدون رأس؟ لست وحدك. في هذا الدرس سنستعرض عملية تحويل صفحة ويب إلى صورة باستخدام Aspose.HTML، وسنوضح لك أيضًا كيفية **تكوين نسبة بكسل الجهاز** للحصول على لقطات شاشة هاتفية واضحة. في النهاية ستعرف بالضبط كيف **تحول HTML إلى صورة باستخدام Java**، دون أي تخمين.
@@ -240,8 +236,3 @@ document.save("output/full-page.png", opts);
 - [HTML إلى PNG Java - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

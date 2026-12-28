@@ -71,10 +71,6 @@ title: 'วิธีการแปลง html เป็น pdf ด้วย jav
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ใน Java – คู่มือเต็ม
 
 หากคุณต้องการ **html to pdf java** อย่างรวดเร็วและต้องการควบคุมเอกสารที่ได้อย่างเต็มที่ คุณมาถูกที่แล้ว ในบทแนะนำนี้คุณจะได้เห็นว่า Aspose.HTML for Java ให้คุณตั้งขนาดหน้ากระดาษ PDF, ฝังฟอนต์แบบกำหนดเอง, เพิ่ม DPI ถึง 300 dpi, และแม้กระทั่งเพิ่มการป้องกันด้วยรหัสผ่าน—ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด เมื่อเสร็จสิ้นคุณจะมีสคริปต์ที่นำกลับมาใช้ใหม่ได้ซึ่งสามารถใส่ลงในโปรเจกต์ Maven หรือ Gradle ใดก็ได้ และคุณจะเข้าใจ “เหตุผล” ของแต่ละการตั้งค่าเพื่อให้สามารถปรับใช้กับโครงการจริงได้
@@ -296,9 +292,3 @@ A: ใช่—ใบอนุญาต Aspose.HTML ที่ถูกต้อ�
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Set Pdf Page Size With Aspose Html Full Java Guide](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Add page numbers with Aspose.HTML Java – Advanced Usage](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

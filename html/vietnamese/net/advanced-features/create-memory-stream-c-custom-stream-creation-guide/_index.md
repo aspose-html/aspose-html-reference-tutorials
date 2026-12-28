@@ -23,10 +23,6 @@ title: Tạo memory stream C# – Hướng dẫn tạo stream tùy chỉnh
 url: /vi/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo memory stream c# – Hướng dẫn tạo stream tùy chỉnh
 
 Bạn đã bao giờ cần **create memory stream c#** nhưng không chắc nên chọn API nào? Bạn không phải là người duy nhất. Trong nhiều dự án legacy, bạn sẽ thấy `IOutputStorage`, trong khi các codebase mới hơn ưu tiên `ResourceHandler`. Dù sao, mục tiêu vẫn giống nhau: tạo ra một `Stream` mà framework của bạn có thể sử dụng.
@@ -258,8 +254,3 @@ A: `ResourceHandler` hiện đại thêm một chút overhead cho logic lớp c�
 Chúng tôi vừa đề cập đến **create memory stream c#** từ mọi góc độ bạn có thể gặp trong thực tế. Bây giờ bạn biết **how to create stream** bằng cả mẫu `IOutputStorage` legacy và lớp `ResourceHandler` mới hơn, cùng với các mẹo thực tế về **how to handle resources** một cách có trách nhiệm và mở rộng mẫu với **custom stream creation** cho các tệp lớn hoặc kịch bản async.
 
 Sẵn sàng cho
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

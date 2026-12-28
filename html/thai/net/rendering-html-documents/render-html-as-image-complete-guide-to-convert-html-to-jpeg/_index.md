@@ -22,10 +22,6 @@ title: เรนเดอร์ HTML เป็นภาพ – คู่มื�
 url: /th/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็นภาพ – คำแนะนำเต็ม C# 
 
 เคยต้องการ **แปลง HTML เป็นภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนใช่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการแปลงส่วนหนึ่งของหน้าเว็บเป็น JPEG เพื่อใช้เป็นภาพย่อในอีเมล, PDF หรือแดชบอร์ดรายงาน ข่าวดีคือ ด้วย Aspose.HTML คุณสามารถ **แปลง HTML เป็นภาพ** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด C# และคุณยังจะได้เรียนรู้วิธี **แปลง HTML เป็น JPEG**, **บันทึก HTML เป็น JPG**, และ **สร้างภาพจากเอกสาร HTML** โดยไม่ต้องออกจาก IDE
@@ -212,8 +208,3 @@ using (FileStream fs = new FileStream(outputPath, FileMode.Create))
 ขั้นตอนต่อไป? ลองสลับฟอร์แมตผลลัพธ์เป็น PNG, ทดลองตั้งค่า DPI ต่าง ๆ, หรือผสานโค้ดนี้เข้าไปใน endpoint ของ ASP.NET Core เพื่อให้เว็บแอปของคุณส่งภาพ JPEG ตัวอย่างได้แบบเรียลไทม์ ความเป็นไปได้ไม่มีที่สิ้นสุด และด้วยความรู้ที่คุณเพิ่งได้รับ คุณพร้อมแล้วที่จะเริ่มทำงาน
 
 ขอให้เขียนโค้ดสนุก ๆ และภาพของคุณแสดงผลคมชัดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

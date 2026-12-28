@@ -24,10 +24,6 @@ title: Vytvořte PDF vlastní velikosti – Převod HTML do PDF pomocí Aspose
 url: /cs/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF vlastní velikosti – převod HTML na PDF pomocí Aspose
 
 Už jste někdy potřebovali **vytvořit PDF vlastní velikosti** z HTML souboru? V tomto tutoriálu vám ukážeme, jak **převést HTML na PDF** a nastavit velikost stránky PDF pomocí Aspose.HTML pro Java.  
@@ -188,8 +184,3 @@ Nyní víte, jak **vytvořit PDF vlastní velikosti** ze zdroje HTML pomocí Asp
 Klidně experimentujte – vyměňte `PageSize.LETTER` za právnický formát, upravte okraje nebo vložte vlastní fonty. Dále můžete zkoumat **přidávání vodoznaků**, **šifrování PDF** nebo **hromadné zpracování více HTML souborů**. Všechny tyto témata staví na stejných základních konceptech, které jsme právě probrali.
 
 Máte otázku ohledně konkrétního okrajového případu? Zanechte komentář níže a já vám pomohu s řešením. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

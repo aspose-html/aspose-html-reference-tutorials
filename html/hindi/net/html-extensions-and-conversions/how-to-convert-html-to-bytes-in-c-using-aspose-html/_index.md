@@ -54,10 +54,6 @@ title: Aspose.Html का उपयोग करके C# में HTML को 
 url: /hi/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Html का उपयोग करके HTML को बाइट्स में कैसे परिवर्तित करें
 
 यदि आपको **HTML को बाइट्स में परिवर्तित** करने की आवश्यकता है किसी .NET एप्लिकेशन में, तो यह गाइड पूरी प्रक्रिया को चरण‑बद्ध तरीके से दिखाता है। आप देखेंगे कि **HTML को स्ट्रीम के रूप में कैसे सहेजें**, **कस्टम रिसोर्स हैंडलर** कैसे जोड़ें, और अंत में एक बाइट एरे कैसे प्राप्त करें जिसे आप स्टोर, ट्रांसमिट या कहीं और एम्बेड कर सकते हैं।
@@ -242,7 +238,6 @@ Byte array written to output.html (10234 bytes)
 
 हैप्पी कोडिंग!
 
-
 ## अगला क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
@@ -250,8 +245,3 @@ Byte array written to output.html (10234 bytes)
 - [C# में कस्टम रिसोर्स हैंडलर – HTML को ZIP में बदलने का ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [C# में HTML को सहेजना – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML को रेंडर करना – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

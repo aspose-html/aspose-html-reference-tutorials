@@ -24,10 +24,6 @@ title: C#'ta HTML Nasıl Zip'lenir – Aspose.HTML ile Web Sayfasını ZIP'e Akt
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'i C#'ta Zipleme – Aspose.HTML ile Web Sayfasını ZIP'e Aktarma
 
 C# uygulamanızdan doğrudan **HTML'i ziplemenin** nasıl yapılacağını hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede **web sayfasını dışa aktarmamız** gerekir, her resmi, CSS'i ve betiği alıp, ardından çevrim dışı kullanım veya dağıtım için tek bir arşive paketlememiz gerekir.  
@@ -239,8 +235,3 @@ class Program
 ## Sonuç
 
 Başlangıçtan sona **HTML'i ziplemenin** C# içinde nasıl yapılacağını, **web sayfasını dışa aktarma**, **web sayfası kaynaklarını indirme** ve **HTML'i zip olarak kaydetme** işlemlerini özel bir `ResourceHandler` ile gösterdik. Yaklaşım, büyük dosyalar, kimlik doğrulamalı siteler ve çok sayfalı taramalar gibi senaryoları da rahatlıkla ele alabilecek esnekliğe sahiptir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

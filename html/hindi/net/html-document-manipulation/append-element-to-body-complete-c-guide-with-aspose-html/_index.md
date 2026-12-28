@@ -24,10 +24,6 @@ title: बॉडी में तत्व जोड़ें – Aspose.HTML �
 url: /hi/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बॉडी में एलिमेंट जोड़ें – Aspose.HTML के साथ पूर्ण C# गाइड
 
 क्या आपको C# से किसी HTML दस्तावेज़ की **बॉडी में एलिमेंट जोड़ने** की ज़रूरत पड़ी है और आप सोचते रहे कि उदाहरण हमेशा अधूरे क्यों दिखते हैं? आप अकेले नहीं हैं। कई त्वरित‑स्टार्ट स्निपेट्स में आप देखेंगे कि एक पैराग्राफ़ जोड़ा गया है, लेकिन स्टाइलिंग विवरण—जैसे टेक्स्ट को **फ़ॉन्ट वेट बोल्ड सेट करना** या **फ़ॉन्ट फ़ैमिली Arial सेट करना**—छोड़ दिया जाता है।  
@@ -282,8 +278,3 @@ paragraph.SetAttribute("data-id", "12345");
 <img src="append-element-to-body.png" alt="append element to body example" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

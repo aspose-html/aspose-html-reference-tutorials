@@ -66,10 +66,6 @@ url: /it/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica Pagina Web Java – Carica Documenti HTML da URL con Aspose.HTML
 
 ## Introduzione
@@ -204,15 +200,8 @@ A: Il forum della community Aspose fornisce assistenza rapida; visitalo [qui](ht
 **Testato con:** Aspose.HTML for Java 24.10  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Carica documenti HTML da file in Aspose.HTML per Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Carica documenti HTML da stream con Aspose.HTML per Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Gestisci eventi di caricamento del documento in Aspose.HTML per Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

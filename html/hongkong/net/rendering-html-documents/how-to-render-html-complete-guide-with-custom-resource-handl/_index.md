@@ -22,10 +22,6 @@ title: 如何渲染 HTML – 完整指南與自訂資源處理程式
 url: /zh-hant/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何渲染 HTML – 完整指南與自訂資源處理程式
 
 曾經想過 **如何將 HTML 渲染** 成位圖，而不必自行處理瀏覽器引擎嗎？你並不孤單。許多開發者在需要快速取得動態頁面的螢幕截圖（例如用於電子郵件、報告或縮圖）時，常會卡關。好消息是？使用 Aspose.HTML，你可以將任何 HTML 字串轉換成圖像——不需要 UI、也不需要無頭 Chrome，只要純粹的 C# 程式碼。
@@ -221,8 +217,3 @@ pdf.Save("output.pdf");
 準備好下一步了嗎？試著將 PNG 輸出改為 JPEG，或調整不同的頁面尺寸，甚至把處理程式接入快取層，讓重複渲染瞬間完成。只要你能掌控每一個資源，想像空間無限。
 
 有任何問題或想分享的酷炫用例嗎？在下方留言，我們一起快樂渲染吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

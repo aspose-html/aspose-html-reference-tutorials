@@ -9,10 +9,6 @@ url: /zh/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML Java 添加页码 – 高级用法
 
 在现代 Web 开发中，微调 HTML 输出的外观可以显著提升可读性和专业度。**使用 Aspose.HTML for Java，您可以轻松添加页码、设置页边距并控制文档布局**——全部在 Java 中完成。本指南将逐步演示多个高级场景，包括自定义页边距、监控 DOM 变化、操作 HTML5 Canvas、自动填写表单以及调整 PDF/XPS 页面尺寸。
@@ -203,7 +199,6 @@ Aspose.HTML 允许您将 `DomMutationObserver` 附加到任意节点。这对于
 学习如何使用 Java 将 SVG 图像转换为 AVIF 格式，提供完整的步骤和代码示例。
 ### [在 Java 中设置设备 DPI – 完整沙盒指南](./set-device-dpi-aspose-in-java-complete-sandbox-guide/)
 
-
 ### [XPath 与命名空间在 Java 中 – 选择 SVG 元素的完整指南](./xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/)
 
 ### [在 Java 中执行 JavaScript – 完整 Aspose.HTML 指南](./execute-javascript-in-java-complete-aspose-html-guide/)
@@ -222,12 +217,6 @@ Aspose.HTML 允许您将 `DomMutationObserver` 附加到任意节点。这对于
 **测试环境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
 ### [从 MHTML 提取 HTML – 完整 Java 指南](./extract-html-from-mhtml-complete-java-guide/)
 
 ### [在 Java 中使用 Aspose.HTML 执行 JavaScript](./execute-javascript-in-java-using-aspose-html/)
@@ -237,10 +226,3 @@ Aspose.HTML 允许您将 `DomMutationObserver` 附加到任意节点。这对于
 **最后更新：** 2025-11-29  
 **测试环境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

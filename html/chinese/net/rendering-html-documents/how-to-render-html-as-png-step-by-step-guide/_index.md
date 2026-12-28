@@ -22,10 +22,6 @@ title: 如何将HTML渲染为PNG——一步步指南
 url: /zh/net/rendering-html-documents/how-to-render-html-as-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 HTML 渲染为 PNG – 完整 C# 教程
 
 是否曾经想过 **how to render html** 直接渲染成图像文件而不需要使用无头浏览器？你并不孤单。许多开发者需要从网页内容生成缩略图、电子邮件预览或 PDF，而最快捷的方式通常是在服务器端 **convert html to png**。  
@@ -218,8 +214,3 @@ namespace HtmlToPngDemo
 准备好下一步了吗？尝试不同的 DPI 值，将输出格式切换为 JPEG（`ImageFormat.Jpeg`），或使用 Aspose.PDF 将 PNG 直接嵌入 PDF。每种变体都基于你刚刚掌握的核心原理。
 
 如果你觉得本教程有帮助，请分享它，留下你的使用案例评论，或浏览我们其他关于图像处理和文档自动化的指南。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 執行 JavaScript Java – 在 HTML 上執行 JS 並附加元素
 url: /zh-hant/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 執行 JavaScript Java – 在 HTML 上執行 JS 並加入元素
 
 你有沒有想過如何在不啟動瀏覽器的情況下 **execute JavaScript Java**？也許你有一份需要即時調整的 HTML 報告，或是想從 Java 後端程式化地加入 `<p>` 標籤。好消息是，你不需要像 Node.js 那樣的重量級引擎——Aspose.HTML 為你提供一個輕量級的 `ScriptEngine`，直接在 `HTMLDocument` 上執行 JavaScript。
@@ -209,8 +205,3 @@ try {
 如果你想進一步探索，可嘗試載入遠端 URL、操作 CSS 類別，或評估完整的外部腳本檔案。相同的流程——載入 → 綁定 → 評估 → 驗證——適用於任何以 DOM 為中心的自動化任務。
 
 對 **run js from java** 有更多問題或需要協助擴展此方法？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

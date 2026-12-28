@@ -23,10 +23,6 @@ title: Hoe HTML renderen als PNG in C# – Stapsgewijze handleiding
 url: /nl/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te renderen als PNG in C# – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je HTML** rechtstreeks naar een PNG‑bestand kunt renderen zonder een browser te gebruiken? Misschien moet je een klein momentopname van een webpagina in een e‑mail invoegen, of bouw je een thumbnail‑service voor een CMS. Hoe dan ook, het probleem draait om het omzetten van markup naar een bitmap die je kunt opslaan of serveren.  
@@ -216,8 +212,3 @@ Voel je vrij om de afmetingen aan te passen, verschillende HTML‑fragmenten te 
 ---
 
 ![How to render HTML as PNG example](https://example.com/placeholder.png "How to render HTML as PNG – sample output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

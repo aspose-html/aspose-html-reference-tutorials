@@ -51,10 +51,6 @@ title: Comment obtenir le favicon – Guide complet Python pour extraire les ic�
 url: /fr/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir le favicon – Guide complet Python pour extraire les icônes de site
 
 Vous vous êtes déjà demandé **how to get favicon** sur n'importe quel site sans fouiller manuellement le code source de la page ? Vous n'êtes pas le seul—les développeurs, les experts SEO et même les designers ont souvent besoin de la petite icône qui représente un site. Dans ce tutoriel, nous vous montrerons une méthode propre, centrée sur Python, pour charger le HTML depuis une URL, localiser les balises `<link rel="icon">` et extraire les URL des icônes. À la fin, vous saurez exactement **how to get favicon** pour n'importe quel domaine, et vous disposerez d'un script réutilisable prêt pour vos projets.
@@ -283,8 +279,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

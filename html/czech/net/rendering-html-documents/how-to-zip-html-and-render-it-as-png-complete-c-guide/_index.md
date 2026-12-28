@@ -50,10 +50,6 @@ title: Jak zabalit HTML do ZIP a vykreslit jej jako PNG – Kompletní průvodce
 url: /cs/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML do ZIP a vykreslit jej jako PNG – Kompletní průvodce v C#  
 
 Už jste se někdy zamýšleli **jak zkomprimovat HTML** soubory a přitom je stále umět zobrazit jako obrázky? Možná budujete reporting engine, který potřebuje zabalit stylované HTML spolu s rychlým PNG náhledem. V tomto tutoriálu vás provedu přesně tím – vytvoříme stylovaný HTML úryvek, použijeme formátování **bold underline**, uložíme vše jako ZIP archiv a nakonec vykreslíme HTML do PNG, abyste mohli zkontrolovat antialiasing a hinting.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak použít Aspose k vykreslení HTML do PNG – Průvodce krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Jak vykreslit HTML jako PNG – Kompletní průvodce v C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

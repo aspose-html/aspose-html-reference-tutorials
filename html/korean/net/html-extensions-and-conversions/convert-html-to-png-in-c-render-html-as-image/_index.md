@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 변환 – HTML을 이미지로 렌더링
 url: /ko/net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 변환 – HTML을 이미지로 렌더링
 
 C#에서 **HTML을 PNG로 변환**해야 하는데 어떤 라이브러리를 사용해야 깔끔한 결과를 얻을 수 있을지 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 동적인 차트를 내보내거나, 이메일 템플릿을 썸네일로 만들거나, 웹 페이지의 정적 스냅샷이 필요할 때 **HTML을 이미지로 렌더링**하는 기능은 모든 개발자 도구함에 들어가면 좋은 트릭입니다.
@@ -209,8 +205,3 @@ namespace HtmlToPngDemo
 ## 결론
 
 이제 여러분은 탄탄한 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

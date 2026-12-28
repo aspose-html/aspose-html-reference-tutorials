@@ -24,10 +24,6 @@ title: Hoe een koptekst vet maken met CSS & C# – Complete stap‑voor‑stap g
 url: /nl/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Kop Vet Maken – Volledige Gids voor CSS & C#
 
 Heb je je ooit afgevraagd **hoe je een kop vet maakt** op een webpagina zonder eindeloos door documentatie te graven? Je bent niet de enige. De meeste ontwikkelaars lopen tegen dit probleem aan wanneer ze snel een visuele aanpassing nodig hebben, vooral wanneer ze HTML, CSS en een beetje C# combineren om de UI aan te sturen.  
@@ -283,8 +279,3 @@ Vet en cursief zijn visuele aanwijzingen, geen semantische. Voor schermlezers ku
 ## Conclusie
 
 We hebben alles behandeld wat je moet weten over **hoe je een kop vet maakt** en **hoe je cursief toepast**, plus de truc om **vet en cursief samen toe te passen** en **de lettertypegewicht van een kop in te stellen** programmatically vanuit C#. Door een kleine HTML‑pagina, een WinForms WebView2‑host en een handvol `ExecuteScriptAsync`‑aanroepen te gebruiken,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

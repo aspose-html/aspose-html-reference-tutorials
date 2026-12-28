@@ -69,10 +69,6 @@ title: 'html to pdf java 변환 작동 방식: pdf 페이지 크기 설정'
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환 – 완전 가이드
 
 빠르게 **html to pdf java**가 필요하고 결과 문서에 대한 완전한 제어를 원한다면, 여기가 바로 정답입니다. 이 튜토리얼에서는 Aspose.HTML for Java를 사용해 PDF 페이지 크기를 설정하고, 사용자 정의 폰트를 포함시키며, DPI를 300 dpi까지 높이고, 심지어 비밀번호 보호까지 몇 줄의 코드만으로 구현하는 방법을 보여줍니다. 마지막까지 진행하면 Maven이나 Gradle 빌드에 바로 넣을 수 있는 재사용 가능한 스니펫을 얻고, 각 설정 뒤에 숨은 “왜”를 이해하여 실제 프로젝트에 적용할 수 있게 됩니다.
@@ -294,9 +290,3 @@ A: 네—유효한 Aspose.HTML 라이선스를 적용하면 평가용 워터마�
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Set Pdf Page Size With Aspose Html Full Java Guide](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Add page numbers with Aspose.HTML Java – Advanced Usage](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

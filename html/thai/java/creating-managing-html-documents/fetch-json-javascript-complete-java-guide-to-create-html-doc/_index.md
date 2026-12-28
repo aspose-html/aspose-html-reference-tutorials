@@ -55,10 +55,6 @@ title: ดึง JSON ด้วย JavaScript – คู่มือ Java ฉบ
 url: /th/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – คู่มือ Java ครบชุดเพื่อสร้างเอกสาร HTML
 
 เคยสงสัยไหมว่า **fetch json javascript** จาก API สาธารณะและฝังผลลัพธ์โดยตรงลงในไฟล์ HTML แบบสแตติกที่สร้างโดย Java? คุณไม่ได้เป็นคนเดียวที่งงกับเรื่องนี้ ในหลายโครงการ—เช่นแดชบอร์ดต้นแบบเร็วหรือเครื่องมือสร้างรายงานอัตโนมัติ—คุณต้องดึงข้อมูล JSON และ **display json html** โดยไม่ต้องเปิดเว็บเซิร์ฟเวอร์เต็มรูปแบบ
@@ -328,8 +324,3 @@ public class JsExecution {
 - [สร้างเอกสาร HTML แบบอะซิงโครนัสใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

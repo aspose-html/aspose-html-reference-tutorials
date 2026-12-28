@@ -22,10 +22,6 @@ title: Cách đọc CSS trong Java – Hướng dẫn từng bước
 url: /vi/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc CSS trong Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách đọc CSS** từ một tệp HTML khi đang viết mã Java chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cần cả kiểu dáng thô mà bạn đã viết và giá trị cuối cùng được tính toán sau khi cascade chạy.  
@@ -220,8 +216,3 @@ Tất cả các ý tưởng này dựa trên các khái niệm cốt lõi mà ch
 ---
 
 *Chúc lập trình vui! Nếu bạn gặp bất kỳ vấn đề nào khi tìm hiểu **cách đọc CSS**, hãy để lại bình luận bên dưới và chúng ta sẽ cùng khắc phục.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

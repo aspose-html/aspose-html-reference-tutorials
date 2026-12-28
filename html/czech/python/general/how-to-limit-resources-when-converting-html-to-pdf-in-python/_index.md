@@ -34,10 +34,6 @@ title: Jak omezit zdroje při převodu HTML na PDF v Pythonu
 url: /cs/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit zdroje při převodu HTML na PDF v Pythonu
 
 Pokud potřebujete **jak omezit zdroje** během převodu HTML‑to‑PDF, tento průvodce poskytuje kompletní, připravené řešení. Nastavením správy zdrojů zabráníte načítání hlubokých odkazů, stahování velkých obrázků nebo nekonečnému spouštění skriptů, což udržuje převod rychlý a předvídatelný.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit HTML dokument s formátovaným textem a exportovat do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Převést HTML na PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

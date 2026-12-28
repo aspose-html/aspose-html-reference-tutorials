@@ -24,10 +24,6 @@ title: C# में HTML को PNG में रेंडर करें – A
 url: /hi/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PNG में रेंडर करना – Aspose.HTML के साथ पूर्ण गाइड
 
 क्या आपको कभी **HTML को PNG में रेंडर** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपको स्पष्ट परिणाम देगी? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे रिपोर्ट, थंबनेल या ईमेल प्रीव्यू के लिए लाइव वेबपेज का स्नैपशॉट लेने की कोशिश करते हैं।  
@@ -200,8 +196,3 @@ Aspose.HTML स्वचालित रूप से `@font-face` द्वा�
 - UI एसेट पाइपलाइन के लिए कई रेंडर्स को एक सिंगल स्प्राइट शीट में कॉम्बाइन करें।
 
 कोई सवाल है या कोई समस्या आती है? नीचे कमेंट करें, और हैप्पी कोडिंग!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

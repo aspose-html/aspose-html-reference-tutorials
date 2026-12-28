@@ -21,10 +21,6 @@ title: 將 HTML 另存為 PDF – 使用固定執行緒池的 Java 平行批次�
 url: /zh-hant/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 另存為 PDF – 使用固定執行緒池的平行批次轉換（Java）
 
 是否曾經需要 **save html as pdf**，卻發現單執行緒的方式慢得令人沮喪？你並不是唯一的開發者——在一次又一次地轉換數十頁時，往往會卡住。好消息是，你可以 **convert html to pdf** 並行執行，讓 CPU 承擔繁重工作，同時你可以悠閒喝咖啡。
@@ -217,8 +213,3 @@ public class ParallelConversionDemo {
 接下來的步驟？可以嘗試使用 `Files.list(Paths.get("YOUR_DIRECTORY"))` 進行目錄掃描，自動發現檔案，或是使用 `PdfSaveOptions` 微調壓縮與中繼資料。亦可將此邏輯整合至 Spring Boot REST 端點，打造即時的 HTML‑to‑PDF 服務。
 
 歡迎自行調整程式碼、加入日誌，或改用其他函式庫——核心概念不變：取得可重用的 Document、平行執行轉換、最後務必清理 Executor。祝開發順利，享受速度提升的快感！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

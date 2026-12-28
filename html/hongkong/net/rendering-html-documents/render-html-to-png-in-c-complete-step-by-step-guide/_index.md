@@ -22,10 +22,6 @@ title: 在 C# 中將 HTML 渲染為 PNG – 完整逐步指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 渲染為 PNG – 完整逐步指南
 
 是否曾需要 **render HTML to PNG**，卻不知該從哪裡開始於 .NET 專案中？你並不孤單。許多開發者在想要取得網頁的像素完美快照卻不想啟動完整瀏覽器時，常會卡住。  
@@ -266,8 +262,3 @@ class ZipPacker : ResourceHandler
 祝開發順利，願你的螢幕截圖永遠清晰無比！  
 
 ![已渲染的 PNG 預覽，顯示粗斜體標題](/images/rendered-preview.png "render html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

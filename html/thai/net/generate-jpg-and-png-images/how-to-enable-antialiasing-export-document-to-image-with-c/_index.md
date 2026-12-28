@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน Antialiasing – ส่งอ�
 url: /th/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing – ส่งออกเอกสารเป็นภาพใน C#
 
 เคยสงสัย **วิธีเปิดใช้งาน antialiasing** ขณะแปลงเอกสารเป็นรูปภาพหรือไม่? บางทีคุณอาจลองเรียก `Save` อย่างรวดเร็วแล้วผลลัพธ์ดูเป็นรอยหยัก โดยเฉพาะบนเส้นทแยงมุม ข่าวดีคือคุณไม่จำเป็นต้องเป็นผู้เชี่ยวชาญด้านกราฟิก—แค่ไม่กี่บรรทัดของ C# และตัวเลือกที่เหมาะสม
@@ -215,8 +211,3 @@ Next, you might explore adding watermarks, adjusting DPI for print‑quality out
 Happy coding, and enjoy those crisp, antialiased images! 
 
 ![PNG ที่เรนเดอร์พร้อมเปิดใช้งาน antialiasing](output.png "PNG ที่เรนเดอร์พร้อมเปิดใช้งาน antialiasing")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

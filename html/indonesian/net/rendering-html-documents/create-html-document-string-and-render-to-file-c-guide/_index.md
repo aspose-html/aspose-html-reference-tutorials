@@ -23,10 +23,6 @@ title: Buat String Dokumen HTML dan Render ke File – Panduan C#
 url: /id/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat String Dokumen HTML dan Render ke File – Panduan C#
 
 Pernahkah Anda perlu **create html document string** secara dinamis dan bertanya-tanya bagaimana cara mendapatkan file nyata darinya? Anda bukan satu-satunya. Dalam banyak skenario web‑automation atau pembuatan laporan, Anda memulai dengan potongan HTML kecil, lalu Anda perlu **render html to file** sehingga browser, klien email, atau layanan hilir dapat menggunakannya.  
@@ -295,8 +291,3 @@ Membuka `result.html` di browser apa pun akan menampilkan judul yang bergaya, pa
 ## Kesimpulan
 
 Anda sekarang tahu **how to create html document string**, memasukkannya ke Aspose.HTML, dan **render html to file** sambil mempertahankan CSS dan gambar. Tutorial ini mencakup semua hal mulai dari the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

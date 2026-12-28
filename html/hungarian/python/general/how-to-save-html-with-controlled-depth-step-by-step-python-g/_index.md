@@ -29,10 +29,6 @@ title: HTML mentése szabályozott mélységgel – Lépésről lépésre Python
 url: /hu/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t szabályozott mélységgel – Lépésről‑lépésre Python útmutató
 
 A HTML mentése trükkösnek tűnhet, ha hatalmas oldalakat kell kezelni, amelyek tucatnyi képet, szkriptet és stíluslapot húznak be. Ebben az útmutatóban végigvezetünk egy HTML dokumentum betöltésén, az erőforrás-kezelés beállításán, és **hogyan korlátozzuk a mélységet**, hogy a folyamat ne csapjon végtelen rekurzióba.
@@ -235,17 +231,10 @@ Nyugodtan módosítsa a szkriptet, adjon hozzá naplózást, vagy csomagolja CLI
 
 Boldog kódolást!
 
-
 ## Mit kellene még megtanulnia?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

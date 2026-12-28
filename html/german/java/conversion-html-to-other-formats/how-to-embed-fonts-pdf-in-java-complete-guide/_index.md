@@ -52,10 +52,6 @@ title: Wie man Schriftarten in PDFs in Java einbettet – Vollständige Anleitun
 url: /de/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in PDFs einbettet – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten in PDFs einbettet**, damit Ihre Dokumente auf jedem Rechner identisch aussehen? Wenn Sie Java‑Code schreiben und HTML‑Berichte in hochwertige PDFs umwandeln möchten, sind Sie hier genau richtig. In diesem Tutorial zeigen wir Ihnen außerdem, **wie man HTML nach PDF Java konvertiert**, die richtigen Seitengrößen auswählt und das Ergebnis PDF/A‑1b‑konform macht – alles mit Aspose.HTML.
@@ -186,17 +182,10 @@ Bereit für die nächste Herausforderung? Versuchen Sie, eine Kopf‑/Fußzeile 
 
 Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder stöbern Sie in der Aspose.HTML Java API‑Referenz für tiefere Anpassungen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

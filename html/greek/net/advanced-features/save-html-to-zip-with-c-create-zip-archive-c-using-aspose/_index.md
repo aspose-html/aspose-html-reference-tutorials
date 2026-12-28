@@ -58,10 +58,6 @@ title: Αποθήκευση HTML σε ZIP με C# – Δημιουργία αρ�
 url: /el/net/advanced-features/save-html-to-zip-with-c-create-zip-archive-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση html σε zip με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Ever wondered how to **save html to zip** directly from a .NET application? Maybe you’re building a reporting tool that needs to bundle an HTML page together with its images, CSS, and JavaScript into a single downloadable package. The good news? It’s not as cryptic as it sounds—especially when you throw Aspose.HTML into the mix.
@@ -315,7 +311,6 @@ var entry = _zip.CreateEntry($"assets/{info.ResourceName}");
 
 ![Διάγραμμα που δείχνει τη ροή του HTML εγγράφου σε αρχείο ZIP χρησιμοποιώντας έναν custom resource handler – save html to zip](/images/save-html-to-zip-diagram.png)
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -323,8 +318,3 @@ var entry = _zip.CreateEntry($"assets/{info.ResourceName}");
 - [Αποθήκευση HTML ως ZIP – Πλήρης C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα In‑Memory](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

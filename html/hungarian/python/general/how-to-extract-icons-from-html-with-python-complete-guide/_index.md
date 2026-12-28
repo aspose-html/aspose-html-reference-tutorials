@@ -46,10 +46,6 @@ title: Hogyan lehet ikonokat kinyerni HTML‑ből Python segítségével – Tel
 url: /hu/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki ikonokat HTML‑ből Python‑nal – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan vonjunk ki ikonokat** egy weboldalról anélkül, hogy böngészőt nyitnál? Lehet, hogy egy webkatalógust, egy SEO audit eszközt építesz, vagy egyszerűen csak kíváncsi vagy a tabokban megjelenő apró favikonokra. A jó hír, hogy néhány Python‑sorral megoldható – nincs szükség Seleniumra, headless Chrome‑ra, csak egy egyszerű szöveges HTML‑fájlra.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan kérdezzünk le HTML‑t Java‑ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hogyan szerkesszük a HTML‑dokumentum fát Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [HTML‑dokumentum mentése fájlba Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

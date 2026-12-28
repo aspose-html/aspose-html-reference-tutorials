@@ -26,10 +26,6 @@ title: HTML lekérdezése Java-ban – HTML betöltése, CSS szelektor, és cím
 url: /hu/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan kérdezzünk le html-t Java‑ban – Teljes körű útmutató
 
 Gondoltad már, **hogyan kérdezzünk le html** egy helyi fájlból tiszta Java használatával? Lehet, hogy árfigyelőt, tartalomkaparót építesz, vagy egyszerűen csak fejezetcímeket szeretnél kinyerni egy e‑könyvből. Tapasztalatom szerint a legnagyobb akadály nem a könyvtár – hanem annak a megfelelő kombinációnak a megtalálása, hogy betöltés, kiválasztás és adatkinyerés hogyan működjön anélkül, hogy a hajadba nyúlnál.
@@ -186,8 +182,3 @@ Ha élvezted ezt a bemutatót, próbáld ki a következő lépéseket:
 * **Combine with Selenium** dinamikus oldalakhoz, amelyek JavaScript végrehajtást igényelnek.
 
 Boldog kódolást, és legyenek HTML lekérdezéseid mindig a szükséges adatokat visszaadóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

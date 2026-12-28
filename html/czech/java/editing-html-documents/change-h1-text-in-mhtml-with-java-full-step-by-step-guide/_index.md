@@ -23,10 +23,6 @@ title: Změna textu h1 v MHTML pomocí Javy – Kompletní průvodce krok za kro
 url: /cs/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna textu h1 v MHTML pomocí Javy – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **změnit text h1** uvnitř souboru MHTML, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když se snaží upravit archivované webové stránky. V tomto tutoriálu uvidíte přesně, jak načíst dokument MHTML, upravit prvek `<h1>` a výsledek uložit zpět, vše pomocí několika řádků Javy s využitím Aspose.HTML. Přitom se také podíváme, jak **převést MHTML na HTML** a **modifikovat HTML DOM** pro další případy použití.
@@ -209,8 +205,3 @@ Aspose.HTML poskytuje plnohodnotný DOM podobný prohlížečům, což je výkon
 ## Závěr
 
 You now know how to **change h1 text** inside an MHTML archive, how to **convert MHTML to
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

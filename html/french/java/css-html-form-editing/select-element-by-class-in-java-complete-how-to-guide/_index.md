@@ -49,10 +49,6 @@ title: java load html file – sélectionner un élément par classe – Guide c
 url: /fr/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java charger fichier html – sélectionner un élément par classe – Guide complet
 
 Si vous avez jamais eu besoin de **java load html file** et ensuite de sélectionner un élément spécifique par sa classe CSS, vous êtes au bon endroit. Que vous construisiez un scraper web, un test UI automatisé, ou un outil d’analyse de contenu, Aspose.HTML vous permet d’accomplir ces tâches en quelques lignes de Java. Dans ce guide, nous parcourrons le chargement du document HTML, l’interrogation du DOM, la récupération du style calculé, et la lecture de toute propriété CSS qui vous intéresse—comme `font-size` ou `color`. À la fin, vous disposerez d’un exemple autonome, prêt à copier‑coller, qui s’exécute sur Java 17+.
@@ -295,8 +291,6 @@ Vous venez d’apprendre comment **java load html file**, sélectionner un élé
 
 ![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
 
-{{< blocks/products/products-backtop-button >}}
-
 **Last Updated:** 2026-06-09  
 **Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Author:** Aspose
@@ -306,8 +300,3 @@ Vous venez d’apprendre comment **java load html file**, sélectionner un élé
 - [Select Element By Class In Java Complete How To Guide](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

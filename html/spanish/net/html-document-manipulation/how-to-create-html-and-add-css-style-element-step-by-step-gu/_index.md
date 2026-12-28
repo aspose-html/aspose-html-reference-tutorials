@@ -25,10 +25,6 @@ title: Cómo crear HTML y agregar un elemento de estilo CSS – Guía paso a pas
 url: /es/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear HTML y agregar un elemento de estilo CSS – Tutorial completo en C#
 
 Cómo crear HTML en C# usando Aspose.Html es una tarea común cuando necesitas generar páginas web al vuelo. En este tutorial verás **cómo agregar un elemento de estilo CSS**, **cómo modificar CSS** y **aplicar estilo de fuente** de forma programática, todo sin tocar un archivo físico.
@@ -222,8 +218,3 @@ Ahora sabes **cómo crear HTML**, **cómo agregar CSS**, **cómo modificar CSS**
 ¿Listo para el siguiente desafío? Prueba cambiar `WebFontStyle.BoldItalic` por `WebFontStyle.Normal` y observa cómo cambia la página, o experimenta con selectores adicionales como `.subtitle`. También podrías generar una hoja de estilos completa dinámicamente según las preferencias del usuario y luego adjuntarla con el mismo patrón `CreateElement("style")`.
 
 Si encontraste útil esta guía, compártela con tus compañeros, deja un comentario con tus propias mejoras o explora temas relacionados como **cómo modificar css en tiempo de ejecución** y **cómo agregar elemento de estilo css** para escenarios de tematización compleja. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

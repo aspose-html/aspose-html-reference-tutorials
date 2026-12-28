@@ -22,14 +22,6 @@ title: วิธีบันทึก HTML ด้วย Aspose.Html – คู�
 url: /th/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ด้วย Aspose.Html – คู่มือ C# ฉบับเต็ม
 
 เคยสงสัย **วิธีบันทึก HTML** ที่ดึงมาจากเว็บโดยไม่ต้องเขียนไฟล์ชั่วคราวลงดิสก์หรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนต้องการดึงหน้าเว็บ ปรับแต่ง แล้วส่งต่อให้ลูกค้าหรือเก็บไว้ในหน่วยความจำ ในบทแนะนำนี้เราจะพาคุณทำตามขั้นตอนนั้นโดยใช้ Aspose.Html เพื่อ **โหลด HTML จาก URL**, แปลง URL เป็น HTML, ดึงผลลัพธ์ **เป็นสตริง**, และสำคัญที่สุดคือแสดง **วิธีสร้าง handler** สำหรับการจัดการทรัพยากรแบบกำหนดเอง
@@ -202,8 +194,3 @@ Aspose.Html เคารพ charset ที่ประกาศในหน้�
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมกดดาว, แชร์ให้ทีมงาน, หรือแสดงความคิดเห็นพร้อมตัวอย่างของคุณเอง ขอให้โค้ดดิ้งสนุกและเพลิดเพลินกับอิสระในการจัดการ HTML อย่างเต็มที่ในหน่วยความจำ!  
 
 ![How to Save HTML](/images/how-to-save-html.png "how to save html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

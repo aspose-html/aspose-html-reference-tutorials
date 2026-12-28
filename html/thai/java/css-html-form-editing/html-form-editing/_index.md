@@ -96,10 +96,6 @@ url: /th/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งแบบฟอร์ม HTML ด้วย Java – การแก้ไข การส่ง และการตรวจสอบการส่งแบบฟอร์มด้วย Aspose.HTML for Java
 
 ## บทนำ
@@ -266,10 +262,3 @@ A: `result.isSuccess()` จะคืนค่า `false`; คุณสามา�
 - [ตรวจสอบการส่งฟอร์ม - การแก้ไขและส่งฟอร์ม HTML ด้วย Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [อัตโนมัติการกรอกฟอร์ม HTML ด้วย Aspose.HTML for Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [การแก้ไขฟอร์ม CSS และ HTML ด้วย Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

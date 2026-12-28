@@ -67,10 +67,6 @@ title: Загрузка HTML‑строки в C# — полное руково
 url: /ru/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка html-строки в C# – полное руководство с пользовательским обработчиком
 
 Если вам нужно **загрузить html-строку** в приложении C#, это руководство покажет, как это сделать, и как **создать пользовательский обработчик** для управления ресурсами. Вы также узнаете, **как сохранить htmldocument** с использованием **пользовательской обработки ресурсов**, чтобы каждое изображение, CSS‑файл или скрипт были записаны точно там, где вы хотите.
@@ -326,8 +322,3 @@ Console.WriteLine(resultHtml);
 - [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Как заархивировать HTML в C# – Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

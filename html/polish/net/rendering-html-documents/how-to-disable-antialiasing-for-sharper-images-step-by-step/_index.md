@@ -51,10 +51,6 @@ title: Jak wyłączyć antyaliasing, aby uzyskać ostrzejsze obrazy – przewodn
 url: /pl/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyłączyć antyaliasing, aby uzyskać ostrzejsze obrazy – przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak wyłączyć antyaliasing** przy renderowaniu HTML do obrazu? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich ikony lub schematy stają się rozmyte, ponieważ renderujący domyślnie wygładza każdy krawędź. Dobra wiadomość? Wyłączenie antyaliasingu to jednowierszowy kod, który natychmiast **poprawia ostrość obrazu** w scenariuszach wymagających precyzyjnego odwzorowania pikseli.
@@ -218,14 +214,8 @@ Jeśli ten przewodnik okazał się pomocny, daj łapkę w górę, podziel się n
 
 ![przykład wyłączenia antyaliasingu](/images/disable-antialiasing.png "przykład wyłączenia antyaliasingu")
 
-
 ## Powiązane tutoriale
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

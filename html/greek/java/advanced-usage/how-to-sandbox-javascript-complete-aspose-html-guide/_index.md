@@ -48,10 +48,6 @@ title: Πώς να κάνετε sandbox σε JavaScript – Πλήρης οδη�
 url: /el/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να απομονώσετε τη JavaScript – πλήρης οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να απομονώσετε τη JavaScript** ώστε τα κακόβουλα σενάρια να μην δημιουργούν τρύπες στο σύστημά σας; Δεν είστε μόνοι. Σε πολλές ροές εργασίας αυτοματοποίησης ιστού ή επεξεργασίας HTML πρέπει να επιτρέψετε σε μια σελίδα να εκτελεί τα δικά της σενάρια, όμως πρέπει να τα περιορίσετε — χωρίς κλήσεις δικτύου, χωρίς ατέρμονους βρόχους και χωρίς εκπλήξεις στο μέγεθος της οθόνης. Αυτό το tutorial σας δείχνει ακριβώς αυτό, και επίσης απαντά στην σχετική ερώτηση **πώς να εκτελέσετε JavaScript σε απομονωμένο περιβάλλον** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML για Java.
@@ -245,8 +241,3 @@ A: Ναι, η ενσωματωμένη μηχανή βασισμένη στο V8
 - [Δημιουργία Sandbox για HTML σε Java – Οδηγός βήμα προς βήμα](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Ενεργοποίηση Εκτέλεσης Σεναρίων σε Java – Πλήρης Οδηγός Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Πώς να Εκτελέσετε JavaScript σε Java – Πλήρης Οδηγός](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

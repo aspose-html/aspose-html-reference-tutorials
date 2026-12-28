@@ -22,10 +22,6 @@ title: Создание PDF из HTML с помощью Aspose.HTML – пош
 url: /ru/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML – Полный учебник Aspose.HTML
 
 Когда‑нибудь вам нужно было **create pdf from html**, но вы не были уверены, какая библиотека предоставит тонкий контроль над шрифтами, размером страницы и стилями? Вы не одиноки. В этом руководстве мы пройдем реальный пример, который **convert html to pdf** с использованием библиотеки Aspose.HTML for .NET, одновременно показывая, как **set pdf page size** и **append style to head** для пользовательских шрифтов.
@@ -209,8 +205,3 @@ Ready for the next challenge? Try **convert html to pdf** with more complex layo
 Happy coding, and may your PDFs always look exactly as you intended! 
 
 ![Пример создания PDF из HTML](/images/create-pdf-from-html.png "Скриншот, показывающий сгенерированный PDF – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

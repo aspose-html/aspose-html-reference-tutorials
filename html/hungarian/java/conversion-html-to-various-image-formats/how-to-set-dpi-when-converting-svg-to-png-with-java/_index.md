@@ -25,10 +25,6 @@ title: Hogyan állítsuk be a DPI-t SVG‑ról PNG‑re Java‑val konvertálva
 url: /hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t SVG‑ról PNG‑re konvertáláskor Java‑val
 
 Gondolkodtál már azon, **hogyan állítsuk be a DPI-t** egy SVG‑ról PNG‑re konvertáláskor, hogy az eredmény éles legyen egy nyomtatásra kész poszteren? Nem vagy egyedül. Sok projektben—gondolj marketing szórólapokra, UI makettekre vagy műszaki diagramokra—egy magas felbontású PNG előállítása SVG‑ből elengedhetetlen.
@@ -151,8 +147,3 @@ Nyugodtan kísérletezz—próbáld ki a 72 DPI‑t webes bélyegképekhez, a 
 ![hogyan állítsuk be a DPI-t](placeholder-image.png "Illusztráció a DPI beállításáról Java konverziós munkafolyamatban")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

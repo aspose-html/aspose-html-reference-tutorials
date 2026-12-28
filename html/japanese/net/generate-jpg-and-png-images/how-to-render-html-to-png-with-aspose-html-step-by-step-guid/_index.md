@@ -21,10 +21,6 @@ title: Aspose.HtmlでHTMLをPNGに変換する方法 – ステップバイス�
 url: /ja/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド
 
 ビットマップファイルに **HTML をレンダリングする方法** を疑問に思ったことはありませんか？このガイドでは、Aspose.Html for .NET を使用して **HTML を PNG にレンダリングする方法** をご紹介します。レポートサービスを構築したり、メール用のサムネイルを生成したり、スニペットの簡単なビジュアルが必要なだけの場合でも、HTML を画像に変換するのは便利なテクニックです。
@@ -213,8 +209,3 @@ Aspose.Html を使用して **HTML を PNG 画像にレンダリング** する�
 次は何をしますか？ファイルサイズが問題なら PNG から JPEG に切り替えてみたり、印刷品質の出力向けに DPI を上げてみたり、生成した PNG を PDF ジェネレータに流し込んでフルドキュメントワークフローを構築したりしてください。API はこれらすべてのシナリオに柔軟に対応できます。
 
 問題が発生した場合（フォントが欠けている、レイアウトが期待と異なるなど）は、遠慮なくコメントを残してください。Happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

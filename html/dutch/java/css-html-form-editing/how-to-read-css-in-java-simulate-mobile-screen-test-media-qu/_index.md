@@ -24,10 +24,6 @@ title: Hoe CSS in Java lezen – Simuleer een mobiel scherm en test media querie
 url: /nl/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe CSS te lezen in Java – Simuleer mobiel scherm & test media queries
 
 Heb je je ooit afgevraagd **hoe je CSS kunt lezen** uit een live HTML-document terwijl je doet alsof je op een telefoon zit? Misschien ben je een responsieve hero‑banner aan het aanpassen en moet je de achtergrondkleur verifiëren die een media query oplevert. In deze tutorial laten we je een volledige, uitvoerbare oplossing zien die je **een mobiel scherm laat simuleren**, **de device pixel ratio instelt**, **elementstijl ophaalt**, en **media queries test**—alles met Aspose HTML for Java.
@@ -190,8 +186,3 @@ Je hebt nu een solide, end‑to‑end recept voor **hoe je CSS kunt lezen** uit 
 Klaar voor de volgende stap? Probeer andere berekende eigenschappen (font‑size, margin, enz.) te extraheren, loop over een lijst van selectors, of embed deze logica in een JUnit‑test suite. Hetzelfde patroon werkt voor elk responsief component dat je moet valideren.
 
 Veel plezier met coderen, en moge je media queries altijd gedragen zoals bedoeld!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

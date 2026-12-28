@@ -22,10 +22,6 @@ title: تحويل HTML إلى PNG في C# – دليل خطوة بخطوة
 url: /ar/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG باستخدام C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **render HTML to PNG** لكن لم تكن متأكدًا أي مكتبة ستعطيك نتائج دقيقة على مستوى البكسل؟ لست وحدك. في العديد من خطوط عمل تحويل الويب إلى صورة يواجه المطورون مشاكل مثل الخطوط المفقودة، النص الضبابي، أو السؤال المخيف “كيف ألتقط الـ HTML دون كتابته إلى القرص أولاً؟”
@@ -261,8 +257,3 @@ Rendered image saved.
 - **PDF conversion:** استبدال `ImageRenderer` بـ `PdfRenderer` إذا احتجت يومًا إلى **convert html to pdf** بدلاً من PNG.
 
 لا تتردد في تجربة خيارات عرض مختلفة، أو تغيير تنسيق الإخراج، أو ربط الشيفرة بواجهة ويب API تُعيد الصور مباشرة. إذا واجهت مشكلة، اترك تعليقًا أدناه – برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Εκτέλεση ασύγχρονου JavaScript σε Java – Πλήρη
 url: /el/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση ασύγχρονης JavaScript σε Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **execute async javascript** από μια εφαρμογή Java αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν να γεφυρώσουν τη διακομιστική Java με τα script της πλευράς του πελάτη. Τα καλά νέα είναι ότι με το Aspose.HTML μπορείτε να εκτελέσετε μια πλήρη κλήση `fetch`, να διαβάσετε ένα τοπικό αρχείο JSON και να λάβετε το αποτέλεσμα πίσω στον κώδικα Java—χωρίς πρόγραμμα περιήγησης.
@@ -217,8 +213,3 @@ public class JsExecution {
 Όλες αυτές οι επεκτάσεις περιστρέφονται γύρω από τις βασικές ιδέες της φόρτωσης HTML, της ανάγνωσης JSON και της εκτέλεσης JavaScript fetch—οπότε είστε ήδη έτοιμοι για πιο βαθιές δοκιμές.
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε πρόβλημα; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

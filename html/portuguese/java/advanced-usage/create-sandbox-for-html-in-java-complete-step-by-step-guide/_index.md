@@ -65,10 +65,6 @@ title: Crie um sandbox para HTML em Java – Guia completo passo a passo
 url: /pt/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie sandbox para HTML em Java – Guia Completo Passo a Passo
 
 Já precisou **create sandbox for HTML** em uma aplicação Java, mas não sabia como manter scripts maliciosos afastados? Você não está sozinho. Em aplicativos Java modernos centrados na web, carregar HTML de terceiros sem o isolamento adequado é uma receita para problemas.  
@@ -259,17 +255,10 @@ Sinta-se à vontade para experimentar — troque o CDN, aperte as diretivas ou d
 
 Tem dúvidas ou um cenário de CSP complicado? Deixe um comentário abaixo e vamos solucionar juntos. Feliz codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

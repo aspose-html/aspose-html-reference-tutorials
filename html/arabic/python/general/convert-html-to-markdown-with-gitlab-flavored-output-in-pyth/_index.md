@@ -56,10 +56,6 @@ title: تحويل HTML إلى Markdown مع مخرجات بنكهة GitLab في 
 url: /ar/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown مع مخرجات بنكهة GitLab في بايثون
 
 إذا كنت بحاجة إلى **تحويل HTML إلى markdown** بسرعة، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. سواءً كنت توثّق موقعًا ثابتًا كبيرًا أو تصدر مقالة واحدة، يتعامل المثال أدناه مع الصفحات الضخمة، يطبق صيغة markdown بنكهة GitLab، ويحفظ النتيجة باستدعاء واحد.
@@ -238,8 +234,3 @@ if __name__ == "__main__":
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

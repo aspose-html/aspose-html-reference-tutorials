@@ -52,10 +52,6 @@ title: 如何限制 HTML 處理中的遞迴 – 完整指南
 url: /zh-hant/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 處理中限制遞迴 – 完整指南
 
 有沒有想過 **如何限制遞迴**，當你在解析一個巨大的 HTML 檔案時？很可能你已經遇到過堆疊溢位錯誤，或是腳本因為資源不斷拉取更多資源而永遠卡住。簡而言之，未受控的遞迴深度會把簡單的轉換變成噩夢。  
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

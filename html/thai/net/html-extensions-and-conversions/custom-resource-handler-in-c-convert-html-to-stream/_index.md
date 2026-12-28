@@ -29,10 +29,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเองใน C# – แปลง HTML เป็น Stream
 
 เคยสงสัยไหมว่า **ตัวจัดการทรัพยากรแบบกำหนดเอง** จะช่วยให้คุณแปลง HTML เป็น stream ได้อย่างไรโดยไม่ต้องเขียนไฟล์ลงดิสก์? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้อง *แปลง HTML เป็น stream* โดยไม่ใช้ระบบไฟล์, โดยเฉพาะในสภาพแวดล้อมคลาวด์‑เนทีฟหรือ sandboxed
@@ -253,8 +249,3 @@ HTML saved to MemoryStream and written to output.html
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

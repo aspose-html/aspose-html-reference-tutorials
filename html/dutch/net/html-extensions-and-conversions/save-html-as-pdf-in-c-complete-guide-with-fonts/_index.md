@@ -24,10 +24,6 @@ title: HTML opslaan als PDF in C# – Complete gids met lettertypen
 url: /nl/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als PDF in C# – Complete gids met lettertypen
 
 Heb je ooit **HTML als PDF** moeten opslaan vanuit een C#-applicatie, maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze facturen, rapporten of afdrukbare bonnen direct vanuit webinhoud willen verzenden.  
@@ -263,8 +259,3 @@ Door deze gids te volgen kun je ook **HTML naar PDF converteren**, **PDF generer
 - Integreer deze workflow in een ASP.NET Core‑API zodat je webservice PDFs op aanvraag kan retourneren.  
 
 Heb je vragen over randgevallen of heb je hulp nodig bij het afstemmen van de render‑pipeline? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

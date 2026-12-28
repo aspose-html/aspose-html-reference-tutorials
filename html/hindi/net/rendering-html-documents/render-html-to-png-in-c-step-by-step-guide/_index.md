@@ -24,10 +24,6 @@ title: C# में HTML को PNG में रेंडर करें – �
 url: /hi/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PNG में रेंडर करें – पूर्ण प्रोग्रामिंग वॉकथ्रू
 
 क्या आपको **HTML को PNG में रेंडर** करने की ज़रूरत पड़ी है लेकिन सही लाइब्रेरी नहीं मिली जिससे पिक्सेल‑परफेक्ट रिज़ल्ट मिले? आप अकेले नहीं हैं। कई वेब‑टू‑इमेज पाइपलाइन में डेवलपर्स फ़ॉन्ट्स की कमी, धुंधला टेक्स्ट, या “HTML को डिस्क पर लिखे बिना कैसे कैप्चर करें?” जैसी समस्याओं से जूझते हैं।
@@ -259,8 +255,3 @@ Rendered image saved.
 - **PDF कन्वर्ज़न:** यदि आपको PNG की बजाय **convert html to pdf** चाहिए तो `ImageRenderer` को `PdfRenderer` से बदल दें।  
 
 विभिन्न रेंडरिंग ऑप्शन के साथ प्रयोग करें, आउटपुट फ़ॉर्मेट बदलें, या कोड को वेब API में इंटीग्रेट करें जो ऑन‑द‑फ़्लाई इमेज रिटर्न करता है। अगर कोई समस्या आती है, तो नीचे कमेंट करें – हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

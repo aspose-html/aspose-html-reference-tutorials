@@ -35,10 +35,6 @@ title: Pythonでカスタムフォーマッタを使用してHTMLをMarkdownに�
 url: /ja/python/general/how-to-convert-html-to-markdown-with-a-custom-formatter-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでカスタムフォーマッタを使用してHTMLをMarkdownに変換する方法
 
 HTMLを**Markdownに変換**する必要がある場合、このチュートリアルではプログラムで実行するための正確な手順を示します。**HTMLをMarkdownとしてエクスポート**する方法、目的のフォーマッタを設定する方法、そして単一のPython呼び出しで変換を実行する方法が分かります。
@@ -158,8 +154,3 @@ for filename in os.listdir(source_dir):
 - [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java 用 Markdown を HTML に変換 - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

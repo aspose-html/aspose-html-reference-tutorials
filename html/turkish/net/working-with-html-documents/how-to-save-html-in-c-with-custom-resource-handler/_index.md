@@ -24,10 +24,6 @@ title: C#'ta Özel Kaynak İşleyicisi ile HTML Nasıl Kaydedilir
 url: /tr/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Özel Kaynak İşleyici Kullanarak HTML Kaydetme
 
 Hiç **html kaydetmenin** doğrudan bir dizeden, diske dokunmadan nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, raporları anında oluşturmak ya da içeriği bir tarayıcıya akıtmak istediklerinde bu soruna takılıyor. İyi haber şu ki Aspose.HTML tüm süreci çocuk oyuncağı hâline getiriyor ve hatta kendi depolama mantığınızı özel bir kaynak işleyiciyle entegre edebiliyorsunuz.
@@ -235,8 +231,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **Kodlamayı değiştirebilir miyim?**  
   Evet—`saveOptions.Encoding = Encoding.UTF8` (veya başka bir kodlama) ayarlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

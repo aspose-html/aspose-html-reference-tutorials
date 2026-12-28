@@ -23,10 +23,6 @@ title: Többoldalas TIFF létrehozása SVG-ből Java-ban – Lépésről‑lép�
 url: /hu/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többoldalas TIFF létrehozása SVG-ből Java‑ban – Lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **többoldalas TIFF** létrehozására SVG‑ből, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor nyomtatható, veszteségmentes dokumentumra van szükség, amely több oldalon terjed. Ebben az útmutatóban egy teljes, azonnal futtatható megoldáson keresztül vezetünk, amely bemutatja, **hogyan konvertáljuk az SVG‑t TIFF‑re**, hogyan töltsük be az SVG dokumentumot Java‑ban, és hogyan konfiguráljuk a kimenetet, hogy **többoldalas TIFF** fájlokat hozzunk létre LZW tömörítéssel.
@@ -161,8 +157,3 @@ Most megmutattuk, hogyan **hozzunk létre többoldalas TIFF‑et** SVG‑ből Ja
 Készen állsz a következő kihívásra? Próbáld meg egy SVG mappát egyetlen többoldalas TIFF‑be konvertálni, kísérletezz különböző tömörítési sémákkal, vagy fedezd fel a PDF kimenetet a `TiffConversionOptions` helyett `PdfConversionOptions` használatával. Ugyanazok az elvek érvényesek, így magabiztosan bővítheted ezt a mintát más formátumokra.
 
 Van kérdésed, vagy furcsa SVG‑es esetbe ütköztél? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

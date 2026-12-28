@@ -58,10 +58,6 @@ title: जनरेटेड HTML परिणाम सहेजें – प�
 url: /hi/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जनरेटेड HTML परिणाम सहेजें – पूर्ण टेम्पलेट प्रोसेसिंग गाइड
 
 क्या आपने कभी सोचा है कि **जनरेटेड HTML परिणाम सहेजें** बिना सिरदर्द के कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप एक स्थैतिक साइट जेनरेटर, एक ईमेल टेम्पलेटिंग इंजन बना रहे हों, या बस कुछ डेटा को एक सुंदर फ़ॉर्मेटेड पेज में डालना चाहते हों, चरणों को तोड़ने के बाद यह आश्चर्यजनक रूप से सरल है।
@@ -265,8 +261,3 @@ public class TemplateRunner {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

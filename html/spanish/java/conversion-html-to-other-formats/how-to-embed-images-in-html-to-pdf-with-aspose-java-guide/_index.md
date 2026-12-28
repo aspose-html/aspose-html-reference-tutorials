@@ -23,10 +23,6 @@ title: Cómo incrustar imágenes en HTML a PDF con Aspose – guía Java
 url: /es/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo incrustar imágenes en HTML a PDF con Aspose – Guía Java
 
 ¿Alguna vez te has preguntado **cómo incrustar imágenes** al convertir HTML a PDF en Java? No eres el único. Muchos desarrolladores se topan con un problema cuando su HTML hace referencia a imágenes que están dentro del JAR o en un servidor privado, y la conversión termina con marcadores de posición en blanco. ¿La buena noticia? Aspose HTML for Java te permite conectar un **custom resource handler** para que cada imagen, CSS o script se resuelva exactamente como lo necesitas.
@@ -272,8 +268,3 @@ Si te sientes cómodo con esta configuración, los siguientes pasos lógicos son
 ---  
 
 ![ejemplo de cómo incrustar imágenes](placeholder.png "cómo incrustar imágenes en la conversión a PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

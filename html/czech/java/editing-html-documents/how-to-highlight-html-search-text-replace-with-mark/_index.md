@@ -22,10 +22,6 @@ title: Jak zvýraznit HTML – vyhledat text a nahradit <mark>
 url: /cs/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zvýraznit HTML – vyhledat text a nahradit pomocí `<mark>`
 
 Už jste se někdy zamýšleli **jak zvýraznit HTML**, když se určité slovo objeví vícekrát? Možná budujete dokumentační web, blogový engine nebo jen potřebujete zdůraznit název značky na statické stránce. Dobrá zpráva? Je to celkem jednoduché, jakmile víte, jak vyhledat text v HTML a obalit výsledek elementem `<mark>`.
@@ -193,8 +189,3 @@ Další kroky? Zkuste rozšířit skript tak, aby:
 Tyto varianty prohloubí vaše pochopení jak Aspose.HTML API, tak obecných vzorů pro zpracování textu.  
 
 Pokud narazíte na problémy nebo máte nápady na další vylepšení, zanechte komentář níže. Šťastné zvýrazňování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

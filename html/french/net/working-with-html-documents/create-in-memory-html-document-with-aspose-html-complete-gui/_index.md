@@ -67,10 +67,6 @@ title: Créer un document HTML en mémoire avec Aspose.HTML – Guide complet
 url: /fr/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML en mémoire avec Aspose.HTML – Guide complet
 
 Vous avez déjà eu besoin de **créer un document HTML en mémoire** mais vous ne vouliez pas encombrer votre disque avec des fichiers temporaires ? Vous n'êtes pas seul. Que vous construisiez un moteur de modèles d'e‑mail, un convertisseur PDF ou un navigateur sans tête, manipuler le HTML entièrement en mémoire rend les choses rapides et ordonnées. Dans ce guide, nous passerons en revue les étapes exactes pour **créer un document HTML en mémoire** en utilisant Aspose.HTML pour .NET puis **convertir le HTML en flux** afin que vous puissiez le transmettre directement à une autre API—sans aucune opération d'E/S de fichier.
@@ -203,8 +199,6 @@ En vérifiant `resource.Type`, vous pouvez décider de retourner un `MemoryStrea
 
 Voici un programme autonome que vous pouvez copier‑coller dans une application console. Il crée un document HTML en mémoire, le convertit en flux, et affiche le résultat dans la console.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -212,8 +206,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Fournisseur de flux mémoire en .NET avec Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Créer un fournisseur de flux en .NET avec Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

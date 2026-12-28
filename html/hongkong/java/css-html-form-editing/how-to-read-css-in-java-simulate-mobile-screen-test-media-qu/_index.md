@@ -20,10 +20,6 @@ title: 在 Java 中閱讀 CSS – 模擬手機螢幕並測試媒體查詢
 url: /zh-hant/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中讀取 CSS – 模擬手機螢幕並測試 Media Queries
 
 有沒有想過 **如何從即時的 HTML 文件中讀取 CSS**，同時假裝自己正使用手機？或許你正在微調一個響應式的 Hero 橫幅，需要驗證媒體查詢所產生的背景顏色。本教學將示範一個完整、可執行的解決方案，讓你 **模擬手機螢幕**、**設定裝置像素比 (device pixel ratio)**、**取得元素樣式**，以及 **測試 Media Queries**——全部使用 Aspose HTML for Java。
@@ -198,8 +194,3 @@ public class SandboxTutorial {
 準備好下一步了嗎？試著擷取其他計算屬性（字型大小、margin 等），對多個 selector 進行迴圈，或將此邏輯嵌入 JUnit 測試套件。相同的模式適用於任何需要驗證的響應式元件。
 
 祝開發順利，願你的 Media Queries 永遠如你所願！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

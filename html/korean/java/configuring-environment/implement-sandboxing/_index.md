@@ -79,10 +79,6 @@ url: /ko/java/configuring-environment/implement-sandboxing/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML에서 PDF 만들기 – 샌드박스
 
 ## 소개
@@ -233,11 +229,3 @@ A: 물론입니다 – Aspose.HTML for Java는 적절한 저장 옵션을 사용
 - [HTML을 PDF로 변환 Java – Aspose.HTML에서 환경 구성](/html/java/configuring-environment/)
 - [HTML을 PDF로 변환 – Aspose.HTML for Java에서 웹 요청 실행](/html/java/message-handling-networking/web-request-execution/)
 - [HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

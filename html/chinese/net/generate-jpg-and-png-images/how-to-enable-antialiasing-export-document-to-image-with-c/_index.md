@@ -20,10 +20,6 @@ title: 如何启用抗锯齿 – 使用 C# 将文档导出为图像
 url: /zh/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中启用抗锯齿 – 将文档导出为图像
 
 有没有想过在将文档转换为图片时**如何启用抗锯齿**？也许你尝试了快速的 `Save` 调用，但结果出现锯齿，尤其是在对角线条上。好消息是，你不需要图形专家——只需几行 C# 代码和正确的选项。
@@ -213,8 +209,3 @@ class Program
 祝编码愉快，享受这些清晰、抗锯齿的图像吧！
 
 ![已启用抗锯齿的渲染 PNG](output.png "已启用抗锯齿的渲染 PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

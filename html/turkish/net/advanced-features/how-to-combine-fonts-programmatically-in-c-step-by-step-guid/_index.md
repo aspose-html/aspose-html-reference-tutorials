@@ -24,10 +24,6 @@ title: C#'ta Programlı Olarak Fontları Birleştirme – Adım Adım Rehber
 url: /tr/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Programlı Olarak Yazı Tiplerini Birleştirme
 
 Hiç tek bir C# satırında **yazı tiplerini nasıl birleştireceğinizi** merak ettiniz mi? Belki web‑tabanlı bir editör, bir PDF oluşturucu ya da bir oyun UI'si geliştiriyorsunuz ve aynı anda hem **kalın** *hem* *italik* metne ihtiyacınız var. İyi haber şu ki, onlarca ayrı çağrı yazmak zorunda değilsiniz—sadece küçük bir bitwise hilesi yeterli.
@@ -242,8 +238,3 @@ C#'ta **yazı tiplerini nasıl birleştireceğinizi** baştan sona ele aldık: `
 Artık bu hileyi bildiğinize göre, alt çizgi, üst çizgi ya da gölge/kabartma gibi özel bayraklar ekleyerek deneyler yapın. Desen güzel ölçeklenir, UI kodunuzu temiz ve ifade edilebilir tutar.
 
 Bu rehberi faydalı bulduysanız, ekip arkadaşlarınızla paylaşın ya da grafik yardımcılarınızı tuttuğunuz depoya yıldız bırakın. Mutlu kodlamalar, ve metniniz her zaman hayal ettiğiniz gibi görünsün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

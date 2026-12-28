@@ -53,10 +53,6 @@ title: HTML в изображение Java – Конвертировать HTML
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML в изображение Java – Преобразование HTML в TIFF с помощью Aspose.HTML
 
 Если вам нужен **html to image java**, вы попали в нужное место. В этом руководстве мы пройдем процесс преобразования HTML‑файла в изображение TIFF высокого качества с использованием Aspose.HTML for Java. Такой же подход работает для PNG, JPEG, BMP и других растровых форматов, предоставляя гибкое решение, которое можно использовать в системах отчетности, архивации или генераторах миниатюр. Вы увидите, почему эта библиотека обеспечивает пиксель‑идеальные результаты и как интегрировать её в любой Java‑проект.
@@ -172,15 +168,8 @@ A5: Aspose.HTML for Java полностью поддерживает HTML5, а �
 **Тестировано с:** Aspose.HTML for Java (latest)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Конвертировать HTML в PNG с помощью Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Полное руководство по конвертации HTML в Webp на Java с Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Конвертировать HTML в PNG с обработчиками сообщений Aspose.HTML на Java](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整�
 url: /zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南
 
 有沒有想過 **如何在不觸碰檔案系統的情況下儲存 HTML**？或許你正在建構一個雲端原生服務，需要即時產生 HTML 頁面、壓縮它，或直接回傳給客戶端。這種情況下，僅使用記憶體的方式正是你所需要的。
@@ -251,8 +247,3 @@ class Program
 - 直接將結果串流回 ASP.NET Core 的 HTTP 回應。
 
 試著實作、客製化你的處理程式，讓記憶體中的魔法簡化你的 HTML 處理流程。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /th/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น PDF Java: ตั้งค่าขอบหน้าด้วย Aspose.HTML
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีแปลง HTML เป็น PDF Java**‑style ด้วย Aspose.HTML for Java พร้อมทั้งวิธีตั้งค่าขอบหน้าที่กำหนดเอง, แทรกเลขหน้า, และเพิ่มชื่อเอกสาร เราจะเดินผ่านขั้นตอนอย่างชัดเจนที่คุณสามารถคัดลอกไปใช้ในโปรเจกต์ของคุณเอง เพื่อสร้าง PDF ที่ดูเป็นมืออาชีพจาก HTML ได้ในเวลาไม่กี่นาที
@@ -208,15 +204,8 @@ try {
 **ทดสอบกับ:** Aspose.HTML for Java 23.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เพิ่มเลขหน้าโดยใช้ Aspose.HTML Java – การใช้งานขั้นสูง](/html/java/advanced-usage/)
 - [ปรับขนาดหน้า PDF ด้วย Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

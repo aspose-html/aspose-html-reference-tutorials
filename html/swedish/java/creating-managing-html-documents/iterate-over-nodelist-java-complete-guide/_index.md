@@ -25,10 +25,6 @@ title: Iterera över NodeList i Java – Komplett guide
 url: /sv/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterera över NodeList Java – Komplett guide
 
 Behöver du **iterate over NodeList Java** för att hämta länkar? I den här handledningen går vi igenom ett verkligt exempel som gör just det. Oavsett om du bygger en crawler, ett data‑migrationsskript, eller bara behöver skrapa några ankarelement, så kommer stegen nedan att ta dig från en rå HTML‑fil till en lista med `href`‑värden på sekunder.
@@ -143,8 +139,3 @@ Du vet nu hur du **iterate over NodeList Java**, använder **how to queryselecto
 Vad blir nästa steg? Prova att byta ut selektorn mot andra element (`x|div`, `x|span[data-id]`) eller exportera de insamlade URL‑erna till en CSV‑fil. Du kan också experimentera med asynkron laddning om du bearbetar dussintals filer parallellt.
 
 Känn dig fri att lämna en kommentar om du stöter på problem, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

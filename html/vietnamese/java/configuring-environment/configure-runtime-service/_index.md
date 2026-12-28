@@ -56,10 +56,6 @@ url: /vi/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Thời Gian Chờ cho việc chuyển đổi html sang png trong Aspose.HTML cho Java Runtime Service
 
 ## Giới thiệu
@@ -190,15 +186,8 @@ A: Chắc chắn – thay đổi đối số của `TimeSpan.fromSeconds()` thà
 **Q: Tôi có thể tìm trợ giúp ở đâu nếu gặp vấn đề?**  
 A: Truy cập [Aspose.HTML forum](https://forum.aspose.com/c/html/29) để nhận hỗ trợ từ cộng đồng và nhân viên.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/java/message-handling-networking/network-timeout/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

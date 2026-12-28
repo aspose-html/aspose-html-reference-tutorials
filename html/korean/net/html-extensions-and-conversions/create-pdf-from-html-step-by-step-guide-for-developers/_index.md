@@ -22,10 +22,6 @@ title: HTML에서 PDF 만들기 – 개발자를 위한 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 생성 – 완전한 C# 튜토리얼
 
 HTML을 **PDF로 만들** 필요가 있었지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다. 보고서 대시보드, 청구서 생성기, 정적 사이트 내보내기 등, HTML을 PDF로 변환하는 일은 현대 웹 중심 애플리케이션에서 흔히 요구되는 작업입니다.
@@ -197,8 +193,3 @@ using (var pdfReader = new PdfReader(outputPath))
 ---
 
 *코딩을 즐기세요! 문제가 발생하면 아래 댓글을 남기거나 라이브러리 GitHub 이슈 페이지를 확인해 보세요. 커뮤니티가 **html to pdf conversion**을 더욱 원활하게 만드는 다양한 팁을 공유하고 있습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

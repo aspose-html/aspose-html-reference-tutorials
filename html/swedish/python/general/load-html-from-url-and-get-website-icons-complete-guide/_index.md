@@ -31,10 +31,6 @@ title: Ladda HTML från URL och hämta webbplatsikoner – Komplett guide
 url: /sv/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda HTML från URL och Hämta Webbplatsikoner – Komplett Guide
 
 Har du någonsin behövt **load HTML from URL** bara för att hämta en webbplats lilla logotyp? Du är inte ensam. Oavsett om du bygger en bokmärkeshanterare, en SEO‑instrumentpanel eller bara ett personligt hobbyprojekt, är det att hämta webbplatsikoner ett litet men viktigt pusselbit.
@@ -202,8 +198,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Ladda HTML‑dokument från ström med Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Hantera dokumentladdnings‑händelser i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

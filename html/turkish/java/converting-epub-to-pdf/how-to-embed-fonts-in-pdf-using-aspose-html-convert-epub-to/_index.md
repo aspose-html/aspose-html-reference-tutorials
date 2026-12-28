@@ -24,10 +24,6 @@ title: Aspose HTML kullanarak PDF'ye yazı tiplerini gömmek – epub'u PDF'ye d
 url: /tr/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML kullanarak PDF'e yazı tipi gömme – Tam Kılavuz
 
 Hiç **yazı tipini nasıl gömeceğinizi** PDF içinde, düzeni bozmadan merak ettiniz mi? Yalnız değilsiniz—geliştiriciler güvenilir, arşiv‑hazır bir PDF gerektiğinde sık sık bu soruyu soruyor. İyi haber şu ki Aspose.HTML bunu şaşırtıcı derecede kolaylaştırıyor ve **epub to pdf dönüştürürken** aynı anda yapabilirsiniz.
@@ -191,8 +187,3 @@ Aspose.HTML kullanarak PDF/A‑3 belgesine **yazı tipini nasıl gömeceğinizi*
 - Aynı deseni diğer **aspose html conversion** görevleri için de kullanın.
 
 Bir sonraki adıma hazır mısınız? Bir grup EPUB dosyasını toplu olarak dönüştürmeyi, özel bir filigran eklemeyi ya da PDF/A‑2 uyumluluğu denemeyi deneyin. Aspose.HTML API'si tüm bunları halledecek esnekliğe sahip ve artık bir
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

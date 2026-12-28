@@ -23,10 +23,6 @@ title: Create HTML from string in C# – Full Guide with Memory Stream
 url: /net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML from string in C# – Full Guide with Memory Stream
 
 Ever needed to **create HTML from string** and keep everything in memory without touching the file system? You're not the only one. Many developers hit this roadblock when they want to generate dynamic markup on the fly—say for an email template or a PDF conversion—yet they don't want a temporary file littering the disk.  
@@ -270,8 +266,3 @@ We've shown how to **create HTML from string** in C#, capture the result with a 
 This pattern is flexible enough for email templating, PDF generation, or any scenario where you need the HTML markup on the fly. Next, you might explore embedding images as Base64, tweaking `HtmlSaveOptions` for minification, or feeding the string into Aspose.PDF for PDF conversion.
 
 Got more questions about handling resources, encoding, or performance? Drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

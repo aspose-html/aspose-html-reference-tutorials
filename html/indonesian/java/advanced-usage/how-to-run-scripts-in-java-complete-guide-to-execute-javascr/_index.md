@@ -25,10 +25,6 @@ title: Cara Menjalankan Skrip di Java – Panduan Lengkap untuk Mengeksekusi Jav
 url: /id/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan Skrip di Java – Panduan Lengkap untuk Mengeksekusi JavaScript & Mengekstrak Data
 
 Pernah bertanya‑tanya **cara menjalankan skrip** yang berada di dalam file HTML dari program Java biasa? Mungkin Anda sudah melakukan scraping pada sebuah halaman, namun data yang Anda butuhkan hanya muncul setelah JavaScript halaman tersebut dijalankan. Itu adalah masalah umum, terutama ketika berhadapan dengan situs dinamis.  
@@ -251,8 +247,3 @@ Ingin melangkah lebih jauh? Coba:
 - Menggabungkan pendekatan ini dengan Selenium untuk validasi visual.
 
 Cobalah, ubah HTML-nya, dan lihat betapa fleksibelnya solusi ini. Jika Anda menemukan kendala, tinggalkan komentar di bawah – selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

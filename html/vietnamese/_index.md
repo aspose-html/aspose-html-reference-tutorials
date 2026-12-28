@@ -55,10 +55,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF với Aspose.HTML
 
 Nếu bạn cần **chuyển đổi HTML sang PDF với Aspose.HTML** một cách nhanh chóng và đáng tin cậy, bạn đã đến đúng nơi. Aspose.HTML cung cấp cho bạn một API mạnh mẽ, đa nền tảng, không chỉ chuyển các trang HTML thành PDF hoàn hảo mà còn cho phép bạn **render HTML as image**, **generate JPG from HTML**, và thậm chí làm việc với các tệp EPUB. Trong hướng dẫn này, chúng tôi sẽ đi qua các tutorial hữu ích nhất cho cả .NET và Java, giải thích tại sao các khả năng này quan trọng, và chỉ cho bạn nơi tìm mã chính xác mà bạn cần.
@@ -95,9 +91,8 @@ Chuyển đổi HTML sang PDF có nghĩa là lấy một trang web — hoặc b�
 - Kiến thức cơ bản về HTML/CSS và ngôn ngữ lập trình bạn chọn.
 
 ## Các tutorial Aspose.HTML cho .NET
-{{% alert color="primary" %}}
-Khám phá các tutorial và ví dụ toàn diện để khai thác khả năng của Aspose.HTML cho .NET. Đắm mình vào kho tài nguyên phong phú để khai thác tối đa tiềm năng của Aspose.HTML, và nâng cao kỹ năng phát triển .NET của bạn lên tầm cao mới. Cho dù bạn muốn phân tích, thao tác, hoặc **convert HTML to PDF**, các tutorial của chúng tôi cung cấp kiến thức và hướng dẫn bạn cần để xuất sắc trong các dự án phát triển.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá các tutorial và ví dụ toàn diện để khai thác khả năng của Aspose.HTML cho .NET. Đắm mình vào kho tài nguyên phong phú để khai thác tối đa tiềm năng của Aspose.HTML, và nâng cao kỹ năng phát triển .NET của bạn lên tầm cao mới. Cho dù bạn muốn phân tích, thao tác, hoặc **convert HTML to PDF**, các tutorial của chúng tôi cung cấp kiến thức và hướng dẫn bạn cần để xuất sắc trong các dự án phát triển.
 
 - [Mở rộng và Chuyển đổi HTML](./net/html-extensions-and-conversions/)
 - [Thao tác Tài liệu HTML](./net/html-document-manipulation/)
@@ -115,9 +110,8 @@ Tutorial “Rendering HTML Documents” cho bạn cách gọi `HtmlRenderer` đ�
 Kiểm tra phần “HTML Extensions and Conversions” – nó bao gồm mã từng bước để chuyển các gói EPUB thành báo cáo PDF hoặc một loạt các trang PNG/JPG, bao phủ các kịch bản **convert epub to pdf** và **convert epub to image**.
 
 ## Các tutorial Aspose.HTML cho Java
-{{% alert color="primary" %}}
-Khám phá bộ sưu tập tutorial toàn diện về Aspose.HTML cho Java, cung cấp hướng dẫn chi tiết và hiểu biết sâu sắc về các tính năng đa năng của thư viện mạnh mẽ này. Cho dù bạn là nhà phát triển muốn tùy chỉnh lề trang HTML, triển khai DOM Mutation Observer, thao tác HTML5 Canvas, tự động điền form HTML, hoặc thành thạo nghệ thuật chuyển đổi các định dạng như EPUB sang hình ảnh và PDF, các tutorial này cung cấp hướng dẫn từng bước và ví dụ mã để nâng cao kỹ năng xử lý HTML của bạn. Khai thác tối đa tiềm năng của Aspose.HTML cho Java và tối ưu hoá công việc phát triển web và chuyển đổi tài liệu một cách dễ dàng.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá bộ sưu tập tutorial toàn diện về Aspose.HTML cho Java, cung cấp hướng dẫn chi tiết và hiểu biết sâu sắc về các tính năng đa năng của thư viện mạnh mẽ này. Cho dù bạn là nhà phát triển muốn tùy chỉnh lề trang HTML, triển khai DOM Mutation Observer, thao tác HTML5 Canvas, tự động điền form HTML, hoặc thành thạo nghệ thuật chuyển đổi các định dạng như EPUB sang hình ảnh và PDF, các tutorial này cung cấp hướng dẫn từng bước và ví dụ mã để nâng cao kỹ năng xử lý HTML của bạn. Khai thác tối đa tiềm năng của Aspose.HTML cho Java và tối ưu hoá công việc phát triển web và chuyển đổi tài liệu một cách dễ dàng.
 
 - [Sử dụng Nâng cao Aspose.HTML Java](./java/advanced-usage/)
 - [Chuyển đổi - Canvas sang PDF](./java/conversion-canvas-to-pdf/)
@@ -186,10 +180,3 @@ A: Giấy phép thương mại loại bỏ mọi giới hạn đánh giá và c�
 **Cập nhật lần cuối:** 2026-08-28  
 **Kiểm tra với:** Aspose.HTML 24.11 cho .NET & Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Comment utiliser le gestionnaire dans Aspose.HTML – Charger le HTML, en
 url: /fr/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment utiliser le gestionnaire dans Aspose.HTML – Charger du HTML, enregistrer en ZIP
 
 Vous vous êtes déjà demandé **comment utiliser le gestionnaire** lorsque vous récupérez une page web dans votre application .NET ? Peut‑être avez‑vous essayé `HtmlDocument.Open` et obtenu le HTML, mais les images, le CSS et les polices ont disparu. C’est un problème fréquent — les ressources sont perdues à moins d’indiquer à Aspose.HTML quoi en faire.  
@@ -179,8 +175,3 @@ Nous avons vu **comment utiliser le gestionnaire** pour intercepter les ressourc
 - **Explorez les autres fonctionnalités d’Aspose.HTML :** Conversion PDF, manipulation du DOM ou rendu sans tête.
 
 Des questions sur un cas d’utilisation particulier — peut‑être devez‑vous préserver le JavaScript ou gérer des pages protégées par authentification ? Laissez un commentaire ci‑dessous ; je serai ravi d’approfondir. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

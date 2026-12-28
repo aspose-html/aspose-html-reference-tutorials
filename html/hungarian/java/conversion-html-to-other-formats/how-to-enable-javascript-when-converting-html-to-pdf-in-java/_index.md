@@ -24,10 +24,6 @@ title: Hogyan engedélyezzük a JavaScriptet HTML PDF-re konvertálásakor Java-
 url: /hu/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a JavaScriptet a HTML‑PDF konvertálás során Java‑ban
 
 Gondolkodtál már azon, **hogyan engedélyezzük a JavaScriptet** egy HTML‑PDF konvertálás során? Lehet, hogy megpróbáltál egy irányítópultot megjeleníteni, de a diagramok üresek maradtak, mert az oldal szkriptei sosem futottak le. Ez egy gyakori akadály – a JavaScript alapértelmezés szerint ki van kapcsolva biztonsági okokból, így a dinamikus tartalom elveszik.  
@@ -149,8 +145,3 @@ Készen állsz a következő lépésre? Próbáld ki a konvertálást más form�
 ---
 
 ![hogyan engedélyezzük a JavaScriptet az Aspose HTML‑PDF konvertálás során](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

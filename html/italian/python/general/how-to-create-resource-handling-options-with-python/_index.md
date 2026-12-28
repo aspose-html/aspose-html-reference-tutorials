@@ -34,10 +34,6 @@ title: Come creare opzioni di gestione delle risorse con Python
 url: /it/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare opzioni di gestione delle risorse con Python
 
 Se hai bisogno di **creare opzioni di gestione delle risorse** per un'esportazione Markdown, questa guida ti offre una soluzione completa. Vedrai esattamente **come impostare la profondità massima di gestione** in modo che le risorse annidate smettano di essere elaborate dopo il livello desiderato.
@@ -185,8 +181,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come salvare HTML in C# – Guida completa con un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Come comprimere HTML in C# – Tutorial sul gestore di risorse personalizzato](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Come creare un gestore di schema personalizzato con Aspose.HTML per Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

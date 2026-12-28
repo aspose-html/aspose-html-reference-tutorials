@@ -46,10 +46,6 @@ title: كيفية وضع JavaScript في sandbox – دليل Aspose.HTML الك
 url: /ar/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عزل JavaScript – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا **كيفية عزل JavaScript** بحيث لا تتمكن السكريبتات الخبيثة من اختراق نظامك؟ لست وحدك. في العديد من خطوط أنابيب أتمتة الويب أو معالجة HTML تحتاج إلى السماح للصفحة بتنفيذ سكريبتاتها الخاصة، ومع ذلك يجب أن تبقي هذه السكريبتات محصورة—بدون استدعاءات شبكة، بدون حلقات لا نهائية، وبدون مفاجآت في حجم الشاشة. يوضح لك هذا الدليل ذلك بالضبط، كما يجيب على السؤال المتعلق **كيفية تشغيل JavaScript في sandbox** باستخدام مكتبة Aspose.HTML للغة Java.
@@ -251,8 +247,3 @@ sandbox.setExecutionTimeout(5000); // milliseconds
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

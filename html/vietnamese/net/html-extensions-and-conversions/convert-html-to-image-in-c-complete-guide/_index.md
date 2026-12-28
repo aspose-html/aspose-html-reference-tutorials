@@ -24,10 +24,6 @@ title: Chuyển đổi HTML sang hình ảnh trong C# – Hướng dẫn toàn d
 url: /vi/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML thành Hình ảnh trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi HTML thành hình ảnh** cho một ảnh thu nhỏ bảng điều khiển, bản xem trước email, hoặc báo cáo PDF chưa? Đó là một tình huống xuất hiện thường xuyên hơn bạn nghĩ, đặc biệt khi bạn phải làm việc với nội dung web động cần được nhúng ở nơi khác.  
@@ -182,8 +178,3 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑cuối để **ch
 Từ các ảnh chụp màn hình đơn giản đến việc tạo báo cáo tự động, kỹ thuật này mở rộng linh hoạt. Tiếp theo, hãy thử nghiệm các định dạng đầu ra khác như JPEG hoặc BMP, hoặc tích hợp code vào một API ASP.NET Core trả về PNG trực tiếp cho người gọi. Các khả năng gần như vô hạn.
 
 Chúc lập trình vui vẻ, và hy vọng các hình ảnh render luôn đạt độ pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

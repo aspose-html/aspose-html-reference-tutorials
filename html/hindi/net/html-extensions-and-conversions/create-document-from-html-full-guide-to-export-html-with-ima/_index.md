@@ -61,10 +61,6 @@ title: HTML से दस्तावेज़ बनाएं – इमेज�
 url: /hi/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से दस्तावेज़ बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **HTML से दस्तावेज़ बनाना** पड़ा है लेकिन आप सुनिश्चित नहीं थे कि छवियों को साथ कैसे रखें? आप अकेले नहीं हैं। कई वेब‑से‑दस्तावेज़ परिदृश्यों में छवियां खो जाती हैं, जिससे एक टूटा हुआ पृष्ठ बनता है जो मूल जैसा नहीं दिखता।
@@ -304,8 +300,3 @@ Happy coding!
 - [C# में HTML को ZIP करें – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C# में HTML को सहेजें – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

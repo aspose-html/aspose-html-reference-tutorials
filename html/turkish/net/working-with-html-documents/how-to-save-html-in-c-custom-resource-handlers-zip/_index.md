@@ -23,10 +23,6 @@ title: C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicileri ve ZIP
 url: /tr/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicileri & ZIP
 
 Hiç **HTML nasıl kaydedilir** diye C#’ta dosya sistemine dokunmadan merak ettiniz mi? Belki bir e‑posta şablonu için işaretleme gerekir ya da doğrudan bir tarayıcıya akıtmak istersiniz. Her iki durumda da problem aynı: bir `HTMLDocument` nesneniz var, ancak çıktının nereye gitmesi gerektiğini bilmiyorsunuz.
@@ -285,8 +281,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## Sonuç
 
 Artık **HTML nasıl kaydedilir** sorusunun cevabını özel bir `MemoryResourceHandler` ile biliyorsunuz ve **ZIP nasıl oluşturulur** sorusunu bir `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Canvas szöveg létrehozása – Teljes útmutató a képeken való szöv
 url: /hu/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canvas szöveg létrehozása – Teljes renderelési útmutató
 
 Valaha is szükséged volt **canvas szöveg** létrehozására, de nem tudtad, hogyan érj el éles glifeket minden platformon? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a szövegük elmosódottan jelenik meg Linuxon, különösen HTML‑ből kép konvertálásakor.  
@@ -229,8 +225,3 @@ Ha bármilyen furcsaságra bukkantál vagy ötleted van a kiterjesztéshez, hagy
 ---  
 
 *Image illustrating a canvas with crisp text (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

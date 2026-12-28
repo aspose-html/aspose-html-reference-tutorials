@@ -32,10 +32,6 @@ title: Cara mengurai HTML di Python menggunakan selector CSS
 url: /id/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mem-parsing HTML di Python menggunakan CSS selector
 
 Jika Anda perlu **how to parse html** dalam skrip Python, panduan ini menunjukkan tepatnya itu. Anda akan belajar cara memuat dokumen HTML, cara menggunakan sintaks selector untuk menemukan elemen, dan cara mengekstrak hyperlink dari html tanpa menulis parser khusus.
@@ -216,8 +212,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara mengkonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Cara Mem-parse HTML di Python – Panduan Lengkap](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [Cara Memuat HTML di Python – Panduan Langkah‑per‑Langkah](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

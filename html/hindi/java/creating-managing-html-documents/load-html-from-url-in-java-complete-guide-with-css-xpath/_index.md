@@ -47,10 +47,6 @@ title: जावा में URL से HTML लोड करें – CSS औ
 url: /hi/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में URL से HTML लोड करना – CSS और XPath के साथ पूर्ण गाइड
 
 क्या आपको कभी Java एप्लिकेशन में **URL से HTML लोड** करना पड़ा और बिना पूर्ण‑स्तरीय वेब‑क्रॉलर लिखे विशिष्ट लिंक निकालने पड़े? आप अकेले नहीं हैं। चाहे आप एक डाउनलोड मैनेजर, कंटेंट एग्रीगेटर बना रहे हों, या बस उन पृष्ठों के बारे में जिज्ञासु हों जिन्हें आप देखते हैं, एक पेज को फ़ेच करना, **CSS के साथ HTML खोजना**, और फिर **XPath नोड्स की गिनती करना** एक उपयोगी कौशल है।  
@@ -297,8 +293,3 @@ XPath found 3 nodes.
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

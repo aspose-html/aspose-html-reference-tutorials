@@ -60,10 +60,6 @@ url: /hu/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre HTML dokumentumot Java-val az Aspose.HTML segítségével – Fejlett Mutation Observer
 
 ## Bevezetés
@@ -211,11 +207,3 @@ System.in.read();
 - [Elem hozzáfűzése a body-hoz az Aspose.HTML for Java használatával DOM Mutation Observer segítségével](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [HTML dokumentumok létrehozása karakterláncból az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

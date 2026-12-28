@@ -62,10 +62,6 @@ title: Java와 Aspose.HTML를 사용한 템플릿 기반 PDF 생성
 url: /ko/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.HTML을 사용하여 템플릿에서 PDF 만들기
 
 템플릿에서 **PDF 만들기**를 빠르고 안정적으로 해야 한다면, 여기가 바로 정답입니다. 많은 기업 시나리오에서 개발자는 동적 HTML 페이지를 대규모로 PDF 문서로 변환해야 하는데, 잘 설계된 파이프라인 없이 이를 수행하면 성능 병목이 될 수 있습니다. 이 튜토리얼에서는 Aspose.HTML for Java를 사용해 HTML에서 PDF를 생성하고, 재사용 가능한 문서 풀을 활용하며, 고정 스레드 풀을 통해 변환을 실행하여 최대 처리량을 달성하는 방법을 보여줍니다. 가이드를 끝까지 따라하면 모든 Java 서비스에 바로 넣어 사용할 수 있는 완전한 프로덕션 준비 코드 샘플을 얻게 됩니다.
@@ -283,11 +279,3 @@ A: 예, 유효한 Aspose.HTML 라이선스를 사용하면 평가 제한이 해�
 - [HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/java/configuring-environment/set-user-style-sheet/)
 - [병렬 HTML‑to‑PDF 변환을 위한 고정 스레드 풀 만들기](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Aspose.HTML for Java로 PDF 페이지 크기 조정](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

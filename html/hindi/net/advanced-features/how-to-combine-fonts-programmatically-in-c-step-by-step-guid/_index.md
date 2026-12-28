@@ -24,10 +24,6 @@ title: C# में प्रोग्रामेटिकली फ़ॉन�
 url: /hi/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में प्रोग्रामेटिकली फ़ॉन्ट्स को कैसे संयोजित करें
 
 क्या आप कभी यह सोचते रहे हैं **कैसे फ़ॉन्ट्स को संयोजित किया जाए** एक ही C# लाइन में? शायद आप एक वेब‑आधारित एडिटर, PDF जेनरेटर, या गेम UI बना रहे हैं, और आपको ऐसा टेक्स्ट चाहिए जो **बोल्ड** *और* *इटैलिक* दोनों हो एक साथ। अच्छी ख़बर यह है कि आपको दर्जनों अलग‑अलग कॉल्स लिखने की ज़रूरत नहीं—सिर्फ एक छोटा बिटवाइज़ ट्रिक और आप तैयार हैं।
@@ -242,8 +238,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 अब जब आप इस ट्रिक को जानते हैं, तो प्रयोग करें—अंडरलाइन, स्ट्राइक‑थ्रू, या यहाँ तक कि शैडो या एम्बॉस प्रभाव के लिए कस्टम फ़्लैग्स जोड़ें। यह पैटर्न सुंदरता से स्केल करता है, जिससे आपका UI कोड साफ़ और अभिव्यक्तिपूर्ण बना रहता है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे अपने टीम के साथ शेयर करें या उस रिपॉज़िटरी में स्टार दें जहाँ आप अपने ग्राफ़िक्स यूटिलिटीज़ रखते हैं। Happy coding, और आपका टेक्स्ट हमेशा वैसा ही दिखे जैसा आप कल्पना करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

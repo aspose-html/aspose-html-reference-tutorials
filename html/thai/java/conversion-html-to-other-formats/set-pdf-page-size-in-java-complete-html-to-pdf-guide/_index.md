@@ -22,10 +22,6 @@ title: ตั้งขนาดหน้ากระดาษ PDF ใน Java �
 url: /th/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าขนาดหน้ากระดาษ PDF ใน Java – คู่มือเต็ม HTML ไป PDF
 
 เคยต้อง **ตั้งค่าขนาดหน้ากระดาษ PDF** เมื่อต้องแปลงไฟล์ HTML เป็น PDF ด้วย Java หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาส่วนใหญ่มักเจออาการเดียวกัน: ขนาดหน้าตามค่าเริ่มต้นไม่ตรงกับเลย์เอาต์ที่ออกแบบในเบราว์เซอร์ ทำให้ผลลัพธ์ดูบีบหรือเกินขอบ
@@ -226,8 +222,3 @@ license.setLicense("Aspose.Total.Java.lic");
 มีคำถามเพิ่มเติมเกี่ยวกับการแปลง **html file to pdf** หรืออยากดูวิธีฝังฟอนต์? แสดงความคิดเห็นได้เลย เราจะต่อเนื่องกันต่อไป ขอให้สนุกกับการเขียนโค้ด!
 
 ![Diagram showing the conversion flow with set pdf page size](/images/set-pdf-page-size.png "set pdf page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

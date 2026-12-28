@@ -34,10 +34,6 @@ title: Aspose.HTML for Javaでカスタムユーザーエージェントと画�
 url: /ja/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Javaでカスタムユーザーエージェントと画面サイズを設定する
 
 Aspose.HTML for JavaでHTMLをレンダリングする際に**カスタムユーザーエージェントを設定**する必要がある場合、本ガイドではその手順を正確に示します。サンドボックスを構成することで**仮想画面サイズを設定**する機能も得られ、レイアウトが実際のブラウザのビューポートと一致するようになります。
@@ -182,8 +178,3 @@ public class SandboxDemo {
 - [Java における高 DPI レンダリング – カスタムユーザーエージェントでウェブページのスクリーンショットを取得](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [HTML の読み込み、デバイス DPI の設定、背景色の取得方法](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Java で HTML ファイルを作成し、ネットワークサービスを設定する (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: java szálkészlet útmutató – Több HTML fájl konvertálása PDF-be
 url: /hu/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java thread pool tutorial – Párhuzamos HTML‑to‑PDF konverzió
 
 Gondolkodtál már azon, hogyan lehet felgyorsítani a **java thread pool tutorial** stílusú konverziókat, amikor egy tucat HTML‑jelentés vár arra, hogy PDF‑vé váljon? Nem vagy egyedül. Sok back‑office folyamatban az HTML‑PDF konvertálás egyesével egyszerűen nem elegendő – különösen, ha egy csomag számlát vagy műszerfalat kell *convert html to pdf* módon átalakítani.
@@ -202,8 +198,3 @@ Ez a teljes, vég‑től‑végig megoldás a *multiple html to pdf* fájlok pá
 Kísérletezz ezekkel az ötletekkel, és engedd, hogy a **java thread pool tutorial** egy újrahasználható építőelemmé váljon a saját dokumentum‑feldolgozó szolgáltatásaidban.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

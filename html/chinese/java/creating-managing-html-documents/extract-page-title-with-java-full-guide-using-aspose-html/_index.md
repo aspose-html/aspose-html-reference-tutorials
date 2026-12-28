@@ -51,10 +51,6 @@ title: 使用 Java 提取页面标题 – Aspose.HTML 完整指南
 url: /zh/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 的 Java 提取页面标题 – 完整指南
 
 是否曾经需要从远程站点**提取页面标题**，但又不想让你的应用下载每一个零散的 CSS 文件、脚本或图片？你并不孤单。在许多自动化场景——比如 SEO 审计或内容监控——中，我们只关心页面的元数据，而不是完整的视觉渲染。  
@@ -238,8 +234,3 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 - [从 URL 加载 HTML 文档（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [处理 Aspose.HTML for Java 中的文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [在 Java 中创建 HTML 沙箱 – 步骤指南](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

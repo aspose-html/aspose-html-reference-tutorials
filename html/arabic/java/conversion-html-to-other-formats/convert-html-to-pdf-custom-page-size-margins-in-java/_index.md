@@ -22,10 +22,6 @@ title: تحويل HTML إلى PDF – حجم صفحة مخصص وهوامش في
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF – حجم صفحة مخصص وهوامش في Java
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF** وتساءلت كيف تتحكم في أبعاد الصفحة؟ في هذا الدرس سنرشدك إلى حل كامل جاهز للتنفيذ يوضح كيفية **تحويل HTML إلى PDF** بحجم صفحة PDF *مخصص*، وكيفية **تعيين هوامش PDF**، وحتى كيفية **تعيين عرض صفحة PDF** باستخدام Aspose.HTML for Java.  
@@ -229,8 +225,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

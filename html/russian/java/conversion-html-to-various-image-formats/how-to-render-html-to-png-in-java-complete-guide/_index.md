@@ -25,10 +25,6 @@ title: Как преобразовать HTML в PNG в Java – Полно�
 url: /ru/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отрендерить HTML в PNG на Java – Полное руководство
 
 Когда‑нибудь задавались вопросом **как отрендерить HTML** напрямую в файл изображения без открытия браузера? Возможно, вам нужен миниатюрный образ для письма или быстрый снимок динамического отчёта. В любом случае проблема одна: у вас есть разметка, возможно с CSS Grid, и вы хотите PNG, который выглядит точно так же, как браузер её отобразит.
@@ -251,8 +247,3 @@ public class CssGridExample {
 Готовы к следующему вызову? Попробуйте отрисовать много‑страничный HTML‑документ в серию PNG‑файлов или поэкспериментировать с выводом PDF, заменив `SaveFormat.PNG` на `SaveFormat.PDF`. Тот же API делает это без труда.
 
 Если этот гид оказался полезным, поделитесь им, оставьте комментарий с вашим случаем использования или изучите другие возможности Aspose по обработке HTML, такие как конвертация в PDF и манипуляция DOM. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

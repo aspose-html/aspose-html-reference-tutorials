@@ -24,10 +24,6 @@ title: HTML képként való renderelése – Teljes útmutató a HTML JPEG-re ko
 url: /hu/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML megjelenítése képként – Teljes C# útmutató
 
 Valaha szükséged volt **render HTML as image**-re, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy web‑oldal részletet JPEG‑ként szeretnének használni e‑mail bélyegképekhez, PDF‑ekhez vagy jelentés‑dashboardokhoz. A jó hír? Az Aspose.HTML‑el néhány C# sorral **render HTML as image**-t megvalósíthatsz, és megtanulod, hogyan **convert HTML to JPEG**, **save HTML as JPG**, valamint **generate image from HTML document** anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -198,8 +194,3 @@ Mindezt lefedtük, ami szükséges a **render HTML as image** megvalósításáh
 Következő lépések? Próbáld megcserélni a kimeneti formátumot PNG‑re, kísérletezz különböző DPI beállításokkal, vagy integráld a kódot egy ASP.NET Core végpontra, hogy a webalkalmazásod valós időben JPEG előnézeteket adjon vissza. A lehetőségek végtelenek, és a most megszerzett tudással készen állsz a bevetésre.
 
 Boldog kódolást, és legyenek a képeid mindig élesen renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

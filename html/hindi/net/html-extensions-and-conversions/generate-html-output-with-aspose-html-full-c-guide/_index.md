@@ -23,10 +23,6 @@ title: Aspose.HTML के साथ HTML आउटपुट जेनरेट �
 url: /hi/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML आउटपुट जनरेट करें – पूर्ण C# गाइड
 
 क्या आप कभी सोचते थे कि टेम्पलेट से **HTML आउटपुट** कैसे जनरेट किया जाए बिना फ़ाइल सिस्टम को छुए? आप अकेले नहीं हैं। कई सर्वर‑साइड परिदृश्यों में आपको HTML को एक स्ट्रीम के रूप में चाहिए—शायद इसे ज़िप करने, HTTP के माध्यम से भेजने, या किसी अन्य दस्तावेज़ में एम्बेड करने के लिए।  
@@ -230,8 +226,3 @@ class Program
 * ऑन‑द‑फ्लाई PDF कन्वर्ज़न के लिए **परिणाम को ASP.NET Core एंडपॉइंट पर स्ट्रीम** करना।
 
 इनको आज़माएँ, और आप जल्दी ही देखेंगे कि Aspose.HTML रेंडरिंग इंजन कितना लचीला है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

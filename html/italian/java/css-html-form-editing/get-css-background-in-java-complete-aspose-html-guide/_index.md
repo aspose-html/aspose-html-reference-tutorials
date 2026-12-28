@@ -33,10 +33,6 @@ title: Ottieni lo sfondo CSS in Java – Guida completa a Aspose.HTML
 url: /it/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni lo sfondo CSS in Java – Guida completa Aspose.HTML
 
 Ti è mai capitato di dover **get CSS background** di un elemento mentre elabori HTML lato server? Forse stai costruendo un generatore di PDF, uno scraper web, o semplicemente vuoi convalidare lo stile. In Java, la libreria Aspose.HTML rende tutto questo un gioco da ragazzi. In questo tutorial **caricheremo un documento HTML Java**, estrarremo lo stile calcolato e **recupereremo il colore di sfondo** così come **recupereremo la dimensione del font**—tutto in poche righe di codice.
@@ -266,17 +262,10 @@ Sentiti libero di lasciare un commento se incontri difficoltà, e buona programm
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

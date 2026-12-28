@@ -65,10 +65,6 @@ title: Dapatkan Gaya Terhitung di Java – Debug CSS Grid dengan Aspose.HTML
 url: /id/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Computed Style di Java – Debug CSS Grid dengan Aspose.HTML
 
 Pernahkah Anda perlu **get computed style** dari elemen CSS Grid saat Anda sedang melakukan debug tata letak? Ini adalah titik sakit yang umum—terutama ketika alat pengembang browser tidak cukup untuk pemeriksaan otomatis. Dalam tutorial ini kami akan menjelaskan cara memuat dokumen HTML, mengambil elemen berdasarkan ID-nya, dan akhirnya menampilkan garis grid, celah, dan posisi langsung di konsol Anda.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีบันทึก HTML ด้วย Aspose – คู่ม�
 url: /th/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ด้วย Aspose – คู่มือ C# ฉบับสมบูรณ์
 
 **วิธีบันทึก HTML** เป็นงานทั่วไปเมื่อคุณต้องการเก็บสำเนาหน้าเว็บ, ส่งต่อให้บริการอื่น, หรือเพียงแค่ตรวจสอบทรัพยากรแบบออฟไลน์ เคยสงสัยไหมว่าจะโหลด HTML จาก URL, ใช้ Aspose, และเขียน HTML ไปยังสตรีมโดยไม่ต้องสร้างไฟล์ชั่วคราว? ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันแบบครบวงจรที่ทำได้ตามนั้น
@@ -248,8 +244,3 @@ class Program
 ## สรุป
 
 เราได้สาธิต **how to save HTML** ด้วย API ที่ทรงพลังของ Aspose, ครอบคลุมความละเอียดของ **loading html from url**, อธิบาย **how to use Aspose** สำหรับการจัดการทรัพยากร, และแสดงวิธี **write HTML to stream** อย่างสะอาด โซลูชันนี้เบา, ไม่ต้องใช้ไฟล์ชั่วคราว, และสามารถปรับใช้กับฟังก์ชันคลาวด์, งานแบ็กกราวด์,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

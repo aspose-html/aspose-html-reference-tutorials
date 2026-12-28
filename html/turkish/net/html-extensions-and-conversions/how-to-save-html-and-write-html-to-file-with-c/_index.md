@@ -23,10 +23,6 @@ title: HTML'yi kaydetme ve C# ile HTML'yi dosyaya yazma
 url: /tr/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html'yi kaydetme ve html'yi dosyaya yazma C# ile
 
 Hiç **html'yi kaydetme** işlemini bir dizeden ya da bir DOM nesnesinden, saçınızı çekmeden yapmayı düşündünüz mü? Tek başınıza değilsiniz. Birçok masaüstü ya da sunucu‑tarafı projesinde bir HTML belgesini kalıcı hâle getirmemiz, belki biraz düzenlememiz ve ardından başka bir sisteme teslim etmemiz gerekir. İyi haber? Aşağıdaki kod parçacığı, **html'yi dosyaya yazma** için temiz ve yeniden kullanılabilir bir yol gösteriyor ve aynı işaretlemenin PDF'ye dönüştürülmesini de adım adım anlatıyor.
@@ -241,8 +237,3 @@ Dağıtım senaryonuza en uygun stratejiyi seçin.
 Deneyin ve belge‑otomasyon iş akışları için sağlam bir temel oluşturun. Sorularınız veya zor bir köşe durumu mı var? Yorum bırakın—mutlu kodlamalar!  
 
 ![html'yi kaydetme illüstrasyonu](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

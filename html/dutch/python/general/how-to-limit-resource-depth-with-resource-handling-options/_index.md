@@ -66,10 +66,6 @@ title: Hoe de resource‑diepte te beperken met opties voor resource‑afhandeli
 url: /nl/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de resource-diepte te beperken met resource handling options
 
 Als je **limit resource depth** moet toepassen tijdens het verwerken van een enorm HTML‑bestand, laat deze gids je precies zien hoe je dat doet. Aan het einde van de tutorial weet je ook hoe je **apply resource handling** kunt gebruiken zodat de opslaan‑operatie het diepte‑limiet respecteert en ongewenste verwerking voorkomt.
@@ -188,8 +184,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe max_handling_depth in Aspose.HTML Python in te stellen – Complete gids](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Resource handling opties maken en een HTML‑document laden in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [HTML opslaan met gecontroleerde diepte – Stap‑voor‑stap Python‑gids](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: دليل ربط بيانات جدول HTML – إنشاء جدول HTML �
 url: /ar/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط بيانات جدول HTML – دليل برمجة كامل
 
 إذا كنت تحتاج إلى **html table data binding** لتحويل قائمة JSON إلى جدول HTML حي، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم دمج البيانات، التكرار عبر مجموعة، و **إظهار الاسم الأول** جنبًا إلى جنب مع حقول أخرى دون كتابة علامات مكررة.
@@ -278,8 +274,3 @@ url: /ar/java/creating-managing-html-documents/html-table-data-binding-tutorial-
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

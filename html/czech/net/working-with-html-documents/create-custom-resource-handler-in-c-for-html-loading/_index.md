@@ -51,10 +51,6 @@ title: Vytvořte vlastní obslužný program zdrojů v C# pro načítání HTML
 url: /cs/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte vlastní manipulátor zdrojů v C# pro načítání HTML
 
 Pokud potřebujete **vytvořit vlastní manipulátor zdrojů** pro soubory HTML, tento průvodce vám přesně ukáže, jak na to. Naučíte se zachytávat obrázky, CSS a další aktiva při načítání HTML dokumentu pomocí `HTMLLoadOptions` a paměťového proudu.
@@ -293,8 +289,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Vlastní manipulátor zdrojů v C# – Tutoriál převodu HTML do ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

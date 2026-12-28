@@ -68,10 +68,6 @@ title: Cách lặp qua NodeList trong Java bằng Aspose HTML
 url: /vi/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lặp qua NodeList trong Java bằng Aspose HTML
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** để lấy dữ liệu từ một danh mục HTML mà không cần viết trình phân tích tùy chỉnh? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển Java gặp khó khăn khi cần truy vấn một tệp HTML bằng XPath 3.1, đặc biệt khi mục tiêu là **lấy văn bản phần tử java** cho các nút cụ thể.  
@@ -302,10 +298,3 @@ Nếu bạn tò mò về **cách lọc xml** vượt qua các giá trị số, h
 - [Lặp Nodelist Java Đọc Html Lấy Image Src](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Cách Sử dụng Xpath Trong Java Đọc Html và Trích xuất Văn bản](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Cách Sử dụng Aspose Html Trong Java Hướng dẫn Lọc Xpath đầy đủ](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

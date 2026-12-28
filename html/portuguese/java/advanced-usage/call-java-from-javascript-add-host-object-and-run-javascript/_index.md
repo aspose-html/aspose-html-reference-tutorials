@@ -54,10 +54,6 @@ title: Chamar java a partir de javascript – add host object e executar javascr
 url: /pt/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chamar java a partir de javascript – adicionar objeto host e executar javascript em java
 
 Já precisou **chamar java a partir de javascript** dentro de uma aplicação Java? Talvez você esteja construindo um mecanismo de relatórios HTML dinâmico ou simplesmente queira expor um logger Java para um script que você controla. Neste tutorial você verá exatamente como adicionar um objeto host, executar JavaScript em Java e até **registrar a partir de JavaScript** de volta para a JVM — tudo com Aspose.HTML.
@@ -314,11 +310,6 @@ Teste, ajuste as classes `Logger` ou `Utils` e veja até onde você pode levar o
 **Testado com:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -332,11 +323,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Habilitar Execução de Script em Java Guia Completo Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Executar Javascript em Java Guia Completo para Executar Js De](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Como Isolar Javascript Guia Completo Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

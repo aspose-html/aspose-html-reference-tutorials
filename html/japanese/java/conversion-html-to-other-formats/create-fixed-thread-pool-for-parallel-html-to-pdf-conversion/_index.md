@@ -23,10 +23,6 @@ title: HTMLからPDFへの並列変換のための固定スレッドプールを
 url: /ja/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 並列HTMLからPDF変換のための固定スレッドプールの作成
 
 CPUを圧迫せずにHTMLをPDFに変換できる **fixed thread pool を作成** する方法を*HTMLをPDFに変換*したことがありますか？あなた一人ではありません—多数の開発者が**複数ファイルを高速に処理**する必要があるときに壁にぶつかります。良いニュースは、Javaの `ExecutorService` がこれを簡単にし、特に Aspose.HTML と組み合わせるとさらに楽になることです。このチュートリアルでは、固定スレッドプールの設定、各HTMLファイルの読み込み、処理を示すための **add paragraph HTML**、そして最終的に **save HTML as PDF** の手順を解説します。最後まで読むと、任意のJavaプロジェクトに組み込める完全な、プロダクション対応のサンプルが手に入ります。
@@ -204,8 +200,3 @@ public class ParallelConversion {
 次のステップに進みませんか？変換前に CSS スタイルシートを追加したり、`ForkJoinPool` のような別のスレッドプール戦略を試してみてください。ここで構築した基盤は、HTML ドキュメントを高速に処理するバッチジョブ全般に役立ちます。
 
 このガイドが役立ったと思ったら、スターを付けたり、チームメンバーと共有したり、独自の調整点をコメントで残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

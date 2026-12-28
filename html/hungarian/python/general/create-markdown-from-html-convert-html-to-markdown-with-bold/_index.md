@@ -50,10 +50,6 @@ title: Markdown létrehozása HTML‑ből – HTML konvertálása Markdownra fé
 url: /hu/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown létrehozása HTML-ből – Gyors útmutató a HTML Markdown-re konvertálásához
 
 Gyorsan **markdownot kell létrehozni HTML‑ből**? Ebben az oktatóanyagban megtanulod, hogyan **konvertálj html‑t markdownra**, miközben megőrzöd a félkövér szöveget, a hivatkozásokat és a lista struktúrákat. Akár statikus weboldalkészítővel dolgozol, akár csak egy egyszeri konverzióra van szükséged, az alábbi lépések gond nélkül eljuttatnak a célhoz.
@@ -255,8 +251,3 @@ További kérdéseid vannak összetett HTML struktúrák konvertálásáról? Í
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

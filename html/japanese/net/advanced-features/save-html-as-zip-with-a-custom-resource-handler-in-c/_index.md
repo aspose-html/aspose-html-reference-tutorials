@@ -50,10 +50,6 @@ title: C#でカスタムリソースハンドラを使用してHTMLをZIPとし�
 url: /ja/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のカスタム リソース ハンドラで HTML を ZIP として保存する
 
 リンクされたリソースの保存方法を制御しながら **HTML を ZIP として保存** したい場合、このガイドが完全なソリューションを提供します。カスタム リソース ハンドラの作成方法、Aspose.HTML の保存オプションの設定方法、HTML ファイルとそのアセットを含むポータブル ZIP アーカイブの生成方法を学びます。
@@ -308,8 +304,3 @@ ZIP を展開して、前述の構造が正しく作成されていることを�
 - [C# で HTML を保存する方法 – カスタム リソース ハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# のカスタム リソース ハンドラ – HTML を ZIP に変換するチュートリアル](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [HTML をレンダリングする方法 – カスタム リソース ハンドラ付き完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

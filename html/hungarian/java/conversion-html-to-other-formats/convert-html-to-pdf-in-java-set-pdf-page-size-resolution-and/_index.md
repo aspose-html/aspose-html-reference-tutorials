@@ -50,10 +50,6 @@ tags:
 title: HTML konvertálása PDF-re Java-ban – pdf page size és resolution beállítása
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-be Java-ban – PDF oldalméret és felbontás beállítása
 
 Gondolkodtál már azon, hogyan **konvertálhatod a HTML-t PDF-be** Java-ban, miközben **beállíthatod a PDF oldalméretet** és szabályozhatod a DPI-t? Nem vagy egyedül. Sok fejlesztő akad el, amikor pontos oldalméretekre, margókra vagy képfelbontásra van szükség nyomtatható PDF-ekhez, például számlákhoz, jelentésekhez vagy e‑könyvekhez.
@@ -300,11 +296,3 @@ public class ConvertWithOptions {
 - [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [PDF oldalméret módosítása Aspose.HTML for Java segítségével](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Hogyan konvertáljunk HTML-t PDF-re Java – Aspose.HTML for Java használatával](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

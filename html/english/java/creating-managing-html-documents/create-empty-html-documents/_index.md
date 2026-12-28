@@ -12,10 +12,6 @@ keywords:
 - write html to disk
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create empty html java using Aspose.HTML
 
 ## Introduction
@@ -97,10 +93,3 @@ Yes, you can reopen the saved document and modify its content as needed before s
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.HTML for Java 23.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

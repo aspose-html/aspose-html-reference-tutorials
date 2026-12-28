@@ -25,10 +25,6 @@ title: Wie man HTML in C# zippt – Vollständige Schritt‑für‑Schritt‑Anl
 url: /de/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in C# zippt – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man HTML** direkt aus Ihrer C#‑Anwendung zippt, ohne externe Kompressionstools zu verwenden? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie eine HTML‑Datei zusammen mit ihren Ressourcen (CSS, Bilder, Skripte) in ein einziges Archiv für den einfachen Transport packen müssen.  
@@ -238,8 +234,3 @@ Wir haben gezeigt, **wie man HTML in C# zippt**, von Anfang bis Ende, und Ihnen 
 Jetzt können Sie dieses Muster in Web‑APIs, Desktop‑Tools oder Build‑Pipelines integrieren, die Dokumentation automatisch für die Offline‑Nutzung paketieren. Möchten Sie noch weiter gehen? Versuchen Sie, das ZIP zu verschlüsseln, oder kombinieren Sie mehrere HTML‑Seiten zu einem einzigen Archiv für die E‑Book‑Erstellung.
 
 Haben Sie weitere Fragen zum Zippen von HTML, zu Randfällen oder zur Integration mit anderen .NET‑Bibliotheken? Hinterlassen Sie einen Kommentar unten – und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

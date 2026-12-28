@@ -49,10 +49,6 @@ title: 在 Python 中創建資源處理選項 – 完整指南
 url: /zh-hant/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立資源處理選項 – 完整指南
 
 有沒有想過要 **建立資源處理選項** 來處理巨大的 HTML 頁面而不會耗盡記憶體？你並不是唯一有此困擾的人。當你把龐大的文件餵給解析器時，像是 frames、iframes 或是外部 CSS 等巢狀資源很快就會失控。  
@@ -237,8 +233,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 Java 中為 HTML 建立沙盒 – 步驟說明指南](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

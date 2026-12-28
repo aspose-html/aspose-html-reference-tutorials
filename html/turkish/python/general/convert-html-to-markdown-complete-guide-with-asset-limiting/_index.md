@@ -53,10 +53,6 @@ title: HTML'yi Markdown'a Dönüştür – Varlık Sınırlandırmalı Tam Kıla
 url: /tr/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'e Dönüştür – Varlık Sınırlamalı Tam Kılavuz
 
 Hiç **HTML'yi Markdown'e dönüştürmek** istediğinizde, resimler, script'ler veya derin iç içe varlıklar yüzünden sıkışıp kalmış gibi hissettiniz mi? Tek başınıza değilsiniz. Birçok projede—statik site jeneratörleri, dokümantasyon hatları veya hızlı içerik göçleri—zengin HTML'den temiz Markdown elde etmek günlük bir sıkıntı.  
@@ -297,8 +293,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

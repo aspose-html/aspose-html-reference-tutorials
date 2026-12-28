@@ -23,10 +23,6 @@ title: Chuyển đổi HTML sang PNG và Lưu vào ZIP bằng C# – Hướng d�
 url: /vi/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG và Lưu vào ZIP với C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **render HTML to PNG** nhưng không chắc làm sao để giữ cả hình ảnh và mã gốc lại với nhau? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi xây dựng công cụ báo cáo, hình thu nhỏ email, hoặc các gói tài liệu offline.  
@@ -258,8 +254,3 @@ A: `ZipArchive` tích hợp không hỗ trợ mã hoá. Đối với trường h
 ## Kết luận
 
 Bạn bây giờ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

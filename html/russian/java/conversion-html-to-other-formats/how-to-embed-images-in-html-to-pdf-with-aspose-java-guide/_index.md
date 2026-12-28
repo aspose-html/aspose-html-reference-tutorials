@@ -24,10 +24,6 @@ title: Как встроить изображения из HTML в PDF с пом
 url: /ru/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать изображения в HTML при конвертации в PDF с Aspose – руководство для Java
 
 Когда‑нибудь задавались вопросом **как встраивать изображения** при конвертации HTML в PDF на Java? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их HTML ссылается на изображения, находящиеся внутри JAR‑файла или на приватном сервере, и в результате конвертации получаются пустые места. Хорошая новость? Aspose HTML for Java позволяет подключить **custom resource handler**, чтобы каждое изображение, CSS или скрипт могли быть разрешены именно так, как вам нужно.
@@ -273,8 +269,3 @@ public class CustomResourceHandler {
 ---  
 
 ![пример встраивания изображений](placeholder.png "как встраивать изображения при конвертации PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

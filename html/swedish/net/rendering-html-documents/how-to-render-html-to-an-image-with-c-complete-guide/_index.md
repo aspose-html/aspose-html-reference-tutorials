@@ -22,10 +22,6 @@ title: Hur man renderar HTML till en bild med C# – Komplett guide
 url: /sv/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man renderar html till en bild med C# – Komplett guide
 
 Har du någonsin undrat **hur man renderar html** till en bitmap utan att dra in en tung webbläsarmotor? Du är inte ensam. Många utvecklare stöter på problem när de behöver en snabb PNG av ett kodsnutt, en hel sida eller till och med ett ZIP‑paketerat HTML‑dokument. I den här handledningen går vi igenom en praktisk lösning som **aktiverar antialiasing**, låter dig **ladda en HTML‑fil**, stödjer **HTML från sträng**, och visar hur du applicerar en **fet typsnittsstil**—allt i ren C#.
@@ -230,8 +226,3 @@ Nästa steg? Prova att byta ut `WebFontStyle.Bold` mot `Italic` eller en anpassa
 Har du fler frågor om HTML‑rendering, antialiasing‑knep eller ZIP‑paketering? Lämna en kommentar, och lycka till med kodandet!
 
 ![Hur man renderar html-exempel](image-placeholder.png "Hur man renderar html-exempel – renderad PNG med antialiasing och fet text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

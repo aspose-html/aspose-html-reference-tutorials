@@ -58,10 +58,6 @@ title: 마크다운 저장 옵션 만들기 – DOCX를 마크다운으로 내�
 url: /ko/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운 저장 옵션 만들기 – DOCX를 마크다운으로 내보내기
 
 끝없는 API 문서를 뒤져보지 않고 **마크다운 저장 옵션을 만들** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. Word `.docx` 파일을 깔끔하고 Git‑친화적인 마크다운으로 변환하려면 올바른 저장 옵션이 큰 차이를 만듭니다.
@@ -230,8 +226,3 @@ A: 각주는 인라인 참조(`[^1]`) 형태로 렌더링되고 파일 끝에 �
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Как сохранять HTML с контролируемой глуби
 url: /ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML с контролируемой глубиной – пошаговое руководство на Python
 
 Сохранить HTML может быть сложно, когда вы имеете дело с огромными страницами, которые подгружают десятки изображений, скриптов и таблиц стилей. В этом руководстве мы пройдем процесс загрузки HTML‑документа, настройки обработки ресурсов и **как ограничить глубину**, чтобы процесс не превратился в бесконечную рекурсию.
@@ -240,8 +236,3 @@ else:
 - [Сохранить HTML‑документ в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Сохранить HTML‑документ в файл в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

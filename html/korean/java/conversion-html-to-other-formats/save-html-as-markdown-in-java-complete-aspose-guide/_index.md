@@ -74,10 +74,6 @@ title: Java에서 HTML을 Markdown으로 저장 – 완전한 Aspose 가이드
 url: /ko/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 Markdown으로 저장하기 – 완전한 Aspose 가이드
 
 머리카락을 뽑지 않고 **HTML을 markdown으로 저장**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 블로그를 이전하거나, 문서를 백업하거나, 버전 관리를 위해 깔끔한 Markdown 복사본이 필요할 때, HTML을 Markdown으로 변환하는 것은 비밀 언어를 해독하는 느낌일 수 있습니다.
@@ -272,8 +268,3 @@ A: `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`를 사용하면 됩니다. Asp
 - [Markdown을 HTML로 변환 Java - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [.NET에서 Aspose.HTML으로 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환 (스페인어)](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: วิธีเปิดใช้งาน Antialiasing ในการ�
 url: /th/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing การแปลง HTML เป็น PNG
 
 เคยสงสัย **วิธีเปิดใช้งาน antialiasing** ขณะแปลงหน้าเว็บเป็นภาพ PNG ที่คมชัดหรือไม่? คุณไม่ได้เป็นคนเดียว—หลายคนเจอปัญหาเมื่อผลลัพธ์ออกมาดูเป็นรอยหยักหรือเบลอ ข่าวดีคือด้วย Aspose.HTML คุณสามารถทำให้ขอบภาพเรียบเนียนได้เพียงไม่กี่บรรทัดของโค้ด ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อเรนเดอร์ HTML เป็น PNG, แปลง HTML เป็นภาพ, และสุดท้าย **บันทึก HTML เป็น PNG** พร้อมเปิด antialiasing
@@ -202,8 +198,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 ด้านล่างเป็นแอปพลิเคชันคอนโซลที่รวมทุกอย่างไว้ในไฟล์เดียว คัดลอก‑วาง ปรับค่า `YOUR_DIRECTORY` แล้วรันด้วย .NET 6 หรือใหม่กว่า
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -211,8 +205,3 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

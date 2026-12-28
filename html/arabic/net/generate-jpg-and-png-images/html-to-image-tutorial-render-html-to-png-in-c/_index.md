@@ -22,10 +22,6 @@ title: دليل تحويل HTML إلى صورة – تحويل HTML إلى PNG �
 url: /ar/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل HTML إلى صورة – تحويل HTML إلى PNG في C#
 
 هل تساءلت يومًا كيف تحول قطعة من HTML إلى ملف PNG واضح دون فتح المتصفح؟ لست وحدك. في هذا **html to image tutorial** سنستعرض الخطوات الدقيقة لـ **render html to png**، **save html as image**، وحتى **save bitmap as png** باستخدام مكتبة Aspose.HTML في C#.  
@@ -245,8 +241,3 @@ class Program
 - **تنسيق متقدم** – دمج CSS خارجي، رسومات SVG، أو حتى رسوم متحركة مدفوعة بـ JavaScript (Aspose يدعم سكريبتات محدودة).  
 
 لا تتردد في تعديل `ImageRenderingOptions` لتناسب احتياجات مشروعك، ولا تتردد في ترك تعليق إذا واجهت أي مشكلة. برمجة سعيدة، واستمتع بتحويل HTML إلى صور واضحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

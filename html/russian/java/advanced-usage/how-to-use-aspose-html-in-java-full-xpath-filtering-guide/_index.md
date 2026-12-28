@@ -68,10 +68,6 @@ title: Как перебрать NodeList в Java с использование�
 url: /ru/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как перебрать NodeList в Java с использованием Aspose HTML
 
 Задумывались ли вы когда‑нибудь **как использовать Aspose**, чтобы извлечь данные из HTML‑каталога без написания собственного парсера? Вы не одиноки. Большинство Java‑разработчиков сталкиваются с проблемой, когда нужно выполнить запрос к HTML‑файлу с помощью XPath 3.1, особенно когда цель — **получить текст элемента java** для конкретных узлов.  
@@ -302,10 +298,3 @@ NodeList priceNodes = htmlDoc.evaluateXPath(
 - [Перебор Nodelist Java Чтение Html Получить src изображения](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Как использовать Xpath в Java Чтение Html и извлечение текста](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Как использовать Aspose Html в Java Полное руководство по фильтрации XPath](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

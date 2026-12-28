@@ -44,10 +44,6 @@ title: HTML से PDF ट्यूटोरियल – जावा में
 url: /hi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf ट्यूटोरियल – Java में HTML को PDF में बदलें
 
 क्या आप कभी सोचते रहे हैं कि कमांड‑लाइन टूल्स या ब्राउज़र हैक्स के बिना html को pdf में कैसे बदलें? आप अकेले नहीं हैं। इस **html to pdf ट्यूटोरियल** में हम आपको Aspose.HTML for Java का उपयोग करके किसी भी HTML फ़ाइल को एक सुंदर फ़ॉर्मेटेड PDF में बदलने का साफ़, प्रोग्रामेटिक तरीका दिखाएंगे।
@@ -256,15 +252,8 @@ license.setLicense("Aspose.Total.Java.lic");
 
 नीचे अंतिम, स्व-निहित Java क्लास है जिसमें वैकल्पिक सेटिंग्स और लाइसेंस एक्टिवेशन शामिल हैं। इसे अपने IDE में कॉपी‑पेस्ट करें, पाथ्स समायोजित करें, और चलाएँ—कोई अन्य फ़ाइलों की आवश्यकता नहीं।
 
-
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [HTML को PDF में बदलें Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
 - [HTML को PDF में बदलें Java - Aspose.HTML के साथ पेज मार्जिन सेट करना](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java के साथ EPUB को PDF में बदलें – Aspose.HTML का उपयोग करके](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

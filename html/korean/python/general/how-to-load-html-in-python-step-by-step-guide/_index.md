@@ -48,10 +48,6 @@ title: Python에서 HTML 로드하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 HTML 로드하기 – 완전 가이드
 
 파이썬 스크립트에서 **HTML을 로드하는 방법**을 고민해 본 적 있나요? 혼자만 그런 게 아닙니다. 뉴스 사이트를 스크래핑하든, 로컬 보고서를 처리하든, 이메일 템플릿에서 헤드라인을 추출하든, HTML 로드 기술을 마스터하는 것은 모든 개발자에게 필수적인 스킬입니다.
@@ -228,8 +224,3 @@ Happy coding! 문제가 발생하거나 멋진 활용 사례를 공유하고 싶
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Java에서 HTML 쿼리하기 – 완전 가이드](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Aspose.HTML for Java를 사용해 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

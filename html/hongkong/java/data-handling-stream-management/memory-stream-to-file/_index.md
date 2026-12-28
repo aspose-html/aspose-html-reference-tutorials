@@ -62,10 +62,6 @@ url: /zh-hant/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 JPEG 並將記憶體串流儲存為檔案（使用 Aspose.HTML for Java）
 
 ## 介紹
@@ -175,18 +171,11 @@ A: 從 [官方網站](https://releases.aspose.com/) 下載試用版。
 **測試環境：** Aspose.HTML 23.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/java/data-handling-stream-management/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

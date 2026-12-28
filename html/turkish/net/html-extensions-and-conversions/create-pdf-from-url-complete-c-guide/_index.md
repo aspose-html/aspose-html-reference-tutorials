@@ -25,10 +25,6 @@ title: URL'den PDF Oluştur – Tam C# Rehberi
 url: /tr/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL'den PDF Oluştur – Tam C# Rehberi
 
 Hiç **URL'den PDF oluştur** ihtiyacı duydunuz mu ama hangi kütüphaneyi seçeceğinize karar veremediniz mi? Yalnız değilsiniz. Birçok geliştirici, bir web sayfasını arşivlemek, çevrimiçi bir şablondan fatura üretmek ya da sadece siteye “PDF olarak indir” butonu eklemek istediklerinde bu engelle karşılaşıyor.
@@ -194,8 +190,3 @@ Deneyimleyin: sayfa boyutunu `Letter` yapın, yönelimi yatay (landscape) olarak
 - Farklı URL'lerden üretilen birden çok PDF'yi tek bir raporda birleştirmek için **Aspose.PDF** kullanma.
 
 Sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

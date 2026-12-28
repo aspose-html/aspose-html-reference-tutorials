@@ -70,10 +70,6 @@ url: /id/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsing JSON Java saat memuat HTML – mengotomatisasi pengisian formulir
 
 Dalam layanan back‑end Java modern, Anda sering perlu **parse JSON in Java** setelah berinteraksi secara programatik dengan halaman web. Dengan menggunakan Aspose.HTML for Java, Anda dapat memuat dokumen HTML, mengisi elemen `<form>`‑nya, mengirimkan permintaan, dan kemudian **json parsing java** payload JSON server—semua tanpa browser headless. Tutorial ini memandu Anda melalui setiap langkah, mulai dari memuat halaman hingga mengekstrak respons JSON, sehingga Anda dapat menyematkan otomatisasi formulir langsung ke dalam aplikasi Java Anda.
@@ -223,11 +219,3 @@ A: Untuk dukungan teknis, kunjungi forum dukungan Aspose.HTML **[Aspose.HTML sup
 - [Muat Dokumen HTML dari URL di Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Periksa Pengiriman Formulir - Pengeditan dan Pengiriman Formulir HTML dengan Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Tangani Peristiwa Muat Dokumen di Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Uložení HTML do ZIP – Kompletní průvodce pro Aspose.HTML
 url: /cs/net/html-extensions-and-conversions/save-html-as-zip-complete-guide-for-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP – Kompletní průvodce pro Aspose.HTML
 
 Už jste se někdy zamysleli, jak **uložit HTML jako ZIP** bez použití samostatného archivního nástroje? Nejste v tom sami. Mnoho vývojářů potřebuje zabalit HTML stránku spolu s jejími obrázky, CSS a skripty pro snadnou distribuci, a ruční provádění se rychle stane bolestivým bodem.  
@@ -220,8 +216,3 @@ Nebojte se experimentovat: vyměňte `MyResourceHandler` za kompresor, který zm
 - [Jak zabalit HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Uložit HTML do ZIP v C# – Kompletní In‑Memory příklad](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Membaca dokumen HTML dengan Python – panduan langkah demi langkah lengk
 url: /id/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Dokumen HTML di Python – panduan lengkap langkah demi langkah
 
 Jika Anda perlu **membaca dokumen HTML di Python**, tutorial ini menunjukkan secara tepat cara melakukannya. Baik Anda ingin mengurai file HTML dengan Python, mengambil HTML dari situs web dengan Python, atau sekadar memuat HTML di Python untuk ekstraksi data, solusi di bawah ini mencakup setiap skenario umum.
@@ -260,17 +256,10 @@ Anda akan melihat judul-judul tercetak, diikuti oleh data tambahan apa pun yang 
 
 Sekarang Anda tahu **cara membaca dokumen HTML di Python** menggunakan kelas `HTMLDocument` yang ringkas dan mendukung pembacaan dari file, URL, serta string mentah.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Simpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

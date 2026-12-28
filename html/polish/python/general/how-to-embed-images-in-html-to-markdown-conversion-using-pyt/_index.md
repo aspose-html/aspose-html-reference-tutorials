@@ -59,10 +59,6 @@ title: Jak osadzić obrazy w konwersji HTML do Markdown przy użyciu Pythona
 url: /pl/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić obrazy przy konwersji HTML do Markdown przy użyciu Pythona
 
 Jeśli potrzebujesz **jak osadzić obrazy** podczas konwersji pliku HTML do Markdown, ten tutorial dostarcza kompletne, gotowe do uruchomienia rozwiązanie. Korzystając z Aspose.HTML for Python możesz konwertować HTML do Markdown, osadzać każdy obraz jako ciąg Base64 i zapisać wynik jednym wywołaniem.
@@ -240,8 +236,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

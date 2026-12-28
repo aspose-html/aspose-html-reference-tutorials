@@ -33,10 +33,6 @@ title: Πώς να δημιουργήσετε ένα στοιχείο HTML σε 
 url: /el/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε στοιχείο HTML σε Java χρησιμοποιώντας Aspose.HTML
 
 Αν χρειάζεται να **δημιουργήσετε στοιχείο HTML** σε μια εφαρμογή Java, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να **προσθέσετε μια παράγραφο**, να ορίσετε το κείμενό της και **να προσαρτήσετε το στοιχείο στο body** ενός υπάρχοντος αρχείου HTML με το Aspose.HTML.  
@@ -178,8 +174,3 @@ public class DomManipulation {
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [append child to body in Java – Full Aspose.HTML Tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

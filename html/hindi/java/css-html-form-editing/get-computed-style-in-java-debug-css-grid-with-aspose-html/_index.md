@@ -66,10 +66,6 @@ title: जावा में कंप्यूटेड स्टाइल प
 url: /hi/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Computed Style प्राप्त करें – Aspose.HTML के साथ CSS Grid डिबग करें
 
 क्या आपको कभी लेआउट डिबग करते समय **get computed style** की आवश्यकता पड़ी है? यह एक आम समस्या है—विशेषकर जब ब्राउज़र के dev tools स्वचालित जाँचों के लिए पर्याप्त नहीं होते। इस ट्यूटोरियल में हम एक HTML दस्तावेज़ लोड करने, उसके ID द्वारा एक एलिमेंट प्राप्त करने, और अंत में ग्रिड लाइन्स, गैप्स और पोजीशन को सीधे आपके कंसोल में दिखाने की प्रक्रिया को समझेंगे।
@@ -278,8 +274,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

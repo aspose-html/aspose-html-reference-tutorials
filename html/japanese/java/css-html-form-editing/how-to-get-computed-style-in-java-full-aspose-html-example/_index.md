@@ -22,10 +22,6 @@ title: Javaで計算されたスタイルを取得する方法 – 完全なAspo
 url: /ja/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで計算済みスタイルを取得する方法 – 完全な Aspose.HTML の例
 
 サーバー側でHTMLを解析しているときに要素の **計算済みスタイルを取得する方法** を疑問に思ったことはありませんか？ あなた一人ではありません—多くの Java 開発者が、最終的なブラウザが計算した CSS 値（画面に表示される正確な `color` など）を必要とするときにこの壁にぶつかります。  
@@ -190,8 +186,3 @@ Java で **how to get computed style** を実行し、HTML ファイルのロー
 * より複雑なクエリのために **DOM traversal** メソッド（`children`、`parentElement`）を活用する。  
 
 質問や解決できないスタイルシートがあれば、下のコメント欄にどうぞ—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

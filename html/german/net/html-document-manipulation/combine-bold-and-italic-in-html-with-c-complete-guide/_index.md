@@ -23,10 +23,6 @@ title: Fett und Kursiv in HTML mit C# kombinieren – Vollständiger Leitfaden
 url: /de/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fett und Kursiv in HTML mit C# kombinieren – Komplettanleitung
 
 Haben Sie jemals **Fett und Kursiv kombinieren** in einem HTML‑Snippet benötigt, waren sich aber nicht sicher, wie man das programmgesteuert macht? Sie sind nicht der Einzige – viele Entwickler stoßen auf dieses Problem, wenn sie dynamische E‑Mails oder Berichte erzeugen. Die gute Nachricht ist, dass Sie mit wenigen Zeilen C# und der Aspose.HTML‑Bibliothek einen kombinierten Fett‑und‑Kursiv‑Schriftstil auf jedes Dokument anwenden und anschließend **modifiziertes HTML speichern** können, um es später zu verwenden.
@@ -192,8 +188,3 @@ Sie wissen jetzt, wie Sie **Fett und Kursiv kombinieren** in einem HTML‑Dokume
 Was kommt als Nächstes? Experimentieren Sie mit anderen `WebFontStyle`‑Werten – `Underline`, `StrikeThrough` oder sogar benutzerdefinierten CSS‑Klassen – um Ihr Styling‑Toolkit zu erweitern. Sie können auch die Bildverarbeitung oder PDF‑Konvertierungsfunktionen von Aspose.HTML erkunden, um dasselbe formatierte Dokument on‑the‑fly in ein PDF zu verwandeln.
 
 Haben Sie Fragen oder einen kniffligen Sonderfall? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

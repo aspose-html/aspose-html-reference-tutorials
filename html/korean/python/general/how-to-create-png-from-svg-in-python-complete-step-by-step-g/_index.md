@@ -52,10 +52,6 @@ title: Python에서 SVG를 PNG로 만드는 방법 – 완전한 단계별 가�
 url: /ko/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 PNG로 만들기 – 완전 단계별 가이드
 
 **SVG에서 PNG를 빠르게 만들** 필요가 있다면, 이 가이드는 Python으로 정확히 어떻게 하는지 보여줍니다. 썸네일을 제공하는 웹 서비스든, 모바일 앱용 자산을 준비하든, **SVG를 PNG로 변환**하는 방법을 몇 줄의 코드만으로 배울 수 있습니다.
@@ -246,8 +242,3 @@ Format: PNG, Size: (1500, 1500), Mode: RGBA
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

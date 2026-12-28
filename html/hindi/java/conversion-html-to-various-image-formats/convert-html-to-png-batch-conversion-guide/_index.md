@@ -65,10 +65,6 @@ title: html को png बदलें – बैच रूपांतरण �
 url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में बदलें – बैच रूपांतरण गाइड
 
 क्या आपको कभी **convert html to png** करने की जरूरत पड़ी है लेकिन आपके पास केवल कुछ फ़ाइलें ही थीं? आप अकेले नहीं हैं—डेवलपर्स अक्सर थंबनेल, ईमेल प्रीव्यू, या स्वचालित रिपोर्ट बनाते समय इसी दुविधा का सामना करते हैं। अच्छी खबर यह है कि कुछ Java लाइनों और Aspose.HTML लाइब्रेरी के साथ आप **save html as png** बल्क में कर सकते हैं, बिना मैन्युअल क्लिक के।
@@ -290,10 +286,3 @@ A: आधिकारिक Aspose.HTML for Java API दस्तावेज़
 - [HTML को PNG में बदलने का बैच रूपांतरण गाइड](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Aspose Html के साथ HTML को WebP में बदलने की पूरी Java गाइड](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Java में समानांतर फिक्स्ड थ्रेड पूल के साथ HTML को PDF में बदलने की गाइड](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

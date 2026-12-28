@@ -60,10 +60,6 @@ tags:
 title: "JavaScript から Java を呼び出す方法（非同期 fetch と JS エンジン）"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java から JavaScript の非同期 fetch と JS エンジンを呼び出す方法
 
 このチュートリアルでは、Aspose.HTML を使用して **Java から JavaScript を呼び出す方法** を学び、最新の **fetch API** を使って非同期 JavaScript を実行し、JSON データを Java に戻す方法を紹介します。例はすべて Java バックエンドの HTML ドキュメント内で実行され、外部のウェブサーバーや追加ライブラリは不要です。最後まで読むと、Java と JavaScript の間のクリーンなブリッジを示す、すぐに実行可能なスニペットが手に入ります。
@@ -306,9 +302,3 @@ A: `JavaScriptEngine.setDebugMode(true)` メソッドを使用して、コンソ
 - [Java から JavaScript を呼び出す：ホストオブジェクトを追加して JavaScript を実行](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java で JavaScript を実行する完全ガイド](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java でスクリプト実行を有効にする完全 Aspose HTML ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

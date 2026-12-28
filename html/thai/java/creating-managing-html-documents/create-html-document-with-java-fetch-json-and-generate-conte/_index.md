@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML ด้วย Java – ดึง JS
 url: /th/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML – บทเรียน Java เต็มรูปแบบ
 
 เคยต้อง **สร้างเอกสาร HTML** แบบไดนามิกแต่ไม่แน่ใจว่าจะดึงข้อมูลระยะไกลเข้ามาอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการคุณอาจต้องการดึง JSON ด้วย JavaScript, แทรกผลลัพธ์ลงในหน้า, แล้วบันทึก markup สุดท้ายเป็นไฟล์สถิต์ คู่มือฉบับนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดโดยใช้ Aspose.HTML for Java
@@ -218,8 +214,3 @@ public class JsFetchExample {
 ต่อไปลองขยายสคริปต์ให้วนลูปอาเรย์ของอ็อบเจกต์, เพิ่มสไตล์ CSS, หรือสร้างหลายหน้าโดยใช้เทคนิคเดียวกัน คุณยังสามารถเปลี่ยน URL ของ `fetch` เป็น API ของคุณเองเพื่อแปลงข้อมูลไดนามิกเป็นสแนปชอตสถิต์—เหมาะสำหรับการเรนเดอร์ล่วงหน้าที่เป็นมิตรกับ SEO
 
 ขอให้สนุกกับการเขียนโค้ด และอย่าลืมแชร์ผลการทดลองของคุณในคอมเมนต์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

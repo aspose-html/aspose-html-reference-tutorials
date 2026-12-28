@@ -23,10 +23,6 @@ title: วิธีดึงสไตล์ที่คำนวณได้ใ�
 url: /th/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรับ Computed Style ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to get computed style** สำหรับโหนด DOM เมื่อคุณทำงานกับ Java? บางทีคุณอาจกำลังสร้างตัวสร้าง PDF, ตัวดึงข้อมูลเว็บ, หรือแค่ต้องการตรวจสอบลักษณะสุดท้ายของหน้า — ไม่ว่ากรณีใด คุณจะต้องการค่า CSS ที่แม่นยำหลังจาก cascade ทำงานแล้ว  
@@ -242,8 +238,3 @@ for (String prop : props) {
 - ผสาน Aspose.HTML กับการแปลงเป็น PDF เพื่อฝังเนื้อหาที่มีสไตล์โดยตรงลงใน PDF
 
 ลองปรับตัวเลือก, ดึง property ต่าง ๆ, และสังเกตว่าค่า computed ปรับเปลี่ยนอย่างไร ขอให้สนุกกับการเขียนโค้ด และหากเจออุปสรรคใด ๆ อย่าลังเลที่จะคอมเมนต์ถาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

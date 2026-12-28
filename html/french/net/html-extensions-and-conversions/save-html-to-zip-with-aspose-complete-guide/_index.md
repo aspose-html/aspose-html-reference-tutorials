@@ -56,10 +56,6 @@ title: Enregistrer le HTML en ZIP avec Aspose – Guide complet
 url: /fr/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le HTML en ZIP avec Aspose – Guide complet
 
 Vous êtes‑vous déjà demandé comment **enregistrer du HTML en ZIP** sans écrire une tonne de code boilerplate ? Vous n’êtes pas seul. De nombreux développeurs doivent regrouper une page HTML avec tous ses actifs liés — images, PDFs, CSS — afin de pouvoir livrer une archive unique ou la transmettre à un autre service.  
@@ -258,7 +254,6 @@ class Program
             Resolution =
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -266,8 +261,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer le HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Enregistrer le HTML en ZIP en C# – Exemple complet en mémoire](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Comment zipper du HTML en C# – Enregistrer le HTML en ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

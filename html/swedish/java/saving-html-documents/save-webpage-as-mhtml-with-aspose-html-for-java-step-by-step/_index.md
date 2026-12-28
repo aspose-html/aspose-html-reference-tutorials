@@ -50,10 +50,6 @@ title: Spara webbsida som mhtml med Aspose HTML för Java – Steg‑för‑steg
 url: /sv/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara webbsida som mhtml – Komplett Java‑handledning
 
 Har du någonsin behövt **save webpage as mhtml** men varit osäker på vilket bibliotek som skulle göra det tunga arbetet? Du är inte ensam. Många utvecklare stöter på problem när de vill ha en en‑filssnapshot av en live‑sida—särskilt när de behöver alla bilder, CSS och skript samlade.
@@ -245,8 +241,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara HTML till MHTML i Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [Hur man konverterar HTML till MHTML med Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Spara HTML‑dokument i Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

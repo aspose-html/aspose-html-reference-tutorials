@@ -52,10 +52,6 @@ title: Как встроить шрифты в PDF в Java – Полное р�
 url: /ru/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрить шрифты pdf в Java – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to embed fonts pdf**, чтобы ваши документы выглядели одинаково на каждом компьютере? Если вы пишете код на Java и нужно превратить HTML‑отчёты в изящные PDF, вы попали в нужное место. В этом руководстве мы также покажем, как **convert HTML to PDF Java**, выбрать правильные размеры страниц и сделать вывод PDF/A‑1b совместимым — всё с помощью Aspose.HTML.
@@ -193,8 +189,3 @@ public class PdfConversionExample {
 - [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Настройка размера страницы PDF с помощью Aspose.HTML для Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

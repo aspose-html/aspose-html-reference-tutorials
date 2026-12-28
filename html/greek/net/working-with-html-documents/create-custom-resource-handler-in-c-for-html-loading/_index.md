@@ -52,10 +52,6 @@ title: Δημιουργία προσαρμοσμένου διαχειριστή 
 url: /el/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένου διαχειριστή πόρων σε C# για φόρτωση HTML
 
 Αν χρειάζεστε **create custom resource handler** για αρχεία HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε πώς να παρεμβάλλετε εικόνες, CSS και άλλα στοιχεία κατά τη φόρτωση ενός εγγράφου HTML, χρησιμοποιώντας `HTMLLoadOptions` και μια ροή βασισμένη στη μνήμη.
@@ -294,8 +290,3 @@ All resources processed.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

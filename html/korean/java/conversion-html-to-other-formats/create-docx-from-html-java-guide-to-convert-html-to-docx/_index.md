@@ -61,10 +61,6 @@ title: HTML에서 docx 만들기 – HTML을 DOCX로 변환하는 Java 가이드
 url: /ko/java/conversion-html-to-other-formats/create-docx-from-html-java-guide-to-convert-html-to-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 DOCX 만들기 – Java 가이드: HTML을 DOCX로 변환
 
 HTML에서 DOCX를 **생성**해야 하고 신뢰할 수 있는 프로덕션‑ready 솔루션을 원한다면, Aspose.HTML for Java가 여러분을 대신해 무거운 작업을 수행해 주는 라이브러리입니다. 이 튜토리얼에서는 원시 HTML 파일—또는 실시간 웹 페이지—를 몇 줄의 Java 코드만으로 깔끔한 Word 문서로 변환하는 방법을 보여드립니다.
@@ -306,10 +302,3 @@ A: 아니요. Aspose.HTML는 외부 Office 의존성 없이 Java만으로 변환
 
 - [Java에서 HTML을 Markdown으로 변환하기 전체 단계별 가이드](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/)
 - [Aspose Htm을 사용한 Java HTML 문서 만들기 단계별 가이드](/html/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

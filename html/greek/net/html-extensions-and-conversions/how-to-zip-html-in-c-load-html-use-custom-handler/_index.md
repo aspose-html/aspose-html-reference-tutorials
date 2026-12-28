@@ -25,10 +25,6 @@ title: Πώς να συμπιέσετε HTML σε C# – Φόρτωση HTML & �
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συμπιέσετε HTML σε C# – Πλήρης Οδηγός Από‑Αρχή‑μέχρι‑Τέλος
 
 Έχετε αναρωτηθεί ποτέ **πώς να συμπιέσετε HTML** ενώ εξακολουθείτε να μπορείτε να επεξεργαστείτε το αρχικό αρχείο και ακόμη να το αποδώσετε ως εικόνα; Ίσως δημιουργείτε ένα εργαλείο αναφορών που χρειάζεται να συσκευάσει μια ιστοσελίδα με τα περιουσιακά της στοιχεία, ή απλώς θέλετε να διανείμετε έναν στατικό ιστότοπο ως ένα ενιαίο αρχείο. Σε κάθε περίπτωση, βρεθήκατε στο σωστό μέρος.
@@ -245,8 +241,3 @@ class Program
 Καλή προγραμματιστική, και απολαύστε την απλότητα του bundling web περιεχομένου με C#!
 
 ![Διάγραμμα που δείχνει τη ροή από τη φόρτωση HTML, την εφαρμογή προσαρμοσμένου χειριστή, τη συμπίεση και την απόδοση σε PNG](https://example.com/placeholder.png "διάγραμμα παραδείγματος συμπίεσης html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

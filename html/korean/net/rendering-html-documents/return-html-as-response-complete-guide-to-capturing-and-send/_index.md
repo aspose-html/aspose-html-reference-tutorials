@@ -49,10 +49,6 @@ title: HTML을 응답으로 반환하기 – Aspose.HTML를 사용한 HTML 캡�
 url: /ko/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 응답으로 반환 – Aspise.HTML을 사용한 HTML 캡처 및 전송 완전 가이드
 
 디스크에 임시 파일을 쓰지 않고 .NET 엔드포인트에서 **HTML을 응답으로 반환**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 마이크로서비스나 서버리스 함수에서 HTML 마크업을 즉시 필요로 하는 경우가 있는데, 예를 들어 이메일에 삽입하거나 브라우저로 스트리밍하려는 경우입니다.  
@@ -244,8 +240,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

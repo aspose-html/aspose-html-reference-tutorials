@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε εικόνα από HTML χρησ�
 url: /el/net/generate-jpg-and-png-images/how-to-create-image-from-html-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα από HTML χρησιμοποιώντας το Aspose.HTML σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε εικόνα από HTML** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα με το Aspose.HTML. Θα μάθετε πώς να **αποδώσετε HTML σε εικόνα**, να επιλέξετε PNG ως μορφή εξόδου και να ελέγξετε τις διαστάσεις εξόδου ώστε η εικόνα να φαίνεται ακριβώς όπως το αναμένετε.
@@ -220,8 +216,3 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 - [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial HTML σε Εικόνα – Απόδοση HTML σε PNG σε C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Δημιουργία PNG από HTML με Aspose.Html – Οδηγός βήμα‑βήμα](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

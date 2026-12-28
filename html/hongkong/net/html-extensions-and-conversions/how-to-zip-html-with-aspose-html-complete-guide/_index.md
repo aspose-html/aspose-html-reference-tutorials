@@ -23,10 +23,6 @@ title: 如何使用 Aspose.HTML 壓縮 HTML – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 壓縮 HTML – 完整指南
 
 有沒有想過 **如何壓縮** 含有外部資源（如圖片、CSS 或 JavaScript）的 HTML 檔案？你並不是唯一有此需求的人。在許多專案中，我們需要將頁面佈局完整保留在單一套件中，而將 HTML 與其資源一起壓縮成 ZIP 是最簡潔的解決方案。  
@@ -272,8 +268,3 @@ class Program
 ---  
 
 ![如何壓縮 HTML 範例](/images/how-to-zip-html.png "說明如何使用 Aspose.HTML 壓縮 HTML")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

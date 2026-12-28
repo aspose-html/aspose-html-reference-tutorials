@@ -14,10 +14,6 @@ url: /zh-hant/java/creating-managing-html-documents/load-html-documents-from-fil
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.HTML 載入 HTML 檔案
 
 ## 介紹
@@ -123,10 +119,3 @@ A: 對於非常大的檔案，建議使用串流模式載入文件，或調整 J
 **最後更新：** 2026-05-04  
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

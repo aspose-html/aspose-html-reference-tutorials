@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML C# – Οδηγός βήμα�
 url: /el/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML C# – Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **create HTML document C#** και να το μετατρέψετε σε PDF άμεσα; Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα—προγραμματιστές που δημιουργούν αναφορές, τιμολόγια ή πρότυπα email συχνά κάνουν την ίδια ερώτηση. Τα καλά νέα είναι ότι με το Aspose.HTML μπορείτε να δημιουργήσετε ένα αρχείο HTML, να το μορφοποιήσετε με CSS προγραμματιστικά, και να **render HTML to PDF** σε λίγες μόνο γραμμές.
@@ -236,8 +232,3 @@ class Program
 ---
 
 *Έτοιμοι να ανεβάσετε επίπεδο; Κατεβάστε την πιο πρόσφατη έκδοση του Aspose.HTML, δοκιμάστε διαφορετικές ιδιότητες CSS, και μοιραστείτε τα αποτελέσματά σας στα σχόλια. Καλός κώδικας!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

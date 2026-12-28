@@ -25,10 +25,6 @@ title: Cara Mendapatkan CSS di Java – Mengambil Gaya yang Dihitung dengan Aspo
 url: /id/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan CSS di Java – Mengambil Computed Style dengan Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara mendapatkan CSS** dari sebuah dokumen HTML saat menulis kode Java? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka perlu membaca atribut style yang telah dihitung oleh mesin peramban, terutama ketika CSS asli berada di stylesheet eksternal.  
@@ -284,8 +280,3 @@ Selanjutnya, Anda dapat menjelajahi:
 * **Integrating** pendekatan ini ke dalam pipeline web‑scraping yang lebih besar.
 
 Cobalah, pecahkan, lalu bangun kembali—belajar dengan melakukan adalah jalur tercepat menuju penguasaan. Jika Anda menemui kendala, tinggalkan komentar di bawah; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

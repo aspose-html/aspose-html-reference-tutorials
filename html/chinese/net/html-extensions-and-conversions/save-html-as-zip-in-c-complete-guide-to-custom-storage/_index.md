@@ -49,10 +49,6 @@ title: 在 C# 中将 HTML 保存为 ZIP – 自定义存储完整指南
 url: /zh/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 保存为 ZIP – 自定义存储完整指南
 
 需要在 .NET 应用程序中 **将 HTML 保存为 ZIP** 吗？你并不是唯一在为此苦恼的人。在本教程中，我们将逐步演示如何通过实现一个小型自定义存储类、将其连接到 HTML‑to‑ZIP 流程，并使用 `MemoryStream` 进行内存处理，来 **将 HTML 保存为 ZIP**。
@@ -277,8 +273,3 @@ class Program
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: วิธีโหลดเอกสาร HTML ด้วยการส�
 url: /th/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดเอกสาร html ด้วยการสตรีมใน Python
 
 หากคุณต้องการ **load html document** ไฟล์ที่มีขนาดหลายร้อยเมกะไบต์หรือใหญ่กว่า คุณจะเจอปัญหาการใช้หน่วยความจำอย่างรวดเร็ว คู่มือนี้จะแสดงวิธีแก้ที่ครบถ้วนพร้อมใช้งานซึ่งใช้ **HTML streaming** เพื่อให้การใช้หน่วยความจำน้อยลงในขณะที่ยังให้คุณเข้าถึงเนื้อหาเอกสารได้อย่างเต็มที่
@@ -229,8 +225,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [Load HTML Document Java – คู่มือครบถ้วนกับ XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL ใน .NET กับ Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – โหลด HTML & ดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

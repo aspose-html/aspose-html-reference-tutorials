@@ -63,10 +63,6 @@ title: Vytvořte docx z html – Java průvodce pro převod HTML na DOCX
 url: /cs/java/conversion-html-to-other-formats/create-docx-from-html-java-guide-to-convert-html-to-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit docx z html – Java průvodce pro převod HTML na DOCX
 
 Pokud potřebujete **create docx from html** a chcete spolehlivé, produkčně připravené řešení, Aspose.HTML for Java je knihovna, která za vás udělá těžkou práci. V tomto tutoriálu uvidíte, jak převést surový HTML soubor – nebo dokonce živou webovou stránku – na upravený Word dokument pomocí několika řádků Java kódu.
@@ -313,10 +309,3 @@ Další kroky, které můžete prozkoumat:
 
 - [Převod HTML na Markdown v Javě – Kompletní průvodce krok za krokem](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/)
 - [Vytvoření HTML dokumentu v Javě – Průvodce krok za krokem s Aspose Htm](/html/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hur man parsar HTML i Java – Ladda, fråga och räkna element
 url: /sv/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man parsar HTML Java – Ladda, Fråga & Räkna element
 
 Har du någonsin funderat **hur man parsar HTML Java** när du behöver skrapa produktdata eller analysera en webbsida? Du är inte ensam—utvecklare stöter ständigt på problem när de ska läsa en statisk HTML‑fil och plocka ut just de delar de är intresserade av.  
@@ -172,8 +168,3 @@ Redo för nästa steg? Prova att byta XPath‑uttrycket för att hämta produktn
 Om du fann den här guiden hjälpsam, ge den en tumme upp, dela den med en kollega, eller lämna en kommentar nedan med ditt eget användningsfall. Lycka till med parsningen!  
 
 ![Hur man parsar HTML Java‑exempel](/images/how-to-parse-html-java.png)<!-- alt: hur man parsar html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

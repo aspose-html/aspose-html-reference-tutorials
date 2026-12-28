@@ -60,10 +60,6 @@ title: Tạo tài liệu từ HTML – Hướng dẫn đầy đủ để xuất 
 url: /vi/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu từ HTML – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo tài liệu từ HTML** nhưng không chắc làm sao để giữ các hình ảnh lại với nhau? Bạn không phải là người duy nhất. Trong nhiều kịch bản chuyển web sang tài liệu, các hình ảnh bị mất, để lại một trang bị hỏng không giống gì so với bản gốc.  
@@ -305,8 +301,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

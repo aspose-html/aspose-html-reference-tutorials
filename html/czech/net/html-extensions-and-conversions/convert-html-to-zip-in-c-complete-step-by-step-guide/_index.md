@@ -19,10 +19,6 @@ title: Převod HTML do ZIP v C# – kompletní krok za krokem průvodce
 url: /cs/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to ZIP in C# – Complete Step‑by‑Step Guide
 
 Už jste někdy potřebovali **převést HTML do ZIP**, ale nebyli jste si jisti, kterou API použít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když chtějí distribuovat webovou stránku s obrázky, CSS a skripty jako jeden stažitelný balíček.  
@@ -278,8 +274,3 @@ Probrali jsme vše, co potřebujete k **převodu HTML do ZIP** pomocí Aspose.HT
 Jste připraveni na další výzvu? Zkuste nahradit `ZipOutputStorage` vlastním `Stream`, který zapisuje přímo do HTTP odpovědi, nebo experimentujte s kompresí obrázků za běhu, abyste zmenšili finální archiv. Tyto rozšíření vám umožní **vytvořit ZIP z HTML** i v náročnějších scénářích.
 
 Máte otázky nebo chcete sdílet, jak jste tento vzor přizpůsobili? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

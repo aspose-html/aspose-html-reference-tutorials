@@ -57,10 +57,6 @@ title: 如何在使用 Python 将 HTML 转换为 Markdown 时嵌入图片
 url: /zh/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 转 Markdown 的过程中嵌入图片（使用 Python）
 
 如果您需要在将 HTML 文件转换为 Markdown 时 **嵌入图片**，本教程提供了完整、可直接运行的解决方案。使用 Aspose.HTML for Python，您可以将 HTML 转换为 Markdown，将每张图片嵌入为 Base64 字符串，并通过一次调用保存结果。
@@ -238,8 +234,3 @@ python embed_html_to_markdown.py
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Enregistrer le HTML au format ZIP avec Aspose.HTML – Guide complet C#
 url: /fr/net/html-extensions-and-conversions/save-html-as-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer HTML en ZIP avec Aspose.HTML – Guide complet C#
 
 Vous avez déjà eu besoin d'**enregistrer du HTML en ZIP** sans savoir quel appel d'API utiliser ? Vous n'êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu'ils essaient de regrouper une page HTML avec ses images, CSS et polices. La bonne nouvelle ? Aspose.HTML rend tout le processus simple, et avec un petit *gestionnaire de ressources* personnalisé vous pouvez décider exactement où chaque fichier externe atterrit dans l'archive.
@@ -334,17 +330,10 @@ Vous savez maintenant **comment enregistrer du HTML en ZIP** avec Aspose.HTML en
 
 Prochaines étapes ? Essayez de remplacer le `MemoryStream` par un `FileStream` pour gérer de grandes images, ou intégrez le stockage Azure Blob en
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Chuyển đổi HTML sang PNG với Aspose.HTML Sandbox – Hướng dẫ
 url: /vi/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html to png with Aspose.HTML Sandbox – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **render html to png** nhưng không chắc thư viện nào sẽ cho bạn kết quả pixel‑perfect? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi họ cố gắng chuyển một trang web sống thành hình ảnh tĩnh cho ảnh thu nhỏ, bản xem trước email, hoặc tạo PDF.
@@ -194,8 +190,3 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑cuối để **re
 Bước tiếp theo? Thử thay đổi URL thành một bảng điều khiển động, thử nghiệm các kích thước viewport khác nhau cho ảnh chụp màn hình di động, hoặc kết hợp đoạn mã này vào quy trình tạo PDF. Khả năng là vô hạn, và với sự cô lập của sandbox, bạn không cần lo lắng về các tác động phụ lên ứng dụng chính.
 
 Có thêm câu hỏi? Để lại bình luận, thử nghiệm, và chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

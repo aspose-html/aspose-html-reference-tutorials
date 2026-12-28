@@ -26,10 +26,6 @@ title: Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδη
 url: /el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε HTML** χωρίς να αγγίξετε το σύστημα αρχείων; Ίσως δημιουργείτε μια υπηρεσία cloud‑native που χρειάζεται να παράγει μια σελίδα HTML επί τόπου, να τη συμπιέσει σε zip ή να τη στείλει απευθείας σε έναν πελάτη. Σε αυτήν την περίπτωση, μια προσέγγιση μόνο στη μνήμη είναι ακριβώς αυτό που χρειάζεστε.  
@@ -259,8 +255,3 @@ class Program
 - Απευθείας streaming του αποτελέσματος σε HTTP response σε ASP.NET Core.
 
 Δοκιμάστε το, προσαρμόστε τον διαχειριστή στις ανάγκες σας, και αφήστε τη μαγεία της μνήμης να απλοποιήσει τη διαδικασία επεξεργασίας HTML. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

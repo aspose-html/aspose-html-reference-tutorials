@@ -48,10 +48,6 @@ tags:
 title: Konvertera HTML till PDF i Java – ange pdf-sidstorlek och upplösning
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till PDF i Java – ange pdf sidstorlek och upplösning
 
 Har du någonsin undrat hur man **convert HTML to PDF** i Java samtidigt som man kan **set pdf page size** och kontrollera DPI? Du är inte ensam. Många utvecklare stöter på problem när de behöver exakta sidmått, marginaler eller bildupplösning för utskrivbara PDF:er såsom fakturor, rapporter eller e‑böcker.  
@@ -298,11 +294,3 @@ public class ConvertWithOptions {
 - [Hur man konverterar HTML till PDF Java - Ange sidmarginaler med Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Justera PDF-sidstorlek med Aspose.HTML för Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Hur man konverterar HTML till PDF Java – Använd Aspose.HTML för Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

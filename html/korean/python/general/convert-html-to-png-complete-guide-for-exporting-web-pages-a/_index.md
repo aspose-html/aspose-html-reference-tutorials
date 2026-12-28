@@ -49,10 +49,6 @@ title: HTML을 PNG로 변환 – 웹 페이지를 이미지로 내보내는 완�
 url: /ko/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환 – 웹 페이지를 이미지로 내보내는 완전 가이드
 
 수백 개의 의존성이 없는 **HTML을 PNG로 변환**할 라이브러리를 찾고 계셨나요? 여러분만 그런 것이 아닙니다. 썸네일 서비스를 만들든, 웹 영수증에서 영수증 이미지를 생성하든, 혹은 문서 작성을 위해 빠르게 스크린샷이 필요하든, **HTML을 이미지로 변환**하는 방법을 숙달하는 것은 모든 개발자에게 유용한 스킬입니다.
@@ -199,17 +195,10 @@ PNG는 무손실 품질을 제공하므로 스크린샷, 로고, 선명한 가�
 
 Happy coding, and may your screenshots always be pixel‑perfect!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

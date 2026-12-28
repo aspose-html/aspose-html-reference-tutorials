@@ -46,10 +46,6 @@ title: 创建 SVG 文档 – 完整指南：嵌入、保存与提取 SVG
 url: /zh/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 SVG 文档 – 完整指南：嵌入、保存与提取 SVG
 
 是否曾想过在不打开图形编辑器的情况下**以编程方式创建 SVG 文档**？你并不孤单。无论是为 Web 应用需要一个动态徽标，还是为报告快速生成图表，实时生成 SVG 都能为你节省大量手工工作时间。在本教程中，我们将一步步演示如何创建 SVG 文档、将该 SVG 嵌入 HTML 页面、保存 SVG 文件，最后再将 SVG 提取出来——全部使用 Aspose.HTML for Python。
@@ -280,8 +276,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

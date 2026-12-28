@@ -20,10 +20,6 @@ title: サンドボックスの使い方 – ユーザーエージェントの�
 url: /ja/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # サンドボックスの使い方 – ユーザーエージェントの設定とビューポートサイズの取得
 
 HTML を Aspose.HTML for Java でレンダリングするときに **サンドボックスの使い方** を疑問に思ったことはありませんか？特定の画面サイズをシミュレートしたり、ユーザーエージェント文字列を偽装してページをモバイルブラウザから閲覧しているかのように振る舞わせたいことはありませんか。
@@ -199,8 +195,3 @@ Viewport: 1280×800
 もちろんです。DPI が高いほど、1 CSS ピクセルがより多くのデバイスピクセルにマッピングされ、高解像度画像がより鮮明に表示されます。Retina 風のアセットをテストする場合は `sandbox.setDeviceDpi(144)` を試してください。
 
 ### 自己署名証明書を使用した HTTPS の取り扱いは？
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

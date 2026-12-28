@@ -7,10 +7,6 @@ weight: 28
 url: /cs/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editace HTML dokumentů v Aspose.HTML pro Javu
 
 ## Zavedení
@@ -91,10 +87,3 @@ Naučte se, jak manipulovat s DOM pomocí Javy a jak spouštět JavaScript v Jav
 
 ### [Jak otevřít odkazy v nové kartě pomocí Javy](./how-to-open-links-in-a-new-tab-with-java/)
 Naučte se otevírat odkazy v novém panelu parsováním HTML v Javě, vyhledáváním externích odkazů a přidáním atributu target="_blank".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

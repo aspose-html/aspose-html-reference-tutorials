@@ -29,10 +29,6 @@ title: Anpassad resurs‑hanterare i C# – Konvertera HTML till ström
 url: /sv/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassad resurs‑hanterare i C# – Konvertera HTML till ström
 
 Har du någonsin undrat hur du **custom resource handler** dig igenom HTML‑konvertering medan du behåller allt i minnet? Du är inte ensam. Många utvecklare stöter på problem när de behöver *convert HTML to stream* utan att röra filsystemet, särskilt i moln‑native eller sandbox‑miljöer.
@@ -253,8 +249,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Skapa HTML från sträng i C# – Guide för custom resource handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

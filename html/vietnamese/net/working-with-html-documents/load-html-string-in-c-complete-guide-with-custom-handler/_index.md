@@ -65,10 +65,6 @@ title: Tải chuỗi HTML trong C# – hướng dẫn đầy đủ với trình 
 url: /vi/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải chuỗi html trong C# – hướng dẫn đầy đủ với trình xử lý tùy chỉnh
 
 Nếu bạn cần **load html string** trong một ứng dụng C#, hướng dẫn này sẽ cho bạn biết chính xác cách thực hiện và cách **create custom handler** để quản lý tài nguyên. Bạn cũng sẽ học **how to save htmldocument** bằng **custom resource handling** sao cho mỗi hình ảnh, tệp CSS hoặc script được ghi đúng nơi bạn muốn.
@@ -324,8 +320,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Lưu HTML trong C# – Hướng Dẫn Đầy Đủ Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cách Nén HTML thành Zip trong C# – Lưu HTML vào Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

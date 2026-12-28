@@ -52,10 +52,6 @@ title: Zwracanie HTML jako odpowiedź – Kompletny przewodnik po przechwytywani
 url: /pl/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zwracanie HTML jako odpowiedź – Kompletny przewodnik po przechwytywaniu i wysyłaniu HTML przy użyciu Aspise.HTML
 
 Czy kiedykolwiek zastanawiałeś się, jak **zwrócić HTML jako odpowiedź** z punktu końcowego .NET bez zapisywania tymczasowych plików na dysku? Nie jesteś jedyny. W wielu mikro‑serwisach lub funkcjach serverless potrzebujesz znaczników HTML natychmiast, być może aby osadzić je w e‑mailu lub przesłać z powrotem do przeglądarki.  
@@ -247,8 +243,3 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek pro
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

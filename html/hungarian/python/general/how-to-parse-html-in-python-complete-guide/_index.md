@@ -54,10 +54,6 @@ title: HTML elemzése Pythonban – Teljes útmutató
 url: /hu/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan parse-oljuk a HTML-t Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan parse-oljuk a HTML-t** egy Python szkriptben anélkül, hogy egy nehéz böngészőt kellene betölteni? Nem vagy egyedül. A legtöbbünknek csak **HTML fájlt kell betölteni**, néhány címet lekaparni, és esetleg egy‑két letöltési hivatkozást kigyűjteni. Ebben az oktatóanyagban pontosan ezt mutatom be – egy kis könyvtár, egy CSS szelektor és egy XPath contains példa segítségével **href attribútum** értékek lekérésére.
@@ -255,8 +251,3 @@ Boldog parse-olást, és ne feledd – miután elsajátítottad ezeket az alapok
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

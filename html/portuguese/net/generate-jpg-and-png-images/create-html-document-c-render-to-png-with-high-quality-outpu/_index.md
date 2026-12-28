@@ -24,10 +24,6 @@ title: Criar documento HTML em C# – Renderizar para PNG com saída de alta qua
 url: /pt/net/generate-jpg-and-png-images/create-html-document-c-render-to-png-with-high-quality-outpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento HTML C# – Renderizar para PNG com Saída de Alta Qualidade
 
 Já precisou **criar documento HTML C#** e obter instantaneamente um PNG pixel‑perfeito? Você não está sozinho—desenvolvedores que criam pré‑visualizações de e‑mail, miniaturas de relatórios ou pipelines primeiro‑PDF enfrentam esse obstáculo constantemente. A boa notícia é que, com Aspose.HTML, você pode converter HTML em imagem em poucas linhas e sempre obter um **PNG de alta qualidade**.
@@ -221,8 +217,3 @@ Sinta‑se à vontade para experimentar diferentes estilos CSS, telas maiores ou
 ---
 
 *Feliz codificação! Se encontrar algum obstáculo, deixe um comentário abaixo e resolveremos juntos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

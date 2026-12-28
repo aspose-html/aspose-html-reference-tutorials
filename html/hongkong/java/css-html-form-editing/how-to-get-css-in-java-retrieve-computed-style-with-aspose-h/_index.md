@@ -22,10 +22,6 @@ title: 如何在 Java 中取得 CSS – 使用 Aspose.HTML 取得計算樣式
 url: /zh-hant/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中取得 CSS – 使用 Aspose.HTML 取得計算後的樣式
 
 有沒有想過 **如何在 Java 程式中取得 HTML 文件的 CSS**？你並不是唯一有此疑問的人。許多開發者在需要讀取瀏覽器引擎計算後的 style 屬性時卡住，尤其是原始 CSS 位於外部樣式表時。
@@ -281,8 +277,3 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 * **將此方法整合** 到更大的網頁抓取管線中。
 
 試試看、弄壞它、再修復它——邊做邊學是最快的精通之路。若遇到任何問題，歡迎在下方留言討論；祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

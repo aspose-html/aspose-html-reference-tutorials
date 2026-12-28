@@ -21,10 +21,6 @@ title: دمج الخط العريض والمائل في HTML باستخدام C#
 url: /ar/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الخط العريض والمائل في HTML باستخدام C# – دليل كامل
 
 هل احتجت يومًا إلى **دمج الخط العريض والمائل** في مقطع HTML ولكنك لم تكن متأكدًا من كيفية القيام بذلك برمجيًا؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند إنشاء رسائل بريد إلكتروني أو تقارير ديناميكية. الخبر السار هو أنه ببضع أسطر من C# ومكتبة Aspose.HTML يمكنك تطبيق نمط خط عريض‑مائل على أي مستند ثم **حفظ HTML المعدل** للاستخدام لاحقًا.
@@ -190,8 +186,3 @@ class Program
 ما الخطوة التالية؟ جرب تجربة قيم `WebFontStyle` أخرى—`Underline`، `StrikeThrough`، أو حتى فئات CSS مخصصة—لتوسيع مجموعة أدوات التنسيق لديك. يمكنك أيضًا استكشاف ميزات Aspose.HTML لمعالجة الصور أو تحويل المستند نفسه إلى PDF في لحظة.
 
 هل لديك أسئلة أو حالة حافة معقدة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

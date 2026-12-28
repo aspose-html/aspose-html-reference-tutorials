@@ -34,10 +34,6 @@ title: إنشاء خيارات معالجة الموارد لتحميل صفحا
 url: /ar/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات معالجة الموارد لتحميل صفحات HTML الكبيرة
 
 إذا كنت بحاجة إلى **إنشاء خيارات معالجة الموارد** لملف HTML ضخم، يوضح لك هذا الدليل بالضبط كيفية إعدادها ثم **تحميل محتوى صفحة HTML الكبيرة** بأمان. غالبًا ما تحتوي الصفحات الكبيرة على سكريبتات متداخلة بعمق، صور، أو موارد خارجية يمكن أن تتسبب في تكرار غير نهائي للمحلل. من خلال تحديد عمق التحميل التلقائي، تحافظ على استهلاك الذاكرة بصورة متوقعة وتتجنب انتهاء المهلة.
@@ -185,8 +181,3 @@ Root children count: 42
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

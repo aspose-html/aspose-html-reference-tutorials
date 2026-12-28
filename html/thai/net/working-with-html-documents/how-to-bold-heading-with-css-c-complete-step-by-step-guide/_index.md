@@ -22,10 +22,6 @@ title: วิธีทำหัวข้อเป็นตัวหนาด้�
 url: /th/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้หัวข้อเป็นตัวหนา – คู่มือเต็มสำหรับ CSS & C#
 
 เคยสงสัย **วิธีทำให้หัวข้อเป็นตัวหนา** ในหน้าเว็บโดยไม่ต้องค้นหาเอกสารที่ไม่มีที่สิ้นสุดหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ นักพัฒนาส่วนใหญ่มักเจออุปสรรคนี้เมื่อต้องการปรับเปลี่ยนภาพอย่างรวดเร็ว โดยเฉพาะเมื่อผสาน HTML, CSS, และ C# เล็กน้อยเพื่อควบคุม UI.  
@@ -285,8 +281,3 @@ h1 {
 ## สรุป
 
 เราได้ครอบคลุมทุกอย่างที่คุณต้องรู้เกี่ยวกับ **วิธีทำให้หัวข้อเป็นตัวหนา** และ **วิธีทำให้ตัวเอียง** รวมถึงเทคนิค **ทำให้ตัวหนาและตัวเอียงพร้อมกัน** และ **ตั้งค่าน้ำหนักฟอนต์ของหัวข้อ** ผ่านโปรแกรมจาก C#. ด้วยการใช้หน้า HTML เล็ก ๆ, โฮสต์ WinForms WebView2, และการเรียก `ExecuteScriptAsync` ไม่กี่ครั้ง,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

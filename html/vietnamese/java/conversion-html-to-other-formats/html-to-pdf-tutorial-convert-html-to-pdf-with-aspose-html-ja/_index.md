@@ -27,10 +27,6 @@ title: Hướng dẫn chuyển đổi HTML sang PDF – Chuyển đổi HTML san
 url: /vi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn html sang pdf – Chuyển đổi HTML sang PDF với Aspose.HTML Java
 
 Bạn đã bao giờ cần **html to pdf tutorial** vì khách hàng yêu cầu một hoá đơn có thể tải xuống, hoặc bạn muốn lưu trữ một trang web dưới dạng PDF chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, chúng ta phải **generate pdf from html** ngay lập tức, và thực hiện đúng sẽ tiết kiệm thời gian và giảm bớt rắc rối sau này.  
@@ -231,8 +227,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy thử thay đổi HTML �
 ---
 
 ![Sơ đồ luồng chuyển đổi html sang pdf](/images/html-to-pdf-conversion.png "sơ đồ hướng dẫn html to pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

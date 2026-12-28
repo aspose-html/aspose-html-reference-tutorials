@@ -22,10 +22,6 @@ title: HTML một tệp duy nhất – Lưu một trang web dưới dạng một
 url: /vi/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Lưu một trang web thành một tệp HTML duy nhất trong C#
 
 Bạn đã bao giờ cần một **single file html** mà có thể đính kèm vào email hoặc chèn vào báo cáo mà không phải lo lắng về các tài nguyên bên ngoài? Bạn không phải là người duy nhất. Hầu hết các trình duyệt chia một trang thành HTML, CSS, hình ảnh và phông chữ, khiến việc chia sẻ trở nên phiền phức. May mắn là, với Aspose.Html, bạn có thể tải một trang từ URL, nhúng toàn bộ CSS và hình ảnh, và ghi kết quả thành một tệp duy nhất—chỉ trong vài dòng C#.
@@ -220,8 +216,3 @@ Chúng ta đã biến một trang web thông thường thành một **single fil
 - Khám phá các tùy chọn render PDF hoặc hình ảnh của Aspose.Html nếu bạn cần định dạng lưu trữ không phải HTML.
 
 Chúc lập trình vui vẻ, và tận hưởng sự đơn giản của một **single file html** thực sự!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

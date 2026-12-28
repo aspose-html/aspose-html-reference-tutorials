@@ -51,10 +51,6 @@ title: Cách lấy văn bản từ HTML trong Java bằng thư viện Aspose HTM
 url: /vi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy văn bản từ HTML trong Java bằng thư viện Aspose HTML
 
 Trong hướng dẫn này, bạn sẽ học **how to get text from HTML in Java** với thư viện Aspose.HTML. Chúng tôi sẽ hướng dẫn cách bật JavaScript, tải một tệp HTML có chứa script, và cuối cùng trích xuất văn bản của phần tử từ DOM đã được render. Khi hoàn thành, bạn cũng sẽ hiểu cách **load html with js**, **extract element text java**, và giữ sandbox an toàn.
@@ -299,11 +295,3 @@ public class JsSandbox {
 - [Cách bật Javascript trong Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

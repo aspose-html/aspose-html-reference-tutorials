@@ -23,10 +23,6 @@ title: SVG konvertálása PNG-re magas felbontással – Java útmutató
 url: /hu/java/conversion-html-to-various-image-formats/convert-svg-to-png-with-high-resolution-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG konvertálása PNG‑re – Magas felbontású Java útmutató
 
 Valaha is szükséged volt **convert SVG to PNG**-re, de a kimenet elmosódottnak vagy a háttér átlátszónak tűnik? Nem vagy egyedül. Sok web‑alkalmazásban és jelentéskészítő eszközben a PNG‑nek 300 DPI‑n kell élesnek lennie, és szilárd fehér háttérrel kell rendelkeznie, különben a kép kifakultnak tűnik nyomtatott anyagokon.  
@@ -181,8 +177,3 @@ SVG has been rendered to a high‑resolution PNG.
 Ezután érdemes lehet felfedezni a **saving SVG as PNG** különböző színmélységekkel, vagy a **render SVG as PNG** egy Spring Boot REST végponton belül, hogy valós időben generálj képeket. Mindkét eset ugyanazt a `ImageSaveOptions` mintát használja, így már fel vagy készítve ezekhez a bővítésekhez.
 
 Van kérdésed a skálázással, teljesítménnyel vagy más képkönyvtárak integrálásával kapcsolatban? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

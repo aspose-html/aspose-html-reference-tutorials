@@ -44,10 +44,6 @@ title: HTML renderelése képpé az Aspose.HTML segítségével – Teljes C# ú
 url: /hu/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése képpé az Aspose.HTML‑el – Teljes C# útmutató
 
 Valaha is elgondolkodtál azon, hogyan **render html to image** közvetlenül egy .NET alkalmazásból? Nem vagy egyedül – sok fejlesztőnek gyors megoldásra van szüksége, hogy egy összetett weboldalt PNG‑re vagy JPEG‑re alakítson jelentésekhez, miniatűrökhöz vagy e‑mail előnézetekhez. Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk végig, amely nem csak HTML‑t képpé renderel, hanem megmutatja, **how to convert html to pdf**, valamint becsomagolja az eredeti erőforrásokat, és néhány teljesítmény‑optimalizáló tippet is ad.
@@ -274,8 +270,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML PNG‑re renderelése Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

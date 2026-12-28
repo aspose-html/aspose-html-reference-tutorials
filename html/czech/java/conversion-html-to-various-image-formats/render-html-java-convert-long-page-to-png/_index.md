@@ -22,10 +22,6 @@ title: 'Render HTML v Javě: Převést dlouhou stránku na PNG'
 url: /cs/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Java – Převod dlouhé stránky na PNG
 
 Už jste někdy potřebovali **render HTML Java** a získat ostrý soubor PNG, ale stránka, se kterou pracujete, se táhne donekonečna? Je to častý problém, když máte dlouhou zprávu, seznam faktur nebo rolovací blogový příspěvek, který chcete zachytit jako snímek pro e‑mail nebo archivaci.  
@@ -219,8 +215,3 @@ A: Renderer škáluje obsah tak, aby se vešel do zadané šířky, přičemž z
 ## Závěr
 
 Právě jsme **render HTML Java** do PNG obrázku, rozdělili dlouhou stránku na zvládnutelný úsek a probrali nejčastější úpravy, které můžete potřebovat. Ať už generujete náhledy pro CMS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

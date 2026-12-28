@@ -33,10 +33,6 @@ title: Obtenir la valeur d'affichage d'un élément en Java – Guide du bac à 
 url: /fr/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la valeur d'affichage d'un élément en Java – Guide du bac à sable Aspose HTML
 
 Vous êtes-vous déjà demandé comment **get element display value** à partir d’une page HTML en direct tout en faisant comme si vous étiez sur un téléphone ? Vous n’êtes pas seul. Dans de nombreux scénarios de test ou d’automatisation, il faut savoir si une barre de navigation est masquée, affichée ou basculée par des media queries CSS. Ce tutoriel vous montre exactement cela — en utilisant la fonctionnalité sandbox d’Aspose.HTML for Java pour charger un document HTML, configurer un user‑agent de type mobile, interroger un élément par sélecteur, puis lire son style calculé.
@@ -227,7 +223,6 @@ Rappelez‑vous que la même approche fonctionne pour n’importe quelle propri�
 
 Des questions sur des cas particuliers, ou envie de voir comment exporter la feuille de style complète ? Laissez un commentaire ci‑dessous, et bon codage !
 
-
 ## What Should You Learn Next?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -235,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

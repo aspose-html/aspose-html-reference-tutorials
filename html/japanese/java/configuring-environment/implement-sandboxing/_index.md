@@ -78,10 +78,6 @@ url: /ja/java/configuring-environment/implement-sandboxing/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java を使用して HTML から PDF を作成 – サンドボックス
 
 ## はじめに
@@ -232,10 +228,3 @@ A: もちろんです – Aspose.HTML for Java は画像、XPS、EPUB などへ�
 - [HTML を PDF に変換 Java – Aspose.HTML の環境設定](/html/java/configuring-environment/)
 - [HTML を PDF に変換 – Aspose.HTML for Java の Web リクエスト実行](/html/java/message-handling-networking/web-request-execution/)
 - [HTML から PDF を作成 – Aspose.HTML for Java のユーザースタイルシート設定](/html/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

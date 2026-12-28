@@ -42,10 +42,6 @@ title: How to Add Prefix to HTML Headings with Python – Step‑by‑Step Guide
 url: /python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Prefix to HTML Headings with Python – Complete Tutorial
 
 How to add prefix to HTML headings using Python is a common need when you maintain a site that gets frequent updates. In this guide we’ll walk through selecting multiple headings, changing HTML titles, and saving the modified HTML—all without leaving your editor.  
@@ -261,17 +257,10 @@ We’ve covered **how to add prefix** to HTML headings using Python, demonstrate
 
 Next steps? Try adding timestamps instead of a static tag, or generate a changelog file that lists every file you touched. You could also hook this script into a CI pipeline so every deployment automatically
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

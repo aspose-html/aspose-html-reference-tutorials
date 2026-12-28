@@ -7,10 +7,6 @@ weight: 14
 url: /cs/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte dokument SVG v Aspose.HTML pro Java
 
 ## Zavedení
@@ -73,9 +69,3 @@ Absolutně! SVG podporuje složité tvary a cesty, takže můžete být kreativn
  Můžete se podívat na[Založte dokumentaci HTML](https://reference.aspose.com/html/java/) pro podrobné informace o jeho třídách a metodách.
 ### Je k dispozici podpora pro produkty Aspose?
  Ano, můžete navštívit[Fórum Aspose](https://forum.aspose.com/c/html/29) za podporu a komunitní diskuse.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

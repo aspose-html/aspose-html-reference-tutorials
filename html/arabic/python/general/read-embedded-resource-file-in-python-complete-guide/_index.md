@@ -73,10 +73,6 @@ title: قراءة ملف المورد المدمج في بايثون – دلي�
 url: /ar/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ملف المورد المدمج في بايثون – دليل كامل
 
 هل احتجت يومًا إلى **قراءة ملف المورد المدمج** في بايثون لكن لم تكن متأكدًا أي وحدة تستخدم؟ لست وحدك. سواء كنت تُعبئ رخصة أو صورة أو ملف بيانات صغير داخل الحزمة wheel الخاصة بك، فإن استخراج هذا المورد أثناء التشغيل قد يشعر كحل لغز.  
@@ -299,8 +295,3 @@ PDF generated – license applied successfully!
 - [تطبيق رخصة Metered في .NET مع Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

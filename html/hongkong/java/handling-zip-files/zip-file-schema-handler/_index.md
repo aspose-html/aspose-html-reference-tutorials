@@ -60,10 +60,6 @@ url: /zh-hant/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 ZIP 條目 Java – Aspose.HTML 中的 ZIP 處理器
 
 ## 介紹
@@ -195,15 +191,8 @@ A: 透過檢查 `Range` 標頭並傳送部分串流來實作 HTTP range 請求�
 **Q: 此處理器能安全用於多執行緒環境嗎？**  
 A: 可以，只要每個請求如示範般建立自己的 `ZipFile` 實例。避免在執行緒間共享可變狀態。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Aspose.HTML for Java 中的 ZIP 壓縮檔訊息處理器](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [如何使用 Aspose.HTML for Java 建立自訂 schema 處理器](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java 中的自訂 Schema 篩選與訊息處理](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

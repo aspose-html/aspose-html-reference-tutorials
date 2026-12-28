@@ -50,10 +50,6 @@ title: Python'da Bağlantılarla HTML'yi Markdown'a Nasıl Dönüştürürsünü
 url: /tr/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Bağlantılarla Python'da Markdown'a Dönüştürme
 
 HTML'yi hızlı bir şekilde **Markdown'a dönüştürmek** istiyorsanız, bu kılavuz size hiperlinkleri ve paragraf yapısını koruyarak bunu nasıl yapacağınızı adım adım gösterir. Ayrıca **bağlantıların nasıl ekleneceğini** keşfedecek ve ortaya çıkan markdown'un doğal okunmasını sağlayacaksınız.  
@@ -237,14 +233,8 @@ Seçeneklerle denemeler yapmaktan, onları işlem sonrası betiklerle birleştir
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Use Aspose – Convert HTML to Markdown and Extract Links](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [How to Export Links: Convert HTML to Markdown with Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Convert HTML to Markdown with Aspose – Complete Python Guide](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

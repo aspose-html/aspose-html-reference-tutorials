@@ -24,10 +24,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम रिसोर्स हैंडलर – मेमोरी से HTML को ZIP आर्काइव में बदलें
 
 क्या आपको कभी **custom resource handler** की जरूरत पड़ी है ताकि आप HTML पेज द्वारा लाए गए हर इमेज, CSS फ़ाइल, या स्क्रिप्ट को पकड़ सकें, और फिर डिस्क को छुए बिना सबको ज़िप कर सकें? आप अकेले नहीं हैं। कई वेब‑ऑटोमेशन या ईमेल‑टेम्प्लेटिंग परिदृश्यों में आप पूरे पेज को एक ही पोर्टेबल पैकेज में बंडल करना चाहते हैं, और गति व सुरक्षा के लिए सब कुछ RAM में रखना पसंद करेंगे।
@@ -264,8 +260,3 @@ class Program
 ---
 
 *उन्नत स्तर पर जाने के लिए तैयार हैं?* अगला, Aspose.HTML का उपयोग करके **HTML को PDF में बदलना** देखें, या अतिरिक्त सुरक्षा के लिए ZIP को एन्क्रिप्ट करने के साथ प्रयोग करें। C# में इन‑मेमोरी स्ट्रीमिंग में महारत हासिल करने पर संभावनाएँ असीमित हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

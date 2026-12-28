@@ -52,10 +52,6 @@ tags:
 title: "CompletableFuture ile java'da javascript nasıl çalıştırılır"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da CompletableFuture ile javascript nasıl çalıştırılır
 
 Bir Java uygulaması içinde JavaScript çalıştırmak, UI iş parçacığını engellemek veya harici bir Node süreci başlatmak anlamına geliyordu. Bugün sadece birkaç satır kodla **run javascript in java** güvenli ve asenkron bir şekilde çalıştırabilirsiniz. Bu öğreticide, izole bir `ScriptEngine` nasıl oluşturulur, engellemeyen bir gecikme nasıl eklenir ve JavaScript söz (promise) ile Java `CompletableFuture` arasındaki köprü nasıl kurulur göreceksiniz. Sonunda, masaüstü araçlarından mikro‑servislere kadar herhangi bir Java projesinde çalışan bir kopyala‑yapıştır şablonuna sahip olacaksınız.
@@ -233,11 +229,3 @@ C: Evet. Değerlendirmeden önce `scriptEngine.put("myObject", javaObject)` kull
 - [JavaScript'i CompletableFuture Kullanarak Asenkron Çalıştırma](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Java'da Betik Çalıştırmayı Etkinleştirme – Tam Aspose HTML Rehberi](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java'da JavaScript Çalıştırma – Tam Kılavuz](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

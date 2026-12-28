@@ -33,10 +33,6 @@ title: Jak skonfigurować obsługę zasobów HTML w Pythonie i załadować dokum
 url: /pl/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skonfigurować obsługę zasobów HTML w Pythonie i wczytać dokument HTML
 
 Jeśli potrzebujesz **skonfigurować obsługę zasobów HTML** podczas pracy z plikami HTML w Pythonie, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak najlepiej **wczytać dokument HTML w Pythonie** przy użyciu biblioteki Aspose.HTML for Python, aby przetwarzać zagnieżdżone zasoby bezpiecznie i wydajnie.
@@ -191,8 +187,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Tworzenie dokumentu HTML przy użyciu Aspose.HTML – Przewodnik krok po kroku](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaczu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

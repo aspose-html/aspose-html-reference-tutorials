@@ -25,10 +25,6 @@ title: Comment utiliser getComputedStyle en Java – Extraire la couleur de fond
 url: /fr/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment utiliser getcomputedstyle en Java – Extraire la couleur d'arrière-plan et d'autres propriétés CSS
 
 Vous vous êtes déjà demandé **comment utiliser getcomputedstyle** pour lire les couleurs exactes qu'un navigateur applique à un élément ? Peut‑être que vous construisez une suite de tests de régression visuelle, ou que vous avez simplement besoin d'extraire la taille finale de la police pour une exportation PDF. Quoi qu'il en soit, le défi est le même : vous avez un fichier HTML, vous avez besoin du CSS *calculé*, pas seulement des règles brutes de la feuille de style.
@@ -279,8 +275,3 @@ Prochaines étapes ? Essayez d'étendre le helper pour :
 - Intégrer un navigateur sans tête pour gérer pleinement les media‑queries.
 
 N'hésitez pas à expérimenter, et faites‑nous savoir
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

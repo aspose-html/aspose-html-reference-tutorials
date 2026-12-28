@@ -48,10 +48,6 @@ title: Charger du HTML depuis une URL en Java – Guide complet avec CSS et XPat
 url: /fr/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger du HTML depuis une URL en Java – Guide complet avec CSS & XPath
 
 Vous avez déjà eu besoin de **charger du HTML depuis une URL** dans une application Java et d'extraire des liens spécifiques sans écrire un vrai robot d'exploration ? Vous n'êtes pas seul. Que vous construisiez un gestionnaire de téléchargements, un agrégateur de contenu, ou que vous soyez simplement curieux des pages que vous visitez, pouvoir récupérer une page, **rechercher du HTML avec CSS**, puis **compter les nœuds XPath** est une compétence pratique à posséder.  
@@ -298,8 +294,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Charger des documents HTML depuis un flux avec Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Charger des documents HTML depuis un fichier dans Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Gérer les événements de chargement de document dans Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

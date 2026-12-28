@@ -35,10 +35,6 @@ title: Как привязать данные к динамической HTML�
 url: /ru/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как привязать данные к динамической HTML‑таблице с колонками имени и фамилии
 
 Если вам нужно **привязать данные** к таблице, которая растёт с каждой записью, это руководство предлагает полное решение. Вы увидите, как создать динамическую HTML‑таблицу, заполнять строки таблицы и отображать имя и фамилию каждого человека без написания повторяющегося разметки.
@@ -317,8 +313,3 @@ if (items.length === 0) {
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

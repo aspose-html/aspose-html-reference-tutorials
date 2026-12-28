@@ -23,10 +23,6 @@ title: C# में ज़िप फ़ाइल बनाएं – मेम�
 url: /hi/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में zip फ़ाइल बनाना – HTML को ज़िप करने की पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **HTML को zip कैसे करें** सीधे अपने C# एप्लिकेशन से फ़ाइल सिस्टम को छुए बिना? आप अकेले नहीं हैं। कई डेवलपर्स को वेब रिपोर्ट, ईमेल अटैचमेंट या अस्थायी स्टोरेज के लिए **create zip file C#**‑स्टाइल की आवश्यकता होती है, और सामान्य “डिस्क पर सहेजें → zip” प्रक्रिया कष्टदायक लगती है।
@@ -310,8 +306,3 @@ class MemoryZipHandler : ResourceHandler
 - **Extend the handler** को अतिरिक्त फ़ाइलें (जैसे JSON मैनिफेस्ट) HTML के साथ शामिल करने के लिए विस्तारित करें।
 
 बिना झिझक प्रयोग करें: HTML बदलें,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

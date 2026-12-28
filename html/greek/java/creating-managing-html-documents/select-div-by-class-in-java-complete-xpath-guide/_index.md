@@ -24,10 +24,6 @@ title: Επιλογή div κατά κλάση σε Java – Πλήρης οδη�
 url: /el/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογή div κατά κλάση σε Java – Πλήρης Οδηγός XPath
 
 Κάποτε χρειάστηκε να **επιλέξετε div κατά κλάση** σε ένα έργο Java αλλά δεν ήσασταν σίγουροι ποιο API θα σας έδινε αξιόπιστο αποτέλεσμα; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να αναλύσουν ένα αρχείο HTML, περιμένουν να φορτωθεί και στη συνέχεια εκτελούν μια έκφραση XPath που επιστρέφει ένα `NodeSet`.  
@@ -225,8 +221,3 @@ filter(//div, function($n){lower-case($n/@class) = 'test'})
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αλλάξετε το πρότυπο για άλλα χαρακτηριστικά, πειραματιστείτε με τις συναρτήσεις `map` ή `for-each` του XPath, ή ενσωματώστε αυτό το απόσπασμα σε ένα μεγαλύτερο pipeline εξόρυξης δεδομένων web. Τώρα έχετε τα δομικά στοιχεία για **φόρτωση HTML Java**, **αναμονή για φόρτωση HTML**, και **αξιολόγηση XPath Java** σαν επαγγελματίας.
 
 Καλή προγραμματιστική, και μη διστάσετε να αφήσετε τις ερωτήσεις σας στα σχόλια—κανένα πρόβλημα δεν είναι πολύ μικρό όταν πρόκειται για την κυριαρχία του XPath σε Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

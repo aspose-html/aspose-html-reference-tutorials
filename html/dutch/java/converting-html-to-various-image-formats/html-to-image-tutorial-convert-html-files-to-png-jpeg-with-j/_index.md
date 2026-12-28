@@ -33,10 +33,6 @@ title: html naar afbeelding tutorial – Converteer HTML‑bestanden naar PNG en
 url: /nl/java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html naar afbeelding tutorial – HTML-pagina's omzetten naar PNG of JPEG-afbeeldingen in Java
 
 Heb je ooit naar een *html to image tutorial* gekeken en je afgevraagd waarom de voorbeelden half af zijn? Misschien moet je een snapshot van een website in een rapport opnemen, of miniaturen voor een galerij genereren, en je kunt geen duidelijke, end‑to‑end gids vinden. **Goed nieuws:** dit artikel leidt je door een complete, kant‑klaar oplossing die **HTML naar PNG converteert**, je **HTML als PNG opslaat** met aangepaste compressie, en zelfs laat zien hoe je **HTML naar JPEG converteert** terwijl je **JPEG‑kwaliteit instelt** voor de perfecte balans tussen grootte en helderheid.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PNG converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Hoe HTML naar JPEG converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML naar Afbeelding Java – HTML naar TIFF converteren met Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

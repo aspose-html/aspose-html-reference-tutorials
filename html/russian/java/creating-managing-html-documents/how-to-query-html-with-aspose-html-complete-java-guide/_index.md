@@ -24,10 +24,6 @@ title: Как выполнять запросы к HTML с Aspose.HTML – По�
 url: /ru/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как выполнять запросы к html с Aspose.HTML – Полное руководство по Java
 
 Когда‑нибудь задумывались **как выполнять запросы к html**, когда нужно извлечь определённые элементы со страницы? Возможно, вы создаёте скрейпер, тестовый каркас или просто нужно проверить теги изображений во внутреннем портале. По моему опыту самый простой способ — позволить надёжной библиотеке выполнить тяжёлую работу, и **Aspose.HTML for Java** идеально подходит для этого.  
@@ -177,8 +173,3 @@ for (int i = 0; i < xpathImages.getLength(); i++) {
 Если это руководство оказалось полезным, поделитесь им, оставьте комментарий или изучите другие темы Aspose.HTML, такие как модификация DOM или рендеринг в PDF. Приятных запросов!  
 
 ![how to query html example](/images/aspose-html-query.png "how to query html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

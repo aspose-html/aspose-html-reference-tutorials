@@ -44,10 +44,6 @@ title: Převod HTML na PDF v C# – Uložení HTML stránky jako PDF
 url: /cs/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-save-html-page-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PDF v C# – Uložení HTML stránky jako PDF
 
 Už jste se někdy zamýšleli, jak **convert HTML to PDF** přímo z aplikace v C# bez používání služeb třetích stran? Nejste v tom sami. Ať už vytváříte nástroj pro reportování, archivujete webový obsah, nebo jen potřebujete elegantní způsob, jak převést webovou stránku na tisknutelný dokument, zvládnutí tohoto převodu je užitečná dovednost.
@@ -254,8 +250,3 @@ Máte otázky nebo složitý scénář? Zanechte komentář a hodně štěstí p
 - [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Převod EPUB na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

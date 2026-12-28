@@ -20,10 +20,6 @@ title: วิธีรวมฟอนต์โดยใช้โปรแกร�
 url: /th/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรวมฟอนต์โดยโปรแกรมใน C#
 
 เคยสงสัย **วิธีรวมฟอนต์** ในบรรทัดเดียวของโค้ด C# ไหม? บางทีคุณอาจกำลังสร้างเว็บ‑เอดิเตอร์, ตัวสร้าง PDF, หรือ UI ของเกม, และต้องการข้อความที่ **หนา** *และ* *เอียง* พร้อมกัน ข่าวดีคือคุณไม่ต้องเขียนหลายคำสั่ง—แค่เทคนิคบิตไวส์เล็ก ๆ แล้วคุณก็พร้อมใช้งาน
@@ -238,8 +234,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 ตอนนี้คุณรู้เทคนิคแล้ว, ลองเพิ่มขีดเส้นใต้, เส้นขีดฆ่า, หรือแม้แต่แฟล็กกำหนดเองสำหรับเงาหรือเอมบอส. รูปแบบนี้ขยายได้อย่างสวยงาม, ทำให้โค้ด UI ของคุณสะอาดและอ่านง่าย
 
 หากคุณพบว่าคู่มือฉบับนี้มีประโยชน์, อย่าลืมแชร์ให้ทีมงานหรือกดสตาร์ที่รีโพซิทอรีที่คุณเก็บยูทิลิตี้กราฟิกของคุณ. Happy coding, และขอให้ข้อความของคุณดูสวยตามที่คุณจินตนาการ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

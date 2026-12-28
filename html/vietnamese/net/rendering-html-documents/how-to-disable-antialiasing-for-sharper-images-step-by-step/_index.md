@@ -50,10 +50,6 @@ title: Cách Tắt Antialiasing Để Có Hình Ảnh Sắc Nhẹ Hơn – Hư�
 url: /vi/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vô Hiệu Hóa Antialiasing Để Có Ảnh Sắc Nhọn Hơn – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách vô hiệu hóa antialiasing** khi render HTML thành ảnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi biểu tượng hoặc sơ đồ của họ trở nên mờ vì trình render làm mịn mọi cạnh theo mặc định. Tin tốt là gì? Vô hiệu hóa antialiasing chỉ cần một dòng lệnh, và nó ngay lập tức **cải thiện độ sắc nét của ảnh** cho những trường hợp cần pixel‑perfect.
@@ -217,14 +213,8 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn thích, chia sẻ
 
 ![ví dụ cách vô hiệu hóa antialiasing](/images/disable-antialiasing.png "ví dụ cách vô hiệu hóa antialiasing")
 
-
 ## Các Hướng Dẫn Liên Quan
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

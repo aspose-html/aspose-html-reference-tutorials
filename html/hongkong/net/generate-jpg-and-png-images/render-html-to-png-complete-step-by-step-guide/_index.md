@@ -42,10 +42,6 @@ title: 渲染 HTML 為 PNG – 完整逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PNG – 完整步驟指南
 
 有沒有想過如何在不與低階圖形 API 纏鬥的情況下 **將 HTML 轉換為 PNG**？你並不孤單。許多開發者需要可靠的方式 **將 HTML 轉換為圖像** 以用於報告、縮圖或電子郵件預覽，且他們常問：「將 **HTML 儲存為 PNG** 的最簡單方法是什麼？」  
@@ -213,7 +209,6 @@ namespace HtmlToPngDemo
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能進一步擴展你的技能。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -221,8 +216,3 @@ namespace HtmlToPngDemo
 - [如何使用 Aspose 將 HTML 轉換為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose 完整渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [如何將 HTML 渲染為 PNG – 完整 C# 教學](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

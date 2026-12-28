@@ -36,10 +36,6 @@ title: Načtení SVG souboru v Pythonu – Kompletní průvodce exportem, vlože
 url: /cs/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení SVG souboru v Pythonu – Kompletní průvodce exportem, vkládáním a konverzí
 
 Už jste se někdy zamýšleli, jak **load SVG file python** a pak s ním něco užitečného udělat? Nejste jediní — vývojáři často potřebují načíst SVG do skriptu, upravit ho nebo převést na rastrový obrázek. V tomto tutoriálu vás provedeme právě tím, plus jak **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG** a dokonce **convert SVG to PNG** pomocí knihovny Aspose .HTML.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod SVG na obrázek v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Převod SVG na PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Převod SVG na XPS v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

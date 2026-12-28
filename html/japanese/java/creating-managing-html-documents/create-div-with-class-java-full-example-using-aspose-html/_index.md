@@ -44,10 +44,6 @@ title: クラス「java」の div を作成 – Aspose.HTML を使用した完�
 url: /ja/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでクラス付きdivを作成 – 完全なAspose.HTMLガイド
 
 Ever wondered how to **create div with class java** without wrestling with string concatenation? You're not the only one. Whether you’re building a dashboard card, a reusable widget, or just tinkering with HTML generation, the Fluent API from Aspose.HTML makes the job feel like a walk in the park.
@@ -266,8 +262,3 @@ DOM のより深い操作に興味がある場合は、Aspose.HTML のドキュ�
 - [Aspose.HTML for Java で空の HTML ドキュメントを作成](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java で HTML ドキュメントにインライン CSS を追加する方法](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java の DOM Mutation Observer を使用して要素を Body に追加する](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

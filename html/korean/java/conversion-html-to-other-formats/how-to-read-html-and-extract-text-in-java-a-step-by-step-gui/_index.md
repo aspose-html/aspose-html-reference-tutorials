@@ -50,10 +50,6 @@ title: Java에서 HTML을 읽고 텍스트를 추출하는 방법 – 단계별 
 url: /ko/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 읽고 텍스트를 추출하는 방법 – 단계별 가이드
 
 로컬 파일에서 **how to read html**을(를) 읽어야 한다면, 이 가이드는 완전한 솔루션을 제공합니다. HTML 문서를 로드하고, 순수 텍스트를 추출하며, 필요에 따라 세밀한 제어로 HTML을 텍스트로 변환하는 방법을 배웁니다. 튜토리얼이 끝날 때 예제 코드를 실행하여 추출된 텍스트가 콘솔에 출력되는 것을 확인할 수 있습니다.
@@ -306,8 +302,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

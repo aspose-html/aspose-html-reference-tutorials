@@ -50,10 +50,6 @@ title: แปลง HTML เป็น PDF ด้วย Fixed Thread Pool ใน 
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ด้วย Fixed Thread Pool Java – คู่มือเต็ม
 
 เคยต้อง **แปลง HTML เป็น PDF** แต่รู้สึกว่าการทำงานแบบ single‑threaded เป็นคอขวดหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การประมวลผลแบบ batch—เช่นจดหมายข่าว ใบแจ้งหนี้ หรือการสร้างเว็บไซต์แบบ static—ความเร็วเป็นเรื่องสำคัญ และการใช้ fixed thread pool จะช่วยให้คุณได้บูสต์ที่ต้องการ  
@@ -311,11 +307,6 @@ A: ใช่ ตราบใดที่การแปลงของแต่�
 **Tested with:** Aspose.HTML 24.12 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- Maven -->
 <dependency>
@@ -330,11 +321,3 @@ A: ใช่ ตราบใดที่การแปลงของแต่�
 - [สร้าง Fixed Thread Pool สำหรับการแปลง Html เป็น Pdf แบบขนาน](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [บันทึก Html เป็น Pdf ด้วย Java คู่มือเต็มโดยใช้ Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [แปลง Html เป็น Pdf ใน Java ตั้งค่าขนาดหน้า PDF ความละเอียดและ](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

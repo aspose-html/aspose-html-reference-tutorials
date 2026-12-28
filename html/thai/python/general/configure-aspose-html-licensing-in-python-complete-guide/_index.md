@@ -58,10 +58,6 @@ title: กำหนดค่าใบอนุญาต Aspose HTML ใน Pytho
 url: /th/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าใบอนุญาต Aspose HTML ใน Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **การกำหนดค่าใบอนุญาต Aspose HTML** ในโครงการ Python ที่ทำงานบน .NET runtime อย่างไร? คุณไม่ได้เป็นคนเดียวที่เจอ ปัญหานี้มักเกิดขึ้นเมื่อตัวแปลง PDF หรือ HTML ตัวแรกโยนข้อยกเว้นเรื่องใบอนุญาต และวิธีแก้ก็ง่ายกว่าที่คิดเมื่อคุณรู้ว่าจะหาได้จากที่ไหน
@@ -265,8 +261,3 @@ A: เพียงแทนที่ไฟล์ `.lic` แล้วเรีย
 - [ใช้ใบอนุญาต Metered ใน .NET กับ Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [บทเรียนและตัวอย่างครบถ้วนของ Aspose.HTML สำหรับ .NET](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

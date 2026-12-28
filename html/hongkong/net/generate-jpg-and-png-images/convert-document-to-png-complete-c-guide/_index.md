@@ -20,10 +20,6 @@ title: 將文件轉換為 PNG – 完整 C# 指南
 url: /zh-hant/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Document to PNG – Complete C# Guide
 
 有沒有遇過需要 **convert document to PNG**，卻不清楚哪種設定能產生清晰、尺寸正確的輸出？你並不孤單。無論是報告、縮圖或網頁預覽，取得正確的影像尺寸與品質都相當重要，以下程式碼示範了完整的做法。
@@ -239,8 +235,3 @@ class ConvertToPngDemo
 現在你已掌握如何在 C# 中 **convert document to PNG**，同時精確 **set image dimensions**、**adjust image quality**，並高效 **save rendered image**。無論是產生單一縮圖或整頁畫廊，本文示範的模式都能讓你全程掌控輸出結果。
 
 Next steps? Try swapping `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

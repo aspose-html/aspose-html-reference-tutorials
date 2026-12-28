@@ -52,10 +52,6 @@ title: Hogyan ágyazzunk be betűtípusokat PDF-be Java-ban – Teljes útmutat�
 url: /hu/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat PDF-be Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat PDF-be**, hogy a dokumentumaid minden gépen azonosak legyenek? Ha Java‑kódot írsz, és HTML‑jelentéseket szeretnél kifinomult PDF‑ekké alakítani, jó helyen vagy. Ebben az útmutatóban megmutatjuk, hogyan **konvertálj HTML‑t PDF‑re Java‑ban**, hogyan válaszd ki a megfelelő oldalméreteket, és hogyan tedd a kimenetet PDF/A‑1b‑nek megfelelővé – mindezt az Aspose.HTML segítségével.
@@ -193,8 +189,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

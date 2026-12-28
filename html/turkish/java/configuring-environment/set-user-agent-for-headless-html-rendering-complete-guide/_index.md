@@ -23,10 +23,6 @@ title: Başlıksız HTML Render'ı için Kullanıcı Aracısını Ayarlama – T
 url: /tr/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Headless HTML Rendering için Kullanıcı Aracısını Ayarlama – Tam Kılavuz
 
 Bir siteyi kazırken **kullanıcı aracısını ayarlamanız** gerektiğinde, bunun render edilen sayfayı nasıl etkilediğinden emin olmadınız mı? Tek başınıza değilsiniz. Birçok headless senaryoda sunucu, UA dizesine göre hangi HTML'yi göndereceğine karar verir, bu yüzden doğru ayarlamak boş bir sayfa ile gerçekten ihtiyacınız olan içerik arasındaki farkı yaratabilir.  
@@ -189,8 +185,3 @@ Artık güvenilir **headless HTML rendering** için **kullanıcı aracısını a
 Şimdi, URL'yi UA dizesine göre farklı içerik sunan bir siteyle değiştirin veya CSS düzenlerinin nasıl değiştiğini görmek için daha yüksek DPI değerleriyle deney yapın. Ayrıca kütüphanenin `HTMLDocument.save` aşırı yüklemelerini keşfederek PDF'ler oluşturabilirsiniz—render edilen sayfaları arşivlemenin bir başka kullanışlı yolu.
 
 Kodlamaktan keyif alın ve kazıyıcılarınızın tespit edilmemesini dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

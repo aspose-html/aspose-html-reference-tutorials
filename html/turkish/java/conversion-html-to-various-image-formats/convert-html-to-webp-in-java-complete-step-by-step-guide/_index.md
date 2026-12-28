@@ -46,10 +46,6 @@ title: Java’da HTML’yi WebP’ye Dönüştür – Tam Adım Adım Kılavuz
 url: /tr/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML’yi WebP’ye Dönüştür – Tam Adım‑Adım Kılavuz
 
 Hiç **html'yi webp'ye dönüştür** istediğinizde saçlarınızı çekmek zorunda kalmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, duyarlı siteler veya düşük bant genişliğine sahip e‑posta bültenleri için *html'yi webp olarak kaydetmek* gerektiğinde bir duvara çarpar.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [HTML to Image Java – Aspose.HTML ile HTML'yi TIFF'e Dönüştür](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML for Java Kullanarak EPUB'yi Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

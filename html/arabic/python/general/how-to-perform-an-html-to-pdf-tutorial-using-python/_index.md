@@ -34,10 +34,6 @@ title: كيفية إجراء دليل تحويل HTML إلى PDF باستخدا�
 url: /ar/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء دليل html إلى pdf باستخدام Python
 
 إذا كنت بحاجة إلى **دليل html إلى pdf**، يوضح لك هذا الدليل بالضبط كيفية إنشاء ملف PDF من HTML ببضع أسطر فقط من كود Python. سواء كنت تقوم بأتمتة إنشاء التقارير أو تصدير محتوى الويب للقراءة دون اتصال، تجعل مكتبة Aspose.HTML عملية التحويل سهلة.
@@ -251,8 +247,3 @@ if __name__ == "__main__":
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل كامل خطوة بخطوة](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

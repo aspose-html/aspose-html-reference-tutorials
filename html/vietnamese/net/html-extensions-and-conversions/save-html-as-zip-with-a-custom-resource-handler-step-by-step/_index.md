@@ -25,10 +25,6 @@ title: Lưu HTML dưới dạng ZIP với bộ xử lý tài nguyên tùy chỉn
 url: /vi/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu html dưới dạng zip – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **lưu html dưới dạng zip** để có thể chuyển giao một trang hoàn chỉnh cùng với hình ảnh, CSS và script trong một gói gọn gàng chưa? Có thể bạn đang xây dựng một trình crawler lưu trữ các bài viết, hoặc bạn chỉ muốn một nút “tải html dưới dạng zip” nhanh chóng cho người dùng. Dù sao, bạn chắc hẳn đang thắc mắc cách thực hiện mà không phải viết hàng triệu dòng mã file‑IO.
@@ -234,8 +230,3 @@ Hãy thoải mái thử nghiệm—lưu stream vào đĩa, lưu trữ đám mây
 *Văn bản thay thế hình ảnh:* **sơ đồ quy trình lưu html dưới dạng zip**
 
 Nếu bạn thấy tutorial này hữu ích, hãy để lại bình luận, chia sẻ với đồng nghiệp, hoặc star repo nơi bạn lưu các script tiện ích. Chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

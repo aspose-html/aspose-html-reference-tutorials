@@ -55,10 +55,6 @@ title: Analisar arquivo HTML em Python e criar documento a partir de string
 url: /pt/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisar arquivo HTML em Python e criar documento a partir de string
 
 Se você precisa **parse HTML file in Python**, este guia mostra exatamente como ler um arquivo HTML local, carregar um documento HTML a partir de um arquivo e também **create HTML document from string**. Seja você raspando dados, testando templates ou gerando conteúdo dinâmico, os passos abaixo fornecem uma solução completa e executável.
@@ -213,8 +209,6 @@ Agora você pode chamar `safe_load_html("index.html")` e obter o mesmo objeto `H
 
 Abaixo está um script autônomo que demonstra cada passo discutido. Salve‑o como `html_demo.py` e execute `python html_demo.py`.
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -222,8 +216,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Salvar Documento HTML em Arquivo no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Carregar Documentos HTML de Arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Criar Documento HTML com Aspose.HTML – Guia Passo a Passo](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

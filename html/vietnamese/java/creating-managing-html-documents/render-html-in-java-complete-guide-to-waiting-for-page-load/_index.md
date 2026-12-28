@@ -24,10 +24,6 @@ title: Render HTML trong Java – Hướng dẫn toàn diện về việc chờ 
 url: /vi/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **render HTML trong Java** nhưng trang liên tục tải mãi vì các script async? Bạn không phải là người duy nhất gặp phải vấn đề này. Các trang hiện đại dựa vào `async/await`, các cuộc gọi fetch và templating phía client, vì vậy một `HttpURLConnection` thông thường chỉ cung cấp cho bạn khung sườn, không phải DOM cuối cùng mà bạn thực sự quan tâm.
@@ -163,8 +159,3 @@ Tiếp theo bạn có thể:
 Bạn cứ tự do thử nghiệm với các selector khác nhau, chụp ảnh màn hình (`htmlDoc.save("page.png")`), hoặc thậm chí chèn JavaScript của riêng bạn trước khi gọi `waitForLoad()`. Các khả năng là vô hạn như chính web.
 
 Có câu hỏi hoặc gặp lỗi lạ? Để lại bình luận bên dưới, chúng ta cùng nhau khắc phục. Chúc bạn coding vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

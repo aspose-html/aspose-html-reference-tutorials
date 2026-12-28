@@ -49,10 +49,6 @@ title: Mengonversi HTML ke PDF – Panduan Lengkap C# dengan Rendering Kustom
 url: /id/net/html-extensions-and-conversions/convert-html-to-pdf-complete-c-guide-with-custom-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF – Panduan Lengkap C# dengan Rendering Kustom
 
 Pernah bertanya-tanya bagaimana cara **convert HTML to PDF** langsung dari aplikasi C#? Anda tidak sendirian. Baik Anda perlu menghasilkan faktur, mengekspor laporan, atau mengarsipkan halaman web, mengubah HTML menjadi file PDF adalah tugas yang muncul lebih sering daripada yang Anda kira.
@@ -293,17 +289,10 @@ Apa selanjutnya? Coba tambahkan header dan footer, bereksperimen dengan opsi uku
 
 Punya pertanyaan atau contoh penggunaan menarik? Tinggalkan komentar di bawah—selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

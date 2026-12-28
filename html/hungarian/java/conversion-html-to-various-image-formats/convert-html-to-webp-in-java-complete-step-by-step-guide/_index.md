@@ -46,10 +46,6 @@ title: HTML konvertálása WebP formátumba Java-ban – Teljes lépésről‑l�
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása WebP-re Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **convert html to webp** anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor *save html as webp*-t kell készítenie reszponzív oldalakhoz vagy alacsony sávszélességű e‑mail hírlevelekhez.
@@ -227,8 +223,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML képpé Java – HTML konvertálása TIFF-re Aspose.HTML használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg to png java – SVG konvertálása képpé Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [EPUB konvertálása képpé Aspose.HTML for Java használatával – Egyedi oldalméret beállítása](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

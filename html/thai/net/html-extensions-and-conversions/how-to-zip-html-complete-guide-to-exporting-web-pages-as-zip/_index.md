@@ -55,10 +55,6 @@ title: วิธีบีบอัด HTML เป็น ZIP – คู่มื�
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP – คู่มือครบถ้วนสำหรับการส่งออกหน้าเว็บเป็นไฟล์ ZIP
 
 เคยสงสัย **วิธีบีบอัด HTML** ไฟล์โดยไม่ต้องดาวน์โหลดแต่ละทรัพยากรด้วยตนเองหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะต้องการเก็บสำเนาหน้าเว็บเพื่อการปฏิบัติตามกฎ, สร้างสำเนาสำรองแบบออฟไลน์, หรือส่งมอบเว็บไซต์สแตติกเป็นแพคเกจเดียว การเข้าใจกระบวนการ “วิธีบีบอัด HTML” จะช่วยประหยัดเวลาและลดความยุ่งยาก
@@ -275,8 +271,3 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

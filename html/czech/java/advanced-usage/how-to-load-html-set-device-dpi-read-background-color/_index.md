@@ -82,10 +82,6 @@ title: Jak převést HTML na PDF v Javě a načíst barvu pozadí
 url: /cs/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF v Javě a načíst barvu pozadí
 
 Pokud potřebujete **převést HTML na PDF v Javě** a zároveň programově kontrolovat hodnoty CSS, jste na správném místě. Tento tutoriál vám ukáže, jak načíst HTML soubor pomocí Aspose.HTML, emulovat konkrétní DPI zařízení, definovat virtuální velikost obrazovky a nakonec načíst vypočtenou barvu pozadí libovolného elementu — ideální pro generování PDF, automatizaci screenshotů nebo testování UI. Na konci budete mít připravený Java úryvek, který vytiskne přesnou hodnotu barvy pozadí.
@@ -256,11 +252,6 @@ A: Ano, komerční licence Aspose.HTML odstraňuje evaluační limity a umožňu
 **Testováno s:** Aspose.HTML pro Javu 23.9  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -270,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Jak převést HTML na PDF v Javě – nastavit okraje stránky s Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Převést HTML na PDF v Javě – nastavit velikost stránky PDF a rozlišení](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Převést HTML na PDF v Javě – konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

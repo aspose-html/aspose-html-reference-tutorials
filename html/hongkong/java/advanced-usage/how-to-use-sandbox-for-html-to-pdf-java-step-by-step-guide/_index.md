@@ -21,20 +21,6 @@ title: 如何在 Java 中使用 Sandbox 進行 HTML 轉 PDF – 步驟指南
 url: /zh-hant/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Sandbox 進行 HTML 轉 PDF – 完整指南
 
 有沒有想過 **如何使用 sandbox** 來把 HTML 頁面轉成 PDF（使用 Java）？你並不是唯一遇到這個問題的人——許多開發者在 HTML 依賴腳本或特定瀏覽器指紋時，轉換結果往往與原始頁面相差甚遠。
@@ -241,8 +227,3 @@ public class SandboxExample {
 如果你想更進一步，試著調整裝置尺寸、開啟網路存取，或探索不同的 PDF 選項（如壓縮等級）。同樣的模式也適用於批次轉換多個 HTML 檔，或即時產生動態報表。
 
 有關邊緣案例的問題，或想了解如何為國際化 PDF 嵌入字型？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

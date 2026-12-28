@@ -25,10 +25,6 @@ title: Vytvořte PDF z HTML s mobilním viewportem – Kompletní Java průvodce
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML s mobilním viewportem – Kompletní průvodce pro Java
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale výstup vypadal jako desktopová stránka na malém telefonním displeji? Nejste v tom sami. Když převádíte responzivní webovou stránku do PDF, výchozí viewport často ignoruje mobilní breakpointy, což vám zanechá stísněný nepořádek.  
@@ -240,8 +236,3 @@ Jste připraveni na další výzvu? Zkuste kombinovat tento přístup s Aspose.P
 Šťastné kódování a ať vaše PDF vždy vypadají stejně ostrě na papíře jako na telefonním displeji! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

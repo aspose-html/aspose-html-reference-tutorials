@@ -20,10 +20,6 @@ title: 在 C# 中取得組件版本 – 快速指南：檢索程式庫版本
 url: /zh-hant/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中取得 Assembly 版本 – 快速指南
 
 是否曾需要 **取得第三方 DLL 的 assembly 版本**，卻不知從何下手？你並不孤單；許多開發者在除錯或記錄函式庫資訊時都會碰到這個問題。好消息是 .NET 內建了簡潔的 Reflection API，讓你 **如何取得版本** 而不必額外安裝套件。
@@ -236,8 +232,3 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 掌握這些程式碼片段後，你可以自信地回答任何「**如何取得版本**」的問題，無論是 Aspose.HTML、Newtonsoft.Json，或是自行開發的外掛。接下來的步驟是？在應用程式啟動時記錄版本，或建立一個小型診斷頁面，列出所有已載入的 assembly 及其版本——對支援單與合規稽核都非常有幫助。
 
 祝開發順利，記得：一次簡單的 Reflection 呼叫，往往就能 **取得函式庫版本**，讓你的軟體保持透明。 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Δημιουργία HTML από συμβολοσειρά σε C# – Ο�
 url: /el/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων
 
 Έχετε χρειαστεί ποτέ να **create html from string** σε μια εφαρμογή .NET αλλά δεν ήξερατε πώς να καταγράψετε το αποτέλεσμα χωρίς να γράψετε ένα προσωρινό αρχείο; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αυτοματοποίησης θέλετε να **convert html to string**, να το περάσετε κατευθείαν σε ένα buffer μνήμης και ίσως να **output html console** για εντοπισμό σφαλμάτων.  
@@ -238,8 +234,3 @@ class Program
 Δοκιμάστε το στην επόμενη μικροϋπηρεσία, unit test, ή γρήγορο script. Το μοτίβο κλιμακώνεται, παραμένει αποδοτικό, και κρατά τον κώδικά σας καθαρό.  
 
 Αν αντιμετωπίσατε προβλήματα ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

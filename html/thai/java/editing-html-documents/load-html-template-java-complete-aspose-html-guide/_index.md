@@ -49,10 +49,6 @@ title: โหลดเทมเพลต HTML ด้วย Java – คู่ม
 url: /th/java/editing-html-documents/load-html-template-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเทมเพลต HTML ด้วย Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **load HTML template java** และเริ่มปรับแต่งแบบเรียลไทม์ได้อย่างไร? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแก้ไขไฟล์ HTML ที่มีอยู่โดยโปรแกรม—โดยเฉพาะเมื่อไฟล์อยู่ในโฟลเดอร์ resources และคุณต้องการเก็บการเปลี่ยนแปลงในหน่วยความจำก่อนจะบันทึกลงไฟล์  
@@ -295,8 +291,3 @@ try (InputStream is = Files.newInputStream(Paths.get("template.html"))) {
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

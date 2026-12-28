@@ -50,10 +50,6 @@ title: Создание HTMLDocument из строки — Полное руко
 url: /ru/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTMLDocument из строки — Полное руководство на Python
 
 Вы когда‑нибудь задумывались, как **create HTMLDocument from string** без обращения к файловой системе? В многих скриптах автоматизации вы получаете сырой HTML — возможно из API или шаблонизатора — и вам нужно обращаться с ним как с реальным документом. Хорошая новость? Вы можете создать объект `HTMLDocument` напрямую из этой строки, встроить **inline SVG in HTML**, а затем сохранить всё одним вызовом.  
@@ -251,8 +247,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

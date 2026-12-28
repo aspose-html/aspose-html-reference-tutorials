@@ -25,10 +25,6 @@ title: C# ile HTML Nasıl Sıkıştırılır – HTML'i Yükle ve Özel İşleyi
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML Nasıl Ziplenir – Tam Uçtan Uca Kılavuz
 
 Orijinal dosyayı düzenleyebildiğiniz ve hatta bir görüntü olarak render edebildiğiniz **HTML nasıl ziplenir** hiç merak ettiniz mi? Belki varlıklarıyla birlikte bir web sayfasını paketlemesi gereken bir raporlama aracı geliştiriyorsunuzdur, ya da sadece statik bir siteyi tek bir arşiv olarak dağıtmak istiyorsunuzdur. Hangi durumda olursanız olun, doğru yere geldiniz.
@@ -227,8 +223,3 @@ Sonraki adımlar? Birden fazla sayfayı tek bir arşive sıkıştırmayı deneyi
 İyi kodlamalar ve C# ile web içeriğini paketlemenin sadeliğinin tadını çıkarın! 
 
 ![HTML yüklemeden, özel bir işleyici uygulamaya, ziplemeye ve PNG olarak render etmeye kadar akışı gösteren diyagram](https://example.com/placeholder.png "html zipleme örnek diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

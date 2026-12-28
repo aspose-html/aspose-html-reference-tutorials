@@ -57,10 +57,6 @@ url: /ja/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTMLでカスタムハンドラjavaを追加する方法
 
 ## はじめに
@@ -179,9 +175,3 @@ A: Aspose のコミュニティフォーラム [here](https://forum.aspose.com/c
 - [Aspose.HTML を使用した .NET で URL から HTML をロードする](/html/net/html-document-manipulation/load-html-using-url/)
 - [Aspose.HTML を使用した .NET の環境構成](/html/net/advanced-features/environment-configuration/)
 - [Aspose.HTML を使用した .NET のストリームプロバイダー作成](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

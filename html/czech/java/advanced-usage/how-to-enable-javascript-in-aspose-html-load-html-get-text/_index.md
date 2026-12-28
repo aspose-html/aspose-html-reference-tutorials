@@ -50,10 +50,6 @@ title: Jak získat text z HTML v Javě pomocí knihovny Aspose HTML
 url: /cs/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat text z HTML v Javě pomocí knihovny Aspose HTML
 
 V tomto tutoriálu se naučíte **jak získat text z HTML v Javě** pomocí knihovny Aspose.HTML. Provedeme vás povolením JavaScriptu, načtením souboru HTML, který obsahuje skripty, a nakonec extrahováním textu elementu z vykresleného DOMu. Na konci také pochopíte, jak **načíst html s js**, **extrahovat text elementu java**, a udržet sandbox zabezpečený.
@@ -300,11 +296,3 @@ public class JsSandbox {
 - [Jak povolit JavaScript v Aspose HTML – načíst HTML a získat text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Javu](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Zpracovat události načítání dokumentu v Aspose.HTML pro Javu](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

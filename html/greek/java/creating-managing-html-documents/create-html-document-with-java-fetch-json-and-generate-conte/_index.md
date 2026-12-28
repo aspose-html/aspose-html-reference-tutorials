@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML με Java – Λήψη JSON κ
 url: /el/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML – Πλήρης Java Tutorial
 
 Έχετε ποτέ χρειαστεί να **create HTML document** επί τόπου αλλά δεν ήσασταν σίγουροι πώς να αντλήσετε απομακρυσμένα δεδομένα σε αυτό; Δεν είστε μόνοι. Σε πολλά έργα θα θέλετε να **fetch JSON** με JavaScript, να ενσωματώσετε το αποτέλεσμα σε μια σελίδα και στη συνέχεια να αποθηκεύσετε το τελικό markup ως στατικό αρχείο. Αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε χρησιμοποιώντας το Aspose.HTML για Java.
@@ -220,8 +216,3 @@ public class JsFetchExample {
 Στη συνέχεια, δοκιμάστε να επεκτείνετε το script ώστε να επαναλαμβάνει έναν πίνακα αντικειμένων, να προσθέτει στυλ CSS ή να γράφει πολλαπλές σελίδες χρησιμοποιώντας την ίδια τεχνική. Μπορείτε επίσης να αντικαταστήσετε το URL `fetch` με το δικό σας API για να μετατρέψετε δυναμικά δεδομένα σε στατικά στιγμιότυπα—ιδανικό για SEO‑φιλική προ‑απόδοση.
 
 Καλό προγραμματισμό, και μη διστάσετε να μοιραστείτε τα πειράματά σας στα σχόλια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

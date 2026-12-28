@@ -31,10 +31,6 @@ title: Skapa HTML-dokument i C# – Komplett programmeringsguide
 url: /sv/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-dokument i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **create html document** i C# men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på den muren när de först försöker manipulera HTML på serversidan. I den här guiden går vi igenom hur du **load html string**, hittar en nod med **get element by id**, och sedan **set font style** eller **modify paragraph style** utan att dra in en tung webbläsarmotor.
@@ -269,8 +265,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa HTML från sträng i C# – Anpassad resurs‑hanteringsguide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Skapa HTML-dokument med formaterad text och exportera till PDF – Fullständig guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Skapa PDF från HTML – C# steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

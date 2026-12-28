@@ -29,10 +29,6 @@ title: Crear documento SVG en Python – Guía para convertir SVG a PNG
 url: /es/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento SVG en Python – Guía para convertir SVG a PNG
 
 ¿Alguna vez necesitaste **create SVG document** en Python pero no sabías por dónde empezar? No eres el único—los desarrolladores preguntan constantemente, “¿Cómo convierto un dibujo vectorial en un PNG sin usar herramientas externas?” La buena noticia es que con Aspose.HTML for Python puedes generar un SVG, **save SVG file**, y **export SVG as PNG** todo en unas pocas líneas de código.
@@ -201,7 +197,6 @@ A continuación, podrías explorar características más avanzadas como añadir 
 
 ![Diagrama que muestra el flujo de trabajo de crear documento SVG](https://example.com/images/svg-to-png-workflow.png "Diagrama que muestra el flujo de trabajo de crear documento SVG")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -209,8 +204,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar documento SVG en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Renderizar documento SVG como PNG en .NET con Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

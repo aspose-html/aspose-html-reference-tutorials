@@ -43,10 +43,6 @@ title: Převod HTML do PDF v C# – Kompletní průvodce Aspose
 url: /cs/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PDF v C# – Kompletní průvodce Aspose
 
 Už jste se někdy zamýšleli, jak **převést HTML na PDF** bez boje s desítkami nástrojů třetích stran? Nejste sami. Ať už potřebujete generovat faktury z webové šablony nebo archivovat webové stránky pro soulad s předpisy, zvládnutí workflow „převod HTML na PDF“ v C# vám může ušetřit nespočet hodin.
@@ -288,7 +284,6 @@ Probrali jsme vše, co potřebujete k **převodu HTML na PDF** v C# pomocí Aspo
 
 Klidně experimentujte – vyměňte
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -296,8 +291,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

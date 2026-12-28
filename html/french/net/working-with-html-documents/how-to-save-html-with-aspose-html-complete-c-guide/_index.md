@@ -24,10 +24,6 @@ title: Comment enregistrer du HTML avec Aspose.Html – Guide complet C#
 url: /fr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML avec Aspose.Html – Guide complet C#  
 
 Vous vous êtes déjà demandé **comment enregistrer du HTML** que vous récupérez depuis le web sans écrire de fichier temporaire sur le disque ? Vous n'êtes pas seul. De nombreux développeurs doivent extraire une page, la modifier, puis soit la diffuser à un client, soit la stocker en mémoire. Dans ce tutoriel, nous allons parcourir exactement cela—en utilisant Aspose.Html pour **charger du HTML depuis une URL**, convertir l'URL en HTML, récupérer le résultat **en tant que chaîne**, et, surtout, montrer **comment créer un gestionnaire** pour la gestion personnalisée des ressources.  
@@ -200,8 +196,3 @@ Prêt pour l'étape suivante ? Essayez de remplacer le `MemoryStream` par un `Fi
 Si vous avez trouvé ce guide utile, donnez‑lui une étoile, partagez‑le avec vos collègues, ou laissez un commentaire avec vos propres variantes. Bon codage, et profitez de la liberté de gérer le HTML entièrement en mémoire !  
 
 ![How to Save HTML](/images/how-to-save-html.png "how to save html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

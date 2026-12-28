@@ -22,15 +22,6 @@ title: जावा में HTML को मार्कडाउन में 
 url: /hi/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में परिवर्तित करते समय Java में ऑफ़सेट कैसे सेट करें
 
 क्या आपने कभी **ऑफ़सेट कैसे सेट करें** इस बात पर विचार किया है कि आपके हेडिंग्स ठीक‑ठीक संरेखित हों जब आप *HTML को markdown में बदलें*? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या होती है कि जेनरेटेड Markdown `#` से शुरू हो जाता है बजाय `##` के, विशेषकर जब स्रोत HTML पहले से ही टॉप‑लेवल हेडिंग्स का उपयोग करता है। इस ट्यूटोरियल में हम पूरी प्रक्रिया को समझेंगे—HTML फ़ाइल लोड करना, हेडिंग लेवल ऑफ़सेट को समायोजित करना, उसे कन्वर्ट करना, और अंत में **markdown फ़ाइल को सहेजना**।
@@ -183,8 +174,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 हमने `MarkdownSaveOptions` का उपयोग करके **ऑफ़सेट कैसे सेट करें** दिखाया, एक पूर्ण *convert html to markdown* उदाहरण प्रस्तुत किया, और **markdown फ़ाइल को सुरक्षित रूप से सहेजना** बताया। इन चरणों के साथ आप Java से HTML कंटेंट को साफ़, हायरार्की‑अवेयर Markdown में भरोसेमंद रूप से ट्रांसफ़ॉर्म कर सकते हैं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

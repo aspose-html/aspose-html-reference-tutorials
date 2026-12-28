@@ -47,10 +47,6 @@ title: Cách tạo sandbox cho JavaScript – Hướng dẫn đầy đủ Aspose
 url: /vi/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cách ly JavaScript – hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách cách ly JavaScript** để các script độc hại không thể xâm nhập vào hệ thống của bạn chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình tự động hoá web hoặc xử lý HTML, bạn cần cho phép một trang chạy các script của nó, nhưng vẫn phải giữ các script đó trong giới hạn — không gọi mạng, không vòng lặp vô hạn, và không bất ngờ về kích thước màn hình. Hướng dẫn này sẽ chỉ cho bạn cách thực hiện điều đó, và cũng trả lời câu hỏi liên quan **cách chạy JavaScript trong sandbox** bằng thư viện Aspose.HTML cho Java.
@@ -249,8 +245,3 @@ Chúc lập trình vui vẻ, và nhớ rằng—sandboxing không chỉ là mộ
 - [Hướng dẫn tạo Sandbox cho HTML trong Java từng bước](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Hướng dẫn đầy đủ bật thực thi script trong Java với Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Hướng dẫn đầy đủ cách chạy JavaScript trong Java](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

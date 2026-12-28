@@ -21,10 +21,6 @@ title: 如何将HTML渲染为PNG——一步步指南
 url: /zh/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 HTML 渲染为 PNG – 完整 C# 教程
 
 有没有想过 **如何将 HTML** 渲染成图片文件，而不需要手动打开浏览器？也许你需要为电子邮件生成缩略图、为合规性归档页面，或只是把动态报告转换为可分享的图片。无论原因是什么，好消息是只需几行 C# 代码即可编程实现。
@@ -251,8 +247,3 @@ A: 支持，SVG 元素会原生渲染，最终会像其他矢量图形一样出�
 接下来可以尝试将 `ImageFormat.Jpeg` 换成更小的文件格式，或将 `Width = 1200` 用于高分辨率社交预览，甚至将此功能封装为 ASP.NET 接口，按需返回截图。掌握基础后，想象力就是唯一的限制。
 
 还有其他问题或想分享的酷炫用例吗？欢迎在下方留言——祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

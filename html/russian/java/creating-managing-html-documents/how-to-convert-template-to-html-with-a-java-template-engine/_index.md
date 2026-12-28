@@ -48,10 +48,6 @@ title: Как преобразовать шаблон в HTML с помощью 
 url: /ru/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать шаблон в HTML с помощью Java‑шаблонизатора
 
 Если вам нужно **how to convert template** в готовую к обслуживанию HTML‑страницу, это руководство предоставляет полное решение. Вы увидите, как **generate HTML from template** файлы, включить цикл с помощью **how to use foreach**, и пройдёте через **java template engine example**, который работает с XML или JSON источниками данных.
@@ -337,7 +333,6 @@ class Template {
                                        Template
 ```
 
-
 ## Что следует изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
@@ -345,8 +340,3 @@ class Template {
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak rasterizovat SVG v Pythonu – snadno převést SVG na PNG
 url: /cs/python/general/how-to-rasterize-svg-in-python-convert-svg-to-png-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rasterizovat SVG v Pythonu – snadno převést SVG na PNG
 
 Pokud potřebujete **how to rasterize svg** pro webovou aplikaci, zprávu nebo automatizovaný build, tento průvodce vám poskytne připravené řešení. Uvidíte, jak **convert svg to png** pomocí několika řádků Pythonu, a výsledek je ostrý PNG, který můžete okamžitě uložit nebo naservírovat.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak rasterizovat SVG v Pythonu – Kompletní průvodce](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
 - [Převod SVG na PNG v Pythonu – Průvodce exportem ve vysokém rozlišení](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Vytvoření SVG dokumentu v Pythonu – Průvodce převodem SVG na PNG](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

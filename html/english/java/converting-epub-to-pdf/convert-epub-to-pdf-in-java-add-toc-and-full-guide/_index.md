@@ -23,10 +23,6 @@ title: Convert EPUB to PDF in Java – Add TOC and Full Guide
 url: /java/converting-epub-to-pdf/convert-epub-to-pdf-in-java-add-toc-and-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert EPUB to PDF in Java – Complete Programming Guide
 
 Ever needed to **convert epub to pdf** but weren’t sure where to start? You’re not alone; many developers hit this roadblock when building e‑reading apps or automated publishing pipelines. The good news? With a few lines of Java and Aspose.HTML you can turn an EPUB file into a polished PDF—complete with a clickable table of contents.  
@@ -193,8 +189,3 @@ You now have a solid, end‑to‑end solution to **convert epub to pdf** using J
 Ready for the next challenge? Try converting a batch of eBooks, experiment with custom CSS for styling, or integrate this routine into a Spring Boot service that serves PDFs on demand. The possibilities are endless, and with Aspose.HTML you’re equipped to tackle them all.
 
 Happy coding, and may your PDFs always have perfect tables of contents!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

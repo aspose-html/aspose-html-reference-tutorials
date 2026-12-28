@@ -63,10 +63,6 @@ schemas:
       tutorial was tested with version 23.10.'
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Images from EPUB – Specifying Custom Stream Provider for EPUB to Image Conversion
 
 In this tutorial you’ll learn **how to extract images from EPUB** files using **Aspose.HTML for Java** with a custom stream provider. Whether you’re building a cloud‑based ebook preview service or need to generate thumbnails for a digital library, the approach shown here gives you full control over the image output without touching the file system.
@@ -205,17 +201,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-
-
 ## Related Tutorials
 
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [How to Convert EPUB to Images with Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB to PDF – Specifying Custom Stream Provider](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hogyan kapcsoljunk be funkciókat HTMLről Markdownra konvertálás közb
 url: /hu/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a funkciókat HTML‑ről Markdown‑ra konvertálás közben
 
 Ha a konverzió során **how to enable features** funkciókat kell engedélyezned, ez az útmutató egy teljes, futtatható megoldást nyújt. Pontosan megmutatja, hogyan konvertálj HTML‑t Markdown‑ra, hogyan szabályozhatod, mely Markdown‑funkciók kerülnek kiadásra, és hogyan mentheted el a HTML‑t Markdown‑ként egyetlen lépésben.
@@ -213,8 +209,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML konvertálása Markdown‑ra Aspose.HTML‑ben Java‑hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown HTML‑re Java - Konvertálás Aspose.HTML‑del](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Hogyan engedélyezzük a JavaScript‑et az Aspose HTML‑ben – HTML betöltése és szöveg lekérése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

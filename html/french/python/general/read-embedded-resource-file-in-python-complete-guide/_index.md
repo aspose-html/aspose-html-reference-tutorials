@@ -75,10 +75,6 @@ title: Lire un fichier de ressource intégré en Python – Guide complet
 url: /fr/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire un fichier de ressource intégré en Python – Guide complet
 
 Vous avez déjà eu besoin de **lire un fichier de ressource intégré** en Python sans savoir quel module utiliser ? Vous n’êtes pas seul. Que vous empaquetiez une licence, une image ou un petit fichier de données dans votre wheel, extraire cette ressource à l’exécution peut ressembler à résoudre une énigme.  
@@ -310,14 +306,8 @@ Vous avez d’autres questions sur les ressources intégrées ou la gestion des 
 
 ![Read embedded resource file example diagram](read-embedded-resource.png "Diagram showing the flow of reading an embedded resource file in Python")
 
-
 ## Tutoriels associés
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

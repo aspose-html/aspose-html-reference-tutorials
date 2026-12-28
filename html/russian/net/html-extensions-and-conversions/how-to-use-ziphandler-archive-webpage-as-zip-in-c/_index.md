@@ -54,10 +54,6 @@ title: Как использовать ZipHandler – архивировать �
 url: /ru/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать ZipHandler – Архивировать веб-страницу в ZIP в C#
 
 Когда‑нибудь задумывались **how to use ZipHandler**, как сохранить целую веб‑страницу в аккуратный ZIP‑файл? Вы не одиноки. Независимо от того, создаёте ли вы инструмент резервного копирования, сервис кэширования контента или просто хотите быстро загрузить страницу для офлайн‑чтения, освоение этого шаблона может сэкономить часы ручной работы.
@@ -242,8 +238,3 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 - [Как заархивировать HTML в C# – Сохранить HTML в Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Как отобразить HTML как PNG – Полное руководство C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

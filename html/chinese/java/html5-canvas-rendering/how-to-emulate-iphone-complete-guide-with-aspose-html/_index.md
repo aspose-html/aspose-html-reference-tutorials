@@ -20,10 +20,6 @@ title: 如何模拟 iPhone – 使用 Aspose.HTML 的完整指南
 url: /zh/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何模拟 iPhone – 使用 Aspose.HTML 的完整指南
 
 是否曾想过 **如何模拟 iPhone** 在本地测试网页？也许你在调试响应式布局，而桌面浏览器根本无法满足需求。好消息是，你不需要实体设备——Aspose.HTML 的 `DocumentSandbox` 只需几行 Java 代码，就能模拟 iPhone 的屏幕、User‑Agent 和设备像素比（DPR）。
@@ -159,8 +155,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 快去尝试吧——更改屏幕尺寸、切换不同的用户代理，观察页面的响应。当你熟练掌握这些设置后，调试响应式设计将轻而易举，省下无数在真实设备上排查 bug 的时间。
 
 有问题或想分享自己的实现方式？欢迎在下方留言，祝你模拟愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

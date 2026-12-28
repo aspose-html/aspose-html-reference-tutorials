@@ -67,10 +67,6 @@ title: 在 C# 中將 HTML 渲染為 PDF – 改善 PDF 文字品質
 url: /zh-hant/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 PDF – 提升 PDF 文字品質
 
 是否曾經需要 **render HTML to PDF**，卻擔心最終的文字看起來模糊不清？您並不孤單——許多開發者在第一次嘗試將網頁轉成可列印文件時，都會遇到這個問題。好消息是，只要做幾個小調整，就能透過次像素渲染（subpixel rendering）得到銳利的字形，而且整個流程只需要一個簡潔的 C# 呼叫。
@@ -246,8 +242,3 @@ A: 對於多頁的 HTML，函式庫會自動分頁。但您可能需要提升 `D
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

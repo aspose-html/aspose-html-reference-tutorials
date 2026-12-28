@@ -52,10 +52,6 @@ title: 在 C# 中从 HTML 创建 PDF – 完整编程指南
 url: /zh/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 从 HTML 创建 PDF – 完整编程指南
 
 是否曾想过 **从 HTML 创建 PDF** 而不必与一堆命令行工具搏斗？你并不孤单。大多数开发者在需要将动态网页转换为可打印报告、发票或可下载手册时，都会遇到这个难题。
@@ -243,8 +239,3 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

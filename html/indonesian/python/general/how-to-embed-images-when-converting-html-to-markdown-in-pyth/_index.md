@@ -62,10 +62,6 @@ title: Cara menyisipkan gambar saat mengonversi HTML ke Markdown di Python
 url: /id/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan gambar saat mengonversi HTML ke Markdown di Python
 
 Jika Anda perlu **menyematkan gambar** selama konversi HTML‑ke‑Markdown, panduan ini memberikan solusi lengkap yang siap dijalankan. Menggunakan Aspose.HTML untuk Python Anda dapat menyematkan gambar sebagai string Base‑64 sehingga file Markdown yang dihasilkan berisi gambar secara inline. Ini menghilangkan tautan yang rusak dan membuat dokumen menjadi portabel.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

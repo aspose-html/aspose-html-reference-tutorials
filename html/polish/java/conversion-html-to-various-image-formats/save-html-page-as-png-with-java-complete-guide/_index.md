@@ -57,10 +57,6 @@ title: Zapisz stronę HTML jako PNG w Javie – Kompletny przewodnik
 url: /pl/java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz stronę HTML jako PNG w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **zapisz stronę HTML jako PNG** w Javie bez walki z przeglądarkami w trybie headless? Nie jesteś jedyny. W tym samouczku przeprowadzimy Cię przez renderowanie strony internetowej jako obrazu przy użyciu Aspose.HTML i pokażemy, jak **skonfigurować współczynnik pikseli urządzenia** dla wyraźnych zrzutów ekranu mobilnych. Po zakończeniu dokładnie będziesz wiedział, jak **konwertować HTML na obraz w Javie**, bez zgadywania.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [HTML do PNG Java - Konwertuj HTML do PNG przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Jak konwertować HTML do JPEG przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

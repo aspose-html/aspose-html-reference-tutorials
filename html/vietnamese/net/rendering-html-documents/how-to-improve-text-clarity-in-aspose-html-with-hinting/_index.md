@@ -62,10 +62,6 @@ title: Cách cải thiện độ rõ nét của văn bản trong Aspose.HTML b�
 url: /vi/net/rendering-html-documents/how-to-improve-text-clarity-in-aspose-html-with-hinting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cải thiện độ rõ nét của văn bản trong Aspose.HTML bằng hinting
 
 Nếu bạn cần cải thiện độ rõ nét của văn bản khi render HTML bằng Aspose.HTML, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh. Bằng cách bật hinting, bạn sẽ có các glyph sắc nét hơn, đặc biệt trên các nền tảng không phải Windows, nơi việc render mặc định có thể trông mờ.
@@ -290,8 +286,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

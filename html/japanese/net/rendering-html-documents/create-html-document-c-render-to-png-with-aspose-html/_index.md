@@ -20,10 +20,6 @@ title: C#でHTMLドキュメントを作成 – Aspose.HtmlでPNGにレンダリ
 url: /ja/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document C# – Render to PNG with Aspose.Html
 
 レポートやメールのサムネイル用に **HTML ドキュメント C# を作成**し、画像に変換したことはありますか？多くの .NET プロジェクトで、HTML のスニペットをその場で PNG に変換する必要があり、手作業は面倒です。  
@@ -183,8 +179,3 @@ public static void RenderHtmlToPng(string htmlContent, string outputPath)
 ---
 
 *Happy coding! If you run into any quirks or have ideas for improvement, drop a comment below. We'll keep the conversation going.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية ضغط HTML في C# – دليل كامل لحفظ HTML كمل
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط ملفات HTML في C# – دليل كامل لحفظ HTML كملف ZIP
 
 هل تساءلت يومًا **how to zip HTML** دون الحاجة إلى مكتبة أرشفة ثقيلة؟ ربما جربت سحب الملفات إلى ملف ZIP يدويًا وفكرت، “يجب أن يكون هناك طريقة برمجية للقيام بذلك داخل تطبيق C# الخاص بي.” الخبر السار هو أنه يمكنك فعل ذلك ببضع أسطر من الشيفرة فقط، بفضل `ResourceHandler` الخاص بـ Aspose.HTML و`ZipArchive` المدمج في .NET.  
@@ -291,8 +287,3 @@ Contents of the generated ZIP:
 إذا فتحت `output.zip` في مستكشف الملفات، سترى نفس هيكل مجلد الموقع الأصلي – نتيجة مثالية لـ **save html as zip**.
 
 ## الأسئلة المتكررة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Φόρτωση HTML από URL και λήψη εικονιδίων ισ�
 url: /el/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση HTML από URL και Λήψη Εικονιδίων Ιστοσελίδας – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **φορτώσετε HTML από URL** μόνο για να πάρετε το μικρό λογότυπο ενός site; Δεν είστε μόνοι. Είτε χτίζετε έναν διαχειριστή σελιδοδεικτών, έναν πίνακα ελέγχου SEO, είτε ένα προσωπικό χόμπι project, η λήψη εικονιδίων ιστοσελίδας είναι ένα μικρό αλλά απαραίτητο κομμάτι του παζλ.
@@ -205,8 +201,3 @@ for site in domains:
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

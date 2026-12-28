@@ -23,10 +23,6 @@ title: Kết hợp chữ đậm và chữ nghiêng trong HTML với C# – Hư�
 url: /vi/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp Đậm và Nghiêng trong HTML bằng C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **kết hợp đậm và nghiêng** trong một đoạn HTML nhưng không chắc làm sao một cách lập trình? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi tạo email hoặc báo cáo động. Tin tốt là chỉ với vài dòng C# và thư viện Aspose.HTML, bạn có thể áp dụng kiểu phông chữ vừa đậm vừa nghiêng cho bất kỳ tài liệu nào và sau đó **lưu HTML đã chỉnh sửa** để sử dụng sau.
@@ -192,8 +188,3 @@ Bây giờ bạn đã biết cách **combine bold and italic** trong một tài 
 Tiếp theo gì? Hãy thử nghiệm với các giá trị `WebFontStyle` khác—`Underline`, `StrikeThrough`, hoặc thậm chí các lớp CSS tùy chỉnh—to mở rộng bộ công cụ styling của bạn. Bạn cũng có thể khám phá tính năng xử lý ảnh hoặc chuyển đổi PDF của Aspose.HTML để biến tài liệu đã style thành PDF ngay lập tức.
 
 Có câu hỏi hoặc trường hợp khó xử? Để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

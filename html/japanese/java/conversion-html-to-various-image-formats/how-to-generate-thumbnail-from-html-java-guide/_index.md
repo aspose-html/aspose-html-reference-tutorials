@@ -20,10 +20,6 @@ title: HTMLからサムネイルを生成する方法 – Javaガイド
 url: /ja/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからサムネイルを生成する方法 – Javaガイド
 
 JavaでHTMLページから**サムネイルを生成**したいと思ったことはありませんか？最初の一歩が分からない方は多いです。CMSのプレビューサービスを構築する場合でも、テスト自動化のために素早くスナップショットが必要な場合でも、HTMLをPNGサムネイルに変換することは一般的な課題です。  
@@ -204,8 +200,3 @@ Java で HTML ファイルから **サムネイルを生成する方法** を解
 次のステップに進む準備はできましたか？`ImageSaveOptions`（背景色や圧縮レベルなど）を試したり、プールを生の HTML を受け取り即座にサムネイルを返す REST エンドポイントに統合したりしてみてください。基本をマスターすれば、可能性は無限です。
 
 コーディングを楽しんで、サムネイルが常に鮮明でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

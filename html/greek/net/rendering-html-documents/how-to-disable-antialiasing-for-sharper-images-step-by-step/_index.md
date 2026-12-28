@@ -52,10 +52,6 @@ title: Πώς να απενεργοποιήσετε την εξομάλυνση 
 url: /el/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να απενεργοποιήσετε το Antialiasing για πιο οξείες εικόνες – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να απενεργοποιήσετε το antialiasing** κατά τη μετατροπή HTML σε εικόνα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν τα εικονίδια ή τα διαγράμματα τους γίνονται θολά επειδή ο renderer λειαίνει κάθε άκρη από προεπιλογή. Τα καλά νέα; Η απενεργοποίηση του antialiasing είναι μια εντολή μίας γραμμής και βελτιώνει αμέσως **την οξύτητα της εικόνας** για σενάρια pixel‑perfect.
@@ -224,8 +220,3 @@ class SharpImageDemo
 - [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 και Rendering Canvas με Aspose.HTML για Java](/html/english/java/html5-canvas-rendering/)
 - [Πώς να χρησιμοποιήσετε Aspose.HTML για Java - Κατακτώντας το Rendering Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

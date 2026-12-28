@@ -24,10 +24,6 @@ title: HTML opslaan als zip met een aangepaste resourcehandler – stap‑voor�
 url: /nl/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html opslaan als zip – Volledige tutorial
 
 Heb je ooit **save html as zip** nodig gehad zodat je een hele pagina met zijn afbeeldingen, CSS en scripts in één net pakket kunt verzenden? Misschien bouw je een crawler die artikelen archiveert, of wil je gewoon een snelle “download html as zip” knop voor je gebruikers. Hoe dan ook, je vraagt je waarschijnlijk af hoe je dit kunt doen zonder een miljoen regels file‑IO code te schrijven.
@@ -231,8 +227,3 @@ Voel je vrij om te experimenteren — sla streams op naar schijf, cloud‑opslag
 *Afbeeldings‑alt‑tekst:* **workflow diagram voor html opslaan als zip**
 
 Als je deze tutorial nuttig vond, laat dan een reactie achter, deel hem met een collega, of geef ster aan de repo waar je je hulpscripts bewaart. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

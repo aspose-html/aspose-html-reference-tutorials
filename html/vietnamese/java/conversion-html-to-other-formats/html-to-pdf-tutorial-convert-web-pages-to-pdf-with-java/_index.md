@@ -22,10 +22,6 @@ title: 'Hướng dẫn chuyển HTML sang PDF: Chuyển đổi trang web sang PD
 url: /vi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn HTML sang PDF – Chuyển Đổi Bất Kỳ Trang Web Nào Sang PDF Bằng Java
 
 Bạn đã bao giờ cần một **hướng dẫn HTML sang PDF** vì muốn xuất bản một phiên bản có thể in của báo cáo, hoá đơn, hoặc trang marketing? Bạn không phải là người duy nhất. Trong nhiều dự án, cách nhanh nhất để chia sẻ một tài liệu có định dạng là chuyển đổi trực tiếp trang web sang PDF. May mắn là Aspose HTML for Java cho phép thực hiện chuyển đổi này chỉ bằng một dòng lệnh.
@@ -261,8 +257,3 @@ Có câu hỏi, hoặc gặp trường hợp đặc biệt? Hãy để lại bì
 ---
 
 ![HTML to PDF tutorial screenshot](image.png "HTML to PDF tutorial"){: alt="HTML to PDF tutorial"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

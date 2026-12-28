@@ -60,10 +60,6 @@ title: วิธีแปลงเทมเพลต HTML เป็นหน้�
 url: /th/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเทมเพลต HTML ด้วย Java – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 หากคุณต้องการ **convert HTML template** ให้เป็นหน้าเว็บที่พร้อมใช้งาน คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธีโหลดข้อมูล JSON ใน Java ผสานกับไฟล์ HTML และสุดท้าย **save the converted HTML file** ลงดิสก์ วิธีนี้ใช้ได้กับเนื้อหาอีเมล รายงาน หรือเนื้อหาเว็บไดนามิกใด ๆ ที่คุณสร้างแบบเรียลไทม์
@@ -276,8 +272,3 @@ Opening `result.html` shows the fully merged page:
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [วิธีใช้ Aspose – แปลง HTML เป็น PDF เป็นชุดใน Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: HTML 로딩을 위한 ResourceHandlingOptions 인스턴스 생성
 url: /ko/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 로딩을 위한 ResourceHandlingOptions 인스턴스 생성
 
 거대한 HTML 페이지가 파서를 망가뜨리는 것을 방지하기 위해 **ResourceHandlingOptions 인스턴스 생성** 방법이 궁금했나요? 당신만 그런 것이 아닙니다—스크립트, 프레임, 포함 파일이 중첩된 큰 문서는 간단한 스크레이핑을 악몽으로 만들 수 있습니다.  
@@ -169,8 +165,3 @@ if __name__ == "__main__":
 - [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C#에서 HTML 저장하기 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [.NET에서 Aspose.HTML으로 스트림 제공자 만들기](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

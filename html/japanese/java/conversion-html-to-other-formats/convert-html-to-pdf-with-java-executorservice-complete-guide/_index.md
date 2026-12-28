@@ -21,10 +21,6 @@ title: Java ExecutorServiceでHTMLをPDFに変換する – 完全ガイド
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ExecutorService を使用した HTML から PDF への変換 – 完全ガイド
 
 多数のファイルを扱う際に **HTML を PDF に変換** したいけれど、速度が心配になることはありませんか？ あなただけではありません。多くのバッチ処理パイプラインでは、シングルスレッドのアプローチがボトルネックとなり、特に変換ライブラリ自体が I/O バウンドの場合は顕著です。
@@ -313,8 +309,3 @@ try {
 - PDF 生成を **REST API** に統合し、他サービスからオンデマンドで呼び出す。
 
 ぜひ実際に試してプールサイズを調整し、バッチ変換の速度向上を体感してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

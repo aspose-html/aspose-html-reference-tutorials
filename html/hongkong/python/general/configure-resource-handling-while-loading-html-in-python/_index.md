@@ -31,10 +31,6 @@ title: 在 Python 中載入 HTML 時配置資源處理
 url: /zh-hant/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中載入 HTML 時設定資源處理
 
 如果您需要為 HTML 轉換流程 **設定資源處理**，本指南將示範如何在 Python 中使用 Aspose.HTML 完成設定。您亦會學習最可靠的 **在 Python 中載入 HTML 文件** 方法，讓程式碼即使在來源包含大量外部資源時亦能安全執行。
@@ -179,8 +175,3 @@ print("HTML processing complete. Output saved to output.html")
 - [如何在 Aspose.HTML for Python 中使用資源選項](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [如何以資源限制儲存 HTML 文件 – 完整 Python 指南](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [如何在 Aspose.HTML Python 中設定 max_handling_depth – 完整指南](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

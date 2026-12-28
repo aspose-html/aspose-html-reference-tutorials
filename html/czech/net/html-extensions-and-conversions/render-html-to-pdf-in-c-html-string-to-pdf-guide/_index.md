@@ -30,10 +30,6 @@ title: Vykreslení HTML do PDF v C# – průvodce převodem HTML řetězce na PD
 url: /cs/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PDF v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **renderovat HTML do PDF** ze řetězce, ale nechtěli se dotýkat souborového systému? Nejste v tom sami. V mnoha mikro‑servisních nebo server‑less scénářích musíte vytvořit PDF **bez jakéhokoli fyzického souboru**, a právě **custom resource handler** se zde stává záchranářem.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

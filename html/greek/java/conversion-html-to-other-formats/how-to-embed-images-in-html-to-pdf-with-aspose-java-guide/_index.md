@@ -24,10 +24,6 @@ title: Πώς να ενσωματώσετε εικόνες από HTML σε PDF 
 url: /el/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες σε HTML → PDF με το Aspose – Οδηγός Java
 
 Έχετε αναρωτηθεί **πώς να ενσωματώσετε εικόνες** όταν μετατρέπετε HTML σε PDF σε Java; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το HTML τους αναφέρεται σε εικόνες που βρίσκονται μέσα στο JAR ή σε ιδιωτικό διακομιστή, και η μετατροπή καταλήγει με κενά placeholders. Τα καλά νέα; Το Aspose HTML for Java σας επιτρέπει να προσθέσετε έναν **προσαρμοσμένο διαχειριστή πόρων** ώστε κάθε εικόνα, CSS ή script να λυθεί ακριβώς όπως χρειάζεστε.
@@ -273,8 +269,3 @@ public class CustomResourceHandler {
 ---  
 
 ![πώς να ενσωματώσετε εικόνες παράδειγμα](placeholder.png "πώς να ενσωματώσετε εικόνες σε μετατροπή PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

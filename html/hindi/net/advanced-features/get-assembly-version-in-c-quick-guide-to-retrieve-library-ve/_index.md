@@ -25,10 +25,6 @@ title: C# में असेंबली संस्करण प्राप�
 url: /hi/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Assembly Version प्राप्त करें – त्वरित गाइड
 
 क्या आपको कभी किसी थर्ड‑पार्टी DLL का **assembly version** प्राप्त करना पड़ा लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं; कई डेवलपर्स डिबगिंग या लाइब्रेरी विवरण लॉग करते समय इस समस्या का सामना करते हैं। अच्छी बात यह है कि .NET में एक साफ़ रिफ्लेक्शन API शामिल है जो आपको **how to get version** अतिरिक्त पैकेज जोड़े बिना देता है।
@@ -241,8 +237,3 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 इन स्निपेट्स के साथ आप अब किसी भी .NET लाइब्रेरी के लिए “**how to get version**” का जवाब आत्मविश्वास से दे सकते हैं, चाहे वह Aspose.HTML हो, Newtonsoft.Json, या आपका खुद का कस्टम प्लगइन। अगले कदम? एप्लिकेशन स्टार्ट पर संस्करण लॉग करें, या एक छोटा डायग्नॉस्टिक पेज बनाएं जो सभी लोडेड असेंबली और उनके संस्करण दिखाए—सपोर्ट टिकट और कॉम्प्लायंस ऑडिट के लिए बेहतरीन।
 
 कोडिंग का आनंद लें, और याद रखें: एक त्वरित रिफ्लेक्शन कॉल अक्सर आपको **retrieve library version** करने और अपने सॉफ़्टवेयर को पारदर्शी रखने में मदद करती है। 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ar/java/conversion-html-to-various-image-formats/convert-html-to-gif/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML كـ GIF باستخدام Aspose.HTML للـ Java
 
 إذا كنت تتساءل **how to save HTML as GIF** في تطبيق Java، فقد وصلت إلى المكان الصحيح. في هذا الدليل سنستعرض كل ما تحتاجه — من إعداد البيئة إلى كتابة بضع أسطر من الشيفرة التي تحول أي صفحة HTML إلى رسوم متحركة GIF خفيفة. في النهاية، ستفهم ليس فقط آلية التحويل بل أيضًا لماذا Aspose.HTML خيار قوي للمشاريع الإنتاجية. تجعل واجهة برمجة تطبيقات Aspose.HTML من السهل **save HTML as GIF** بأقل جهد.
@@ -180,14 +176,6 @@ Converter.convertHTML(htmlDocument, options, outputFile);
 - [تحويل HTML إلى صيغ صور متعددة](/html/java/conversion-html-to-various-image-formats/)
 - [HTML إلى صورة Java – تحويل HTML إلى TIFF باستخدام Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [تحويل Html إلى Webp دليل Java كامل مع Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.html.HTMLDocument;

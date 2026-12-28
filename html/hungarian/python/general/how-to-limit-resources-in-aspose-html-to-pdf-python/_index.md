@@ -51,10 +51,6 @@ title: Hogyan korlátozhatja az erőforrásokat az Aspose HTML‑PDF átalakít�
 url: /hu/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk az erőforrásokat az Aspose HTML to PDF (Python) használatával
 
 Gondolkodtál már azon, **hogyan korlátozhatod az erőforrásokat**, amikor egy hatalmas weboldalt egy rendezett PDF‑vé alakítasz? Nem vagy egyedül – sok fejlesztő ütközik akadályba, amikor a külső CSS, képek vagy szkriptek a vártnál mélyebbre ágaznak, megnövelve a fájlméretet vagy akár konverziós hibákat okozva.  
@@ -247,10 +243,7 @@ Készen állsz a következő lépésre? Kísérletezz különböző mélységér
 
 Van kérdésed vagy egy makacs oldal, amely nem működik? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!  
 
-
-
 ![Diagram, amely bemutatja, hogyan korlátozható az erőforrások az Aspose HTML to PDF konverzió során](image-placeholder.png)
-
 
 ## Mit érdemes még megtanulni?
 
@@ -259,8 +252,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása PDF‑be az Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
 - [PDF létrehozása HTML‑ből az Aspose.HTML for Java használatával – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Hogyan konvertáljunk HTML‑t PDF‑be Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

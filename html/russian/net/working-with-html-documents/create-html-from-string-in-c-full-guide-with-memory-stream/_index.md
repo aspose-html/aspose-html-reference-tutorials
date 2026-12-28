@@ -24,10 +24,6 @@ title: Создание HTML из строки в C# – Полное руко�
 url: /ru/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML из строки в C# – Полное руководство с Memory Stream
 
 Когда‑то вам нужно **создать HTML из строки** и держать всё в памяти, не трогая файловую систему? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда хотят генерировать динамическую разметку «на лету» — например, для шаблона письма или конвертации в PDF — но не желают оставлять временный файл на диске.  
@@ -271,8 +267,3 @@ string html = new StreamReader(ms).ReadToEnd();
 Этот подход гибок и подходит для шаблонов писем, генерации PDF или любой ситуации, где нужен HTML «на лету». Далее вы можете исследовать внедрение изображений как Base64, настройку `HtmlSaveOptions` для минификации или передачу строки в Aspose.PDF для создания PDF.
 
 Есть вопросы о работе с ресурсами, кодировкой или производительностью? Оставляйте комментарий ниже — приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

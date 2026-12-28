@@ -25,10 +25,6 @@ title: Aspose ile Java’da xpath sorgulama – Adım Adım Rehber
 url: /tr/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose ile xpath sorgulama – Tam Kılavuz
 
 Hiç **xpath nasıl sorgulanır** Java programı içinde ağır bir DOM kütüphanesi kullanmadan nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici bir HTML dosyasını java okumak, belirli öğeleri bulmak ve ardından bağlantıları saymak ya da bir NodeList java üzerinde yinelemek istiyor—hepsi temiz, tip‑güvenli bir şekilde.  
@@ -218,8 +214,3 @@ Artık Aspose HTML API'sini kullanarak Java'da **how to query xpath**, **read HT
 Sonraki adımlar? `data-id` gibi başka öznitelikleri çıkarmayı deneyin, seçiciyi `<section>` öğelerini hedefleyecek şekilde değiştirin veya `position()` gibi XPath fonksiyonlarıyla sonuçları sayfalara bölmeyi deneyin. Aynı desen, küçük kod parçacıklarından tam ölçekli web‑kazıma araçlarına kadar ölçeklenebilir.
 
 Paylaşmak istediğiniz bir farklılık mı var? Bir yorum bırakın, ya da snippet'i GitHub'ta çatallayıp bir pull request gönderin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

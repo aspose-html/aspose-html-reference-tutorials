@@ -22,10 +22,6 @@ title: 在 C# 中将 HTML 渲染为 PNG – 步骤指南
 url: /zh/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PNG – 完整编程演练
 
 是否曾经需要**将 HTML 渲染为 PNG**，却不确定哪个库能提供像素级完美的效果？你并不孤单。在许多 Web 转图片的流水线中，开发者常常会遇到缺少字体、文字模糊，或者最让人头疼的“如何在不先写入磁盘的情况下捕获 HTML？”的问题。
@@ -257,8 +253,3 @@ Rendered image saved.
 - **PDF 转换：**如果需要**将 HTML 转换为 PDF**，只需将 `ImageRenderer` 替换为 `PdfRenderer`。
 
 欢迎尝试不同的渲染选项，切换输出格式，或将代码嵌入返回图片的 Web API 中。如果遇到问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

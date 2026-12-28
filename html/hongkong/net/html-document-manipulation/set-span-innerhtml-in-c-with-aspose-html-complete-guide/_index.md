@@ -43,10 +43,6 @@ title: 使用 Aspose.HTML 在 C# 中設定 span 的 innerHTML – 完整指南
 url: /zh-hant/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.HTML 設定 span innerHTML – 完整指南
 
 有沒有想過在 C# 中即時產生 HTML 時，如何 **設定 span innerHTML**？也許你正在產生報告、電子郵件範本，或是快速的 UI 片段，並需要讓文字以粗斜體顯示。好消息是？使用 Aspose.HTML 只需幾行程式碼即可完成——不必繁瑣的字串拼接。
@@ -258,8 +254,3 @@ HTML 解析器會正確處理換行。
 - [使用 DOM Mutation Observer 在 Aspose.HTML for Java 中將元素附加至 Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [如何在 Aspose.HTML for Java 中加入 CSS – 內聯 CSS 到 HTML 文件](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

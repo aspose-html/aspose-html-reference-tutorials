@@ -74,10 +74,6 @@ title: Simpan HTML sebagai Markdown di Java – Panduan Lengkap Aspose
 url: /id/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan HTML sebagai Markdown di Java – Panduan Lengkap Aspose
 
 Pernah bertanya-tanya bagaimana cara **menyimpan HTML sebagai markdown** tanpa membuat rambut rontok? Anda bukan satu-satunya. Baik Anda sedang memigrasi blog, mencadangkan dokumentasi, atau hanya membutuhkan salinan Markdown yang bersih untuk kontrol versi, mengubah HTML menjadi Markdown bisa terasa seperti memecahkan kode rahasia.  
@@ -272,8 +268,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

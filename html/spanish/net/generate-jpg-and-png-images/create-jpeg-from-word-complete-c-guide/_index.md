@@ -60,10 +60,6 @@ title: Crear JPEG a partir de Word – Guía completa de C#
 url: /es/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear JPEG desde Word – Guía completa de C#
 
 ¿Alguna vez necesitaste **crear JPEG desde Word** pero no estabas seguro de qué API elegir? No estás solo—muchos desarrolladores se encuentran con este problema cuando quieren incrustar una vista previa de un documento en un sitio web o generar miniaturas para una campaña de correo electrónico.  
@@ -274,8 +270,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [convertir docx a png – crear archivo zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Cómo habilitar antialiasing al convertir DOCX a PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Convertir HTML a JPEG en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

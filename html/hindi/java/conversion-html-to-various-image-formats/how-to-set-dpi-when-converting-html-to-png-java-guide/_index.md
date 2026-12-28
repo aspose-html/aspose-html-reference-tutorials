@@ -23,10 +23,6 @@ title: HTML को PNG में बदलते समय DPI कैसे स�
 url: /hi/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set DPI When Converting HTML to PNG – Java Guide
 
 HTML पेज से तेज़‑तर्रार PNG प्राप्त करने के लिए अक्सर **DPI सेट करना** ही वह छूटा हुआ हिस्सा होता है। धुंधली स्क्रीनशॉट से परेशान हैं? उत्तर अक्सर इतना सरल होता है—एक्सपोर्ट करने से पहले DPI सेटिंग्स को समायोजित करना। इस ट्यूटोरियल में आप सीखेंगे **कैसे DPI सेट करें**, **HTML को PNG में बदलें**, और यहाँ तक कि **रिपोर्ट या दस्तावेज़ों के लिए PNG फ़ाइलें कैसे जनरेट करें** जैसी विविधताएँ भी देखेंगे।  
@@ -226,8 +222,3 @@ A: हाँ—कन्वर्ज़न से पहले `conversionOption
 यदि यह गाइड आपके काम आया, तो GitHub पर स्टार दें, टीम के साथ शेयर करें, या DPI मान बदलकर प्रिंट क्वालिटी पर असर देखें। Happy coding!  
 
 ![how to set dpi example](example.png){alt="DPI सेट करने का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

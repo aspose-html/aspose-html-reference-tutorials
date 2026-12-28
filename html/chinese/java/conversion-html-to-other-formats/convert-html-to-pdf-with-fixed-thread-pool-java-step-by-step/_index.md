@@ -48,10 +48,6 @@ title: 使用 Java 固定线程池将 HTML 转换为 PDF – 步骤指南
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用固定线程池的 Java 将 HTML 转换为 PDF – 完整教程
 
 是否曾需要**将 HTML 转换为 PDF**，但感觉单线程方法成为瓶颈？你并不孤单。在许多批处理场景——比如时事通讯、发票或静态站点构建——速度至关重要，固定线程池可以提供所需的提升。  
@@ -322,11 +318,3 @@ public class ParallelConversionTutorial {
 - [为并行 HTML 转 PDF 创建固定线程池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [使用线程池的 Java 完整指南：将 HTML 保存为 PDF](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [在 Java 中将 HTML 转 PDF 并设置 PDF 页面大小、分辨率等](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

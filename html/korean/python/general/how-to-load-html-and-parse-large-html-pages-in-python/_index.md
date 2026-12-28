@@ -49,10 +49,6 @@ title: Python에서 HTML을 로드하고 대용량 HTML 페이지를 파싱하�
 url: /ko/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 로드하고 대용량 HTML 페이지를 파싱하는 방법
 
 대용량 문서를 처리하는 Python 스크립트에서 **how to load HTML**이 필요하다면, 이 가이드는 완전한 솔루션을 보여줍니다. 로드 중에 리소스를 제한하고, 깊게 중첩된 재귀를 피하며, 메모리를 고갈시키지 않고 **parse large HTML pages**을 신뢰성 있게 수행하는 방법을 배울 수 있습니다.
@@ -241,8 +237,3 @@ H2: Installation
 - [Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드하는 방법](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [HTML 파일 로드 Python – 최대 깊이 설정 및 대용량 파일 파싱](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [Aspose.HTML Python에서 리소스 제한하는 방법](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

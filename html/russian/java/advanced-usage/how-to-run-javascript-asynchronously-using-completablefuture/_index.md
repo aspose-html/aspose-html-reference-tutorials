@@ -52,10 +52,6 @@ tags:
 title: "Как запускать JavaScript в Java с CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять JavaScript в Java с помощью CompletableFuture
 
 Запуск JavaScript внутри Java‑приложения раньше означал блокировку UI‑потока или запуск внешнего процесса Node. Сегодня вы можете **запускать JavaScript в Java** безопасно и асинхронно, используя всего несколько строк кода. В этом руководстве вы увидите, как создать изолированный `ScriptEngine`, добавить неблокирующую задержку и связать JavaScript‑промис с Java‑`CompletableFuture`. К концу вы получите готовый шаблон, который работает в любом Java‑проекте — от настольных инструментов до микросервисов.
@@ -233,11 +229,3 @@ JS result: Hello from async JS!
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ tags:
 title: "Como executar JavaScript em Java com CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como executar javascript em java com CompletableFuture
 
 Executar JavaScript dentro de uma aplicação Java costumava significar bloquear a thread da UI ou iniciar um processo Node externo. Hoje você pode **run javascript in java** com segurança e de forma assíncrona com apenas algumas linhas de código. Neste tutorial você verá como criar um `ScriptEngine` sandboxed, adicionar um atraso não bloqueante e conectar a promessa JavaScript a um `CompletableFuture` Java. Ao final você terá um modelo copy‑and‑paste que funciona em qualquer projeto Java, desde ferramentas desktop até microsserviços.
@@ -233,11 +229,3 @@ A: Sim. Use `scriptEngine.put("myObject", javaObject)` antes da avaliação; o o
 - [Como Executar Javascript Assincronamente Usando Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Habilitar Execução de Script em Java Guia Completo Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Executar Javascript em Java Guia Completo para Executar Js De](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

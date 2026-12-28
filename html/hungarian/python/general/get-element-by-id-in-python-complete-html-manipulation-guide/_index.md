@@ -54,10 +54,6 @@ title: Elem lekérése ID alapján Pythonban – Teljes HTML-manipulációs útm
 url: /hu/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elem lekérése ID alapján Pythonban – Teljes HTML-manipulációs útmutató
 
 Valaha is szükséged volt **get element by id** lekérésére egy HTML oldalról, miközben egy gyors Python szkriptet írtál? Nem vagy egyedül – a legtöbb fejlesztő ugyanebbe a helyzetbe kerül, amikor weboldalakat kezd el feltérképezni vagy helyi jelentéseket módosít. A jó hír? Néhány sor kóddal kiolvashatod az elem szövegét, megváltoztathatod a háttérszínét, sőt új attribútumokat is beállíthatsz, mindezt anélkül, hogy elhagynád a szerkesztőt.
@@ -279,8 +275,3 @@ Miután elsajátítottad az alapokat, gondolj a következő lépésekre:
 - [Hogyan szerkessz HTML-t Aspose.HTML for Java segítségével](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Hogyan kérdezz le HTML-t Java‑ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hogyan konvertálj HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: C#에서 HTML을 PDF로 렌더링 – HTML 문자열을 PDF로 변환 가
 url: /ko/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PDF로 렌더링 – 전체 가이드
 
 문자열에서 **render HTML to PDF**를 수행하면서 파일 시스템을 건드리고 싶지 않으셨나요? 당신만 그런 것이 아닙니다. 많은 마이크로서비스나 서버리스 시나리오에서 물리적인 파일을 **전혀 생성하지 않고** PDF를 생성해야 하는데, 이때 **custom resource handler**가 구세주가 됩니다.
@@ -272,8 +268,3 @@ A: `Open` 호출 시 기본 URI를 제공하십시오. 예: `doc.Open(html, new 
 - [C#에서 HTML 저장 방법 – Custom Resource Handler를 이용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML를 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML를 사용한 .NET에서 SVG를 PDF로 변환](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

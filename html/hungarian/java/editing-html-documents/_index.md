@@ -7,10 +7,6 @@ weight: 28
 url: /hu/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-dokumentumok szerkesztése Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -92,10 +88,3 @@ Tanulja meg, hogyan manipulálja a DOM-ot Java-val, és hogyan hajtson végre Ja
 
 ### [Hogyan nyissunk meg linkeket új lapon Java-val](./how-to-open-links-in-a-new-tab-with-java/)
 Tanulja meg, hogyan nyisson meg linkeket új lapon Java-ban HTML elemzésével, külső linkek megtalálásával és a target='_blank' hozzáadásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

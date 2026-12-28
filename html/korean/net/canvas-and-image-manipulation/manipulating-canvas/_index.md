@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용하여 .NET에서 Canvas 조작
 
 # .NET용 Aspose.HTML 사용에 대한 심층 튜토리얼
@@ -137,10 +133,3 @@ A2: 네, Aspose.HTML for .NET은 Windows와 비 Windows 플랫폼을 포함한 �
 ### 질문 5: Aspose.HTML for .NET을 사용하여 HTML 문서를 어떤 파일 형식으로 내보낼 수 있습니까?
 
 A5: Aspose.HTML for .NET은 XPS, PDF 등 다양한 형식으로 내보내기를 지원합니다. 자세한 내용은 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

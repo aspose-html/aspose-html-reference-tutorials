@@ -23,10 +23,6 @@ title: Jak použít ExecutorService pro paralelní hromadnou konverzi HTML na PN
 url: /cs/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat ExecutorService pro paralelní hromadnou konverzi HTML‑to‑PNG
 
 Už jste se někdy zamysleli **jak používat ExecutorService**, když máte složku plnou HTML stránek, které mají být převedeny na PNG obrázky? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když jejich pipeline pro web‑reporting uvízne v jednovláknové smyčce konverze.  
@@ -223,8 +219,3 @@ Jste připraveni na další výzvu? Zkuste nahradit `Converter.convert` exportem
 Šťastné programování a ať vaše vlákna vždy běží! 
 
 ![jak používat executorservice diagram](placeholder.png "Diagram ilustrující workflow thread poolu pro paralelní konverzi HTML‑to‑PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

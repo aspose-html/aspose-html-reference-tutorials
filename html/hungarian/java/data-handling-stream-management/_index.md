@@ -7,10 +7,6 @@ weight: 22
 url: /hu/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -29,10 +25,3 @@ Konvertálja a HTML-t JPEG-be az Aspose.HTML for Java segítségével memóriafo
 
 ### [Java fix szálkészlet: Képek számlálása párhuzamos fájlokban](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Használja a Java fix szálkészletet képek párhuzamos feldolgozásához és számlálásához több fájlban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

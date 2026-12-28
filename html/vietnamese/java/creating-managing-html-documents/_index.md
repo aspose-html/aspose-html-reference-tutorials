@@ -7,12 +7,6 @@ weight: 27
 url: /vi/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và quản lý tài liệu HTML trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -177,7 +171,6 @@ Khám phá cách tải tài liệu HTML trong Java, kèm hướng dẫn chi ti�
 ### [Chuyển đổi mẫu HTML – hướng dẫn từng bước cho nhà phát triển Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Hướng dẫn chi tiết cách chuyển đổi mẫu HTML thành tài liệu trong Java bằng Aspose.HTML.
 
-
 ### [Cách tạo bảng từ dữ liệu bằng HTML và Handlebars](./how-to-generate-table-from-data-with-html-and-handlebars/)
 Hướng dẫn tạo bảng HTML từ dữ liệu sử dụng Handlebars trong Java.
 
@@ -192,9 +185,3 @@ Tìm hiểu cách tạo và lưu HTML trong Java bằng Aspose.HTML, bao gồm c
 
 ### [Hướng dẫn Java XPath: trích xuất src hình ảnh từ tệp HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Hướng dẫn Java XPath cho thấy cách đọc tệp HTML bằng Java, tải tài liệu HTML bằng Java và trích xuất thuộc tính src của ảnh bằng Java sử dụng XPath. Bao gồm ví dụ đầy đủ, có thể chạy được.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

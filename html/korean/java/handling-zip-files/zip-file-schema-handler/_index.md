@@ -60,10 +60,6 @@ url: /ko/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP 엔트리 읽기 Java – Aspose.HTML의 ZIP 핸들러
 
 ## 소개
@@ -195,13 +191,7 @@ A: `Range` 헤더를 확인하고 부분 스트림을 전송하도록 HTTP 범�
 **Q: 이 핸들러를 멀티스레드 환경에서 안전하게 사용할 수 있나요?**  
 A: 예, 각 요청이 자체 `ZipFile` 인스턴스를 생성하도록 하면 안전합니다(예시 참고). 스레드 간에 가변 상태를 공유하지 않도록 주의하세요.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [Aspose.HTML for Java의 ZIP 아카이브 메시지 핸들러](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Aspose.HTML for Java로 사용자 정의 스키마 핸들러 만들기](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java의 사용자 정의 스키마 필터 및 메시지 처리](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

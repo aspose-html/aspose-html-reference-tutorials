@@ -20,10 +20,6 @@ title: CSS と C# で見出しを太字にする方法 – 完全ステップバ
 url: /ja/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 見出しを太字にする方法 – CSS と C# の完全ガイド
 
 ウェブページで **見出しを太字にする方法** を、膨大なドキュメントを探さずに知りたくなったことはありませんか？ あなただけではありません。HTML、CSS、そして UI を制御する少しの C# を組み合わせる際に、すぐに視覚的な調整が必要になる開発者は多いです。
@@ -283,8 +279,3 @@ C# からスタイルを切り替えるだけで、滑らかなアニメーシ�
 ## 結論
 
 **見出しを太字にする方法** と **斜体の適用方法**、さらに **太字と斜体を同時に適用** するテクニック、そして C# から **見出しのフォントウェイトをプログラム的に設定** する方法をすべて網羅しました。小さな HTML ページ、WinForms の WebView2 ホスト、そして数行の `ExecuteScriptAsync` 呼び出しだけで実現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

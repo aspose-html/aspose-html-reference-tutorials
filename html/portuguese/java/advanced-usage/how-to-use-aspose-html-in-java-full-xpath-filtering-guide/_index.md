@@ -68,10 +68,6 @@ title: Como iterar sobre NodeList em Java usando Aspose HTML
 url: /pt/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como iterar sobre NodeList em Java usando Aspose HTML
 
 Já se perguntou **como usar Aspose** para extrair dados de um catálogo HTML sem escrever um analisador personalizado? Você não está sozinho. A maioria dos desenvolvedores Java encontra dificuldades quando precisam consultar um arquivo HTML com XPath 3.1, especialmente quando o objetivo é **obter texto do elemento java** para nós específicos.  
@@ -300,11 +296,3 @@ Se você está curioso sobre **how to filter xml** além de valores numéricos, 
 - [Iterar Nodelist Java Ler Html Obter Src da Imagem](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Como usar Xpath em Java Ler Html e extrair texto](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Como usar Aspose Html em Java Guia completo de filtragem Xpath](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

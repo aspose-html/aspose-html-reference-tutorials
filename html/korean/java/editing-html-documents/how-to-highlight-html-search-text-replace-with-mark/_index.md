@@ -22,10 +22,6 @@ title: HTML 하이라이트 방법 – 텍스트 검색 및 <mark>로 교체
 url: /ko/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Highlight HTML – Search Text & Replace with `<mark>`
 
 특정 단어가 여러 번 나타날 때 **HTML을 강조하는 방법**을 궁금해 본 적 있나요? 문서 사이트, 블로그 엔진을 구축 중이거나 정적 페이지에서 브랜드 이름을 강조해야 할 수도 있습니다. 좋은 소식은 HTML에서 텍스트를 검색하고 결과를 `<mark>` 요소로 감싸기만 하면 꽤 간단합니다.
@@ -193,8 +189,3 @@ public class HighlightAspose {
 이러한 변형은 Aspose.HTML API와 일반 텍스트 처리 패턴에 대한 이해를 더욱 깊게 할 것입니다.
 
 문제가 발생하거나 추가 개선 아이디어가 있으면 아래에 댓글을 남겨 주세요. 즐거운 강조 작업 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

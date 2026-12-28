@@ -47,10 +47,6 @@ title: Skapa HTML-dokument med inbäddad JavaScript – Java-exempel
 url: /sv/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-dokument med inbäddad JavaScript – Java-exempel
 
 Har du någonsin behövt **create HTML document** från Java-kod och undrat hur du bäddar in JavaScript i den? I den här guiden visar vi dig exakt det, steg för steg, och du får ett fungerande script engine‑exempel som skriver ut det slutliga räknarvärdet.  
@@ -304,7 +300,6 @@ public class HtmlJsDemo {
           + "  document.getElementById('counter').innerHTML = i
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -312,8 +307,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa tomma HTML-dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Skapa HTML-dokument från sträng i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Spara HTML-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

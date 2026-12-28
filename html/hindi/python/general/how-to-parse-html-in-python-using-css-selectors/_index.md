@@ -32,10 +32,6 @@ title: Python में CSS चयनकर्ताओं का उपयो�
 url: /hi/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में CSS selectors का उपयोग करके HTML कैसे पार्स करें
 
 यदि आपको Python स्क्रिप्ट में **how to parse html** की आवश्यकता है, तो यह गाइड आपको बिल्कुल वही दिखाएगा। आप सीखेंगे कि HTML दस्तावेज़ को कैसे लोड करें, selector सिंटैक्स का उपयोग करके तत्वों को कैसे खोजें, और HTML से hyperlinks को कैसे निकालें बिना कोई कस्टम पार्सर लिखे।
@@ -216,8 +212,3 @@ if __name__ == "__main__":
 - [Python में HTML रिसोर्स हैंडलिंग कैसे कॉन्फ़िगर करें और HTML दस्तावेज़ लोड करें](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Python में HTML कैसे पार्स करें – पूर्ण गाइड](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [Python में HTML कैसे लोड करें – चरण‑दर‑चरण गाइड](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

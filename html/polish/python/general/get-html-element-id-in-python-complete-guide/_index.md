@@ -58,10 +58,6 @@ title: Pobierz ID elementu HTML w Pythonie – Kompletny przewodnik
 url: /pl/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz ID elementu HTML w Pythonie – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **pobrać ID elementu HTML w Pythonie**, ale nie byłeś pewien, jak wczytać surowe bajty jako dokument? W tym samouczku pokażemy, jak **konwertować bajty do HTML**, **pobrać element po ID** i **wyświetlić element HTML** przy użyciu biblioteki Aspose.HTML.  
@@ -254,8 +250,3 @@ Masz trudny fragment HTML, którego nie możesz sparsować? zostaw komentarz pon
 - [Dodaj element do ciała przy użyciu Aspose.HTML dla Javy z obserwatorem mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak konwertować HTML do JPEG przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

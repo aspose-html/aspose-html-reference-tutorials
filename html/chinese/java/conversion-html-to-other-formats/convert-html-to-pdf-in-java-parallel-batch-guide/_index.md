@@ -52,10 +52,6 @@ title: 在 Java 中将 HTML 转换为 PDF – 并行批处理指南
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 PDF（Java） – 并行批处理指南
 
 有没有想过如何在不让 CPU 负荷过高的情况下 **将 HTML 转换为 PDF（Java）**？也许你有一个装满报告、发票或营销页面的文件夹，需要快速将它们转换为 PDF。好消息是，你可以 **并行将多个 HTML 文件转换为 PDF**，从而比单线程循环节省数分钟的时间。
@@ -276,8 +272,3 @@ A: 支持。如果使用模块系统，只需在 `module-info.java` 中添加相
 
 **Q: What if I need to convert to other formats, like PNG?**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

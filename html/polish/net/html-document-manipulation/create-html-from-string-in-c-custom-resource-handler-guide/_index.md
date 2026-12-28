@@ -26,10 +26,6 @@ title: Tworzenie HTML z łańcucha znaków w C# – Przewodnik po niestandardowy
 url: /pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz HTML z ciągu znaków w C# – Przewodnik po niestandardowym obsługiwaniu zasobów
 
 Czy kiedykolwiek potrzebowałeś **create html from string** w aplikacji .NET, ale nie byłeś pewien, jak przechwycić wynik bez zapisywania tymczasowego pliku? Nie jesteś sam. W wielu scenariuszach automatyzacji będziesz chciał **convert html to string**, przekierować go bezpośrednio do bufora pamięci, a może **output html console** w celu debugowania.  
@@ -238,8 +234,3 @@ Omówiliśmy cały cykl przekształcania surowego fragmentu HTML w wypisywalny c
 Wypróbuj to w swoim następnym mikrousłudze, teście jednostkowym lub szybkim skrypcie. Wzorzec skaluje się, jest wydajny i utrzymuje kod w czystości.  
 
 Jeśli napotkasz problemy lub masz pomysły na rozszerzenia, zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

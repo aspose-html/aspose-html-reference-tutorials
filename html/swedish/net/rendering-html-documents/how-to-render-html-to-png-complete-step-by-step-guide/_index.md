@@ -22,10 +22,6 @@ title: Så renderar du HTML till PNG – Komplett steg‑för‑steg‑guide
 url: /sv/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så renderar du HTML till PNG – Komplett steg‑för‑steg‑guide
 
 Om du letar efter **how to render html** till en bild, har du kommit till rätt ställe. Oavsett om du behöver **convert webpage to image** för miniatyrer, arkivera en sida som PNG, eller generera förhandsvisningar för sociala medier i realtid, kan processen vara förvånansvärt enkel med rätt bibliotek.
@@ -224,8 +220,3 @@ Prova med dina egna URL:er, experimentera med olika dimensioner och kanske autom
 ---
 
 *Redo att ta nästa steg?* Hämta NuGet‑paketet, klistra in koden i ditt projekt och börja konvertera webbsidor till bilder redan idag. Om du stöter på problem, lämna gärna en kommentar – happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

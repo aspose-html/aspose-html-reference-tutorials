@@ -53,10 +53,6 @@ title: 문자열로부터 HTML을 생성하고 Markdown으로 내보내기 (Pyth
 url: /ko/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문자열에서 HTML 생성 및 Markdown으로 내보내기 (Python)
 
 문자열에서 **HTML을 생성**하고 그 다음 **HTML을 Markdown으로 변환**해야 하는 경우, 이 가이드는 전체 과정을 단계별로 안내합니다. 링크와 단락과 같은 어떤 기능이 포함될지 제어하면서 HTML을 Markdown으로 내보내는 방법을 배울 수 있습니다.
@@ -266,8 +262,3 @@ test_markdown_file(output_path)
 - [C#에서 문자열로 HTML 생성 – 사용자 정의 리소스 핸들러 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET에서 Aspose.HTML을 사용해 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

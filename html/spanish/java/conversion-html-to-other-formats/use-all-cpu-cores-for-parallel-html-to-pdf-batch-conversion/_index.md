@@ -31,10 +31,6 @@ title: Utiliza todos los núcleos de CPU para la conversión por lotes de HTML a
 url: /es/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usa todos los núcleos de CPU para la conversión por lotes de HTML‑a‑PDF en paralelo
 
 ¿Alguna vez te has preguntado cómo convertir HTML a PDF a una velocidad vertiginosa sin escribir un pool de hilos personalizado? El truco es **usar todos los núcleos de CPU** que tu máquina ofrece. En este tutorial recorreremos la conversión de varios archivos HTML a PDF en paralelo, usando Aspose.HTML para Java. Al final tendrás un programa listo para ejecutar que convierte por lotes archivos HTML aprovechando al máximo tu hardware.
@@ -188,8 +184,3 @@ Ahora tienes un programa Java compacto que **convierte por lotes HTML a PDF** mi
 Si encontraste algún problema, deja un comentario abajo. ¡Feliz conversión! 
 
 ![Diagram illustrating parallel batch conversion that uses all CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

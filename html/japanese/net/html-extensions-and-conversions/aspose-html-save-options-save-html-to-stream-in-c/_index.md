@@ -21,10 +21,6 @@ title: 'Aspose HTML 保存オプション: C# で HTML をストリームに保�
 url: /ja/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: C# で HTML をストリームに保存
 
 ファイルシステムに触れずに生成された HTML ドキュメントを取得したいとき、**Aspose HTML Save Options** が必要になったことはありませんか？ あなただけではありません。多くの Web 中心のアプリケーションでは、ユニットテストやネットワーク経由でマークアップを送信する場合、あるいは単に一時ファイルを避けるために、すべてをメモリ上に保持したいと考えます。  
@@ -222,8 +218,3 @@ class Program
 ここでは、**Aspose HTML Save Options** の完全なシナリオを順に解説しました。ドキュメントの作成、カスタムハンドラで出力をインターセプトし、**HTML をストリームに保存**、次に **HTML を文字列にレンダリング**、最後に **メモリから HTML を表示** します。この手法はすべて RAM 上で完結し、一時ファイルを排除し、テストや API 応答、またはオンザフライでマークアップが必要なあらゆる状況で優れた動作を示します。  
 次は何をすべきか？ ハンドラを拡張して CSS ファイルもキャプチャしたり、生成された文字列をそのまま Web API の HTTP 応答に流し込んでみてください。また、同じインメモリドキュメントから PDF を生成するために `PdfSaveOptions` を試すこともできます—Aspose ならその切り替えは簡単です。  
 質問やユニークなユースケースがありますか？ コメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

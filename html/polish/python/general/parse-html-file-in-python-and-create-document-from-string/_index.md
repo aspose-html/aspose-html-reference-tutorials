@@ -54,10 +54,6 @@ title: Parsuj plik HTML w Pythonie i utwórz dokument z ciągu znaków
 url: /pl/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza pliku HTML w Pythonie i tworzenie dokumentu z łańcucha
 
 Jeśli potrzebujesz **analizować plik HTML w Pythonie**, ten przewodnik pokaże Ci dokładnie, jak odczytać lokalny plik HTML, załadować dokument HTML z pliku oraz **utworzyć dokument HTML z łańcucha**. Niezależnie od tego, czy scrapujesz dane, testujesz szablony, czy generujesz dynamiczną zawartość, poniższe kroki dostarczają kompletną, gotową do uruchomienia rozwiązanie.
@@ -212,8 +208,6 @@ Teraz możesz wywołać `safe_load_html("index.html")` i otrzymać ten sam obiek
 
 Poniżej znajduje się samodzielny skrypt demonstrujący każdy omawiany krok. Zapisz go jako `html_demo.py` i uruchom `python html_demo.py`.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
@@ -221,8 +215,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Ładuj dokumenty HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Utwórz dokument HTML przy użyciu Aspose.HTML – przewodnik krok po kroku](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

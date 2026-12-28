@@ -66,10 +66,6 @@ title: Načíst HTML řetězec v C# – kompletní průvodce s vlastním handler
 url: /cs/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML řetězce v C# – kompletní průvodce s vlastním handlerem
 
 Pokud potřebujete **načíst html řetězec** v aplikaci C#, tento tutoriál vám přesně ukáže, jak to provést a jak **vytvořit vlastní handler** pro správu zdrojů. Také se naučíte **jak uložit htmldocument** pomocí **vlastní manipulace se zdroji**, takže každý obrázek, CSS soubor nebo skript bude zapsán přesně tam, kde chcete.
@@ -325,8 +321,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního resource handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvoření HTML ze řetězce v C# – Průvodce vlastním resource handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Jak zipovat HTML v C# – Uložit HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

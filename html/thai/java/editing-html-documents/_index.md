@@ -7,10 +7,6 @@ weight: 28
 url: /th/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแก้ไขเอกสาร HTML ใน Aspose.HTML สำหรับ Java
 
 ## การแนะนำ
@@ -89,10 +85,3 @@ CSS ภายนอกคือจุดที่พลังที่แท้�
 
 ### [วิธีเปิดลิงก์ในแท็บใหม่ด้วย Java](./how-to-open-links-in-a-new-tab-with-java/)
 เรียนรู้วิธีเปิดลิงก์ในแท็บใหม่โดยการแยกวิเคราะห์ HTML ด้วย Java ค้นหาลิงก์ภายนอกและเพิ่ม target="_blank
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

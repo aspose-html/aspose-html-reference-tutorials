@@ -57,10 +57,6 @@ title: fetch json javascript – HTML दस्तावेज़ बनान�
 url: /hi/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – जावा के साथ HTML दस्तावेज़ बनाने की पूरी गाइड
 
 क्या आप कभी सोचते रहे हैं कि सार्वजनिक API से **fetch json javascript** कैसे प्राप्त करें और परिणाम को सीधे जावा द्वारा उत्पन्न स्थैतिक HTML फ़ाइल में एम्बेड करें? आप अकेले नहीं हैं जो इस पर सिर खुजलाते हैं। कई प्रोजेक्ट्स में—जैसे तेज‑प्रोटोटाइप डैशबोर्ड या स्वचालित रिपोर्ट जेनरेटर—आपको JSON डेटा खींचना होता है और **display json html** बिना पूर्ण‑स्तरीय वेब सर्वर लॉन्च किए।
@@ -330,8 +326,3 @@ public class JsExecution {
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

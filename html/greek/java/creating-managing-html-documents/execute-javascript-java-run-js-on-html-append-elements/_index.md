@@ -24,10 +24,6 @@ title: Εκτέλεση JavaScript Java – Εκτέλεση JS σε HTML & Πρ
 url: /el/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση JavaScript Java – Εκτέλεση JS σε HTML & Προσθήκη Στοιχείων
 
 Έχετε ποτέ αναρωτηθεί πώς να **execute JavaScript Java** χωρίς να εκκινήσετε ένα πρόγραμμα περιήγησης; Ίσως έχετε μια αναφορά HTML που χρειάζεται να προσαρμόσετε άμεσα, ή απλώς θέλετε να προσθέσετε προγραμματιστικά μια ετικέτα `<p>` από το backend Java. Τα καλά νέα είναι ότι δεν χρειάζεστε μια βαριά μηχανή όπως το Node.js—η Aspose.HTML σας παρέχει ένα ελαφρύ `ScriptEngine` που εκτελεί JavaScript απευθείας πάνω σε ένα `HTMLDocument`.  
@@ -211,8 +207,3 @@ try {
 Αν είστε έτοιμοι να εξερευνήσετε περαιτέρω, δοκιμάστε τη φόρτωση ενός απομακρυσμένου URL, την τροποποίηση κλάσεων CSS, ή ακόμη και την αξιολόγηση ενός πλήρους εξωτερικού αρχείου script. Το ίδιο μοτίβο—φόρτωση → δέσμευση → αξιολόγηση → επαλήθευση—θα σας εξυπηρετήσει για οποιαδήποτε εργασία αυτοματοποίησης κεντρική στο DOM.  
 
 Έχετε περισσότερες ερωτήσεις σχετικά με **run js from java** ή χρειάζεστε βοήθεια για την κλιμάκωση αυτής της προσέγγισης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: HTML konvertálása PDF-be C#-vel – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/convert-html-to-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF‑be C#‑vel – Teljes útmutató
 
 Ha gyorsan **HTML‑t PDF‑be kell konvertálni**, az Aspose.HTML for .NET ezt egyszerűvé teszi. Ebben az útmutatóban megválaszoljuk azt is, hogy **hogyan lehet HTML‑t PDF‑be renderelni C#‑ban**, teljes kontrollal a renderelési beállítások felett, így nem maradsz tanácstalan.
@@ -254,8 +250,3 @@ Mi a következő? Próbáld ki:
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

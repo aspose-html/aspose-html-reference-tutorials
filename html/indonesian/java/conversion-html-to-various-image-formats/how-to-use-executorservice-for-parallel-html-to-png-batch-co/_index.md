@@ -23,10 +23,6 @@ title: Cara Menggunakan ExecutorService untuk Konversi Batch HTML ke PNG secara 
 url: /id/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan ExecutorService untuk Konversi Batch HTML‑ke‑PNG Paralel
 
 Pernah bertanya-tanya **bagaimana cara menggunakan ExecutorService** ketika Anda memiliki folder penuh halaman HTML yang harus diubah menjadi gambar PNG? Anda bukan satu-satunya—banyak pengembang mengalami hal ini ketika pipeline pelaporan web mereka terhenti pada loop konversi satu‑thread.  
@@ -223,8 +219,3 @@ Siap untuk tantangan berikutnya? Coba ganti `Converter.convert` dengan ekspor PD
 Selamat coding, dan semoga thread Anda selalu hidup! 
 
 ![diagram cara menggunakan executorservice](placeholder.png "Diagram yang menggambarkan alur kerja thread pool untuk konversi HTML‑ke‑PNG paralel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

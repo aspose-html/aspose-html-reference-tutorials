@@ -23,11 +23,6 @@ title: Thực thi JavaScript bất đồng bộ trong Java – Hướng dẫn ch
 url: /vi/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực thi async javascript trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **execute async javascript** từ một ứng dụng Java nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi cố gắng kết nối Java phía máy chủ với các script phía client. Tin tốt là với Aspose.HTML bạn có thể chạy một cuộc gọi `fetch` đầy đủ, đọc một tệp JSON cục bộ, và nhận kết quả trở lại mã Java của bạn—không cần trình duyệt.
@@ -235,8 +230,3 @@ Tiếp theo, bạn có thể khám phá:
 Tất cả các mở rộng này vẫn xoay quanh các ý tưởng cốt lõi: tải HTML, đọc JSON, và chạy JavaScript fetch—vì vậy bạn đã sẵn sàng cho các thí nghiệm sâu hơn.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 在HTML中使用C#组合粗体和斜体 – 完整指南
 url: /zh/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 中使用 C# 合并粗体和斜体 – 完整指南
 
 是否曾经需要在 HTML 代码片段中 **合并粗体和斜体**，但不确定如何以编程方式实现？你并不是唯一遇到这种情况的人——许多开发者在生成动态邮件或报告时都会碰到这个难题。好消息是，只需几行 C# 代码和 Aspose.HTML 库，你就可以对任何文档应用组合的粗体‑斜体字体样式，然后 **保存修改后的 HTML** 以供后续使用。
@@ -188,8 +184,3 @@ class Program
 接下来可以做什么？尝试使用其他 `WebFontStyle` 值——`Underline`、`StrikeThrough`，或自定义 CSS 类，来扩展你的样式工具箱。你也可以探索 Aspose.HTML 的图像处理或 PDF 转换功能，将同一份带样式的文档即时转换为 PDF。
 
 有问题或遇到棘手的边缘情况？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: HTML konvertálása PDF-re az Aspose.HTML segítségével Pythonban
 url: /hu/python/general/how-to-convert-html-to-pdf-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t PDF-re az Aspose.HTML segítségével Pythonban
 
 Ha egy Python projektben **HTML-t PDF-re kell konvertálni**, ez az útmutató pontos lépéseket mutat. Az Aspose.HTML segítségével egyetlen metódushívással generálhat PDF-et HTML-ből, ezzel kiküszöbölve a külső eszközök vagy összetett folyamatok szükségességét.
@@ -201,8 +197,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [.NET‑ben HTML PDF-re konvertálása Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

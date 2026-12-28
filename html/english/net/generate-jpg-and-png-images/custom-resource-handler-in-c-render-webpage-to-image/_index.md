@@ -54,10 +54,6 @@ title: Custom Resource Handler in C# – Render Webpage to Image
 url: /net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler in C# – Render Webpage to Image
 
 Ever wondered how to **custom resource handler** your way to a perfect screenshot of any site? You're not the only one. Capturing a webpage screenshot programmatically can feel like chasing a moving target, especially when you need the images and fonts saved exactly where you want them.
@@ -236,14 +232,8 @@ What’s next? Try experimenting with:
 
 Feel free to drop a comment if you hit a snag or discover a clever tweak. Happy coding, and may your screenshots always be pixel‑perfect!
 
-
 ## Related Tutorials
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

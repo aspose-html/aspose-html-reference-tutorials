@@ -49,10 +49,6 @@ title: Convert HTML to PDF with Aspose HTML for Java – Full Guide
 url: /java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF with Aspose HTML for Java – Complete Tutorial
 
 Ever needed to **convert HTML to PDF** but felt stuck on the details? You're not the only one—many developers hit the same roadblock when they want a reliable, production‑ready PDF from web content. The good news? With Aspose HTML for Java you can do it in a handful of lines, and you’ll also learn how to **activate smart shrinking**, **set PDF background color**, and even create a **white background PDF** for pristine printing.
@@ -249,17 +245,10 @@ We’ve just walked through how to **convert HTML to PDF** using Aspose HTML f
 
 Ready for the next step? Try adding headers and footers, embedding fonts, or generating PDFs from dynamic HTML templates. You might also explore the **Aspose.PDF for Java**
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية تقييد الموارد المتداخلة باستخدام 
 url: /ar/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حد للموارد المتداخلة باستخدام Aspose.HTML للبايثون
 
 إذا كنت بحاجة إلى **تحديد حد للموارد المتداخلة** أثناء تحميل صفحة HTML كبيرة، يوضح لك هذا الدليل طريقة موثوقة لإيقاف التكرار العميق باستخدام Aspose.HTML للبايثون. من خلال تكوين `ResourceHandlingOptions` يمكنك منع المحلل من مطاردة الإطارات المتكررة، أو الـ iframes، أو استيرادات CSS التي قد تستهلك الذاكرة بشكل مفرط.
@@ -197,8 +193,3 @@ Applied nesting limit: 5
 أنت الآن تعرف كيف **تحدد حدًا للموارد المتداخلة** عند تحميل HTML باستخدام Aspose.HTML للبايثون. بإنشاء كائن `ResourceHandlingOptions`، وضبط `max_handling_depth`، وتمريره إلى `HTMLDocument`، تحمي تطبيقك من التكرار غير المتحكم فيه مع الاستمرار في معالجة الموارد التي تحتاجها. عدّل العمق ليتناسب مع متطلبات الأداء والكمال الخاصة بك، وادمج هذه التقنية مع ميزات Aspose.HTML الأخرى لإنشاء خطوط معالجة HTML متكاملة.
 
 هل أنت مستعد لمعالجة المزيد من ملفات HTML؟ جرّب تجربة `ResourceLoadingMode` للتحكم في طريقة جلب الصور والسكريبتات، أو اربط المستند المحمَّل بواجهة برمجة تحويل PDF لإنشاء تقارير آلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

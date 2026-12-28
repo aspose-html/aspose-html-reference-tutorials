@@ -35,10 +35,6 @@ title: Aspose.HTML के साथ C# में HTML को ZIP के रू�
 url: /hi/net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save HTML as ZIP with Aspose.HTML in C#
 
 यदि आपको **HTML को ZIP के रूप में सहेजना** है किसी .NET एप्लिकेशन में, तो यह गाइड Aspose.HTML का उपयोग करके एक पूर्ण, इन‑मेमोरी समाधान दिखाता है। चाहे आप वेब‑से‑PDF सेवा बना रहे हों, ई‑मेल टेम्प्लेट को आर्काइव कर रहे हों, या डाउनलोड के लिए स्थैतिक एसेट्स तैयार कर रहे हों, आप देखेंगे कि **HTML को ZIP में कैसे बदलें** बिना डिस्क पर अस्थायी फ़ाइलें लिखे।
@@ -225,8 +221,3 @@ class Program
 - [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Zip HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo generar una miniatura a partir de HTML – Guía de Java
 url: /es/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar una miniatura a partir de HTML – Guía Java
 
 ¿Alguna vez necesitaste **generar miniaturas** a partir de una página HTML en Java pero no sabías por dónde empezar? No eres el único. Ya sea que estés construyendo un servicio de vista previa para un CMS o necesites capturas rápidas para pruebas automatizadas, convertir HTML en una miniatura PNG es un problema común.
@@ -206,8 +202,3 @@ Hemos cubierto **cómo generar miniaturas** a partir de un archivo HTML en Java,
 ¿Listo para el siguiente paso? Prueba a experimentar con diferentes `ImageSaveOptions` (como color de fondo o nivel de compresión), o integra el pool en un endpoint REST que acepte HTML sin procesar y devuelva una miniatura al instante. El cielo es el límite una vez que domines lo básico.
 
 ¡Feliz codificación, y que tus miniaturas siempre sean nítidas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

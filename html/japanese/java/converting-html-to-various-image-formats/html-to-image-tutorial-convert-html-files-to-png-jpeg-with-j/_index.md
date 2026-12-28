@@ -29,10 +29,6 @@ title: HTMLから画像へのチュートリアル – JavaでHTMLファイル�
 url: /ja/java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – Turning HTML Pages into PNG or JPEG Images in Java
 
 HTML を画像に変換するチュートリアルを見て、例が中途半端に感じたことはありませんか？レポートにウェブサイトのスナップショットを埋め込みたい、ギャラリー用のサムネイルを生成したい、というケースで、明確なエンドツーエンドのガイドが見つからないこともあるでしょう。**朗報です:** この記事では、**HTML を PNG に変換**し、**カスタム圧縮で HTML を PNG として保存**し、さらに **JPEG に変換**して **JPEG の品質を設定**する完全な実装例をステップバイステップで紹介します。
@@ -239,8 +235,3 @@ JPEG saved: YOUR_DIRECTORY/sample.jpg (37,105 bytes)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

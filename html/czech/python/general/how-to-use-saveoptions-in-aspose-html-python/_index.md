@@ -49,10 +49,6 @@ title: Jak použít SaveOptions v Aspose.HTML (Python)
 url: /cs/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat SaveOptions v Aspose.HTML (Python)
 
 Jak používat SaveOptions v Aspose.HTML pro Python je otázka, kterou si klade mnoho vývojářů při práci s obrovskými HTML soubory. Pokud potřebujete **převést velkou HTML stránku** a zároveň mít pevnou kontrolu nad **aplikací správy zdrojů**, jste na správném místě.  
@@ -230,7 +226,6 @@ Otevřete zpracovaný soubor; uvidíte úspornější stránku, která stále vy
 
 Nyní máte pevné pochopení **jak používat SaveOptions** v Aspose.HTML
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -238,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak převést HTML do MHTML s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Jak použít Aspose k renderování HTML do PNG – Krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

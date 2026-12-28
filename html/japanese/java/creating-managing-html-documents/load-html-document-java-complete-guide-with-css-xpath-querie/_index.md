@@ -42,10 +42,6 @@ title: JavaでHTMLドキュメントをロードする – CSSとXPathクエリ�
 url: /ja/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLドキュメントをJavaでロードする – CSS と XPath クエリの完全ガイド
 
 Ever needed to **load HTML document java** but weren't sure which API would give you both CSS‑selector power and XPath flexibility? You're not alone. In many projects—scrapers, report generators, or simple content validators—getting a DOM you can query feels like the first big hurdle.  
@@ -253,7 +249,6 @@ HTML が異なる場合は、実際にマッチしたリンクや段落に応じ
 
 ![HTMLドキュメントをJavaでロードする例](/images/load-html-document-java.png "HTMLドキュメントをJavaでロードする図")
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装を検討したりする際に役立ちます。
@@ -261,8 +256,3 @@ HTML が異なる場合は、実際にマッチしたリンクや段落に応じ
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan hozhatunk létre Aspose sandbox java – teljes útmutató
 url: /hu/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre Aspose sandbox Java – teljes útmutató
 
 Valaha szükséged volt **Aspose HTML sandbox létrehozására**, de nem tudtad, hogyan tartsd elkülönítve a betöltött oldalt a fő JVM‑edtől? Lehet, hogy web‑scrapert, tesztelési keretrendszert építesz, vagy egyszerűen csak távoli oldalakat szeretnél kipróbálni anélkül, hogy mellékhatásokkal kellene számolnod. Ebben az útmutatóban pontosan ezt fogjuk végigvezetni, és megmutatjuk, hogyan **retrieve page title java**-t hajthatsz végre a sandboxon belül.  
@@ -256,11 +252,3 @@ V: Igen. A dokumentum betöltése után hívd meg a `document.save("snapshot.png
 - [Hogyan használjuk a sandboxot HTML‑ról PDF‑re Java lépésről‑lépésre útmutató](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [PDF létrehozása HTML‑ből az Aspose.HTML for Java segítségével – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Java‑ban a szkript végrehajtás engedélyezése – Teljes Aspose HTML útmutató](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

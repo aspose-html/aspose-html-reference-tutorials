@@ -80,10 +80,6 @@ title: जावा में मार्कडाउन से पीडीए
 url: /hi/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन से PDF बनाना – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **मार्कडाउन से PDF कैसे बनाएं** जावा का उपयोग करके? इस ट्यूटोरियल में हम एक साफ़, एंड‑टू‑एंड समाधान के माध्यम से चलेंगे जो *मार्कडाउन फ़ाइल* को एक पॉलिश्ड PDF दस्तावेज़ में बदल देता है। चाहे आप डॉक्यूमेंटेशन जेनरेटर बना रहे हों या रिपोर्ट्स को PDF के रूप में शिप करना चाहते हों, **मार्कडाउन को PDF में बदलना** एक उपयोगी कौशल है जो जल्दी ही काम आता है।
@@ -238,8 +234,3 @@ PdfConversionOptions pdfOptions = new PdfConversionOptions()
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

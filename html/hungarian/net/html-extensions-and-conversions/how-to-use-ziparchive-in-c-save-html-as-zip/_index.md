@@ -24,10 +24,6 @@ title: Hogyan használjuk a ZipArchive-et C#-ban – HTML mentése ZIP-be
 url: /hu/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a ZipArchive-et C#-ban – HTML mentése ZIP-be
 
 Gondolkodtál már azon, hogyan használjuk a ZipArchive-et C#-ban, amikor egy HTML oldalt képekkel, CSS-sel és betűtípusokkal kell szállítani? Nem vagy egyedül. Sok web‑to‑desktop helyzetben a legegyszerűbb módja egy teljes oldal áthelyezésének, ha mindent egy ZIP fájlba csomagolunk.  
@@ -249,8 +245,3 @@ Most bemutattuk, **hogyan használjuk a ZipArchive-et** a **HTML ZIP-be mentés�
 Most már beépítheted ezt a mintát web‑to‑desktop exporterekbe, offline dokumentációgenerátorokba, vagy bármely olyan helyzetbe, ahol egy HTML oldal csomagolása a hozzá tartozó eszközökkel szükséges.  
 
 Szeretnél továbbmenni? Próbáld meg több HTML oldalt egyetlen archívumba tömöríteni, vagy adj hozzá egy manifest fájlt, amely felsorolja az összes bejegyzést. Ezen felül felfedezheted a encrypting the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

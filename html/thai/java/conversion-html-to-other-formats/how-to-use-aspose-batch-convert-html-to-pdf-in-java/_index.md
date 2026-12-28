@@ -22,10 +22,6 @@ title: วิธีใช้ Aspose – แปลง HTML เป็น PDF แ�
 url: /th/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose – แปลง HTML เป็น PDF เป็นชุดใน Java
 
 เคยสงสัย **how to use Aspose** ว่าจะเปลี่ยนโฟลเดอร์ที่เต็มไปด้วยหน้า HTML ให้เป็น PDF โดยไม่ต้องทำอะไรกับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพวกเขาต้องสร้างรายงาน ใบแจ้งหนี้ หรือการเก็บเว็บแบบสถิตแบบเรียลไทม์ ข่าวดีคือ? ด้วย **Aspose HTML Converter** คุณสามารถ **convert HTML to PDF** ในการดำเนินการแบบชุดเดียวที่มีประสิทธิภาพ
@@ -233,8 +229,3 @@ All conversions completed successfully.
 - ใช้ **aspose html converter** เพื่อแปลงรูปแบบอื่นเช่น **DOCX** หรือ **PNG**.
 
 ลองทำดู ปรับจำนวน thread แล้วสังเกตเวลาการแปลงที่ลดลง หากมีคำถามเกี่ยวกับ **how to convert HTML PDF** ในสภาพแวดล้อมอื่น ๆ ทิ้งคอมเมนต์ไว้ด้านล่าง แล้วขอให้เขียนโค้ดสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

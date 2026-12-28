@@ -23,10 +23,6 @@ title: إنشاء مستند HTML C# – تحويل HTML إلى PNG
 url: /ar/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML C# – تحويل HTML إلى PNG
 
 هل احتجت يومًا إلى **create HTML document C#** وتحويله فورًا إلى صورة PNG؟ ربما تكون تبني أداة تقارير تحتاج إلى معاينات مصغرة، أو تريد مجرد طريقة سريعة لإنشاء رسومات من العلامات. في أي حال، أنت في المكان الصحيح. في هذا الدرس سنستعرض مثالًا كاملًا جاهزًا للتنفيذ **creates an HTML document C#**، يضيف تنسيقًا لفقرة، و**renders HTML to PNG** باستخدام Aspose.HTML.
@@ -209,8 +205,3 @@ class FontStyleDemo
 أنت الآن تعرف كيف **create HTML document C#**، تنسق العناصر، وت **render HTML to PNG** باستخدام Aspose.HTML. يغطي الكود الكامل أعلاه سير عمل **convert HTML to image** بالكامل، من إنشاء المستند إلى حفظ ملف PNG. لا تتردد في تجربة الخطوط، الألوان، وتعديلات التخطيط—فحدود الإبداع هي خيالك فقط.
 
 برمجة سعيدة، ولتكن لقطات الشاشة دائمًا ذات دقة مثالية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách lưu HTML bằng Aspose – Hướng dẫn đầy đủ C#
 url: /vi/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML với Aspose – Hướng Dẫn Đầy Đủ C#
 
 **Cách lưu HTML** là một nhiệm vụ phổ biến khi bạn cần lưu trữ một trang web, đưa nó vào một dịch vụ khác, hoặc chỉ đơn giản là kiểm tra các tài nguyên của nó ở chế độ ngoại tuyến. Bạn đã bao giờ tự hỏi làm sao tải HTML từ URL, sử dụng Aspose, và ghi HTML vào stream mà không cần tạo các tệp tạm thời chưa? Trong tutorial này, chúng ta sẽ đi qua một giải pháp thực tế, từ đầu đến cuối, thực hiện đúng những gì trên.
@@ -248,8 +244,3 @@ Chạy nó, và bạn sẽ thấy toàn bộ gói HTML được in ra console. T
 ## Kết Luận
 
 Chúng ta vừa trình bày **cách lưu HTML** bằng API mạnh mẽ của Aspose, khám phá các chi tiết của **load html from url**, giải thích **cách sử dụng Aspose** để xử lý tài nguyên, và cho thấy cách sạch sẽ để **write HTML to stream**. Cách tiếp cận này nhẹ, không cần tệp tạm, và có thể được điều chỉnh cho các hàm cloud, job nền,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

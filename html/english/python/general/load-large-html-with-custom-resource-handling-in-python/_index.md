@@ -30,10 +30,6 @@ title: Load large HTML with custom resource handling in Python
 url: /python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load large HTML with custom resource handling in Python
 
 If you need to **load large HTML** files in Python, this guide shows how to do it with Aspose.HTML. Using **custom resource handling** you can limit nested resource depth, keep memory consumption predictable, and avoid endless recursion when a page references many external assets.
@@ -222,17 +218,10 @@ You now know how to **load large HTML** files in Python while applying **custom 
 
 Happy coding, and enjoy the performance gains from precise **custom resource handling**!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Aspose.HTML for Python 中套用授權
 url: /zh-hant/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中套用授權
 
 如果您需要在 Aspose.HTML for Python 中 **套用授權**，本指南將提供完整、可直接執行的解決方案。閱讀前兩句後，您將確切了解如何設定授權路徑，使程式庫在非試用模式下正常運作。
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose HTML 將 HTML 轉換為 PDF – 非同步 Java 指南](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

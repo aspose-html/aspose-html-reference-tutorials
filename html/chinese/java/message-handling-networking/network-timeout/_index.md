@@ -8,16 +8,6 @@ url: /zh/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时
 
 ## 介绍
@@ -134,10 +124,3 @@ A: 您可以在 [here](https://purchase.aspose.com/temporary-license/) 申请用
 **最后更新：** 2026-02-23  
 **测试环境：** Aspose.HTML for Java 23.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

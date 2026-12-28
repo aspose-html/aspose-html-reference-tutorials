@@ -21,10 +21,6 @@ title: JavaでHTMLを解析する方法 – HTML記事からテキストを抽�
 url: /ja/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLを解析する方法 – HTML記事からテキストを抽出する
 
 データパイプラインや迅速なコンテンツ監査のために生の記事テキストが必要なとき、**HTMLを解析する方法**を考えたことはありませんか？ あなただけではありません—開発者は常に、HTMLファイルを読み取り、メイン記事を抽出し、プレーンテキストに変換しようとして壁にぶつかっています。  
@@ -241,8 +237,3 @@ Javaで**HTMLを解析する方法**、**HTMLからテキストを抽出する�
 **read html file java** に関するさらなる質問や、ソリューションのスケールアップ支援が必要な場合は、下のコメント欄にご投稿ください。Happy parsing! 
 
 ![コンソール出力のスクリーンショット – 抽出された記事テキスト（HTML解析方法）](/images/parse-html-console.png "HTMLを解析する方法 – コンソール出力例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

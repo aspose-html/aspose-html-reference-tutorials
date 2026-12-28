@@ -23,10 +23,6 @@ title: محدد الاستعلام للعنصر div بالصف – كيفية ا
 url: /ar/java/css-html-form-editing/query-selector-div-class-how-to-select-a-div-by-class-and-ge/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # query selector div class – دليل Java الكامل
 
 هل تساءلت يومًا كيف تقوم بـ **query selector div class** في Java دون أن تشد شعرك؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى *select element by class* ثم قراءة القيم النهائية للـ CSS مثل لون النص. الخبر السار؟ مع Aspose.HTML for Java العملية بأكملها سهلة كقطعة من الكعك.
@@ -220,8 +216,3 @@ for (int i = 0; i < allHighlights.getLength(); i++) {
 إتقان نمط **query selector div class** يفتح لك الكثير من الإمكانيات عندما تحتاج إلى فحص أو تحويل HTML برمجيًا. سواء كنت تبني زاحفًا، أداة اختبار UI، أو مولد بريد إلكتروني ديناميكي، فإن القدرة على **get element computed style** و **retrieve text color** (أو أي خاصية أخرى) تمنحك تحكمًا دقيقًا دون الحاجة إلى متصفح.
 
 جرّب الكود، عدّل الـ CSS، وشاهد وحدة التحكم تكشف عن الألوان الدقيقة التي يستخدمها موقعك. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

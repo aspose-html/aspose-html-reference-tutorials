@@ -34,10 +34,6 @@ url: /fr/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un gestionnaire de schéma personnalisé avec Aspose.HTML pour Java
 
 ## Introduction
@@ -180,11 +176,3 @@ A: Vous pouvez accéder au support en visitant le forum Aspose dédié à HTML [
 - [Filtre de schéma personnalisé et gestion des messages dans Aspose.HTML pour Java](/html/java/custom-schema-message-handling/)
 - [Comment filtrer le HTML en utilisant le filtre de schéma personnalisé (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Gestion des messages et réseau dans Aspose.HTML pour Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

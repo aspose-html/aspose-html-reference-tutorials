@@ -55,10 +55,6 @@ url: /cs/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit časový limit pro převod html na png v Aspose.HTML pro Java Runtime Service
 
 ## Úvod
@@ -187,15 +183,8 @@ A: Samozřejmě – změňte argument `TimeSpan.fromSeconds()` na libovolný lim
 **Q: Kde mohu najít pomoc, pokud narazím na problémy?**  
 A: Navštivte [forum Aspose.HTML](https://forum.aspose.com/c/html/29) pro komunitní a personální podporu.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořte HTML soubor Java a nastavte síťovou službu (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Jak nastavit časový limit – Správa síťového časového limitu v Aspose.HTML pro Java](/html/java/message-handling-networking/network-timeout/)
 - [Převod HTML na PNG s Aspose.HTML pro Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

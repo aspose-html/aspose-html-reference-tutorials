@@ -51,10 +51,6 @@ title: Hogyan válasszunk ki elemeket osztály szerint Java-ban a querySelectorA
 url: /hu/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan válasszunk ki elemeket osztály szerint Java-ban a querySelectorAll használatával
 
 Ha Java-ban HTML-fájlt dolgozol fel, és **osztály szerint kell elemeket kiválasztani**, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Megtanulod, hogyan olvass HTML-t fájlból, használod a `querySelectorAll`-t külső linkek megtalálásához, és biztonságosan iterálod a kapott `NodeList`-et.
@@ -247,8 +243,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan kérdezzünk le HTML-t Java-ban – Elek kiválasztása, szűrés attribútum szerint, és szöveg lekérése](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [NodeList iterálása Java-ban – HTML beolvasása és kép src lekérése](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

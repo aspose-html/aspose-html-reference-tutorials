@@ -53,10 +53,6 @@ title: Render HTML to Image in Java – Complete Aspose.HTML Guide
 url: /java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image in Java – Complete Aspose.HTML Guide
 
 Ever needed to **render HTML to image** but weren’t sure which Java library could do it without a browser? You’re not alone. In many projects—think automated screenshot services, email thumbnail generators, or PDF‑first workflows—turning a live webpage into a PNG is a daily requirement.  
@@ -208,17 +204,10 @@ From here you might explore:
 
 Give it a spin, tweak the viewport, play with DPI, and you’ll quickly see why this approach is the go‑to solution for developers needing reliable, headless HTML rendering. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

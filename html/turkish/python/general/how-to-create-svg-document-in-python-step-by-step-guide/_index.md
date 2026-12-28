@@ -35,10 +35,6 @@ title: Python'da SVG belgesi nasıl oluşturulur – adım adım rehber
 url: /tr/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da SVG belgesi nasıl oluşturulur – adım‑adım rehber
 
 Programlı bir şekilde **SVG belgesi oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Basit bir vektör grafiği oluşturan, SVG görüntüsünü dışa aktaran ve SVG dosyasını diske kaydeden eksiksiz, çalıştırılabilir bir örnek elde edeceksiniz.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML for Java'da SVG Belgelerini Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Aspose.HTML for Java'da SVG Belgesini Kaydetme](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG'yi Dönüştürme – Aspose HTML Dönüştürücü Kullanarak Tam Kılavuz](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

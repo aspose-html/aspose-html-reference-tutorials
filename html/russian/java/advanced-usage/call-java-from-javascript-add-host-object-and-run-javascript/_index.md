@@ -52,10 +52,6 @@ title: Вызов java из javascript – добавить host object и вы�
 url: /ru/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вызов java из javascript – добавление хост‑объекта и выполнение javascript в java
 
 Когда‑нибудь нужно **вызвать java из javascript** внутри Java‑приложения? Возможно, вы создаёте динамический HTML‑отчётный движок или просто хотите предоставить скрипту, которым управляете, доступ к Java‑логгеру. В этом руководстве вы увидите, как добавить хост‑объект, выполнить JavaScript в Java и даже **логировать из JavaScript** обратно в JVM — все это с помощью Aspose.HTML.
@@ -314,11 +310,6 @@ A: Любой внешний скрипт следует считать недо
 **Тестировано с:** Aspose.HTML for Java 23.10  
 **Автор:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -332,11 +323,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [How To Sandbox Javascript Complete Aspose Html Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

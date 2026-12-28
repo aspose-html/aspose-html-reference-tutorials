@@ -49,10 +49,6 @@ title: Vytvořte SVG dokument – Kompletní průvodce vkládáním, ukládání
 url: /cs/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření SVG dokumentu – Kompletní průvodce vkládáním, ukládáním a extrahováním SVG
 
 Už jste se někdy zamýšleli, jak **programově vytvořit SVG dokument** bez otevření grafického editoru? Nejste v tom sami. Ať už potřebujete dynamické logo pro webovou aplikaci nebo rychlý graf pro zprávu, generování SVG za běhu vám může ušetřit hodiny ruční práce. V tomto tutoriálu projdeme vytvoření SVG dokumentu, vložení tohoto SVG do HTML stránky, uložení SVG souboru a nakonec extrahování SVG zpět – vše pomocí Aspose.HTML pro Python.
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

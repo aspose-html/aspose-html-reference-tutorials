@@ -22,10 +22,6 @@ title: HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi
 
 Üçüncü taraf araçlarıyla uğraşmadan **HTML'yi ZIP olarak kaydetmeyi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir web sayfasının—görseller, CSS ve betikler dahil—tam bir arşivini oluşturması gerektiğinde, bunu gönderebilir, depolayabilir veya daha sonra analiz edebilir. İyi haber? Aspose.HTML ile bunu programlı olarak yapabilirsiniz ve sır, **özel bir kaynak işleyicisi** sayesinde her indirilen varlığı doğrudan bir ZIP girdisine yazmasıdır.
@@ -215,8 +211,3 @@ Artık **HTML'yi ZIP olarak kaydetmek** için **özel bir kaynak işleyicisi** k
 Sırada ne var? `FileStream` yerine bir `MemoryStream` kullanarak ZIP'i doğrudan bir ASP.NET Core API uç noktasından döndürmeyi deneyin. Ya da çıkarılan CSS'i sonradan işleyin—belki arşivi saklamadan önce bir küçültücü çalıştırın. Olanaklar neredeyse sınırsızdır ve temel kavram aynı kalır: Aspose.HTML'in indirmesine izin verin ve işleyicinizin yazmasına izin verin.
 
 Herhangi bir sorunla karşılaşırsanız, uyarılar için konsol çıktısını kontrol edin ve yukarıdaki ipuçlarını aklınızda tutun. İyi arşivleme! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: โหลดสตริง HTML ใน C# – คู่มือฉบ�
 url: /th/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดสตริง HTML ใน C# – คู่มือเต็มพร้อมตัวจัดการแบบกำหนดเอง
 
 หากคุณต้องการ **load html string** ในแอปพลิเคชัน C# นี้ คู่มือจะสาธิตให้คุณเห็นขั้นตอนอย่างละเอียดและวิธี **create custom handler** สำหรับการจัดการทรัพยากร คุณยังจะได้เรียนรู้ **how to save htmldocument** ด้วย **custom resource handling** เพื่อให้ภาพ, ไฟล์ CSS หรือสคริปต์ทั้งหมดถูกเขียนลงในตำแหน่งที่คุณต้องการอย่างแม่นยำ
@@ -324,8 +320,3 @@ Console.WriteLine(resultHtml);
 - [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วยตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [สร้าง HTML จากสตริงใน C# – คู่มือตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

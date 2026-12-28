@@ -56,10 +56,6 @@ title: Как ограничить рекурсию при обработке HT
 url: /ru/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить рекурсию при обработке HTML – Полное руководство
 
 Когда‑нибудь задумывались **как ограничить рекурсию**, разбирая огромный HTML‑файл? Скорее всего, вы столкнулись с ошибкой переполнения стека или ваш скрипт просто завис навсегда, потому что ресурс постоянно подгружает новые ресурсы. Короче говоря, неконтролируемая глубина рекурсии может превратить простую трансформацию в кошмар.  
@@ -252,8 +248,3 @@ if __name__ == "__main__":
 
 - [Как упаковать HTML в ZIP на C# – Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Как отрендерить HTML в PNG – Полное руководство на C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

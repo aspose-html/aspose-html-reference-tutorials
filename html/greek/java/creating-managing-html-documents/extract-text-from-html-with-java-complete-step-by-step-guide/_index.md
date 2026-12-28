@@ -23,10 +23,6 @@ title: Εξαγωγή κειμένου από HTML με Java – Πλήρης Ο
 url: /el/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από HTML – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από HTML** αλλά δεν ήξερες ποιο API να επιλέξεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές Java κοιτάζουν ένα τεράστιο `<div>` και αναρωτιούνται πώς να πάρουν μόνο τις αναγνώσιμες λέξεις, ειδικά όταν το έγγραφο είναι σελίδωση.  
@@ -205,8 +201,3 @@ System.out.println(allText);
 Δοκιμάστε το, ρυθμίστε τις ρυθμίσεις, και αφήστε το αποδοθέν κείμενο να ενσωματωθεί στο επόμενο μεγάλο σας έργο.
 
 Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

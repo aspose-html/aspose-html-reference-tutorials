@@ -62,10 +62,6 @@ title: SVG-Dokument erstellen – Kreis hinzufügen und als SVG speichern
 url: /de/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-Dokument erstellen – Kreis hinzufügen und als SVG speichern
 
 Haben Sie jemals **ein SVG-Dokument** aus Code erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen an diese Grenze, wenn sie das erste Mal mit Vektorgrafiken experimentieren. In diesem Tutorial gehen wir ein kleines, eigenständiges Beispiel durch, das zeigt, wie man **einen Kreis zu SVG hinzufügt**, dann **die SVG‑Datei speichert**, sodass Sie **die Grafik als SVG exportieren** können, um sie im Web oder in Design‑Tools zu verwenden.
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [SVG-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 建立 HTML 文件（C#）– 渲染為 PNG（粗斜體字型）
 url: /zh-hant/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 文件 C# – 以粗斜體字型渲染為 PNG
 
 有沒有想過如何 **create HTML document C#** 並立即取得 PNG？你並非唯一有此需求的人。許多開發者在需要 **render HTML to PNG** 以製作電郵縮圖、報表儀表板，或僅僅是快速預覽時，常會卡關。  
@@ -158,8 +154,3 @@ class FontStyleDemo
 接下來可以做什麼？試著將 `<div>` 換成完整的 HTML 頁面，或測試不同的 `DpiX/DpiY` 值以取得高解析度輸出，甚至將程式碼掛接到 ASP.NET 端點，即時回傳 PNG。可能性幾乎無限。
 
 如果遇到任何問題或有擴充想法，歡迎在下方留言。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

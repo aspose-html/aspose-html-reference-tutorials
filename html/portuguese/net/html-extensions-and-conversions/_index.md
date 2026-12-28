@@ -7,12 +7,7 @@ weight: 20
 url: /pt/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extensões e conversões HTML
-
 
 Você está ansioso para aprimorar suas habilidades de desenvolvimento web e desbloquear o poder das extensões e conversões HTML? Não procure mais! Neste guia abrangente, vamos nos aprofundar no mundo dos tutoriais de extensões e conversões HTML usando Aspose.HTML para .NET.
 
@@ -37,7 +32,6 @@ Você está pronto para começar? Os tutoriais do Aspose.HTML para .NET atendem 
 Aspose.HTML para .NET não é apenas uma biblioteca; é um divisor de águas no mundo do desenvolvimento web. Ele oferece uma ampla gama de recursos e ferramentas que simplificam suas tarefas relacionadas a HTML. Ao final desses tutoriais, você estará equipado com o conhecimento e as habilidades para maximizar o potencial do Aspose.HTML para .NET.
 
 ## Tutoriais de extensões e conversões HTML
-
 
 ### [Converter HTML para PDF no .NET com Aspose.HTML](./convert-html-to-pdf/)
 Converta HTML para PDF sem esforço com Aspose.HTML para .NET. Siga nosso guia passo a passo e libere o poder da conversão de HTML para PDF.
@@ -348,9 +342,3 @@ Salve HTML como zip com Aspose.HTML em C#. Aprenda a gerar zip a partir de HTML 
 Concluindo, extensões e conversões HTML são elementos essenciais do desenvolvimento web moderno. O Aspose.HTML para .NET simplifica o processo e o torna acessível a desenvolvedores de todos os níveis. Ao seguir nossos tutoriais, você estará no caminho certo para se tornar um desenvolvedor web proficiente com um amplo conjunto de habilidades.
 
 Então, o que você está esperando? Vamos embarcar nessa jornada emocionante para explorar extensões e conversões HTML usando Aspose.HTML para .NET. Seus projetos de desenvolvimento web nunca mais serão os mesmos!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

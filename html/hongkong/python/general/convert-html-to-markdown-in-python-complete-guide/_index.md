@@ -59,10 +59,6 @@ title: 在 Python 中將 HTML 轉換為 Markdown – 完整指南
 url: /zh-hant/python/general/convert-html-to-markdown-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 HTML 轉換為 Markdown – 完整指南
 
 有沒有想過要 **將 HTML 轉換為 Markdown** 時不會遺失圖片或樣式？你並不是唯一有此疑問的人。無論是搬遷部落格、產生文件，或只是需要一個乾淨的 Markdown 版網頁，正確的轉換都相當重要。
@@ -255,8 +251,3 @@ for html_path in input_dir.glob("*.html"):
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

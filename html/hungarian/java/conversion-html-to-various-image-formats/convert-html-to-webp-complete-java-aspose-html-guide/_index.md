@@ -47,10 +47,6 @@ title: HTML konvertálása WebP-re – Teljes Java Aspose.HTML útmutató
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása WebP-re – Teljes Java Aspose.HTML útmutató
 
 Gondolkodtál már azon, hogyan **konvertálhatod a HTML-t WebP-re** anélkül, hogy egy tucat parancssori eszközzel kellene bajlódni? Nem vagy egyedül. Sok webes projektben éles, könnyű képekre van szükség, és a WebP a titkos összetevő. Szerencsére az Aspose.HTML for Java az egész folyamatot olyan könnyedé teszi, mint egy séta a parkban.
@@ -269,8 +265,3 @@ Nyugodtan kísérletezz, törj el dolgokat, majd térj vissza ehhez az útmutat�
 - [Hogyan konvertáljunk HTML-t JPEG-re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak czytać HTML i wyodrębniać tekst w Javie – przewodnik krok po kro
 url: /pl/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak czytać HTML i wyodrębniać tekst w Javie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **how to read html** z lokalnego pliku, ten przewodnik zapewnia kompletną rozwiązanie. Nauczysz się ładować dokument HTML, wyodrębniać czysty tekst oraz opcjonalnie konwertować HTML na tekst z precyzyjną kontrolą. Po zakończeniu samouczka będziesz mógł uruchomić przykładowy kod i zobaczyć wyodrębniony tekst wypisany w konsoli.
@@ -307,8 +303,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak używać XPath w Javie – Czytaj HTML i wyodrębniaj tekst](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Jak parsować HTML w Javie – Wyodrębniaj tekst z artykułów HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

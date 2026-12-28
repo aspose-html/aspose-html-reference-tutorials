@@ -7,12 +7,6 @@ weight: 27
 url: /ar/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وإدارة مستندات HTML في Aspose.HTML لـ Java
 
 ## مقدمة
@@ -118,20 +112,8 @@ url: /ar/java/creating-managing-html-documents/
 ### [إنشاء HTML من JavaScript في Java – دليل شامل خطوة بخطوة](./generate-html-from-javascript-in-java-complete-step-by-step/)
 تعلم كيفية توليد مستندات HTML من كود JavaScript داخل تطبيق Java باستخدام دليل خطوة بخطوة شامل.
 
-
-
-
-
-
-
 ### [تكرار NodeList في Java – قراءة HTML واستخراج مسار الصورة](./iterate-nodelist-java-read-html-get-image-src/)
 تعلم كيفية تكرار قائمة العقد (NodeList) في Java لقراءة ملفات HTML واستخراج مسار الصور بسهولة.
-
-
-
-
-
-
 
 ### [كيفية ربط البيانات بجدول HTML ديناميكي بأعمدة الاسم الأول والاسم الأخير](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
@@ -191,7 +173,6 @@ url: /ar/java/creating-managing-html-documents/
 ### [تحميل مستند HTML في Java – دليل كامل مع استعلامات CSS و XPath](./load-html-document-java-complete-guide-with-css-xpath-querie/)
 تعلم كيفية تحميل مستند HTML في Java واستخدام استعلامات CSS و XPath لمعالجة المحتوى بفعالية.
 
-
 ### [كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 تعلم كيفية تحويل قالب HTML إلى صفحة نهائية باستخدام Java و Aspose.HTML في دليل خطوة بخطوة.
 
@@ -203,9 +184,3 @@ url: /ar/java/creating-managing-html-documents/
 
 ### [دروس XPath في Java: استخراج src الصورة من ملف HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 يظهر درس Java XPath كيفية قراءة ملف HTML باستخدام Java، وتحميل مستند HTML باستخدام Java، واستخراج مسار الصورة (src) باستخدام XPath في Java. يتضمن مثالًا كاملاً قابلاً للتنفيذ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

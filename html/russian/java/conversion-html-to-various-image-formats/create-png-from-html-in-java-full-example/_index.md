@@ -48,10 +48,6 @@ title: Создать PNG из HTML в Java – Полный пример
 url: /ru/java/conversion-html-to-various-image-formats/create-png-from-html-in-java-full-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML в Java – Полный пример
 
 Когда‑нибудь задумывались, как **создать PNG из HTML** непосредственно в Java‑приложении? Возможно, вам нужен миниатюрный превью для письма, или вы хотите генерировать карточки для соцсетей «на лету». В любом случае, **рендеринг HTML в PNG** без открытия браузера — удобный приём, экономящий время и ресурсы.
@@ -242,8 +238,3 @@ public class SandboxExample {
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

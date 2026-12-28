@@ -52,10 +52,6 @@ title: how to use sandbox for HTML‑to‑PDF conversion – Complete Java Guide
 url: /java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use sandbox for HTML‑to‑PDF conversion – Complete Java Guide
 
 Ever wondered **how to use sandbox** when you need to turn a web page into a PDF without exposing your main application to risky scripts? You're not alone. Many developers hit a wall when they try to **convert HTML to PDF** and worry about malicious JavaScript or unexpected network calls.  
@@ -232,17 +228,10 @@ We’ve covered everything you need to **create PDF from HTML** safely with Aspo
 
 Give it a try, tweak the viewport or user‑agent to match your target audience, and let the sandbox do the heavy lifting. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

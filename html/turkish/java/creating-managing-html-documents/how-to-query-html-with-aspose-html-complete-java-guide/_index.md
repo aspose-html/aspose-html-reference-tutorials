@@ -24,10 +24,6 @@ title: Aspose.HTML ile HTML sorgulama – Tam Java Rehberi
 url: /tr/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML ile HTML Sorgulama – Tam Java Rehberi
 
 Bir sayfadan belirli öğeleri çekmeniz gerektiğinde **how to query html**'i hiç merak ettiniz mi? Belki bir scraper, bir test çerçevesi oluşturuyorsunuz ya da sadece dahili bir portalda görüntü etiketlerini doğrulamanız gerekiyor. Benim deneyimime göre en sorunsuz yol, sağlam bir kütüphanenin ağır işi üstlenmesine izin vermek ve **Aspose.HTML for Java** bu ihtiyacı mükemmel bir şekilde karşılıyor.  
@@ -177,8 +173,3 @@ Ayrıca XPath ve CSS'yi birleştirebilirsiniz: önce bir bölümü daraltmak iç
 Bu rehberi faydalı bulduysanız, paylaşın, bir yorum bırakın ya da DOM'u değiştirme veya PDF'ye render etme gibi diğer Aspose.HTML konularını keşfedin. İyi sorgulamalar!  
 
 ![how to query html example](/images/aspose-html-query.png "how to query html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

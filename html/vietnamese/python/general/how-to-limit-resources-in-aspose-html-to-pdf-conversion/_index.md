@@ -62,10 +62,6 @@ title: Cách giới hạn tài nguyên trong chuyển đổi HTML sang PDF bằn
 url: /vi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên trong chuyển đổi Aspose HTML sang PDF
 
 Bạn đã bao giờ tự hỏi **cách giới hạn tài nguyên** khi chuyển đổi HTML sang PDF bằng Aspose chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi một trang phức tạp kéo về vô số style, script hoặc hình ảnh, và quá trình chuyển đổi either bị treo hoặc tiêu tốn quá nhiều bộ nhớ. Tin tốt là gì? Bạn có thể chỉ định cho Aspose độ sâu tối đa để truy cập các tài nguyên bên ngoài, giúp quá trình diễn ra nhanh chóng và dự đoán được.
@@ -240,8 +236,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Atur agen pengguna khusus di Java – Tutorial memuat halaman web di sand
 url: /id/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur custom user agent di Java – Muat halaman web dalam sandbox
 
 Pernah perlu **set custom user agent in Java** tetapi tidak yakin bagaimana membuat situs target mengira Anda menggunakan browser seluler? Anda bukan satu-satunya. Banyak situs menyajikan HTML yang berbeda atau bahkan memblokir permintaan kecuali header *User‑Agent* terlihat familiar. Kabar baiknya? Dengan Aspose.HTML Anda dapat **set custom user agent** di dalam sandbox, memuat halaman, dan bekerja dengan DOM persis seperti perangkat nyata yang merendernya.
@@ -190,8 +186,3 @@ Selanjutnya, pertimbangkan memperluas contoh untuk mengekstrak elemen tertentu (
 Jangan ragu bereksperimen dengan string perangkat, ukuran layar, atau bahkan header khusus lainnya. Semakin banyak Anda mencoba, semakin baik Anda memahami cara server bereaksi terhadap berbagai agen—keahlian penting untuk otomatisasi web, pengujian, dan ekstraksi data.
 
 Selamat coding, semoga permintaan Anda selalu diterima!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

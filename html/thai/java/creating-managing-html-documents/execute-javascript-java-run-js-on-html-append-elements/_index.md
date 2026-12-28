@@ -23,10 +23,6 @@ title: ดำเนินการ JavaScript Java – รัน JS บน HTML 
 url: /th/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดำเนินการ JavaScript Java – รัน JS บน HTML และเพิ่มองค์ประกอบ
 
 เคยสงสัยไหมว่า **execute JavaScript Java** อย่างไรโดยไม่ต้องเปิดเบราว์เซอร์? บางทีคุณอาจมีรายงาน HTML ที่ต้องการปรับแต่งแบบทันที, หรือคุณแค่ต้องการเพิ่มแท็ก `<p>` จากแบ็กเอนด์ Java ของคุณแบบโปรแกรมเมติก. ข่าวดีคือคุณไม่จำเป็นต้องใช้เอนจินหนักอย่าง Node.js—Aspose.HTML ให้ `ScriptEngine` ที่มีน้ำหนักเบาซึ่งรัน JavaScript โดยตรงกับ `HTMLDocument`.
@@ -210,8 +206,3 @@ try {
 หากคุณพร้อมสำรวจต่อ, ลองโหลด URL ระยะไกล, จัดการคลาส CSS, หรือแม้กระทั่งประเมินไฟล์สคริปต์ภายนอกเต็มรูปแบบ. รูปแบบเดียวกัน—load → bind → evaluate → verify—จะช่วยคุณได้ดีสำหรับงานอัตโนมัติเกี่ยวกับ DOM ใด ๆ.
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **run js from java** หรืออยากได้ความช่วยเหลือในการขยายวิธีนี้? ฝากคอมเมนต์ด้านล่าง, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

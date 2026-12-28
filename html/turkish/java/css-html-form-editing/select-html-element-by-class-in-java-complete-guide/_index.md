@@ -45,10 +45,6 @@ title: Java’da Sınıfa Göre HTML Elementi Seçme – Tam Kılavuz
 url: /tr/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Elemanını Sınıfa Göre Seçme – Tam Kılavuz
 
 Hiç **Java’da sınıfa göre HTML elemanı seçme** ihtiyacı duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, scraper'lar oluştururken, UI bileşenlerini test ederken ya da statik sayfalardan rapor üretirken bu sorunu yaşıyor. Bu rehberde bir HTML dosyasını yükleyecek, belgeyi ayrıştıracak ve hedef elemanın **CSS renk özelliğini** saf Java kodu ile **çıkartacağız**.
@@ -304,8 +300,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

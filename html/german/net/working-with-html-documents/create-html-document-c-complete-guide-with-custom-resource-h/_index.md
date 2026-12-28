@@ -23,10 +23,6 @@ title: HTML-Dokument in C# – Vollständige Anleitung mit benutzerdefiniertem R
 url: /de/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument in C# erstellen – Vollständige Anleitung mit benutzerdefiniertem Ressourcen-Handler
 
 Haben Sie sich jemals gefragt, wie man **HTML-Dokument in C#** erstellt, ohne eine statische Datei auf die Festplatte zu schreiben? Sie sind nicht allein. Viele Entwickler müssen HTML on the fly erzeugen – denken Sie an E‑Mail‑Inhalte, dynamische Berichte oder serverseitiges Rendering – möchten dabei das Dateisystem jedoch nicht verschmutzen.  
@@ -238,8 +234,3 @@ Wir haben gerade gezeigt, wie man **HTML-Dokument in C#** mit Aspose.HTML erstel
 Nächste Schritte? Versuchen Sie, ein CSS‑Stylesheet über den Handler hinzuzufügen, oder streamen Sie das HTML direkt in eine ASP.NET Core‑Antwort (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Sie könnten die Ausgabe auch in einen PDF‑Konverter oder eine HTML‑zu‑Image‑Bibliothek einbinden für umfangreichere Workflows.
 
 Haben Sie Fragen zum Umgang mit Bildern, asynchronem Speichern oder zur Integration mit anderen Bibliotheken? Hinterlassen Sie einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

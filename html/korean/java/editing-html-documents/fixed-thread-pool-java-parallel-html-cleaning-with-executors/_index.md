@@ -60,10 +60,6 @@ title: Fixed thread pool java – ExecutorService를 사용한 병렬 HTML 정�
 url: /ko/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고정 스레드 풀 Java – ExecutorService를 이용한 병렬 HTML 정리
 
 대량의 HTML 처리를 빠르게 하려면 **fixed thread pool java**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 수십 개, 심지어 수백 개의 `<script>` 요소가 포함된 HTML 파일이 있을 때, 작업을 순차적으로 수행하면 마치 페인트가 마르는 것을 보는 듯한 느낌이 듭니다.  
@@ -317,15 +313,8 @@ All files cleaned successfully!
 **테스트 환경:** Aspose.HTML 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How To Query Html In Java Complete Tutorial](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

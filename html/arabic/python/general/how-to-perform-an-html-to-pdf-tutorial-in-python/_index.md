@@ -48,10 +48,6 @@ title: كيفية إجراء درس تحويل HTML إلى PDF في بايثون
 url: /ar/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء دليل html إلى pdf باستخدام Python
 
 إذا كنت بحاجة إلى **html to pdf tutorial**، يوضح لك هذا الدليل كيفية **save html as pdf**، **convert html to pdf**، و **export html to pdf** باستخدام Python. ستتعلم أيضًا كيفية تكوين خيارات **resource handling pdf** بحيث يبقى التحويل سريعًا وموثوقًا.
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [تحويل HTML إلى PDF في Java – تعيين حجم صفحة PDF، الدقة، وحفظ HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [دليل HTML إلى PDF: تحويل صفحات الويب إلى PDF باستخدام Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [دليل html إلى pdf: تحويل HTML إلى PDF في Java بسطر واحد](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

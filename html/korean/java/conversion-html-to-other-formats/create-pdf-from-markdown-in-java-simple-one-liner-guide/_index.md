@@ -76,10 +76,6 @@ title: Java에서 Markdown을 PDF로 변환 – 간단한 원라인 가이드
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-simple-one-liner-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Markdown을 PDF로 만들기 – 간단한 한 줄 가이드
 
 수십 개의 라이브러리와 씨름하지 않고 **Markdown에서 PDF 만들기**가 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `.md` 메모를 보고서, 문서, 전자책 등으로 깔끔한 PDF로 변환해야 하며, Java 코드 한 줄로 해결할 수 있는 방법을 원합니다.
@@ -277,10 +273,3 @@ A: 가능합니다. 변환 전에 `pdfOptions.setDefaultFont("Arial")`를 사용
 - [Markdown to HTML Java - Aspose.HTML로 변환](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Aspose.HTML for Java 사용](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Aspose.HTML 환경 설정](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

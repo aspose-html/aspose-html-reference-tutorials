@@ -24,10 +24,6 @@ title: 'जावा फिक्स्ड थ्रेड पूल: समा�
 url: /hi/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – समानांतर इमेज काउंटिंग ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **java fixed thread pool** का उपयोग करके दर्जनों HTML फ़ाइलों को कैसे प्रोसेस करें और जल्दी से इमेज काउंट प्राप्त करें? शायद आप फ़ाइलों की एक डायरेक्टरी को देखते‑देखते थक गए हों और सोच रहे हों “मुझे हर फ़ाइल में कितने `<img>` टैग हैं पता करना है”, और फिर महसूस किया हो कि सिंगल‑थ्रेडेड लूप में बहुत समय लगेगा।  
@@ -251,8 +247,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 इसे चलाएँ, थ्रेड काउंट को ट्यून करें, और शायद परिणामों को CSV में एक्सपोर्ट करें। जब आप एक ठोस कन्करेंसी फाउंडेशन को Aspose.HTML जैसी लाइब्रेरी के साथ जोड़ते हैं, तो संभावनाएँ अनंत होती हैं। Happy coding!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

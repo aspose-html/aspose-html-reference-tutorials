@@ -22,10 +22,6 @@ title: Java에서 JavaScript 실행 – Aspose.HTML를 사용한 사용자 지�
 url: /ko/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 – Aspose.HTML으로 사용자 지정 User-Agent 설정
 
 실제 브라우저인 척하면서 **Java에서 JavaScript를 실행**해야 할 때가 있나요? 알 수 없는 에이전트를 차단하는 사이트를 스크래핑하거나 Chrome을 열지 않고 스크립트를 테스트하고 싶을 수도 있습니다. 이 튜토리얼에서는 정확히 그 방법을 보여드리며, **user-agent 설정 방법**도 다루어 원격 서버가 일반 데스크톱 브라우저와 통신하고 있다고 생각하도록 합니다.
@@ -256,8 +252,3 @@ public class JsEngineFullDemo {
 ## ## 결론
 
 우리는 **Java에서 JavaScript를 실행**, 사용자 지정 user‑agent 설정, 그리고 **윈도우 설정을 완전히 구성**하여 **브라우저 java** 동작을 시뮬레이션하는 완전하고 실행 가능한 예제를 단계별로 살펴보았습니다. 이 접근 방식은 가볍습니다
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Definir tamanho da página PDF e incorporar fontes para EPUB para PDF em 
 url: /pt/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Tamanho da Página PDF e Incorporar Fontes ao Converter EPUB para PDF em Java
 
 Se você precisa **definir o tamanho da página PDF** enquanto **converte EPUB para PDF** e garantir que o documento resultante tenha exatamente a mesma aparência da fonte, você está no lugar certo. Neste tutorial, percorreremos um exemplo completo e pronto para produção em Java que mostra como **incorporar fontes PDF**, escolher um **tamanho de página PDF personalizado** e executar a conversão com Aspose.HTML. Ao final, você terá um programa pronto para executar que produz um PDF fiel a cada vez.
@@ -220,10 +216,3 @@ Feliz codificação, e que seus PDFs sempre tenham exatamente a aparência que v
 **Última atualização:** 2026-04-12  
 **Testado com:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

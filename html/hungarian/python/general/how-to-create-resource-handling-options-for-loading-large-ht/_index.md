@@ -67,10 +67,6 @@ title: Hogyan hozzunk létre erőforrás‑kezelési opciókat nagy HTML dokumen
 url: /hu/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre erőforrás‑kezelési beállításokat nagy HTML dokumentumok betöltéséhez Pythonban
 
 Ha **erőforrás‑kezelési beállításokat** kell létrehoznod egy hatalmas HTML fájlhoz, ez a bemutató pontosan megmutatja, hogyan teheted ezt. Nagy HTML dokumentumok betöltése gyorsan felhasználhatja a memóriát vagy elérheti a rekurziós korlátokat, de a megfelelő beállítások konfigurálásával a folyamat stabil és teljesítmény‑optimalizált marad.
@@ -263,8 +259,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

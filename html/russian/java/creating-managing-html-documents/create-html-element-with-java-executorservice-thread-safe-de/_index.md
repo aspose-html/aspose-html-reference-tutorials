@@ -23,10 +23,6 @@ title: Создание HTML‑элемента с помощью Java Executo
 url: /ru/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑элемента с помощью Java ExecutorService – демонстрация потокобезопасности
 
 Когда‑то вам нужно **создать HTML‑элемент** из Java, а несколько потоков работают с тем же документом? Вы не один задаётесь вопросом о потокобезопасности при работе с DOM. Хорошая новость в том, что библиотека Aspose.HTML берёт на себя тяжёлую работу, позволяя вам сосредоточиться на логике, а не беспокоиться о гонках.
@@ -198,8 +194,3 @@ public class ThreadSafeDemo {
 Готовы к следующему шагу? Попробуйте заменить абзац на более сложную структуру (например, `<div>` с вложенными `<span>`), или поэкспериментируйте с большим пулом, чтобы увидеть, как меняется производительность. Вы также можете интегрировать этот паттерн в веб‑сервис, модифицирующий шаблоны «на лету» — только не забывайте контролировать размер пула.
 
 Если этот туториал оказался полезным, поставьте лайк, поделитесь им с коллегами или оставьте комментарий со своими вариантами. Приятного кодинга и удачной разработки потокобезопасных HTML‑генераторов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: إنشاء PNG من HTML – دليل جافا الكامل مع دقة �
 url: /ar/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من HTML – دليل Java كامل مع ضبط الدقة المخصص
 
 هل احتجت يومًا إلى **إنشاء PNG من HTML** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتائج دقيقة إلى البكسل؟ لست وحدك. سواء كنت تولد صورًا مصغرة للمنتجات، أو معاينات بريد إلكتروني، أو رسومات قابلة للطباعة، فإن تحويل صفحة ويب إلى PNG عالي الدقة هو طلب شائع.  
@@ -244,7 +240,6 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 
 ![مخطط يوضح إدخال HTML → محرك عرض Aspose → إخراج PNG (300 DPI)](image-placeholder.png "إنشاء PNG من HTML – تحويل عالي الدقة")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -252,8 +247,3 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

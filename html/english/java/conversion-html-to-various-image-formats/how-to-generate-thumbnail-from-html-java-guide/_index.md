@@ -22,10 +22,6 @@ title: How to Generate Thumbnail from HTML – Java Guide
 url: /java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate Thumbnail from HTML – Java Guide
 
 Ever needed to **generate thumbnail** from an HTML page in Java but weren’t sure where to start? You're not the only one. Whether you're building a preview service for a CMS or need quick snapshots for automated testing, turning HTML into a PNG thumbnail is a common pain point.  
@@ -206,8 +202,3 @@ We’ve covered **how to generate thumbnail** from an HTML file in Java, demonst
 Ready for the next step? Try experimenting with different `ImageSaveOptions` (like background color or compression level), or integrate the pool into a REST endpoint that accepts raw HTML and returns a thumbnail on the fly. The sky’s the limit once you’ve mastered the basics.
 
 Happy coding, and may your thumbnails always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

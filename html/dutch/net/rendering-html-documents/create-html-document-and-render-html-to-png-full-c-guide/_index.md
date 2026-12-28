@@ -24,10 +24,6 @@ title: HTML-document maken en HTML renderen naar PNG – Volledige C#-gids
 url: /nl/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken en HTML renderen naar PNG – Complete C#-gids
 
 Heb je ooit **html-document maken** programmatically moeten **maken** en vervolgens omzetten in een afbeelding die je in een rapport kunt insluiten? Je bent niet de enige. In veel dashboards, e‑mailnieuwsbrieven of geautomatiseerde test‑pipelines moeten ontwikkelaars **html naar png renderen** on‑the‑fly.  
@@ -218,8 +214,3 @@ Vanaf hier kun je verder verkennen:
 Probeer het, pas de afmetingen aan, verwissel de markup, en zie hoe eenvoudig het is om elke HTML‑snippet om te zetten in een scherp PNG‑beeld. Als je problemen ondervindt, bekijk dan opnieuw de tabel “Veelgestelde vragen” of laat een reactie achter—happy coding!  
 
 ![html-document maken gerenderd als PNG](images/create-html-doc.png "html-document maken")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

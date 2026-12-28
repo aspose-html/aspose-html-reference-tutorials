@@ -27,10 +27,6 @@ title: 제어된 깊이로 HTML 저장하기 – 단계별 파이썬 가이드
 url: /ko/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 제어된 깊이로 HTML 저장하기 – 단계별 Python 가이드
 
 HTML을 저장하는 작업은 수십 개의 이미지, 스크립트, 스타일시트가 포함된 대형 페이지를 다룰 때 까다롭게 느껴질 수 있습니다. 이 튜토리얼에서는 HTML 문서를 로드하고, 리소스 처리 옵션을 구성하며 **깊이를 제한하는 방법**을 통해 무한 재귀에 빠지지 않도록 하는 과정을 단계별로 안내합니다.
@@ -233,7 +229,6 @@ HTML 파일을 최신 브라우저에서 열면 원본과 정확히 동일하게
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -241,8 +236,3 @@ HTML 파일을 최신 브라우저에서 열면 원본과 정확히 동일하게
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

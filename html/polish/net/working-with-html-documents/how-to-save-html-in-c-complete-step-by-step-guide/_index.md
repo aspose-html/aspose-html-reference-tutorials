@@ -23,10 +23,6 @@ title: Jak zapisać HTML w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak zapisać html** z `HTMLDocument` bez dotykania systemu plików? Być może tworzysz usługę web‑service, która musi zwrócić wygenerowany markup jako odpowiedź, lub po prostu chcesz trzymać wszystko w pamięci podczas testów. Tak czy inaczej, jesteś we właściwym miejscu.
@@ -238,8 +234,3 @@ Omówiliśmy **how to save html** w C# bez konieczności dotykania systemu plik�
 Masz więcej scenariuszy, które Cię interesują? Dodaj komentarz i powodzenia w kodowaniu!
 
 ![How to save HTML example](/images/save-html.png "how to save html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

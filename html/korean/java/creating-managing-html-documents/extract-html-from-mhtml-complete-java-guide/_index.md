@@ -22,10 +22,6 @@ title: MHTML에서 HTML 추출 – 완전한 Java 가이드
 url: /ko/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML에서 HTML 추출 – 완전한 Java 가이드
 
 **MHTML에서 HTML을 추출**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 아카이브된 이메일(`.mht`)을 받아서 웹 미리보기를 위한 깔끔한 본문이 필요하거나, 레거시 아카이브를 최신 HTML 페이지로 변환하는 마이그레이션 스크립트를 만들고 있을 수도 있습니다. 어느 경우든 문제는 동일합니다: 단일 파일 웹 아카이브가 있고, 그 안에서 원시 HTML 마크업을 추출해야 합니다.
@@ -212,8 +208,3 @@ Files.writeString(
 - **Apache POI**와 결합해 정제된 HTML을 Word 또는 PDF 문서에 삽입.
 
 특정 엣지 케이스에 대한 질문이 있거나 스크립트를 확장한 경험을 공유하고 싶다면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

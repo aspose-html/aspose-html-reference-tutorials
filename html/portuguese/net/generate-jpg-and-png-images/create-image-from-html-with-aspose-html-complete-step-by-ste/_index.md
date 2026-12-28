@@ -24,10 +24,6 @@ title: Criar imagem a partir de HTML com Aspose.HTML – Guia completo passo a p
 url: /pt/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar imagem a partir de HTML com Aspose.HTML – Guia Completo Passo a Passo
 
 Já precisou **criar imagem a partir de HTML** mas não tinha certeza de qual biblioteca poderia fazer isso sem um motor de navegador? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo quando querem incorporar uma pequena captura de uma página web em um relatório PDF, um e‑mail ou um widget de desktop.  
@@ -268,8 +264,3 @@ Se este guia foi útil, dê uma estrela no GitHub, compartilhe com a equipe ou d
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

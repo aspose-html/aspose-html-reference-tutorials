@@ -40,8 +40,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -52,10 +52,6 @@ tags:
 title: Μετατροπή HTML σε Markdown με Python – βιβλιοθήκη HTML σε Markdown
 url: /el/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Μετατροπή html σε markdown – Πλήρης Οδηγός Python
 
@@ -255,8 +251,3 @@ elif keep_tables and stripped.startswith("|"):
 Το `markdownify` μετατρέπει αυτόματα `<strong>` → `**bold**` και `<em>` → `*italic*`. Αν κρατάτε μόνο συνδέσμους και παραγράφους, αυτές οι γραμμές θα αφαιρεθούν από το φίλτρο μας, αλλά μπορείτε να χαλαρώσετε το φίλτρο για να τις διατηρήσετε.
 
 ### 3. Είναι η μετατροπή ασφαλής για Unicode;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

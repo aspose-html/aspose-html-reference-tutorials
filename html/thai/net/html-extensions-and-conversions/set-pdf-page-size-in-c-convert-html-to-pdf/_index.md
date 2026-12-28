@@ -22,10 +22,6 @@ title: ตั้งค่าขนาดหน้ากระดาษ PDF ใ�
 url: /th/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งขนาดหน้า PDF ใน C# – แปลง HTML เป็น PDF
 
 เคยต้องการ **set PDF page size** ขณะคุณ *convert HTML to PDF* และสงสัยว่าทำไมผลลัพธ์ถึงดูไม่ตรงกลาง? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะแสดงให้คุณเห็นอย่างชัดเจนว่า **set PDF page size** อย่างไรโดยใช้ Aspose.HTML, บันทึก HTML เป็น PDF, และแม้กระทั่งสร้าง PDF ขนาด A4 พร้อมการ hint ข้อความที่คมชัด
@@ -188,8 +184,3 @@ ConvertHtmlToPdf(
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยนขนาด A4 เป็นขนาดใบเสร็จที่กำหนดเอง, ทดลองกับ `TextOptions` ต่าง ๆ (เช่น `FontEmbeddingMode`), หรือเชื่อมหลายส่วน HTML ให้เป็น PDF หลายหน้า ไลบรารีนี้ยืดหยุ่น—จึงอย่ากลัวที่จะผลักดันขอบเขต
 
 หากคุณพบว่าคู่มือเล่มนี้มีประโยชน์ ให้กดดาวบน GitHub, แบ่งปันกับทีม, หรือแสดงความคิดเห็นพร้อมเคล็ดลับของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนานและเพลิดเพลินกับ PDF ที่มีขนาดพอดี!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

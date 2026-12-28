@@ -22,10 +22,6 @@ title: Jak vykreslit HTML do PNG pomocí Aspose – kompletní průvodce
 url: /cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG pomocí Aspose – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak renderovat html** přímo do ostrého PNG souboru? Nejste jediní. Mnoho vývojářů narazí na problém, když potřebují pixel‑dokonalý snímek webové stránky pro e‑maily, reporty nebo náhledy. Dobrá zpráva? S Aspose.HTML můžete **convert html to png**, render html as image, a dokonce upravit nastavení pro **how to improve png** kvalitu — vše během několika řádků C#.
@@ -198,8 +194,3 @@ Jste připraveni na další výzvu? Zkuste export do jiných formátů (`JpegDev
 Šťastné renderování a ať jsou vaše PNG vždy pixel‑dokonalé! 
 
 ![Jak renderovat html jako PNG příklad](/images/render-html-to-png.png "Jak renderovat html jako PNG příklad")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Πώς να μετατρέψετε αρχείο HTML σε PDF με Python
 url: /el/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε αρχείο HTML σε PDF με Python και Aspose.HTML
 
 Αν χρειάζεστε **πώς να μετατρέψετε html αρχείο σε pdf** γρήγορα, αυτό το tutorial δείχνει τα ακριβή βήματα που μπορείτε να εκτελέσετε σήμερα. Θα δείτε ένα ελάχιστο script που διαβάζει ένα αρχείο HTML και παράγει ένα PDF, καθώς και προαιρετικές τεχνικές για μετατροπή ζωντανής ιστοσελίδας.
@@ -183,8 +179,3 @@ if __name__ == "__main__":
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Πώς να μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo guardar HTML en C# – Guía completa paso a paso
 url: /es/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML en C# – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo guardar html** desde un `HTMLDocument` sin tocar el sistema de archivos? Tal vez estés construyendo un servicio web que necesita devolver el marcado generado como respuesta, o simplemente quieras mantener todo en memoria para pruebas. Sea cual sea el caso, estás en el lugar correcto.
@@ -239,8 +235,3 @@ Siéntete libre de experimentar: cambia la cadena HTML por una vista Razor, cone
 ¿Tienes más escenarios que te gustaría explorar? ¡Deja un comentario y feliz codificación! 
 
 ![How to save HTML example](/images/save-html.png "how to save html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

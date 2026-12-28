@@ -48,10 +48,6 @@ title: Πώς να αναλύσετε HTML με περιορισμό βάθου�
 url: /el/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αναλύσετε HTML με περιορισμό βάθους χρησιμοποιώντας Python
 
 Αν χρειάζεστε **πώς να αναλύσετε html** από μια μεγάλη αναφορά, το πρώτο βήμα είναι να φορτώσετε το έγγραφο HTML με ένα δίχτυ ασφαλείας που σταματά την βαθιά εμφώλευση. Αυτό το tutorial σας δείχνει πώς να φορτώσετε ένα έγγραφο HTML, να ορίσετε ένα μέγιστο βάθος επεξεργασίας και **να αποτρέψετε την άπειρη αναδρομή** όταν οι πόροι αναφέρονται ο ένας στον άλλο.
@@ -220,8 +216,3 @@ python parse_report.py
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

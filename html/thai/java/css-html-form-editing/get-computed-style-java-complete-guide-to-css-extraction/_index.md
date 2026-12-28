@@ -30,10 +30,6 @@ title: รับค่า Computed Style ใน Java – คู่มือฉ�
 url: /th/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับ Computed Style Java – คู่มือเต็มสำหรับการสกัด CSS
 
 เคยต้องการ **get computed style java** สำหรับองค์ประกอบใด ๆ แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อพยายามดึงค่าพิกเซลสุดท้ายจากหน้า HTML ที่ทำงานอยู่โดยใช้ Java.  
@@ -223,8 +219,3 @@ public class CssComputedExample {
 - [วิธี Query HTML ใน Java – คู่มือเต็ม](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [วิธีแก้ไขต้นไม้เอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

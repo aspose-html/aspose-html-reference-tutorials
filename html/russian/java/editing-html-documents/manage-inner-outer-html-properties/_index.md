@@ -58,10 +58,6 @@ url: /ru/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в строку с помощью Aspose.HTML для Java
 
 ## Введение
@@ -190,18 +186,11 @@ A: Используйте `document.save("output.pdf")` или `document.save("o
 ## Заключение
 Вы узнали, как **преобразовать HTML в строку**, управлять внутренним HTML с помощью `setInnerHTML` и получать внешний HTML с помощью `getOuterHTML` в Aspose.HTML для Java. Эти возможности позволяют создавать динамический веб‑контент, генерировать письма или предварительно обрабатывать HTML перед сохранением — всё программно и эффективно. Далее изучите функции конвертации библиотеки, чтобы преобразовать ваш HTML в PDF, изображения или даже документы Word одним вызовом API.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание HTML‑документов из строки в Aspose.HTML для Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Редактирование HTML‑документов в Aspose.HTML для Java](/html/java/editing-html-documents/)
 - [Пошаговое руководство по конвертации HTML в PDF в Java с указанием размеров страниц](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

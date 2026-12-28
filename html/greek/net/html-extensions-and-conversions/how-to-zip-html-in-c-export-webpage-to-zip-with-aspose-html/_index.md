@@ -25,10 +25,6 @@ title: Πώς να συμπιέσετε HTML σε C# – Εξαγωγή ιστο
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συμπιέσετε HTML σε C# – Εξαγωγή Ιστοσελίδας σε ZIP με Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να συμπιέσετε HTML** απευθείας από την εφαρμογή σας C#; Δεν είστε μόνοι. Σε πολλά έργα χρειάζεται να **εξάγουμε το περιεχόμενο μιας ιστοσελίδας**, να πάρουμε κάθε εικόνα, CSS και script, και στη συνέχεια να τα συσκευάσουμε σε ένα ενιαίο αρχείο για χρήση εκτός σύνδεσης ή διανομή.  
@@ -240,8 +236,3 @@ class Program
 ## Συμπέρασμα
 
 Μόλις καλύψαμε **πώς να συμπιέσετε HTML** σε C# από την αρχή μέχρι το τέλος, δείχνοντάς σας πώς να **εξάγετε πόρους ιστοσελίδας**, **να κατεβάζετε πόρους ιστοσελίδας**, και **να αποθηκεύετε HTML ως zip** χρησιμοποιώντας έναν προσαρμοσμένο `ResourceHandler`. Η προσέγγιση είναι αρκετά ευέλικτη ώστε να διαχειρίζεται μεγάλα αρχεία, έλεγχο ταυτότητας
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

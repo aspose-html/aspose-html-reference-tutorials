@@ -26,10 +26,6 @@ title: Λήψη Υπολογιζόμενου Στυλ Java – Εξαγωγή Χ
 url: /el/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση Υπολογιζόμενου Στυλ Java – Εξαγωγή Χρώματος Φόντου από HTML
 
 Έχετε ποτέ χρειαστεί να **get computed style java** για ένα συγκεκριμένο στοιχείο αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά συναντούν εμπόδια όταν προσπαθούν να διαβάσουν τις τελικές τιμές CSS που θα εφαρμόσει το πρόγραμμα περιήγησης. Σε αυτόν τον οδηγό θα περάσουμε από τη φόρτωση ενός εγγράφου HTML java, τον εντοπισμό του στόχου στοιχείου, και τη χρήση του Aspose.HTML για την ανάκτηση του υπολογιζόμενου στυλ του, συμπεριλαμβανομένου του ακαταμάχητου χρώματος φόντου.
@@ -224,8 +220,3 @@ public class GetComputedStyleDemo {
 - Συνδυασμός με Selenium για end‑to‑end UI testing όπου επαληθεύετε οπτικές ιδιότητες.
 
 Ο ουρανός είναι το όριο, και το μοτίβο παραμένει το ίδιο: φόρτωση, εντοπισμός, υπολογισμός, εξαγωγή. Καλή προγραμματιστική δουλειά, και το CSS σας να λύνει πάντα ακριβώς όπως το περιμένετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe antialiasing in te schakelen bij het renderen van HTML naar PNG in C#
 url: /nl/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing in te schakelen bij het renderen van HTML naar PNG in C#
 
 Heb je je ooit afgevraagd **hoe je antialiasing kunt inschakelen** wanneer je een webpagina omzet in een bitmap? Het is een veelvoorkomend struikelblok voor iedereen die scherpe screenshots uit HTML wil genereren op Linux of Windows. In deze gids lopen we stap voor stap door een volledig, kant‑klaar voorbeeld dat HTML rendert naar PNG met vloeiende randen en tekst‑hinting met behulp van de Aspose.HTML‑bibliotheek.
@@ -168,8 +164,3 @@ Na het uitvoeren van het programma zie je een bestand genaamd `hinted.png` in je
 We hebben behandeld **how to enable antialiasing** bij het renderen van HTML naar PNG in C#, demonstreren **render html to png**, laten zien hoe je **add paragraph to html** doet, en lopen door **create html document c#** met Aspose.HTML. Het volledige, uitvoerbare voorbeeld bewijst dat je met slechts een paar regels code hoogwaardige afbeeldingen kunt genereren, en de extra tips behandelen de typische valkuilen die je op verschillende platformen kunt tegenkomen.
 
 Klaar voor de volgende stap? Vervang de alinea door een complexe tabel, experimenteer met SVG‑graphics, of verhoog de DPI voor print‑klare output. Hetzelfde patroon geldt—maak het document, configureer de rendering
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan engedélyezzük a streaminget HTML PDF-re konvertáláskor Pythonb
 url: /hu/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a streaminget HTML‑ről PDF‑re konvertáláskor Pythonban
 
 Ha nagy HTML‑ről PDF‑re konvertálás során **hogyan engedélyezzük a streaminget**, akkor ez az útmutató pontos lépéseket mutat. A streaming engedélyezésével elkerülhető a teljes dokumentum memóriába töltése, ami elengedhetetlen, amikor nagy fájlok HTML‑ről PDF‑re konvertálásáról van szó.
@@ -219,8 +215,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fix szálkészlet létrehozása párhuzamos HTML‑ről PDF‑re konvertáláshoz](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Hogyan engedélyezzük a JavaScriptet az Aspose HTML‑ben – HTML betöltése és szöveg lekérése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

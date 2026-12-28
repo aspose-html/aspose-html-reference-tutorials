@@ -25,10 +25,6 @@ title: Μάθημα html σε pdf – Μετατροπή HTML σε PDF με Στ
 url: /el/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Παράλληλη Μετατροπή με Java Fixed Thread Pool
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε μαζικά δεκάδες σελίδες HTML σε PDF χωρίς να καταναλώνετε το CPU σας; Σε ένα **html to pdf tutorial** θα ανακαλύψετε γρήγορα ότι ένας αφελής βρόχος μπορεί να γίνει εφιάλτης απόδοσης, ειδικά όταν κάθε μετατροπή αγγίζει το δίσκο και τη μηχανή Aspose.  
@@ -241,8 +237,3 @@ Converted: YOUR_DIRECTORY/d.html → YOUR_DIRECTORY/d.pdf
 Τώρα έχετε ένα επαναχρησιμοποιήσιμο απόσπασμα κώδικα, κατανόηση των **aspose pdf save options**, και ένα σχέδιο για κλιμάκωση της λύσης σε μεγαλύτερες παρτίδες. Δοκιμάστε να αλλάξετε το μέγεθος της δεξαμενής, να τροποποιήσετε το `PdfSaveOptions`, ή να ενσωματώσετε τη λογική σε μια υπηρεσία web — η επόμενη πρόκληση δημιουργίας PDF είναι μόλις μερικές γραμμές μακριά.
 
 *Καλή μετατροπή, και μη διστάσετε να μοιραστείτε τις δικές σας προσαρμογές στα σχόλια!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.HTML का उपयोग करके C# में HTML से 
 url: /hi/net/generate-jpg-and-png-images/how-to-create-image-from-html-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.HTML का उपयोग करके HTML से इमेज कैसे बनाएं
 
 यदि आपको .NET एप्लिकेशन में **HTML से इमेज बनानी** है, तो यह गाइड Aspose.HTML के साथ सटीक चरण दिखाता है। आप सीखेंगे कि **HTML को इमेज में रेंडर** कैसे करें, आउटपुट फ़ॉर्मेट के रूप में PNG चुनें, और आउटपुट आयामों को नियंत्रित करें ताकि इमेज बिल्कुल वही दिखे जिसकी आप अपेक्षा करते हैं।
@@ -219,8 +215,3 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने की विधि – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML से इमेज ट्यूटोरियल – C# में HTML को PNG में रेंडर करना](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Aspose.Html के साथ HTML से PNG बनाना – चरण‑दर‑चरण गाइड](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: HTML을 ZIP으로 압축하는 방법 – 웹 페이지를 ZIP 파일로 
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 ZIP으로 압축하는 방법 – 웹 페이지를 ZIP으로 내보내는 완전 가이드
 
 Ever wondered **how to zip HTML** files without manually downloading each asset? You're not alone. Whether you need to archive a web page for compliance, create an offline backup, or ship a static site as a single package, mastering the “how to zip html” workflow saves you time and headaches.
@@ -267,14 +263,8 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 
 ![HTML을 zip하는 과정도](/images/how-to-zip-html-diagram.png "HTML을 zip하는 과정도")
 
-
 ## 관련 튜토리얼
 
 - [C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP으로 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML을 ZIP으로 저장 – 완전한 C# 튜토리얼](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#에서 HTML을 ZIP으로 저장 – 완전한 인‑메모리 예제](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

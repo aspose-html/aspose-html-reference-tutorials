@@ -30,10 +30,6 @@ title: Δημιουργία μνήμης εγγράφου HTML με το Aspose.
 url: /el/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μνήμης εγγράφου HTML με το Aspose.HTML – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **create HTML document memory** σε C# χωρίς να αγγίξετε το σύστημα αρχείων; Δεν είστε ο μόνος. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν HTML σε πραγματικό χρόνο, να τροποποιούν πόρους και στη συνέχεια να στέλνουν τα πάντα ως ροή—ιδανικό για web APIs, σώματα email ή pipelines επεξεργασίας στη μνήμη.  
@@ -198,8 +194,3 @@ Generated HTML:
 - [Δημιουργία Stream Provider σε .NET με Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider σε .NET με Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Φόρτωση εγγράφων HTML από Stream με Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

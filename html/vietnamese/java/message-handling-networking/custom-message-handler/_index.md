@@ -57,10 +57,6 @@ url: /vi/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm bộ xử lý tùy chỉnh java với Aspose.HTML
 
 ## Giới thiệu
@@ -179,9 +175,3 @@ Bằng cách thực hiện các bước này, bạn đã biết **how to add cus
 - [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Cấu hình môi trường trong .NET với Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Tạo Stream Provider trong .NET với Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

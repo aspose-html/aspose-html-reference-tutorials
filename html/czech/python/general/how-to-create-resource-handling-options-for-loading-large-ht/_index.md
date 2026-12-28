@@ -66,10 +66,6 @@ title: Jak vytvořit možnosti správy zdrojů pro načítání velkých HTML do
 url: /cs/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit možnosti zpracování zdrojů pro načítání velkých HTML dokumentů v Pythonu
 
 Pokud potřebujete **vytvořit možnosti zpracování zdrojů** pro obrovský HTML soubor, tento tutoriál vám přesně ukáže, jak na to. Načítání velkých HTML dokumentů může rychle spotřebovat paměť nebo narazit na limity rekurze, ale správným nastavením možností udržíte proces stabilní a výkonný.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Vytvořit HTML dokument s Aspose.HTML – Krok za krokem](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 如何在 Java 中取得 JAR 版本 – 快速指南
 url: /zh-hant/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中取得程式庫版本 – 快速指南顯示程式庫版本
 
 有沒有曾在除錯 Java 應用程式時需要 **取得程式庫版本**，卻不知該去哪裡查看？你並不孤單；許多開發者在建置看起來像「神祕盒」時都會卡住。好消息是，取得版本非常簡單——只要一次呼叫，就能在控制台 **顯示程式庫版本**。本指南亦會說明如何為 Aspose.HTML **列印程式庫版本 java**，讓你永遠不會懷疑自己實際執行的是哪個 jar。
@@ -253,11 +249,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [在 Java 中取得程式庫版本快速指南 – 顯示程式庫版本](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [讀取 ZIP 檔案 Java – Aspose.HTML 訊息處理教學](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [讀取 ZIP 條目 Java – Aspose.HTML ZIP 處理程式](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

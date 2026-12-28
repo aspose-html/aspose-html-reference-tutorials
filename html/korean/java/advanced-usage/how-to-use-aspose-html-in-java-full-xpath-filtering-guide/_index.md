@@ -66,10 +66,6 @@ title: Aspose HTML을 사용하여 Java에서 NodeList를 반복하는 방법
 url: /ko/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML을 사용한 Java에서 NodeList 반복 방법
 
 맞춤 파서를 작성하지 않고 HTML 카탈로그에서 데이터를 추출하기 위해 **Aspose를 어떻게 사용하는지** 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 Java 개발자는 XPath 3.1로 HTML 파일을 쿼리해야 할 때 장벽에 부딪히는데, 특히 특정 노드에 대해 **get element text java**를 얻는 것이 목표일 때 그렇습니다.
@@ -298,11 +294,3 @@ A: 예. `NodeList`를 반복한 후 각 가격을 `StringBuilder`에 기록하�
 - [Iterate Nodelist Java - HTML 읽고 이미지 src 가져오기](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Java에서 XPath 사용 - HTML 읽고 텍스트 추출](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Java에서 Aspose HTML 사용 - 전체 XPath 필터링 가이드](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

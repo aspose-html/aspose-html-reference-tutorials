@@ -25,10 +25,6 @@ title: Hoe getcomputedstyle te gebruiken in Java – Achtergrondkleur en andere 
 url: /nl/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe getcomputedstyle te gebruiken in Java – Achtergrondkleur en andere CSS-eigenschappen
 
 Heb je je ooit afgevraagd **hoe je getcomputedstyle** kunt gebruiken om de exacte kleuren te lezen die een browser op een element toepast? Misschien bouw je een visual‑regression test suite, of je moet gewoon de uiteindelijke lettergrootte ophalen voor een PDF‑export. Hoe dan ook, de uitdaging is hetzelfde: je hebt een HTML‑bestand, je hebt de *computed* CSS nodig, niet alleen de ruwe stylesheet‑regels.
@@ -279,8 +275,3 @@ Volgende stappen? Probeer de helper uit te breiden om:
 - Te integreren met een headless browser voor volledige media‑query handling.
 
 Voel je vrij om te experimenteren, en laat ons weten
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

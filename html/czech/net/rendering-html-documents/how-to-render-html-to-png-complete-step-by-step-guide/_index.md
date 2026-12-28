@@ -23,10 +23,6 @@ title: Jak renderovat HTML do PNG – Kompletní krok‑za‑krokem průvodce
 url: /cs/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG – Kompletní průvodce krok za krokem
 
 Pokud hledáte **how to render html** do obrázku, jste na správném místě. Ať už potřebujete **convert webpage to image** pro náhledy, archivovat stránku jako PNG, nebo generovat náhledy pro sociální sítě za běhu, proces může být překvapivě jednoduchý s vhodnou knihovnou.
@@ -221,8 +217,3 @@ Probrali jsme vše, co potřebujete vědět o **how to render html** do PNG soub
 Vyzkoušejte to s vlastními URL, experimentujte s různými rozměry a možná automatizujte generování náhledů pro váš katalog produktů. Možnosti jsou neomezené, jakmile zvládnete základy **render html to png**.
 
 *Připraven na další úroveň?* Pořiďte si NuGet balíček, vložte kód do svého projektu a začněte ještě dnes převádět webové stránky na obrázky. Pokud narazíte na problémy, neváhejte zanechat komentář — šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

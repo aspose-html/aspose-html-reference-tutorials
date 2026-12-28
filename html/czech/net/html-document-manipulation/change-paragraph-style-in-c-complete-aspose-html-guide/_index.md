@@ -61,10 +61,6 @@ title: Změna stylu odstavce v C# – Kompletní průvodce Aspose.HTML
 url: /cs/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna stylu odstavce v C# – Kompletní průvodce Aspose.HTML
 
 Už jste někdy potřebovali **změnit styl odstavce** v aplikaci C#, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když poprvé pracují s Aspose.HTML. Dobrou zprávou je, že pomocí několika řádků kódu můžete načíst HTML ze řetězce, získat prvek podle id a **modifikovat atributy HTML elementu** během okamžiku.
@@ -259,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení HTML pomocí URL v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Načtení HTML pomocí vzdáleného serveru v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Asynchronní načítání HTML dokumentů v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

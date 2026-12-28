@@ -61,10 +61,6 @@ title: إنشاء مستند HTML باستخدام Java – دليل خطوة ب
 url: /ar/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML في Java – دليل برمجة شامل
 
 هل احتجت يوماً إلى **إنشاء مستند HTML في Java** من الصفر ولم تعرف من أين تبدأ؟ لست وحدك. سواءً كنت تولّد قوالب بريد إلكتروني، أو تبني صفحات ويب ثابتة في الوقت الفعلي، أو تُؤتمت مخرجات التقارير، فإن معرفة كيفية تجميع ملف HTML برمجياً في Java يمكن أن توفر لك ساعات من النسخ واللصق اليدوي.
@@ -249,8 +245,3 @@ public class BuildHtmlDocument {
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

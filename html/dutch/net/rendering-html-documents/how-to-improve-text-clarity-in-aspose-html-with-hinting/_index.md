@@ -61,10 +61,6 @@ title: Hoe de teksthelderheid in Aspose.HTML te verbeteren met hinting
 url: /nl/net/rendering-html-documents/how-to-improve-text-clarity-in-aspose-html-with-hinting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de teksthelderheid te verbeteren in Aspose.HTML met hinting
 
 Als je de teksthelderheid wilt verbeteren bij het renderen van HTML met Aspose.HTML, laat deze gids je een volledige oplossing zien. Door hinting in te schakelen krijg je scherpere glyphs, vooral op niet‑Windows platforms waar de standaardrendering wazig kan lijken.
@@ -287,8 +283,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML te renderen naar PNG met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Hoe Aspose te gebruiken om HTML te renderen naar PNG – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML‑document maken met gestylede tekst en exporteren naar PDF – Volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

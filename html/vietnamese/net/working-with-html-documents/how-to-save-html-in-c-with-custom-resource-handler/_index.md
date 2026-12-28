@@ -24,10 +24,6 @@ title: Cách lưu HTML trong C# với trình xử lý tài nguyên tùy chỉnh
 url: /vi/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML trong C# với Trình Xử Lý Tài Nguyên Tùy Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách lưu html** trực tiếp từ một chuỗi mà không cần chạm tới đĩa chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi cần tạo báo cáo ngay lập tức hoặc truyền nội dung tới trình duyệt. Tin tốt là Aspose.HTML làm cho toàn bộ quá trình trở nên đơn giản, và bạn thậm chí có thể gắn logic lưu trữ của riêng mình bằng một trình xử lý tài nguyên tùy chỉnh.
@@ -235,8 +231,3 @@ Mở `result.html` trong bất kỳ trình duyệt nào và bạn sẽ thấy �
 
 - **Tôi có thể thay đổi mã hoá không?**  
   Có—đặt `saveOptions.Encoding = Encoding.UTF8` (hoặc bất kỳ mã hoá nào khác).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

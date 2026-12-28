@@ -23,10 +23,6 @@ title: Cách bật khử răng cưa – Xuất tài liệu thành hình ảnh b�
 url: /vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật khử răng cưa – Xuất tài liệu thành hình ảnh trong C#
 
 Bạn đã bao giờ tự hỏi **cách bật khử răng cưa** khi chuyển một tài liệu thành hình ảnh chưa? Có thể bạn đã thử một lời gọi `Save` nhanh và kết quả trông răng cưa, đặc biệt trên các đường chéo. Tin tốt là bạn không cần một chuyên gia đồ họa—chỉ cần vài dòng C# và các tùy chọn phù hợp.
@@ -216,8 +212,3 @@ Tiếp theo, bạn có thể khám phá việc thêm watermark, điều chỉnh 
 Chúc lập trình vui vẻ, và tận hưởng những hình ảnh sắc nét, đã được khử răng cưa!
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

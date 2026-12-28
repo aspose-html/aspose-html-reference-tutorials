@@ -63,10 +63,6 @@ url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-gif/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML을 GIF로 저장하는 방법
 
 Java 애플리케이션에서 **HTML을 GIF로 저장하는 방법**이 궁금하시다면, 올바른 곳에 오셨습니다. 이 튜토리얼에서는 환경 설정부터 몇 줄의 코드만으로 HTML 페이지를 가벼운 GIF 애니메이션으로 변환하는 방법까지 모든 과정을 안내합니다. 끝까지 읽으면 변환 메커니즘은 물론, Aspose.HTML가 프로덕션 수준 프로젝트에 적합한 이유도 이해하게 됩니다. Aspose.HTML API를 사용하면 최소한의 노력으로 **HTML을 GIF로 저장**할 수 있습니다.
@@ -186,13 +182,6 @@ A: 공식 사이트에서 [here](https://purchase.aspose.com/temporary-license/)
 - [HTML을 다양한 이미지 형식으로 변환](/html/java/conversion-html-to-various-image-formats/)
 - [HTML to Image Java – Aspose.HTML로 HTML을 TIFF로 변환](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Aspose HTML을 사용한 HTML을 WebP로 변환하는 완전한 Java 가이드](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.html.HTMLDocument;

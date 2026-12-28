@@ -25,10 +25,6 @@ title: EPUB'ten PDF'ye dönüştürürken yazı tiplerini nasıl gömebilirsiniz
 url: /tr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB'tan PDF'ye dönüştürürken yazı tiplerini nasıl gömmek – Java rehberi
 
 EPUB dosyasını şık bir PDF'ye dönüştürürken **yazı tiplerini nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, ortaya çıkan PDF'nin orijinal e‑kitabın güzel tipografisi yerine varsayılan sistem yazı tipleriyle karışık bir görüntüye sahip olması sorunuyla karşılaşıyor.  
@@ -202,8 +198,3 @@ Sonraki adımda şunları keşfetmek isteyebilirsiniz:
 - Belirli sayfa boyutlarına uyacak şekilde farklı kenar boşluğu değerleri denemek (`set pdf margins` hedef yazıcıya göre).  
 
 Kodu istediğiniz gibi ayarlamaktan, farklı yazı tiplerini denemekten veya PDF şifreleme gibi diğer Aspose özellikleriyle birleştirmekten çekinmeyin. Kodlamanın tadını çıkarın ve PDF'leriniz her zaman mükemmel tipografiyi korusun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

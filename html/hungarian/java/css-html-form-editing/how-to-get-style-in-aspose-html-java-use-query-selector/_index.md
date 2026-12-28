@@ -23,10 +23,6 @@ title: Hogyan kapjunk stílust az Aspose HTML Java-ban – Használja a query se
 url: /hu/java/css-html-form-editing/how-to-get-style-in-aspose-html-java-use-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerezhetünk stílust az Aspose HTML Java‑ban – Query Selector használata
 
 Gondolkodtál már **hogyan szerezhetünk stílust** egy HTML elemről, miközben az Aspose HTML for Java‑val dolgozol? Nem vagy egyedül. Sok fejlesztő elakad, amikor megpróbálja kiolvasni a pontos CSS szabályokat, amelyeket egy elem használ, különösen, ha az oldal keveri az inline stílusokat, külső stíluslapokat és a böngésző alapértelmezéseit.  
@@ -237,8 +233,3 @@ Most már tudod, **hogyan szerezhetünk stílust** bármely elemről az Aspose�
 Következő lépésként próbáld ki más tulajdonságok, például `background-color` vagy `border-width` kinyerését, vagy kísérletezz dinamikusan generált HTML‑lel. Ha érdekelnek a szélesebb körű stílusfeladatok, nézd meg a “get computed style” lehetőséget a pseudo‑elemekhez (`::before`, `::after`) – az Aspose HTML ezeket is támogatja.
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

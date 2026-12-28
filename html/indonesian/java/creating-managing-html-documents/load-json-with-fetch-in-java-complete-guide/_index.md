@@ -52,10 +52,6 @@ title: Muat JSON dengan Fetch di Java – Panduan Lengkap
 url: /id/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat JSON dengan Fetch – Tutorial Java Lengkap
 
 Pernah bertanya-tanya bagaimana cara **memuat JSON dengan fetch** sambil tetap berada di dalam aplikasi Java murni? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus memanggil endpoint REST modern tetapi tidak ingin menambahkan pustaka klien HTTP yang berat. Kabar baiknya? Anda dapat memanfaatkan kekuatan kelas `HTMLDocument` yang mirip browser, menyiapkan mesin JavaScript, dan membiarkan `fetch` melakukan pekerjaan berat—semua dari Java.
@@ -284,8 +280,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

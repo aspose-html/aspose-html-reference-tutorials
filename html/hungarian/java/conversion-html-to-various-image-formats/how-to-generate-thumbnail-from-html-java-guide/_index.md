@@ -24,10 +24,6 @@ title: Hogyan generáljunk bélyegképet HTML-ből – Java útmutató
 url: /hu/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk bélyegképet HTML-ből – Java útmutató
 
 Valaha szükséged volt **generate thumbnail**-ra egy HTML oldalból Java-ban, de nem tudtad, hol kezdj? Nem vagy egyedül. Akár egy előnézeti szolgáltatást építesz egy CMS-hez, akár gyors pillanatképekre van szükséged automatizált teszteléshez, a HTML PNG bélyegképpé alakítása gyakori problémát jelent.  
@@ -208,8 +204,3 @@ Ez a kis kódrészlet bemutatja, hogyan **how to load html**, és alakítja azt 
 Készen állsz a következő lépésre? Kísérletezz különböző `ImageSaveOptions`-okkal (például háttérszín vagy tömörítési szint), vagy integráld a pool-t egy REST végpontra, amely nyers HTML-t fogad és helyben visszaad egy bélyegképet. A lehetőségek határtalanok, ha már elsajátítottad az alapokat.
 
 Boldog kódolást, és legyenek a bélyegképeid mindig élesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java 中的自動釋放鎖 – 執行緒安全的 HTML 編輯教學
 url: /zh-hant/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的自動鎖釋放 – 執行緒安全 HTML 編輯教學
 
 有沒有遇過在同時操作多條執行緒且都會觸碰同一個 HTML 檔案時，需要 **自動鎖釋放** 的情況？這是常見的頭痛問題——程式碼很容易自相矛盾，產生損壞的標記或隨機例外。在本教學中，我們將示範如何在 Java 中載入 HTML 文件、建立 HTML 元素，並安全地將段落附加到 HTML，同時 **run multiple threads java**，且不必手動解鎖。
@@ -193,8 +189,3 @@ new Thread(imageTask, "ImgThread").start();
 - 探索 Aspose.HTML 的 CSS 操作 API，為剛才新增的段落套用樣式。
 
 如在實作過程中遇到問題，或想分享您如何在專案中套用此模式，歡迎留言討論。祝您執行緒玩得開心！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

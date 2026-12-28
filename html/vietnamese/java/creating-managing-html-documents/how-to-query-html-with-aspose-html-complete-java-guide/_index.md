@@ -24,10 +24,6 @@ title: cách truy vấn html với Aspose.HTML – Hướng dẫn Java đầy đ
 url: /vi/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách truy vấn html với Aspose.HTML – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách truy vấn html** khi cần lấy các phần tử cụ thể ra khỏi một trang chưa? Có thể bạn đang xây dựng một scraper, một bộ kiểm thử, hoặc chỉ cần xác thực các thẻ ảnh trong một cổng nội bộ. Theo kinh nghiệm của tôi, cách dễ dàng nhất là để một thư viện mạnh mẽ thực hiện công việc nặng, và **Aspose.HTML for Java** đáp ứng nhu cầu này một cách hoàn hảo.  
@@ -177,8 +173,3 @@ Tiếp theo, hãy thử thay đổi điều kiện `alt='logo'` thành một đi
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận, hoặc khám phá các chủ đề khác của Aspose.HTML như chỉnh sửa DOM hoặc render ra PDF. Chúc bạn truy vấn thành công!  
 
 ![ví dụ cách truy vấn html](/images/aspose-html-query.png "ví dụ cách truy vấn html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

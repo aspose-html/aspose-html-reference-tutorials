@@ -51,10 +51,6 @@ title: إنشاء خط عريض مائل في C# – دليل خطوة بخطو�
 url: /ar/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خط عريض مائل في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء خط عريض مائل** في C#، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستشاهد مثالًا كاملاً قابلاً للتنفيذ يوضح أيضًا كيفية **إنشاء خط في C#** باستخدام فئة .NET القياسية `Font`.
@@ -251,8 +247,3 @@ class Program
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 Java 中获取 CSS —— 使用 querySelector 与计算样式
 url: /zh/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取 CSS – 使用 querySelector 和 Computed Style
 
 有没有想过在编写 Java 代码时 **如何获取 CSS** 从 HTML 节点？你并不孤单。许多开发者在需要实际渲染后的样式时会卡住——比如一个 `<p>` 经过多条层叠规则后的最终 `color`。好消息是？使用 Aspose.HTML，你可以查询 DOM，向引擎请求 *computed* 样式，并精确提取所需内容。
@@ -200,8 +196,3 @@ Aspose.HTML 旨在实现符合标准的渲染，但相较于 Chrome 或 Firefox 
 我们已经介绍了使用 Aspose.HTML 在 Java 中 **如何获取 CSS**，演示了完整的 **query selector java** 工作流，并展示了如何 **获取计算样式** 以及读取任意属性。掌握此模式后，从 HTML 中提取 CSS 变得轻而易举——不再需要猜测哪条规则在层叠中获胜。
 
 动手试一试，调整选择器，提取不同属性，你会快速体会到此方法为何是服务器端样式检查的首选。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

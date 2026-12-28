@@ -61,10 +61,6 @@ title: Převod HTML na Markdown – krok za krokem průvodce v Pythonu
 url: /cs/python/general/convert-html-to-markdown-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown – Kompletní Python tutoriál
 
 Už jste někdy potřebovali **převést HTML na Markdown**, ale neustále jste narazili na poškozené odkazy na obrázky nebo nepořádné formátování? Nejste v tom sami. Mnoho vývojářů narazí na tuto překážku při migraci starého webového obsahu do čistých, verzovaně řízených markdown repozitářů.  
@@ -321,17 +317,10 @@ Klidně experimentujte – zaměňte `MarkdownSaveOptions` za `HtmlSaveOptions`,
 
 Šťastný převod a ať vám markdown zůstane úhledný! 🚀
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

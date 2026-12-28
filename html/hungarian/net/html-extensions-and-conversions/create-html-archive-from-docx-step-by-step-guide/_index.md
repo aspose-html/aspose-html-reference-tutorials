@@ -22,10 +22,6 @@ title: HTML archívum létrehozása DOCX‑ből – Lépésről‑lépésre útm
 url: /hu/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML archívum létrehozása DOCX‑ből – Teljes C# útmutató
 
 Valaha szükséged volt **HTML archívum létrehozására DOCX‑ből**, de nem tudtad, hogyan csomagold az eredményül kapott fájlokat egyetlen csomagba? Nem vagy egyedül. Akár webes előnézet funkciót építesz, akár dokumentumokat exportálsz offline használatra, egy Word fájl önálló HTML ZIP‑bé alakítása gyakori igény.  
@@ -180,8 +176,3 @@ Most átnéztük a teljes folyamatot a **HTML archívum létrehozásához DOCX�
 Most már beágyazhatod ezt a kódrészletet nagyobb alkalmazásokba – web API‑kba, háttérszolgáltatásokba vagy akár asztali eszközökbe. Következő lépésként kísérletezz egyedi CSS‑szel, betűkészletek beágyazásával, vagy egy JSON manifest hozzáadásával a gazdagabb integrációkhoz.
 
 Ha bármilyen problémába ütközöl, vagy van ötleted a kiterjesztésekhez, hagyj egy megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

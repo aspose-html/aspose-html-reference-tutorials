@@ -62,10 +62,6 @@ tags:
 title: "Hoe Java aanroepen vanuit JavaScript, async fetch en JS-engine"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Java aanroepen vanuit JavaScript async fetch en JS-engine
 
 In deze tutorial ontdek je **hoe je Java kunt aanroepen vanuit JavaScript** met Aspose.HTML, voer je asynchrone JavaScript uit met de moderne **fetch API**, en haal je JSON-gegevens terug in Java. Het voorbeeld draait volledig binnen een door Java ondersteund HTML‑document—geen externe webserver of extra bibliotheken zijn vereist. Aan het einde heb je een kant‑klaar fragment dat een schone brug tussen Java en JavaScript demonstreert, perfect voor server‑side rendering of aangepaste scripttscenario's.
@@ -312,8 +308,3 @@ Veel plezier met coderen!
 - [Java aanroepen vanuit Javascript, host‑object toevoegen en Javascript uitvoeren](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Hoe JavaScript in Java uit te voeren – Complete gids](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Scriptuitvoering in Java inschakelen – Complete Aspose HTML‑gids](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

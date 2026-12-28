@@ -51,10 +51,6 @@ title: Cómo limitar recursos anidados en Aspose.HTML para Python
 url: /es/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo limitar recursos anidados en Aspose.HTML para Python
 
 Si necesita **limitar recursos anidados** al cargar un documento HTML con Aspose.HTML, esta guía le muestra exactamente cómo hacerlo. Controlar la profundidad del manejo de recursos también **previene la recursión infinita** cuando una página se referencia a sí misma mediante CSS, scripts o imágenes.
@@ -234,8 +230,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Controlador de recursos personalizado en Aspose HTML – Guía para guardar en stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Cómo aislar JavaScript – Guía completa de Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Renderizar HTML a PDF con Aspose.HTML – Guía paso a paso](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

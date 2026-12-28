@@ -51,10 +51,6 @@ title: แปลง SVG เป็น PNG ใน Python – คู่มือก
 url: /th/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง SVG เป็น PNG ใน Python – คู่มือการส่งออกความละเอียดสูง
 
 เคยสงสัยไหมว่าจะแปลง **SVG เป็น PNG** อย่างไรโดยไม่สูญเสียคุณภาพเวกเตอร์ที่คมชัด? คุณไม่ได้เป็นคนเดียว—นักออกแบบ, นักวิทยาศาสตร์ข้อมูล, และนักพัฒนาเว็บต่างก็เจออุปสรรคนี้เมื่อพวกเขาต้องการภาพราสเตอร์ที่พิกเซล‑เพอร์เฟกต์สำหรับรายงาน, แดชบอร์ด, หรือการพิมพ์  
@@ -244,8 +240,3 @@ SVG ขนาดใหญ่สามารถทำให้หน่วยค�
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

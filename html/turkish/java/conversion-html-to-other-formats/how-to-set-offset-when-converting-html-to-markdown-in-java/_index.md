@@ -22,10 +22,6 @@ title: Java'da HTML'yi Markdown'a Dönüştürürken Ofset Nasıl Ayarlanır
 url: /tr/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'e Dönüştürürken Ofset Nasıl Ayarlanır (Java)
 
 HTML'yi *markdown'a dönüştürdükten* sonra başlıklarınızın tam istediğiniz gibi hizalanması için **ofsetin nasıl ayarlanacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, kaynak HTML zaten üst‑seviye başlıklar kullandığında, üretilen Markdown'un `#` yerine `##` ile başlaması sorunuyla karşılaşıyor. Bu öğreticide, bir HTML dosyasını yükleme, başlık seviyesi ofsetini ayarlama, dönüştürme ve sonunda **markdown dosyasını kaydetme** adımlarını adım adım göstereceğiz.
@@ -178,8 +174,3 @@ Bu konular, *html to markdown java* iş akışını doğal olarak genişletir ve
 ### TL;DR
 
 `MarkdownSaveOptions` ile **ofsetin nasıl ayarlanacağını** ele aldık, tam bir *convert html to markdown* örneği gösterdik ve **markdown dosyasının nasıl güvenli bir şekilde kaydedileceğini** anlattık. Bu adımlarla Java'dan HTML içeriğini temiz, hiyerarşi‑bilinçli bir Markdown'a güvenilir bir şekilde dönüştürebilirsiniz. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

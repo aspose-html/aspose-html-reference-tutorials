@@ -15,10 +15,6 @@ url: /sv/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du HTML-filer i Java med Aspose.HTML
 
 ## Introduktion
@@ -120,10 +116,3 @@ A: För mycket stora filer, överväg att ladda dokumentet i streaming‑läge e
 **Senast uppdaterad:** 2026-05-04  
 **Testad med:** Aspose.HTML för Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

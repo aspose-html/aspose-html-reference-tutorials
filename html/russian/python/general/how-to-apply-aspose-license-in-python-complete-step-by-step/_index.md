@@ -50,10 +50,6 @@ title: Как применить лицензию Aspose в Python — полн�
 url: /ru/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить лицензию Aspose в Python – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **как применить лицензию Aspose** в проекте на Python, не теряя волосы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда первый вызов API Aspose бросает исключение лицензирования, а решение удивительно простое, как только вы знаете правильные шаги.
@@ -269,8 +265,3 @@ if __name__ == "__main__":
 - [Применить лицензирование по метрам в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Как рендерить HTML в PNG с Aspose – полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

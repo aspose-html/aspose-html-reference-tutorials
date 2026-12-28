@@ -49,10 +49,6 @@ title: Cách sử dụng Aspose để truyền luồng HTML vào tệp trong Pyt
 url: /vi/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose để truyền luồng HTML vào tệp trong Python
 
 Nếu bạn cần **how to use aspose** để xử lý các tệp HTML lớn, việc truyền luồng đầu ra là cách tiết kiệm bộ nhớ nhất. Trong hướng dẫn này, bạn sẽ thấy cách truyền luồng HTML vào tệp, chuyển luồng HTML thành tài liệu đã lưu, và tránh tải toàn bộ markup vào RAM.
@@ -194,8 +190,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách bật truyền luồng trong Aspose HTML cho Python – Hướng dẫn đầy đủ](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Cách sử dụng SaveOptions trong Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [Cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi tiết từng bước](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Render HTML sebagai Gambar – Panduan Lengkap untuk Mengonversi HTML ke 
 url: /id/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML sebagai Gambar – Tutorial Lengkap C#
 
 Pernahkah Anda perlu **render HTML as image** tetapi tidak yakin library mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika ingin mengubah cuplikan halaman web menjadi JPEG untuk thumbnail email, PDF, atau dasbor pelaporan. Kabar baiknya? Dengan Aspose.HTML Anda dapat **render HTML as image** hanya dengan beberapa baris kode C#, dan Anda juga akan belajar cara **convert HTML to JPEG**, **save HTML as JPG**, dan **generate image from HTML document** tanpa meninggalkan IDE Anda.
@@ -202,8 +198,3 @@ Kami telah membahas semua yang Anda perlukan untuk **render HTML as image** meng
 Langkah selanjutnya? Coba ganti format output ke PNG, bereksperimen dengan pengaturan DPI yang berbeda, atau integrasikan kode ke endpoint ASP.NET Core sehingga aplikasi web Anda dapat mengembalikan preview JPEG secara langsung. Kemungkinannya tak terbatas, dan dengan pengetahuan yang baru Anda dapatkan, Anda siap meluncur.
 
 Selamat coding, semoga gambar Anda selalu ter-render dengan tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

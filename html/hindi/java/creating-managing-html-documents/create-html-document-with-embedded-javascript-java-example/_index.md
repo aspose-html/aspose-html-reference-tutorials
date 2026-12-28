@@ -48,10 +48,6 @@ title: एम्बेडेड जावास्क्रिप्ट के �
 url: /hi/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ को एम्बेडेड जावास्क्रिप्ट के साथ बनाएं – जावा उदाहरण
 
 क्या आपको कभी जावा कोड से **create HTML document** बनाने की ज़रूरत पड़ी है और यह सोचते रहे हैं कि उसमें जावास्क्रिप्ट कैसे एम्बेड करें? इस गाइड में हम आपको यह कदम‑दर‑कदम दिखाएंगे, और आप एक कार्यशील स्क्रिप्ट इंजन उदाहरण प्राप्त करेंगे जो अंतिम काउंटर मान को प्रिंट करता है।  
@@ -295,7 +291,6 @@ public class HtmlJsDemo {
           + "  document.getElementById('counter').innerHTML = i
 ```
 
-
 ## अब आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -303,8 +298,3 @@ public class HtmlJsDemo {
 - [Aspose.HTML for Java में खाली HTML दस्तावेज़ बनाएं](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java में स्ट्रिंग से HTML दस्तावेज़ बनाएं](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ सहेजें](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

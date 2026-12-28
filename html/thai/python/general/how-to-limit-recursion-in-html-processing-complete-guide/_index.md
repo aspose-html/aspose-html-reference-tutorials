@@ -54,10 +54,6 @@ title: วิธีจำกัดการทำซ้ำในกระบว�
 url: /th/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดการทำซ้ำในกระบวนการประมวลผล HTML – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีจำกัดการทำซ้ำ** ขณะทำการแยกวิเคราะห์ไฟล์ HTML ขนาดใหญ่หรือไม่? มีโอกาสที่คุณเจอข้อผิดพลาด stack‑overflow หรือสคริปต์ของคุณหยุดทำงานตลอดเวลาเพราะทรัพยากรหนึ่งดึงทรัพยากรอื่นเข้ามาเรื่อย ๆ สรุปคือ ความลึกของการทำซ้ำที่ไม่ได้ควบคุมอาจทำให้การแปลงง่าย ๆ กลายเป็นฝันร้าย  
@@ -252,8 +248,3 @@ if __name__ == "__main__":
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

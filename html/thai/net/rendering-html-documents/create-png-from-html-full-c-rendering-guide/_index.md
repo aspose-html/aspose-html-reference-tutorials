@@ -22,10 +22,6 @@ title: สร้าง PNG จาก HTML – คู่มือการเร�
 url: /th/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก HTML – คู่มือการเรนเดอร์ C# แบบเต็ม  
 
 เคยต้องการ **สร้าง PNG จาก HTML** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อพวกเขาต้องการภาพสแนปชอตที่พิกเซลสมบูรณ์ของหน้าเว็บสำหรับรายงาน, อีเมล, หรือรูปย่อ  
@@ -243,8 +239,3 @@ From here you might want to explore:
 * การเพิ่มลายน้ำหรือโอเวอร์เลย์หลังการเรนเดอร์.  
 
 ลองใช้งาน, ปรับแต่งตัวเลือก, แล้วให้ไลบรารีทำงานหนักให้คุณ หากเจอปัญหาใด ๆ ฝากคอมเมนต์ไว้—ขอให้เรนเดอร์สนุก!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

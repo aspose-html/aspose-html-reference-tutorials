@@ -24,10 +24,6 @@ title: जावा में जावास्क्रिप्ट चला�
 url: /hi/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में JavaScript निष्पादित करें – बॉडी में एलिमेंट जोड़ने की पूरी गाइड
 
 क्या आपको कभी **Java में JavaScript निष्पादित** करने की ज़रूरत पड़ी है लेकिन दो दुनियाओं को जोड़ने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई Java डेवलपर्स को तब रुकावट आती है जब वे **JavaScript DOM manipulation** को पूरी ब्राउज़र खोले बिना करना चाहते हैं। अच्छी खबर? Aspose.HTML के साथ आप एक स्क्रिप्ट चला सकते हैं, **बॉडी में एलिमेंट जोड़ सकते** हैं, और बदले हुए मार्कअप को सहेज सकते हैं—सभी शुद्ध Java कोड से।
@@ -200,8 +196,3 @@ Document saved.
 ---
 
 *Happy coding! यदि आपको कोई समस्या आती है या आप इस उदाहरण को विस्तारित करना चाहते हैं तो टिप्पणी करके बताएं।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

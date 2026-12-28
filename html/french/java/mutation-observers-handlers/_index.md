@@ -36,10 +36,6 @@ url: /fr/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment surveiller le DOM avec les observateurs de mutations et les gestionnaires dans Aspose.HTML pour Java
 
 ## Introduction
@@ -115,15 +111,8 @@ R : Aspose.HTML peut gérer des fichiers jusqu'à 500 Mo, en diffusant les c
 **Testé avec :** Aspose.HTML for Java 24.10  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Observateur de mutation avancé avec Aspose.HTML pour Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Utilisation du Credential Handler dans Aspose.HTML pour Java](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

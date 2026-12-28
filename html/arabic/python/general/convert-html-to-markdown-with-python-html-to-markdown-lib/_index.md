@@ -38,8 +38,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -50,10 +50,6 @@ tags:
 title: تحويل HTML إلى ماركداون باستخدام بايثون – مكتبة HTML إلى ماركداون
 url: /ar/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل html إلى markdown – دليل Python كامل
 
@@ -253,8 +249,3 @@ elif keep_tables and stripped.startswith("|"):
 `markdownify` تُحوّل تلقائيًا `<strong>` → `**bold**` و `<em>` → `*italic*`. إذا كنت تريد فقط الروابط والفقرات، ستُزيل هذه السطور فلترنا، لكن يمكنك تعديل الفلتر لإبقائها.
 
 ### 3. هل التحويل آمن بالنسبة للـ Unicode؟
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

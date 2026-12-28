@@ -46,10 +46,6 @@ title: 如何获取 Favicon – 完整的 Python 提取站点图标指南
 url: /zh/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何获取网站图标（Favicon）——完整的 Python 指南
 
 是否曾想过 **如何获取 favicon** 而不必手动在页面源码中查找？你并不孤单——开发者、SEO 专家甚至设计师经常需要这个代表站点的小图标。在本教程中，我们将展示一种简洁、以 Python 为中心的方法，加载 URL 的 HTML，定位 `<link rel="icon">` 标签，并提取图标的 URL。完成后，你将准确掌握 **如何获取 favicon**，并拥有一个可复用的脚本用于你的项目。
@@ -271,7 +267,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 我们已逐步演示 **如何获取 favicon**：从 URL 加载 HTML、
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -279,8 +274,3 @@ response = requests.get(url, headers=headers, timeout=10)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

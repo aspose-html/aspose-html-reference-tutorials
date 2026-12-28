@@ -24,10 +24,6 @@ title: كيفية ضغط HTML في C# – دليل خطوة بخطوة كامل
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML في C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيف تضغط HTML** مباشرةً من تطبيق C# الخاص بك دون الحاجة إلى أدوات ضغط خارجية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تجميع ملف HTML مع موارده (CSS، الصور، السكريبتات) في أرشيف واحد لتسهيل النقل.  
@@ -237,8 +233,3 @@ HTML successfully saved as zip.
 الآن يمكنك دمج هذا النمط في واجهات برمجة تطبيقات الويب، أدوات سطح المكتب، أو خطوط بناء تقوم تلقائيًا بتجميع الوثائق للاستخدام غير المتصل. هل تريد التقدم أكثر؟ جرّب إضافة تشفير إلى الـ ZIP، أو دمج صفحات HTML متعددة في أرشيف واحد لإنشاء كتاب إلكتروني.
 
 هل لديك المزيد من الأسئلة حول ضغط HTML، معالجة حالات الحافة، أو التكامل مع مكتبات .NET أخرى؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

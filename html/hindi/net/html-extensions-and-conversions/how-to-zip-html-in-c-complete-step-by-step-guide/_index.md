@@ -25,10 +25,6 @@ title: C# में HTML को ज़िप कैसे करें – प�
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **how to zip HTML** को सीधे अपने C# एप्लिकेशन से बिना बाहरी संपीड़न टूल्स को जोड़े? आप अकेले नहीं हैं। कई डेवलपर्स को एक बाधा का सामना करना पड़ता है जब उन्हें एक HTML फ़ाइल को उसके एसेट्स (CSS, images, scripts) के साथ एक ही आर्काइव में पैक करना होता है आसान ट्रांसपोर्ट के लिए।  
@@ -236,8 +232,3 @@ HTML successfully saved as zip.
 अब आप इस पैटर्न को वेब APIs, डेस्कटॉप यूटिलिटीज़, या बिल्ड पाइपलाइनों में एकीकृत कर सकते हैं जो दस्तावेज़ीकरण को ऑफ़लाइन उपयोग के लिए स्वचालित रूप से पैकेज करता है। आगे बढ़ना चाहते हैं? ZIP को एन्क्रिप्ट करने की कोशिश करें, या कई HTML पेज़ को एक ही आर्काइव में मिलाकर ई‑बुक जनरेशन बनाएं।
 
 HTML को ज़िप करने, किनारे के मामलों को संभालने, या अन्य .NET लाइब्रेरीज़ के साथ एकीकरण के बारे में और प्रश्न हैं? नीचे टिप्पणी करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

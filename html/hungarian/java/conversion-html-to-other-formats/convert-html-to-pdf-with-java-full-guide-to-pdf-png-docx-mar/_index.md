@@ -24,10 +24,6 @@ title: HTML konvertálása PDF-re Java-val – Teljes útmutató a PDF, PNG, DOC
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide-to-pdf-png-docx-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re Java-val – Teljes útmutató PDF, PNG, DOCX és Markdown konvertáláshoz
 
 Szükséged volt már **HTML PDF-re konvertálására** egy Java alkalmazásból, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába jelentéskészítő vagy e‑mail generátor fejlesztésekor. A jó hír? Az Aspose.HTML for Java segítségével egyetlen sorral megoldható, és a könyvtár lehetővé teszi a **html to docx conversion**, **html to markdown conversion**, valamint a **convert html to png** funkciót is, miközben pontosan **set png dimensions**‑t adhatsz meg.
@@ -228,8 +224,3 @@ Nyisd meg mindegyik fájlt, hogy ellenőrizd, a konverzió megőrizte-e a várt 
 ![Convert HTML to PDF example](/images/convert-html-to-pdf.png "Screenshot of PDF generated from HTML using Aspose.HTML")
 
 *Az előző kép egy tipikus PDF kimenetet mutat, amelyet a futtatás után kapsz*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

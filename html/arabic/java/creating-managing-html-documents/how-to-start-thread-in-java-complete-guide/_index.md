@@ -30,10 +30,6 @@ title: كيفية بدء الخيط في جافا – دليل كامل
 url: /ar/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تبدأ خيطًا في جافا – دليل كامل
 
 هل تساءلت يومًا **how to start thread** في جافا دون الغرق في كود القالب الممل؟ لست وحدك. سواء كنت تبني زاحف ويب، أو محدث واجهة مستخدم، أو تحتاج فقط إلى تفريغ حساب ثقيل، فإن إتقان إنشاء الخيوط مهارة أساسية لأي مطور جافا.
@@ -238,8 +234,3 @@ Worker-2: 2567
 - [مجموعة خيوط ثابتة في جافا – تنظيف HTML متوازي باستخدام ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [كيفية تعديل HTML باستخدام Aspose.HTML لجافا](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [كيفية تحويل HTML إلى PDF في جافا – باستخدام Aspose.HTML لجافا](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

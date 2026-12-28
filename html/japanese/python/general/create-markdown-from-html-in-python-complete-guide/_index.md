@@ -51,10 +51,6 @@ title: PythonでHTMLからMarkdownを作成する – 完全ガイド
 url: /ja/python/general/create-markdown-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLからMarkdownを作成する – 完全ガイド
 
 HTML を **クリーンで読みやすい Markdown** に変換したいと思ったことはありませんか？ 髪の毛を抜くほど苦労したことがある方も多いでしょう。ブログの移行や静的サイトジェネレータの構築、あるいは一度だけの変換が必要なときなど、**HTML から Markdown を作成する** スキルは Python 開発者にとって便利です。
@@ -252,8 +248,3 @@ options.decode_entities = False
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

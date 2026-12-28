@@ -22,10 +22,6 @@ title: Cách hiển thị HTML trong C# – Hướng dẫn toàn diện về vi�
 url: /vi/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML trong C# – Hướng Dẫn Đầy Đủ về Định Dạng Đoạn Văn
 
 Bạn đã bao giờ tự hỏi **how to render html** trực tiếp từ C# mà không cần mở trình duyệt chưa? Có thể bạn cần một hình thu nhỏ của báo cáo, hoặc muốn tạo một hình ảnh để đính kèm email. Tóm lại, bạn cần một cách đáng tin cậy để chuyển markup thành bitmap. Tin tốt? Aspose.HTML làm cho việc này dễ như ăn bánh, và bạn cũng có thể **how to style paragraph** các phần tử, **set font size**, **set font weight**, và **set font style** trong khi làm việc.
@@ -234,8 +230,3 @@ Tiếp theo, bạn có thể khám phá:
 - Thêm hình nền hoặc gradient để tạo hình ảnh phong phú hơn
 
 Hãy thoải mái thử nghiệm—thay đổi màu sắc, đổi phông chữ, hoặc điều chỉnh kích thước canvas. API đủ linh hoạt cho cả prototype nhanh và giải pháp sản xuất. Chúc lập trình vui vẻ, và hy vọng HTML mà bạn render luôn trông pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

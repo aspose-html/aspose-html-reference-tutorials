@@ -58,10 +58,6 @@ title: C# 사용자 정의 리소스 핸들러 – HTML을 ZIP으로 만드는 �
 url: /ko/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 커스텀 리소스 핸들러 – HTML ZIP 만들기
 
 HTML 문서를 깔끔한 ZIP 파일로 변환하는 **custom resource handler**를 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 페이지와 그 CSS, 이미지, 스크립트를 오프라인에서 사용할 수 있도록 번들링해야 할 때 막히곤 합니다. 좋은 소식은? Aspose.HTML을 사용하면 몇 줄의 C# 코드만으로 이를 구현할 수 있으며, 각 리소스가 저장되는 위치를 완전히 제어할 수 있다는 점입니다.
@@ -302,8 +298,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

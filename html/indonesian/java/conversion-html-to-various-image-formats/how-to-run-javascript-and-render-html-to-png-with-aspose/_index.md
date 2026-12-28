@@ -25,10 +25,6 @@ title: cara menjalankan javascript dan merender html ke png dengan aspose
 url: /id/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menjalankan javascript dan merender html ke png dengan aspose
 
 Pernah bertanya-tanya **cara menjalankan javascript** di dalam lingkungan Java murni tanpa harus membuka browser? Mungkin Anda perlu menghasilkan grafik dinamis di server, atau Anda sekadar ingin menguji potongan kode yang memanipulasi DOM. Pada tutorial ini kami akan menunjukkan hal tersebut, serta cara **render html ke png** menggunakan Aspose HTML for Java. Pada akhir tutorial Anda akan memiliki program yang menyisipkan `<div>` lewat JavaScript, mengambil elemen tersebut berdasarkan ID‑nya, dan menyimpan halaman akhir sebagai gambar PNG.
@@ -196,8 +192,3 @@ Tambahkan baris tersebut sebelum pemanggilan `Converter.convertHtmlToPng` jika A
 | **`getElementById` mengembalikan null** | Skrip tidak pernah dijalankan atau ID elemen typo | Periksa string JavaScript, pastikan tepat `<div id=\"msg\">…</div>` |
 | **PNG kosong** | Dokumen belum sepenuhnya dimuat sebelum konversi | Panggil `htmlDoc.waitForLoad()` (jika menggunakan pemuatan async) atau pastikan semua skrip selesai sebelum konversi |
 | **FileNotFoundException untuk template** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

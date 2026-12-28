@@ -62,10 +62,6 @@ title: JPEG létrehozása Wordből – Teljes C# útmutató
 url: /hu/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordből JPEG létrehozása – Teljes C# útmutató
 
 Valaha szükséged volt **Wordből JPEG létrehozására**, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor egy dokumentum előnézetet szeretne beágyazni egy weboldalra vagy előnézeti képeket generálni egy e‑mail kampányhoz.  
@@ -288,8 +284,3 @@ A következő tutorialok szorosan kapcsolódnak a jelen cikkben bemutatott techn
 - [docx konvertálása png-re – zip archívum létrehozása C# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Hogyan engedélyezzük az antialiasingot DOCX png/JPG konvertálásakor](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [HTML konvertálása JPEG-re .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

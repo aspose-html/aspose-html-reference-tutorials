@@ -23,10 +23,6 @@ title: Définir l'agent utilisateur pour le rendu HTML sans tête – Guide comp
 url: /fr/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'agent utilisateur pour le rendu HTML sans tête – Guide complet
 
 Vous avez déjà eu besoin de **définir l'agent utilisateur** lors du scraping d'un site mais vous n'étiez pas sûr de son impact sur la page rendue ? Vous n'êtes pas seul. Dans de nombreux scénarios sans tête, le serveur décide quel HTML envoyer en fonction de la chaîne UA, donc bien la configurer peut faire la différence entre une page blanche et le contenu dont vous avez réellement besoin.  
@@ -193,8 +189,3 @@ Vous savez maintenant comment **définir l'agent utilisateur** pour un **rendu H
 Ensuite, essayez de remplacer l'URL par un site qui sert un contenu différent selon la chaîne UA, ou expérimentez avec des valeurs de DPI plus élevées pour voir comment les mises en page CSS changent. Vous pouvez également explorer les surcharges de `HTMLDocument.save` de la bibliothèque pour générer des PDF — une autre façon pratique d'archiver les pages rendues.
 
 Bon codage, et que vos scrapers restent indétectables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

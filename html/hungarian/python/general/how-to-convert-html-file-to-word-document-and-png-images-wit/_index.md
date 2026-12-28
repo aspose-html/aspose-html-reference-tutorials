@@ -50,10 +50,6 @@ title: Hogyan konvertáljunk HTML fájlt Word dokumentummá és PNG képekké Py
 url: /hu/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML fájlt Word dokumentummá és PNG képekké Python segítségével
 
 Ha **HTML fájlt szeretnél gyorsan Word dokumentummá konvertálni**, ez az útmutató pontosan megmutatja, hogyan teheted. Emellett megtanulod, hogyan készíts PNG pillanatképeket ugyanabból az HTML forrásból, mindezt néhány Python sorral.
@@ -274,8 +270,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

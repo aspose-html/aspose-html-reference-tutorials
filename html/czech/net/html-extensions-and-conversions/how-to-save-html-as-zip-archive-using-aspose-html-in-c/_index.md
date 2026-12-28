@@ -62,10 +62,6 @@ title: Jak uložit HTML jako ZIP archiv pomocí Aspose.HTML v C#
 url: /cs/net/html-extensions-and-conversions/how-to-save-html-as-zip-archive-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML jako ZIP archiv pomocí Aspose.HTML v C#
 
 Pokud potřebujete **uložit HTML jako ZIP** pro snadnou distribuci, tento průvodce vám ukáže kompletní, připravené řešení pro produkci. Naučíte se, jak **převést HTML do ZIP** pomocí Aspose.HTML, vytvořit vlastní manipulátor zdrojů, který uchovává všechny prostředky v paměti, a vytvořit jediný přenosný soubor, který můžete odeslat nebo uložit.
@@ -321,8 +317,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní manipulátor zdrojů v C# – Tutoriál převodu HTML do ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Jak uložit HTML v C# – Vlastní manipulátory zdrojů a ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

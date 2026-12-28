@@ -52,10 +52,6 @@ title: Převod HTML na PDF v Javě – Průvodce paralelním poolem vláken
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Javě – Průvodce paralelním vláknovým poolem  
 
 Už jste se někdy zamysleli, jak **převést HTML do PDF** bez blokování uživatelského rozhraní nebo čekání, až se každý soubor dokončí jeden po druhém? Nejste v tom sami. V mnoha podnikových scénářích máme desítky zpráv, faktur nebo marketingových stránek, které je potřeba převést na PDF současně, a sekvenční zpracování prostě není efektivní.  
@@ -288,8 +284,3 @@ Nyní máte osvědčený postup k **převodu HTML do PDF** v Javě pomocí **pev
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
 - [Převod HTML do PDF v Javě – Krok za krokem průvodce s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

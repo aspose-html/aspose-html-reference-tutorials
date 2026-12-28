@@ -20,10 +20,6 @@ title: 在 C# 中将 HTML 转换为图像 – 完整指南
 url: /zh/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为图像（C#） – 完整指南
 
 是否曾需要 **convert HTML to image** 来生成仪表盘缩略图、邮件预览或 PDF 报告？这种场景出现的频率往往超出你的预期，尤其是在处理必须嵌入其他位置的动态网页内容时。  
@@ -178,8 +174,3 @@ Aspose.HTML 在解析期间同步执行 JavaScript，但长时间运行的脚本
 从简单的截图到自动化报告生成，这一技术具备良好的可扩展性。接下来，可尝试输出 JPEG、BMP 等其他格式，或将代码集成到 ASP.NET Core API 中，直接返回 PNG 给调用方。可能性几乎无限。
 
 祝编码愉快，愿你的渲染图像始终像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

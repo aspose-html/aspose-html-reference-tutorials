@@ -49,10 +49,6 @@ title: แปลง HTML เป็น Markdown ด้วย Python – ดึง
 url: /th/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ด้วย Python – ดึงลิงก์และย่อหน้า
 
 หากคุณต้องการ **แปลง HTML เป็น Markdown** บทแนะนำนี้จะแสดงวิธีทำใน Python อย่างเป็นระบบพร้อมกับการ **ดึงลิงก์จาก HTML** และ **ดึงย่อหน้าจาก HTML** อย่างเลือกสรร คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งบันทึกเนื้อหาที่กรองแล้วเป็นไฟล์ Markdown ที่สะอาดตา
@@ -163,15 +159,8 @@ md_options.features = link_only_features
 
 การรันการแปลงด้วยการตั้งค่านี้จะสร้างไฟล์ Markdown ที่แต่ละลิงก์อยู่บนบรรทัดของตนเอง เช่น:
 
-
-
 ไฟล์ Markdown ที่ได้จะมีลิงก์แสดงแยกบรรทัดตามตัวอย่างข้างต้น
 
 - [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ด้วย .NET และ Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

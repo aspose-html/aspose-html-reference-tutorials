@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中使用憑證處理程序
 
 ## 介紹
@@ -98,9 +94,3 @@ Aspose.HTML for Java 是一個旨在操作 HTML 檔案並處理 Java 應用程�
 絕對地！您可以在以下位置找到支持並與社區互動：[Aspose 論壇](https://forum.aspose.com/c/html/29).
 ### 目的是什麼`setPreAuthenticate(true)` method?  
 此方法可確保在請求標頭中自動使用憑證進行身份驗證，而無需提示使用者。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan zipeljük a HTML-t C#‑ban – Teljes lépésről‑lépésre út
 url: /hu/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zipeljük a HTML-t C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt már **how to zip html** fájlokra, hogy egyetlen csomagként szállíthasd az oldalt a CSS‑ével, képeivel és szkriptjeivel? Nem vagy egyedül. Sok web‑telepítési helyzetben egy hordozható csomagra van szükség, amelyet egy kolléga egyszerűen egy mappába helyez, és azonnal megnyithat. A jó hír, hogy néhány C# sorral és az Aspose.HTML könyvtárral **save html with css**, beágyazhatsz képeket, és **create zip archive c#** anélkül, hogy ideiglenes mappákat használnál.
@@ -248,8 +244,3 @@ Készen állsz a következő kihívásra? Próbáld meg több HTML‑oldalt egye
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj egy megjegyzést a saját módosításaiddal, vagy nézd meg az Aspose.HTML dokumentációt további fejlett esetekhez, mint a PDF konverzió vagy a HTML‑ról kép generálás. Boldog kódolást!
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="how to zip html illusztráció"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

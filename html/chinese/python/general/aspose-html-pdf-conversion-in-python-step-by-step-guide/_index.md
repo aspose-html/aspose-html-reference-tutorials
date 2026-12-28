@@ -63,10 +63,6 @@ title: Aspose 在 Python 中的 HTML 转 PDF 转换——一步步指南
 url: /zh/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML PDF 转换（Python）——逐步指南
 
 有没有想过 **如何使用 Python 将 HTML 转换** 为精美的 PDF？简短的答案是 *Aspose HTML PDF*——一个强大的库，帮你完成繁重的工作。在本教程中，我们将完整演示将 HTML 文档转换为 PDF 的整个过程，涵盖从安装到故障排除的所有步骤，让你轻松实现从 HTML 生成 PDF。
@@ -295,8 +291,3 @@ A: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them into
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

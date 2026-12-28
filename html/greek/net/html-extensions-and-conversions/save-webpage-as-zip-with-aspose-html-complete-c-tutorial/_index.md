@@ -25,10 +25,6 @@ title: Αποθήκευση ιστοσελίδας ως ZIP με το Aspose.HTM
 url: /el/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση ιστοσελίδας ως ZIP με Aspose.HTML – Πλήρης οδηγός C#
 
 Χρειάζεστε **αποθήκευση ιστοσελίδας ως zip** για offline αρχειοθέτηση, αυτοματοποιημένες δοκιμές ή απλώς για να στείλετε ένα στιγμιότυπο ενός ιστότοπου; Δεν είστε μόνοι. Σε αυτό το tutorial θα δούμε πώς να **μετατρέψετε URL σε zip**, **εξάγετε HTML σε zip**, και ακόμη **κατεβάσετε ιστοσελίδα ως zip** με λίγες καθαρές γραμμές C#.
@@ -211,8 +207,3 @@ A: Το ενσωματωμένο `ZipArchive` δεν υποστηρίζει κρ
 
 - **Επαναχρησιμοποίηση του `ZipHandler`** όταν επεξεργάζεστε πολλές σελίδες σε μια παρτίδα· απλώς επαναρυθμίστε το υποκείμενο `MemoryStream` μεταξύ των εκτελέσεων.  
 - **Καταγραφή**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

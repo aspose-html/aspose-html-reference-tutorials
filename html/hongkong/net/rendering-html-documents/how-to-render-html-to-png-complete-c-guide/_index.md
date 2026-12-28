@@ -21,10 +21,6 @@ title: 如何將 HTML 轉換為 PNG – 完整 C# 指南
 url: /zh-hant/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 HTML 轉換為 PNG – 完整 C# 教學
 
 有沒有想過 **如何將 HTML** 轉成清晰的 PNG 圖片，而不必與低階圖形 API 纏鬥？你並不是唯一有此需求的人。無論是要為電子郵件預覽製作縮圖、為測試套件擷取畫面，或是為 UI 模型提供靜態資產，將 HTML 轉為點陣圖都是一項實用的技巧。
@@ -211,8 +207,3 @@ class RenderTextWithNewOptions
 準備好挑戰下一個目標了嗎？試著渲染多頁報告、實驗不同字型，或改為輸出 JPEG、BMP。模式相同，讓你輕鬆擴充此解決方案。
 
 祝程式開發順利，截圖永遠像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

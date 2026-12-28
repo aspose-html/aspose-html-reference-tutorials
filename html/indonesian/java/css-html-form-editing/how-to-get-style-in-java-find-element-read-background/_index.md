@@ -23,10 +23,6 @@ title: Cara Mendapatkan Gaya di Java – Temukan Elemen & Baca Latar Belakang
 url: /id/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Gaya di Java – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara mendapatkan gaya** dari elemen DOM ketika Anda bekerja dengan Java? Mungkin Anda sedang membangun web‑scraper, generator PDF, atau hanya perlu memverifikasi tampilan suatu halaman. Dalam hal ini, Anda berada di tempat yang tepat. Tutorial ini menunjukkan **bagaimana cara mendapatkan gaya** menggunakan Aspose.HTML, mulai dari memuat file HTML hingga membaca background‑color dari `<div>` tertentu.
@@ -190,8 +186,3 @@ Anda akan melihat background‑color terhitung tercetak di konsol, mengonfirmasi
 - **Beberapa file CSS** – Aspose.HTML secara otomatis memuat stylesheet eksternal yang direferensikan melalui tag `<link>`. Pastikan path `href` dapat dijangkau dari sistem file atau URL.
 - **Inline vs. External** – Atribut `style` inline memiliki prioritas lebih tinggi, tetapi gaya terhitung sudah memperhitungkan cascade, jadi Anda tidak memerlukan logika tambahan.
 - **Penanganan transparansi** – Jika elemen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

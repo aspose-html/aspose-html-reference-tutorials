@@ -51,10 +51,6 @@ title: Java sayfa başlığını al – set device pixel ratio in Java sandbox �
 url: /tr/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa başlığını al java – Java sandbox öğreticisinde cihaz piksel oranını ayarla
 
 Java'da duyarlı bir siteyi test ederken **cihaz piksel oranını ayarlamaya** hiç ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Birçok geliştirici, sayfa masaüstünde mükemmel göründüğünde ancak yüksek DPI telefonlarda bozulduğunda bir engelle karşılaşıyor. İyi haber? Aspose.HTML'in sandbox'ı sayesinde iPhone X'i (veya herhangi bir cihazı) doğrudan Java kodunuzdan taklit edebilirsiniz—tarayıcı gerekmez.
@@ -243,10 +239,3 @@ Bir sonraki adıma hazır mısınız? Render edilen sayfayı bir görüntü olar
 - [Ekran Genişliği ile Sandbox'ta HTML Başlığını Al Java Render Sayfası](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Aspose HTML Sandbox Oluşturma Tam Java Rehberi](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Java'da Cihaz Piksel Oranını Ayarlama Tam Rehber](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

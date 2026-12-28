@@ -62,10 +62,6 @@ title: How to limit nested resource depth with Aspose.HTML in Python
 url: /python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to limit nested resource depth with Aspose.HTML in Python
 
 If you need to **limit nested resource depth** while converting HTML with Aspose.HTML, this guide shows you exactly how to do it in Python. Controlling the `max_handling_depth` property prevents runaway recursion when a page includes deeply nested resources such as frames or linked stylesheets.
@@ -200,17 +196,10 @@ Ready to explore more? Try combining the depth limit with `max_resource_size` to
 *Image illustrating the depth‑limit setting (optional):*  
 ![Screenshot showing limit nested resource depth setting in Python](placeholder.png "limit nested resource depth")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

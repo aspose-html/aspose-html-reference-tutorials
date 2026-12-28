@@ -33,10 +33,6 @@ title: كيفية تغيير العنوان في ملف HTML باستخدام ب
 url: /ar/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير العنوان في ملف HTML باستخدام بايثون
 
 إذا كنت بحاجة إلى **how to change title** في مستند HTML برمجياً، فإن بايثون يجعل المهمة سهلة. في هذا الدرس ستقرأ ملف HTML، تُحدّث عنصر `<title>`، وتحفظ الـ HTML المعدل مرة أخرى على القرص—كل ذلك باستخدام كود واضح وقابل للتنفيذ.
@@ -255,8 +251,3 @@ python change_title.py
 - [كيفية حفظ HTML باستخدام Aspose.Html – دليل C# كامل](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [كيفية تحويل HTML إلى PNG – دليل خطوة بخطوة كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

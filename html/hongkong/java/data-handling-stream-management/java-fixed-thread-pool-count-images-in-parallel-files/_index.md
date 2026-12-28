@@ -20,10 +20,6 @@ title: java 固定執行緒池：平行檔案中的影像計數
 url: /zh-hant/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – 平行影像計數教學
 
 有沒有想過如何 **java fixed thread pool** 你的方式穿梭於數十個 HTML 檔案，快速取得影像計數？也許你曾盯著一個目錄的頁面，心想「我需要知道每個檔案有多少 `<img>` 標籤」，卻發現單執行緒的迴圈會花很久時間。  
@@ -247,8 +243,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 試著執行、調整執行緒數量，甚至加入 CSV 匯出結果。結合穩固的併發基礎與 Aspose.HTML 這類好用的函式庫，幾乎沒有做不到的事。祝程式開發順利！  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

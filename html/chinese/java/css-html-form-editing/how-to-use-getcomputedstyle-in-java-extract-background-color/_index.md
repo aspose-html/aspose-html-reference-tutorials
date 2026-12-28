@@ -22,10 +22,6 @@ title: 如何在 Java 中使用 getComputedStyle – 提取背景颜色和其他
 url: /zh/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 getcomputedstyle – 提取背景颜色和其他 CSS 属性
 
 是否曾经想过 **how to use getcomputedstyle** 来读取浏览器实际应用于元素的颜色？也许你正在构建视觉回归测试套件，或者只需要获取 PDF 导出时的最终字体大小。无论何种情况，挑战都是相同的：你有一个 HTML 文件，需要 *computed* CSS，而不仅仅是原始的样式表规则。
@@ -260,8 +256,3 @@ Text color: #333
 - 与无头浏览器集成，以实现完整的媒体查询处理。
 
 随意尝试，并告诉我们
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Получить элемент по id в Java – Полное р�
 url: /ru/java/css-html-form-editing/get-element-by-id-java-complete-guide-to-computed-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить элемент по id java – Полное руководство по вычисленным стилям
 
 Когда‑нибудь задавались вопросом **how to get element by id java**, разбирая статический HTML‑файл? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при создании парсеров электронных писем, SEO‑инструментов или простых UI‑тестов. Хорошая новость? С Aspose.HTML вы можете загрузить HTML‑документ, найти узел по его ID и прочитать вычисленные значения CSS — всё это на чистом Java.
@@ -176,8 +172,3 @@ Computed font-size: 18px
 Не стесняйтесь экспериментировать: меняйте CSS, указывайте другой HTML‑файл или оберните логику в утилитный метод для повторного использования. Возможности безграничны, когда вы сочетаете надёжную работу с DOM в Aspose.HTML и типовую безопасность Java.
 
 Есть вопросы или хотите поделиться интересным кейсом? Оставьте комментарий ниже, и удачной разработки!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีแปลง HTML เป็น PNG – คู่มือข�
 url: /th/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น PNG – คำแนะนำเต็มรูปแบบสำหรับ C#
 
 เคยสงสัย **วิธีแปลง HTML** ให้เป็นไฟล์รูปภาพโดยไม่ต้องเปิดเบราว์เซอร์ด้วยตนเองหรือไม่? บางทีคุณอาจต้องการสร้างภาพย่อสำหรับอีเมล, เก็บสำเนาหน้าเว็บเพื่อการปฏิบัติตามกฎ, หรือแค่แปลงรายงานไดนามิกให้เป็นภาพที่แชร์ได้ ไม่ว่ากรณีใด ข่าวดีคือคุณสามารถทำได้โดยเขียนโค้ด C# เพียงไม่กี่บรรทัด
@@ -252,8 +248,3 @@ class HtmlToPngDemo
 ขั้นตอนต่อไป? ลองเปลี่ยน `ImageFormat.Jpeg` เพื่อให้ไฟล์เล็กลง, ทดลอง `Width = 1200` สำหรับพรีวิวโซเชียลความละเอียดสูง, หรือผสานฟังก์ชันนี้เข้าใน endpoint ของ ASP.NET ที่ส่งสกรีนช็อตตามคำขอได้เลย ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณเชี่ยวชาญพื้นฐานแล้ว
 
 มีคำถามเพิ่มเติมหรือกรณีการใช้งานที่น่าสนใจอยากแชร์? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเรนเดอร์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

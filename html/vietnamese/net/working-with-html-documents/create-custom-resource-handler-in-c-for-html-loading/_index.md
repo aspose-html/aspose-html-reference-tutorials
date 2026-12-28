@@ -51,10 +51,6 @@ title: Tạo trình xử lý tài nguyên tùy chỉnh trong C# để tải HTML
 url: /vi/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bộ xử lý tài nguyên tùy chỉnh trong C# để tải HTML
 
 Nếu bạn cần **tạo bộ xử lý tài nguyên tùy chỉnh** cho các tệp HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách chặn các hình ảnh, CSS và các tài nguyên khác khi tải tài liệu HTML, sử dụng `HTMLLoadOptions` và một luồng dựa trên bộ nhớ.
@@ -288,14 +284,8 @@ Tiếp theo, khám phá các chủ đề liên quan như **tải HTMLDocument** 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

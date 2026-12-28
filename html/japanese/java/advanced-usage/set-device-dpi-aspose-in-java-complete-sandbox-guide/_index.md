@@ -38,10 +38,6 @@ title: JavaでAsposeのデバイス DPI を設定する – 完全サンドボ�
 url: /ja/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Java Sandbox チュートリアル
 
 Java でウェブページをレンダリングする際に **set device dpi aspose** したいと思ったことはありませんか？ あなただけではありません。実際の画面と同じようにページを表示させたい開発者は多く、特に DPI がレイアウト計算に影響する場合は壁にぶつかりがちです。
@@ -203,8 +199,3 @@ public class SandboxExample {
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

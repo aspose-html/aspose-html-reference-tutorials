@@ -24,10 +24,6 @@ title: Java’da HTML’yi PNG’ye Dönüştür – Tam Adım Adım Kılavuz
 url: /tr/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştür – Tam Java Öğreticisi
 
 Hiç **HTML'yi PNG'ye dönüştürmek** istediğinizde, hangi kütüphanenin piksel‑tam sonuçlar vereceğinden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, bir web sayfasını tarayıcıda gördüğü gibi tam olarak aynı görünecek bir görüntüye dönüştürmekte zorlanıyor—özellikle harici kaynaklar (fontlar veya reklamlar gibi) çıktıyı bozduğunda.  
@@ -213,8 +209,3 @@ Sonraki adımda, aynı kütüphaneyi kullanarak `ImageConversionOptions`'ın `se
 Kodlamanın tadını çıkarın ve denemeler yapmaktan çekinmeyin—bazen en iyi sonuçlar sandbox boyutlarını veya DPI ayarını ince ayar yapmaktan çıkar. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın; yardımcı olmaktan memnuniyet duyarım! 
 
 ![html'yi png'ye dönüştürme örneği](https://example.com/placeholder-image.png "html'yi png'ye dönüştürme sonucu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

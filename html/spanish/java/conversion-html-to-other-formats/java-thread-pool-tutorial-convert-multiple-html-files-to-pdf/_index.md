@@ -25,10 +25,6 @@ title: Tutorial de pool de hilos en Java – Convertir varios archivos HTML a PD
 url: /es/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java thread pool tutorial – Conversión paralela de HTML‑a‑PDF
 
 ¿Alguna vez te has preguntado cómo acelerar las conversiones al estilo **java thread pool tutorial** cuando tienes una docena de informes HTML esperando convertirse en PDFs? No estás solo. En muchas canalizaciones de back‑office, convertir HTML a PDF archivo por archivo simplemente no es suficiente, especialmente cuando necesitas *convertir html a pdf* para un lote de facturas o paneles de control.
@@ -182,8 +178,3 @@ Esa es la solución completa, de extremo a extremo, para convertir archivos *mul
 Siéntete libre de experimentar con esas ideas, y permite que el **java thread pool tutorial** se convierta en un bloque de construcción reutilizable en tus propios servicios de procesamiento de documentos.
 
 ¡Feliz codificación! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

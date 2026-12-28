@@ -29,10 +29,6 @@ title: 在 C# 中将 HTML 渲染为 PDF – HTML 字符串转 PDF 指南
 url: /zh/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PDF – 完整教程
 
 是否曾经需要从字符串 **渲染 HTML 为 PDF**，但又不想触碰文件系统？你并不孤单。在许多微服务或无服务器场景中，你必须生成 **从不创建物理文件的 PDF**，这时 **自定义资源处理程序** 就成了救星。
@@ -271,8 +267,3 @@ Debug PDF saved as debug_output.pdf
 - [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF（.NET）](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [使用 Aspose.HTML 将 SVG 转换为 PDF（.NET）](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

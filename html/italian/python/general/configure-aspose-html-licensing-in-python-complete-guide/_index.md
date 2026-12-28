@@ -58,10 +58,6 @@ title: Configura la licenza Aspose HTML in Python – Guida completa
 url: /it/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura la licenza Aspose HTML in Python – Guida completa
 
 Ti sei mai chiesto come **configurare la licenza Aspose HTML** in un progetto Python che gira sul runtime .NET? Non sei l'unico. Molti sviluppatori si trovano di fronte a un ostacolo quando la prima conversione PDF o HTML genera un'eccezione di licenza, e la soluzione è sorprendentemente semplice una volta saputo dove guardare.
@@ -265,8 +261,3 @@ Hai altre domande sulla **licenza Aspose.HTML** o hai bisogno di aiuto per l'int
 - [Applica licenza a consumo in .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial e esempio completo di Aspose.HTML per .NET](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

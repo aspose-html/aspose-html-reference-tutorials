@@ -23,10 +23,6 @@ title: Uložte HTML jako PDF v C# – Kompletní průvodce s fonty
 url: /cs/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako PDF v C# – Kompletní průvodce s fonty
 
 Už jste někdy potřebovali **uložit HTML jako PDF** z aplikace v C#, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí odesílat faktury, zprávy nebo tisknutelné účtenky přímo z webového obsahu.  
@@ -268,8 +264,3 @@ Podle tohoto návodu můžete také **převést HTML na PDF**, **generovat PDF z
 - Integrujte tento workflow do ASP.NET Core API, aby vaše webová služba mohla na požádání vracet PDF.  
 
 Máte otázky ohledně okrajových případů nebo potřebujete pomoc s laděním renderovacího řetězce? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

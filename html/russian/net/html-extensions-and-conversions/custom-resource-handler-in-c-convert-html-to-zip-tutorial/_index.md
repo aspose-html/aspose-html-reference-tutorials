@@ -25,10 +25,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов – Преобразование HTML в ZIP на C#
 
 Когда‑нибудь задумывались, как **custom resource handler** превратить сырой HTML сразу в ZIP‑файл? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно собрать страницу HTML вместе с её ресурсами, не оставляя временных файлов на диске. Хорошая новость? С Aspose.HTML вы можете сделать всё в памяти, а ключ к этому — пользовательский обработчик ресурсов.
@@ -236,8 +232,3 @@ public class HtmlZipController : ControllerBase
 *Изображение, иллюстрирующее процесс работы пользовательского обработчика ресурсов, преобразующего HTML в ZIP‑файл.*
 
 ![процесс работы пользовательского обработчика ресурсов](https://example.com/placeholder-image.png "процесс работы пользовательского обработчика ресурсов")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

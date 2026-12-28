@@ -24,10 +24,6 @@ title: Δημιουργία PNG από HTML – Πλήρης Οδηγός C#
 url: /el/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από HTML – Πλήρης Οδηγός C#
 
 Κάποτε χρειάστηκε να **δημιουργήσετε PNG από HTML** αλλά δεν ήξερατε ποια βιβλιοθήκη να επιλέξετε; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις web‑to‑desktop —σκεφτείτε μικρογραφίες email, στιγμιότυπα αναφορών ή προεπισκοπήσεις PDF— η μετατροπή μιας σελίδας HTML σε εικόνα PNG είναι ένα κοινό, αλλά συχνά δύσκολο, έργο.  
@@ -192,8 +188,3 @@ foreach (var file in htmlFiles)
 * Χρησιμοποιήστε την προσέγγιση `ImageDevice` για να δημιουργήσετε μικρογραφίες για προβολή γκαλερί.
 
 Αν κάτι δεν είναι ξεκάθαρο, αφήστε ένα σχόλιο παρακάτω. Καλό coding και απολαύστε τη μετατροπή HTML σε όμορφα PNG!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

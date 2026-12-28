@@ -34,10 +34,6 @@ title: Jak změnit titulek v HTML souboru pomocí Pythonu
 url: /cs/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit název v HTML souboru pomocí Pythonu
 
 Pokud potřebujete **jak změnit název** v HTML dokumentu programově, Python to udělá jednoduchým způsobem. V tomto tutoriálu si přečtete HTML soubor, aktualizujete element `<title>` a uložíte upravený HTML soubor zpět na disk – vše s přehledným, spustitelným kódem.
@@ -249,17 +245,10 @@ Nyní víte, jak **jak změnit název** v libovolném HTML dokumentu pomocí Pyt
 
 Dále se podívejte na související témata jako **číst html pomocí python** pro extrakci meta tagů, nebo techniky **načíst html soubor python** pro práci s poškozeným markupem. Vyzkoušejte hromadné zpracování pro aktualizaci názvů napříč celou webovou stránkou – vaše nová dovednost je základem mnoha úkolů webové automatizace. Šťastné kódování!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

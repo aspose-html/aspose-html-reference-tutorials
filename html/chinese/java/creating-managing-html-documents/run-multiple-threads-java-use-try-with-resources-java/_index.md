@@ -19,10 +19,6 @@ title: 在 Java 中运行多个线程 – 使用 try-with-resources
 url: /zh/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中运行多个线程 – 使用 try‑with‑resources java
 
 Ever wondered how to **run multiple threads java** without stepping on each other's toes? You're not the only one—most developers hit the same wall when they try to share a mutable object across threads. The good news? There’s a clean, modern way to do it, and it starts with the `try‑with‑resources` statement.
@@ -231,8 +227,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - 为不可靠的 I/O 添加更复杂的错误处理或重试逻辑。
 
 试一试，调整工作线程数量，观察控制台输出保持有序——不
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تمكين التنعيم عند تحويل DOCX إلى PNG/JP
 url: /ar/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم عند تحويل DOCX إلى PNG/JPG
 
 هل تساءلت يومًا **how to enable antialiasing** لتظهر صور DOCX المحولة حادة بدلاً من المتعرجة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل مستند Word إلى PNG أو JPG وينتهي بهم الأمر بحواف غير واضحة للخطوط والنص. الخبر السار؟ ببضع أسطر من C# يمكنك تحويل هذه النتيجة الخام إلى رسومات دقيقة بالبكسل — دون الحاجة إلى محررات صور من طرف ثالث.
@@ -252,8 +248,3 @@ class Program
 ## الخلاصة
 
 لقد غطينا **how to enable antialiasing** عندما **convert DOCX to PNG أو JPG**، استعرضنا الخطوات الدقيقة لـ **convert docx to png**، **convert docx to jpg**، وحتى تطرقنا إلى **how to render docx** لتخصيص
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でドキュメントをPDFとして保存 – ZIP対応の完全ガイ
 url: /ja/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でドキュメントをPDFとして保存 – ZIP対応の完全ガイド
 
 C# アプリから **save document as pdf** が必要だったことはありますか、でもどのクラスを組み合わせればいいか分からなかった方は多いでしょう。開発者は常に、メモリ上のデータを正しい PDF ファイルに変換し、場合によってはそのファイルを直接 ZIP アーカイブに格納する方法を尋ねています。
@@ -294,8 +290,3 @@ namespace PdfZipDemo
 **Expected result:**  
 - `output.pdf` には挨拶文が記載された単一ページが含まれます。  
 - `output.zip` には `Report.pdf` が格納され、同じ挨拶文が表示されますが
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

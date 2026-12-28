@@ -48,10 +48,6 @@ title: SVG दस्तावेज़ बनाना – SVG को एम्�
 url: /hi/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG दस्तावेज़ बनाएं – एम्बेडिंग, सेविंग और एक्सट्रैक्टिंग SVG की पूरी गाइड
 
 क्या आपने कभी सोचा है कि **SVG दस्तावेज़** को प्रोग्रामेटिकली कैसे बनाया जाए बिना किसी ग्राफ़िक एडिटर को खोले? आप अकेले नहीं हैं। चाहे आपको वेब ऐप के लिए एक डायनामिक लोगो चाहिए या रिपोर्ट के लिए एक त्वरित चार्ट, ऑन‑द‑फ़्लाई SVG जेनरेट करना मैन्युअल काम में घंटों बचा सकता है। इस ट्यूटोरियल में हम SVG दस्तावेज़ बनाने, उसे HTML पेज में एम्बेड करने, SVG फ़ाइल को सेव करने, और अंत में SVG को फिर से एक्सट्रैक्ट करने की पूरी प्रक्रिया को Aspose.HTML for Python की मदद से देखेंगे।
@@ -282,8 +278,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Aspose 사용 방법 – HTML을 Markdown으로 변환하고 링크 추�
 url: /ko/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 사용 방법 – HTML을 Markdown으로 변환하고 링크 추출하기
 
 복잡한 HTML 페이지를 깔끔한 Markdown 파일로 바꾸는 **Aspose 사용 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 HTML 문서에서 링크와 단락만 추출해야 합니다—예를 들어 블로그를 스크랩해 뉴스레터를 만들거나 정적 사이트 생성기를 구축할 때 말이죠. 좋은 소식은? Aspose.HTML for Python을 사용하면 이 작업이 아주 쉬워집니다.
@@ -268,8 +264,3 @@ Contact us at support@example.com.
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

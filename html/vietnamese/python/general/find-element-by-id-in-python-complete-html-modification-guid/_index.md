@@ -47,10 +47,6 @@ title: Tìm phần tử theo ID trong Python – Hướng dẫn chỉnh sửa HT
 url: /vi/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tìm phần tử theo id trong Python – Hướng dẫn chỉnh sửa HTML đầy đủ
 
 Bạn đã bao giờ cần **find element by id** trong một tệp HTML và ngay lập tức cập nhật tiêu đề trang chưa? Bạn không phải là người duy nhất. Cho dù bạn đang tự động hoá việc di chuyển một trang tĩnh hoặc chỉnh sửa mẫu trước khi triển khai, khả năng **change html title** một cách lập trình sẽ tiết kiệm hàng giờ sao chép‑dán thủ công.
@@ -272,7 +268,6 @@ Có ý tưởng nào muốn chia sẻ? Để lại bình luận bên dưới, v�
 
 ![Script Python tìm phần tử theo id và thay đổi tiêu đề HTML](https://example.com/images/find-element-by-id.png "Script Python tìm phần tử theo id và thay đổi tiêu đề HTML")
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -280,8 +275,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Tải tệp nâng cao cho tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

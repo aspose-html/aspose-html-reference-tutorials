@@ -54,10 +54,6 @@ title: C#'ta özel bir kaynak işleyicisiyle HTML'yi ZIP olarak kaydet
 url: /tr/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP Olarak Kaydetmek için C#'ta Özel Bir Kaynak İşleyicisi Kullanma
 
 Bağlantılı kaynakların nasıl depolanacağını kontrol ederken **HTML'yi ZIP olarak kaydetmeniz** gerekiyorsa, bu kılavuz eksiksiz bir çözüm sunar. Özel bir kaynak işleyicisi oluşturmayı, Aspose.HTML kaydetme seçeneklerini yapılandırmayı ve HTML dosyasını ve varlıklarını içeren taşınabilir bir ZIP arşivi oluşturmayı öğreneceksiniz.
@@ -310,8 +306,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C#'ta HTML'yi Kaydetme – Özel Kaynak İşleyicisi Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#'ta Özel Kaynak İşleyicisi – HTML'yi ZIP'e Dönüştürme Öğreticisi](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [HTML'yi Render Etme – Özel Kaynak İşleyicisi ile Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

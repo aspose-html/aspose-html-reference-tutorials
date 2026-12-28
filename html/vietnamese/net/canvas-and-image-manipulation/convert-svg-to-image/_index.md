@@ -7,12 +7,7 @@ weight: 11
 url: /vi/net/canvas-and-image-manipulation/convert-svg-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi SVG sang Hình ảnh trong .NET với Aspose.HTML
-
 
 Trong thời đại kỹ thuật số, khả năng chuyển đổi liền mạch các tệp Scalable Vector Graphics (SVG) thành nhiều định dạng hình ảnh khác nhau là một tài sản có giá trị. Aspose.HTML cho .NET là một thư viện mạnh mẽ giúp quá trình chuyển đổi này dễ dàng hơn. Trong hướng dẫn này, chúng ta sẽ đi sâu vào thế giới của Aspose.HTML cho .NET và hướng dẫn bạn từng bước để chuyển đổi SVG thành hình ảnh, đồng thời đảm bảo mức độ phức tạp và bùng nổ cao.
 
@@ -27,7 +22,6 @@ Trước khi bắt đầu hành trình chuyển đổi SVG sang hình ảnh, hã
 3. Tài liệu SVG của bạn: Đảm bảo bạn có tài liệu SVG mà bạn muốn chuyển đổi thành hình ảnh. Bạn sẽ cần cung cấp đường dẫn đến tệp này trong mã của mình.
 
 ## Nhập không gian tên
-
 
 Bước đầu tiên là nhập các không gian tên cần thiết cho dự án của bạn. Điều này cho phép mã của bạn truy cập vào chức năng được cung cấp bởi thư viện Aspose.HTML cho .NET.
 
@@ -106,9 +100,3 @@ A2: Aspose.HTML cho .NET hỗ trợ nhiều định dạng hình ảnh, bao gồ
 ### Câu hỏi 5. Aspose.HTML cho .NET có tương thích với .NET Framework mới nhất không?
 
 A5: Aspose.HTML cho .NET được cập nhật thường xuyên để đảm bảo khả năng tương thích với các phiên bản .NET Framework mới nhất.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

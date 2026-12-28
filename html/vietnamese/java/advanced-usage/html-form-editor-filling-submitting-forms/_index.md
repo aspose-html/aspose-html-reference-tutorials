@@ -71,10 +71,6 @@ url: /vi/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích JSON trong Java khi tải HTML – tự động điền biểu mẫu
 
 Trong các dịch vụ back‑end Java hiện đại, bạn thường cần **parse JSON in Java** sau khi tương tác lập trình với một trang web. Sử dụng Aspose.HTML for Java, bạn có thể tải một tài liệu HTML, điền các phần tử `<form>`, gửi yêu cầu, và sau đó **json parsing java** payload JSON của máy chủ — tất cả mà không cần trình duyệt không giao diện. Hướng dẫn này sẽ dẫn bạn qua từng bước, từ việc tải trang đến trích xuất phản hồi JSON, để bạn có thể nhúng tự động hóa biểu mẫu trực tiếp vào các ứng dụng Java của mình.
@@ -224,11 +220,3 @@ A: Đối với hỗ trợ kỹ thuật, truy cập diễn đàn hỗ trợ Aspo
 - [Tải tài liệu HTML từ URL trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Kiểm tra gửi biểu mẫu - Chỉnh sửa và gửi biểu mẫu HTML với Aspose.HTML cho Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

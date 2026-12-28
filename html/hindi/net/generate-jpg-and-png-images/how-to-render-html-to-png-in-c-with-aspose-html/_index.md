@@ -32,10 +32,6 @@ title: C# में Aspose.HTML के साथ HTML को PNG में क�
 url: /hi/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.HTML के साथ HTML को PNG में रेंडर कैसे करें
 
 यदि आपको .NET एप्लिकेशन में **HTML को PNG में रेंडर** करने की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। आप देखेंगे कि **HTML को बिटमैप में कैसे बदलें**, उच्च‑गुणवत्ता आउटपुट के लिए रेंडरिंग विकल्प कैसे कॉन्फ़िगर करें, और अंत में कुछ लाइनों के कोड से **बिटमैप को PNG C# के रूप में सहेजें**।
@@ -193,8 +189,3 @@ class RenderHtmlToPng
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [.NET में Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

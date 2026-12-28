@@ -38,10 +38,6 @@ title: Jak zmienić kolor tła w JavaScript przy użyciu Javy
 url: /pl/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić kolor tła javascript używając Javy
 
 Jeśli potrzebujesz **change background color javascript** w istniejącym pliku HTML, możesz to zrobić w pełni z poziomu Javy, bez otwierania przeglądarki. Ten tutorial pokazuje, jak **load html in java**, wykonać mały fragment JavaScript oraz **modify html with java**, aby tło strony zostało zaktualizowane.  
@@ -240,8 +236,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Pobierz obliczony styl Java – wyodrębnij kolor tła z HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [Jak załadować HTML, ustawić DPI urządzenia i odczytać kolor tła](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Generuj HTML z JavaScript w Javie – kompletny przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

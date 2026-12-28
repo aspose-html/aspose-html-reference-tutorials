@@ -50,10 +50,6 @@ title: Skapa anpassad resurs‑hanterare i C# för HTML‑laddning
 url: /sv/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassad resurs‑hanterare i C# för HTML‑laddning
 
 Om du behöver **create custom resource handler** för HTML‑filer, visar den här guiden exakt hur. Du kommer att lära dig att avlyssna bilder, CSS och andra resurser när du laddar ett HTML‑dokument, med hjälp av `HTMLLoadOptions` och en minnes‑baserad ström.
@@ -292,8 +288,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Anpassad resurs‑hanterare i C# – Konvertera HTML till ZIP‑handledning](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Aspose.HTML ile Java’da API verilerini çekme - Tam Kılavuz
 url: /tr/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.HTML ile fetch api verisi al – Tam Kılavuz
 
 IDE'nizin konforundan çıkmadan Java'da **fetch api data** almanın nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Aspose.HTML tarafından render edilen bir HTML sayfasından uzak bir servise çağrı yapıp sonucu Java'ya geri getirmeleri gerektiğinde bir duvara çarpar.  
@@ -275,8 +271,3 @@ Bu adımların her biri aynı temel fikir üzerine kuruludur: **execute async ja
 - [Java’da JavaScript Çalıştırma – Tam Kılavuz](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Aspose.HTML for Java ile DOM Mutation Observer Kullanarak Element’i Body’ye Ekle](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Zaman Aşımını Ayarlama – Aspose.HTML for Java’da Ağ Zaman Aşımını Yönetme](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

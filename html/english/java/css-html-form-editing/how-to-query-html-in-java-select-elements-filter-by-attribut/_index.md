@@ -25,10 +25,6 @@ title: How to query HTML in Java – Select elements, filter by attribute, and g
 url: /java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to query HTML in Java – Complete Guide
 
 Ever wondered **how to query HTML** when you need to pull data from a static page? Maybe you’re building a price‑monitoring tool or scraping product listings for a catalog. In either case, you’ll soon discover that selecting the right nodes and extracting their text is the core of the job.  
@@ -203,8 +199,3 @@ Give the code a spin, tweak the selector to match your own markup, and watch as 
 ![how to query html example](/images/query-html-example.png "how to query html example")
 
 *Image shows console output of the program, illustrating the extracted product titles and prices.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

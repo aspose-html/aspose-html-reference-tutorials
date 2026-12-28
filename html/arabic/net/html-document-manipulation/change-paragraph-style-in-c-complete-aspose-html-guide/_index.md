@@ -60,10 +60,6 @@ title: تغيير نمط الفقرة في C# – دليل Aspose.HTML الكا�
 url: /ar/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير نمط الفقرة في C# – دليل Aspose.HTML الكامل
 
 هل احتجت إلى **تغيير نمط الفقرة** في تطبيق C# لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—الكثير من المطورين يواجهون هذه المشكلة عندما يعملون لأول مرة مع Aspose.HTML. الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك تحميل HTML من سلسلة نصية، استرجاع العنصر بواسطة المعرف، و**تعديل خصائص عنصر HTML** في لمح البصر.
@@ -263,7 +259,6 @@ paragraph.ClassName = "highlight";
 
 ![مثال على فقرة منسقة – تغيير نمط الفقرة](https://example.com/images/change-paragraph-style.png "مثال على تغيير نمط الفقرة")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -271,8 +266,3 @@ paragraph.ClassName = "highlight";
 - [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [تحميل HTML باستخدام خادم بعيد في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [تحميل مستندات HTML بشكل غير متزامن في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

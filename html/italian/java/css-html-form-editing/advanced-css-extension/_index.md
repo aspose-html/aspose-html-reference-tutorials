@@ -61,10 +61,6 @@ url: /it/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come utilizzare aspose: Tecniche avanzate di estensione CSS con Aspose.HTML per Java
 
 ## Introduzione
@@ -218,11 +214,3 @@ Ora sai **come utilizzare Aspose.HTML per Java** per applicare estensioni CSS av
 - [Come modificare CSS - Modifica avanzata di CSS esterno con Aspose.HTML per Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Creare documento html java con CSS interno usando Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Creare PDF da HTML – Impostare User Style Sheet in Aspose.HTML per Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

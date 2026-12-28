@@ -22,10 +22,6 @@ title: استخراج HTML من MHTML – دليل جافا الكامل
 url: /ar/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج HTML من MHTML – دليل Java كامل
 
 هل احتجت يوماً إلى **استخراج HTML من MHTML** لكن لم تكن متأكدًا من أين تبدأ؟ ربما استلمت بريدًا مؤرّخًا (`.mht`) وتريد الحصول على النص النظيف للمعاينة على الويب، أو أنك تبني سكريبت ترحيل يحول الأرشيفات القديمة إلى صفحات HTML حديثة. في كلتا الحالتين، المشكلة هي نفسها: لديك أرشيف ويب بملف واحد وتحتاج إلى الحصول على شفرة HTML الخام منه.
@@ -212,8 +208,3 @@ Files.writeString(
 - دمج ذلك مع **Apache POI** لتضمين الـ HTML المنظف في مستندات Word أو PDF.
 
 هل لديك أسئلة حول حالة معينة أو تريد مشاركة كيفية توسيع السكريبت؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

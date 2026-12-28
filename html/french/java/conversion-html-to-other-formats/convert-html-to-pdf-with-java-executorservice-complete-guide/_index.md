@@ -25,10 +25,6 @@ title: Convertir HTML en PDF avec Java ExecutorService – Guide complet
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec Java ExecutorService – Guide complet
 
 Vous avez déjà eu besoin de **convertir HTML en PDF** mais vous vous êtes inquiété de la vitesse lorsque vous avez des dizaines de fichiers ? Vous n'êtes pas seul. Dans de nombreux pipelines de traitement par lots, l'approche monothread devient un goulot d'étranglement, surtout lorsque la bibliothèque de conversion elle‑même est liée aux E/S. 
@@ -299,8 +295,3 @@ Cette approche s’adapte bien — de trois fichiers à des milliers — tout en
 - Intégrer le convertisseur dans une **REST API** afin que d’autres services puissent déclencher la génération de PDF à la demande.
 
 Essayez‑le, ajustez la taille du pool, et voyez à quel point vos conversions par lots deviennent plus rapides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: जावा में HTML को PDF में कैसे बदल�
 url: /hi/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में Java के साथ कैसे बदलें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to convert html to pdf** बिना अनगिनत फोरम थ्रेड्स की खोज किए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स एक भरोसेमंद तरीका खोजते समय अटक जाते हैं जिससे वे वेब पेज को प्रिंटेबल PDF में बदल सकें, खासकर जब वे **add page numbers pdf** भी जोड़ना चाहते हैं और लेआउट को वैसा ही रखना चाहते हैं।  
@@ -172,8 +168,3 @@ HTMLDocument htmlDoc = new HTMLDocument(rawHtml);
 कोड को चलाएँ, हेडर/फुटर HTML को ट्यून करें, और विभिन्न पेज साइज के साथ प्रयोग करें। जितना अधिक आप खेलेंगे, उतना ही आप Java में PDF जनरेशन में सहज हो जाएंगे।  
 
 यदि आपको कोई समस्या आती है या आगे के सुधारों के लिए आपके पास विचार हैं, तो नीचे टिप्पणी छोड़ने में संकोच न करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

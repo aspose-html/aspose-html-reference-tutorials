@@ -22,10 +22,6 @@ title: วิธีรัน JavaScript ใน Java – คู่มือฉบ
 url: /th/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน JavaScript ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to run JavaScript in Java** โดยไม่ต้องดึงเบราว์เซอร์ที่หนักหน่วงเข้ามาไหม? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการ **modify HTML with JavaScript** บนฝั่งเซิร์ฟเวอร์, สร้างเนื้อหาแบบไดนามิก, หรือเพียงแค่ทดสอบโค้ดสั้น ๆ โดยไม่ต้องออกจาก IDE ของตนเอง ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่แสดงให้เห็นอย่างชัดเจนว่าอย่างไรจึงจะ **run JavaScript in Java**, สร้างเอกสาร HTML แบบ Java‑style, และสุดท้าย **get outer HTML Java** เพื่อการประมวลผลต่อไป
@@ -270,8 +266,3 @@ A: ได้ หลังจากได้ HTML สุดท้ายแล้�
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

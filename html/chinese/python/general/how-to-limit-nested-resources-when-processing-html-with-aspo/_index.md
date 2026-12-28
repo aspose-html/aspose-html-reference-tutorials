@@ -57,10 +57,6 @@ title: 在使用 Aspose.HTML for Python 处理 HTML 时，如何限制嵌套资�
 url: /zh/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在使用 Aspose.HTML for Python 处理 HTML 时限制嵌套资源
 
 如果您需要在渲染或转换 HTML 时 **限制嵌套资源**，本指南将展示如何配置 Aspose.HTML for Python。控制资源处理的深度可以防止页面包含大量 CSS、JavaScript 或图像引用时出现递归失控的情况。
@@ -233,8 +229,3 @@ load_options.network_options = network_opts
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

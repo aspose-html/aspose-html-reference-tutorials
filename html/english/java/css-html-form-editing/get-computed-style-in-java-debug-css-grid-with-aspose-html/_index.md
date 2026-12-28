@@ -63,10 +63,6 @@ title: Get Computed Style in Java – Debug CSS Grid with Aspose.HTML
 url: /java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style in Java – Debug CSS Grid with Aspose.HTML
 
 Ever needed to **get computed style** of a CSS Grid element while you’re debugging a layout? It’s a common pain point—especially when the browser’s dev tools aren’t enough for automated checks. In this tutorial we’ll walk through loading an HTML document, pulling an element by its ID, and finally displaying the grid lines, gaps, and positions right in your console.
@@ -268,17 +264,10 @@ All of these build on the core concepts covered here: **load html document**, **
 
 Happy debugging, and may your grids always line up!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

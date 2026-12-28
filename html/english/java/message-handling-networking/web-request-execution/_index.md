@@ -8,10 +8,6 @@ url: /java/message-handling-networking/web-request-execution/
 date: 2026-02-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java
 
 ## Introduction
@@ -162,10 +158,3 @@ A: You can purchase a license for Aspose.HTML from the [purchase page](https://p
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

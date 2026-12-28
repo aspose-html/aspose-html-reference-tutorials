@@ -23,10 +23,6 @@ title: HTML में बोल्ड और इटैलिक को C# के
 url: /hi/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में Bold और Italic को C# के साथ मिलाएँ – पूर्ण गाइड
 
 क्या आपको कभी HTML स्निपेट में **बोल्ड और इटैलिक को मिलाने** की ज़रूरत पड़ी है लेकिन प्रोग्रामेटिक रूप से कैसे करें, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को डायनामिक ईमेल या रिपोर्ट बनाते समय यही समस्या आती है। अच्छी बात यह है कि कुछ ही C# लाइनों और Aspose.HTML लाइब्रेरी के साथ आप किसी भी दस्तावेज़ पर संयुक्त बोल्ड‑और‑इटैलिक फ़ॉन्ट स्टाइल लागू कर सकते हैं और फिर **संशोधित HTML को सहेज** सकते हैं।
@@ -192,8 +188,3 @@ class Program
 अब क्या करें? अन्य `WebFontStyle` मानों—`Underline`, `StrikeThrough`, या कस्टम CSS क्लासेज़—के साथ प्रयोग करें ताकि आपका स्टाइलिंग टूलकिट विस्तृत हो सके। आप Aspose.HTML की इमेज हैंडलिंग या PDF कन्वर्ज़न सुविधाओं को भी एक्सप्लोर कर सकते हैं ताकि उसी स्टाइल वाले दस्तावेज़ को तुरंत PDF में बदल सकें।
 
 कोई सवाल या जटिल किनारा मामला है? नीचे कमेंट करें, और खुशहाल कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

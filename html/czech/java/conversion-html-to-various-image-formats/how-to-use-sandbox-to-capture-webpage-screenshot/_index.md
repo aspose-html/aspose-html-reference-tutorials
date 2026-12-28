@@ -24,10 +24,6 @@ title: Jak použít Sandbox k pořízení screenshotu webové stránky
 url: /cs/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít sandbox k zachycení snímku webové stránky
 
 Použití sandboxu k zachycení snímku webové stránky je častý požadavek, když potřebujete pixel‑dokonalý náhled responzivní stránky. V tomto průvodci vám také ukážeme, jak **uložit HTML jako PNG** pomocí Aspose.HTML for Java, pokrývající vše od *html to image conversion* po *html to png conversion* v jednom reprodukovatelném příkladu.
@@ -185,8 +181,3 @@ Nyní víte, **jak použít sandbox** k zachycení snímku webové stránky, ulo
 Co dál? Zkuste vyměnit výstup PNG za PDF, experimentujte s různými device pixel ratio pro napodobení Retina displejů, nebo automatizujte dávkové zpracování desítek URL. Stejná technika sandboxu může být také přetížena pro **html to png conversion** v CI pipelinech, vizuálním regresním testování nebo generování miniatur pro systém správy obsahu.
 
 Neváhejte zanechat komentář, pokud narazíte na problémy, a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

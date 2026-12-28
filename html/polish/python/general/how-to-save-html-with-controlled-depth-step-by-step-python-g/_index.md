@@ -27,10 +27,6 @@ title: Jak zapisać HTML z kontrolowaną głębokością – krok po kroku przew
 url: /pl/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML z kontrolowaną głębokością – Przewodnik krok po kroku w Pythonie
 
 Zapisywanie HTML może wydawać się trudne, gdy walczysz z ogromnymi stronami, które pobierają dziesiątki obrazów, skryptów i arkuszy stylów. W tym samouczku przeprowadzimy Cię przez ładowanie dokumentu HTML, konfigurowanie obsługi zasobów oraz **jak ograniczyć głębokość**, aby proces nie wpadł w nieskończoną rekurencję.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz dokument HTML w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

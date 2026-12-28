@@ -24,10 +24,6 @@ title: C# में HTML को इमेज में परिवर्ति�
 url: /hi/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को इमेज में बदलें C# – पूर्ण गाइड
 
 क्या आपको कभी डैशबोर्ड थंबनेल, ईमेल प्रीव्यू, या PDF रिपोर्ट के लिए **HTML को इमेज में बदलने** की जरूरत पड़ी है? यह एक ऐसा परिदृश्य है जो आपसे अपेक्षा से अधिक बार सामने आता है, विशेष रूप से जब आप डायनामिक वेब कंटेंट के साथ काम कर रहे हों जिसे कहीं और एम्बेड करना हो।  
@@ -182,8 +178,3 @@ Aspose.HTML पार्सिंग के दौरान JavaScript को �
 सरल स्क्रीनशॉट से लेकर ऑटोमेटेड रिपोर्ट जेनरेशन तक, यह तकनीक अच्छी तरह स्केल करती है। अगला, JPEG या BMP जैसे अन्य आउटपुट फ़ॉर्मेट्स के साथ प्रयोग करें, या कोड को ASP.NET Core API में इंटीग्रेट करें जो PNG को सीधे कॉलर को रिटर्न करता है। संभावनाएँ लगभग अनंत हैं।  
 
 कोडिंग का आनंद लें, और आपकी रेंडर की गई इमेजेस हमेशा पिक्सेल‑परफेक्ट दिखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

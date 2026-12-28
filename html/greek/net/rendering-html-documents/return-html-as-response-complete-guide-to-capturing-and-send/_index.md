@@ -52,10 +52,6 @@ title: Επιστροφή HTML ως Απόκριση – Πλήρης Οδηγό
 url: /el/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιστροφή HTML ως Απόκριση – Πλήρης Οδηγός για τη Λήψη και Αποστολή HTML με Aspise.HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **επιστρέψετε HTML ως απόκριση** από ένα .NET endpoint χωρίς να γράφετε προσωρινά αρχεία στο δίσκο; Δεν είστε οι μόνοι. Σε πολλές μικρο‑υπηρεσίες ή serverless λειτουργίες χρειάζεστε το HTML markup άμεσα, ίσως για ενσωμάτωση σε email ή για ροή πίσω σε έναν φυλλομετρητή.  
@@ -247,8 +243,3 @@ A: Απόλυτα. Οι ίδιες κλάσεις υπάρχουν στην πλ
 - [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Πώς να Αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Διαχείριση Δεδομένων και Ροής σε Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

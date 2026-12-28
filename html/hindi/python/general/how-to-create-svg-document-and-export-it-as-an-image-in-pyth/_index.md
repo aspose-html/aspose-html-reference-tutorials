@@ -34,10 +34,6 @@ title: Python में SVG दस्तावेज़ कैसे बना�
 url: /hi/python/general/how-to-create-svg-document-and-export-it-as-an-image-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में SVG दस्तावेज़ बनाना और उसे इमेज के रूप में एक्सपोर्ट करना
 
 यदि आपको प्रोग्रामेटिक रूप से **SVG दस्तावेज़ बनाना** है, तो यह ट्यूटोरियल आपको Python के साथ इसे कैसे करना है, दिखाता है। आप एक पूर्ण स्क्रिप्ट देखेंगे जो एक साधारण सर्कल बनाता है, SVG को फ़ाइल में सहेजता है, और एक एक्सपोर्टेबल SVG इमेज उत्पन्न करता है जिसे आप कहीं भी एम्बेड कर सकते हैं।
@@ -208,8 +204,3 @@ print("PNG version saved as circle.png")
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

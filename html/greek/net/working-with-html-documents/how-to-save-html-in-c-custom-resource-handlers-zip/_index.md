@@ -25,10 +25,6 @@ title: Πώς να αποθηκεύσετε HTML σε C# – Προσαρμοσ�
 url: /el/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML σε C# – Προσαρμοσμένοι Διαχειριστές Πόρων & ZIP
 
 Αναρωτηθήκατε ποτέ **πώς να αποθηκεύσετε HTML** σε C# χωρίς να αγγίξετε το σύστημα αρχείων; Ίσως χρειάζεστε το markup για ένα πρότυπο email, ή θέλετε να το ρέξετε κατευθείαν σε έναν περιηγητή. Σε κάθε περίπτωση, το πρόβλημα είναι το ίδιο: έχετε ένα αντικείμενο `HTMLDocument`, αλλά δεν ξέρετε πού πρέπει να πάει το αποτέλεσμα.
@@ -287,8 +283,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## Συμπέρασμα
 
 Τώρα ξέρετε **πώς να αποθηκεύσετε HTML** σε C# χρησιμοποιώντας έναν προσαρμοσμένο `MemoryResourceHandler`, και είδατε μια συγκεκριμένη υλοποίηση του **πώς να δημιουργήσετε ZIP** αρχεία με ένα `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

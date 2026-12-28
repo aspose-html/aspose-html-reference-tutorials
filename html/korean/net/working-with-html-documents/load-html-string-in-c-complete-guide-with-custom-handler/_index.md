@@ -65,10 +65,6 @@ title: C#에서 HTML 문자열 로드 – 맞춤 핸들러와 함께하는 완�
 url: /ko/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 문자열 로드 – 커스텀 핸들러를 활용한 완전 가이드
 
 C# 애플리케이션에서 **HTML 문자열을 로드**해야 한다면, 이 튜토리얼은 정확한 방법과 리소스 관리를 위한 **커스텀 핸들러 생성** 방법을 보여줍니다. 또한 **커스텀 리소스 핸들링**을 사용하여 **HTMLDocument를 저장**하는 방법을 배워, 모든 이미지, CSS 파일, 스크립트가 원하는 위치에 정확히 기록되도록 할 수 있습니다.
@@ -324,8 +320,3 @@ Console.WriteLine(resultHtml);
 - [C#에서 HTML 저장하기 – 커스텀 리소스 핸들러를 활용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C#에서 HTML 압축하기 – HTML을 Zip으로 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

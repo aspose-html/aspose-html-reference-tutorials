@@ -22,10 +22,6 @@ title: HTML을 PDF로 변환 – Aspose.HTML로 파일을 일괄 변환하는 �
 url: /ko/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – 풀‑기능 배치 변환 튜토리얼
 
 수십 개의 파일에 대해 **html to pdf conversion**이 필요했지만 각각 별도의 프로세스를 실행해야 하는지 궁금했던 적이 있나요? 이는 흔한 어려움이며, 특히 같은 프로젝트에서 SVG 그래픽을 PNG 이미지로 변환하거나 전자책을 Word 문서로 변환해야 할 때 더욱 그렇습니다. 이 가이드에서는 단일하고 깔끔한 Java 프로그램으로 다양한 문서를 **batch convert**하는 방법을 보여드립니다.
@@ -227,8 +223,3 @@ Aspose.HTML는 기본적으로 진단 메시지를 콘솔에 출력합니다. `j
 다음 단계가 준비되셨나요? PDF 워터마크 추가, PNG 출력 압축, 혹은 이 배치 작업을 Spring Boot 마이크로서비스에 통합해 보세요. 동일한 패턴이 확장 가능하므로 작업을 계속 큐에 넣고 배치 엔진이 무거운 작업을 수행하도록 하면 됩니다.
 
 문제가 발생하거나 추가 개선 아이디어가 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 배치 변환의 간편함을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

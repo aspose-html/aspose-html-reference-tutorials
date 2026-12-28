@@ -22,10 +22,6 @@ title: Atur Ukuran Halaman PDF & Sematkan Font untuk EPUB ke PDF dalam Java
 url: /id/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Ukuran Halaman PDF & Sematkan Font untuk EPUB ke PDF dalam Java
 
 Jika Anda perlu **mengatur ukuran halaman PDF** saat **mengonversi EPUB ke PDF** dan menjamin bahwa dokumen yang dihasilkan terlihat persis seperti sumbernya, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas contoh Java lengkap yang siap produksi yang menunjukkan cara **menyematkan font pdf**, memilih **ukuran halaman pdf khusus**, dan menjalankan konversi dengan Aspose.HTML. Pada akhir Anda akan memiliki program siap‑jalankan yang menghasilkan PDF yang setia setiap kali.
@@ -215,10 +211,3 @@ Selamat coding, dan semoga PDF Anda selalu terlihat persis seperti yang Anda ing
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.HTML for Java 23.10  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Převod HTML do PDF v Javě – Paralelní příklad Aspose
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-aspose-parallel-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PDF v Javě – Příklad paralelního zpracování Aspose
 
 Už jste někdy potřebovali **převést HTML na PDF** za běhu, ale obávali jste se úzkých míst ve výkonu? Nejste v tom sami — mnoho vývojářů narazí na tento problém při dávkovém zpracování webových reportů, faktur nebo statických stránek. Dobrou zprávou je, že s Aspose HTML pro Javu můžete spustit malý thread pool a mít desítky dokumentů převáděných na PDF paralelně, a to jen pomocí několika řádků kódu.
@@ -275,8 +271,3 @@ Právě jsme ukázali čistý, připravený pro produkci způsob, jak **převés
 Jste připraveni na další úroveň? Vyzkoušejte:
 
 - Přidání **progress listener**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

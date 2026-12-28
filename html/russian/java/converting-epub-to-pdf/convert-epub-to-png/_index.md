@@ -58,10 +58,6 @@ url: /ru/java/converting-epub-to-pdf/convert-epub-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать EPUB в PNG с помощью Aspose.HTML для Java
 
 В современную цифровую эпоху необходимость **конвертировать epub в png** довольно распространена. EPUB — популярный формат электронных книг, а PNG — широко используемый растровый графический формат. Конвертация файлов EPUB в изображения PNG дает вам статические снимки, которые работают везде — от веб‑предпросмотров до печатных PDF. Aspose.HTML для Java выполняет эту конвертацию быстро и надёжно, позволяя сосредоточиться на вашем приложении, а не на деталях низкоуровневого рендеринга.
@@ -176,15 +172,8 @@ A: С помощью `ImageSaveOptions` вы можете экспортиров
 **Тестировано с:** Aspose.HTML for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [epub to pdf java - Конвертировать EPUB в PDF с помощью Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [конвертировать изображение epub в TIFF с Aspose.HTML для Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
 - [Конвертировать EPUB в BMP с Aspose.HTML для Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

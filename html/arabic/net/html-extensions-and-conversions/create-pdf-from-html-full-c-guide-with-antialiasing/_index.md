@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML – دليل C# كامل مع مضاد التع�
 url: /ar/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML – دليل C# كامل
 
 هل احتجت يومًا إلى **إنشاء PDF من HTML** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نصًا واضحًا ورسومات ناعمة؟ لست وحدك. كثير من المطورين يواجهون صعوبة في تحويل صفحات الويب إلى ملفات PDF قابلة للطباعة مع الحفاظ على التخطيط، الخطوط، وجودة الصور.  
@@ -300,8 +296,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 هل لديك أسئلة أخرى؟ اترك تعليقًا، جرّب الخيارات، وتمنّياتنا لك ببرمجة سعيدة! 
 
 ![مخطط يوضح تدفق التحويل من ملف HTML → محرك Aspose.HTML → ملف PDF (إنشاء pdf من html)](image-placeholder.png "تدفق تحويل HTML إلى PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Cara Mengambil Ikon dari HTML dengan Python – Panduan Lengkap
 url: /id/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Ikon dari HTML dengan Python – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara mengekstrak ikon** dari sebuah halaman web tanpa membuka browser? Mungkin Anda sedang membangun katalog situs, alat audit SEO, atau hanya penasaran dengan favicon kecil yang muncul di tab. Kabar baiknya, Anda dapat melakukannya dalam beberapa baris Python—tanpa Selenium, tanpa Chrome headless, hanya file HTML teks biasa.
@@ -253,8 +249,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

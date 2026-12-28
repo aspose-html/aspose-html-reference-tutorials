@@ -63,10 +63,6 @@ title: Hämta beräknad stil i Java – Felsök CSS‑grid med Aspose.HTML
 url: /sv/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta beräknad stil i Java – Felsök CSS Grid med Aspose.HTML
 
 Har du någonsin behövt **get computed style** av ett CSS Grid‑element medan du felsöker en layout? Det är ett vanligt problem—särskilt när webbläsarens utvecklarverktyg inte räcker för automatiserade kontroller. I den här handledningen går vi igenom hur du laddar ett HTML‑dokument, hämtar ett element med dess ID och slutligen visar rutnätslinjer, avstånd och positioner direkt i din konsol.
@@ -273,8 +269,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man lägger till CSS – Inline CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hur man redigerar HTML‑dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

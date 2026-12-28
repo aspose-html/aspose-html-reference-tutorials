@@ -29,10 +29,6 @@ title: Úprava SVG pomocí Pythonu – Kompletní průvodce změnou výplňovýc
 url: /cs/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava SVG pomocí Pythonu – Kompletní průvodce změnou výplňových barev
 
 Už jste někdy potřebovali upravit SVG pomocí Pythonu, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už upravujete barvu loga pro obnovení značky nebo generujete ikony za běhu, naučit se **load SVG document python** a manipulovat s jeho atributy je užitečná dovednost. V tomto tutoriálu projdeme krátkým praktickým příkladem, který vám ukáže, jak **change SVG fill programmatically** a **set SVG fill attribute** bez opuštění skriptu.
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Renderování SVG dokumentu jako PNG v .NET s Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg na png java – Převod SVG na obrázek pomocí Aspose.HTML for Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

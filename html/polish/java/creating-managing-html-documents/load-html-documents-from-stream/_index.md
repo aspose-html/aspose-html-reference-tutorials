@@ -67,10 +67,6 @@ url: /pl/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować dokumenty HTML z strumienia przy użyciu Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -174,12 +170,3 @@ A: Jeśli napotkasz jakiekolwiek problemy, skonsultuj się z [forum wsparcia](ht
 - [Ładuj dokumenty HTML z URL w Aspose.HTML dla Javy](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Ładuj dokumenty HTML z pliku w Aspose.HTML dla Javy](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML dla Javy](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -73,10 +73,6 @@ title: Преобразование HTML в PNG – Руководство по
 url: /ru/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # конвертировать html в png – Полный учебник по пакетному экспорту Java
 
 Когда‑то вам нужно было **конвертировать html в png**, но у вас было лишь несколько файлов и нет времени запускать их по‑одному? Вы не одиноки. Во многих автоматизированных конвейерах — например, генераторы счетов, создатели миниатюр или снимки статических сайтов — разработчикам требуется **конвертировать несколько html‑файлов** за один проход. Хорошая новость? С Aspose.HTML for Java вы можете создать *пул потоков для параллельной обработки* и **задать разрешение изображения dpi** для каждой задачи, не выходя из IDE.
@@ -297,8 +293,3 @@ ConversionBatch batch = new ConversionBatch(Runtime.getRuntime().availableProces
 
 **В: Учитывает ли пул потоков гиперпоточность?**  
 **О:** По умолчанию размер пула равен `Runtime.getRuntime().availableProcessors()`. Это включает логические ядра, так что гиперпоточность используется автоматически.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

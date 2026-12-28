@@ -23,10 +23,6 @@ title: Extraire le HTML d’un MHTML – Guide complet Java
 url: /fr/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le HTML d'un MHTML – Guide Java complet
 
 Vous avez déjà eu besoin d'**extraire le HTML d'un MHTML** mais vous ne saviez pas par où commencer ? Peut‑être avez‑vous reçu un e‑mail archivé (`.mht`) et souhaitez le corps propre pour un aperçu web, ou vous construisez un script de migration qui transforme les archives héritées en pages HTML modernes. Dans les deux cas, le problème est le même : vous avez une archive web monofichier et vous avez besoin du balisage HTML brut.
@@ -229,8 +225,3 @@ N'hésitez pas à adapter l'extrait : remplacez `FileInputStream` par un `ByteAr
 - Combiner cela avec **Apache POI** pour intégrer le HTML nettoyé dans des documents Word ou PDF.
 
 Des questions sur un cas limite spécifique ou envie de partager comment vous avez étendu le script ? Laissez un commentaire ci‑dessous — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Aspose.HTML for PythonでHTMLを処理する際に、ネストされた�
 url: /ja/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python で HTML を処理する際にネストされたリソースを制限する方法
 
 HTML をレンダリングまたは変換する際に **ネストされたリソースを制限** したい場合、このガイドでは Aspose.HTML for Python の設定手順を正確に示します。リソース処理の深さを制御することで、CSS、JavaScript、画像参照が多数階層化したページでの無制限な再帰を防止できます。
@@ -233,8 +229,3 @@ load_options.network_options = network_opts
 - [Aspose.HTML for Java のメッセージ処理とネットワーキング](/html/english/java/message-handling-networking/)
 - [Aspose.HTML for Java のカスタムスキーマフィルタとメッセージ処理](/html/english/java/custom-schema-message-handling/)
 - [Aspose.HTML for Java のデータ処理とストリーム管理](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

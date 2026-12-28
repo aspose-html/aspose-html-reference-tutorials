@@ -50,10 +50,6 @@ schemas:
     answer: Absolutely – the library runs on Java 11, 17, and newer LTS releases.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert HTML to PDF Java: Set Page Margins with Aspose.HTML
 
 In this tutorial you’ll discover **how to convert HTML to PDF Java**‑style using Aspose.HTML for Java while also learning how to set custom page margins, insert page numbers, and add a document title. We’ll walk through clear, step‑by‑step guidance you can copy into your own project, so you can produce professional‑looking PDFs directly from HTML in just a few minutes.
@@ -207,17 +203,8 @@ For deeper guidance, consult the official [Aspose.HTML for Java documentation](h
 **Tested With:** Aspose.HTML for Java 23.12  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Add page numbers with Aspose.HTML Java – Advanced Usage](/html/java/advanced-usage/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

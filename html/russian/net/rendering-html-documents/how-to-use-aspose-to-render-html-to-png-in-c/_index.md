@@ -23,10 +23,6 @@ title: Как использовать Aspose для рендеринга HTML �
 url: /ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose для рендеринга HTML в PNG на C#
 
 Когда‑нибудь задавались вопросом **how to use Aspose**, как превратить веб‑страницу в чёткий PNG‑файл? Вы не одиноки — разработчики постоянно нуждаются в надёжном способе **render HTML to PNG** для отчётов, писем или создания миниатюр. Хорошая новость? С Aspose.HTML это можно сделать в паре строк, и я покажу вам, как именно.
@@ -199,8 +195,3 @@ class AntialiasDemo
 Что дальше? Попробуйте переключить формат вывода на JPEG, поэкспериментируйте с различными размерами изображения или интегрируйте рендерер в ASP.NET Core API, чтобы ваш веб‑сервис мог возвращать PNG‑превью «на лету». Возможности практически безграничны, а теперь у вас есть надёжный фундамент для дальнейшего развития.
 
 Счастливого кодинга, и пусть ваши PNG всегда остаются чёткими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

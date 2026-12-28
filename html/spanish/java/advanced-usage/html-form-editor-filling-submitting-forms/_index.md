@@ -71,10 +71,6 @@ url: /es/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Análisis de JSON en Java al cargar HTML – automatizar el llenado de formularios
 
 En los servicios back‑end modernos de Java a menudo necesitas **analizar JSON en Java** después de interactuar programáticamente con una página web. Usando Aspose.HTML para Java puedes cargar un documento HTML, rellenar sus elementos `<form>`, enviar la solicitud y luego **analizar JSON en Java** la carga JSON del servidor—todo sin un navegador sin cabeza. Este tutorial te guía paso a paso, desde cargar la página hasta extraer una respuesta JSON, para que puedas incrustar la automatización de formularios directamente en tus aplicaciones Java.
@@ -224,11 +220,3 @@ R: Para soporte técnico, visita el foro de soporte de Aspose.HTML **[Foro de so
 - [Cargar documentos HTML desde URL en Aspose.HTML para Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Verificar envío de formulario - Edición y envío de formularios HTML con Aspose.HTML para Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Manejar eventos de carga de documento en Aspose.HTML para Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /net/advanced-features/use-extended-content-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Extended Content Property in .NET with Aspose.HTML
-
 
 In the world of web development, working with HTML is a fundamental skill. Aspose.HTML for .NET is a powerful tool that can make your HTML-related tasks easier and more efficient. This tutorial will take you through the steps to get started with Aspose.HTML for .NET, including prerequisites, importing namespaces, and breaking down each example into easy-to-follow steps.
 
@@ -128,12 +123,3 @@ If you have any questions or need further assistance, feel free to visit the [As
 
 ### Are there any additional resources or tutorials available for Aspose.HTML for .NET?
    Yes, you can find more tutorials and documentation on the [Aspose.HTML website](https://reference.aspose.com/html/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

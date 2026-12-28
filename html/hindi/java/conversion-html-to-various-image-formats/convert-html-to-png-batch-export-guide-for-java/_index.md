@@ -73,10 +73,6 @@ title: HTML को PNG में बदलें – जावा के लि�
 url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में बदलें – पूर्ण Java बैच एक्सपोर्ट ट्यूटोरियल
 
 क्या आपको कभी **convert html to png** करने की ज़रूरत पड़ी, लेकिन आपके पास केवल कुछ फ़ाइलें थीं और उन्हें एक‑एक करके चलाने का समय नहीं था? आप अकेले नहीं हैं। कई ऑटोमेशन पाइपलाइन—जैसे इनवॉइस जेनरेटर, थंबनेल क्रिएटर, या स्टैटिक साइट स्नैपशॉट—में डेवलपर्स को **convert multiple html files** एक ही बार में करना पड़ता है। अच्छी खबर? Aspose.HTML for Java के साथ आप *parallel processing thread pool* बना सकते हैं और प्रत्येक जॉब के लिए **set image resolution dpi** कर सकते हैं, वह भी अपने IDE से बाहर निकले बिना।
@@ -297,8 +293,3 @@ A: हाँ, आप Selenium + हेडलेस Chrome या wkhtmltoimage �
 
 **Q: क्या थ्रेड पूल हाइपर‑थ्रेडिंग को सपोर्ट करता है?**  
 A: डिफ़ॉल्ट रूप से, पूल साइज `Runtime.getRuntime().availableProcessors()` के बराबर होती है। इसमें लॉजिकल कोर भी शामिल होते हैं, इसलिए हाइपर‑थ्रेडिंग स्वचालित रूप से उपयोग में आती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

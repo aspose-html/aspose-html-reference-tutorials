@@ -37,10 +37,6 @@ title: Tải HTML từ tệp trong Python – hướng dẫn từng bước
 url: /vi/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải html từ tệp trong Python – hướng dẫn chi tiết
 
 Nếu bạn cần **tải html từ tệp trong Python**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ học cách **đọc tệp html bằng python**, tải html từ url, và **tạo htmldocument từ chuỗi** để có thể xử lý bất kỳ nguồn nội dung HTML nào.
@@ -200,14 +196,8 @@ Bạn giờ đã biết cách **load html from file in Python** bằng lớp `HT
 
 ## Bạn nên học gì tiếp theo?
 
-
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

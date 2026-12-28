@@ -51,10 +51,6 @@ title: Kaynak işleme seçenekleri oluşturun ve Python'da bir HTML belgesi yük
 url: /tr/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynak işleme seçenekleri oluşturma ve Python’da bir HTML belgesi yükleme
 
 HTML içe aktarma için **resource handling options** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. İster mütevazı bir sayfa, ister *çok sayıda harici varlık çeken büyük bir HTML sayfası* ile çalışıyor olun, aşağıdaki adımlar derinliği kontrol etmenizi, döngüsel referanslardan kaçınmanızı ve bellek kullanımını öngörülebilir tutmanızı sağlar.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

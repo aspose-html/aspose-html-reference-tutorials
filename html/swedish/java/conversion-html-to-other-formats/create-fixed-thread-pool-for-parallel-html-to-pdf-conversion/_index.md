@@ -23,10 +23,6 @@ title: Skapa fast trådpool för parallell HTML‑till‑PDF‑konvertering
 url: /sv/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa fast trådpool för parallell HTML till PDF‑konvertering
 
 Har du någonsin funderat på hur man **skapar en fast trådpool** som kan *konvertera HTML till PDF* utan att överbelasta din CPU? Du är inte ensam—många utvecklare stöter på problem när de snabbt måste **bearbeta flera filer**. Den goda nyheten är att Javas `ExecutorService` gör det enkelt, särskilt när den kombineras med Aspose.HTML. I den här handledningen går vi igenom hur man sätter upp en fast trådpool, laddar varje HTML‑fil, **lägger till paragraf‑HTML** för att markera bearbetningen, och slutligen **sparar HTML som PDF**. I slutet har du ett komplett, produktionsklart exempel som du kan släppa in i vilket Java‑projekt som helst.
@@ -204,8 +200,3 @@ Vi har visat hur man **skapar en fast trådpool** i Java, sedan använder den f�
 Redo för nästa steg? Prova att lägga till en CSS‑stilfil innan konverteringen, eller experimentera med olika trådpoolsstrategier som `ForkJoinPool`. Grunden du byggt här kommer att tjäna dig väl för alla batch‑bearbetningsjobb som behöver snabb bearbetning av HTML‑dokument.
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke, dela den med kollegor, eller lämna en kommentar med dina egna justeringar. Glad kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

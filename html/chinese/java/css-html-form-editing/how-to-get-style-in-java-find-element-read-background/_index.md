@@ -21,10 +21,6 @@ title: 如何在 Java 中获取样式——查找元素并读取背景
 url: /zh/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取样式 – 完整指南
 
 是否曾经好奇在使用 Java 时**如何获取**DOM 元素的样式？也许你在构建网页爬虫、PDF 生成器，或仅仅需要验证页面的外观。在这种情况下，你来对地方了。本教程将展示如何使用 Aspose.HTML **获取样式**，从加载 HTML 文件到读取特定 `<div>` 的背景颜色。
@@ -188,8 +184,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **多个 CSS 文件** – Aspose.HTML 会自动加载通过 `<link>` 标签引用的外部样式表。只需确保 `href` 路径在文件系统或 URL 上可访问。
 - **内联 vs. 外部** – 内联 `style` 属性优先级更高，但计算样式已经考虑了层叠规则，无需额外逻辑。
 - **透明度处理** – 如果 the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

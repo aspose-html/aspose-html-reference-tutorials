@@ -52,10 +52,6 @@ title: Jalankan JavaScript di Java – Panduan lengkap menjalankan JS dari Java
 url: /id/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan JavaScript di Java – panduan lengkap menjalankan JS dari Java
 
 Menjalankan JavaScript sisi klien di dalam aplikasi Java dulu terasa seperti berjalan di atas tali: satu skrip yang tidak berperilaku dapat menggantung JVM atau mengekspos celah keamanan. Dengan sandbox Aspose.HTML Anda mendapatkan lingkungan terkontainer yang membatasi waktu eksekusi, penggunaan memori, dan akses sistem file. Dalam tutorial ini Anda akan belajar cara **memuat file HTML di Java**, dengan aman **memanggil JavaScript dari Java**, dan mengambil hasilnya—semua sambil menjaga server Anda tetap stabil dan aman.
@@ -269,11 +265,3 @@ function add(a, b) { return a + b; }
 - [Buat Panduan Lengkap Java Sandbox Aspose Html](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Cara Mengaktifkan Javascript dalam Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Aktifkan Eksekusi Skrip di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

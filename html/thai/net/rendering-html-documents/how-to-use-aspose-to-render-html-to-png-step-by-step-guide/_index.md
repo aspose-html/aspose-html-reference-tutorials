@@ -23,10 +23,6 @@ title: วิธีใช้ Aspose เพื่อเรนเดอร์ HTML
 url: /th/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose – แปลง HTML เป็น PNG ใน C#
 
 Ever wondered **how to use Aspose** for turning a tiny HTML snippet into a crisp PNG file? You're not the only one. Many developers hit a wall when they need to *render HTML to PNG* on a Linux server or inside a CI pipeline, and they end up reinventing the wheel.
@@ -230,8 +226,3 @@ You’ve just learned **how to use Aspose** to **render HTML to PNG**, **save HT
 From here, you can experiment with higher DPI settings, multi‑page rendering, or even piping the PNG into a PDF generator for full‑document workflows. The flexibility of Aspose.HTML means the sky’s the limit—whether you’re building a thumbnail service, a report generator, or a headless screenshot tool
 
 จากนี้คุณสามารถทดลองตั้งค่า DPI สูงขึ้น, การเรนเดอร์หลายหน้า, หรือแม้แต่ส่ง PNG ไปยังตัวสร้าง PDF เพื่อ workflow เอกสารเต็มรูปแบบ ความยืดหยุ่นของ Aspose.HTML ทำให้ไม่มีขีดจำกัด—ไม่ว่าคุณจะสร้างบริการ thumbnail, ตัวสร้างรายงาน, หรือเครื่องมือ screenshot แบบ headless
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

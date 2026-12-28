@@ -61,10 +61,6 @@ title: Convertir HTML a PDF con un pool de hilos fijo en Java
 url: /es/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF with Fixed Thread Pool Java
 
 ¿Alguna vez te has preguntado cómo **convert HTML to PDF** a una velocidad vertiginosa sin sobrecargar tu CPU? No estás solo: muchos desarrolladores se topan con un obstáculo cuando intentan procesar decenas de informes HTML de una sola vez. ¿La buena noticia? Un **fixed thread pool java** puede transformar ese cuello de botella en una canalización paralela fluida.
@@ -264,7 +260,6 @@ public class ParallelHtmlToPdf {
             System.err.println
 ```
 
-
 ## What Should You Learn Next?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -272,8 +267,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/english/java/configuring-environment/)
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – Limpieza paralela de HTML con ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδη
 url: /el/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε html** από ένα `HTMLDocument` χωρίς να αγγίξετε το σύστημα αρχείων; Ίσως δημιουργείτε μια web‑service που χρειάζεται να επιστρέψει το παραγόμενο markup ως απόκριση, ή απλώς θέλετε να κρατήσετε τα πάντα στη μνήμη για δοκιμές. Σε κάθε περίπτωση, βρίσκεστε στο σωστό σημείο.
@@ -239,8 +235,3 @@ class SaveHtmlToMemory
 Έχετε περισσότερα σενάρια που σας ενδιαφέρουν; Αφήστε ένα σχόλιο, και καλή προγραμματιστική! 
 
 ![How to save HTML example](/images/save-html.png "how to save html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

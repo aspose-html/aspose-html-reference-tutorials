@@ -24,10 +24,6 @@ title: C# में HTML से इमेज बनाएं – चरण‑द
 url: /hi/net/generate-jpg-and-png-images/create-image-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से इमेज बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **create image from HTML** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी बिना झंझट के यह कर सकती है? आप अकेले नहीं हैं। कई डेवलपर्स को जब वे छोटे टेक्स्ट या सटीक लेआउट को PNG में रेंडर करने की कोशिश करते हैं, तो धुंधले परिणाम मिलते हैं। अच्छी खबर यह है कि Aspose.HTML के साथ आप **render HTML to image** को एक ही साफ़ कॉल में कर सकते हैं—कोई अतिरिक्त जटिलता नहीं।
@@ -218,8 +214,3 @@ A: हाँ। `ImageRenderingOptions` को `PageNumber` और `PageCount` �
 कोडिंग का आनंद लें, और आपके स्क्रीनशॉट हमेशा पिक्सेल‑परफेक्ट रहें! 
 
 ![HTML से इमेज बनाने का उदाहरण](C:/Temp/tiny_text_hinting.png "HTML से इमेज आउटपुट")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo PDF từ HTML – Hướng dẫn từng bước C#
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Hướng Dẫn C# Từng Bước
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng không chắc thư viện nào sẽ cho bạn độ nét chữ tuyệt vời và kiểm soát đầy đủ kích thước trang? Bạn không đơn độc. Trong nhiều quy trình chuyển đổi web‑to‑document, rắc rối lớn nhất là làm cho PDF được render trông giống hệt như trong trình duyệt—đặc biệt trên Linux, nơi hinting có thể quyết định độ rõ nét của văn bản.  
@@ -187,8 +183,3 @@ Tiếp theo, bạn có thể khám phá việc thêm header/footer qua CSS `@pag
 Có ý tưởng nào muốn thử? Hãy chia sẻ trong phần bình luận, hoặc tạo pull request trên gist GitHub được liên kết bên dưới. Chúc lập trình vui vẻ, và tận hưởng những PDF sắc nét!  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

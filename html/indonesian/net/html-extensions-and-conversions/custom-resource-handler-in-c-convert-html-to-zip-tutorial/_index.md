@@ -25,10 +25,6 @@ title: Penangan Sumber Daya Kustom di C# – Tutorial Mengonversi HTML ke ZIP
 url: /id/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Mengonversi HTML ke ZIP dalam C#
 
 Pernah bertanya‑tanya bagaimana cara **custom resource handler** mengubah HTML mentah langsung menjadi file ZIP? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika harus mengemas halaman HTML beserta aset‑asetnya tanpa menumpuk file sementara di disk. Kabar baiknya? Dengan Aspose.HTML Anda dapat melakukannya seluruhnya di memori, dan triknya terletak pada custom resource handler.
@@ -226,8 +222,3 @@ Siap untuk langkah selanjutnya? Coba sematkan CSS dan gambar dalam HTML Anda, be
 *Image illustrating the flow of a custom resource handler turning HTML into a ZIP file.*
 
 ![alur penangan sumber daya kustom](https://example.com/placeholder-image.png "alur penangan sumber daya kustom")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

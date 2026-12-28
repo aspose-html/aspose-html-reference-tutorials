@@ -23,10 +23,6 @@ title: Kör JavaScript Java – Kör JS på HTML och lägg till element
 url: /sv/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript Java – Kör JS på HTML & Lägg till element
 
 Har du någonsin funderat på hur man **execute JavaScript Java** utan att starta en webbläsare? Kanske har du en HTML‑rapport som du behöver justera i farten, eller så vill du helt enkelt programatiskt lägga till en `<p>`‑tagg från ditt Java‑backend. Den goda nyheten är att du inte behöver en tung motor som Node.js—Aspose.HTML ger dig en lättviktig `ScriptEngine` som kör JavaScript direkt mot ett `HTMLDocument`.  
@@ -210,8 +206,3 @@ Vi har precis demonstrerat hur man **execute JavaScript Java** kod som **run jav
 Om du är redo att utforska vidare, prova att ladda en fjärr‑URL, manipulera CSS‑klasser eller till och med utvärdera en hel extern skriptfil. Samma mönster—ladda → bind → utvärdera → verifiera—kommer att tjäna dig väl för alla DOM‑centrerade automatiseringsuppgifter.
 
 Har du fler frågor om **run js from java** eller behöver hjälp med att skala detta tillvägagångssätt? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

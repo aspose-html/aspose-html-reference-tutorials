@@ -24,10 +24,6 @@ title: Créer un PNG à partir de SVG en C# – Guide complet étape par étape
 url: /fr/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG à partir de SVG en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer un PNG à partir de SVG** mais vous ne saviez pas quelle bibliothèque choisir ? Vous n’êtes pas seul — de nombreux développeurs rencontrent cet obstacle lorsqu’un élément de conception doit être affiché sur une plateforme uniquement raster. La bonne nouvelle, c’est qu’avec quelques lignes de C# et la bibliothèque Aspose.HTML, vous pouvez **convertir SVG en PNG**, **enregistrer SVG en PNG**, et maîtriser tout le processus de **conversion vecteur vers raster** en quelques minutes.
@@ -217,8 +213,3 @@ Vous disposez maintenant d’un guide complet, prêt pour la production, pour **
 N’hésitez pas à expérimenter : modifiez `Width`/`Height`, activez ou désactivez `UseAntialiasing`, ou intégrez la conversion dans une API ASP.NET Core qui sert des PNG à la demande. Ensuite, vous pourrez explorer la **conversion vecteur vers raster** pour d’autres formats (JPEG, BMP) ou combiner plusieurs PNG en une sprite sheet pour optimiser les performances web.
 
 Des questions sur les cas limites ou envie de voir comment cela s’intègre dans une chaîne de traitement d’images plus large ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

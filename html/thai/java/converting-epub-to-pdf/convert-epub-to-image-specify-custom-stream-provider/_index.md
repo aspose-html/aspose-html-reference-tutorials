@@ -64,10 +64,6 @@ url: /th/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงรูปภาพจาก EPUB – การระบุ Custom Stream Provider สำหรับการแปลง EPUB เป็นรูปภาพ
 
 ## คำตอบสั้น
@@ -204,15 +200,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [แปลง EPUB เป็นภาพโดยใช้ Aspose.HTML for Java – ตั้งค่าขนาดหน้าที่กำหนดเอง](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [วิธีแปลง EPUB เป็นภาพด้วย Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB เป็น PDF – ระบุ Custom Stream Provider](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

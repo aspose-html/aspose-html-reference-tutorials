@@ -46,10 +46,6 @@ title: 如何创建 Aspose sandbox java – 完整指南
 url: /zh/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 Aspose sandbox java – 完整指南
 
 是否曾需要 **create Aspose HTML sandbox**，但不确定如何将加载的页面与主 JVM 隔离？也许您正在构建网络爬虫、测试工具，或只是想在不产生副作用的情况下实验远程页面。在本教程中，我们将逐步演示这些内容，并且还会向您展示 **retrieve page title java** 的方法。
@@ -250,11 +246,3 @@ A: 有。加载文档后，调用 `document.save("snapshot.png", SaveFormat.Png)
 - [如何在 Java 中使用 Sandbox 将 HTML 转换为 PDF 的分步指南](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [使用 Aspose.HTML for Java 从 HTML 创建 PDF – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [在 Java 中启用脚本执行的完整 Aspose HTML 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でフォントをプログラム的に結合する方法 – ステッ
 url: /ja/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でフォントをプログラム的に組み合わせる方法
 
 C# のコード1行で **フォントを組み合わせる方法** を考えたことはありますか？Webベースのエディタや PDF ジェネレータ、ゲーム UI を作っていて、同時に **太字** *かつ* *斜体* のテキストが必要になるかもしれません。良いニュースは、何十もの呼び出しを書かなければならないわけではなく、ちょっとしたビット単位のトリックさえあれば完了です。
@@ -222,8 +218,3 @@ C# で **フォントを組み合わせる** 方法を基礎からカバーし�
 このトリックを知ったので、ぜひ実験してみてください—下線、取り消し線、あるいは影やエンボス効果のカスタムフラグなどを追加してみましょう。このパターンは美しくスケールし、UI コードをクリーンで表現力豊かに保てます。
 
 このガイドが役立ったと思ったら、チームメイトと共有したり、グラフィックユーティリティを保管しているリポジトリにスターを付けてください。コーディングを楽しんで、テキストが常に思い描いた通りに表示されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

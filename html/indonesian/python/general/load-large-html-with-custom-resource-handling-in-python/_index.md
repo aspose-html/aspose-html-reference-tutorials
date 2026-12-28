@@ -31,10 +31,6 @@ title: Muat HTML besar dengan penanganan sumber daya khusus di Python
 url: /id/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat HTML Besar dengan Penanganan Sumber Daya Kustom di Python
 
 Jika Anda perlu **memuat HTML besar** di Python, panduan ini menunjukkan cara melakukannya dengan Aspose.HTML. Dengan menggunakan **penanganan sumber daya kustom** Anda dapat membatasi kedalaman sumber daya bersarang, menjaga konsumsi memori tetap dapat diprediksi, dan menghindari rekursi tak berujung ketika sebuah halaman merujuk banyak aset eksternal.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

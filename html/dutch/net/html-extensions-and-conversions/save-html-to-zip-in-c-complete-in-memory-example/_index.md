@@ -25,10 +25,6 @@ title: HTML opslaan in ZIP in C# – Volledig voorbeeld in het geheugen
 url: /nl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan naar ZIP in C# – Volledig In‑Memory Voorbeeld
 
 Heb je ooit **HTML opslaan naar ZIP** nodig gehad maar wist je niet hoe je alles in het geheugen kunt houden? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze een gegenereerde HTML-pagina willen bundelen met de bijbehorende assets zonder de schijf aan te raken tot het allerlaatste moment.
@@ -250,8 +246,3 @@ Voel je vrij om te experimenteren — vervang de HTML‑string, voeg afbeeldinge
 Veel plezier met coderen, en moge je archieven altijd zip‑tastisch zijn! 
 
 ![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="opslaan html naar zip diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

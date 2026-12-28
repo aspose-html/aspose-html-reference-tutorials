@@ -49,10 +49,6 @@ tags:
 title: HTML naar PDF converteren in Java – pdf-paginaformaat en resolutie instellen
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in Java – pdf-paginaformaat en resolutie instellen
 
 Heb je je ooit afgevraagd hoe je **HTML naar PDF** kunt **converteren** in Java terwijl je ook **pdf-paginaformaat** kunt instellen en DPI kunt regelen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze nauwkeurige paginagrootte, marges of beeldresolutie nodig hebben voor afdrukbare PDF's zoals facturen, rapporten of e‑books.  
@@ -298,11 +294,3 @@ public class ConvertWithOptions {
 - [Hoe HTML naar PDF Java converteren - Paginamarges instellen met Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [PDF-paginaformaat aanpassen met Aspose.HTML voor Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Hoe HTML naar PDF Java converteren – Met Aspose.HTML voor Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak vložit obrázky z HTML do PDF pomocí Aspose – Java průvodce
 url: /cs/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak vložit obrázky do HTML do PDF pomocí Aspose – Java průvodce
 
 Už jste se někdy zamýšleli **jak vložit obrázky**, když převádíte HTML na PDF v Javě? Nejste jediní. Mnoho vývojářů narazí na problém, když jejich HTML odkazuje na obrázky umístěné uvnitř JARu nebo na soukromém serveru, a převod skončí prázdnými zástupci. Dobrá zpráva? Aspose HTML for Java vám umožní připojit **vlastní resource handler**, takže každý obrázek, CSS nebo skript může být vyřešen přesně tak, jak potřebujete.
@@ -272,8 +268,3 @@ Pokud vám toto nastavení vyhovuje, další logické kroky jsou:
 ---  
 
 ![how to embed images example](placeholder.png "how to embed images in PDF conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

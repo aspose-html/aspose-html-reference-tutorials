@@ -62,10 +62,6 @@ title: 如何為在 Python 中載入大型 HTML 文件建立資源處理選項
 url: /zh-hant/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中為載入大型 HTML 文件建立資源處理選項
 
 如果您需要為巨大的 HTML 檔案 **建立資源處理選項**，本教學將會精確示範如何操作。載入大型 HTML 文件可能會迅速耗盡記憶體或觸發遞迴限制，但透過正確的選項設定，您可以讓處理過程保持穩定且效能良好。
@@ -256,8 +252,3 @@ with FileStream(document_path, FileStream.READ) as stream:
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

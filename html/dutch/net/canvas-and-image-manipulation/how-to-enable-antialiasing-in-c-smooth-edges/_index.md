@@ -24,10 +24,6 @@ title: Hoe antialiasing in C# in te schakelen – Gladde randen
 url: /nl/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing in C# in te schakelen – Gladde randen
 
 Heb je je ooit afgevraagd **hoe je antialiasing** in een C#‑tekenroutine kunt inschakelen? Je bent niet de enige—ontwikkelaars worstelen voortdurend met gekartelde lijnen en wazige tekst, vooral bij het renderen van UI‑rijke graphics. Het goede nieuws is dat een paar eigenschapsaanpassingen die ruwe randen kunnen omtoveren tot zijdezachte visuals, en je krijgt bovendien een merkbare verbetering in **tekstweergave**.
@@ -220,8 +216,3 @@ Klaar voor de volgende stap? Experimenteer met verschillende pen‑diktes, aange
 Happy coding, en geniet van die boterzachte visuals! 
 
 ![Screenshot van antialias_demo.png die gladde randen en duidelijke tekst toont – hoe antialiasing in te schakelen]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

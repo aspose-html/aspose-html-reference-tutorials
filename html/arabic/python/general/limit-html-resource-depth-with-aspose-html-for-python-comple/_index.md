@@ -54,10 +54,6 @@ title: تحديد عمق موارد HTML باستخدام Aspose.HTML للباي
 url: /ar/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقليل عمق موارد HTML باستخدام Aspose.HTML للبايثون – دليل كامل
 
 هل تساءلت يومًا كيف **تحدّ من عمق موارد HTML** عند تحويل أو معالجة صفحات الويب في بايثون؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تتدفق الأصول الخارجية مثل الصور، السكريبتات، أو الأنماط إلى ما هو أبعد مما يحتاجون فعليًا، مما يسبب بطء في عمليات البناء ومخرجات ضخمة.
@@ -247,8 +243,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

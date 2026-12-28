@@ -23,10 +23,6 @@ title: Java에서 Authorization 헤더 설정 – URL에서 HTML 로드 완전 �
 url: /ko/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인증 헤더 설정 – Aspose.HTML을 사용하여 URL에서 HTML 로드
 
 Java에서 보호된 웹 페이지를 가져올 때 **인증 헤더 설정**이 필요했던 적이 있나요? 내부 API에서 보고서를 가져오거나 서비스 토큰만으로 접근 가능한 대시보드를 스크래핑하고 있을 수도 있습니다. 좋은 소식은 저수준 `HttpURLConnection` 코드를 직접 작성할 필요가 없다는 것입니다. Aspose.HTML을 사용하면 사용자 정의 HTTP 헤더—*특히* 중요한 `Authorization` 헤더—를 문서 로더에 직접 첨부할 수 있습니다.
@@ -207,8 +203,3 @@ public class UrlWithHeaders {
 다음 단계로는 **POST 요청을 위한 Java 스타일 HTTP 헤더 추가**, 가져온 DOM 파싱, 혹은 이 코드를 더 큰 웹 스크래핑 프레임워크에 통합할 수 있습니다. 어떤 선택을 하든 패턴은 동일합니다: 헤더 맵을 만들고 `HTMLDocumentLoadOptions`에 첨부한 뒤 Aspose.HTML이 무거운 작업을 대신하도록 하세요.
 
 행복한 코딩 되시길 바라며, HTTP 호출이 언제나 필요한 데이터를 반환하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

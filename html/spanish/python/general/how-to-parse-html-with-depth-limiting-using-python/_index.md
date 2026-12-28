@@ -47,10 +47,6 @@ title: Cómo analizar HTML con limitación de profundidad usando Python
 url: /es/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo analizar HTML con limitación de profundidad usando Python
 
 Si necesitas **how to parse html** de un informe grande, el primer paso es cargar el documento HTML con una red de seguridad que detenga el anidamiento profundo. Este tutorial te muestra cómo cargar un documento HTML, establecer una profundidad máxima de manejo y **prevent infinite recursion** cuando los recursos se referencian entre sí.
@@ -217,8 +213,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo analizar HTML Java – Cargar, consultar y contar elementos](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [cómo consultar html en Java – cargar HTML, selector CSS y extraer encabezados](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

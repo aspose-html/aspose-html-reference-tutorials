@@ -26,10 +26,6 @@ title: Comment obtenir le style en Java – charger le HTML et le sélecteur de 
 url: /fr/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment obtenir le style en Java – charger du HTML & query selector
 
 Vous vous êtes déjà demandé **comment obtenir le style** d’un élément lorsque vous analysez du HTML avec Java ? Peut‑être que vous créez un scraper, un outil de test, ou que vous devez simplement vérifier des indices visuels dans une page générée. Bonne nouvelle : Aspose.HTML rend cela très simple. Dans ce tutoriel, nous allons charger un document HTML, utiliser un **exemple de query selector**, puis lire la **propriété background-color** d’un élément `<div>`. Pas de magie, juste du code Java clair que vous pouvez copier‑coller et exécuter.
@@ -181,8 +177,3 @@ Si le `<div>` n’a aucune couleur d’arrière‑plan définie, la sortie sera 
 Vous savez maintenant **comment obtenir le style** de n’importe quel élément lorsque vous **chargez le document HTML** avec Aspose.HTML, exécutez un **exemple de query selector**, et extrayez la **propriété background‑color**. Le code est autonome, fonctionne avec n’importe quel JDK récent, et gère proprement les éléments manquants ou les styles non définis. Vous pouvez étendre cette approche pour récupérer les tailles de police, les marges, ou même les valeurs calculées après l’exécution de JavaScript (Aspose.HTML supporte également l’évaluation de scripts).  
 
 Essayez‑le, modifiez le sélecteur, et découvrez quels autres trésors CSS vous pouvez révéler. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách sử dụng handler trong Aspose.HTML – Tải HTML, Lưu dưới 
 url: /vi/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng handler trong Aspose.HTML – Tải HTML, Lưu dưới dạng ZIP
 
 Bạn đã bao giờ tự hỏi **cách sử dụng handler** khi kéo một trang web vào ứng dụng .NET của mình chưa? Có thể bạn đã thử `HtmlDocument.Open` và nhận được HTML, nhưng các hình ảnh, CSS và phông chữ lại biến mất. Đó là một vấn đề phổ biến—các tài nguyên sẽ bị mất nếu bạn không chỉ định cho Aspose.HTML cách xử lý chúng.  
@@ -175,8 +171,3 @@ Chúng ta đã tìm hiểu **cách sử dụng handler** để chặn tài nguy�
 - **Khám phá các tính năng khác của Aspose.HTML:** Chuyển đổi PDF, thao tác DOM, hoặc render không giao diện.
 
 Có câu hỏi về trường hợp sử dụng cụ thể—có thể bạn cần giữ JavaScript hoặc xử lý các trang yêu cầu xác thực? Hãy để lại bình luận bên dưới; mình sẽ sẵn sàng giải đáp sâu hơn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

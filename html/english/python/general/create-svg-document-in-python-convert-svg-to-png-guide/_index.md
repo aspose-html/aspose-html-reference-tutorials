@@ -29,10 +29,6 @@ title: Create SVG Document in Python – Convert SVG to PNG Guide
 url: /python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create SVG Document in Python – Convert SVG to PNG Guide
 
 Ever needed to **create SVG document** in Python but weren’t sure where to start? You’re not the only one—developers constantly ask, “How do I turn a vector drawing into a PNG without fiddling with external tools?” The good news is that with Aspose.HTML for Python you can spin up an SVG, **save SVG file**, and **export SVG as PNG** all in a few lines of code.
@@ -201,17 +197,10 @@ Got a quirky SVG you’re struggling with? Drop a comment, and we’ll troublesh
 
 ![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

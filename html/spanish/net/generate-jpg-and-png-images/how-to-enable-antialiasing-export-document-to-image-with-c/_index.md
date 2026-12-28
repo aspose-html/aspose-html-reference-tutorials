@@ -24,10 +24,6 @@ title: Cómo habilitar el antialiasing – Exportar documento a imagen con C#
 url: /es/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar el antialiasing – Exportar documento a imagen en C#
 
 ¿Alguna vez te has preguntado **cómo habilitar el antialiasing** al convertir un documento en una imagen? Tal vez intentaste una llamada rápida a `Save` y el resultado se veía dentado, especialmente en líneas diagonales. La buena noticia es que no necesitas ser un mago de los gráficos, solo unas pocas líneas de C# y las opciones correctas.
@@ -217,8 +213,3 @@ A continuación, podrías explorar agregar marcas de agua, ajustar la DPI para u
 ¡Feliz codificación y disfruta de esas imágenes nítidas y antialiasadas!
 
 ![PNG renderizado con antialiasing habilitado](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

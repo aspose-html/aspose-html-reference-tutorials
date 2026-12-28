@@ -24,10 +24,6 @@ title: Cómo consultar HTML con Aspose.HTML – Guía completa de Java
 url: /es/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo consultar html con Aspose.HTML – Guía completa de Java
 
 ¿Alguna vez te has preguntado **cómo consultar html** cuando necesitas extraer elementos específicos de una página? Tal vez estés construyendo un scraper, un harness de pruebas, o simplemente necesites validar etiquetas de imagen en un portal interno. En mi experiencia, la forma más sencilla es dejar que una biblioteca robusta haga el trabajo pesado, y **Aspose.HTML for Java** encaja perfectamente en ese papel.  
@@ -177,8 +173,3 @@ A continuación, prueba a cambiar la condición `alt='logo'` por algo más compl
 Si te resultó útil esta guía, compártela, deja un comentario o explora otros temas de Aspose.HTML como la modificación del DOM o la renderización a PDF. ¡Feliz consulta!  
 
 ![how to query html example](/images/aspose-html-query.png "how to query html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

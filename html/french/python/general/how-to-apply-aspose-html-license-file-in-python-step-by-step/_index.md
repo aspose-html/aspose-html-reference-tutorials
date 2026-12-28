@@ -62,10 +62,6 @@ title: Comment appliquer le fichier de licence Aspose.HTML en Python – guide �
 url: /fr/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer le fichier de licence Aspose.HTML en Python – guide étape par étape
 
 Si vous devez **appliquer le fichier de licence Aspose.HTML** dans un projet Python, ce guide vous montre le code exact dont vous avez besoin. Que vous construisiez un outil de scraping web ou que vous génériez des rapports HTML, charger correctement la licence débloque l’ensemble complet des fonctionnalités sans filigranes d’évaluation.
@@ -229,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Appliquer une licence à compte‑cumulatif en .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Appliquer une licence à compte‑cumulatif avec Aspose.HTML en .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Utiliser une licence à compte‑cumulatif en .NET avec Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

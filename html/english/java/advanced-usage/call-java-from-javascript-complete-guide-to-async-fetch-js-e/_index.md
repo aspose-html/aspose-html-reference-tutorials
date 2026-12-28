@@ -63,10 +63,6 @@ tags:
 - async programming
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to call Java from JavaScript async fetch and JS engine
 
 In this tutorial you’ll discover **how to call Java from JavaScript** using Aspose.HTML, run asynchronous JavaScript with the modern **fetch API**, and retrieve JSON data back into Java. The example runs entirely inside a Java‑backed HTML document—no external web server or extra libraries are required. By the end you’ll have a ready‑to‑run snippet that demonstrates a clean bridge between Java and JavaScript, perfect for server‑side rendering or custom scripting scenarios.
@@ -313,9 +309,3 @@ Happy coding!
 - [Call Java From Javascript Add Host Object And Run Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

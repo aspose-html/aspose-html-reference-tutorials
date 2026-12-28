@@ -24,10 +24,6 @@ title: Eszköz pixelarány beállítása Java-ban – HTML mobilra konvertálás
 url: /hu/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eszköz Pixel Arány beállítása Java-ban – HTML mobilra konvertálása
 
 Gondolkodtál már azon, hogyan **állítható be az eszköz pixel aránya** Java-ban, hogy a HTML valóban úgy nézzen ki, mintha egy telefonon lenne? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja **HTML-t mobilra konvertálni** valódi eszköz nélkül, és csak találgatja, hogy a layout valóban működik-e.  
@@ -156,8 +152,3 @@ A: Helyezz be web‑font hivatkozásokat a HTML-be, vagy ágyazd be a betűtípu
 ## Összegzés
 
 Most már egy stabil, **eszköz pixel arány beállítása** munkafolyamatod van, amely lehetővé teszi a **HTML mobilra konvertálását**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

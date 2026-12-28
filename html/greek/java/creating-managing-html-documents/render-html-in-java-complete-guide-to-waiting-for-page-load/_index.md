@@ -23,10 +23,6 @@ title: Απόδοση HTML σε Java – Πλήρης Οδηγός για την
 url: /el/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε Java – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **αποδώσετε HTML σε Java** αλλά η σελίδα συνέχιζε να φορτώνει ατέλειωτα λόγω ασύγχρονων script; Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα. Οι σύγχρονες ιστοσελίδες βασίζονται σε `async/await`, κλήσεις fetch και client‑side templating, έτσι ένα απλό `HttpURLConnection` σας δίνει μόνο το σκελετό, όχι το τελικό DOM που σας ενδιαφέρει.
@@ -160,8 +156,3 @@ System.out.println("Background color: " + bgColor);
 Μη διστάσετε να πειραματιστείτε με διαφορετικούς selectors, να καταγράψετε screenshots (`htmlDoc.save("page.png")`), ή ακόμη και να ενσωματώσετε το δικό σας JavaScript πριν καλέσετε τη `waitForLoad()`. Οι δυνατότητες είναι ατελείωτες όπως το ίδιο το web.
 
 Έχετε ερωτήσεις ή αντιμετωπίσατε κάποιο περίεργο σφάλμα; Αφήστε ένα σχόλιο παρακάτω και ας το λύσουμε μαζί. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

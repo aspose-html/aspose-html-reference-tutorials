@@ -55,10 +55,6 @@ title: Cara Menggunakan ZipHandler – Mengarsipkan Halaman Web sebagai ZIP di C
 url: /id/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan ZipHandler – Mengarsipkan Halaman Web sebagai ZIP di C#
 
 Pernah bertanya-tanya **bagaimana cara menggunakan ZipHandler** untuk menyimpan seluruh halaman web ke dalam file ZIP yang rapi? Anda bukan satu-satunya. Baik Anda sedang membangun alat backup, layanan caching konten, atau hanya membutuhkan cara cepat untuk mengunduh sebuah halaman untuk dibaca secara offline, menguasai pola ini dapat menghemat berjam‑jam kerja manual.
@@ -245,8 +241,3 @@ Selamat coding, semoga arsip ZIP Anda selalu bersih dan lengkap!
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

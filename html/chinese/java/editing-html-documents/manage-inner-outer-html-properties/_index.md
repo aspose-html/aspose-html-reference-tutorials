@@ -56,10 +56,6 @@ url: /zh/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 将 HTML 转换为字符串
 
 ## 介绍
@@ -188,18 +184,11 @@ A: 使用 `document.save("output.pdf")` 或 `document.save("output.png")` 可分
 ## 结论
 您已经学习了如何在 Aspose.HTML for Java 中 **将 HTML 转换为字符串**，使用 `setInnerHTML` 管理内部 HTML，以及使用 `getOuterHTML` 获取外部 HTML。这些功能让您能够以编程方式构建动态网页内容、生成电子邮件或在存储前预处理 HTML，既高效又灵活。接下来，探索库的转换功能，将 HTML 一键转换为 PDF、图像，甚至 Word 文档。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中编辑 HTML 文档](/html/java/editing-html-documents/)
 - [在 Java 中将 Html 转换为 Pdf 的分步指南（含页面尺寸）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

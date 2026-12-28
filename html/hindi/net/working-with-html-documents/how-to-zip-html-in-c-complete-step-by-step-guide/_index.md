@@ -25,10 +25,6 @@ title: C# में HTML को ज़िप कैसे करें – प�
 url: /hi/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **how to zip html** फ़ाइलों को ज़िप करने की ज़रूरत पड़ी है ताकि आप एक पेज को उसके CSS, इमेज़ और स्क्रिप्ट्स के साथ एक ही पैकेज में भेज सकें? आप अकेले नहीं हैं। कई वेब‑डिप्लॉयमेंट परिदृश्यों में आप एक पोर्टेबल बंडल चाहते हैं जिसे कोई सहयोगी फ़ोल्डर में ड्रॉप करके तुरंत खोल सके। अच्छी ख़बर यह है कि कुछ ही लाइनों के C# कोड और Aspose.HTML लाइब्रेरी के साथ आप **save html with css**, इमेज़ एम्बेड कर सकते हैं, और **create zip archive c#** बिना किसी अस्थायी फ़ोल्डर के बना सकते हैं।
@@ -264,8 +260,3 @@ class Program
 यदि यह गाइड आपके लिए उपयोगी रहा, तो इसे शेयर करें, अपने स्वयं के ट्वीक के साथ कमेंट करें, या अधिक उन्नत परिदृश्यों जैसे PDF कन्वर्ज़न या HTML‑to‑image रेंडरिंग के लिए Aspose.HTML डॉक्यूमेंटेशन देखें। Happy coding! 
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="how to zip html illustration"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

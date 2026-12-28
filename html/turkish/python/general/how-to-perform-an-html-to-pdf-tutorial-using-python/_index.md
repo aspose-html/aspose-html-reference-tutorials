@@ -35,10 +35,6 @@ title: Python kullanarak HTML'den PDF'ye dönüşüm öğreticisi nasıl yapıl�
 url: /tr/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile html'den pdf oluşturma öğreticisi
 
 Eğer bir **html'den pdf öğreticisi** arıyorsanız, bu rehber size sadece birkaç satır Python kodu ile HTML'den PDF nasıl oluşturulacağını tam olarak gösterir. Rapor oluşturmayı otomatikleştiriyor ya da web içeriğini çevrimdışı okumak için dışa aktarıyor olun, Aspose.HTML kütüphanesi dönüşümü zahmetsiz hâle getirir.
@@ -247,17 +243,10 @@ Bundan sonra **pdf nasıl oluşturulur** konusunu su işaretleriyle, birden fazl
 
 İyi kodlamalar ve HTML içeriğinizi şık PDF'lere dönüştürmenin tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'HTML रेंडर जावा: लंबा पृष्ठ PNG म�
 url: /hi/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Java – Convert Long Page to PNG
 
 क्या आपको कभी **HTML Java को रेंडर** करके एक साफ़ PNG फ़ाइल चाहिए थी, लेकिन जिस पेज को आप हैंडल कर रहे हैं वह अनंत तक फैला हुआ है? यह अक्सर तब होता है जब आपके पास एक लंबी रिपोर्ट, इनवॉइस सूची, या स्क्रॉलिंग ब्लॉग पोस्ट हो जिसे आप ईमेल या आर्काइव के लिए स्नैपशॉट लेना चाहते हैं।  
@@ -220,8 +216,3 @@ A: रेंडरर कंटेंट को निर्दिष्ट च�
 ## Wrap‑Up
 
 हमने अभी **HTML Java को PNG इमेज में रेंडर** किया, एक लम्बे पेज को प्रबंधनीय चंक में स्लाइस किया, और सबसे आम ट्यून‑अप्स को कवर किया। चाहे आप CMS के लिए थंबनेल बना रहे हों  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

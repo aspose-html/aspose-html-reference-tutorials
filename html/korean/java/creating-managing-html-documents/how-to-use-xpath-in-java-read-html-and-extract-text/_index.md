@@ -22,10 +22,6 @@ title: Java에서 XPath 사용 방법 – HTML 읽고 텍스트 추출
 url: /ko/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 XPath 사용 방법 – HTML 읽고 텍스트 추출하기
 
 HTML 파일을 Java에서 **xpath를 어떻게 사용하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 웹으로 생성된 페이지에서 제목, 헤딩 또는 다른 노드를 추출하려 할 때 바로 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 코드만으로 브라우저에서와 동일하게 DOM을 쿼리하고, 필요한 텍스트를 가져올 수 있다는 것입니다.
@@ -199,8 +195,3 @@ Aspose.HTML은 HTML 네임스페이스를 자동으로 무시하지만, 실제 X
 다음 단계로는 **xpath select element java**를 활용해 더 복잡한 쿼리를 시도하거나, **java extract element text**를 여러 노드에 적용해 미니 크롤러를 구축해 보세요. 가능성은 무한하며, 방금 작성한 코드는 신뢰할 수 있는 빌딩 블록이 될 것입니다.
 
 속성, 네임스페이스, 성능 튜닝 등에 대한 질문이 있으면 아래 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

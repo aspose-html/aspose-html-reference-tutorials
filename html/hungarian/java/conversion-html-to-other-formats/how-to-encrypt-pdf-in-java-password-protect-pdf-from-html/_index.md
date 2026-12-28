@@ -23,10 +23,6 @@ title: Hogyan titkosítsuk a PDF-et Java-ban – PDF jelszóval védése HTML-b�
 url: /hu/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan titkosítsuk a PDF-et Java-ban – PDF jelszóval védése HTML-ből
 
 Gondolkodtál már azon, **hogyan titkosíts PDF** fájlokat közvetlenül a Java kódodból? Lehet, hogy egy webportált építesz, amely lehetővé teszi a felhasználók számára a jelentések letöltését, de meg kell óvnod ezeket a dokumentumokat a kíváncsi szemek elől. A jó hír? Az Aspose.HTML for Java-val **jelszóval védheted a PDF** fájlokat, miközben HTML oldalakat konvertálsz PDF‑be – extra eszközök vagy manuális lépések nélkül.
@@ -206,8 +202,3 @@ Elindultunk a kérdéssel, **hogyan titkosíts PDF-et** HTML‑ből PDF‑re Jav
 - **Fedezz fel más jogosultsági kombinációkat**: próbáld meg letiltani a nyomtatást nagyon bizalmas dokumentumok esetén.
 - **Tömeges feldolgozás több HTML fájlra**: tedd a konvertálást egy ciklusba, és generálj zip‑et a titkosított PDF‑ekből.
 - **Digitális aláírásokkal kombinálás**: titkosítás után használd az Aspose.PDF‑t kriptográfiai aláírás hozzáadásához a megtagadhatatlanság érdekében
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

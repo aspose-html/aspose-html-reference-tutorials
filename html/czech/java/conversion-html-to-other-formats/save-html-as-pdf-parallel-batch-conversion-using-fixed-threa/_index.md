@@ -27,10 +27,6 @@ title: Uložit HTML jako PDF – paralelní dávková konverze pomocí pevného 
 url: /cs/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit HTML jako PDF – paralelní dávková konverze pomocí pevného thread poolu v Javě
 
 Už jste někdy potřebovali **uložit HTML jako PDF**, ale zjistili, že jednovláknový přístup je bolestně pomalý? Nejste jediní – vývojáři často narazí na limit při konverzi desítek stránek po sobě. Dobrou zprávou je, že můžete **převést HTML na PDF** paralelně, nechat CPU udělat těžkou práci a mezitím si vychutnat kávu.
@@ -223,8 +219,3 @@ Právě jste se naučili, jak **uložit HTML jako PDF** efektivně tím, že př
 Další kroky? Zkuste napájet program skenováním adresáře (`Files.list(Paths.get("YOUR_DIRECTORY"))`) pro automatické objevení, nebo experimentujte s `PdfSaveOptions` pro ladění komprese a metadat. Můžete také integrovat tuto logiku do Spring Boot REST endpointu a proměnit službu na on‑demand HTML‑to‑PDF API.
 
 Neváhejte kód upravit, přidat logování nebo vyměnit Aspose.HTML za jinou knihovnu – hlavní myšlenka zůstává stejná: získat znovupoužitelný dokument, provádět konverze paralelně a vždy uklidit executor. Šťastné programování a užijte si rychlostní boost!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

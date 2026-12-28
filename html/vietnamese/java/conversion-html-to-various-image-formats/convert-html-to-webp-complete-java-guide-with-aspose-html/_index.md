@@ -51,10 +51,6 @@ title: Cách sử dụng Aspose HTML Maven để chuyển đổi HTML sang WebP 
 url: /vi/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose HTML Maven để chuyển đổi HTML sang WebP – hướng dẫn Java đầy đủ
 
 Nếu bạn cần **chuyển đổi HTML sang WebP** trong một ứng dụng Java, cách đáng tin cậy nhất là sử dụng **Aspose HTML Maven**. Thư viện này xử lý việc render HTML không giao diện, nhúng phông chữ và mã hoá WebP chỉ với vài dòng code. Trong các phần tiếp theo, bạn sẽ thấy cách thêm artifact Maven, cấu hình chất lượng ảnh, và thậm chí tạo AVIF như một giải pháp dự phòng hiện đại — tất cả mà không cần công cụ bên ngoài.
@@ -312,11 +308,3 @@ A: Tất cả các trình duyệt hiện đại (Chrome, Edge, Firefox, Safari�
 - [HTML to Image Java – Chuyển đổi HTML sang TIFF với Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Chuyển đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/java/configuring-environment/use-message-handlers/)
 - [svg sang png java – Chuyển đổi SVG sang Image với Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Convertir le HTML en PNG avec Python – Guide complet de sauvegarde en s
 url: /fr/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PNG avec Python – Guide complet de sauvegarde en streaming
 
 Vous vous êtes déjà demandé **comment convertir HTML en PNG avec Python** sans créer de fichier temporaire sur le disque ? Dans ce tutoriel, nous vous guiderons à travers les étapes précises pour **convertir HTML en PNG** en utilisant la fonctionnalité de sauvegarde en streaming, afin que vous puissiez **écrire le PNG dans un fichier** rapidement et proprement. Que vous transformiez une page de rapport massive en image ou que vous ayez besoin d’une vignette pour un aperçu web, la technique fonctionne pour tout document HTML, quelle que soit sa taille.
@@ -204,8 +200,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser Aspose pour rendre le HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML vers PNG Java - Convertir HTML en PNG avec Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Comment rendre le HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

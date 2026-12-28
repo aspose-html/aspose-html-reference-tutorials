@@ -31,10 +31,6 @@ title: Get Element Display Value in Java – Aspose HTML Sandbox Guide
 url: /java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Element Display Value in Java – Aspose HTML Sandbox Guide
 
 Ever wondered how to **get element display value** from a live HTML page while pretending you’re on a phone? You’re not alone. In many testing or automation scenarios you need to know whether a navigation bar is hidden, shown, or toggled by CSS media queries. This tutorial walks you through exactly that—using Aspose.HTML for Java’s sandbox feature to load an HTML document, configure a mobile‑like user agent, query an element by selector, and finally read its computed style.
@@ -225,17 +221,10 @@ Remember, the same approach works for any CSS property—just replace `getDispla
 
 Got questions about edge cases, or want to see how to export the whole computed style sheet? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

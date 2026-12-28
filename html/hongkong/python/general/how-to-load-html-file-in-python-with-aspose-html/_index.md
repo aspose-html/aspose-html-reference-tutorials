@@ -54,10 +54,6 @@ title: 如何在 Python 中使用 Aspose.HTML 載入 HTML 檔案
 url: /zh-hant/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 載入 HTML 檔案
 
 如果您需要 **load HTML file python** 並操作其 DOM，本教學將展示完整的工作流程。您將看到如何匯入 Aspose.HTML 函式庫、載入 HTML 檔案、透過新增元素來操作 DOM，最後 **convert HTML to PDF**——全部以清晰、可執行的程式碼示範。
@@ -195,8 +191,3 @@ HTML loaded, element appended, and PDF saved as output.pdf
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

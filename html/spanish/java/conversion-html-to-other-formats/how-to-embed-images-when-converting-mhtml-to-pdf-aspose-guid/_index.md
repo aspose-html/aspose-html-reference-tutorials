@@ -24,10 +24,6 @@ title: Cómo incrustar imágenes al convertir MHTML a PDF – Guía de Aspose
 url: /es/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar imágenes al convertir MHTML a PDF – Guía de Aspose
 
 ¿Alguna vez te has preguntado **cómo incrustar imágenes** durante una conversión de MHTML‑a‑PDF y mantener el archivo resultante ligero? No eres el único. Muchos desarrolladores se topan con un problema cuando sus PDFs se inflan porque cada recurso — fuentes, scripts, incluso pequeños íconos — se incluye dentro. ¿La buena noticia? Con Aspose.HTML for Java puedes indicarle al convertidor que incruste **solo las imágenes**, dejando todo lo demás como referencias externas. Ese único ajuste a menudo reduce drásticamente el tamaño del PDF.
@@ -195,8 +191,3 @@ A partir de aquí podrías:
 Ya sea que estés construyendo un servicio de generación de informes, una canalización de email‑a‑PDF, o simplemente organizando páginas web archivadas, controlar qué se incrusta es una palanca clave para el rendimiento y el costo. Pruébalo, ajusta las opciones y deja que tus PDFs permanezcan lo más esbeltos posible.
 
 *¡Feliz codificación!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

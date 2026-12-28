@@ -24,10 +24,6 @@ title: HTML létrehozása karakterláncból C#‑ban – Egyedi erőforráskezel
 url: /hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató
 
 Szükséged volt már **html létrehozására karakterláncból** egy .NET alkalmazásban, de nem tudtad, hogyan kapd meg a kimenetet anélkül, hogy ideiglenes fájlt írnál? Nem vagy egyedül. Sok automatizálási helyzetben **html konvertálása karakterláncra**, közvetlenül egy memória‑pufferbe szeretnéd átküldeni, és esetleg **html kiírása a konzolra** a hibakereséshez.
@@ -236,8 +232,3 @@ Mindezek a forgatókönyvek profitálnak az általunk felépített memóriában 
 Próbáld ki a következő mikroszolgáltatásodban, egységtesztedben vagy gyors szkriptben. A minta skálázható, teljesítmény‑optimalizált, és rendezetten tartja a kódbázist.
 
 Ha elakadtál, vagy van ötleted a bővítésre, írj egy megjegyzést alul. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

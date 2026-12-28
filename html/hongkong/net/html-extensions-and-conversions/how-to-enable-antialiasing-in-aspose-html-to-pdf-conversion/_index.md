@@ -71,10 +71,6 @@ title: 如何在 Aspose HTML 轉 PDF 轉換中啟用抗鋸齒 (C#)
 url: /zh-hant/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML 轉 PDF 轉換中啟用抗鋸齒 (C#)
 
 有沒有想過在 Linux 伺服器或高 DPI 工作站上 **如何啟用 antialiasing** 同時 **convert HTML to PDF**？你並不是唯一的。在許多實務專案中，預設文字看起來鋸齒狀，尤其在現代顯示器上檢視輸出時更為明顯。  
@@ -268,8 +264,3 @@ class MyResourceHandler : ResourceHandler
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

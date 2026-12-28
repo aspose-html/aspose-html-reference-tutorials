@@ -23,10 +23,6 @@ title: Uložení HTML jako ZIP v C# – Kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **save HTML as ZIP**, ale nebyli jste si jisti, které .NET třídy použít? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když chtějí zabalit webovou stránku spolu s jejími prostředky pro offline použití nebo distribuci. Dobrá zpráva? S vestavěným `System.IO.Compression.ZipArchive` to můžete udělat během několika řádků a získáte také čistý způsob, jak řídit zápis každého prostředku.
@@ -224,8 +220,3 @@ class Program
 2. **Parallelize large assets** – Pokud máte desítky megabajtů obrázků, zvažte zařazení volání `HandleResource` do `Task` poolu a zápis do archivu souběžně (přesto respektujte jednorázovou povahu zápisu `ZipArchive`).  
 3. **Compress wisely** – `ZipArchive` používá Deflate ve výchozím nastavení. Pro již komprimované soubory (JPEG, PNG) můžete nastavit `entry.CompressionLevel = CompressionLevel.NoCompression` pro zrychlení operace.  
 4. **Security** – If the ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 在 C# 中建立粗斜體字型 – 完整指南
 url: /zh-hant/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立粗斜體字體 – 完整指南
 
 曾經需要在 C# 網頁渲染專案中**建立粗斜體字體**，卻不確定該呼叫哪個 API 嗎？你並不是唯一遇到這個問題的人——許多開發者在首次使用 Aspose.Html 時都會卡關。好消息是，你只需兩行程式碼就能**建立粗斜體字體**，同時還能學會**套用多種字體樣式**以及**設定字體大小與字族**。
@@ -180,8 +176,3 @@ class Program
 - [在 C# 中以程式方式結合字體 – 步驟指南](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [在 Java 中將 EPUB 轉換為 PDF 時嵌入字體](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

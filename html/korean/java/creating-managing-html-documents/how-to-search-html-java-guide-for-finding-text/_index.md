@@ -23,10 +23,6 @@ title: HTML 검색 방법 – 텍스트 찾기를 위한 Java 가이드
 url: /ko/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 검색 방법 – 텍스트 찾기를 위한 Java 가이드
 
 Ever wondered **how to search html** files from a Java application? In this tutorial we’ll walk you through loading an HTML document, searching text in HTML, and extracting the positions of each match—all with Aspose HTML for Java. Whether you need to find a single word or run a **search text case insensitive** query, the steps below have you covered.
@@ -161,8 +157,3 @@ What’s next? Try swapping the hard‑coded term with a user‑supplied string,
 If you enjoyed this guide, check out our other tutorials on **load html document java**‑related topics, such as rendering HTML to PDF or extracting images from a page. Happy coding, and may your searches always return the results you expect!
 
 이 가이드를 즐기셨다면 HTML을 PDF로 렌더링하거나 페이지에서 이미지를 추출하는 등 **load html document java** 관련 주제에 대한 다른 튜토리얼도 확인해 보세요. 코딩을 즐기시고, 검색 결과가 항상 기대한 대로 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

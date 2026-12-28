@@ -23,10 +23,6 @@ title: HTML konvertálása PDF-re Java-ban – Aspose párhuzamos példa
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-aspose-parallel-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Java-ban – Aspose párhuzamos példa
 
 Szükséged volt már **HTML PDF-re konvertálására** menet közben, de aggódtál a teljesítménybeli szűk keresztmetszetek miatt? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor webes jelentéseket, számlákat vagy statikus weboldalakat dolgoz fel kötegelt módon. A jó hír, hogy az Aspose HTML for Java segítségével felállíthatsz egy apró szálkészletet, és tucatnyi dokumentumot párhuzamosan PDF‑vé alakíthatsz, mindezt néhány sor kóddal.
@@ -276,8 +272,3 @@ Bemutattuk, hogyan lehet **HTML PDF-re konvertálni** Java‑ban az Aspose HTM
 Készen állsz a következő szintre? Próbáld ki:
 
 - **Haladásfigyelő** hozzáadását
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

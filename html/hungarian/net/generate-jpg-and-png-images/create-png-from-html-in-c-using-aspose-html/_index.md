@@ -63,10 +63,6 @@ title: PNG létrehozása HTML-ből C#-ban az Aspose.HTML segítségével
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML‑ből C#‑ban az Aspose.HTML segítségével
 
 Ha **PNG‑t szeretne létrehozni HTML‑ből** egy .NET alkalmazásban, ez az útmutató végigvezeti a teljes folyamaton. Megmutatjuk, hogyan **konvertálhat HTML‑t PNG‑re** néhány C# sorral, az Aspose.HTML erőteljes renderelő motorjával.
@@ -285,8 +281,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

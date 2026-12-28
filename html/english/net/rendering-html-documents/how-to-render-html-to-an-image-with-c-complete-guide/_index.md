@@ -22,10 +22,6 @@ title: How to render html to an image with C# – Complete Guide
 url: /net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to render html to an image with C# – Complete Guide
 
 Ever wondered **how to render html** into a bitmap without pulling in a heavyweight browser engine? You're not alone. Many developers hit a wall when they need a quick PNG of a snippet, a full page, or even a ZIP‑packed HTML document. In this tutorial we’ll walk through a practical solution that **enables antialiasing**, lets you **load an HTML file**, supports **HTML from string**, and shows you how to apply a **bold font style**—all in plain C#.
@@ -230,8 +226,3 @@ Next steps? Try swapping out the `WebFontStyle.Bold` for `Italic` or a custom fo
 Got more questions about HTML rendering, antialiasing tricks, or ZIP packaging? Leave a comment, and happy coding! 
 
 ![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

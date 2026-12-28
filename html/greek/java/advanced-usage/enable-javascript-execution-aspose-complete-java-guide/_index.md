@@ -54,10 +54,6 @@ title: Ενεργοποίηση Εκτέλεσης JavaScript Aspose – Πλή�
 url: /el/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Εκτέλεσης JavaScript Aspose – Πλήρης Οδηγός Java
 
 Η ενεργοποίηση της εκτέλεσης JavaScript στο Aspose είναι συχνά το χαμένο κομμάτι όταν χρειάζεται να αποδώσετε δυναμικό HTML σε περιβάλλον Java. Αντιμετωπίζετε δυσκολίες στο να τρέξουν τα client‑side scripts μέσα στο **Aspose HTML for Java**; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν μεταφέρουν διαδικασίες προσανατολισμένες στο web σε backend υπηρεσίες. Σε αυτό το tutorial θα δημιουργήσουμε ένα **JavaScript sandbox**, θα φορτώσουμε μια δυναμική σελίδα και θα εξάγουμε το τελικό markup από το `HTMLDocument`. Στο τέλος θα έχετε ένα σταθερό, εκτελέσιμο παράδειγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Maven ή Gradle.
@@ -223,8 +219,3 @@ sandbox.setConsole(new MyConsole()); // MyConsole implements com.aspose.html.san
 - [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Μετατροπή HTML σε PDF – Εκτέλεση Web Request στο Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

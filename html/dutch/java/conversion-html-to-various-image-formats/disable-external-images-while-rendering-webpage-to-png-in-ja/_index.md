@@ -50,10 +50,6 @@ title: Externe afbeeldingen uitschakelen bij het renderen van een webpagina naar
 url: /nl/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe afbeeldingen uitschakelen tijdens het renderen van een webpagina naar PNG in Java
 
 Heb je ooit **externe afbeeldingen moeten uitschakelen** wanneer je een webpagina naar PNG rendert in Java? Misschien bouw je een thumbnail‑service die geïsoleerd moet blijven van het openbare internet, of je wilt simpelweg garanderen dat er tijdens de conversie geen afbeeldingen van derden lekken. Hoe dan ook, je bent op de juiste plek.
@@ -264,8 +260,3 @@ Happy coding, en vergeet niet je succesverhalen te delen in de reacties!
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze handleiding](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML naar PNG te renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Hoe CSS te bewerken – Geavanceerde externe CSS‑bewerking met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

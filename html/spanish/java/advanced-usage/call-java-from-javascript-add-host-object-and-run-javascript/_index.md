@@ -53,10 +53,6 @@ title: Llamar a java desde javascript – agregar host object y ejecutar javascr
 url: /es/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Llamar a java desde javascript – agregar objeto host y ejecutar javascript en java
 
 ¿Alguna vez necesitaste **llamar a java desde javascript** dentro de una aplicación Java? Tal vez estés construyendo un motor de informes HTML dinámico o simplemente quieras exponer un registrador Java a un script que controlas. En este tutorial verás exactamente cómo agregar un objeto host, ejecutar JavaScript en Java, e incluso **registrar desde JavaScript** de vuelta a la JVM, todo con Aspose.HTML.
@@ -324,10 +320,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Habilitar la ejecución de scripts en Java Guía completa de Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Ejecutar Javascript en Java Guía completa para ejecutar Js desde](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Cómo aislar Javascript Guía completa de Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

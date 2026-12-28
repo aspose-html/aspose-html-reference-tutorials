@@ -7,10 +7,6 @@ weight: 21
 url: /sv/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS- och HTML-formulärredigering med Aspose.HTML för Java
 
 ## Introduktion
@@ -46,12 +42,6 @@ Lär dig hur du laddar HTML, använder CSS‑väljare och extraherar rubriker me
 
 ### [Hämta beräknad stil Java – Extrahera bakgrundsfärg från HTML](./get-computed-style-java-extract-background-color-from-html/)
 Lär dig hur du använder Aspose.HTML för Java för att hämta beräknad stil och extrahera bakgrundsfärgen från ett HTML-dokument.
-
-
-
-
-
-
 
 ### [Hämta elementets beräknade stil i Java – Fullständig steg‑för‑steg‑guide](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Lär dig hur du programatiskt får tag på ett elements beräknade CSS‑stil med Aspose.HTML för Java i en detaljerad guide.
@@ -130,10 +120,3 @@ Lär dig hur du programatiskt extraherar CSS‑stilar från ett HTML‑element m
 
 ### [Hur man läser CSS och extraherar bakgrundsfärg från en HTML-fil i Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Hur man läser CSS i Java och extraherar bakgrundsfärgen från ett element. Lär dig att parsa en HTML‑fil, hämta elementets stil och läsa bakgrundsfärgen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

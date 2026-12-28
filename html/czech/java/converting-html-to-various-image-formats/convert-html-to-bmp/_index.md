@@ -65,10 +65,6 @@ url: /cs/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na BMP pomocí Aspose.HTML pro Java
 
 V tomto komplexním průvodci se naučíte **jak převést html na bmp** pomocí Aspose.HTML pro Java, knihovny, která poskytuje pixel‑dokonalé vykreslení webového obsahu na straně serveru. Ať už potřebujete generovat náhledy pro zprávy, archivovat webové stránky jako bezztrátové obrázky, nebo automatizovat pracovní postupy dokumentů, tento tutoriál vás provede každým krokem – od nastavení prostředí až po přesné Java příkazy, které vytvoří soubor BMP. Na konci budete mít znovupoužitelný vzor, který funguje s libovolným zdrojem HTML a lze jej rozšířit na další formáty obrázků, jako PNG, JPEG nebo GIF.
@@ -227,10 +223,3 @@ Nyní máte robustní, připravenou pro produkci metodu **convert html to bmp** 
 - [Převod HTML na různé formáty obrázků](/html/java/converting-html-to-various-image-formats/)
 - [HTML na obrázek Java – Převod HTML na TIFF s Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Převod HTML na PNG s Aspose.HTML Message Handlers v Javě](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

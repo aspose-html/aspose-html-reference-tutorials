@@ -73,10 +73,6 @@ title: Konwersja HTML do PNG – Przewodnik eksportu wsadowego dla Javy
 url: /pl/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konwertuj html do png – Kompletny samouczek eksportu wsadowego w Javie
 
 Kiedykolwiek potrzebowałeś **konwertować html do png**, ale miałeś tylko garść plików i brak czasu, aby uruchamiać je pojedynczo? Nie jesteś sam. W wielu potokach automatyzacji — pomyśl o generatorach faktur, twórcach miniatur lub migawkach statycznych stron — programiści muszą **konwertować wiele plików html** jednocześnie. Dobra wiadomość? Dzięki Aspose.HTML for Java możesz uruchomić *pula wątków przetwarzania równoległego* i **ustawić rozdzielczość obrazu dpi** dla każdego zadania, bez wychodzenia z IDE.
@@ -297,8 +293,3 @@ O: Tak, możesz użyć Selenium + headless Chrome lub wkhtmltoimage, ale te pode
 
 **P: Czy pula wątków uwzględnia hyper‑threading?**  
 O: Domyślnie rozmiar puli jest równy `Runtime.getRuntime().availableProcessors()`. To obejmuje rdzenie logiczne, więc hyper‑threading jest automatycznie wykorzystywany.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

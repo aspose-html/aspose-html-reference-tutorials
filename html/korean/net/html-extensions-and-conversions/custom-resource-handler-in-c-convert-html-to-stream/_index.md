@@ -29,10 +29,6 @@ title: C# 사용자 정의 리소스 핸들러 – HTML을 스트림으로 변�
 url: /ko/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 리소스 핸들러 – HTML을 스트림으로 변환
 
 Ever wondered how to **custom resource handler** your way through HTML conversion while keeping everything in memory? You're not alone. Many developers hit a wall when they need to *convert HTML to stream* without touching the file system, especially in cloud‑native or sandboxed environments.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

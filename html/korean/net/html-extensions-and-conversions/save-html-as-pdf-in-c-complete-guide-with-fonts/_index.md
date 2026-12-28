@@ -22,10 +22,6 @@ title: C#에서 HTML을 PDF로 저장하기 – 폰트 포함 완전 가이드
 url: /ko/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PDF로 저장하기 – 폰트 포함 전체 가이드
 
 HTML을 PDF로 **저장**해야 하는데 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 인보이스, 보고서, 혹은 인쇄 가능한 영수증을 웹 콘텐츠에서 바로 생성하려 할 때 이 문제에 부딪힙니다.  
@@ -267,8 +263,3 @@ C#을 사용해 **HTML을 PDF로 저장**하는 전체 과정을 살펴보았습
 - 이 워크플로를 ASP.NET Core API에 통합해 웹 서비스에서 실시간 PDF 반환  
 
 렌더링 파이프라인에 대한 질문이나 특정 상황에 대한 도움이 필요하면 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

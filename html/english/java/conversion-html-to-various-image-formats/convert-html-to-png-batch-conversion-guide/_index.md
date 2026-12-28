@@ -68,10 +68,6 @@ title: Convert html to png – Batch conversion guide
 url: /java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert html to png – Batch conversion guide
 
 Ever needed to **convert html to png** but only had a handful of files lying around? You’re not the only one—developers often face the same dilemma when building thumbnails, email previews, or automated reports. The good news is that with a few lines of Java and the Aspose.HTML library you can **save html as png** in bulk, no manual clicking required.
@@ -301,11 +297,3 @@ If you ran into any hiccups or have ideas for further enhancements—maybe a com
 - [Convert Html To Png Batch Conversion Guide](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Convert Html To Webp Complete Java Guide With Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 19
 url: /ar/net/html-document-manipulation/generate-xps-documents-by-xpsdevice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستندات XPS بواسطة XpsDevice في .NET باستخدام Aspose.HTML
-
 
 في العصر الرقمي، يعتمد تطوير الويب الفعّال غالبًا على دمج أدوات ومكتبات مختلفة لتبسيط عملية التطوير. Aspose.HTML for .NET هي إحدى هذه الأدوات التي يمكنها تحسين مشاريع تطوير الويب بشكل كبير. تتيح لك هذه المكتبة القوية التعامل مع مستندات HTML برمجيًا. في هذا الدليل التفصيلي، سنقدم لك Aspose.HTML for .NET، ونرشدك خلال المتطلبات الأساسية، ونوضح لك كيفية البدء في استخدام المكتبة.
 
@@ -117,9 +112,3 @@ A1: غالبًا ما يتم استخدام Aspose.HTML لـ .NET لمهام م�
 ### س5: أين يمكنني العثور على الدعم أو طلب المساعدة مع Aspose.HTML لـ .NET؟
 
  ج5: إذا واجهت أي مشاكل أو كان لديك أسئلة، يمكنك زيارة[منتديات Aspose.HTML](https://forum.aspose.com/) للحصول على دعم المجتمع أو الاتصال بفريق دعم Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

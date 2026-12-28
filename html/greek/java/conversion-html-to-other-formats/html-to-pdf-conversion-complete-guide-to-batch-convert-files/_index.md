@@ -24,10 +24,6 @@ title: Μετατροπή html σε pdf – Πλήρης Οδηγός για Μ�
 url: /el/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή html σε pdf – Πλήρης Οδηγός Μαζικής Μετατροπής
 
 Ποτέ χρειάστηκε **html to pdf conversion** για δεκάδες αρχεία και αναρωτηθήκατε αν πρέπει να εκτελείτε ξεχωριστή διαδικασία για το καθένα; Αυτό είναι ένα κοινό πρόβλημα, ειδικά όταν το ίδιο έργο απαιτεί επίσης τη μετατροπή γραφικών SVG σε εικόνες PNG ή τη μετατροπή e‑books σε έγγραφα Word. Σε αυτόν τον οδηγό θα σας δείξουμε **πώς να κάνετε batch convert** ένα μεικτό σύνολο εγγράφων με ένα μόνο, καθαρό πρόγραμμα Java.
@@ -251,8 +247,3 @@ batchConverter.addConversion("report.html", "report.pdf", pdfOpts);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε υδατογράφημα PDF, να συμπιέσετε το PNG output, ή να ενσωματώσετε αυτή τη δουλειά batch σε μια μικροϋπηρεσία Spring Boot. Το ίδιο pattern κλιμακώνεται — απλώς συνεχίστε να προσθέτετε εργασίες και αφήστε τη μηχανή batch να κάνει το δύσκολο.
 
 Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για περαιτέρω βελτιώσεις, αφήστε ένα σχόλιο παρακάτω. Καλό coding και απολαύστε την απλότητα της μαζικής μετατροπής!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

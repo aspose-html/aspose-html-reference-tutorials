@@ -51,10 +51,6 @@ title: convertir html en docx en Python – Exporter HTML en PNG
 url: /fr/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir html en docx avec Python – Exporter HTML en PNG
 
 Vous avez déjà eu besoin de **convert html to docx** mais vous ne saviez pas comment le faire en Python ? Vous n'êtes pas seul—de nombreux développeurs souhaitent également **export html as png** pour des miniatures rapides ou des aperçus d'e‑mail. Dans ce tutoriel, nous parcourrons la solution complète et exécutable en utilisant Aspose.HTML, couvrant tout, de l'installation de la bibliothèque à la gestion des cas limites comme les images manquantes ou les fichiers volumineux.
@@ -191,8 +187,6 @@ Aspose.HTML propose un ensemble riche de paramètres que vous pouvez ajuster :
 
 Vous pouvez combiner n’importe laquelle de ces options dans un seul appel :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -200,8 +194,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en PNG avec .NET et Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Comment convertir HTML en PDF avec Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

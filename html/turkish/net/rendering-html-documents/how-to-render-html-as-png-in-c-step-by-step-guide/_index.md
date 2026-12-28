@@ -24,10 +24,6 @@ title: C#'ta HTML'yi PNG olarak nasıl render'layabilirsiniz – Adım Adım Reh
 url: /tr/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG olarak C#'de nasıl render'lamak – Adım Adım Kılavuz
 
 Hiç **HTML'yi nasıl render'layacağınızı** bir tarayıcıyla uğraşmadan doğrudan bir PNG dosyasına dönüştürmeyi merak ettiniz mi? Belki bir e-postada bir web sayfasının küçük bir anlık görüntüsünü eklemeniz gerekiyor ya da bir CMS için bir küçük resim hizmeti oluşturuyorsunuz. Her iki durumda da sorun, işaretlemeyi saklayabileceğiniz veya sunabileceğiniz bir bitmap'e dönüştürmek üzerine.
@@ -215,8 +211,3 @@ Boyutları istediğiniz gibi ayarlamaktan, farklı HTML snippet'leri denemekten 
 ---
 
 ![HTML'yi PNG olarak render etme örneği](https://example.com/placeholder.png "HTML'yi PNG olarak render etme – örnek çıktı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

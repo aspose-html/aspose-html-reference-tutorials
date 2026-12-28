@@ -51,10 +51,6 @@ title: 從 MHTML 提取 HTML – 完整 Java 指南
 url: /zh-hant/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 MHTML 提取 HTML – 完整 Java 指南
 
 是否曾經需要**從 MHTML 提取 HTML**，卻不知從何開始？你並非唯一遇到此問題的人。MHTML 檔案會將網頁、其 CSS、腳本與圖片打包成單一檔案——儲存方便，但當你想要取回各個元件時卻相當麻煩。在本教學中，我們將示範如何提取 MHTML、將 MHTML 轉換為檔案，甚至使用 Aspose.HTML for Java 從 MHTML 中抽取圖片。
@@ -175,8 +171,6 @@ A: 撰寫簡易迴圈，列舉所有 `.mhtml` 檔案，將每個檔案載入 `HT
 **Tested With:** Aspose.HTML for Java 23.10  
 **Author:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -226,11 +220,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 MHTML](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 XPS](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

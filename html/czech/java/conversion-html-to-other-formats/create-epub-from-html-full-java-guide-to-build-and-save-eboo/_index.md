@@ -24,10 +24,6 @@ title: Vytvořte EPUB z HTML – Kompletní Java průvodce tvorbou a ukládání
 url: /cs/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření EPUB z HTML – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **create EPUB from HTML**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku při převodu webového obsahu na e‑knihy. Dobrou zprávou je, že s Aspose.HTML for Java můžete převést HTML na EPUB, přidat obálkový obrázek EPUB a nakonec **save EPUB file** pomocí několika řádků kódu.
@@ -190,8 +186,3 @@ Nyní můžete automatizovat generování e‑knih pro dokumentaci, tutoriály n
 - Spojte tento přístup s CI/CD pipeline, aby každé vydání automaticky dodávalo aktualizovaný EPUB.
 
 Neváhejte upravit kód, vyměnit vlastní zdroje a nechte svou představivost volně plynout. Šťastné budování e‑knih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

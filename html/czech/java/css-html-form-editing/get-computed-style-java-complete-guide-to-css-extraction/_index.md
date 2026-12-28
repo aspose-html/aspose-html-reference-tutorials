@@ -30,10 +30,6 @@ title: Získání vypočteného stylu v Javě – Kompletní průvodce extrakcí
 url: /cs/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vypočteného stylu Java – Kompletní průvodce extrakcí CSS
 
 Už jste někdy potřebovali **get computed style java** pro prvek, ale nebyli jste si jisti, kde začít? Nejste v tom sami – vývojáři často narazí na problém, když se snaží získat konečné hodnoty v pixelech z živé HTML stránky pomocí Javy.  
@@ -216,7 +212,6 @@ Pokud se vám tento průvodce líbil, sdílejte ho, zanechte komentář nebo pro
 
 ![Snímek obrazovky výstupu konzole zobrazující výsledky get computed style java](images/computed-style-output.png "výstup get computed style java")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -224,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

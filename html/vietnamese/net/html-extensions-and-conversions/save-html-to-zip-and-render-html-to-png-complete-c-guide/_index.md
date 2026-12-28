@@ -24,10 +24,6 @@ title: Lưu HTML vào ZIP và Render HTML thành PNG – Hướng dẫn C# đầ
 url: /vi/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML thành ZIP và Chuyển đổi HTML sang PNG – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save HTML to ZIP** nhưng không chắc làm sao để giữ toàn bộ quá trình trong bộ nhớ và vẫn có được một file zip gọn gàng? Bạn không đơn độc. Nhiều lập trình viên gặp khó khăn này khi muốn đóng gói các tài nguyên web mà không phải ghi đĩa hai lần.  
@@ -263,8 +259,3 @@ Nếu bạn mở `output.zip` sẽ thấy `input.html` bên trong; mở `output.
 | **Can I add multiple HTML files to the same ZIP?** | Chắc chắn. Chỉ cần tạo thêm các instance `HTMLDocument` và gọi `Save(zipHandler)` cho mỗi file. Mỗi lần gọi sẽ tạo một entry mới với tên file gốc của tài liệu. |
 | **What if my HTML references external images?** | Đảm bảo các hình ảnh đó có thể truy cập được qua đường dẫn tương đối và bạn sao chép chúng vào zip trước khi render, hoặc nhúng chúng dưới dạng data URI base‑64. |
 | **Is the `Font` class cross‑platform?** | |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

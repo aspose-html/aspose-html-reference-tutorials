@@ -10,10 +10,6 @@ url: /sv/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger timeout – Hantera nätverkstimeout i Aspose.HTML för Java
 
 ## Introduktion
@@ -128,10 +124,3 @@ Genom att följa stegen ovan vet du nu **how to set timeout** och **configure ne
 **Senast uppdaterad:** 2026-02-23  
 **Testad med:** Aspose.HTML for Java 23.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

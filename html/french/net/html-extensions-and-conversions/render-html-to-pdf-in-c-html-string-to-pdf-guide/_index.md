@@ -32,10 +32,6 @@ title: Rendu du HTML en PDF en C# – guide de conversion d’une chaîne HTML e
 url: /fr/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre du HTML en PDF avec C# – Guide complet
 
 Vous avez déjà eu besoin de **rendre du HTML en PDF** à partir d’une chaîne sans toucher au système de fichiers ? Vous n’êtes pas seul. Dans de nombreux scénarios de micro‑services ou sans serveur, il faut produire un PDF **sans jamais créer de fichier physique**, et c’est là qu’un **gestionnaire de ressources personnalisé** devient un véritable sauveur.
@@ -283,17 +279,10 @@ R : Fournissez une URI de base lors de l’appel à `Open`, par ex., `doc.Open
 
 **
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Convertir du HTML en PDF avec .NET et Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convertir du SVG en PDF avec .NET et Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

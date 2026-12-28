@@ -21,10 +21,6 @@ title: HTML mentése Aspose.Html segítségével – Lépésről lépésre útmu
 url: /hu/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t az Aspose.Html segítségével – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan mentse el a html**-t egy C# alkalmazásból anélkül, hogy a hajadba harapnál? Nem vagy egyedül. Sok fejlesztőnek kell egy oldalt generálnia menet közben – legyen az egy számla, egy jelentés vagy egy dinamikus e‑mail sablon – és aztán a lemezre írni. A jó hír, hogy az Aspose.Html a teljes folyamatot meglepően egyszerűvé teszi.
@@ -220,8 +216,3 @@ Készen állsz a kísérletezésre? Próbáld meg módosítani a markupot, hogy 
 Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg egy kollégával, vagy írj egy megjegyzést a saját variációiddal. Boldog kódolást!
 
 ![Diagram, amely bemutatja a folyamatot: HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (hogyan mentse el a html folyamat diagram)](image-placeholder.png "hogyan mentse el a html folyamat diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

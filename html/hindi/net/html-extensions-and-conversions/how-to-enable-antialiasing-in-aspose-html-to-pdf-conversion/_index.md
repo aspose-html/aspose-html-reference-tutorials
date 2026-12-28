@@ -74,10 +74,6 @@ title: Aspose HTML से PDF रूपांतरण (C#) में एंट�
 url: /hi/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF रूपांतरण (C#) में एंटीएलियासिंग कैसे सक्षम करें
 
 क्या आप कभी सोचते रहे हैं **how to enable antialiasing** जबकि आप **convert HTML to PDF** एक Linux सर्वर या हाई‑DPI वर्कस्टेशन पर कर रहे हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में डिफ़ॉल्ट टेक्स्ट जैग्ड दिखता है, विशेष रूप से जब आउटपुट को आधुनिक डिस्प्ले पर देखा जाता है।  
@@ -271,8 +267,3 @@ class MyResourceHandler : ResourceHandler
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

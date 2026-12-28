@@ -66,10 +66,6 @@ title: Cách sử dụng tùy chọn tài nguyên với Aspose.HTML cho Python
 url: /vi/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng tùy chọn tài nguyên với Aspose.HTML cho Python
 
 Nếu bạn thắc mắc **cách sử dụng** các tùy chọn xử lý tài nguyên với Aspose.HTML cho Python, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách cấu hình `ResourceHandlingOptions`, giới hạn độ sâu xử lý tối đa, và tải một trang HTML lớn mà không làm cạn kiệt bộ nhớ.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cách thêm Trình xử lý với Aspose.HTML cho Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Xử lý dữ liệu và Quản lý luồng trong Aspose.HTML cho Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /vi/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tệp HTML trong Java với Aspose.HTML
 
 ## Giới thiệu
@@ -124,10 +120,3 @@ A: Đối với các tệp rất lớn, hãy cân nhắc tải tài liệu ở c
 **Cập nhật lần cuối:** 2026-05-04  
 **Kiểm thử với:** Aspose.HTML cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

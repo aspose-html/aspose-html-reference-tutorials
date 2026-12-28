@@ -21,10 +21,6 @@ title: 如何在 Java 中读取 CSS – 使用 Aspose.HTML 的完整指南
 url: /zh/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中读取 CSS – 使用 Aspose.HTML 的完整指南
 
 是否曾经想过 **如何读取 CSS**，在编写 Java 代码时从实时的 HTML 文档中获取？你并不是唯一有此需求的人。在许多项目中——比如邮件模板、UI 测试或动态 PDF 生成——你需要检查浏览器（或渲染引擎）最终会应用的样式。幸运的是，Aspose.HTML 为此提供了简洁的 API。
@@ -207,8 +203,3 @@ Aspose.HTML 轻量级，没有外部浏览器二进制文件，完全在 Java �
 <img src="how-to-read-css-java.png" alt="在 Java 中读取 CSS 示例图" style="max-width:100%;">
 
 *上图展示了流程：加载 → 选择 → 计算 → 读取。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

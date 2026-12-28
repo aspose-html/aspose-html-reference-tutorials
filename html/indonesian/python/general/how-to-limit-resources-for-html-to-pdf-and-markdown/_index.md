@@ -36,10 +36,6 @@ title: Cara membatasi sumber daya untuk HTML ke PDF dan Markdown
 url: /id/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi sumber daya untuk HTML ke PDF dan Markdown
 
 Jika Anda perlu **cara membatasi sumber daya** selama konversi HTML skala besar, panduan ini menunjukkan solusi lengkap. Dengan mengonfigurasi opsi penanganan sumber daya, Anda mencegah pengambilan eksternal yang dalam, menjaga penggunaan memori tetap rendah, dan tetap mendapatkan output PDF dan Markdown yang akurat.
@@ -187,8 +183,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

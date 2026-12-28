@@ -31,10 +31,6 @@ title: Как скачать иконки с помощью Python — Полн�
 url: /ru/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скачать иконки с помощью Python – Полное руководство
 
 Когда‑то задавались вопросом **как скачать иконки** с сайта без ручного клика правой кнопкой мыши по каждой? Вы не одиноки. Будь то создание инструмента аудита бренда или просто желание иметь локальную копию каждого favicon, с которым вы сталкиваетесь, освоение этой задачи экономит время и усилия.
@@ -245,8 +241,3 @@ for index, href in enumerate(icon_hrefs):
 - [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

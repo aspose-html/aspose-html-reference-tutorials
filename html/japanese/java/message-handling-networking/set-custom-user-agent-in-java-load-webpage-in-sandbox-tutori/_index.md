@@ -20,10 +20,6 @@ title: Javaでカスタムユーザーエージェントを設定 – サンド�
 url: /ja/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカスタムユーザーエージェントを設定 – サンドボックスでウェブページを読み込む
 
 Javaで**カスタムユーザーエージェントを設定**したいと思ったことはありますか？しかし、対象サイトにモバイルブラウザとして認識させる方法が分からない…という方は多いです。多くのサイトは、*User‑Agent* ヘッダーが見慣れたものかどうかで、異なるHTMLを返したり、リクエスト自体をブロックしたりします。良いニュースは、Aspose.HTML を使えば、サンドボックス内で**カスタムユーザーエージェントを設定**し、ページを読み込み、実際のデバイスがレンダリングしたかのように DOM を操作できるということです。
@@ -186,8 +182,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 さまざまなデバイス文字列や画面サイズ、さらにはカスタムヘッダーを試してみてください。試せば試すほど、サーバーがどのようにエージェントに反応するかを深く理解でき、ウェブ自動化、テスト、データ抽出に不可欠なスキルが身につきます。
 
 コーディングを楽しんで、あなたのリクエストが常に歓迎されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

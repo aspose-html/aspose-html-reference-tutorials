@@ -20,10 +20,6 @@ title: Java で Aspose.HTML を使用してスタイルを取得する方法 –
 url: /ja/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to get style in Java with Aspose.HTML – Complete Programming Tutorial
 
 サーバーサイドで HTML を解析しているときに、DOM 要素から **スタイルを取得する方法** を考えたことはありませんか？たとえば、ブランドガイドに合わせてボタンの色を取得したり、PDF レンダリングパイプラインのために正確なフォントサイズが必要だったりするでしょう。要するに、外部ファイルから CSS を取得するページから **背景色を抽出** し、**フォントサイズを抽出** する信頼できる方法が必要です。
@@ -174,8 +170,3 @@ CSS が十六進表記（`#2196F3`）で色を定義していても、Aspose.HTM
 他の CSS プロパティやメディアクエリ、動的 HTML 文字列（`new HTMLDocument("<html>…</html>")`）でも同様のパターンが適用できます：ロード → 待機 → 選択 → 計算 → 抽出。
 
 特定のエッジケースについて質問がある、あるいは CSS 変数の扱い方を知りたい方はコメントで教えてください。喜んで掘り下げて解説します。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

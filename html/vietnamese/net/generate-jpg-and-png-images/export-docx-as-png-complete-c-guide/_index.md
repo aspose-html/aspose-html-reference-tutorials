@@ -24,10 +24,6 @@ title: Xuất docx thành png – Hướng dẫn C# toàn diện
 url: /vi/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất docx thành png – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **export docx as png** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi họ cần một ảnh nhanh của tệp Word để làm thumbnail, xem trước email, hoặc lưu trữ.  
@@ -235,8 +231,3 @@ Hãy thử nghiệm, điều chỉnh kích thước hoặc DPI, và bạn sẽ n
 
 *Image example (illustrative only):*  
 ![Export docx as png example](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

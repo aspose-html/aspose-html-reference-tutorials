@@ -74,10 +74,6 @@ title: HTML opslaan als Markdown in Java – Complete Aspose-gids
 url: /nl/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als Markdown in Java – Complete Aspose-gids
 
 Heb je je ooit afgevraagd hoe je **HTML als markdown** kunt opslaan zonder je haar uit te trekken? Je bent niet de enige. Of je nu een blog migreert, documentatie back‑up, of gewoon een schone Markdown‑kopie nodig hebt voor versiebeheer, HTML omzetten naar Markdown kan aanvoelen als het ontcijferen van een geheime taal.  
@@ -265,7 +261,6 @@ Heb je een twist die je wilt delen? Laat een reactie achter, of fork het voorbee
 
 ![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -273,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML naar Markdown converteren met Aspose.HTML voor Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

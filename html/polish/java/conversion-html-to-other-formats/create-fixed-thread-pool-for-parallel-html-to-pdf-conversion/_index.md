@@ -23,10 +23,6 @@ title: Utwórz stałą pulę wątków do równoległej konwersji HTML na PDF
 url: /pl/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz stałą pulę wątków do równoległej konwersji HTML na PDF
 
 Zastanawiałeś się kiedyś, jak **create fixed thread pool** który może *convert HTML to PDF* bez obciążania procesora? Nie jesteś sam — wielu programistów napotyka trudności, gdy muszą **process multiple files** szybko. Dobrą wiadomością jest to, że `ExecutorService` w Javie ułatwia to zadanie, szczególnie w połączeniu z Aspose.HTML. W tym samouczku przeprowadzimy Cię przez konfigurację stałej puli wątków, wczytywanie każdego pliku HTML, **add paragraph HTML** aby zaznaczyć przetwarzanie, oraz w końcu **save HTML as PDF**. Po zakończeniu będziesz mieć kompletny, gotowy do produkcji przykład, który możesz wkleić do dowolnego projektu Java.
@@ -204,8 +200,3 @@ Pokazaliśmy, jak **create fixed thread pool** w Javie, a następnie użyliśmy 
 Gotowy na kolejny krok? Spróbuj dodać arkusz stylów CSS przed konwersją lub poeksperymentuj z różnymi strategiami puli wątków, takimi jak `ForkJoinPool`. Fundament, który zbudowałeś, będzie przydatny przy każdym zadaniu wsadowym, które musi szybko przetworzyć dokumenty HTML.
 
 Jeśli ten przewodnik okazał się pomocny, wystaw gwiazdkę, podziel się nim z zespołem lub zostaw komentarz z własnymi modyfikacjami. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

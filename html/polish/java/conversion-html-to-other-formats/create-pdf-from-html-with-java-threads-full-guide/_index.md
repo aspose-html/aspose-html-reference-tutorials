@@ -24,10 +24,6 @@ title: Utwórz PDF z HTML z wątkami Java – pełny przewodnik
 url: /pl/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from HTML with Java Threads – Full Guide
 
 Kiedykolwiek potrzebowałeś **create PDF from HTML**, ale utknąłeś, obserwując jak jednowątkowa konwersja pełznie? Nie jesteś sam. W wielu scenariuszach aplikacji webowych masz dziesiątki raportów HTML, które muszą stać się PDF‑ami w mgnieniu oka, a pojedynczy wątek konwersji po prostu nie wystarczy.
@@ -272,8 +268,3 @@ public class ParallelPdfConverter {
 ## Zakończenie
 
 Właśnie pokazaliśmy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

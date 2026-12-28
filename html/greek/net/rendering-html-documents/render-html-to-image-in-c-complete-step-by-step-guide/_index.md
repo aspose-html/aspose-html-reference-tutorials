@@ -24,10 +24,6 @@ title: Απόδοση HTML σε εικόνα με C# – Πλήρης οδηγό
 url: /el/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε Εικόνα – Πλήρης Οδηγός C#
 
 Κάποτε χρειάστηκε να **render HTML to image** αλλά δεν ήξερες ποια βιβλιοθήκη να επιλέξεις; Δεν είσαι ο μόνος. Σε πολλές περιπτώσεις web‑automation ή αναφοράς καταλήγεις με μια ζωντανή σελίδα που θέλεις να αρχειοθετήσεις ως PNG, JPEG ή ακόμα και BMP. Τα καλά νέα είναι ότι το Aspose.HTML κάνει αυτό παιχνιδάκι, επιτρέποντάς σου να **convert webpage to PNG** με λίγες μόνο γραμμές κώδικα.
@@ -278,8 +274,3 @@ foreach (var url in urls)
 ---
 
 ![Screenshot of a rendered page showing the result of render html to image](/images/render-html-to-image-example.png "render html to image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

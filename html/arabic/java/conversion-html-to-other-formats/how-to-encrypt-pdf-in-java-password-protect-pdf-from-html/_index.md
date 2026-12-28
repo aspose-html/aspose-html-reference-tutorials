@@ -22,10 +22,6 @@ title: كيفية تشفير PDF في جافا – حماية PDF بكلمة م�
 url: /ar/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشفير ملفات PDF في جافا – حماية PDF بكلمة مرور من HTML
 
 هل تساءلت يومًا **كيف تشفر ملفات PDF** مباشرةً من كود جافا الخاص بك؟ ربما تقوم ببناء بوابة ويب تسمح للمستخدمين بتنزيل تقارير، لكنك تحتاج إلى إبقاء تلك المستندات آمنة من المتطفلين. الخبر السار؟ مع Aspose.HTML for Java يمكنك **حماية PDF بكلمة مرور** أثناء تحويل صفحات HTML إلى PDF—بدون أدوات إضافية، بدون خطوات يدوية.
@@ -214,8 +210,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - **استكشف تركيبات صلاحيات أخرى**: جرّب تعطيل الطباعة للمستندات السرية للغاية.  
 - **معالجة دفعة من ملفات HTML**: ضع التحويل داخل حلقة وأنشئ ملف zip يحتوي على ملفات PDF مشفرة.  
 - **اجمعه مع التوقيعات الرقمية**: بعد التشفير، استخدم Aspose.PDF لإضافة توقيع تشفير لضمان عدم الإنكار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

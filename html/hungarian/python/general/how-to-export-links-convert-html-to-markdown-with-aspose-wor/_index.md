@@ -56,10 +56,6 @@ title: 'Hogyan exportáljunk hivatkozásokat: HTML konvertálása Markdown form�
 url: /hu/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk hivatkozásokat: HTML konvertálása Markdownra az Aspose.Words segítségével
 
 Gondolkodtál már azon, **hogyan exportáljunk hivatkozásokat** egy HTML oldalról anélkül, hogy saját elemzőt írnál? Nem vagy egyedül. Sok fejlesztőnek szüksége van a webes tartalom tiszta Markdownra alakítására, de csak a hiperhivatkozásokat és a bekezdés szöveget akarják – semmi mást. Ebben az oktatóanyagban pontosan ezt mutatjuk be az Aspose.Words for Python használatával. A végére ismerni fogod a **html to markdown** konvertálást, a **extract links from html** módszert, és a teljes **convert document to markdown** munkafolyamatot.
@@ -279,8 +275,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML konvertálása Markdownra Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdownra .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown konvertálása HTML‑re Java‑ban – konvertálás az Aspose.HTML‑el](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

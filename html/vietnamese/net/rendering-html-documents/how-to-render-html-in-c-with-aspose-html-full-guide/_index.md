@@ -54,10 +54,6 @@ title: Cách render HTML trong C# với Aspose.Html – hướng dẫn đầy đ
 url: /vi/net/rendering-html-documents/how-to-render-html-in-c-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách render HTML trong C# với Aspose.Html – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách render html** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn thấy quy trình hoàn chỉnh. Bạn sẽ thấy cách xử lý HTML CSS, cách lưu HTML, chuyển HTML sang stream, và tải một tài liệu HTML trong C# bằng thư viện Aspose.Html.
@@ -287,8 +283,6 @@ namespace HtmlRenderDemo
 
 **Expected output** (được rút gọn để ngắn gọn):
 
-
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -296,8 +290,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

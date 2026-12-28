@@ -38,8 +38,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -50,10 +50,6 @@ tags:
 title: 使用 Python 将 HTML 转换为 Markdown – html to markdown 库
 url: /zh/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # convert html to markdown – Full Python Walkthrough
 
@@ -253,8 +249,3 @@ elif keep_tables and stripped.startswith("|"):
 `markdownify`会自动将`<strong>`转换为`**bold**`，将`<em>`转换为`*italic*`。如果你只想保留链接和段落，这些行会被我们的过滤器剔除，但你可以放宽过滤条件以保留它们。
 
 ### 3. Is the conversion Unicode‑safe?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

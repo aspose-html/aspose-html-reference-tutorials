@@ -26,10 +26,6 @@ title: Λήψη στοιχείου με id στη Java – Πλήρης οδηγ
 url: /el/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη στοιχείου κατά id σε Java – Πλήρης Οδηγός για Ανάκτηση Υπολογιζόμενων Στυλ
 
 Έχετε χρειαστεί ποτέ να **get element by id** σε Java αλλά δεν ήξερατε πώς να εξάγετε τις ακριβείς τιμές CSS που θα αποδώσει τελικά το πρόγραμμα περιήγησης; Δεν είστε μόνοι. Σε πολλά έργα web‑automation ή επεξεργασίας HTML, το κόλπο δεν είναι μόνο η εύρεση του κόμβου, αλλά και η ερώτηση της μηχανής απόδοσης για τις *υπολογιζόμενες* τιμές — ειδικά όταν θέλετε να **retrieve background color java** στυλ για ένα δυναμικό UI test.
@@ -231,8 +227,3 @@ Computed background‑color: rgb(76, 175, 80)
 Πειραματιστείτε: αλλάξτε το CSS, προσθέστε περισσότερα IDs, ή ακόμη και αναλύστε απομακρυσμένες HTML σελίδες. Το API είναι αρκετά ευέλικτο για τις περισσότερες περιπτώσεις που θα συναντήσετε σε σύγχρονες Java εφαρμογές.
 
 Καλή προγραμματιστική, και εύχομαι οι ερωτήσεις στυλ σας να επιστρέφουν πάντα τα ακριβή χρώματα που περιμένετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

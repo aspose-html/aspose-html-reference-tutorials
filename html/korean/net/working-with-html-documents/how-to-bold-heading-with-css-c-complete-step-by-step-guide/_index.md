@@ -22,10 +22,6 @@ title: CSS와 C#로 헤딩을 굵게 만드는 방법 – 완전 단계별 가�
 url: /ko/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤딩을 굵게 만드는 방법 – CSS 및 C# 전체 가이드
 
 끝없는 문서를 뒤져보지 않고도 웹 페이지에서 **헤딩을 굵게 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 특히 HTML, CSS, 그리고 UI를 구동하는 약간의 C#을 혼합할 때 빠른 시각적 조정이 필요할 때 이 문제에 부딪힙니다.
@@ -271,8 +267,3 @@ h1 {
 ## Conclusion
 
 우리는 **헤딩을 굵게 만드는 방법**과 **기울임 적용 방법**, 그리고 **굵게와 기울임을 동시에 적용**하고 **헤딩 폰트 두께를 프로그래밍적으로 설정**하는 모든 내용을 다뤘습니다. 작은 HTML 페이지, WinForms WebView2 호스트, 그리고 몇 번의 `ExecuteScriptAsync` 호출만으로 원하는 스타일을 구현할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

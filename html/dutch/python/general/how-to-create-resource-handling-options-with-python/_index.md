@@ -33,10 +33,6 @@ title: Hoe maak je opties voor resourcebeheer met Python
 url: /nl/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe resource handling opties te maken met Python
 
 Als je **resource handling opties** moet **maken** voor een Markdown‑export, biedt deze gids een volledige oplossing. Je ziet precies **hoe je max handling depth instelt** zodat geneste resources stoppen met verwerken na het gewenste niveau.
@@ -184,8 +180,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Hoe HTML te zippen in C# – Tutorial voor aangepaste resource handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Hoe een aangepaste schemahandler te maken met Aspose.HTML voor Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

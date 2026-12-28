@@ -30,10 +30,6 @@ title: XPath med namnrymder i Java – Komplett guide för att välja SVG‑elem
 url: /sv/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath med namnrymder i Java – Komplett guide för att välja SVG-element
 
 Har du någonsin funderat på hur man använder **xpath with namespaces** när din HTML innehåller inbäddad SVG? Du är inte ensam. I många verkliga projekt—tänk instrumentpaneler som bäddar in diagram eller webbsökare som behöver vektordata—räcker det inte att bara fråga DOM:en eftersom SVG-elementen finns i ett separat XML-namnutrymme. Den goda nyheten? Med några rader Java kan du registrera SVG-namnutrymmet, köra ett XPath-uttryck och hämta varje `<svg:path>` du behöver.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

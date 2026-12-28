@@ -51,10 +51,6 @@ title: كيفية تحميل HTML وتحليل صفحات HTML الكبيرة ف
 url: /ar/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML وتحليل صفحات HTML الكبيرة في بايثون
 
 إذا كنت بحاجة إلى **how to load HTML** في سكريبت بايثون يعالج مستندات ضخمة، يوضح هذا الدليل حلاً كاملاً. ستتعلم كيفية تحديد الموارد أثناء التحميل، تجنب التكرار المتداخل العميق، وتحليل **parse large HTML pages** بشكل موثوق دون استنزاف الذاكرة.
@@ -243,8 +239,3 @@ H2: Installation
 - [كيفية تكوين معالجة موارد HTML في بايثون وتحميل مستند HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [تحميل ملف HTML بايثون – تعيين الحد الأقصى للعمق وتحليل الملفات الكبيرة](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [كيفية تحديد الموارد في Aspose.HTML بايثون](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

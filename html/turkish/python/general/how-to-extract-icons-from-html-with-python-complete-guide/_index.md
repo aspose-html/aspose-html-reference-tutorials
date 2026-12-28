@@ -46,10 +46,6 @@ title: Python ile HTML'den Simge Çıkarma – Tam Kılavuz
 url: /tr/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Python ile Simge Çıkarma – Tam Kılavuz
 
 Hiç bir web sayfasından **simge nasıl çıkarılır** diye merak ettiniz mi, tarayıcı açmadan? Belki bir site‑katalogu, bir SEO denetim aracı oluşturuyorsunuz ya da sekmelerde görülen küçük favikonlarla sadece merak ediyorsunuz. İyi haber şu ki, bunu birkaç satır Python ile yapabilirsiniz—Selenium, headless Chrome gerekmez, sadece düz‑metin bir HTML dosyası yeter.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

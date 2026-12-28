@@ -25,10 +25,6 @@ title: Wyodrębnij CSS z HTML w Javie – Przewodnik krok po kroku
 url: /pl/java/css-html-form-editing/extract-css-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie CSS z HTML w Javie – Kompletny samouczek
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić CSS z HTML** podczas pisania kodu w Javie? Wyodrębnianie CSS z HTML może przypominać poszukiwanie igły w stogu siana, szczególnie gdy potrzebujesz także ostatecznych wyliczonych wartości po zastosowaniu kaskady. Dobrą wiadomością jest to, że z Aspose.HTML możesz zrobić to w kilku linijkach, używając znanej składni `query selector java` oraz prostych getterów właściwości.  
@@ -268,8 +264,3 @@ Jeśli akapit nie miałby wyraźnego `font-weight`, metoda pomocnicza wypisałab
 ## Zakończenie
 
 Teraz wiesz, jak **wyodrębnić CSS z HTML** w Javie przy użyciu Aspose.HTML, wykorzystując `query selector java` do wskazywania elementów, a następnie wywołując `get css property java` zarówno dla *określonego*, jak i 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: كيفية تطبيق الترخيص في Aspose.HTML للبايثون
 url: /ar/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق الترخيص في Aspose.HTML للبايثون
 
 إذا كنت بحاجة إلى **كيفية تطبيق الترخيص** في Aspose.HTML للبايثون، فإن هذا الدليل يزودك بحل كامل وجاهز للتنفيذ. بنهاية الجملتين الأوليين ستعرف بالضبط كيفية تعيين مسار الترخيص بحيث يعمل المكتبة دون قيود وضع التجربة.
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 - [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PDF باستخدام Aspose HTML – دليل Java غير المتزامن](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

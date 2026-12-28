@@ -31,10 +31,6 @@ title: SVG dokumentum létrehozása Pythonban – SVG PNG-re konvertálási útm
 url: /hu/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG dokumentum létrehozása Pythonban – SVG PNG-re konvertálása útmutató
 
 Valaha is szükséged volt **SVG dokumentum** létrehozására Pythonban, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Hogyan alakítsam át a vektoros rajzot PNG‑re anélkül, hogy külső eszközökkel babrálnék?” A jó hír, hogy az Aspose.HTML for Python segítségével pár sor kóddal létrehozhatsz egy SVG‑t, **SVG fájlt menthetsz**, és **SVG‑t PNG‑ként exportálhatsz**.
@@ -210,8 +206,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [SVG dokumentum mentése Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – SVG kép konvertálása Aspose.HTML for Java-val](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: إنشاء ماركداون من HTML في بايثون – دليل خط
 url: /ar/python/general/create-markdown-from-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Markdown من HTML في بايثون – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء markdown من html** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك — العديد من المطورين يواجهون هذه العقبة عندما يحاولون نقل المحتوى من صفحة ويب إلى مولد مواقع ثابتة أو مستودع توثيق. الخبر السار هو أنه يمكنك **تحويل html إلى markdown** ببضع أسطر فقط في بايثون، وستحصل على Markdown نظيف وقابل للقراءة في كل مرة.
@@ -267,8 +263,3 @@ Hello *world*
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

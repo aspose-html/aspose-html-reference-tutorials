@@ -52,10 +52,6 @@ title: Uložení HTML jako ZIP v C# – Kompletní průvodce vlastním úložiš
 url: /cs/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP v C# – Kompletní průvodce vlastním úložištěm
 
 Potřebujete **uložit HTML jako ZIP** v .NET aplikaci? Nejste jediní, kdo se s tímto problémem potýká. V tomto tutoriálu si krok za krokem ukážeme, jak **uložit HTML jako ZIP** vytvořením malého vlastního úložného třídy, napojením na pipeline HTML‑to‑ZIP a použitím `MemoryStream` pro zpracování v paměti.
@@ -282,8 +278,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložení HTML do ZIP v C# – Kompletní příklad v paměti](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním handlerem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak zkomprimovat HTML v C# – Uložení HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

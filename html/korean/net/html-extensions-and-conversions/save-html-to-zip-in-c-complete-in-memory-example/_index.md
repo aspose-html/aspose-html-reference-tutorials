@@ -23,10 +23,6 @@ title: C#에서 HTML을 ZIP으로 저장 – 완전한 메모리 내 예제
 url: /ko/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 ZIP으로 저장 – 완전 인‑메모리 예제
 
 HTML을 **ZIP으로 저장**하고 싶지만 모든 작업을 메모리 안에서 처리하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 생성된 HTML 페이지와 그 자산들을 디스크에 쓰지 않고 마지막 순간까지 메모리에서만 묶어야 할 때 이 문제에 부딪힙니다.  
@@ -252,8 +248,3 @@ Happy coding, and may your archives always be zip‑tastic!
 ![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="HTML을 메모리에서 ZIP으로 저장하는 흐름도"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Skapa dokument från HTML – Fullständig guide för att exportera HTML 
 url: /sv/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dokument från HTML – Komplett handledning
 
 Har du någonsin behövt **create document from HTML** men varit osäker på hur du behåller bilderna tillsammans? Du är inte ensam. I många web‑till‑dokument‑scenarier går bilderna förlorade, vilket lämnar en trasig sida som inte ser ut som originalet.  
@@ -304,8 +300,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Spara HTML som ZIP – Komplett C#‑handledning](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

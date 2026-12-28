@@ -60,10 +60,6 @@ url: /zh/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 ZIP 条目 Java – Aspose.HTML 中的 ZIP 处理程序
 
 ## 介绍
@@ -195,14 +191,8 @@ A: 通过检查 `Range` 头并发送部分流来实现 HTTP 范围请求。这�
 **Q: 此处理程序能在多线程环境中安全使用吗？**  
 A: 可以，只要每个请求像示例中那样创建自己的 `ZipFile` 实例。避免在线程之间共享可变状态。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Aspose.HTML for Java 中的 ZIP 存档消息处理程序](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [如何使用 Aspose.HTML for Java 创建自定义模式处理程序](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java 中的自定义模式过滤器和消息处理](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -23,10 +23,6 @@ title: Hur man använder Aspose för att konvertera HTML till Markdown i Java
 url: /sv/java/conversion-html-to-other-formats/how-to-use-aspose-to-convert-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose för att konvertera HTML till Markdown i Java
 
 Har du någonsin funderat **hur man använder Aspose** för en snabb HTML‑till‑Markdown‑omvandling? Kanske jonglerar du med dokumentation, statiska webbplatsgeneratorer, eller bara behöver en ren markdown‑version av en befintlig webbsida. Oavsett så är du på rätt plats. I den här handledningen går vi igenom hela processen—inga vaga referenser, bara solid, körbar kod som du kan släppa in i ditt projekt idag.
@@ -208,8 +204,3 @@ Vi har gått igenom **how to use Aspose** för att konvertera HTML till Markdown
 Nästa steg? Prova att konvertera en hel dokumentationsmapp, experimentera med `ConversionFormat.MARKDOWN_WITH_HTML`, eller integrera konverteringen i en CI‑pipeline så att dina README‑filer hålls i synk med käll‑HTML. Möjligheterna är många, och med Aspose har du en pålitlig motor under huven.
 
 Lycklig kodning, och må din markdown alltid vara ren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

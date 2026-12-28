@@ -30,10 +30,6 @@ title: Python'da HTML Yükleme – SVG Görselleri Çıkarma İçin Tam Kılavuz
 url: /tr/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da HTML Yükleme – SVG Görselleri Çıkarma Tam Kılavuzu
 
 Her zaman **Python’da HTML yükleyip** bir sayfadaki tüm SVG grafiklerini çıkarmak mı istediniz? Tek başınıza değilsiniz. İster bir web‑scraper oluşturuyor olun, ister bir varlık raporu hazırlıyor olun ya da sadece bir sitenin kullandığı ikonları merak ediyor olun, **SVG görselleri çıkarma** konusunda bilgi sahibi olmak size çok zaman kazandırır.
@@ -237,14 +233,8 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 ## Sonraki Öğrenme Adımlarınız Neler Olmalı?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

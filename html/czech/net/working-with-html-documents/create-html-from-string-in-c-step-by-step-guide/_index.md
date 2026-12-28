@@ -23,10 +23,6 @@ title: Vytvořte HTML ze řetězce v C# – průvodce krok za krokem
 url: /cs/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML ze řetězce v C# – krok za krokem průvodce
 
 Už jste někdy potřebovali **create HTML from string** v .NET aplikaci a nebyli jste si jisti, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí generovat dynamické stránky, těla e‑mailů nebo PDF‑připravený markup za běhu. Dobrá zpráva? S Aspose.HTML můžete převést surový řetězec na plnohodnotný HTML dokument, přesně rozhodnout, jak se uloží, a dokonce výsledek přímo přenést do paměťového proudu. V tomto tutoriálu projdeme celý proces—**how to save HTML**, **convert HTML to stream**, a připojíme **custom resource handler** pomocí `HtmlSaveOptions`.
@@ -216,8 +212,3 @@ Pokud se vám tento průvodce líbil, zkuste vyměnit konstruktor `HTMLDocument`
 ### TL;DR
 
 Nyní víte, jak **create HTML from string** v C#, kontrolovat **how to save HTML**, **convert HTML to stream**, a zapojit **custom resource handler** pomocí `Aspose.HtmlSaving.HtmlSaveOptions`. Kód je plně spustitelný, vysvětlení pokrývají jak *co*, tak *proč*, a máte tipy pro reálné hraniční případy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

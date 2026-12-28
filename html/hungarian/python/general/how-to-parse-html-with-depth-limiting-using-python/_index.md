@@ -48,10 +48,6 @@ title: HTML feldolgozása mélységkorlátozással Python használatával
 url: /hu/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kell HTML-t elemezni mélységkorlátozással Python használatával
 
 Ha nagy jelentésből kell **how to parse html**, az első lépés egy olyan biztonsági hálóval betölteni a HTML-dokumentumot, amely megállítja a mély beágyazást. Ez az útmutató megmutatja, hogyan kell betölteni egy HTML-dokumentumot, beállítani a maximális kezelési mélységet, és **prevent infinite recursion**, amikor az erőforrások egymásra hivatkoznak.
@@ -218,8 +214,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Δημιουργία εγγράφου SVG – Προσθήκη κύκλο
 url: /el/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου SVG – Προσθήκη Κύκλου και Αποθήκευση ως SVG
 
 Έχετε ποτέ χρειαστεί να **create SVG document** από κώδικα αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν πειραματίζονται για πρώτη φορά με διανυσματικά γραφικά. Σε αυτό το tutorial θα περάσουμε από ένα μικρό, αυτόνομο παράδειγμα που δείχνει πώς να **add circle to SVG**, μετά να **save SVG file** ώστε να μπορείτε να **export graphic as SVG** για χρήση στο web ή σε εργαλεία σχεδίασης.
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 - [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Δημιουργία και Διαχείριση Εγγράφων SVG στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

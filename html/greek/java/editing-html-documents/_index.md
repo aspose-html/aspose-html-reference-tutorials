@@ -7,10 +7,6 @@ weight: 28
 url: /el/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εγγράφων HTML στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -90,10 +86,3 @@ url: /el/java/editing-html-documents/
 
 ### [Πώς να ανοίξετε συνδέσμους σε νέα καρτέλα με τη Java](./how-to-open-links-in-a-new-tab-with-java/)
 Μάθετε πώς να ανοίγετε συνδέσμους σε νέα καρτέλα αναλύοντας HTML σε Java, εντοπίζοντας εξωτερικούς συνδέσμους και προσθέτοντας target='_blank'.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Combineer vet en cursief in HTML met C# – Volledige gids
 url: /nl/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vet en cursief combineren in HTML met C# – Complete gids
 
 Heb je ooit **vet en cursief combineren** nodig gehad in een HTML‑fragment, maar wist je niet hoe je dat programmatisch moet doen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan bij het genereren van dynamische e‑mails of rapporten. Het goede nieuws is dat je met een paar regels C# en de Aspose.HTML‑bibliotheek een gecombineerde vet‑en‑cursieve lettertype‑stijl kunt toepassen op elk document en vervolgens **gewijzigde HTML opslaan** voor later gebruik.
@@ -192,8 +188,3 @@ Je weet nu hoe je **vet en cursief kunt combineren** in een HTML‑document met 
 Wat is het volgende? Probeer te experimenteren met andere `WebFontStyle`‑waarden—`Underline`, `StrikeThrough`, of zelfs aangepaste CSS‑klassen—om je styling‑gereedschapskist uit te breiden. Je kunt ook de beeldverwerking of PDF‑conversiefuncties van Aspose.HTML verkennen om hetzelfde gestylede document direct naar een PDF te converteren.
 
 Heb je vragen of een lastig randgeval? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

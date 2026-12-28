@@ -23,10 +23,6 @@ title: JavaScript kiértékelése Java-ban – Teljes útmutató az Aspose.HTML-
 url: /hu/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript kiértékelése – Teljes útmutató az Aspose.HTML segítségével
 
 Valaha szükséged volt már **Java-ban JavaScript kiértékelésére**, de nem tudtad, melyik API tudja áthidalni a szakadékot? Nem vagy egyedül; sok Java fejlesztő találkozik ezzel a problémával, amikor HTML-t szeretne manipulálni vagy kliens‑oldali logikát futtatni a szerveren. A jó hír? Az Aspose.HTML egy szkriptmotort biztosít, amely lehetővé teszi, hogy **Java-ból futtass JavaScript‑et**, módosítsd a DOM‑ot, és függvényeket hívj meg — mindezt böngésző nélkül.
@@ -210,8 +206,3 @@ Innen tovább felfedezheted:
 Nyugodtan kísérletezz — cseréld le az `add` függvényt valami összetettebbre, vagy adj JSON stringeket a szkriptnek, és parse‑old vissza Java‑ban. A lehetőségek annyira nyitottak, mint egy böngésző konzolja, de a szerver‑oldali Java folyamat biztonságával és teljesítményével.
 
 Van kérdésed, vagy elakadtál? Hagyj egy megjegyzést, és jó kódolást kívánok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

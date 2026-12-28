@@ -22,10 +22,6 @@ title: Преобразование HTML в строку в C# с помощью
 url: /ru/net/html-extensions-and-conversions/convert-html-to-string-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в строку в C# – Полный учебник Aspose.HTML
 
 Когда‑нибудь вам нужно было **convert HTML to string** «на лету», но вы не знали, какой API даст чистый и экономный по памяти результат? Вы не одиноки. Во многих веб‑ориентированных приложениях — шаблоны писем, генерация PDF или ответы API — вы столкнётесь с необходимостью взять DOM, превратить его в строку и отправить куда‑то ещё.  
@@ -271,8 +267,3 @@ Console.WriteLine(generatedHtml);
 ---
 
 *Счастливого кодинга! Если столкнётесь с какими‑либо нюансами при попытке **write html to stream** или **generate html programmatically**, оставляйте комментарий ниже. С радостью помогу разобраться.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

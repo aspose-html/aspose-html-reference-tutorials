@@ -23,10 +23,6 @@ title: كيفية حفظ HTML وكتابة HTML إلى ملف باستخدام C
 url: /ar/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML وكتابة HTML إلى ملف باستخدام C#
 
 هل تساءلت يومًا **كيفية حفظ HTML** من سلسلة نصية أو كائن DOM دون أن تفقد صبرك؟ لست وحدك. في العديد من المشاريع المكتبية أو الخدمية نحتاج إلى تخزين مستند HTML، ربما تعديلّه، ثم تسليمه إلى نظام آخر. الخبر السار؟ المقتطف أدناه يُظهر طريقة نظيفة وقابلة لإعادة الاستخدام **للكتابة HTML إلى ملف**، ويُرشدك أيضًا إلى تحويل نفس العلامات إلى PDF.
@@ -241,8 +237,3 @@ htmlDoc.Save("YOUR_DIRECTORY/out.html", new HTMLSaveOptions());
 جرّب ذلك، وستمتلك أساسًا قويًا لأي سير عمل لأتمتة المستندات. لديك أسئلة أو حالة حافة معقدة؟ اترك تعليقًا—برمجة سعيدة!  
 
 ![توضيح كيفية حفظ HTML](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

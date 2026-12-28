@@ -26,10 +26,6 @@ title: Δημιουργία PDF από HTML με προσαρμοσμένο μέ
 url: /el/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML με Προσαρμοσμένο Μέγεθος Σελίδας και Ενσωματωμένες Γραμματοσειρές
 
 Έχετε ποτέ χρειαστεί να **create PDF from HTML** αλλά νιώσατε κολλημένοι στο στάδιο του styling; Δεν είστε μόνοι. Είτε μετατρέπετε μια σελίδα προώθησης μάρκετινγκ σε ένα εκτυπώσιμο φυλλάδιο είτε αρχειοθετείτε τιμολόγια που δημιουργούνται σε μια web εφαρμογή, πιθανότατα θέλετε ένα PDF που ταιριάζει ακριβώς στις διαστάσεις της μάρκας σας και διατηρεί κάθε γραμματοσειρά καθαρή.  
@@ -195,8 +191,3 @@ pdfOptions.setPageSize(new SizeF(Unit.inch(11), Unit.inch(8.5)));
 Κάθε ένα από αυτά βασίζεται στην ίδια θεμελιώδη βάση που μόλις παρουσιάσαμε, έτσι θα είστε έτοιμοι να τα αντιμετωπίσετε χωρίς προβλήματα.
 
 Καλό κώδικα, και απολαύστε τη μετατροπή των ιστοσελίδων σας σε τέλεια μορφοποιημένα PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

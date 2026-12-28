@@ -25,10 +25,6 @@ title: Выполнение JavaScript в Java – запуск JS из HTML
 url: /ru/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение JavaScript в Java – Запуск JS из HTML
 
 Задумывались ли вы когда‑нибудь, как **выполнить JavaScript в Java** без запуска браузера? Вы не одиноки. Многие разработчики нуждаются в запуске небольшого скрипта, находящегося внутри HTML‑файла — возможно, чтобы вычислить значение, проверить данные или просто получить переменную в своей Java‑логике.  
@@ -254,8 +250,3 @@ Expression result: 134.0
 - Комбинирование этой техники с Selenium для безголового UI‑тестирования, где необходимо проверять вычисленные значения.
 
 Попробуйте, подправьте фрагменты, и позвольте движку JavaScript выполнить тяжёлую работу, пока ваш Java‑код остаётся чистым и типобезопасным. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

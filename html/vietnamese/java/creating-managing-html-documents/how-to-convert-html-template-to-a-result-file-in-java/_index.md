@@ -44,10 +44,6 @@ title: Cách chuyển đổi mẫu HTML thành tệp kết quả trong Java
 url: /vi/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi mẫu HTML thành tệp kết quả trong Java
 
 Nếu bạn cần **chuyển đổi mẫu HTML** thành một tệp HTML cuối cùng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn cách tải nguồn dữ liệu JSON, gắn nó vào mẫu, và **tạo HTML từ mẫu** chỉ với vài dòng mã Java.
@@ -277,17 +273,10 @@ Bây giờ bạn đã có nền tảng vững chắc cho các nhiệm vụ **chu
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

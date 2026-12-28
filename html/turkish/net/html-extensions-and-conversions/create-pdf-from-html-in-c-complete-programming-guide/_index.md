@@ -54,10 +54,6 @@ title: C#'ta HTML'den PDF Oluşturma – Tam Programlama Rehberi
 url: /tr/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluşturma C# – Tam Programlama Rehberi
 
 HTML'den PDF oluşturmayı, **create PDF from HTML** ile bir düzine komut satırı aracına uğraşmadan hiç merak ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici, dinamik bir web sayfasını yazdırılabilir bir rapor, fatura ya da indirilebilir bir broşüre dönüştürmeleri gerektiğinde bu soruna takılır.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [HTML'den PDF Oluşturma – C# Adım Adım Kılavuz](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Stilize Metinli HTML Belgesi Oluşturma ve PDF Olarak Dışa Aktarma – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

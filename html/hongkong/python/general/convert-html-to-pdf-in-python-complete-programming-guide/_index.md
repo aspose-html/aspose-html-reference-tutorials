@@ -45,10 +45,6 @@ title: 在 Python 中將 HTML 轉換為 PDF — 完整程式設計指南
 url: /zh-hant/python/general/convert-html-to-pdf-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 HTML 轉換為 PDF – 完整程式指南
 
 如果你需要在 Python 專案中 **convert HTML to PDF**，本指南會提供一個即用即跑的解決方案。我們將逐步說明如何安裝 Viewer 函式庫、設定 **html to pdf options**，以及最終只需幾行程式碼即可 **save HTML as PDF**。
@@ -204,8 +200,3 @@ A: GroupDocs.Viewer 只渲染靜態 HTML，**不會**執行 JavaScript。對於�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

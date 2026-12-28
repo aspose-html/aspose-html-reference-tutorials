@@ -45,10 +45,6 @@ title: إنشاء مستند HTML باستخدام Aspose.HTML – دليل كا
 url: /ar/net/html-document-manipulation/create-html-document-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML باستخدام Aspose.HTML – دليل كامل
 
 ## ما ستتعلمه
@@ -236,8 +232,3 @@ class Program
 - [إنشاء مستند html بلغة java مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [إضافة عنصر إلى الجسم باستخدام Aspose.HTML للـ Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

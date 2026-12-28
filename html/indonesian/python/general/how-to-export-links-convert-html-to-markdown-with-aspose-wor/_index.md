@@ -55,10 +55,6 @@ title: 'Cara Mengekspor Tautan: Mengonversi HTML ke Markdown dengan Aspose.Words
 url: /id/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Tautan: Mengonversi HTML ke Markdown dengan Aspose.Words
 
 Pernah bertanya‑tanya **cara mengekspor tautan** dari halaman HTML tanpa menulis parser khusus? Anda tidak sendirian. Banyak pengembang perlu mengubah konten web menjadi Markdown bersih, tetapi mereka hanya menginginkan hyperlink dan teks paragraf—tidak ada yang lain. Dalam tutorial ini kami akan menunjukkan tepatnya hal itu, menggunakan Aspose.Words untuk Python. Pada akhir tutorial Anda akan memahami konversi **html ke markdown**, cara **mengekstrak tautan dari html**, dan alur kerja lengkap **mengonversi dokumen ke markdown**.
@@ -282,8 +278,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

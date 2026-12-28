@@ -22,10 +22,6 @@ title: ตั้งค่าขนาดหน้ากระดาษ PDF แ�
 url: /th/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าขนาดหน้า PDF และฝังฟอนต์สำหรับการแปลง EPUB เป็น PDF ด้วย Java
 
 หากคุณต้องการ **ตั้งค่าขนาดหน้า PDF** ในขณะที่คุณ **แปลง EPUB เป็น PDF** และรับประกันว่าหนังสือที่ได้จะดูเหมือนต้นฉบับอย่างสมบูรณ์ คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่าง Java ที่พร้อมใช้งานในระดับผลิตจริง ซึ่งจะแสดงวิธี **ฝังฟอนต์ใน PDF**, เลือก **ขนาดหน้ากระดาษ PDF แบบกำหนดเอง**, และรันการแปลงด้วย Aspose.HTML. เมื่อเสร็จคุณจะมีโปรแกรมที่พร้อมรันและสร้าง PDF ที่ตรงตามต้นฉบับทุกครั้ง
@@ -217,10 +213,3 @@ Happy coding, and may your PDFs always look exactly as you intended!
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.HTML for Java 23.10  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

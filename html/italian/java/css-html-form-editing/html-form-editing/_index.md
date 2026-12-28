@@ -97,10 +97,6 @@ url: /it/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invia Modulo HTML Java – Modifica, Invio e Verifica dell'Invio del Modulo con Aspose.HTML per Java
 
 ## Introduzione
@@ -269,11 +265,3 @@ R: `result.isSuccess()` restituisce `false`; puoi recuperare il codice di stato 
 - [Verifica Invio Modulo - Modifica e Invio di Moduli HTML con Aspose.HTML per Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automatizza il Riempimento di Moduli HTML con Aspose.HTML per Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Modifica di CSS e Moduli HTML con Aspose.HTML per Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

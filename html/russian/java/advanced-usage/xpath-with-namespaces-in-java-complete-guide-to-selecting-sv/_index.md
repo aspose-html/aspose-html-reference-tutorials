@@ -33,10 +33,6 @@ title: XPath с пространствами имён в Java – Полное 
 url: /ru/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath с пространствами имён в Java – Полное руководство по выбору SVG‑элементов
 
 Когда‑нибудь задумывались, как использовать **xpath with namespaces**, если ваш HTML содержит встроенный SVG? Вы не одиноки. Во многих реальных проектах — например, в дашбордах, встраивающих графики, или веб‑скрейперах, которым нужны векторные данные — просто запрос DOM недостаточен, потому что SVG‑элементы находятся в отдельном XML‑пространстве имён. Хорошая новость: с несколькими строками Java вы можете зарегистрировать пространство имён SVG, выполнить XPath‑выражение и получить каждый нужный `<svg:path>`.
@@ -248,8 +244,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

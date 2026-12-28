@@ -25,10 +25,6 @@ title: C# में HTML को ज़िप कैसे करें – क�
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – कस्टम रिसोर्स हैंडलर गाइड
 
 क्या आपने कभी **HTML को सीधे अपने C# कोड से ज़िप** करने के बारे में सोचा है बिना फ़ाइलों को डिस्क पर लिखे? आप अकेले नहीं हैं। कई डेवलपर्स को ऑफ़लाइन वितरण के लिए HTML पेज को उसके CSS, इमेजेज और फ़ॉन्ट्स के साथ पैकेज करने की ज़रूरत पड़ती है, और वे जल्दी ही रख‑रखाव में मुश्किल बन जाने वाले एड‑हॉक फ़ाइल‑सिस्टम कोड लिख देते हैं।
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Common Variations & Edge Cases
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

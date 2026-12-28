@@ -50,10 +50,6 @@ title: Python'da HTML Nasıl Yüklenir – Adım Adım Rehber
 url: /tr/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML Nasıl Yüklenir – Tam Kılavuz
 
 Hiç **HTML nasıl yüklenir** diye bir Python betiğinde saçlarınızı yolmak zorunda kalmadan merak ettiniz mi? Tek başınıza değilsiniz. Bir haber sitesini kazıyor olun, yerel bir raporu işliyor olun ya da sadece bir e-posta şablonundan başlık çekmeniz gerekiyor olsun, HTML yükleme sanatını ustalaşmak, her geliştirici için olmazsa olmaz bir beceridir.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Dosyadan HTML Belgelerini Yükleme – Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Java’da HTML Sorgulama – Tam Kılavuz](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Java için Aspose.HTML Kullanarak HTML Düzenleme](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

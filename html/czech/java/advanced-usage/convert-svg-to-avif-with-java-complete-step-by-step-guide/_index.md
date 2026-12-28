@@ -65,10 +65,6 @@ title: Převod SVG do AVIF pomocí Javy – Kompletní průvodce krok za krokem
 url: /cs/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod SVG na AVIF pomocí Javy – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **převést SVG na AVIF**, ale nebyli jste si jisti, která Java knihovna to udělá? Nejste sami – mnoho vývojářů narazí na tento problém, když se snaží nasazovat ostré, moderní obrázky na web. Dobrá zpráva? S Aspose.HTML pro Javu můžete převést vektorový SVG obrázek na malý AVIF soubor během několika řádků kódu.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [svg to png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Jak převést SVG na XPS s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Převod html na webp – Kompletní Java průvodce s Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

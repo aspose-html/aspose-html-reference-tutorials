@@ -24,10 +24,6 @@ title: Jak povolit antialiasing při renderování HTML do PNG v C#
 url: /cs/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing při renderování HTML do PNG v C#
 
 Už jste se někdy zamysleli **jak povolit antialiasing**, když převádíte webovou stránku na bitmapu? Je to častá překážka pro každého, kdo se pokusil vytvořit ostré snímky obrazovky z HTML na Linuxu nebo Windows. V tomto průvodci projdeme kompletním, připraveným příkladem, který renderuje HTML do PNG s hladkými okraji a hintingem textu pomocí knihovny Aspose.HTML.
@@ -168,8 +164,3 @@ Po spuštění programu byste měli ve složce projektu vidět soubor pojmenovan
 Probrali jsme **jak povolit antialiasing** při renderování HTML do PNG v C#, ukázali **render html to png**, ukázali vám, jak **add paragraph to html**, a prošli **create html document c#** pomocí Aspose.HTML. Kompletní, spustitelný příklad dokazuje, že můžete generovat vysoce kvalitní obrázky pomocí jen několika řádků kódu, a další tipy řeší typické úskalí, na která můžete narazit na různých platformách.
 
 Jste připraveni na další krok? Zkuste nahradit odstavec komplexní tabulkou, experimentujte se SVG grafikou nebo zvýšte DPI pro tiskové výstupy. Stejný vzor platí — vytvořte dokument, nastavte renderování
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Lưu HTML dưới dạng Markdown trong Java – Hướng dẫn đầy đ
 url: /vi/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng Markdown trong Java – Hướng dẫn đầy đủ của Aspose
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu HTML dưới dạng markdown** mà không làm rối đầu không? Bạn không phải là người duy nhất. Dù bạn đang di chuyển một blog, sao lưu tài liệu, hay chỉ cần một bản sao Markdown sạch sẽ cho việc kiểm soát phiên bản, việc chuyển HTML sang Markdown có thể giống như giải mã một ngôn ngữ bí mật.  
@@ -265,7 +261,6 @@ Có ý tưởng nào muốn chia sẻ? Hãy để lại bình luận, hoặc for
 
 ![Sơ đồ cho thấy HTML → Aspose.HTML → Markdown kiểu GitHub](https://example.com/diagram.png "luồng công việc lưu html thành markdown")
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -273,8 +268,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Chuyển HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Chuyển HTML sang Markdown trong Aspose.HTML cho Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

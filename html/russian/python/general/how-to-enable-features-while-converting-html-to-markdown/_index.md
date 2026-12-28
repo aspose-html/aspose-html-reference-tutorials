@@ -37,10 +37,6 @@ title: Как включить функции при конвертации HTML
 url: /ru/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить функции при конвертации HTML в Markdown
 
 Если вам нужно **how to enable features** во время конвертации, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как точно конвертировать HTML в Markdown, управлять тем, какие функции Markdown генерируются, и сохранять HTML как Markdown за один проход.
@@ -213,8 +209,3 @@ Another paragraph follows without any images or tables.
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java — конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Как включить JavaScript в Aspose HTML – загрузка HTML и получение текста](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

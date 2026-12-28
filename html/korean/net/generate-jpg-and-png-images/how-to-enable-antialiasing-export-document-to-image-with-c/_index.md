@@ -22,10 +22,6 @@ title: 안티앨리어싱 활성화 방법 – C#로 문서를 이미지로 내�
 url: /ko/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable Antialiasing – Export Document to Image in C#
 
 문서를 이미지로 변환하면서 **안티앨리어싱을 적용하는 방법**이 궁금하셨나요? `Save` 메서드를 간단히 호출했을 때 대각선 라인이 들쭉날쭉하게 보였을 수도 있습니다. 좋은 소식은 복잡한 그래픽 지식이 필요 없으며, 몇 줄의 C# 코드와 올바른 옵션만 있으면 된다는 것입니다.
@@ -215,8 +211,3 @@ class Program
 즐거운 코딩 되시고, 부드럽고 선명한 안티앨리어싱 이미지들을 마음껏 활용하세요! 
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

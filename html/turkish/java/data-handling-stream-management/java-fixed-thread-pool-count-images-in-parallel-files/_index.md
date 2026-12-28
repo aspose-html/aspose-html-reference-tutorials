@@ -23,10 +23,6 @@ title: 'java sabit iş parçacığı havuzu: Paralel Dosyalarda Görüntüleri S
 url: /tr/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Paralel Görsel Sayma Öğreticisi
 
 Hiç merak ettiniz mi **java fixed thread pool** kullanarak onlarca HTML dosyasının içinden geçip hızlı bir görsel sayısı elde etmeyi? Belki bir dizindeki sayfalara bakıp “Her dosyada kaç `<img>` etiketi var bilmem lazım” diye düşündünüz ve tek iş parçacıklı bir döngünün sonsuza kadar süreceğini fark ettiniz.  
@@ -248,8 +244,3 @@ We’ve just walked through a complete, self‑contained example that shows how 
 Give it a spin, tweak the thread count, and maybe add a CSV export of the results. The sky’s the limit when you combine a solid concurrency foundation with a handy library like Aspose.HTML. Happy coding!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

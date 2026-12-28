@@ -53,10 +53,6 @@ title: Ställ in bildens bredd och höjd vid konvertering från Word till PNG �
 url: /sv/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in bildens bredd och höjd vid konvertering av Word till PNG – Komplett guide
 
 Har du någonsin undrat hur du **ställer in bildens bredd och höjd** när du **konverterar Word till PNG**? Du är inte ensam. Många utvecklare stöter på problem när standardexporten ger en suddig bild eller fel dimensioner, och sedan spenderar de timmar på att leta efter en lösning som faktiskt fungerar.
@@ -269,8 +265,3 @@ namespace WordToPngDemo
 - [Hur man aktiverar antialiasing vid konvertering av DOCX till PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [konvertera docx till png – skapa zip‑arkiv c#‑handledning](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Hur man använder Aspose för att rendera HTML till PNG – steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak povolit antialiasing v C# – Hladké hrany
 url: /cs/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing v C# – Hladké hrany
 
 Už jste se někdy zamýšleli **jak povolit antialiasing** v C# kreslící rutině? Nejste jediní – vývojáři neustále bojují s rozzubovanými čarami a rozmazaným textem, zejména při vykreslování grafiky bohaté na UI. Dobrou zprávou je, že několik úprav vlastností může proměnit tyto drsné hrany v hedvábně hladké vizuály a také získáte znatelný nárůst kvality **zlepšení vykreslování textu**.
@@ -210,8 +206,3 @@ Jste připraveni na další krok? Zkuste experimentovat s různými šířkami p
 Šťastné programování a užívejte si ty hedvábně hladké vizuály! 
 
 ![Screenshot antialias_demo.png ukazující hladké hrany a čistý text – jak povolit antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

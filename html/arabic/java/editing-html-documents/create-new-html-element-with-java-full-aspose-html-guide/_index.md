@@ -24,10 +24,6 @@ title: إنشاء عنصر HTML جديد باستخدام Java – دليل Aspo
 url: /ar/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر HTML جديد باستخدام Java – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا **كيف تنشئ عنصر HTML جديد** من Java دون التعامل مع المحللات منخفضة المستوى؟ لست وحدك. يحتاج العديد من المطورين إلى **تعديل html باستخدام java** في الوقت الفعلي—مثل قوالب البريد الإلكتروني، إنشاء تقارير ديناميكية، أو تعديل محتوى بسيط. في هذا البرنامج التعليمي سنقوم بتحميل ملف HTML، وإدراج وسم `<p>` جديد، ثم حفظ النتيجة، كل ذلك باستخدام Aspose.HTML for Java.
@@ -209,8 +205,3 @@ paragraph.setAttribute("style", "color:#0066CC;font-weight:bold;");
 هل لديك أسئلة أخرى؟ اترك تعليقًا، جرّب الكود، وتمنياتنا لك ببرمجة سعيدة! 
 
 ![create new html element example](image.png "Screenshot showing a new paragraph added to the HTML page – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

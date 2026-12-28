@@ -69,10 +69,6 @@ title: Render HTML ke PDF dalam C# – Tingkatkan Kualitas Teks PDF
 url: /id/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PDF di C# – Tingkatkan Kualitas Teks PDF
 
 Pernah perlu **render HTML ke PDF** tetapi khawatir teks yang dihasilkan terlihat buram? Anda tidak sendirian—banyak pengembang mengalami masalah itu saat pertama kali mencoba mengonversi halaman web menjadi dokumen yang dapat dicetak. Kabar baiknya? Dengan beberapa penyesuaian kecil Anda dapat mendapatkan glif yang sangat tajam, berkat subpixel rendering, dan seluruh proses tetap menjadi satu panggilan C# yang bersih.
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengkap](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 12
 url: /pl/net/working-with-html-documents/editing-a-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edycja dokumentu w .NET za pomocą Aspose.HTML
-
 
 Witamy w naszym samouczku dotyczącym korzystania z Aspose.HTML dla .NET, potężnego narzędzia do obsługi dokumentów HTML w aplikacjach .NET. W tym samouczku przeprowadzimy Cię przez podstawowe kroki pracy z dokumentami HTML przy użyciu Aspose.HTML. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz przygodę z programowaniem .NET, ten przewodnik pomoże Ci wykorzystać pełen potencjał Aspose.HTML w Twoich projektach.
 
@@ -230,11 +225,3 @@ Aspose.HTML for .NET to zaawansowana biblioteka do pracy z dokumentami HTML w ap
 
 ### Czy muszę mieć wcześniejsze doświadczenie w HTML, aby używać Aspose.HTML dla .NET?
 Chociaż znajomość języka HTML jest pomocna, możesz używać Aspose.HTML dla .NET nawet jeśli nie jesteś ekspertem w tej dziedzinie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

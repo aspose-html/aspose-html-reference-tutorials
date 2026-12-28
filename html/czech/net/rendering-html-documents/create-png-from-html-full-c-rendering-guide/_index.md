@@ -23,10 +23,6 @@ title: Vytvořte PNG z HTML – Kompletní průvodce renderováním v C#
 url: /cs/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z HTML – Kompletní průvodce renderováním v C#  
 
 Už jste někdy potřebovali **vytvořit PNG z HTML**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když chtějí pixel‑dokonalý snímek webové stránky pro zprávy, e‑maily nebo miniatury.  
@@ -244,8 +240,3 @@ Odtud můžete chtít prozkoumat:
 * Přidání vodoznaků nebo překryvů po renderování.  
 
 Vyzkoušejte to, upravte možnosti a nechte knihovnu udělat těžkou práci. Pokud narazíte na nějaké nesrovnalosti, zanechte komentář — šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

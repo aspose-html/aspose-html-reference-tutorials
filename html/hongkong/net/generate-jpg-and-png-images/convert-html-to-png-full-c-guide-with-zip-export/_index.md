@@ -21,10 +21,6 @@ title: 將 HTML 轉換為 PNG – 完整 C# 指南與 ZIP 匯出
 url: /zh-hant/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PNG – 完整 C# 指南與 ZIP 匯出
 
 是否曾需要 **將 HTML 轉換為 PNG**，卻不確定哪個函式庫能在不使用無頭瀏覽器的情況下完成？你並不孤單。無論是電子郵件縮圖、文件預覽，或是快速檢視圖像，將網頁轉成靜態圖片都是實務需求。
@@ -225,8 +221,3 @@ class Converter
 如果在實作過程中遇到問題或有擴充想法，歡迎在下方留言。祝編程愉快！
 
 ![將 HTML 轉換為 PNG 範例](example.png "將 HTML 轉換為 PNG 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

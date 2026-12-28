@@ -30,10 +30,6 @@ title: แปลง HTML เป็น PDF ใน C# – ตั้งค่าฟ
 url: /th/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ใน C# – ตั้งค่ารูปแบบฟอนต์โดยโปรแกรม
 
 หากคุณต้องการ **แปลง HTML เป็น PDF** ในแอปพลิเคชัน .NET บทแนะนำนี้จะพาคุณผ่านโซลูชันที่สมบูรณ์และพร้อมใช้งานในระดับการผลิต คุณจะได้เห็นวิธี **ตั้งค่ารูปแบบฟอนต์โดยโปรแกรม**, ปรับปรุงการแสดงผลภาพ, และเปิดใช้งานการ hint ข้อความ—ทั้งหมดโดยไม่ต้องออกจากโค้ด C# ของคุณ
@@ -231,8 +227,3 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [สร้างเอกสาร HTML พร้อมข้อความสไตล์และส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

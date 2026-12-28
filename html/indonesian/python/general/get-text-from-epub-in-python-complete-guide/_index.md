@@ -61,10 +61,6 @@ title: Dapatkan Teks dari EPUB dengan Python – Panduan Lengkap
 url: /id/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Teks dari EPUB dengan Python – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara membaca file EPUB** tanpa membuka pembaca yang besar? Mungkin Anda perlu mengambil bab pertama untuk analisis, atau Anda hanya ingin **mengonversi EPUB ke teks** untuk pencarian cepat. Apapun keperluannya, Anda berada di tempat yang tepat. Pada tutorial ini kami akan menunjukkan cara **mengambil teks dari EPUB** menggunakan beberapa baris Python, serta menjelaskan alasan di balik setiap langkah sehingga Anda dapat menyesuaikan solusi untuk buku apa pun.
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Mengonversi EPUB ke Gambar Menggunakan Aspose HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

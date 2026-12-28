@@ -20,10 +20,6 @@ title: 使用 C# 创建 HTML 文档 – 步骤指南
 url: /zh/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 C# – 步骤指南
 
 是否曾经需要**从头创建 HTML 文档 C#**，然后仅仅调整一个段落的外观？你并不孤单。在许多网页自动化项目中，你会生成一个 HTML 文件，按 ID 找到标签，然后应用一些样式——通常是粗体 + 斜体——而根本不打开浏览器。
@@ -179,8 +175,3 @@ System.IO.File.WriteAllText("output.html", result);
 准备好下一步了吗？尝试将 `WebFontStyle` 换成其他枚举如 `Underline`，或手动组合多个样式。亦或加载外部 HTML 文件，对数百个元素执行相同技术。可能性无限，而你已经拥有坚实的基础可以继续构建。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

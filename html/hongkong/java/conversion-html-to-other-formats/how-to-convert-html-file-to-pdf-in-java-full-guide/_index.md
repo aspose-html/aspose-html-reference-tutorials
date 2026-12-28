@@ -54,10 +54,6 @@ title: 如何在 Java 中將 HTML 檔案轉換為 PDF – 完整指南
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 HTML 檔案轉換為 PDF – 完整指南
 
 是否曾想過 **如何將 HTML 檔案轉換為 PDF**，卻不想與大量命令列工具糾纏？你並不孤單。在許多專案——計費系統、報表儀表板，甚至電子報——你都需要一種可靠的方式，將標記轉換成可列印的文件。  
@@ -294,8 +290,3 @@ System.out.println(new String(header, 0, Math.min(header.length, 8))); // prints
 - [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [在 Java 中將 HTML 轉 PDF – 在 Aspose.HTML 中設定環境](/html/english/java/configuring-environment/)
 - [在 Java 中將 HTML 轉 PDF – 逐步指南與頁面尺寸設定](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

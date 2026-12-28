@@ -37,10 +37,6 @@ title: كيفية تغيير لون الخلفية باستخدام جافا س�
 url: /ar/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير لون الخلفية باستخدام JavaScript في Java
 
 إذا كنت بحاجة إلى **تغيير لون الخلفية باستخدام JavaScript** في ملف HTML موجود، يمكنك القيام بذلك بالكامل من خلال Java دون فتح متصفح. يوضح لك هذا الدليل كيفية **تحميل HTML في Java**، وتنفيذ مقتطف صغير من JavaScript، ثم **تعديل HTML باستخدام Java** بحيث يتم تحديث خلفية الصفحة.
@@ -239,8 +235,3 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 - [احصل على النمط المحسوب Java – استخراج لون الخلفية من HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [كيفية تحميل HTML، ضبط DPI للجهاز وقراءة لون الخلفية](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [إنشاء HTML من JavaScript في Java – دليل خطوة بخطوة كامل](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 在 C# 中從 HTML 產生 PNG – 完整程式設計指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 HTML 建立 PNG – 完整程式指南
 
 是否曾需要 **從 HTML 建立 PNG**，卻不確定該選擇哪個函式庫？你並不孤單。在 .NET 世界中，今天最可靠的方式是使用 Aspose.HTML，它讓你只需幾行程式碼即可 **將 HTML 渲染為 PNG**。  
@@ -203,8 +199,3 @@ class Program
 ```
 
 執行程式後，你會在主控台看到確認檔案已建立的訊息。開啟 `output.png` 並驗證粗體文字——完成，你剛剛 **將 HTML 儲存為 PNG**。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

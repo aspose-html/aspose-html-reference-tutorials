@@ -26,10 +26,6 @@ title: Tạo văn bản canvas – Hướng dẫn toàn diện về việc hiể
 url: /vi/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo văn bản canvas – Hướng dẫn Kết xuất đầy đủ
 
 Bạn đã bao giờ cần **tạo canvas text** nhưng không chắc làm sao để có các glyph sắc nét trên mọi nền tảng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi văn bản của họ trông mờ trên Linux, đặc biệt khi chuyển đổi HTML sang hình ảnh.  
@@ -226,8 +222,3 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có ý tưởng mở rộng
 ---  
 
 *Hình ảnh minh họa một canvas với văn bản sắc nét (alt text: “ví dụ tạo canvas text hiển thị việc render có hint trên Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

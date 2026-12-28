@@ -65,11 +65,6 @@ title: Μετατροπή html σε png – Οδηγός μαζικής μετα
 url: /el/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή html σε png – Οδηγός μαζικής μετατροπής
 
 Κάποτε χρειάστηκε να **μετατρέψετε html σε png** αλλά είχατε μόνο μερικά αρχεία στο χέρι; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν το ίδιο δίλημμα όταν δημιουργούν μικρογραφίες, προεπισκοπήσεις email ή αυτοματοποιημένες αναφορές. Το καλό νέο είναι ότι με λίγες γραμμές Java και τη βιβλιοθήκη Aspose.HTML μπορείτε να **αποθηκεύσετε html ως png** μαζικά, χωρίς χειροκίνητο κλικ.
@@ -299,10 +294,3 @@ new ConversionJob(
 - [Convert Html To Png Batch Conversion Guide](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Convert Html To Webp Complete Java Guide With Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

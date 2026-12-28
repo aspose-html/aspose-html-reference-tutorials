@@ -33,10 +33,6 @@ title: โหลดไฟล์ SVG ด้วย Python – คู่มือ�
 url: /th/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดไฟล์ SVG ด้วย Python – คู่มือฉบับสมบูรณ์สำหรับการส่งออก, ฝัง & แปลง
 
 เคยสงสัยไหมว่าจะแนวทาง **load SVG file python** แล้วทำอะไรกับมันได้บ้าง? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องดึง SVG เข้าไปในสคริปต์ ปรับแต่ง หรือแปลงเป็นภาพราสเตอร์อยู่เสมอ ในบทแนะนำนี้เราจะพาคุณทำขั้นตอนเหล่านั้น รวมถึงวิธี **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG**, และแม้กระทั่ง **convert SVG to PNG** ด้วยไลบรารี Aspose .HTML
@@ -239,8 +235,3 @@ Resized PNG saved.
 - [แปลง SVG เป็น Image ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [แปลง SVG เป็น XPS ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Phân tích tệp HTML trong Python và tạo tài liệu từ chuỗi
 url: /vi/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích tệp HTML trong Python và tạo tài liệu từ chuỗi
 
 Nếu bạn cần **parse HTML file in Python**, hướng dẫn này cho bạn cách đọc một tệp HTML cục bộ, tải tài liệu HTML từ tệp, và cũng **create HTML document from string**. Dù bạn đang thu thập dữ liệu, kiểm thử mẫu, hay tạo nội dung động, các bước dưới đây cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được.
@@ -212,8 +208,6 @@ Bây giờ bạn có thể gọi `safe_load_html("index.html")` và nhận đư�
 
 Dưới đây là một script tự chứa thể hiện mọi bước đã thảo luận. Lưu lại dưới tên `html_demo.py` và chạy `python html_demo.py`.
 
-
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -221,8 +215,3 @@ Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây
 - [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn từng bước](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

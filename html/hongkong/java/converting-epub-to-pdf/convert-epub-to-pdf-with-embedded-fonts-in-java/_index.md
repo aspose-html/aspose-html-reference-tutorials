@@ -21,10 +21,6 @@ title: 在 Java 中將 EPUB 轉換為嵌入字型的 PDF
 url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 EPUB 轉換為內嵌字型的 PDF
 
 是否曾經需要 **將 EPUB 轉換為 PDF**，卻擔心最終檔案會失去精美的排版？你並不孤單。許多開發者在 PDF 回退到通用字型時，會破壞閱讀體驗。
@@ -199,8 +195,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 我們示範了一個完整、可直接執行的範例，能 **將 EPUB 轉換為 PDF** 同時 **在 PDF 中內嵌字型**、**字型子集化**，以及 **啟用字型內嵌**——只需幾行 Java 程式碼。關鍵在於開啟 `setEmbedFonts` 與 `setSubsetFonts`，即可保留排版且維持檔案大小合理。
 
 快把自己的 EPUB 帶入此流程，調整轉換選項，打造一條穩定的管線，讓每次產出的 PDF 都美觀如初。有任何問題或遇到難以處理的 EPUB，歡迎在下方留言——祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

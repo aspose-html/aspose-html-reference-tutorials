@@ -61,10 +61,6 @@ title: Vytvořte SVG dokument – přidejte kruh a uložte jako SVG
 url: /cs/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření SVG dokumentu – Přidání kruhu a uložení jako SVG
 
 Už jste někdy potřebovali **create SVG document** z kódu, ale nevedeli ste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když poprvé experimentují s vektorovou grafikou. V tomto tutoriálu projdeme malý, samostatný příklad, který vám ukáže, jak **add circle to SVG**, poté **save SVG file**, abyste mohli **export graphic as SVG** pro použití na webu nebo v designových nástrojích.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Vytvořit a spravovat SVG dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

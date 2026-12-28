@@ -51,10 +51,6 @@ title: जावा में HTML पढ़ें और टेक्स्ट 
 url: /hi/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML पढ़ें और टेक्स्ट निकालें – चरण‑दर‑चरण गाइड
 
 यदि आपको स्थानीय फ़ाइल से **how to read html** पढ़ने की आवश्यकता है, तो यह गाइड एक पूर्ण समाधान प्रदान करता है। आप एक HTML दस्तावेज़ लोड करना, साधारण टेक्स्ट निकालना, और वैकल्पिक रूप से HTML को टेक्स्ट में सूक्ष्म नियंत्रण के साथ परिवर्तित करना सीखेंगे। ट्यूटोरियल के अंत तक आप उदाहरण कोड चला सकते हैं और निकाले गए टेक्स्ट को कंसोल पर प्रिंट होते देख सकते हैं।
@@ -307,8 +303,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [जावा में XPath कैसे उपयोग करें – HTML पढ़ें और टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [जावा में HTML कैसे पार्स करें – HTML लेखों से टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [जावा के साथ HTML से टेक्स्ट निकालें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

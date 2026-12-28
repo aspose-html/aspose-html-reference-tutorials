@@ -24,10 +24,6 @@ title: Exporter un docx en png – Guide complet C#
 url: /fr/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx as png – Guide complet C#
 
 Vous avez déjà eu besoin d'**exporter docx en png** mais vous ne saviez pas quelle appel d'API utiliser ? Vous n'êtes pas seul—de nombreux développeurs rencontrent cet obstacle lorsqu'ils ont besoin d'une capture rapide d'un fichier Word pour des vignettes, des aperçus d'e-mails ou de l'archivage.  
@@ -235,8 +231,3 @@ Essayez-le, ajustez les dimensions ou le DPI, et vous maîtriserez rapidement l'
 
 *Exemple d'image (à titre illustratif uniquement) :*  
 ![Export docx as png example](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 Java 中将 SVG 转换为 PNG——高分辨率指南
 url: /zh/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-high-resolution-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 SVG 转换为 PNG – 高分辨率指南
 
 是否曾经需要 **convert SVG to PNG**，但不确定如何保持图像的清晰度？也许你在构建报表工具、缩略图生成器，或只是需要一个矢量徽标的光栅副本。无论何种情况，你来对地方了。在本教程中，我们将一步步演示如何以精确的 DPI 导出 SVG 为 PNG，从而得到一张高分辨率位图，呈现出你期望的效果。
@@ -220,8 +216,3 @@ for (File svgFile : folder.listFiles((dir, name) -> name.endsWith(".svg"))) {
 下一步可以尝试将此功能集成到 REST 接口中，让你的 Web 服务能够接受 SVG 上传并实时返回高分辨率 PNG。或者尝试使用 Aspose.HTML 的其他格式——比如先 **save SVG as PNG** 再嵌入 PDF。无论怎样，这里介绍的基础都将为你提供可靠的支撑。
 
 对边缘案例、授权或性能调优有疑问？欢迎留言讨论，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

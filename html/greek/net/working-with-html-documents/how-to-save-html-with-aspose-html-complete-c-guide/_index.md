@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε HTML με το Aspose.Html – Πλ�
 url: /el/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML με το Aspose.Html – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε HTML** που λαμβάνετε από το διαδίκτυο χωρίς να γράψετε ένα προσωρινό αρχείο στο δίσκο; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να φορτώσουν μια σελίδα, να την τροποποιήσουν και στη συνέχεια είτε να τη στείλουν πίσω σε έναν πελάτη είτε να την αποθηκεύσουν στη μνήμη. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από αυτό—χρησιμοποιώντας το Aspose.Html για **φόρτωση HTML από URL**, μετατροπή του URL σε HTML, λήψη του αποτελέσματος **ως συμβολοσειρά**, και, κυρίως, θα δείξουμε **πώς να δημιουργήσετε handler** για προσαρμοσμένη διαχείριση πόρων.
@@ -200,8 +196,3 @@ class Program
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα αστέρι, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο με τις δικές σας παραλλαγές. Καλό coding, και απολαύστε την ελευθερία του να διαχειρίζεστε HTML εξ ολοκλήρου στη μνήμη!  
 
 ![Πώς να Αποθηκεύσετε HTML](/images/how-to-save-html.png "πώς να αποθηκεύσετε html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

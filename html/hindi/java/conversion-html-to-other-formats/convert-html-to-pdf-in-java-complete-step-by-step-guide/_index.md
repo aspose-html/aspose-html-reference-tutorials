@@ -75,10 +75,6 @@ title: Java में custom pdf page size के साथ HTML को PDF म�
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में कस्टम PDF पेज साइज के साथ जावा में कैसे कनवर्ट करें
 
 क्या आपको कभी **HTML को PDF में कस्टम PDF पेज साइज के साथ** बदलने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपको साफ़, प्रिंट‑रेडी परिणाम देगी? आप अकेले नहीं हैं। कई जावा डेवलपर्स ब्राउज़र‑रेंडर पेज को देखते हैं और सोचते हैं कि उस मार्कअप को CSS स्टाइलिंग खोए बिना पोर्टेबल डॉक्यूमेंट में कैसे बदलें।
@@ -276,10 +272,3 @@ Aspose.HTML for Java व्यापक CSS सपोर्ट प्रदा�
 - [HTML को PDF में जावा – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/java/configuring-environment/)
 - [HTML को PDF में जावा कैसे कन्वर्ट करें – Aspose.HTML for Java का उपयोग](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML को PDF में जावा कैसे कन्वर्ट करें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Python'da Gömülü Kaynak Dosyasını Okuma – Tam Kılavuz
 url: /tr/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Gömülü Kaynak Dosyasını Okuma – Tam Kılavuz
 
 Python'da **gömülü kaynak dosyasını** okumak istediğinizde hangi modülü kullanacağınızdan emin olmadınız mı? Yalnız değilsiniz. İzin belgesi, bir resim ya da tekerleğinizin içinde bir küçük veri dosyası paketliyor olun, çalışma zamanında bu kaynağı çıkarmak bir bulmaca çözmek gibi hissettirebilir.
@@ -301,8 +297,3 @@ Gömülü kaynaklar veya lisanslama hakkında daha fazla sorunuz mu var? Yorum b
 - [Aspose.HTML ile .NET'te Ölçülü Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

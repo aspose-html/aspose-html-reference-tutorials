@@ -16,10 +16,6 @@ url: /ar/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML – تعيين ورقة الأنماط للمستخدم في Aspose.HTML للـ Java
 
 ## المقدمة
@@ -152,10 +148,3 @@ if (configuration != null) {
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

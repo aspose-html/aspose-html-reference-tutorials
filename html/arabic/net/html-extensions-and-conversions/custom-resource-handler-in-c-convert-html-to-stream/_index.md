@@ -29,10 +29,6 @@ title: معالج الموارد المخصص في C# – تحويل HTML إلى
 url: /ar/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص في C# – تحويل HTML إلى Stream
 
 هل تساءلت يومًا كيف يمكنك **custom resource handler** في عملية تحويل HTML مع الحفاظ على كل شيء في الذاكرة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى *convert HTML to stream* دون لمس نظام الملفات، خاصةً في البيئات السحابية أو المعزولة.
@@ -253,8 +249,3 @@ HTML saved to MemoryStream and written to output.html
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

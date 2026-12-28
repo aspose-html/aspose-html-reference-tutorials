@@ -15,10 +15,6 @@ url: /ko/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.HTML을 사용하여 HTML 파일 로드하는 방법
 
 ## 소개
@@ -120,10 +116,3 @@ A: 매우 큰 파일의 경우 스트리밍 모드로 문서를 로드하거나 
 **마지막 업데이트:** 2026-05-04  
 **테스트 환경:** Aspose.HTML for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Δημιουργία PDF σε μέγεθος A4 με Java – Πλήρη�
 url: /el/java/conversion-html-to-other-formats/create-pdf-a4-size-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF μεγέθους A4 με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **create pdf a4 size** από μια ιστοσελίδα αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Είτε δημιουργείτε ένα εργαλείο αναφορών, έναν δημιουργό τιμολογίων, είτε απλώς χρειάζεστε έναν αξιόπιστο τρόπο για να μετατρέψετε ένα *html file to pdf*, ο σωστός κώδικας μπορεί να σας εξοικονομήσει ώρες.
@@ -308,8 +304,3 @@ A: Χρησιμοποιήστε `conversionOptions.getFontSettings().setEmbedFon
 - [Μετατροπή HTML σε PDF με Java – Οδηγός Βήμα‑βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Ρύθμιση Μεγέθους Σελίδας PDF με Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
 - [Δημιουργία PDF από HTML – Ορισμός Προσωπικού Φύλλου Στυλ σε Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

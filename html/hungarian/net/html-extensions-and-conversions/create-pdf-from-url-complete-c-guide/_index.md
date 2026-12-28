@@ -25,10 +25,6 @@ title: PDF létrehozása URL‑ből – Teljes C# útmutató
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása URL‑ből – Teljes C# útmutató
 
 Valaha is szükséged volt **PDF létrehozására URL‑ből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor egy weboldalt szeretne archiválni, számlákat generálni egy online sablonból, vagy egyszerűen csak egy „letöltés PDF‑ként” gombot szeretne feltenni a weboldalára.
@@ -194,8 +190,3 @@ Nyugodtan kísérletezz: változtasd meg az oldalméretet `Letter`‑re, állít
 - **Aspose.PDF** használata több, különböző URL‑ekből generált PDF egyesítéséhez egyetlen jelentésben.
 
 Van kérdésed? Írj egy megjegyzést alul, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

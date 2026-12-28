@@ -34,10 +34,6 @@ schemas:
       usage low.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Monitor DOM with Mutation Observers and Handlers in Aspose.HTML for Java
 
 ## Introduction
@@ -113,15 +109,8 @@ A: Aspose.HTML can handle files up to 500 MB, streaming changes to keep memory
 **Tested With:** Aspose.HTML for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Advanced Mutation Observer with Aspose.HTML for Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Using Credential Handler in Aspose.HTML for Java](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

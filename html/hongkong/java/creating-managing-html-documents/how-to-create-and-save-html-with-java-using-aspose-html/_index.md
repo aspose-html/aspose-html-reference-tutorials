@@ -34,10 +34,6 @@ title: 如何使用 Aspose.HTML 在 Java 中建立與儲存 HTML
 url: /zh-hant/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 於 Java 建立與儲存 HTML
 
 如果您需要從 Java 應用程式 **建立並儲存 HTML**，本指南將向您展示一個完整、可直接執行的解決方案。您將看到如何向 HTML 添加文字、產生完整的 HTML 文件，以及插入段落元素——全部使用 Aspose.HTML for Java 函式庫。
@@ -211,8 +207,3 @@ public class DomManipulation {
 - [Create HTML from Code with Aspose.HTML for Java and Save](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [How to Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

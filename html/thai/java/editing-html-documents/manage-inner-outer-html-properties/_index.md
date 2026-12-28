@@ -57,10 +57,6 @@ url: /th/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็นสตริงโดยใช้ Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -189,18 +185,11 @@ A: ใช้ `document.save("output.pdf")` หรือ `document.save("output.p
 ## สรุป
 คุณได้เรียนรู้วิธี **convert HTML to string**, จัดการ inner HTML ด้วย `setInnerHTML`, และดึง outer HTML ด้วย `getOuterHTML` ใน Aspose.HTML for Java ความสามารถเหล่านี้ทำให้คุณสร้างเนื้อหาเว็บไดนามิก, สร้างอีเมล, หรือทำการประมวลผลล่วงหน้า HTML ก่อนจัดเก็บ—ทั้งหมดด้วยโปรแกรมและมีประสิทธิภาพ ต่อไป, สำรวจคุณสมบัติการแปลงของไลบรารีเพื่อเปลี่ยน HTML ของคุณเป็น PDF, ภาพ, หรือแม้แต่เอกสาร Word ด้วยการเรียก API เพียงครั้งเดียว.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [แก้ไขเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/java/editing-html-documents/)
 - [แปลง Html เป็น Pdf ใน Java ขั้นตอนโดยขั้นตอน พร้อมขนาดหน้า](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

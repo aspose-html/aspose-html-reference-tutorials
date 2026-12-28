@@ -56,10 +56,6 @@ url: /fr/java/editing-html-documents/add-inline-css-html-documents/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du CSS en ligne – add inline css java – Aspose.HTML for Java
 
 ## Introduction
@@ -185,8 +181,6 @@ Vous savez maintenant **how to add inline css java**, comment **set element styl
 **Testé avec:** Aspose.HTML for Java 24.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 com.aspose.html.rendering.pdf.PdfDevice device = new com.aspose.html.rendering.pdf.PdfDevice("edit-inline-css.pdf");
 document.renderTo(device);
@@ -197,8 +191,3 @@ document.renderTo(device);
 - [Ajouter du CSS aux documents HTML avec Aspose.HTML for Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Comment modifier le CSS - Édition avancée du CSS externe avec Aspose.HTML for Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Édition de formulaires CSS et HTML avec Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

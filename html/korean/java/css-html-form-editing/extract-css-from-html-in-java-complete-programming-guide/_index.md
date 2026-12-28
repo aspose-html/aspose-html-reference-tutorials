@@ -29,10 +29,6 @@ title: Java로 HTML에서 CSS 추출 – 완전 프로그래밍 가이드
 url: /ko/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML에서 CSS 추출하기 – 완전 프로그래밍 가이드
 
 Java 기반 스크레이퍼나 UI 테스트 도구를 만들 때 **extract CSS from HTML**이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 브라우저 없이 computed style을 읽으려다 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML for Java를 사용하면 HTML 파일을 로드하고 **query selector Java** 쿼리를 실행해 즉시 **get computed style Java** 값을 얻을 수 있습니다. 이 튜토리얼에서는 문서를 파싱하고 단일 CSS 속성을 출력하는 전체 과정을 단계별로 살펴보겠습니다.
@@ -210,8 +206,3 @@ Aspose 라이선스가 어려운 경우, Jsoup으로 DOM을 탐색하고 `ph-css
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

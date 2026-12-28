@@ -21,10 +21,6 @@ title: 在 Java 中将 HTML 转换为 Markdown 时如何设置偏移量
 url: /zh/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 HTML 转换为 Markdown 时设置偏移量
 
 是否曾经想过 **如何设置偏移量**，以便在 *将 HTML 转换为 markdown* 后标题恰好对齐？你并不孤单。许多开发者在生成的 Markdown 以 `#` 开头而不是 `##` 时会遇到麻烦，尤其是源 HTML 已经使用顶级标题时。在本教程中，我们将完整演示整个过程——加载 HTML 文件、调整标题级别偏移、进行转换，最后 **保存 markdown 文件**。
@@ -177,8 +173,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 我们介绍了使用 `MarkdownSaveOptions` **如何设置偏移**，演示了完整的 *convert html to markdown* 示例，并展示了如何安全地 **保存 markdown 文件**。通过这些步骤，你可以可靠地将 HTML 内容转换为干净、层级感知的 Markdown，直接在 Java 中完成。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: java html sang pdf – Chuyển đổi HTML sang PDF/A‑2b với Aspose
 url: /vi/java/conversion-html-to-other-formats/java-html-to-pdf-convert-html-to-pdf-a-2b-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – Chuyển đổi HTML sang PDF/A‑2b với Aspose
 
 Bạn đã bao giờ cần **java html to pdf** nhưng không chắc làm sao để giữ cho đầu ra an toàn cho lưu trữ lâu dài? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi phát hiện rằng một tệp PDF thông thường có thể vi phạm các quy tắc tuân thủ cho việc lưu trữ dài hạn.  
@@ -178,8 +174,3 @@ Hãy thử nghiệm, khám phá các mức PDF/A khác nhau, và tích hợp mã
 Sẵn sàng bước tiếp? Hãy thử chuyển đổi một báo cáo HTML đa trang, hoặc thêm chữ ký số vào tệp PDF/A bằng Aspose.PDF. Các khả năng là vô hạn, và giờ bạn đã có nền tảng vững chắc cho mọi nhu cầu PDF/A dựa trên Java.
 
 Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

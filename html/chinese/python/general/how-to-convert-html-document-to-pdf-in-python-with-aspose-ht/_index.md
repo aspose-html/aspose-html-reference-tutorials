@@ -48,10 +48,6 @@ title: 如何使用 Aspose.HTML 在 Python 中将 HTML 文档转换为 PDF
 url: /zh/python/general/how-to-convert-html-document-to-pdf-in-python-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 在 Python 中将 HTML 文档转换为 PDF
 
 如果您需要在 Python 后端 **将 HTML 文档转换为 PDF**，本指南将展示完整步骤。您将学习如何 **以 Python 方式保存 HTML 为 PDF**、处理本地文件以及验证生成的输出。
@@ -235,8 +231,3 @@ pdf_options.jpeg_quality = 80  # quality range: 0‑100
 
 - [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
 - [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Kaynak Sınırlamalarıyla HTML Belgesini Kaydetme – Tam Python Rehberi
 url: /tr/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesini Kaydetme – Tam Python Rehberi
 
 Hiç **html belgesini nasıl kaydederim** diye merak ettiniz mi, aynı zamanda bağlantılı kaynakların boyutunu da kontrol altında tutmak istediniz mi? Belki devasa bir web sitesini taradınız, ancak dışa aktarılan HTML, her CSS ve JavaScript dosyasının daha fazla dosya çekmesi ve bu dosyaların da daha fazlasını çekmesi nedeniyle şişiyor. Kısacası, kaydediciye “birkaç seviyeden sonra dur” demeniz gerekiyor.  
@@ -266,8 +262,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere yakın konuları 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

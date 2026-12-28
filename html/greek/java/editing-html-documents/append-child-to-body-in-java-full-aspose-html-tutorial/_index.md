@@ -24,10 +24,6 @@ title: Προσθήκη παιδικού στοιχείου στο σώμα σε
 url: /el/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη παιδιού στο body σε Java – Πλήρης Οδηγός Aspose.HTML
 
 Ποτέ δεν χρειάστηκε να **προσθέσετε παιδί στο body** ενός αρχείου HTML ενώ εργάζεστε σε Java, αλλά δεν ήσασταν σίγουροι από πού να ξεκινήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν θέλουν να **προσθέσουν παράγραφο στο html** επί τόπου, ειδικά όταν δουλεύουν με πρότυπα email ή δυναμικές ιστοσελίδες.
@@ -188,8 +184,3 @@ HtmlDocument document = new HtmlDocument("YOUR_DIRECTORY/template.html", Encodin
 Αν ακολουθήσατε, τώρα έχετε μια σταθερή βάση για δυναμική δημιουργία HTML σε Java. Μη διστάσετε να προσαρμόσετε το παράδειγμα, να το συνδυάσετε με άλλες βιβλιοθήκες ή να το ενσωματώσετε σε μια μεγαλύτερη υπηρεσία web. Ο ουρανός είναι το όριο.
 
 Καλό κώδικα, και οι χειρισμοί DOM σας να είναι πάντα ομαλοί!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: PythonでAspose.HTMLのライセンスを設定する方法
 url: /ja/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLのライセンスを設定する方法
 
 PythonでAspose.HTMLの**ライセンス設定方法**が必要な場合、このガイドは完全な実行可能ソリューションを提供します。手順に従うことで、生成されるすべてのHTMLやPDF出力に表示される**評価用ウォーターマークの削除**も行えます。
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 - [Aspose.HTML を使用した .NET での従量課金ライセンスの適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.Html で HTML を保存する方法 – 完全な C# ガイド](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Extrahera titel från HTML i Java – Komplett Sandbox‑guide
 url: /sv/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera titel från HTML i Java – Komplett Sandbox‑guide
 
 Har du någonsin behövt **extrahera titel från HTML** men varit osäker på hur du kör sidan säkert?  
@@ -179,8 +175,3 @@ Känn dig fri att experimentera—byta skärmdimensioner, öka tidsgränsen elle
 Om du stöter på märkligheter, lämna en kommentar eller kolla Aspose HTML för Java‑dokumentationen—det finns en mängd exempel på hantering av frames, SVG och mer.
 
 Lycka till med kodandet, och må dina titlar alltid vara helt korrekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

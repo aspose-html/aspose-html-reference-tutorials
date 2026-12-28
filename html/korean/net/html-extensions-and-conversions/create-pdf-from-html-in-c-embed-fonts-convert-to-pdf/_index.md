@@ -22,10 +22,6 @@ title: C#에서 HTML을 PDF로 만들기 – 폰트 임베드 및 PDF 변환
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PDF로 만들기 – 글꼴 삽입 및 PDF 변환
 
 HTML에서 **PDF 만들기**가 필요했지만 사용자 정의 글꼴을 선명하게 유지하는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 웹 콘텐츠를 인쇄 가능한 형식으로 변환할 때 같은 문제에 직면합니다. 좋은 소식은 Aspose.HTML을 사용하면 이 과정이 간편하다는 것입니다: 웹 글꼴을 삽입하고, HTML을 PDF로 변환하며, 심지어 **HTML을 PDF로 저장**까지 C# 몇 줄만으로 할 수 있습니다.
@@ -237,8 +233,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="글꼴이 삽입된 HTML에서 PDF 생성 예시">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

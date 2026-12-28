@@ -22,10 +22,6 @@ title: Vykreslit HTML jako obrázek – Kompletní průvodce převodem HTML na J
 url: /cs/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML jako obrázek – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **renderovat HTML jako obrázek**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů narazí na problém, když chtějí převést úryvek webové stránky na JPEG pro náhledy v e‑mailech, PDF nebo řídicí panely. Dobrá zpráva? S Aspose.HTML můžete **renderovat HTML jako obrázek** během několika řádků C# kódu a zároveň se naučíte, jak **převést HTML na JPEG**, **uložit HTML jako JPG** a **vytvořit obrázek z HTML dokumentu** přímo v IDE.
@@ -212,8 +208,3 @@ Probrali jsme vše, co potřebujete k **renderování HTML jako obrázku** pomoc
 Další kroky? Vyzkoušejte změnu výstupního formátu na PNG, experimentujte s různými DPI nastaveními nebo integrujte kód do ASP.NET Core endpointu, aby vaše webová aplikace mohla dynamicky vracet JPEG náhledy. Možnosti jsou neomezené a s nově získanými znalostmi jste připraveni na akci.
 
 Šťastné kódování a ať se vaše obrázky vždy renderují ostře!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

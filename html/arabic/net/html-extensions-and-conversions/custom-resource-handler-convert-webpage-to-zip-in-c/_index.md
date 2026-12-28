@@ -24,10 +24,6 @@ title: معالج موارد مخصص – تحويل صفحة الويب إلى 
 url: /ar/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص – تحويل صفحة الويب إلى ملف ZIP في C#
 
 هل احتجت يومًا إلى **معالج موارد مخصص** لسحب صفحة حية وتخزين كل الأصول في ملف ZIP واحد؟ نعم، هذا سيناريو يواجهه الكثير منا عندما نريد أرشفة صفحة هبوط تسويقية أو إرسال نسخة غير متصلة من مقالة مساعدة. الخبر السار؟ مع Aspose.HTML يمكنك **تحويل URL إلى zip** ببضع أسطر من C# — دون أدوات خارجية، دون ضغط يدوي.
@@ -269,8 +265,3 @@ class Program
 ## الخلاصة
 
 لقد أظهرنا للتو كيف يمكن لـ **custom resource handler** تحويل أي URL حي إلى حزمة ZIP منظمة — أساسًا أداة **download webpage zip** مبنية بضع أسطر من C#. النهج هو
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak povolit antialiasing při převodu HTML na PDF v C#
 url: /cs/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing pro HTML‑to‑PDF v C#
 
 Už jste se někdy zamýšleli **jak povolit antialiasing**, když převádíte HTML stránku na PDF? Nejste sami — mnoho vývojářů narazí na stejný problém, když výstup vypadá zubatě, zejména v Linux‑based CI pipelines. Dobrá zpráva? S několika řádky kódu Aspose.Html můžete vyhladit tyto hrany, použít tučné formátování a získat čisté PDF bez námahy.
@@ -187,8 +183,3 @@ Ale když potřebujete dokument měnit za běhu — např. podle uživatelsk
 Probrali jsme **jak povolit antialiasing**, když **vykreslujete HTML PDF** v C#, ukázali **jak aplikovat tučné** stylování a prošli **jak převést HTML** pomocí Aspose.Html. Kompletní úryvek kódu výše je připravený k vložení do libovolného .NET projektu a volitelné varianty vám poskytují pevný základ pro složitější scénáře, jako je streamování nebo Docker‑based buildy.
 
 Další kroky? Vyzkoušejte výměnu `PdfSaveOptions` za `PngSaveOptions` pro generování vysoce rozlišených screenshotů, nebo experimentujte s vlastním CSS pro dynamické brandování. Pokud vás zajímá další výstup
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

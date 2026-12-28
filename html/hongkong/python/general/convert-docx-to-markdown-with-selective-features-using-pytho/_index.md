@@ -49,10 +49,6 @@ title: 使用 Python 將 docx 轉換為 markdown，並選擇性功能
 url: /zh-hant/python/general/convert-docx-to-markdown-with-selective-features-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 將 docx 轉換為 markdown 並選擇性保留功能
 
 如果您需要 **convert docx to markdown** 同時只保留特定元素，例如連結和段落，本指南會精確說明如何操作。您將看到一個完整、可執行的腳本，使用 Aspose.Words for Python **exports word as markdown**，並解釋每個設定的原因。
@@ -217,8 +213,3 @@ options.features = [
 
 - [Markdown 轉 HTML（Java） - 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [將 Markdown 轉 PDF（Java） – 完整指南](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 如何使用 Aspose – 在 Java 中將 EPUB 轉換為圖像
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 將 EPUB 轉換為圖像
 
 如果你想了解 **how to use Aspose** 如何將 EPUB 文件轉換成圖片，你來對地方了。在本教學中，我們將逐步說明整個流程，從設定 Java 環境到僅用幾行程式碼產生 JPEG（或 PNG）圖像。完成後，你就能 **convert EPUB to JPG** 或甚至 **java convert EPUB PNG**，隨時快速預覽你的電子書。
@@ -168,14 +164,7 @@ A: 當然支援——只要在 `ImageSaveOptions` 中設定 `Resolution` 屬性�
 **測試環境：** Aspose.HTML for Java (latest at time of writing)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Aspose HTML 將 EPUB 轉換為 PNG（Java） – 步驟指南](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [使用 Aspose.HTML for Java 將 EPUB 轉換為 JPG](/html/java/converting-between-epub-and-image-formats/convert-epub-to-jpg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

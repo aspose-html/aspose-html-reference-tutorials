@@ -32,10 +32,6 @@ title: สไตล์ที่คำนวณขององค์ประก�
 url: /th/java/css-html-form-editing/element-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สไตล์ที่คำนวณแล้วขององค์ประกอบใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to query element** สไตล์จากไฟล์ HTML ด้วย Java?  
@@ -188,8 +184,3 @@ for (String name : computedStyle) {
 - [วิธี Query HTML ใน Java – คู่มือฉบับสมบูรณ์](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [เลือกองค์ประกอบโดยคลาสใน Java – คู่มือ How‑To ฉบับสมบูรณ์](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

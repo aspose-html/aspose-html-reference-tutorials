@@ -23,10 +23,6 @@ title: إنشاء أرشيف ZIP في C# – تحويل HTML إلى ZIP مع ص�
 url: /ar/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أرشيف ZIP في C# – تحويل HTML إلى ZIP مع صور مدمجة
 
 هل احتجت يوماً إلى **إنشاء أرشيف zip** من صفحة HTML لكن لم تكن متأكدًا من كيفية تجميع HTML، الأنماط، وصورة معروضة في ملف واحد؟ لست وحدك. في العديد من سيناريوهات الويب إلى سطح المكتب تريد إرسال حزمة مستقلة تحتوي على العلامات الأصلية **و** صورة معاينة — فكر في الوثائق غير المتصلة بالإنترنت، مرفقات البريد الإلكتروني، أو العروض التوضيحية المحمولة.
@@ -294,8 +290,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 وسيحتوي `result.zip` على ملف HTML، CSS المضاف، أي أصول أصلية، وصورة `preview.png` التي تعكس `<h1>` الغامق والمسطّر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

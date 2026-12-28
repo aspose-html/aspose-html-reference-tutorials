@@ -22,10 +22,6 @@ title: Java에서 querySelectorAll 사용 방법 – 클래스별 필터링
 url: /ko/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # querySelectorAll를 Java에서 사용하는 방법 – 클래스별 필터링
 
 HTML 문서에서 특정 요소를 가져와야 할 때, Java에서 querySelectorAll를 사용하는 것이 핵심입니다. 이 튜토리얼에서는 클래스로 요소를 필터링하고, 속성 값을 읽으며, NodeList를 반복하여 카탈로그 페이지에서 제품 가격을 추출하는 방법을 다룹니다.  
@@ -211,8 +207,3 @@ public class CssSelectorDemo {
 | *`querySelectorAll`는 대소문자를 구분하나요?* | 예—CSS 선택자는 HTML5에서 클래스와 속성 이름을 대소문자 구분합니다. |
 | *거대한 HTML 파일을 어떻게 처리하나요?* | Aspose.HTML는 문서를 스트리밍하지만, 선택자를 서브트리(`someElement.querySelectorAll(...)`)로 제한할 수도 있습니다. |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

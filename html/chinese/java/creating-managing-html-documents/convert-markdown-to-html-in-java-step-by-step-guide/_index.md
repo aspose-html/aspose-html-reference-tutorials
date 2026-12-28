@@ -23,10 +23,6 @@ title: 在 Java 中将 Markdown 转换为 HTML – 步骤指南
 url: /zh/java/creating-managing-html-documents/convert-markdown-to-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Markdown 转换为 HTML（Java）——逐步指南
 
 有没有想过如何 **convert markdown to html** 而不必使用第三方命令行工具？也许你的静态站点生成器会输出 Markdown 文件，但下游系统只能消费 HTML。根据我的经验，直接在 Java 中完成转换可以省去大量上下文切换，让流水线保持整洁。
@@ -240,8 +236,3 @@ Aspose.HTML 提供功能受限的免费试用版。正式生产环境需要购�
 --- 
 
 ![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

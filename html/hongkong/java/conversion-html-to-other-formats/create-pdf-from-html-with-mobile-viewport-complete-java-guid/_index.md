@@ -24,10 +24,6 @@ title: 使用手機視口從 HTML 產生 PDF – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用行動視口從 HTML 建立 PDF – 完整 Java 指南
 
 是否曾需要 **create PDF from HTML**，但輸出結果卻像是在小螢幕手機上顯示的桌面頁面？你並非唯一遇到這種情況的人。當你將響應式網站轉換成 PDF 時，預設的視口常常會忽略行動斷點，導致產生擁擠的混亂。  
@@ -219,8 +215,3 @@ A: 可以。於轉換前使用 `PdfSaveOptions.setDpi(300)`。較高的 DPI 會�
 準備好迎接下一個挑戰了嗎？試著將此方法與 Aspose.PDF 結合，加入浮水印、合併多個 PDF，或以密碼保護文件。別忘了嘗試其他裝置——只要更改 `Size` 與 `DeviceScaleFactor` 的數值，即可匹配所需的像素密度。
 
 祝程式開發愉快，願你的 PDF 在紙張上與在手機螢幕上一樣清晰銳利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

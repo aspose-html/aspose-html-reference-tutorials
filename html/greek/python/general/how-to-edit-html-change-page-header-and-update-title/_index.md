@@ -47,10 +47,6 @@ title: Πώς να επεξεργαστείτε HTML – Αλλάξτε την �
 url: /el/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επεξεργαστείτε HTML – Αλλαγή Επικεφαλίδας Σελίδας και Ενημέρωση Τίτλου
 
 Έχετε αναρωτηθεί ποτέ **πώς να επεξεργαστείτε HTML** χωρίς να ανοίξετε έναν βαριά επεξεργαστή; Ίσως χρειάζεστε να αλλάξετε προγραμματιστικά την επικεφαλίδα της σελίδας, να ενημερώσετε τον τίτλο HTML, ή απλώς να αντικαταστήσετε ένα κομμάτι κειμένου σε δεκάδες αρχεία. Τα καλά νέα; Μερικές γραμμές Python μπορούν να το κάνουν για εσάς, και θα δείτε ακριβώς **πώς να επεξεργαστείτε HTML** με έναν αξιόπιστο και εύκολο στη συντήρηση τρόπο.
@@ -290,7 +286,6 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -298,8 +293,3 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Beperk HTML-resource diepte met Aspose.HTML voor Python – Complete gids
 url: /nl/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beperk de HTML‑resource‑diepte met Aspose.HTML voor Python – Complete gids
 
 Heb je je ooit afgevraagd hoe je **HTML‑resource‑diepte** kunt beperken bij het converteren of verwerken van webpagina’s in Python? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer externe assets zoals afbeeldingen, scripts of stijlen veel verder gaan dan nodig, wat leidt tot tragere builds en opgeblazen output.  
@@ -249,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

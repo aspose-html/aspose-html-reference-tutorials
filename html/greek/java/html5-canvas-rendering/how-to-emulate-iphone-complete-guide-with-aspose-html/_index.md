@@ -24,10 +24,6 @@ title: Πώς να προσομοιώσετε iPhone – Πλήρης οδηγό
 url: /el/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξομοιώσετε iPhone – Πλήρης Οδηγός με το Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξομοιώσετε iPhone** όταν δοκιμάζετε μια ιστοσελίδα τοπικά; Ίσως κάνετε αποσφαλμάτωση ενός responsive layout και το desktop πρόγραμμα περιήγησης απλώς δεν αρκεί. Τα καλά νέα είναι ότι δεν χρειάζεστε φυσική συσκευή — το `DocumentSandbox` του Aspose.HTML σας επιτρέπει να μιμηθείτε την οθόνη, το user‑agent και το device‑pixel‑ratio (DPR) ενός iPhone με λίγες γραμμές Java.  
@@ -163,8 +159,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 Δοκιμάστε το — αλλάξτε τις διαστάσεις της οθόνης, παίξτε με διαφορετικά user‑agents, και παρακολουθήστε πώς αντιδρούν οι σελίδες σας. Όταν κυριαρχήσετε αυτές τις ρυθμίσεις, η αποσφαλμάτωση responsive σχεδίων γίνεται παιχνιδάκι, και θα εξοικονομήσετε αμέτρητες ώρες κυνηγώντας σφάλματα σε πραγματικές συσκευές.
 
 Έχετε ερωτήσεις ή θέλετε να μοιραστείτε τις δικές σας παραλλαγές; Αφήστε ένα σχόλιο παρακάτω, και καλή εξομοίωση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

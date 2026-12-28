@@ -42,10 +42,6 @@ title: Hur man bäddar in bilder i HTML‑till‑Markdown‑konvertering
 url: /sv/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder i HTML‑till‑Markdown‑konvertering
 
 Har du någonsin undrat **hur man bäddar in bilder** när du behöver omvandla en webbsida till ren Markdown? Du är inte ensam. Många utvecklare stöter på problem när den genererade Markdown‑filen innehåller trasiga bildlänkar istället för själva bilderna.  
@@ -193,17 +189,10 @@ from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHa
 def convert_html_to_markdown_with_images(html
 ```
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

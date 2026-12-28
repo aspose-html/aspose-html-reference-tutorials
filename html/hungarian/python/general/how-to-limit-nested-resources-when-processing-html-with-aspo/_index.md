@@ -63,10 +63,6 @@ title: Hogyan korlátozhatók a beágyazott erőforrások az HTML feldolgozása 
 url: /hu/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozhatja a beágyazott erőforrások számát HTML feldolgozásakor az Aspose.HTML for Python használatával
 
 Ha **korlátozni szeretné a beágyazott erőforrásokat** HTML renderelése vagy konvertálása során, ez az útmutató pontos lépéseket mutat be az Aspose.HTML for Python konfigurálásához. Az erőforrás‑kezelés mélységének szabályozása megakadályozza a szabadon szökő rekurziót, amikor egy oldal sok réteg CSS‑et, JavaScript‑et vagy képhivatkozást tartalmaz.
@@ -239,8 +235,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Üzenetkezelés és hálózatkezelés az Aspose.HTML for Java-ban](/html/english/java/message-handling-networking/)
 - [Egyedi séma szűrő és üzenetkezelés az Aspose.HTML for Java-ban](/html/english/java/custom-schema-message-handling/)
 - [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java-ban](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

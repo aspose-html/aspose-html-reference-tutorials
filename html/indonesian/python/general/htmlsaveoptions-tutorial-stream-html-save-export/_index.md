@@ -44,10 +44,6 @@ title: 'Tutorial htmlsaveoptions: Simpan & Ekspor HTML Secara Streaming'
 url: /id/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial htmlsaveoptions – Simpan & Ekspor HTML Streaming
 
 Pernah bertanya-tanya bagaimana cara **htmlsaveoptions tutorial** melewati file HTML besar tanpa menghabiskan memori? Anda bukan satu-satunya. Ketika Anda perlu mengekspor HTML secara streaming, pemanggilan `save()` biasa dapat terhambat pada halaman berukuran gigabyte.  
@@ -242,17 +238,10 @@ Cobalah pada laporan besar berikutnya, dump situs statis, atau pipeline web‑sc
 
 Selamat coding! 🚀
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan HTML sebagai ZIP – Tutorial C# Lengkap](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Cara Zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Cara Simpan HTML di C# – Panduan Lengkap Menggunakan Penangkap Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 임베디드 JavaScript가 포함된 HTML 문서 만들기 – Java 예�
 url: /ko/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 예제 – 임베디드 JavaScript가 포함된 HTML 문서 만들기
 
 Java 코드에서 **HTML 문서 생성**을 하고 그 안에 JavaScript를 삽입하는 방법이 궁금하셨나요? 이 가이드에서는 단계별로 정확히 보여드리며, 최종 카운터 값을 출력하는 작동하는 스크립트 엔진 예제를 완성하게 됩니다.  
@@ -308,7 +304,6 @@ public class HtmlJsDemo {
           + "  document.getElementById('counter').innerHTML = i
 ```
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
@@ -316,8 +311,3 @@ public class HtmlJsDemo {
 - [Aspose.HTML for Java에서 빈 HTML 문서 만들기](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java에서 문자열로 HTML 문서 만들기](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java에서 HTML 문서 저장하기](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

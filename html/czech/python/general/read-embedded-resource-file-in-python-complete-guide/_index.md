@@ -73,10 +73,6 @@ title: Čtení vloženého souboru zdroje v Pythonu – kompletní průvodce
 url: /cs/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení vloženého souboru zdroje v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **read embedded resource file** v Pythonu, ale nebyli jste si jisti, který modul použít? Nejste v tom sami. Ať už balíte licenci, obrázek nebo malý datový soubor do svého wheelu, získání tohoto zdroje za běhu může připomínat řešení hádanky.  
@@ -294,14 +290,8 @@ Máte další otázky ohledně vložených zdrojů nebo licencování? Zanechte 
 
 ![Diagram příkladu čtení vloženého souboru zdroje](read-embedded-resource.png "Diagram ukazující tok čtení vloženého souboru zdroje v Pythonu")
 
-
 ## Související tutoriály
 
 - [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

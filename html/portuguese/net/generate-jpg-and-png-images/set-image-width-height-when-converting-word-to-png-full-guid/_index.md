@@ -51,10 +51,6 @@ title: Defina a Largura e Altura da Imagem ao Converter Word para PNG – Guia C
 url: /pt/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Largura e Altura da Imagem ao Converter Word para PNG – Guia Completo
 
 Já se perguntou como **definir largura e altura da imagem** enquanto **converte Word para PNG**? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando a exportação padrão gera uma imagem borrada ou com dimensões erradas, e então passam horas procurando uma solução que realmente funcione.
@@ -269,8 +265,3 @@ namespace WordToPngDemo
 - [Como Habilitar Antialiasing ao Converter DOCX para PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [converter docx para png – tutorial de criação de arquivo zip em C#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

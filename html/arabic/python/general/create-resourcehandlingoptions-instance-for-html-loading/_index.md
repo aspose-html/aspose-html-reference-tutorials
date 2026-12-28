@@ -29,10 +29,6 @@ title: إنشاء مثيل ResourceHandlingOptions لتحميل HTML
 url: /ar/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن ResourceHandlingOptions لتحميل HTML
 
 هل تساءلت يومًا كيف **تنشئ كائن ResourceHandlingOptions** حتى تتمكن من منع صفحة HTML ضخمة من إغراق المحلل الخاص بك؟ لست وحدك—الوثائق الكبيرة التي تحتوي على سكريبتات متداخلة، إطارات، أو ملفات مضمّنة يمكن أن تحول عملية استخراج بسيطة إلى كابوس.  
@@ -169,8 +165,3 @@ if __name__ == "__main__":
 - [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء مزود تدفق في .NET باستخدام Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

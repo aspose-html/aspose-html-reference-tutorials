@@ -22,10 +22,6 @@ title: Java에서 HTML 렌더링 – 페이지 로드 대기 및 쿼리 셀렉�
 url: /ko/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 렌더링 – 완전 가이드
 
 HTML을 **Java에서 렌더링**해야 하는데 비동기 스크립트 때문에 페이지가 영원히 로딩되는 경험을 한 적 있나요? 당신만 그런 문제가 있는 것이 아닙니다. 최신 사이트들은 `async/await`, fetch 호출, 클라이언트‑사이드 템플릿 등을 사용하기 때문에 일반 `HttpURLConnection`으로는 최종 DOM이 아닌 골격만 얻을 수 있습니다.
@@ -161,8 +157,3 @@ System.out.println("Background color: " + bgColor);
 다양한 선택자를 실험해 보거나, 스크린샷을 캡처(`htmlDoc.save("page.png")`)하거나, `waitForLoad()` 호출 전에 직접 JavaScript 를 주입해 보세요. 웹이 제공하는 가능성은 무한합니다.
 
 궁금한 점이나 특이한 버그가 있나요? 아래 댓글에 남겨 주세요. 함께 해결해 봅시다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Mendapatkan Nilai Tampilan Elemen di Java – Panduan Sandbox HTML Aspose
 url: /id/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Nilai Display Elemen di Java – Panduan Aspose HTML Sandbox
 
 Pernah bertanya-tanya bagaimana cara **get element display value** dari halaman HTML yang hidup sambil berpura-pura Anda berada di ponsel? Anda tidak sendirian. Dalam banyak skenario pengujian atau otomatisasi Anda perlu mengetahui apakah bilah navigasi tersembunyi, ditampilkan, atau diubah oleh media query CSS. Tutorial ini memandu Anda langkah demi langkah—menggunakan fitur sandbox Aspose.HTML untuk Java untuk memuat dokumen HTML, mengonfigurasi user‑agent mirip seluler, menanyakan elemen dengan selector, dan akhirnya membaca gaya terhitungnya.
@@ -233,8 +229,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menquery HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Pilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

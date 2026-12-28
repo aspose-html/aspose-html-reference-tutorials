@@ -52,10 +52,6 @@ title: HTML als Antwort zurückgeben – Vollständiger Leitfaden zum Erfassen u
 url: /de/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML als Antwort zurückgeben – Vollständige Anleitung zum Erfassen und Senden von HTML mit Aspise.HTML
 
 Haben Sie sich schon einmal gefragt, wie Sie **HTML als Antwort** von einem .NET‑Endpunkt zurückgeben können, ohne temporäre Dateien auf die Festplatte zu schreiben? Sie sind nicht allein. In vielen Micro‑Services oder serverlosen Funktionen benötigen Sie das HTML‑Markup sofort, vielleicht um es in einer E‑Mail einzubetten oder zurück an einen Browser zu streamen.  
@@ -247,8 +243,3 @@ Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls Sie auf 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

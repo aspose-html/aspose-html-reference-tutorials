@@ -53,10 +53,6 @@ title: Java'da HTML'yi PDF'ye Dönüştür – Paralel Batch Kılavuzu
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML’yi PDF’ye Dönüştür – Paralel Toplu Kılavuz
 
 Hiç **Java’da HTML’yi PDF’ye dönüştür**ürken CPU’nuzun boğulup boğulmadığını merak ettiniz mi? Belki raporlar, faturalar veya pazarlama sayfalarıyla dolu bir klasörünüz var ve bunları hızlıca PDF’ye çevirmek istiyorsunuz. İyi haber? **Birden fazla HTML dosyasını paralel olarak PDF’ye dönüştürebilir** ve tek iş parçacıklı bir döngünün zahmetli süresinden dakikalar kazanabilirsiniz.
@@ -277,8 +273,3 @@ C: Evet. Modül sistemi kullanıyorsanız `module-info.java` dosyanıza bağıml
 
 **S: Başka formatlara, örneğin PNG’ye dönüştürmem gerekirse?**  
 C: 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

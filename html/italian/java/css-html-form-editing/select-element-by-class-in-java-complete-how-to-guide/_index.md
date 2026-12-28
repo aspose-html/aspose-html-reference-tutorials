@@ -47,10 +47,6 @@ title: java load html file – select element by class – Guida completa
 url: /it/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – seleziona elemento per classe – Guida completa How‑To
 
 Se hai mai dovuto **java load html file** e poi scegliere un elemento specifico per la sua classe CSS, sei nel posto giusto. Che tu stia costruendo uno scraper web, un test UI automatizzato o uno strumento di analisi dei contenuti, Aspose.HTML ti consente di eseguire queste operazioni con poche righe di Java. In questa guida vedremo come caricare il documento HTML, interrogare il DOM, recuperare lo stile calcolato e leggere qualsiasi proprietà CSS ti interessi—come `font-size` o `color`. Alla fine avrai un esempio autonomo, pronto da copiare e incollare, che funziona su Java 17+.
@@ -293,8 +289,6 @@ Hai appena imparato come **java load html file**, selezionare un elemento per cl
 
 ![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
 
-{{< blocks/products/products-backtop-button >}}
-
 **Last Updated:** 2026-06-09  
 **Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Author:** Aspose
@@ -304,8 +298,3 @@ Hai appena imparato come **java load html file**, selezionare un elemento per cl
 - [Seleziona elemento per classe in Java Guida completa How To](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Carica documenti HTML da stream con Aspose.HTML per Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Salva documento HTML su file in Aspose.HTML per Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

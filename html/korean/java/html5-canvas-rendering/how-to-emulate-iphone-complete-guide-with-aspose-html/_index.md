@@ -22,10 +22,6 @@ title: iPhone 에뮬레이트하는 방법 – Aspose.HTML와 함께하는 완�
 url: /ko/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # iPhone 에뮬레이션하는 방법 – Aspose.HTML 완전 가이드
 
 로컬에서 웹 페이지를 테스트할 때 **iPhone을 에뮬레이션하는 방법**이 궁금하셨나요? 반응형 레이아웃을 디버깅 중인데 데스크톱 브라우저로는 부족할 때가 있죠. 좋은 소식은 물리적인 기기가 필요 없다는 것입니다—Aspose.HTML의 `DocumentSandbox`를 사용하면 몇 줄의 Java 코드만으로 iPhone의 화면, 사용자 에이전트, 그리고 디바이스 픽셀 비율(DPR)을 모방할 수 있습니다.  
@@ -161,8 +157,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 한 번 시도해 보세요—화면 크기를 바꾸고, 다양한 사용자 에이전트를 적용해 보며 페이지가 어떻게 반응하는지 확인해 보세요. 이 설정들을 마스터하면 반응형 디자인 디버깅이 쉬워지고, 실제 기기에서 버그를 찾는 데 소요되는 시간을 크게 절감할 수 있습니다.
 
 궁금한 점이 있거나 자신만의 변형을 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 에뮬레이션 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

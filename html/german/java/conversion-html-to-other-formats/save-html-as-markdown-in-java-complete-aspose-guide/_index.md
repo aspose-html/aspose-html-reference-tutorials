@@ -74,10 +74,6 @@ title: HTML als Markdown in Java speichern – Vollständiger Aspose-Leitfaden
 url: /de/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML als Markdown in Java speichern – Vollständiger Aspose-Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **HTML als Markdown** speichert, ohne sich die Haare zu raufen? Sie sind nicht allein. Egal, ob Sie einen Blog migrieren, Dokumentation sichern oder einfach eine saubere Markdown‑Kopie für die Versionskontrolle benötigen, HTML in Markdown zu verwandeln kann sich anfühlen, als würde man eine Geheimsprache entschlüsseln.  
@@ -265,7 +261,6 @@ Haben Sie eine eigene Variante, die Sie teilen möchten? Hinterlassen Sie einen 
 
 ![Diagramm, das HTML → Aspose.HTML → GitHub‑flavored Markdown zeigt](https://example.com/diagram.png "HTML als Markdown speichern Workflow")
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -273,8 +268,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML zu Markdown in .NET mit Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML zu Markdown in Aspose.HTML für Java konvertieren](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

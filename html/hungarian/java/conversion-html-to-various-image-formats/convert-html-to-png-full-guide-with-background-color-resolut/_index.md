@@ -25,10 +25,6 @@ title: HTML átalakítása PNG-re – Teljes útmutató háttérszínnel és fel
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG‑re – Teljes programozási útmutató
 
 Szükséged van **HTML PNG‑re konvertálására**, de szeretnéd, hogy a kimenet éles legyen és a megfelelő háttérrel rendelkezzen? Az Aspose.HTML for Java segítségével az HTML PNG‑re konvertálása egyszerű, és néhány kódsorral **megváltoztathatod a kép háttérszínét**, **cserélheted a átlátszó hátteret**, valamint **beállíthatod a kimeneti felbontást**.  
@@ -207,8 +203,3 @@ Következő lépések? Próbáld ki:
 Nyugodtan kísérletezz, próbálj ki új dolgokat, majd térj vissza ehhez az útmutatóhoz az alapokért. Boldog kódolást, és élvezd az újonnan elsajátított HTML‑PNG munkafolyamatot!  
 
 ![HTML PNG konvertálás példa kimenet](/images/convert-html-to-png.png "Képernyőkép, amely egy HTML‑ből generált PNG‑t mutat – HTML konvertálása PNG‑re")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

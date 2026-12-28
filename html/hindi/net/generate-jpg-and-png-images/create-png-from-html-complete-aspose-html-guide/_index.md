@@ -53,10 +53,6 @@ title: HTML से PNG बनाएं – पूर्ण Aspose.HTML गाइ
 url: /hi/net/generate-jpg-and-png-images/create-png-from-html-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PNG बनाएं – पूर्ण Aspose.HTML गाइड
 
 क्या आपने कभी सोचा है कि **HTML से PNG कैसे बनाएं** बिना हेडलेस ब्राउज़र के साथ जुगलबंदी किए या बाहरी सेवाओं के साथ छेड़छाड़ किए? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें मार्कअप के किसी हिस्से की त्वरित दृश्य स्नैपशॉट चाहिए होती है—शायद ईमेल थंबनेल, रिपोर्टिंग टूल, या वेब ऐप में डायनेमिक प्रीव्यू के लिए।
@@ -225,8 +221,3 @@ Image size: 800×600 pixels
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

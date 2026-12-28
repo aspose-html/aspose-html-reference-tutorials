@@ -22,10 +22,6 @@ title: كيفية تعطيل التنعيم عند تحويل HTML إلى PNG
 url: /ar/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعطيل التنعيم عند تحويل HTML إلى PNG
 
 هل تساءلت يومًا **كيف يتم تعطيل التنعيم** حتى يبدو تحويل HTML‑to‑PNG الخاص بك مطابقًا تمامًا للعلامات المصدرية؟ ربما تكون تبني مولدًا للصور المصغرة لمكونات واجهة المستخدم وتؤدي الحواف الضبابية إلى تدهور الدقة البصرية. لست وحدك—فالعديد من المطورين يواجهون هذه المشكلة عندما يحاولون **تحويل HTML إلى PNG** للحصول على لقطات شاشة بدقة بكسل مثالية.
@@ -229,8 +225,3 @@ namespace HtmlToPngDemo
 إذا كنت ترغب في التعمق أكثر، جرّب تجربة صيغ صور مختلفة (JPEG، BMP)، استكشف حيل تحويل المتجه إلى نقطية، أو دمج هذا المقطع في خدمة ويب تُنشئ الصور المصغرة فورًا. نفس المبادئ تنطبق سواء كنت تبني مولد توثيق، أداة اختبار تراجع بصري، أو مُصدّر مخططات ديناميكية.
 
 هل لديك المزيد من الأسئلة حول خصائص العرض أو ميزات Aspose.HTML؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

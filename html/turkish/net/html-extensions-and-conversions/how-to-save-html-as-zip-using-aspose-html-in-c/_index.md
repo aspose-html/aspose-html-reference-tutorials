@@ -35,10 +35,6 @@ title: C#'de Aspose.HTML kullanarak HTML'yi zip olarak nasıl kaydederim
 url: /tr/net/html-extensions-and-conversions/how-to-save-html-as-zip-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML kullanarak C#’ta HTML’yi zip olarak kaydetme
 
 Eğer çevrimdışı dağıtım veya arşivleme için **HTML’yi zip olarak kaydetmeniz** gerekiyorsa, bu rehber .NET için Aspose.HTML ile tam bir çözüm gösterir. **HTML’den zip oluşturmayı** ve **HTML’yi zip arşivine dışa aktarmayı** geçici dosyalar diske yazmadan öğreneceksiniz.
@@ -242,7 +238,6 @@ Farklı `HtmlSaveOptions` ayarlarıyla, örneğin `EmbeddingMode.Base64` veya `C
 
 ![HTML dizesinden → Document → ResourceHandler → HtmlSaveOptions → ZIP arşivi akışını gösteren diyagram](save-html-as-zip-workflow.png)
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -250,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML’de işleyici nasıl kullanılır – HTML yükle, ZIP olarak kaydet](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [C#’ta HTML’yi ZIP’e nasıl sıkıştırılır – Aspose.HTML ile web sayfasını ZIP’e dışa aktar](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
 - [C#’ta HTML nasıl kaydedilir – Özel Kaynak İşleyicileri & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

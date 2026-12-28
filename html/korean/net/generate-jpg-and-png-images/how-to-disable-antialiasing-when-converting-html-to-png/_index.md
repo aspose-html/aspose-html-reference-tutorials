@@ -21,10 +21,6 @@ title: HTML을 PNG로 변환할 때 안티앨리어싱 비활성화 방법
 url: /ko/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환할 때 안티앨리어싱 비활성화 방법
 
 Ever wondered **how to disable antialiasing** so your HTML‑to‑PNG conversion looks exactly like the source markup? Maybe you’re building a thumbnail generator for UI components and the blurry edges are killing the visual fidelity. You’re not alone—many developers hit this snag when they try to **convert HTML to PNG** for pixel‑perfect screenshots.
@@ -230,8 +226,3 @@ We’ve covered **how to disable antialiasing** when you **convert HTML to PNG**
 If you’re looking to go further, try experimenting with different image formats (JPEG, BMP), explore vector‑to‑raster scaling tricks, or integrate this snippet into a web service that generates thumbnails on the fly. The same principles apply whether you’re building a documentation generator, a visual regression testing tool, or a dynamic chart exporter.
 
 Got more questions about rendering quirks or Aspose.HTML features? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: HTMLからPNGを作成する – 完全なC#ガイド
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからPNGを作成 – 完全なC#ガイド
 
 **HTMLからPNGを作成**する必要があったが、どのライブラリを選べばよいか分からなかったことはありませんか？ あなただけではありません。Webからデスクトップへの多くのシナリオ（メールのサムネイル、レポートのスナップショット、PDFのプレビューなど）では、HTMLページをPNG画像に変換することは一般的ですが、意外に難しい作業です。
@@ -186,8 +182,3 @@ A: インターネットに接続されていればリモートフォントは�
 * `ImageDevice` アプローチを使用して、ギャラリービュー用のサムネイルを生成。
 
 不明点があれば、下にコメントを残してください。コーディングを楽しんで、HTML を美しい PNG に変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

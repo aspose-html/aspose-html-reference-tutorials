@@ -24,10 +24,6 @@ title: تحويل EPUB إلى PDF مع خطوط مدمجة في Java
 url: /ar/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل EPUB إلى PDF مع خطوط مدمجة في Java
 
 هل احتجت يومًا إلى **convert EPUB to PDF** لكنك كنت قلقًا من أن الملف الناتج قد يفقد طباعةه الجميلة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يلجأ PDF إلى الخطوط العامة، مما يفسد تجربة القراءة.  
@@ -200,8 +196,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 لقد استعرضنا مثالًا كاملًا وقابلًا للتنفيذ يـ **convert epub to pdf** بينما **embed fonts in pdf**، **how to embed fonts pdf**، **subset fonts in pdf**، و**enable font embedding pdf**—كل ذلك ببضع أسطر من كود Java. الخلاصة الأساسية؟ فعّل `setEmbedFonts` و `setSubsetFonts` للحفاظ على الطباعة وتقليل حجم الملفات.
 
 جرّبه مع ملفات EPUB الخاصة بك، عدّل خيارات التحويل، وستحصل على خط أنابيب قوي لتقديم PDFs ذات مظهر جميل في كل مرة. هل لديك أسئلة أو EPUB صعب لا يتعاون؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

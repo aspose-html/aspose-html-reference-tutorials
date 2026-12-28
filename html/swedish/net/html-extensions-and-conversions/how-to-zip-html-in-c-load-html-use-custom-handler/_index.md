@@ -24,10 +24,6 @@ title: Hur man zippar HTML i C# – Ladda HTML & Använd anpassad hanterare
 url: /sv/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man zippar HTML i C# – Fullständig end‑to‑end‑guide
 
 Har du någonsin funderat **hur man zippar HTML** samtidigt som du kan redigera originalfilen och till och med rendera den som en bild? Kanske bygger du ett rapporteringsverktyg som behöver paketera en webbsida med dess resurser, eller så vill du helt enkelt leverera en statisk webbplats som ett enda arkiv. Oavsett så har du hamnat på rätt plats.
@@ -244,8 +240,3 @@ Nästa steg? Försök komprimera flera sidor till ett arkiv, eller generera PDF�
 Lycka till med kodningen, och njut av enkelheten i att paketera webbinnehåll med C#!
 
 ![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

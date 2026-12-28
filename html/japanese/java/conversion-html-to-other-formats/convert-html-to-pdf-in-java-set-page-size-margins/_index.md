@@ -22,10 +22,6 @@ title: JavaでHTMLをPDFに変換 – ページサイズと余白を設定
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF in Java – Set Page Size & Margins
 
 HTML を PDF に変換したいですか？ **PDF のページサイズを設定** したり **PDF の余白を追加** したりするのに苦労していますか？ あなたは一人ではありません。多くのプロジェクトでは、最終的な PDF が企業のブランディングに合わせる必要があり、正確なページ寸法と整った余白が求められます。
@@ -188,8 +184,3 @@ Aspose.HTML lets you inject HTML snippets that act as headers or footers via the
 ## Tips for Production‑Ready Code
 
 - **License the library** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

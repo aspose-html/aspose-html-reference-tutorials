@@ -14,10 +14,6 @@ url: /cs/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení fontů pro HTML‑to‑PDF v Javě s Aspose.HTML
 
 ## Úvod
@@ -189,10 +185,3 @@ A: The temporary license lifts the 10‑page limit and watermark that appear in 
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.HTML pro Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

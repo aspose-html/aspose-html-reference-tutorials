@@ -23,10 +23,6 @@ title: Tạo Pool Luồng Cố Định cho Chuyển Đổi HTML sang PDF Song So
 url: /vi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Fixed Thread Pool cho Chuyển Đổi HTML sang PDF Song Song
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo fixed thread pool** có thể *chuyển đổi HTML sang PDF* mà không làm nghẽn CPU? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi cần **xử lý nhiều tệp** một cách nhanh chóng. Tin tốt là `ExecutorService` của Java giúp việc này trở nên dễ dàng, đặc biệt khi kết hợp với Aspose.HTML. Trong hướng dẫn này, chúng ta sẽ đi qua cách thiết lập một fixed thread pool, tải mỗi tệp HTML, **add paragraph HTML** để đánh dấu quá trình xử lý, và cuối cùng **save HTML as PDF**. Khi kết thúc, bạn sẽ có một ví dụ hoàn chỉnh, sẵn sàng cho môi trường production mà bạn có thể đưa vào bất kỳ dự án Java nào.
@@ -208,8 +204,3 @@ Chúng ta đã trình bày cách **create fixed thread pool** trong Java, sau đ
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm một stylesheet CSS trước khi chuyển đổi, hoặc thử nghiệm các chiến lược thread‑pool khác như `ForkJoinPool`. Nền tảng bạn đã xây dựng ở đây sẽ hỗ trợ tốt cho bất kỳ công việc batch‑processing nào cần xử lý nhanh chóng các tài liệu HTML.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy star, chia sẻ với đồng nghiệp, hoặc để lại bình luận với những tweak của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

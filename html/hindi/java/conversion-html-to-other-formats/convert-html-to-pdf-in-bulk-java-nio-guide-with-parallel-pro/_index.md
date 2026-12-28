@@ -48,10 +48,6 @@ title: Java में Java NIO बल्क प्रोसेसिंग क�
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Java NIO बल्क प्रोसेसिंग का उपयोग करके HTML को PDF में बदलें
 
 यदि आपको **जावा में HTML को PDF में बदलने** की आवश्यकता है और फ़ाइलों की संख्या दर्जनों या यहाँ तक कि सैकड़ों है, तो एक‑एक करके करना जल्दी ही प्रदर्शन बाधा बन जाएगा। अधिकांश वास्तविक‑दुनिया प्रोजेक्ट्स HTML पेजों को एक फ़ोल्डर में संग्रहीत करते हैं और प्रत्येक पेज का PDF संस्करण आर्काइविंग, रिपोर्टिंग या ऑफ़लाइन वितरण के लिए चाहिए होता है। तेज़ फ़ाइल सूचीकरण के लिए **Java NIO** को Aspose.HTML की **पैरेलल प्रोसेसिंग** क्षमता के साथ मिलाकर, आप एक सुस्त बैच जॉब को उच्च‑थ्रूपुट पाइपलाइन में बदल सकते हैं जो बहुत कम समय में समाप्त हो जाता है।
@@ -337,11 +333,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [HTML को PDF जावा में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/java/configuring-environment/)
 - [जावा में समानांतर फिक्स्ड थ्रेड पूल गाइड के साथ Html को Pdf में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [समानांतर Html‑to‑Pdf रूपांतरण के लिए फिक्स्ड थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

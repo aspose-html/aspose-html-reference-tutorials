@@ -23,10 +23,6 @@ title: Java DOMで子要素を追加する方法 – 完全なAspose.HTMLガイ�
 url: /ja/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java DOMで子要素を追加する方法 – 完全な Aspose.HTML ガイド
 
 Java で HTML ドキュメントに **how to append child** ノードを追加したいと思ったことはありませんか？ 静的なページを見て「ファイル全体を書き換えずに新しい `<div>` を挿入したい」と感じたことがあるかもしれません。そんなあなたは決して一人ではありません。このチュートリアルでは、実際のシナリオとして **add div element** を行い、**set inner html** で内容を変更し、**set element class** を設定し、不要になったときには **remove element by id** で削除する方法を順を追って解説します。
@@ -208,8 +204,3 @@ DOM のより高度なテクニック（親要素の走査、イベント処理�
 ---
 
 Happy coding! 疑問や問題があればコメントで教えてください。また、例を自分のプロジェクトに合わせてカスタマイズした経験もぜひシェアしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

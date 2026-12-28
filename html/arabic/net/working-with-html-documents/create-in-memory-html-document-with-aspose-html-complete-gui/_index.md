@@ -66,10 +66,6 @@ title: إنشاء مستند HTML في الذاكرة باستخدام Aspose.HT
 url: /ar/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML في الذاكرة باستخدام Aspose.HTML – دليل شامل
 
 هل احتجت يوماً إلى **إنشاء مستند HTML في الذاكرة** دون أن تملأ قرصك بملفات مؤقتة؟ لست وحدك. سواء كنت تبني محرك قوالب بريد إلكتروني، أو محول PDF، أو متصفح بدون واجهة، فإن التعامل مع HTML بالكامل في الذاكرة يبقي الأمور سريعة ومنظمة. في هذا الدليل سنستعرض الخطوات الدقيقة لـ **إنشاء مستند HTML في الذاكرة** باستخدام Aspose.HTML لـ .NET ثم **تحويل HTML إلى تدفق** بحيث يمكنك تمريره مباشرة إلى API آخر—دون الحاجة إلى أي عمليات إدخال/إخراج ملفات.
@@ -251,7 +247,6 @@ namespace InMemoryHtmlDemo
             //
 ```
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -259,8 +254,3 @@ namespace InMemoryHtmlDemo
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

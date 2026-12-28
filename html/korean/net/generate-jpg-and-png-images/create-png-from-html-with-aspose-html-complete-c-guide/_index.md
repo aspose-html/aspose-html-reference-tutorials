@@ -57,10 +57,6 @@ title: Aspose.Html를 사용해 HTML을 PNG로 변환하기 – 완전한 C# 가
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html을 사용하여 HTML에서 PNG 만들기 – 완전한 C# 가이드
 
 수십 개의 명령줄 도구와 씨름하지 않고 **HTML에서 PNG 만들기**가 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 동적 웹 스니펫을 보고서, 이메일 또는 썸네일용 선명한 PNG 이미지로 변환해야 하며, 신뢰할 수 있는 프로그래밍 방식의 방법을 원합니다. 이 가이드에서는 HTML을 PNG로 렌더링하고, HTML을 PNG로 저장하며, 심지어 **combine font styles**(italic + bold)를 하나의 깔끔한 C# 솔루션에서 수행합니다.
@@ -273,8 +269,3 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 - [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

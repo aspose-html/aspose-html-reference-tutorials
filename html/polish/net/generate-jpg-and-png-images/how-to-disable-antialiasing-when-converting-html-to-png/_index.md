@@ -23,10 +23,6 @@ title: Jak wyłączyć antyaliasing przy konwertowaniu HTML na PNG
 url: /pl/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyłączyć antyaliasing przy konwertowaniu HTML na PNG
 
 Zastanawiałeś się kiedyś **jak wyłączyć antyaliasing**, aby konwersja HTML‑do‑PNG wyglądała dokładnie tak jak źródłowy kod? Być może tworzysz generator miniatur dla komponentów UI i rozmyte krawędzie psują jakość wizualną. Nie jesteś sam — wielu programistów napotyka ten problem, gdy próbują **konwertować HTML na PNG** w celu uzyskania zrzutów ekranu o pikselowej precyzji.
@@ -230,8 +226,3 @@ Omówiliśmy **jak wyłączyć antyaliasing** podczas **konwersji HTML na PNG**,
 Jeśli chcesz iść dalej, spróbuj eksperymentować z różnymi formatami obrazu (JPEG, BMP), zbadaj triki skalowania wektor‑do‑raster oraz zintegrować ten fragment kodu z usługą webową generującą miniatury w locie. Te same zasady mają zastosowanie, niezależnie od tego, czy tworzysz generator dokumentacji, narzędzie do testów regresji wizualnej, czy dynamiczny eksport wykresów.
 
 Masz więcej pytań dotyczących niuansów renderowania lub funkcji Aspose.HTML? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

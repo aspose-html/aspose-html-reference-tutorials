@@ -55,10 +55,6 @@ title: Cách đếm các phần tử HTML trong Java bằng XPath
 url: /vi/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đếm các phần tử HTML trong Java bằng XPath
 
 Nếu bạn cần **cách đếm các phần tử HTML** trong một trang web từ một ứng dụng Java, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sau hai câu đầu tiên, bạn sẽ biết chính xác cách tải tài liệu HTML, chọn các nút với XPath, và lấy một danh sách nút mà bạn có thể đếm.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách phân tích HTML Java – Tải, Truy vấn & Đếm phần tử](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Cách truy vấn HTML trong Java – Chọn phần tử, lọc theo thuộc tính và lấy văn bản](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

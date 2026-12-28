@@ -49,10 +49,6 @@ title: 將 HTML 轉換為 PNG – 完整指南：將網頁匯出為圖片
 url: /zh-hant/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 HTML 為 PNG – 完整指南：將網頁匯出為圖片
 
 有沒有曾經需要 **convert HTML to PNG** 但不確定哪個函式庫能在不帶來大量相依性的情況下完成工作？你並不孤單。無論你是在構建縮圖服務、從網頁收據產生收據，或只是需要快速截圖以作文件說明，精通如何 **convert HTML to image** 都是每位開發者工具箱中實用的技能。
@@ -206,8 +202,3 @@ Happy coding, and may your screenshots always be pixel‑perfect!
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

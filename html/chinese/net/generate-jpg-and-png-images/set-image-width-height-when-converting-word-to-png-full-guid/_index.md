@@ -47,10 +47,6 @@ title: 在将 Word 转换为 PNG 时设置图像宽度和高度 – 完整指南
 url: /zh/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在将 Word 转换为 PNG 时设置图像宽高 – 完整指南
 
 是否曾经想过在 **将 Word 转换为 PNG** 时 **设置图像宽高**？你并不是唯一遇到这个问题的人。许多开发者在默认导出得到模糊的图片或尺寸不对时会卡住，然后花费数小时寻找真正有效的解决方案。
@@ -263,8 +259,3 @@ namespace WordToPngDemo
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

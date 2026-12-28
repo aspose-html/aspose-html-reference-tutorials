@@ -22,10 +22,6 @@ title: जावा में XPath का उपयोग कैसे कर�
 url: /hi/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में XPath का उपयोग कैसे करें – HTML पढ़ें और टेक्स्ट निकालें
 
 क्या आप कभी सोचते हैं **how to use xpath** जब आपको Java में एक HTML फ़ाइल पढ़नी होती है? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे शीर्षक, हेडिंग या वेब‑जनित पेज से कोई भी नोड निकालने की कोशिश करते हैं। अच्छी खबर? कुछ ही लाइनों के कोड से आप DOM को उसी तरह क्वेरी कर सकते हैं जैसे आप ब्राउज़र में करते हैं, और फिर आवश्यक टेक्स्ट प्राप्त कर सकते हैं।
@@ -191,8 +187,3 @@ Aspose.HTML स्वचालित रूप से HTML नेमस्पे
 अगले चरण में, आप अधिक जटिल क्वेरीज़ के लिए **xpath select element java** का अन्वेषण कर सकते हैं, या इस दृष्टिकोण को **java extract element text** के साथ कई नोड्स से मिलाकर एक मिनी‑क्रॉलर बना सकते हैं। संभावनाएँ अनंत हैं, और अभी लिखा गया कोड एक भरोसेमंद बिल्डिंग ब्लॉक के रूप में काम करेगा।  
 
 क्या आपके पास एट्रिब्यूट्स, नेमस्पेस, या परफ़ॉर्मेंस ट्यूनिंग से संबंधित प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

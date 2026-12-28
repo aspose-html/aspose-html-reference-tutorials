@@ -49,10 +49,6 @@ title: Hur man väljer element efter klass i Java med querySelectorAll
 url: /sv/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man väljer element efter klass i Java med querySelectorAll
 
 Om du behöver **välja element efter klass** när du bearbetar en HTML‑fil i Java visar den här guiden exakt hur du gör det. Du lär dig att läsa HTML från fil, använda `querySelectorAll` för att hitta externa länkar och iterera den resulterande `NodeList` på ett säkert sätt.
@@ -247,8 +243,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

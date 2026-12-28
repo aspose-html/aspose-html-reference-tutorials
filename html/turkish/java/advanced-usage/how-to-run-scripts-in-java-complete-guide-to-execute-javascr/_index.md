@@ -25,10 +25,6 @@ title: Java'da Script Nasıl Çalıştırılır – JavaScript Çalıştırma ve
 url: /tr/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Script Çalıştırma – JavaScript’i Çalıştırma ve Veri Çıkarma Tam Kılavuzu
 
 Düz bir Java programından bir HTML dosyasının içinde yer alan **scriptleri nasıl çalıştıracağınızı** hiç merak ettiniz mi? Belki bir sayfayı kazıdınız, ancak ihtiyacınız olan veri yalnızca sayfanın JavaScript’i çalıştıktan sonra ortaya çıkıyor. Bu, özellikle dinamik sitelerle çalışırken sık karşılaşılan bir sorun.
@@ -251,8 +247,3 @@ Daha ileri gitmek ister misiniz? Şunları deneyin:
 - Görsel doğrulama için bu yaklaşımı Selenium ile birleştirmek.
 
 Deneyin, HTML’i değiştirin ve çözümün ne kadar esnek olduğunu görün. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın – mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

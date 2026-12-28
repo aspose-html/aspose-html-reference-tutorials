@@ -48,10 +48,6 @@ title: Jak vybrat prvky podle třídy v Javě pomocí querySelectorAll
 url: /cs/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vybrat prvky podle třídy v Javě pomocí querySelectorAll
 
 Pokud potřebujete **vybrat prvky podle třídy** při zpracování HTML souboru v Javě, tento návod vám přesně ukáže, jak na to. Naučíte se načíst HTML ze souboru, použít `querySelectorAll` k nalezení externích odkazů a bezpečně iterovat výsledný `NodeList`.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

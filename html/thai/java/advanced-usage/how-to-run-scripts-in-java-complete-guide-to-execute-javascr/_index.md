@@ -22,10 +22,6 @@ title: วิธีรันสคริปต์ใน Java – คู่มื
 url: /th/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรันสคริปต์ใน Java – คู่มือครบถ้วนสำหรับการทำงาน JavaScript & การดึงข้อมูล
 
 เคยสงสัย **วิธีการรันสคริปต์** ที่อยู่ในไฟล์ HTML จากโปรแกรม Java ธรรมดาไหม? บางครั้งคุณอาจดึงข้อมูลจากหน้าเว็บแล้วพบว่าข้อมูลที่ต้องการปรากฏหลังจาก JavaScript ของหน้านั้นทำงาน นี่เป็นอุปสรรคที่พบบ่อยโดยเฉพาะกับเว็บไซต์ที่เป็นแบบไดนามิก  
@@ -248,8 +244,3 @@ Result after JS: Hello from JavaScript!
 - ผสานวิธีนี้กับ Selenium เพื่อการตรวจสอบเชิงภาพ
 
 ลองใช้ ปรับแต่ง HTML ของคุณ แล้วคุณจะเห็นความยืดหยุ่นของโซลูชันนี้ หากเจอปัญหาใด ๆ คอมเมนต์ไว้ด้านล่าง – Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

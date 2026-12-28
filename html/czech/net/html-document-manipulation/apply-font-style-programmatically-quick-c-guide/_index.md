@@ -24,10 +24,6 @@ title: Aplikovat styl písma programově – rychlý průvodce C#
 url: /cs/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití stylu písma programově – Rychlý průvodce C#
 
 Už jste někdy potřebovali **aplikovat styl písma** na UI prvek, ale nevedeli jste, kde začít? Nejste v tom sami — většina vývojářů narazí na tento problém, když poprvé experimentuje s dynamickým formátováním textu. Dobrá zpráva? Za pár minut budete přesně vědět, jak změnit vzhled popisku, odstranit podtržení z textu a nastavit tučný text programově, aniž byste museli prohledávat nekonečné dokumentace.
@@ -233,8 +229,3 @@ Pokud se vám tento **návod na formátování textu** líbil, neváhejte zanech
 ---
 
 ![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

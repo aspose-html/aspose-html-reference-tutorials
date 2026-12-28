@@ -20,10 +20,6 @@ title: 如何在 Java 中查询 HTML – 加载 HTML、CSS 选择器并提取标
 url: /zh/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中查询 HTML – 完整教程
 
 有没有想过 **如何查询 html**，从本地文件使用纯 Java 读取？也许你在构建价格监控器、内容抓取器，或只是需要从电子书中提取章节标题。根据我的经验，最大的障碍不是库本身，而是如何组合加载、选择和提取数据而不让人抓狂。
@@ -196,8 +192,3 @@ Heading 2: Chapter 2 – Getting Started
 * 与 Selenium **结合**，处理需要 JavaScript 执行的动态页面。
 
 祝编码愉快，愿你的 HTML 查询始终返回所需数据！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

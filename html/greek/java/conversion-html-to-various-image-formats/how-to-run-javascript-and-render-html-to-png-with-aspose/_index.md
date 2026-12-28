@@ -25,10 +25,6 @@ title: πώς να εκτελέσετε JavaScript και να αποδώσετ�
 url: /el/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να εκτελέσετε javascript και να αποδώσετε html σε png με aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε javascript** μέσα σε ένα καθαρό περιβάλλον Java χωρίς να περάσετε από έναν περιηγητή; Ίσως χρειάζεστε να δημιουργήσετε δυναμικά γραφικά στον διακομιστή, ή απλώς θέλετε να δοκιμάσετε ένα απόσπασμα κώδικα που χειρίζεται το DOM. Σε αυτό το tutorial θα σας δείξουμε ακριβώς αυτό, και επίσης θα περάσουμε από το **render html to png** χρησιμοποιώντας το Aspose HTML for Java. Στο τέλος θα έχετε ένα λειτουργικό πρόγραμμα που εισάγει ένα `<div>` μέσω JavaScript, παίρνει το στοιχείο με το ID του, και αποθηκεύει τη τελική σελίδα ως εικόνα PNG.
@@ -194,8 +190,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` returns null** | Το script δεν εκτελέστηκε ποτέ ή υπάρχει τυπογραφικό λάθος στο ID | Ελέγξτε τη συμβολοσειρά JavaScript, βεβαιωθείτε ότι είναι ακριβώς `<div id=\"msg\">…</div>` |
 | **PNG is empty** | Το έγγραφο δεν έχει φορτωθεί πλήρως πριν τη μετατροπή | Καλέστε `htmlDoc.waitForLoad()` (αν χρησιμοποιείτε ασύγχρονη φόρτωση) ή βεβαιωθείτε ότι όλα τα scripts ολοκληρώνονται πριν τη μετατροπή |
 | **FileNotFoundException for template** | Το αρχείο `template.html` δεν βρέθηκε στη διαδρομή που δόθηκε | Ελέγξτε τη διαδρομή και βεβαιωθείτε ότι το αρχείο υπάρχει |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

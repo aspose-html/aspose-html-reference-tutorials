@@ -25,10 +25,6 @@ title: Come leggere un file XHTML in Java – Esempio di namespace XPath
 url: /it/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere un file XHTML in Java – Esempio di namespace XPath
 
 Ti è mai capitato di **leggere un file XHTML** e di estrarre tutti i link, ma lo spazio dei nomi XML ti ha creato problemi? Non sei l'unico. Nel mio lavoro quotidiano con web‑scraping e elaborazione di documenti, l'attributo `xmlns` è un ostacolo comune—soprattutto quando vuoi solo una rapida lista di valori `href`.  
@@ -253,8 +249,3 @@ Da qui puoi estendere la soluzione—memorizzare gli URL in una lista, filtrare 
 Buon coding, e non lasciare che i namespace ti rallentino!  
 
 ![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

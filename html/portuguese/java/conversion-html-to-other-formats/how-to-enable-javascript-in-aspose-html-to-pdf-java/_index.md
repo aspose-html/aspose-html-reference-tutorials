@@ -24,10 +24,6 @@ title: Como habilitar JavaScript no Aspose HTML para PDF (Java)
 url: /pt/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar JavaScript no Aspose HTML para PDF (Java)
 
 Já se perguntou **como habilitar JavaScript** ao transformar uma página web em PDF com Java? Talvez você tenha um painel que cria tabelas dinamicamente, ou um formulário que se valida com scripts do lado do cliente. Sem suporte a JavaScript, o conversor simplesmente despejaria o HTML bruto e você perderia todo esse conteúdo dinâmico.  
@@ -207,8 +203,3 @@ Cobrimos **como habilitar JavaScript** em um pipeline de conversão Aspose HTML�
 Pronto para o próximo desafio? Tente converter um site de várias páginas, experimente recursos de segurança de PDF ou integre a conversão em um microserviço Spring Boot. Os mesmos princípios — habilitar JavaScript, gerenciar tempos limites e lidar com recursos — se aplicam a esses cenários.
 
 Feliz codificação, e que seus PDFs sempre renderizem exatamente como você imaginou!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

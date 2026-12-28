@@ -35,10 +35,6 @@ title: Python에서 사용자 정의 포매터로 HTML을 Markdown으로 변환�
 url: /ko/python/general/how-to-convert-html-to-markdown-with-a-custom-formatter-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 사용자 정의 포매터로 HTML을 Markdown으로 변환하는 방법
 
 HTML을 **Markdown으로 변환**해야 한다면, 이 튜토리얼에서는 프로그래밍 방식으로 수행하는 정확한 단계들을 보여줍니다. **HTML을 Markdown으로 내보내는** 방법, 원하는 포매터를 설정하는 방법, 그리고 단일 Python 호출로 변환을 실행하는 방법을 확인할 수 있습니다.
@@ -158,8 +154,3 @@ for filename in os.listdir(source_dir):
 - [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Converter HTML para PDF com fonte negrito‑itálico usando Aspose.HTML
 url: /pt/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF com fonte negrito‑itálico usando Aspose.HTML
 
 Se você precisa **converter HTML para PDF** e deseja que a saída preserve texto em negrito e itálico, este guia mostra exatamente como fazer isso com Aspose.HTML. Você aprenderá como *salvar HTML como PDF* enquanto configura opções de renderização para imagens suaves e texto nítido.
@@ -236,8 +232,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Converter HTML para PDF em Java – Guia completo com incorporação de fontes](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Converter HTML para PDF em Java – Definir tamanho da página PDF, resolução e salvar HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Como usar Aspose – Conversão em lote de HTML para PDF em Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

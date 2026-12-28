@@ -35,10 +35,6 @@ title: Cara mengikat data ke tabel HTML dinamis dengan kolom nama depan dan nama
 url: /id/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengikat data ke tabel HTML dinamis dengan kolom nama depan dan nama belakang
 
 Jika Anda perlu **mengikat data** ke dalam tabel yang bertambah dengan setiap catatan, panduan ini menunjukkan solusi lengkap. Anda akan melihat cara menghasilkan tabel HTML dinamis, mengisi baris tabel, dan menampilkan nama depan serta nama belakang setiap orang tanpa menulis markup berulang.
@@ -317,8 +313,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cara Mengaktifkan JavaScript di Aspose HTML – Memuat HTML & Mendapatkan Teks](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

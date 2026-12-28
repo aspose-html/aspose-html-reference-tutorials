@@ -44,10 +44,6 @@ title: 在 Python 中将 HTML 转换为 EPUB – 完整的逐步指南
 url: /zh/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 EPUB（Python 完整分步指南）
 
 有没有想过在不抓狂的情况下 **将 HTML 转换为 EPUB**？你并不是唯一的——开发者经常需要把网页转换成离线阅读的电子书，而在 Python 中实现这一点出奇地简单。本教程将带你一步步完成：在 Python 中加载 HTML 文件、将 HTML 转换为 EPUB，甚至将同一源文件转换为 MHTML，以便通过电子邮件归档。
@@ -309,17 +305,10 @@ import uuid
 import mimetypes
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

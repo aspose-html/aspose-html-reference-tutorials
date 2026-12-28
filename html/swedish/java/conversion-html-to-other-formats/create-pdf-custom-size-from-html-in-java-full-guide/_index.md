@@ -52,10 +52,6 @@ title: Hur man ställer in PDF-sidstorlek vid konvertering av HTML till PDF i Ja
 url: /sv/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in PDF-sidstorlek vid konvertering av HTML till PDF i Java
 
 Har du någonsin behövt **skapa PDF med anpassad storlek** från en HTML‑källa men varit osäker på hur du kontrollerar dimensionerna eller bildskärpan? Du är inte ensam—många utvecklare stöter på detta när standard‑A4‑utdata ser felaktig ut för deras fakturamallar eller marknadsföringsflygblad.  
@@ -230,10 +226,3 @@ A: En kommersiell Aspose.HTML‑licens krävs för produktion; en gratis utvärd
 - [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/java/configuring-environment/)
 - [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Konvertera Canvas till PDF med Aspose.HTML för Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat HTML dari String di C# – Panduan Langkah demi Langkah
 url: /id/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat HTML dari String di C# – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **create HTML from string** dalam aplikasi .NET dan tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ini ketika mereka ingin menghasilkan halaman dinamis, isi email, atau markup siap PDF secara langsung. Kabar baiknya? Dengan Aspose.HTML Anda dapat mengubah string mentah menjadi dokumen HTML yang lengkap, menentukan dengan tepat bagaimana ia disimpan, dan bahkan mengalirkan hasilnya langsung ke memory stream. Dalam tutorial ini kami akan membahas seluruh proses—**how to save HTML**, **convert HTML to stream**, dan menghubungkan **custom resource handler** menggunakan `HtmlSaveOptions`.
@@ -215,8 +211,3 @@ Jika Anda menikmati panduan ini, coba ganti konstruktor `HTMLDocument` dengan pe
 ### TL;DR
 
 Anda sekarang tahu cara **create HTML from string** di C#, mengontrol **how to save HTML**, **convert HTML to stream**, dan memasang **custom resource handler** melalui `Aspose.HtmlSaving.HtmlSaveOptions`. Kode sepenuhnya dapat dijalankan, penjelasannya mencakup baik *what* maupun *why*, dan Anda memiliki tip untuk kasus tepi dunia‑nyata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

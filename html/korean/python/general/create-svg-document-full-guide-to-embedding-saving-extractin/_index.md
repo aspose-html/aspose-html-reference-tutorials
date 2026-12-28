@@ -48,10 +48,6 @@ title: SVG 문서 만들기 – 삽입, 저장 및 추출에 대한 완전 가�
 url: /ko/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG 문서 만들기 – 삽입, 저장 및 추출 전체 가이드
 
 그래픽 편집기를 열지 않고 **SVG 문서**를 프로그래밍 방식으로 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 웹 앱용 동적 로고가 필요하거나 보고서를 위한 빠른 차트가 필요할 때, 실시간으로 SVG를 생성하면 수시간의 수작업을 절약할 수 있습니다. 이 튜토리얼에서는 SVG 문서를 생성하고, 해당 SVG를 HTML 페이지에 삽입하고, SVG 파일을 저장한 뒤, 마지막으로 SVG를 다시 추출하는 과정을 Aspose.HTML for Python을 사용해 단계별로 살펴보겠습니다.
@@ -282,8 +278,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách lấy thuộc tính CSS trong Java – Đọc màu nền của ph�
 url: /vi/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy thuộc tính CSS trong Java – Đọc màu nền của phần tử
 
 Bạn đã bao giờ tự hỏi **cách lấy thuộc tính CSS** của một phần tử cụ thể khi bạn đang phân tích một tệp HTML trong Java chưa? Có thể bạn đang xây dựng một trình thu thập web, một trình chuyển đổi PDF, hoặc chỉ cần xác minh các quy tắc kiểu dáng trước khi phát hành một trang. Tin tốt là bạn không cần khởi động trình duyệt hay viết bộ phân tích tùy chỉnh—Aspose.HTML for Java sẽ thực hiện công việc nặng cho bạn.
@@ -237,8 +233,3 @@ Bạn có thể thoải mái thử nghiệm—đổi bộ chọn `id` sang bộ 
 Chúng tôi đã đề cập đến **cách lấy thuộc tính CSS** cho một phần tử cụ thể, trình diễn **load html document java**, chỉ ra cách **đọc màu nền của phần tử**, và thậm chí **trích xuất background-color java** ở cả định dạng `rgb` và hex. Với kiến thức này, bạn có thể tự tin kiểm tra style, xác thực triển khai thiết kế, hoặc đưa giá trị CSS vào các pipeline xử lý downstream.
 
 Có biến thể nào cho ví dụ này không? Có thể bạn cần lấy `color` của một đoạn văn hoặc `border` của một nút. Hãy để lại bình luận, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak provést tutoriál převodu HTML na PDF pomocí Pythonu
 url: /cs/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést tutoriál html na pdf pomocí Pythonu
 
 Pokud potřebujete **html to pdf tutorial**, tento průvodce vám přesně ukáže, jak vygenerovat PDF z HTML pomocí několika řádků kódu v Pythonu. Ať už automatizujete tvorbu reportů nebo exportujete webový obsah pro offline čtení, knihovna Aspose.HTML usnadňuje konverzi.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF s Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

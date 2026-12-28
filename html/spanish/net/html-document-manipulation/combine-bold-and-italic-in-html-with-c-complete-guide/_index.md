@@ -23,10 +23,6 @@ title: Combina negrita y cursiva en HTML con C# – Guía completa
 url: /es/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinar negrita y cursiva en HTML con C# – Guía completa
 
 ¿Alguna vez necesitaste **combinar negrita y cursiva** en un fragmento HTML pero no sabías cómo hacerlo programáticamente? No eres el único—muchos desarrolladores se topan con este problema al generar correos electrónicos o informes dinámicos. La buena noticia es que con unas pocas líneas de C# y la biblioteca Aspose.HTML puedes aplicar un estilo de fuente combinado de negrita‑y‑cursiva a cualquier documento y luego **guardar HTML modificado** para usarlo más tarde.
@@ -192,8 +188,3 @@ You now know how to **combine bold and italic** in an HTML document using C#. By
 What’s next? Try experimenting with other `WebFontStyle` values—`Underline`, `StrikeThrough`, or even custom CSS classes—to expand your styling toolkit. You might also explore Aspose.HTML’s image handling or PDF conversion features to turn the same styled document into a PDF on the fly.
 
 Got questions or a tricky edge case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

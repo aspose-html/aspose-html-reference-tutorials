@@ -32,10 +32,6 @@ title: Computed Style Java प्राप्त करें – CSS निष�
 url: /hi/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java प्राप्त करें – CSS निष्कर्षण के लिए पूर्ण गाइड
 
 क्या आपको कभी किसी तत्व के लिए **get computed style java** प्राप्त करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—डेवलपर्स अक्सर Java का उपयोग करके लाइव HTML पेज से अंतिम पिक्सेल मान निकालने की कोशिश में अटक जाते हैं।  
@@ -207,8 +203,3 @@ public class CssComputedExample {
 - [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ों में CSS – इनलाइन CSS कैसे जोड़ें](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

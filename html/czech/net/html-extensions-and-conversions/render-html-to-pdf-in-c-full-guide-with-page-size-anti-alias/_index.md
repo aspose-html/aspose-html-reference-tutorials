@@ -23,10 +23,6 @@ title: Vykreslení HTML do PDF v C# – Kompletní průvodce s velikostí strán
 url: /cs/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení HTML do PDF – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **render HTML to PDF**, ale nebyli jste si jisti, která nastavení vám poskytnou ostrý, tisknutelný výsledek? Nejste v tom sami. V mnoha projektech převodu webu do dokumentu výstup vypadá rozmazaně, stránky mají špatnou velikost nebo text prostě nesedí. Dobrá zpráva? S Aspose.Html můžete ovládat každý detail – od rozměrů stránky po anti‑aliasing – takže finální PDF vypadá přesně jako zobrazení v prohlížeči.
@@ -232,8 +228,3 @@ Právě jsme **render HTML to PDF** pomocí Aspose.Html, **set PDF page size**, 
 Dále můžete prozkoumat **export html as pdf** s dalšími funkcemi, jako jsou vodoznaky, šifrování nebo digitální podpisy – každá z nich staví na stejném vykreslovacím pipeline, který jsme právě zvládli. Nebojte se experimentovat s různými rozměry stránky, nastavením DPI nebo nápovědami pro vykreslování textu, abyste viděli, jak ovlivňují finální dokument.
 
 Máte nějaký nápad, který byste chtěli sdílet? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

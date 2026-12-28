@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML ด้วย Java – คู่มื�
 url: /th/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – การแปลงแบบแบตช์ขนานด้วย Java
 
 เคยต้อง **create PDF from HTML** แต่รู้สึกติดขัดกับการจัดการไฟล์หลายสิบไฟล์ทีละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นเครื่องสร้างใบแจ้งหนี้, ตัวเก็บเว็บไซต์แบบสถิต, หรือสายงานรายงานอัตโนมัติ—การแปลงกองไฟล์ HTML ให้เป็น PDF เป็นงานประจำวัน  
@@ -248,8 +244,3 @@ Conversion.convert(htmlPath, pdfPath, options);
 พร้อมก้าวต่อไปหรือยัง? ลองเพิ่ม `PdfSaveOptions` ที่กำหนดเอง, ทดลองสแกนโฟลเดอร์แบบไดนามิก, หรือรวมสคริปต์นี้เข้าไปใน Spring Boot microservice ที่รับอัปโหลด HTML ผ่าน REST. ท้องฟ้าคือขอบเขต, และตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการสร้างต่อไป  
 
 Happy coding, and may your PDFs always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

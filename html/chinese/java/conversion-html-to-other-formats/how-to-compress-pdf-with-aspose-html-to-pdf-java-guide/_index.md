@@ -20,10 +20,6 @@ title: 使用 Aspose HTML 转 PDF 的 Java 指南：如何压缩 PDF
 url: /zh/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML 将 HTML 转 PDF 并压缩 PDF – Java 指南
 
 是否曾想过 **如何压缩 pdf** 文件，在将 HTML 页面实时转换为 PDF 时？你并不是唯一的遇到此问题的人。许多开发者在转换后发现 PDF 文件体积膨胀，尤其是在移动优先的网站上，带宽尤为关键。好消息是？使用 Aspose.HTML for Java，你可以缩小这些 PDF — 并且还能让转换器渲染页面时模拟自定义尺寸的设备。
@@ -202,8 +198,3 @@ A: 在调用 `convert` 之前使用 `PdfConversionOptions.setPdfACompliance(PdfA
 接下来可以尝试不同的屏幕尺寸、调低 `setImageQuality` 以获得更紧凑的压缩，或在压缩后链式加入 PDF 签名步骤。你也可以探索 Aspose 的其他输出格式（如 DOCX 或 PNG），同样使用 sandbox 技术。
 
 祝编码愉快，享受更轻量的 PDF 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

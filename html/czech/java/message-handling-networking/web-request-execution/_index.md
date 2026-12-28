@@ -10,10 +10,6 @@ url: /cs/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PDF – provádění webových požadavků v Aspose.HTML pro Java
 
 ## Introduction
@@ -163,10 +159,3 @@ A: Licenci pro Aspose.HTML si můžete zakoupit na [purchase page](https://purch
 **Poslední aktualizace:** 2026-02-23  
 **Testováno s:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

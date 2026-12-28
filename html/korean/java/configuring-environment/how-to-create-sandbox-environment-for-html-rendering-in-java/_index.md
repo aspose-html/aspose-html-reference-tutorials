@@ -34,10 +34,6 @@ title: Java에서 HTML 렌더링을 위한 샌드박스 환경 만드는 방법
 url: /ko/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 렌더링을 위한 Java 샌드박스 환경 만들기
 
 웹 페이지를 렌더링하기 위해 **샌드박스 환경을 만들**어야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. 끝까지 따라오면 **뷰포트 크기 설정**, 로컬 HTML 파일 로드, 그리고 렌더링 프로세스를 애플리케이션의 나머지 부분과 격리하는 방법을 알 수 있습니다.
@@ -196,8 +192,3 @@ Rendered image size: 1024×768
 - [샌드박스 사용 방법 – 사용자 에이전트 설정 및 뷰포트 크기 가져오기](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Aspose 샌드박스 Java 만들기 – 완전 가이드](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [HTML to PDF Java용 샌드박스 사용 – 단계별 가이드](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

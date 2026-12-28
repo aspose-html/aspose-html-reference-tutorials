@@ -24,10 +24,6 @@ title: Tworzenie HTML z ciągu znaków w C# – Pełny przewodnik z Memory Strea
 url: /pl/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie HTML z łańcucha znaków w C# – Pełny przewodnik z Memory Stream
 
 Czy kiedykolwiek potrzebowałeś **create HTML from string** i zachować wszystko w pamięci, nie dotykając systemu plików? Nie jesteś jedyny. Wielu programistów napotyka ten problem, gdy chcą generować dynamiczny markup w locie — na przykład dla szablonu e‑mail lub konwersji do PDF — ale nie chcą, aby tymczasowy plik zaśmiecał dysk.  
@@ -271,8 +267,3 @@ Pokazaliśmy, jak **create HTML from string** w C#, przechwycić wynik za pomoc�
 Ten wzorzec jest wystarczająco elastyczny dla szablonów e‑mail, generowania PDF lub dowolnego scenariusza, w którym potrzebny jest markup HTML w locie. Następnie możesz zbadać osadzanie obrazów jako Base64, dostosowywanie `HtmlSaveOptions` pod kątem minifikacji lub przekazywanie łańcucha do Aspose.PDF w celu konwersji do PDF.
 
 Masz więcej pytań dotyczących obsługi zasobów, kodowania lub wydajności? Dodaj komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

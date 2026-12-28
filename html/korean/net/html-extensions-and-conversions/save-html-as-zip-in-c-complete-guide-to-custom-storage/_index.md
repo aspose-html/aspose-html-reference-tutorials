@@ -51,10 +51,6 @@ title: C#에서 HTML을 ZIP으로 저장하기 – 맞춤형 스토리지 완전
 url: /ko/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML as ZIP in C# – Custom Storage 완전 가이드
 
 .NET 애플리케이션에서 **HTML을 ZIP으로 저장**해야 하나요? 이 문제를 겪는 사람은 당신만이 아닙니다. 이번 튜토리얼에서는 **HTML을 ZIP으로 저장**하는 방법을 단계별로 살펴보겠습니다. 작은 커스텀 스토리지 클래스를 구현하고, 이를 HTML‑to‑ZIP 파이프라인에 연결한 뒤, `MemoryStream`을 사용해 메모리 내에서 처리하는 과정을 다룹니다.
@@ -281,8 +277,3 @@ class Program
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

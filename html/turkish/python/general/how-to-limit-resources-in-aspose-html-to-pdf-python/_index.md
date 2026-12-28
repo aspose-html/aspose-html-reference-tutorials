@@ -51,10 +51,6 @@ title: Aspose HTML'den PDF'ye (Python) kaynakları nasıl sınırlarsınız
 url: /tr/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF'de Kaynakları Nasıl Sınırlarsınız (Python)
 
 Geniş bir web sayfasını düzenli bir PDF'e dönüştürürken **kaynakları nasıl sınırlayacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, harici CSS, resimler veya betikler beklenenden daha derinlere inerek dosya boyutunun şişmesine ya da dönüşüm hatalarına yol açtığında bir duvara çarpar.  
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML ile HTML'yi PDF'e Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
 - [Java için Aspose.HTML kullanarak HTML'den PDF Oluştur – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

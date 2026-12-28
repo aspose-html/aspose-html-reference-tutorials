@@ -49,10 +49,6 @@ title: รับชื่อหน้า java – สอนการตั้ง
 url: /th/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับชื่อหน้า java – ตั้งค่าอัตราพิกเซลของอุปกรณ์ใน sandbox ของ Java
 
 เคยต้องการ **set device pixel ratio** ขณะทดสอบเว็บไซต์ที่ตอบสนองใน Java หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อหน้าดูสมบูรณ์บนเดสก์ท็อปแต่พังบนโทรศัพท์ที่มี DPI สูง ข่าวดีคือ? ด้วย sandbox ของ Aspose.HTML คุณสามารถจำลอง iPhone X (หรืออุปกรณ์ใดก็ได้) ได้โดยตรงจากโค้ด Java ของคุณ—ไม่ต้องใช้เบราว์เซอร์
@@ -230,10 +226,3 @@ A: แต่ละอินสแตนซ์ `Sandbox` แยกจากกั
 - [รับชื่อ HTML Java แสดงหน้าใน Sandbox พร้อมความกว้างหน้าจอ](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [สร้าง Aspose Html Sandbox คู่มือ Java ฉบับสมบูรณ์](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [ตั้งค่าอัตราพิกเซลของอุปกรณ์ใน Java คู่มือฉบับสมบูรณ์](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

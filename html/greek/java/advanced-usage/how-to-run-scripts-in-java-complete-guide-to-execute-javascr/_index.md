@@ -25,10 +25,6 @@ title: Πώς να εκτελείτε σενάρια στην Java – Πλήρ�
 url: /el/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε Scripts σε Java – Πλήρης Οδηγός για την Εκτέλεση JavaScript & Εξαγωγή Δεδομένων
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε scripts** που βρίσκονται μέσα σε ένα αρχείο HTML από ένα απλό πρόγραμμα Java; Ίσως έχετε κάνει scraping μιας σελίδας, αλλά τα δεδομένα που χρειάζεστε εμφανίζονται μόνο αφού εκτελεστεί το JavaScript της σελίδας. Αυτό είναι ένα συνηθισμένο πρόβλημα, ειδικά όταν δουλεύετε με δυναμικές ιστοσελίδες.  
@@ -251,8 +247,3 @@ Result after JS: Hello from JavaScript!
 - Συνδυασμό αυτής της προσέγγισης με Selenium για οπτική επικύρωση.
 
 Δοκιμάστε, τροποποιήστε το HTML, και δείτε πόσο ευέλικτη είναι η λύση. Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω – καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

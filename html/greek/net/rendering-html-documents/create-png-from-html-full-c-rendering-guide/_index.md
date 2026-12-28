@@ -24,10 +24,6 @@ title: Δημιουργία PNG από HTML – Πλήρης Οδηγός Από
 url: /el/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από HTML – Πλήρης Οδηγός Απόδοσης C#  
 
 Έχετε χρειαστεί ποτέ να **create PNG from HTML** αλλά δεν ήσαστε σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν θέλουν ένα στιγμιότυπο pixel‑perfect μιας ιστοσελίδας για αναφορές, email ή μικρογραφίες.  
@@ -245,8 +241,3 @@ class Program
 * Προσθήκη υδατογραφιών ή επικάλυψης μετά την απόδοση.  
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και αφήστε τη βιβλιοθήκη να κάνει το σκληρό έργο. Αν συναντήσετε προβλήματα, αφήστε ένα σχόλιο—καλή απόδοση!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

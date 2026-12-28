@@ -20,10 +20,6 @@ title: HTML in ZIP konvertieren in C# – Vollständige Schritt‑für‑Schritt
 url: /de/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in ZIP konvertieren in C# – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **HTML in ZIP konvertieren** müssen, waren sich aber nicht sicher, welche API Sie dafür verwenden sollen? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie eine Webseite mit ihren Bildern, CSS und Skripten als ein einziges herunterladbares Paket bereitstellen wollen.  
@@ -279,8 +275,3 @@ Wir haben alles behandelt, was Sie benötigen, um **HTML in ZIP zu konvertieren*
 Bereit für die nächste Herausforderung? Versuchen Sie, `ZipOutputStorage` durch einen benutzerdefinierten `Stream` zu ersetzen, der direkt in eine HTTP‑Antwort schreibt, oder experimentieren Sie mit der Kompression von Bildern on‑the‑fly, um das endgültige Archiv zu verkleinern. Diese Erweiterungen ermöglichen es Ihnen, **ZIP aus HTML erstellen** in noch anspruchsvolleren Szenarien.
 
 Haben Sie Fragen oder möchten teilen, wie Sie dieses Muster angepasst haben? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

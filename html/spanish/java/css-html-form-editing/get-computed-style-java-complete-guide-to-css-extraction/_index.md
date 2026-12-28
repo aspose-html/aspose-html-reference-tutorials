@@ -32,10 +32,6 @@ title: Obtener estilo computado Java – Guía completa de extracción de CSS
 url: /es/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener estilo computado en Java – Guía completa para la extracción de CSS
 
 ¿Alguna vez necesitaste **get computed style java** para un elemento pero no sabías por dónde empezar? No eres el único—los desarrolladores a menudo se topan con un obstáculo al intentar obtener los valores finales en píxeles de una página HTML en vivo usando Java.  
@@ -225,8 +221,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

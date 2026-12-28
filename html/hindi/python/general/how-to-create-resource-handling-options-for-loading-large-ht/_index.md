@@ -65,10 +65,6 @@ title: Python में बड़े HTML दस्तावेज़ लोड 
 url: /hi/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बड़े HTML दस्तावेज़ लोड करने के लिए रिसोर्स हैंडलिंग विकल्प कैसे बनाएं
 
 यदि आपको बड़े HTML फ़ाइल के लिए **रिसोर्स हैंडलिंग विकल्प** बनाने की आवश्यकता है, तो यह ट्यूटोरियल आपको बिल्कुल बताता है कि इसे कैसे किया जाए। बड़े HTML दस्तावेज़ लोड करने से मेमोरी जल्दी ख़त्म हो सकती है या रीकर्शन लिमिट तक पहुँच सकता है, लेकिन सही विकल्पों को कॉन्फ़िगर करके आप प्रक्रिया को स्थिर और प्रदर्शनशील रख सकते हैं।
@@ -259,8 +255,3 @@ with FileStream(document_path, FileStream.READ) as stream:
 - [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Aspose.HTML के साथ HTML डॉक्यूमेंट बनाएं – चरण‑दर‑चरण गाइड](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

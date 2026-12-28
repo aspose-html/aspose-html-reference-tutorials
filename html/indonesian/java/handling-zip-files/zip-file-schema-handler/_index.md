@@ -61,10 +61,6 @@ url: /id/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Entri ZIP Java – Penangani ZIP di Aspose.HTML
 
 ## Pendahuluan
@@ -198,15 +194,8 @@ J: Implementasikan permintaan rentang HTTP dengan memeriksa header `Range` dan m
 **T: Bisakah penangani ini digunakan dengan aman di lingkungan multi‑thread?**  
 J: Ya, asalkan setiap permintaan membuat instance `ZipFile` sendiri (seperti yang ditunjukkan). Hindari berbagi state yang dapat diubah antar thread.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Penangani Pesan Arsip ZIP di Aspose.HTML untuk Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Cara membuat penangani skema khusus dengan Aspose.HTML untuk Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Filter Skema Kustom dan Penanganan Pesan di Aspose.HTML untuk Java](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

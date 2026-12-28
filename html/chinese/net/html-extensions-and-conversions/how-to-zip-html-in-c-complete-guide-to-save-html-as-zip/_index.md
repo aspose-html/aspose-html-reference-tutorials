@@ -21,10 +21,6 @@ title: 如何在 C# 中压缩 HTML – 完整指南：将 HTML 保存为 ZIP
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中压缩 HTML – 完整指南：将 HTML 保存为 ZIP
 
 是否曾经想过 **如何压缩 HTML** 文件而不引入笨重的归档库？也许你已经尝试手动将文件拖入 ZIP，并想，“一定有办法在我的 C# 应用程序中以编程方式实现”。好消息是，只需几行代码，就能做到，这要归功于 Aspose.HTML 的 `ResourceHandler` 和 .NET 内置的 `ZipArchive`。  
@@ -280,8 +276,3 @@ Contents of the generated ZIP:
 如果在文件资源管理器中打开 `output.zip`，你会看到与原始网站文件夹相同的结构——一个完美的 **保存 html 为 zip** 产物。
 
 ## 常见问题
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

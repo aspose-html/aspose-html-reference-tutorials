@@ -48,10 +48,6 @@ title: كيفية تحويل ملف HTML إلى مستند Word وصور PNG ب�
 url: /ar/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل ملف HTML إلى مستند Word وصور PNG باستخدام Python
 
 إذا كنت بحاجة إلى **تحويل ملف HTML إلى مستند Word** بسرعة، يوضح لك هذا الدليل الخطوات بالضبط. ستتعلم أيضًا كيفية إنشاء لقطات PNG من نفس مصدر HTML، كل ذلك ببضع أسطر من كود Python.
@@ -272,8 +268,3 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

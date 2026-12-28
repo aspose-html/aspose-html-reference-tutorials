@@ -23,10 +23,6 @@ title: Felhasználói ügynök beállítása fej nélküli HTML rendereléshez �
 url: /hu/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felhasználói ügynök beállítása fej nélküli HTML rendereléshez – Teljes útmutató
 
 Valaha is szükséged volt **set user agent** beállítására egy weboldal kaparással, de nem tudtad, hogyan befolyásolja a renderelt oldalt? Nem vagy egyedül. Sok fej nélküli szituációban a szerver a UA karakterlánc alapján dönt arról, milyen HTML-t küld, így a helyes beállítás a üres oldal és a ténylegesen szükséges tartalom közti különbség lehet.
@@ -189,8 +185,3 @@ Most már tudod, hogyan **set user agent** a megbízható **headless HTML render
 Ezután próbáld meg a URL‑t egy olyan oldalra cserélni, amely a UA karakterlánc alapján más tartalmat szolgál ki, vagy kísérletezz magasabb DPI értékekkel, hogy lásd, hogyan változik a CSS elrendezés. Érdemes lehet a könyvtár `HTMLDocument.save` túlterheléseit is felfedezni PDF‑ek generálásához—még egy praktikus mód a renderelt oldalak archiválására.
 
 Boldog kódolást, és legyenek a kaparóid észrevétlenek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

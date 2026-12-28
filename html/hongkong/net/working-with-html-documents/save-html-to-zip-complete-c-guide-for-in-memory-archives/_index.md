@@ -65,8 +65,8 @@ schemas:
       - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
       - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: 將 HTML 儲存為 Zip – 完整 C# 指南：內存壓縮檔
 url: /zh-hant/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 將 HTML 儲存為 Zip – 完整的 C# 內存壓縮檔指南
 
@@ -310,8 +306,3 @@ A: handler 會嘗試下載該資源。若網路受限，你可以覆寫 `HandleR
 
 **Q: 是否需要在 `MemoryStream` 上呼叫 `Dispose`？**  
 A: 並非必須——只要方法結束後，`using` 區塊
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

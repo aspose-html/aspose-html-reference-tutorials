@@ -25,10 +25,6 @@ title: HTML için Zip Arşivi Oluşturma – Tam C# Rehberi
 url: /tr/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML için Zip Arşivi Oluşturma – Tam C# Kılavuzu
 
 Hiç bir web sayfası için **zip arşivi oluşturma** ihtiyacı duydunuz ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir HTML raporu, çevrim dışı dokümantasyon paketi veya statik site anlık görüntüsü göndermek istediklerinde bu soruna takılıyor. İyi haber? Birkaç C# satırı ve Aspose.HTML ile **HTML'yi zip'e kaydedebilir** ve bu neredeyse sihirli bir his verir.
@@ -234,8 +230,3 @@ Programı çalıştırın (`dotnet run` .NET CLI kullanıyorsanız) ve ZIP hazı
 C# ve Aspose.HTML kullanarak bir HTML sayfası için **zip arşivi oluşturma** nasıl yapılır, **özel kaynak işleyicisinin** mekaniklerini, **HTML'yi zip'e kaydet** adımlarını ve gerçek dünyadaki senaryolar için pratik ipuçlarını gösterdik. Çevrim dışı dokümantasyon üreticisi, raporlama motoru ya da basit bir “bu sayfayı indir” özelliği geliştiriyor olun, bu desen sorunsuz ölçeklenir.
 
 Next, you might explore **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 使用 Aspose.HTML 将 HTML 渲染为图像 – 完整指南
 url: /zh/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 将 HTML 渲染为图像 – 完整指南
 
 是否曾经需要**将 HTML 渲染为图像**，却不确定哪些设置能在所有平台上提供清晰的文字？你并不孤单。在本指南中，我们将逐步讲解如何创建图像选项、设置文字渲染，甚至**如何禁用 hinting**，以便输出能够像素级地匹配你的设计。
@@ -278,8 +274,3 @@ HtmlRenderer.Render(url, device);
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [如何使用 Aspose 渲染 HTML 为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

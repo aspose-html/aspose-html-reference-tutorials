@@ -21,10 +21,6 @@ title: Java 中的高 DPI 渲染 – 使用自定义用户代理捕获网页截�
 url: /zh/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高 DPI 渲染 – 在 Java 中捕获网页截图
 
 是否曾需要 **高 DPI 渲染** 的网页截图，却不确定如何在 Java 中模拟视网膜显示器？你并不孤单。许多开发者在高分辨率显示器上看到输出模糊时会卡住，尤其是当他们使用 Java 将 HTML 转换为图像时。
@@ -230,8 +226,3 @@ public class RenderWithSandbox {
 有更多问题？欢迎留言，祝编码愉快！
 
 ![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

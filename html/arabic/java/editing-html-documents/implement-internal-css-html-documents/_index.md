@@ -65,10 +65,6 @@ url: /ar/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر النمط إلى مستند HTML في Java باستخدام Aspose.HTML
 
 ## مقدمة
@@ -202,10 +198,3 @@ document.renderTo(device);
 - [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML for Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [إضافة CSS إلى مستندات HTML باستخدام Aspose.HTML for Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

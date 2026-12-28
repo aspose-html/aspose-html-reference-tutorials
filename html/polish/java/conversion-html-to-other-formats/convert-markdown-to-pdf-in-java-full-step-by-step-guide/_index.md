@@ -32,10 +32,6 @@ title: Konwertuj Markdown na PDF w Javie – Pełny przewodnik krok po kroku
 url: /pl/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie Markdown do PDF w Javie – Pełny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak konwertować markdown do pdf** bez wychodzenia z IDE? Nie jesteś sam. Wielu programistów musi przekształcić pliki README, szkice blogów lub specyfikacje techniczne w ładnie sformatowane PDF‑y do udostępniania, a zrobienie tego programowo oszczędza mnóstwo ręcznego kopiowania‑wklejania.
@@ -258,8 +254,6 @@ Otwórz `readme.pdf` – powinieneś zobaczyć ładnie sformatowany dokument, kt
 
 Jeśli potrzebujesz numeracji stron lub tytułu na każdej stronie, wstrzyknij trochę CSS oraz blok HTML `<header>`/`<footer>`.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -267,8 +261,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

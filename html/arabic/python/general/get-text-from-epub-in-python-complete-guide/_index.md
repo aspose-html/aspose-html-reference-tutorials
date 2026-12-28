@@ -60,10 +60,6 @@ title: استخراج النص من ملفات EPUB باستخدام بايثو�
 url: /ar/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النص من EPUB باستخدام بايثون – دليل كامل
 
 هل تساءلت يومًا **كيف تقرأ ملفات EPUB** دون فتح قارئ ضخم؟ ربما تحتاج إلى سحب الفصل الأول للتحليل، أو تريد فقط **تحويل EPUB إلى نص** للبحث السريع. مهما كان السبب، فأنت في المكان الصحيح. في هذا الدرس سنوضح لك كيفية **استخراج النص من EPUB** باستخدام بضع أسطر من بايثون، وسنشرح أيضًا السبب وراء كل خطوة حتى تتمكن من تعديل الحل لأي كتاب.
@@ -259,8 +255,3 @@ if __name__ == "__main__":
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

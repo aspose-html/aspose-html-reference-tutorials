@@ -22,13 +22,6 @@ title: 在 Java 中将 HTML 转换为 PNG 并设置最大内存使用
 url: /zh/java/conversion-html-to-various-image-formats/convert-html-to-png-with-set-max-memory-usage-in-java/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 PNG 并在 Java 中设置最大内存使用量
 
 是否曾经需要**将 html 转换为 png**，但担心巨大的页面会耗尽所有 RAM？你并不孤单。许多 Java 开发者在渲染超大 HTML 文件时会遇到瓶颈，因为默认的转换会不加限制地分配内存，常导致 `OutOfMemoryError`。  
@@ -221,8 +214,3 @@ my-html2png/
 - 探索 Aspose.HTML 的 PDF 导出，以便在需要同页 PNG 与 PDF 两种版本的场景中使用。  
 
 试一试，调整内存上限，并告诉我们它在你的环境中的表现。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

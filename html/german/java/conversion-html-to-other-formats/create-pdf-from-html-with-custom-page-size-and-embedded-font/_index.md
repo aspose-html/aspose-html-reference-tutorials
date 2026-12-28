@@ -25,10 +25,6 @@ title: PDF aus HTML mit benutzerdefinierter Seitengröße und eingebetteten Schr
 url: /de/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML erstellen mit benutzerdefinierter Seitengröße und eingebetteten Schriften
 
 Haben Sie schon einmal **PDF aus HTML erstellen** müssen, aber sind beim Styling stecken geblieben? Sie sind nicht allein. Egal, ob Sie eine Marketing‑Landing‑Page in eine druckbare Broschüre verwandeln oder Rechnungen archivieren wollen, die in einer Web‑App erzeugt wurden – Sie wollen wahrscheinlich ein PDF, das exakt den Abmessungen Ihrer Marke entspricht und jede Schriftart scharf darstellt.  
@@ -194,8 +190,3 @@ Möchten Sie noch weiter gehen? Experimentieren Sie mit:
 All das baut auf dem Fundament auf, das wir gerade gelegt haben, sodass Sie es ohne Probleme angehen können.
 
 Viel Spaß beim Coden und beim Umwandeln Ihrer Webseiten in perfekt formatierte PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

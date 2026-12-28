@@ -36,10 +36,6 @@ title: Задайте пользовательский агент и разме�
 url: /ru/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите пользовательский агент и размеры экрана в Aspose.HTML для Java
 
 Если вам нужно **установить пользовательский агент** при рендеринге HTML с помощью Aspose.HTML для Java, это руководство покажет, как это сделать. Настраивая песочницу, вы также получаете возможность **установить виртуальный размер экрана**, обеспечивая соответствие макета реальному окну браузера.
@@ -184,8 +180,3 @@ public class SandboxDemo {
 - [Рендеринг с высоким DPI в Java – захват скриншотов веб‑страниц с пользовательским агентом](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [Как загрузить HTML, установить DPI устройства и прочитать цвет фона](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Создание HTML‑файла в Java и настройка сетевого сервиса (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

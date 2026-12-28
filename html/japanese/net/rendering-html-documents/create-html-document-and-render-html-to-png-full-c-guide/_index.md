@@ -20,10 +20,6 @@ title: HTMLドキュメントを作成し、HTMLをPNGにレンダリングす�
 url: /ja/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLドキュメントを作成し、HTMLをPNGにレンダリング – 完全なC#ガイド
 
 プログラムで **create html document** を作成し、レポートに埋め込める画像に変換したことがありますか？ あなただけではありません。多くのダッシュボード、メールニュースレター、または自動テストパイプラインでは、開発者は **render html to png** をリアルタイムで行う必要があります。  
@@ -222,8 +218,3 @@ namespace HtmlToPngDemo
 ぜひ試してみて、サイズを調整したりマークアップを差し替えたりして、任意の HTML スニペットを簡単に鮮明な PNG 画像に変換できることを実感してください。問題が発生したら「よくある質問」テーブルを再確認するか、コメントを残してください—ハッピーコーディング！
 
 ![PNGとしてレンダリングされたHTMLドキュメントの作成](images/create-html-doc.png "HTMLドキュメントをPNGとして作成")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: PythonでHTMLを読み込み、大きなHTMLページを解析する方�
 url: /ja/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLをロードし、大きなHTMLページを解析する方法
 
 If you need to **how to load HTML** in a Python script that processes massive documents, this guide shows a complete solution. You’ll learn how to limit resources during the load, avoid deep‑nested recursion, and reliably **parse large HTML pages** without exhausting memory.
@@ -283,8 +279,3 @@ The following tutorials cover closely related topics that build on the technique
 - [PythonでHTMLリソース処理を設定し、HTMLドキュメントをロードする方法](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [HTMLファイルをPythonでロード – 最大深さ設定と大きなファイルの解析](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [Aspose.HTML Pythonでリソースを制限する方法](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

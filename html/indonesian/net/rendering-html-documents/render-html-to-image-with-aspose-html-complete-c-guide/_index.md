@@ -43,10 +43,6 @@ title: Render HTML ke Gambar dengan Aspose.HTML – Panduan Lengkap C#
 url: /id/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke Gambar dengan Aspose.HTML – Panduan Lengkap C# 
 
 Pernah bertanya-tanya bagaimana cara **render html to image** langsung dari aplikasi .NET? Anda tidak sendirian—banyak pengembang membutuhkan cara cepat untuk mengubah halaman web yang kompleks menjadi PNG atau JPEG untuk laporan, thumbnail, atau pratinjau email. Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang tidak hanya merender HTML ke gambar tetapi juga menunjukkan **how to convert html to pdf**, mengompres sumber daya asli, dan menambahkan beberapa tips penyetelan kinerja.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

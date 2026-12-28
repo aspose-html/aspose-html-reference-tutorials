@@ -21,10 +21,6 @@ title: Javaでスクリプトを実行する方法 – JavaScriptの実行とデ
 url: /ja/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでスクリプトを実行する方法 – JavaScriptの実行とデータ抽出の完全ガイド
 
 プレーンなJavaプログラムからHTMLファイル内にある **how to run scripts**（スクリプトの実行方法）を知りたくありませんか？ページをスクレイピングしたものの、必要なデータがページのJavaScriptが実行された後にしか表示されないことがあります。これは特に動的サイトを扱う際に頻繁に遭遇する問題です。
@@ -231,8 +227,3 @@ Java アプリケーション内で **how to run scripts** を実行し、**get 
 - この手法を Selenium と組み合わせてビジュアル検証を行う。
 
 ぜひ試してみて、HTML を調整しながらこのソリューションの柔軟性を体感してください。問題が発生したら下にコメントを残してください – ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

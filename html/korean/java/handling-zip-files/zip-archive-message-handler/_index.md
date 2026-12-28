@@ -63,10 +63,6 @@ url: /ko/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zip 파일 읽기 java – Aspose.HTML 메시지 핸들러
 
 ## 소개
@@ -215,11 +211,3 @@ A: 물론입니다. Aspose.HTML의 네트워킹 스택과 통합되어 모든 Ja
 - [Read ZIP Entry Java – Aspose.HTML의 ZIP 핸들러](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Aspose.HTML for Java를 사용하여 zip에서 파일 제거하는 방법](/html/java/handling-zip-files/)
 - [Aspose.HTML for Java의 메시지 처리 및 네트워킹](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

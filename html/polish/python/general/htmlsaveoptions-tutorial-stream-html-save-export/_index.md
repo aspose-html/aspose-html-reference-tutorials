@@ -43,10 +43,6 @@ title: 'Samouczek htmlsaveoptions: Strumieniowe zapisywanie i eksport HTML'
 url: /pl/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions tutorial – Strumieniowe zapisywanie i eksport HTML
 
 Zastanawiałeś się kiedyś, jak **htmlsaveoptions tutorial** poradzić sobie z ogromnymi plikami HTML bez wyczerpania pamięci? Nie jesteś jedyny. Gdy potrzebujesz eksportować HTML w trybie strumieniowym, zwykłe wywołanie `save()` może się zaciąć przy stronach o rozmiarze gigabajtów.  
@@ -241,17 +237,10 @@ Wypróbuj to przy następnym dużym raporcie, zrzucie statycznej witryny lub w p
 
 Happy coding! 🚀
 
-
 ## What Should You Learn Next?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu oraz krok po kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkryć alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Zapisz HTML jako ZIP – Kompletny samouczek C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak zapisać HTML w C# – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Запуск JavaScript из Java – Установка пользо
 url: /ru/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск JavaScript из Java – Установка пользовательского User-Agent с Aspose.HTML
 
 Когда‑нибудь вам нужно было **запускать JavaScript из Java**, притворяясь реальным браузером? Возможно, вы скрейпите сайт, который блокирует неизвестные агенты, или просто хотите протестировать скрипт без открытия Chrome. В этом руководстве мы покажем вам, как это сделать, а также расскажем **как установить user-agent**, чтобы удалённый сервер думал, что имеет дело с обычным настольным браузером.
@@ -257,8 +253,3 @@ public class JsEngineFullDemo {
 ## ## Заключение
 
 Мы прошли полный, исполняемый пример, который показывает, как **запустить JavaScript из Java**, задать пользовательский user‑agent и полностью **настроить параметры окна**, чтобы **симулировать поведение браузера java**. Подход лёгкий
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

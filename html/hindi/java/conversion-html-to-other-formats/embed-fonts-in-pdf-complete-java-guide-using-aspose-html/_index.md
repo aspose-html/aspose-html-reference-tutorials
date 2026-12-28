@@ -54,10 +54,6 @@ title: PDF में फ़ॉन्ट एम्बेड करें – Aspo
 url: /hi/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts in pdf – Complete Java Guide Using Aspose HTML
 
 क्या आपको **PDF में फ़ॉन्ट एम्बेड** करने की ज़रूरत है जब आप Java के साथ HTML को PDF में बदल रहे हों? आप सही जगह पर हैं। चाहे आप इनवॉइस, रिपोर्ट या मार्केटिंग फ़्लायर बना रहे हों, गायब फ़ॉन्ट्स एक परिपूर्ण दस्तावेज़ को प्राप्तकर्ता की मशीन पर गड़बड़ बना सकते हैं। इस ट्यूटोरियल में हम एक साफ़, एंड‑टू‑एंड **aspose convert html to pdf** वर्कफ़्लो को देखेंगे जो सुनिश्चित करता है कि फ़ॉन्ट्स ठीक उसी जगह रहें जहाँ आपने रखे हैं।
@@ -220,15 +216,8 @@ byte[] pdfBytes = outputStream.toByteArray();
 
 ## Full Working Example (All Code in One Place)
 
-
-
 ## Related Tutorials
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

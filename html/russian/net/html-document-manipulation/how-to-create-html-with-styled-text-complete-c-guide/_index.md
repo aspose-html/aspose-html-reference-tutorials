@@ -24,10 +24,6 @@ title: Как создать HTML с форматированным тексто
 url: /ru/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать HTML со стилизованным текстом – Полное руководство по C#
 
 Когда‑то задавались вопросом **как создать HTML** из C# без мучений с конкатенацией строк? Вы не одиноки. Во многих проектах нужно сгенерировать небольшой фрагмент разметки — может быть, тело письма или динамический отчёт — при этом сохранить стили чистыми и поддерживаемыми. Хорошая новость? С Aspose.HTML вы можете делать это программно, и вы увидите точно **как применить настройки шрифта**, **оформить текст полужирным курсивом**, и **добавить элемент абзаца** не выходя из IDE.
@@ -235,8 +231,3 @@ class Program
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="скриншот сгенерированного HTML, показывающий полужирный курсивный текст – как создать html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

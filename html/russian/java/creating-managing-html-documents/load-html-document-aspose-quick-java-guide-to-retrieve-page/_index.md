@@ -25,10 +25,6 @@ title: Загрузка HTML‑документа Aspose – Краткое ру
 url: /ru/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – Руководство Java по получению заголовка страницы
 
 Когда‑нибудь вам нужно было **load html document aspose** в Java‑приложении, но вы не были уверены, выполняются ли встроенные скрипты? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда простое чтение HTML‑файла не исполняет его JavaScript, оставляя DOM в незавершённом состоянии.  
@@ -201,8 +197,3 @@ System.out.println("Heading: " + heading);
 Готовы к следующему шагу? Попробуйте загрузить страницу, получающую данные из API, или поэкспериментируйте с `document.querySelectorAll`, чтобы собрать списки элементов. Тот же шаблон применим — загрузить, дать Aspose выполнить, затем прочитать.
 
 Счастливого кодинга, и не стесняйтесь оставлять комментарии, если столкнётесь с проблемой. Ваш отзыв помогает поддерживать это руководство актуальным и полезным для всего сообщества!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

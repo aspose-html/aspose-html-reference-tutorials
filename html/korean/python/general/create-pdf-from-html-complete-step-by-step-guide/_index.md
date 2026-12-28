@@ -53,10 +53,6 @@ title: HTML에서 PDF 만들기 – 완전 단계별 가이드
 url: /ko/python/general/create-pdf-from-html-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 생성 – 완전 단계별 가이드
 
 HTML에서 PDF를 **생성**해야 할 때 이미지가 깨지거나 무한 타임아웃이 발생할까 걱정한 적 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑to‑PDF 파이프라인에서 CSS 파일이 없거나 이미지 링크가 끊어지면 전체 변환이 실패하여 간단한 작업이 악몽이 될 수 있습니다.
@@ -203,8 +199,3 @@ PDF 뷰어(Adobe Reader, Foxit, 혹은 브라우저)로 열어 확인해 보세�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

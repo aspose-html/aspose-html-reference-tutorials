@@ -24,10 +24,6 @@ title: C#'ta Özel Kaynak İşleyicisi – HTML'yi ZIP'e Dönüştürme Öğreti
 url: /tr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Kaynak İşleyici – HTML'yi C#'ta ZIP'e Dönüştürme
 
 Hiç **custom resource handler** kullanarak ham HTML'den doğrudan bir ZIP dosyasına nasıl geçileceğini merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir HTML sayfasını varlıklarıyla birlikte paketlemek zorunda kaldığında, geçici dosyalarla diski kirletmeden bir engelle karşılaşıyor. İyi haber? Aspose.HTML ile tüm işlemi bellekte yapabilirsiniz ve sır, özel bir kaynak işleyicide saklı.
@@ -225,8 +221,3 @@ Bir sonraki adıma hazır mısınız? HTML'nize CSS ve görseller gömün, uzakt
 *Özel bir kaynak işleyicisinin HTML'yi ZIP dosyasına dönüştürme akışını gösteren görsel.*
 
 ![Özel kaynak işleyici akışı](https://example.com/placeholder-image.png "Özel kaynak işleyici akışı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

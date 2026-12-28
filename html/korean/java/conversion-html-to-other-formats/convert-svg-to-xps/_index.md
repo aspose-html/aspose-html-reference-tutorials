@@ -57,10 +57,6 @@ url: /ko/java/conversion-html-to-other-formats/convert-svg-to-xps/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 SVG를 XPS로 변환
 
 Java를 사용하여 XPS 형식으로 변환하는 **how to convert SVG** 파일에 대해 궁금하시다면, 올바른 곳에 오셨습니다. 이 튜토리얼에서는 환경 설정부터 고품질 XPS 문서 생성까지 전체 과정을 단계별로 안내하므로 Aspose.HTML for Java로 **convert svg to xps**를 빠르게 마스터할 수 있습니다. 마지막까지 읽으면 변환이 왜 중요한지, 출력물을 어떻게 미세 조정하는지, 그리고 가장 흔한 문제들을 어떻게 해결하는지 알게 됩니다.
@@ -189,14 +185,8 @@ A: 예, 파일 목록을 반복하면서 각 문서에 대해 `Converter.convert
 **테스트 환경:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java를 사용하여 HTML을 XPS로 변환](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [Aspose.HTML for Java를 사용하여 HTML을 XPS로 변환하고 XPS 페이지 크기 조정](/html/java/advanced-usage/adjust-xps-page-size/)
 - [svg to png java – Aspose.HTML for Java를 사용하여 SVG를 이미지로 변환](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

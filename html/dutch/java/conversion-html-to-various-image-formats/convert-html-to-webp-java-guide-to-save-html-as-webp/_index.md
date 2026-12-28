@@ -22,10 +22,6 @@ title: HTML converteren naar WebP – Java-gids om HTML op te slaan als WebP
 url: /nl/java/conversion-html-to-various-image-formats/convert-html-to-webp-java-guide-to-save-html-as-webp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar WebP converteren – Java-gids om HTML op te slaan als WebP
 
 Moet je **HTML naar WebP converteren** voor snellere paginaladingen? Je bent op de juiste plek. In deze tutorial laten we je precies zien hoe je **HTML als WebP kunt opslaan** met slechts een paar regels Java‑code, zonder obscure command‑line trucjes.
@@ -180,8 +176,3 @@ Je hebt zojuist geleerd hoe je **HTML naar WebP kunt converteren** met Java en A
 Wat nu? Probeer te experimenteren met verschillende afbeeldingsformaten (PNG, JPEG) door `ImageFormat.WEBP` te vervangen door een andere enum‑waarde, of integreer deze code in een Spring Boot REST‑endpoint zodat je webservice op verzoek WebP‑snapshots kan teruggeven. De mogelijkheden zijn praktisch eindeloos.
 
 Heb je vragen over **hoe je HTML kunt converteren** in een cloud‑omgeving, of heb je advies nodig over het schalen voor duizenden pagina's? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cách chuyển đổi HTML sang PDF và HTML sang Markdown trong Python v
 url: /vi/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-python-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PDF và HTML sang Markdown trong Python với Aspose.HTML
 
 Nếu bạn cần **chuyển đổi HTML sang PDF** nhanh chóng, hướng dẫn này cho bạn một cách tiếp cận sạch sẽ, một dòng duy nhất bằng cách sử dụng Aspose.HTML cho Python. Đồng thời, bạn sẽ thấy cách **chuyển đổi HTML sang Markdown** (html to markdown python) mà không để lại watermark. Khi kết thúc tutorial, bạn sẽ có một script có thể tái sử dụng, xử lý độ sâu tài nguyên, loại bỏ watermark mặc định của Aspose, và cho phép bạn chọn đầu ra PDF hoặc Markdown chỉ với vài dòng code.
@@ -279,8 +275,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Chuyển đổi HTML sang PDF trong Python – hướng dẫn đầy đủ với xuất Markdown](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
 - [Chuyển đổi HTML sang PDF trong Python bằng Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

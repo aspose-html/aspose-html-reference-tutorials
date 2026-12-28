@@ -49,10 +49,6 @@ title: อ่านไฟล์ markdown ใน Python – คู่มือเ
 url: /th/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ markdown ด้วย Python – คู่มือเต็มกับ Aspose.HTML
 
 เคยต้องการ **อ่านไฟล์ markdown** จากสคริปต์และดึงหัวเรื่องโดยอัตโนมัติหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้าง static‑site generator, ตัวตรวจสอบเอกสาร, หรือแค่ยูทิลิตี้เล็ก ๆ การสกัด `<h1>` แรกสามารถช่วยลดงานมือได้มาก
@@ -266,8 +262,3 @@ First heading: My Awesome Project
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: 如何在 Java 中使用 Aspose.HTML 從 HTML 產生 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-generate-pdf-from-html-in-java-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.HTML 從 HTML 產生 PDF
 
 如果您需要在 Java 應用程式中 **how to generate pdf** 從 HTML 頁面產生 PDF，本指南將為您展示一個實用的端到端解決方案。您將學會使用 Aspose.HTML for Java 函式庫 **convert HTML to PDF**，這是一個可靠的生產級文件選擇。
@@ -278,8 +274,3 @@ Converter.convert(htmlPath, pdfPath, options);
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose HTML – 非同步 Java 指南 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
 - [如何使用 Aspose – 在 Java 中批次轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

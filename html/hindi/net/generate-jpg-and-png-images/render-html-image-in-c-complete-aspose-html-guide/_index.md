@@ -24,10 +24,6 @@ title: C# में HTML इमेज रेंडर करें – पूर
 url: /hi/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML इमेज रेंडर करें – पूर्ण Aspose.Html गाइड
 
 क्या आपको कभी **render HTML image** को एक मार्कअप स्निपेट से रेंडर करने की ज़रूरत पड़ी, लेकिन सही API चुनने में उलझन हुई? आप अकेले नहीं हैं। कई डेवलपर्स को डायनामिक HTML को तुरंत PNG या JPEG में बदलने में दिक्कत होती है। अच्छी खबर? Aspose.Html इसे आसान बनाता है, और आप एक कस्टम हैंडलर जोड़कर रिसोर्सेज़ को जहाँ चाहें भेज सकते हैं।
@@ -259,8 +255,3 @@ class Program
 यदि आपको कोई समस्या आती है या आगे सुधारों के लिए आइडिया है, तो कमेंट छोड़ें। Happy coding, और HTML को पिक्सेल में बदलने का आनंद लें! 
 
 ![रेंडर HTML इमेज वर्कफ़्लो दिखाने वाला आरेख](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

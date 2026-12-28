@@ -61,10 +61,6 @@ title: Python’da EPUB’tan Metin Almak – Tam Kılavuz
 url: /tr/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Text from EPUB in Python – Complete Guide
 
 Ever wondered **how to read EPUB** files without opening a bulky reader? Maybe you need to pull the first chapter for analysis, or you just want to **convert EPUB to text** for a quick search. Whatever the case, you’re in the right place. In this tutorial we’ll show you how to **get text from EPUB** using a few lines of Python, and we’ll also cover the why behind each step so you can adapt the solution to any book.
@@ -253,17 +249,10 @@ Next, try extending the script to extract metadata (title, author) with `book.ge
 
 Happy coding, and feel free to drop a comment if you hit any snags!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

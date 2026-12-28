@@ -67,10 +67,6 @@ url: /vi/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu HTML từ luồng với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -174,12 +170,3 @@ A: Nếu gặp bất kỳ vấn đề nào, hãy tham khảo [support forum](htt
 - [Tải tài liệu HTML từ URL trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

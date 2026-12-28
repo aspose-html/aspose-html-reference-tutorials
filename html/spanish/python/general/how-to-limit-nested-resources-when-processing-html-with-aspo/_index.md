@@ -62,10 +62,6 @@ title: Cómo limitar recursos anidados al procesar HTML con Aspose.HTML para Pyt
 url: /es/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo limitar recursos anidados al procesar HTML con Aspose.HTML para Python
 
 Si necesita **limitar recursos anidados** al renderizar o convertir HTML, esta guía le muestra los pasos exactos para configurar Aspose.HTML para Python. Controlar la profundidad del manejo de recursos evita recursiones descontroladas cuando una página incluye muchas capas de referencias CSS, JavaScript o imágenes.
@@ -238,8 +234,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Manejo de Mensajes y Redes en Aspose.HTML para Java](/html/english/java/message-handling-networking/)
 - [Filtro de Esquema Personalizado y Manejo de Mensajes en Aspose.HTML para Java](/html/english/java/custom-schema-message-handling/)
 - [Manejo de Datos y Gestión de Flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

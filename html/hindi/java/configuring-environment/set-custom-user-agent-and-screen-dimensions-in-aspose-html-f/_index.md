@@ -36,10 +36,6 @@ title: Aspose.HTML for Java में कस्टम उपयोगकर्�
 url: /hi/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java में कस्टम यूज़र एजेंट और स्क्रीन डाइमेंशन सेट करें
 
 यदि आपको Aspose.HTML for Java के साथ HTML रेंडर करते समय **कस्टम यूज़र एजेंट सेट** करना है, तो यह गाइड आपको ठीक-ठीक बताता है कि यह कैसे किया जाए। एक सैंडबॉक्स कॉन्फ़िगर करके आप **वर्चुअल स्क्रीन साइज सेट** करने की क्षमता भी प्राप्त करते हैं, जिससे लेआउट वास्तविक ब्राउज़र व्यूपोर्ट से मेल खाता है।
@@ -184,8 +180,3 @@ public class SandboxDemo {
 - [जावा में हाई DPI रेंडरिंग – कस्टम यूज़र एजेंट के साथ वेबपेज स्क्रीनशॉट कैप्चर करें](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [HTML लोड करना, डिवाइस DPI सेट करना और बैकग्राउंड कलर पढ़ना](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [जावा में HTML फ़ाइल बनाना और नेटवर्क सर्विस सेट अप करना (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan csomagoljuk be a HTML-t C#‑ban – Teljes lépésről‑lépésr
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk be a HTML-t ZIP-be C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan lehet ZIP‑be csomagolni a HTML‑t** közvetlenül a C# alkalmazásodból anélkül, hogy külső tömörítő eszközöket kellene bevonni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy HTML‑fájlt kell összecsomagolni a hozzá tartozó erőforrásokkal (CSS, képek, szkriptek) egyetlen archívumba a könnyű szállítás érdekében.  
@@ -238,8 +234,3 @@ HTML successfully saved as zip.
 Most már beépítheted ezt a mintát web‑API‑kba, asztali segédprogramokba, vagy build‑pipeline‑okba, amelyek automatikusan csomagolják a dokumentációt offline használatra. Szeretnél tovább menni? Próbáld meg titkosítani a ZIP‑et, vagy több HTML‑oldalt egyetlen archívumba egyesíteni e‑könyv generáláshoz.
 
 Van még kérdésed a HTML ZIP‑elésével, szélsőséges esetekkel vagy más .NET könyvtárakkal való integrációval kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

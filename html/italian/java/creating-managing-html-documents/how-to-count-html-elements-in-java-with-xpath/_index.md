@@ -55,10 +55,6 @@ title: Come contare gli elementi HTML in Java con XPath
 url: /it/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come contare gli elementi HTML in Java con XPath
 
 Se hai bisogno di **come contare gli elementi HTML** in una pagina web da un'applicazione Java, questa guida ti offre una soluzione completa, pronta all'uso. Alla fine delle prime due frasi saprai esattamente come caricare un documento HTML, selezionare i nodi con XPath e recuperare una lista di nodi che puoi contare.
@@ -209,8 +205,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come analizzare HTML in Java – Caricare, Interrogare e Contare gli Elementi](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Come interrogare HTML in Java – Selezionare elementi, filtrare per attributo e ottenere il testo](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Caricare documento HTML Java – Guida completa con XPath e CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Thực thi JavaScript trong Java bằng Aspose.HTML – Hướng dẫn đ
 url: /vi/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực thi JavaScript trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **execute JavaScript in Java** mà không cần mở trình duyệt chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển Java gặp khó khăn khi cần chạy các script phía client—ví dụ, để tự động điền biểu mẫu hoặc đọc các giá trị mà chỉ JavaScript mới có thể tính toán.  
@@ -260,8 +256,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

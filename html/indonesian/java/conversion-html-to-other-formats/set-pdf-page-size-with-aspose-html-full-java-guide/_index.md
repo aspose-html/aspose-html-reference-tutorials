@@ -25,10 +25,6 @@ title: Atur Ukuran Halaman PDF dengan Aspose HTML – Panduan Java Lengkap
 url: /id/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Ukuran Halaman PDF dengan Aspose HTML – Panduan Lengkap Java
 
 Pernahkah Anda perlu **set PDF page size** saat mengubah halaman web langsung menjadi dokumen yang dapat dicetak? Anda bukan satu-satunya—para pengembang terus bergulat dengan margin, DPI, dan dimensi halaman ketika mereka **convert webpage to PDF** untuk laporan, faktur, atau pengarsipan.  
@@ -205,8 +201,3 @@ Dari sini Anda dapat mengeksplorasi penambahan header/footer, watermark, atau ba
 Ada pertanyaan lebih lanjut tentang **aspose html to pdf** atau butuh bantuan dengan kasus tepi tertentu? Tinggalkan komentar di bawah atau periksa dokumentasi resmi Aspose untuk penjelasan lebih mendalam. Selamat coding, dan semoga PDF Anda selalu ter-render persis seperti yang Anda bayangkan!  
 
 ![Ilustrasi mengatur ukuran halaman PDF](set-pdf-page-size.png "Contoh mengatur ukuran halaman PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

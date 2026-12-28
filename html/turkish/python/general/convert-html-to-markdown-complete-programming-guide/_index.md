@@ -65,10 +65,6 @@ title: HTML'yi Markdown'a Dönüştür – Tam Programlama Rehberi
 url: /tr/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown – Complete Programming Guide
 
 HTML'yi **convert HTML to markdown** yaparken satır içi resimleri kaybetmeden nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, markdown dosyaları bozuk resim bağlantılarıyla ya da daha da kötüsü, resimlerin tamamen eksik olmasıyla karşılaştığında bir duvara çarpar.
@@ -276,8 +272,3 @@ Deneyin, seçenekleri projenize göre ayarlayın ve gömülü resimlerin markdow
 - [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET'te Aspose.HTML ile HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

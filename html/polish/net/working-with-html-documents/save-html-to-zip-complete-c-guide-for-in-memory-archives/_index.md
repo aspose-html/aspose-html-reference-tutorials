@@ -67,8 +67,8 @@ schemas:
       - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
       - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
@@ -80,10 +80,6 @@ tags:
 title: Zapisz HTML do ZIP – Kompletny przewodnik C# po archiwach w pamięci
 url: /pl/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Zapisz HTML do Zip – Kompletny przewodnik C# dla archiwów w pamięci
 
@@ -312,8 +308,3 @@ A: Handler spróbuje pobrać zasób. Jeśli dostęp do sieci jest ograniczony, m
 
 **Q: Czy muszę wywołać `Dispose` na `MemoryStream`?**  
 A: Niekoniecznie — po zwróceniu metody, blok `using`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

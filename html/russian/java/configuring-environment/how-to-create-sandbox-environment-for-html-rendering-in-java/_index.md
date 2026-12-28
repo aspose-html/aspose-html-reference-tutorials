@@ -35,10 +35,6 @@ title: Как создать песочницу для рендеринга HTML
 url: /ru/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать песочницу для рендеринга HTML в Java
 
 Если вам нужно **создать песочницу** для рендеринга веб‑страниц, это руководство покажет, как это сделать. К концу вы сможете **установить размер области просмотра**, загрузить любой локальный HTML‑файл и держать процесс рендеринга изолированным от остальной части вашего приложения.
@@ -197,8 +193,3 @@ Rendered image size: 1024×768
 - [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

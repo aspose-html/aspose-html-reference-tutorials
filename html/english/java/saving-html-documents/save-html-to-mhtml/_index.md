@@ -7,10 +7,6 @@ weight: 13
 url: /java/saving-html-documents/save-html-to-mhtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML to MHTML in Aspose.HTML for Java
 
 ## Introduction
@@ -115,10 +111,3 @@ Aspose.HTML offers a free trial; however, for extended usage and features, a pai
 
 ### Where can I find more documentation on Aspose.HTML for Java?
 You can find comprehensive documentation and examples on the [Aspose HTML documentation page](https://reference.aspose.com/html/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

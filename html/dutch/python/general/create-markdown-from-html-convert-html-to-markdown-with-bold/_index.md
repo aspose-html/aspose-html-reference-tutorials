@@ -48,10 +48,6 @@ title: Maak Markdown van HTML – Converteer HTML naar Markdown met vetgedrukt e
 url: /nl/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Markdown van HTML – Snelle gids om HTML naar Markdown te converteren
 
 Moet u **markdown van html maken** snel? In deze tutorial leert u hoe u **html naar markdown kunt converteren** terwijl u vetgedrukte tekst, links en lijststructuren behoudt. Of u nu een static site generator bouwt of gewoon een eenmalige conversie nodig heeft, de onderstaande stappen brengen u er zonder gedoe.
@@ -253,8 +249,3 @@ Heb je meer vragen over het converteren van complexe HTML‑structuren? Laat een
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

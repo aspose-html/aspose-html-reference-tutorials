@@ -60,10 +60,6 @@ title: 如何使用 Aspose.HTML 在 Java 中從範本建立 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 使用 Aspose.HTML 從範本建立 PDF
 
 如果您需要快速且可靠地 **create PDF from template**，您來對地方了。在許多企業情境中，開發人員必須大規模將動態 HTML 頁面轉換為 PDF 文件，若未使用設計良好的流程，容易成為效能瓶頸。本教學將示範如何使用 Aspose.HTML for Java 從 HTML 產生 PDF，利用可重複使用的文件池，並透過固定執行緒池執行轉換以達到最高吞吐量。完成本指南後，您將擁有完整、可直接放入任何 Java 服務的 production‑ready 程式碼範例。
@@ -283,10 +279,3 @@ A: 需要，有效的 Aspose.HTML 授權會移除評估限制，並解鎖完整�
 - [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/java/configuring-environment/set-user-style-sheet/)
 - [為平行 Html 到 Pdf 轉換建立固定執行緒池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [使用 Aspose.HTML for Java 調整 PDF 頁面大小](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

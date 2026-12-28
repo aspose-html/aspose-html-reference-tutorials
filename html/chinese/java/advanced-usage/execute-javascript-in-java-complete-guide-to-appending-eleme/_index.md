@@ -23,10 +23,6 @@ title: 在 Java 中执行 JavaScript – 完整的向 Body 添加元素指南
 url: /zh/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中执行 JavaScript – 完整的向 Body 追加元素指南
 
 是否曾需要 **在 Java 中执行 JavaScript**，却不知如何在两者之间搭桥？你并非唯一。许多 Java 开发者在想要进行 **JavaScript DOM 操作** 而不启动完整浏览器时会卡住。好消息是？使用 Aspose.HTML，你可以运行脚本、**向 body 追加元素**，并保存修改后的 markup——全部在纯 Java 代码中完成。
@@ -199,8 +195,3 @@ Document saved.
 ---
 
 *祝编码愉快！如遇到任何问题或想分享对本例的扩展，欢迎留言。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 如何在 Python 中使用 Aspose.HTML 載入 HTML
 url: /zh-hant/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 載入 HTML
 
 如果您需要在 Python 專案中快速且安全地 **how to load html**，本指南會向您展示具體步驟。閱讀完前兩句後，您將了解如何設定資源處理、載入檔案，並使流程為後續的 **HTML conversion** 或編輯做好準備。
@@ -271,8 +267,3 @@ python load_html_demo.py
 - [如何在 Java 中解析 HTML – 載入、查詢與計算元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中處理文件載入事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

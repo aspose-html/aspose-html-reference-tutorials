@@ -53,10 +53,6 @@ title: MHTML से HTML निकालें – पूर्ण Java गा�
 url: /hi/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML से HTML निकालें – पूर्ण Java गाइड
 
 क्या आपको कभी **MHTML से HTML निकालने** की ज़रूरत पड़ी, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं। MHTML आर्काइव एक वेबपेज, उसकी CSS, स्क्रिप्ट्स और इमेजेज को एक ही फ़ाइल में बंडल कर देती है—सेव करने में सुविधाजनक, लेकिन जब आप घटकों को फिर से चाहिए होते हैं तो परेशानी होती है। इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे MHTML निकालें, MHTML को फ़ाइलों में बदलें, और यहाँ तक कि Aspose.HTML for Java का उपयोग करके MHTML से इमेजेज भी निकालें।
@@ -177,8 +173,6 @@ A: एक सरल लूप लिखें जो सभी `.mhtml` फ़�
 **Tested With:** Aspose.HTML for Java 23.10  
 **Author:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -228,11 +222,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [Aspose.HTML for Java के साथ HTML को MHTML में कैसे बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Aspose.HTML for Java का उपयोग करके HTML को PDF में कैसे बदलें (Java)](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java के साथ HTML को XPS में कैसे बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

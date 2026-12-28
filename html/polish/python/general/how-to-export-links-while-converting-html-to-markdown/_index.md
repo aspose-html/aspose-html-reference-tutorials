@@ -35,10 +35,6 @@ title: Jak eksportować linki podczas konwertowania HTML na Markdown
 url: /pl/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak eksportować linki podczas konwertowania HTML na Markdown
 
 Jeśli potrzebujesz **jak eksportować linki** z strony HTML i przekształcić wynik w czysty **plik html do markdown**, ten przewodnik pokaże Ci dokładne kroki. Odkryjesz także **jak wyodrębnić akapity**, aby wynikowy markdown zawierał główną treść, na której Ci zależy. Po zakończeniu samouczka będziesz mógł odpowiedzieć na pytanie „**jak konwertować html** na markdown” przy użyciu gotowego skryptu.
@@ -249,8 +245,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

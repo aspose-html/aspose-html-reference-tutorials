@@ -23,10 +23,6 @@ title: Vytvořte PDF z Markdownu v Javě – krok za krokem
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z Markdownu v Javě – Kompletní tutoriál
 
 Už jste někdy potřebovali **vytvořit PDF z markdownu**, ale nebyli jste si jisti, kterou knihovnu použít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když chtějí přímo z dokumentace nebo souborů README generovat pěkně naformátovaná PDF. Dobrá zpráva? S několika řádky Javy a výkonnou knihovnou Aspose.HTML je převod souboru `.md` na vylepšené PDF hračka.
@@ -274,8 +270,3 @@ Probrali jsme vše, co potřebujete k **vytvoření PDF z markdownu** v Javě: p
 Nyní, když můžete **spolehlivě převést markdown**, můžete zkusit související úkoly — například **save markdown as pdf** ve webové službě, nebo vložit vygenerovaná PDF do e‑mailového workflow. V každém případě zůstává základní vzorec stejný: předáte markdown Aspose.HTML, necháte jej vykreslit a zapíšete PDF.
 
 Máte nějaký netradiční nápad? Možná chcete vodoznakovat každý PDF nebo sloučit několik PDF dohromady. Napište komentář a pojďme o tom diskutovat. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

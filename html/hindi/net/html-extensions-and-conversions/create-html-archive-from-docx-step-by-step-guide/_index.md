@@ -22,10 +22,6 @@ title: DOCX से HTML आर्काइव बनाएं – चरण-द�
 url: /hi/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML archive from DOCX – Complete C# Tutorial
 
 क्या आपको कभी **DOCX से HTML आर्काइव बनाना** पड़ा है लेकिन यह नहीं पता था कि उत्पन्न फ़ाइलों को एक ही पैकेज में कैसे बंडल किया जाए? आप अकेले नहीं हैं। चाहे आप वेब प्रीव्यू फ़ीचर बना रहे हों या ऑफ़लाइन उपयोग के लिए दस्तावेज़ एक्सपोर्ट कर रहे हों, Word फ़ाइल को एक स्व-निहित HTML ZIP में बदलना एक सामान्य आवश्यकता है।  
@@ -198,8 +194,3 @@ styles.css   (auto‑generated stylesheet)
 अब आप इस स्निपेट को बड़े एप्लिकेशन्स—वेब APIs, बैकग्राउंड सर्विसेज़, या डेस्कटॉप टूल्स—में एम्बेड कर सकते हैं। अगला कदम: कस्टम CSS के साथ प्रयोग करें, फ़ॉन्ट एम्बेड करें, या रिच इंटीग्रेशन के लिए JSON मैनिफेस्ट जोड़ें।  
 
 यदि आपको कोई समस्या आती है या आपके पास एक्सटेंशन आइडिया हैं, तो नीचे कमेंट करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

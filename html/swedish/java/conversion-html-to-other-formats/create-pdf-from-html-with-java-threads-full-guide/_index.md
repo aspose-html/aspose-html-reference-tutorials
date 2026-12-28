@@ -23,10 +23,6 @@ title: Skapa PDF från HTML med Java‑trådar – Fullständig guide
 url: /sv/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML med Java-trådar – Fullständig guide
 
 Har du någonsin behövt **skapa PDF från HTML** men känt dig fast med en enkeltrådad konvertering som går trögt? Du är inte ensam. I många webbapp‑scenarier har du dussintals HTML‑rapporter som måste bli PDF‑filer i blixtsnabb hastighet, och en enda konverteringstråd räcker helt enkelt inte.
@@ -289,8 +285,3 @@ public class ParallelPdfConverter {
 ## Slutsats
 
 Vi har just visat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Python 中套用 Aspose 授權 – 完整逐步指南
 url: /zh-hant/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中套用 Aspose 授權 – 完整步驟指南
 
 有沒有想過 **如何在 Python 專案中套用 Aspose 授權** 而不至於抓狂？你並非唯一遇到這個問題的人。許多開發者在第一次呼叫 Aspose API 時遇到授權例外，當你知道正確步驟時，解決方法其實相當簡單。
@@ -262,7 +258,6 @@ if __name__ == "__main__":
 
 歡迎嘗試不同的資料夾結構、環境變數，甚至直接在程式碼中嵌入授權內容（雖然將檔案寫在磁碟上是最安全的做法）。若遇到問題，請在下方留言，我們一起解決！
 
-
 ## 下一步學習建議
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
@@ -270,8 +265,3 @@ if __name__ == "__main__":
 - [在 .NET 中套用計量授權 – Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [使用 Aspose 將 HTML 轉為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [使用 Aspose 完整教學：將 HTML 轉為 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

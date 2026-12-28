@@ -48,10 +48,6 @@ title: 在 Java 中将 Markdown 转换为 PDF – 完整的 Aspose 指南
 url: /zh/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Markdown 转换为 PDF（Java）– 完整 Aspose 指南
 
 是否曾想过在不使用第三方 CLI 工具的情况下 **将 markdown 转换为 pdf**？你并不是唯一的需求者。许多开发者需要将 README.md 或其他 markdown 文件转换为精美的 PDF，同时也希望将整个网页归档为单个 MHTML 文件。好消息是：Aspose.HTML for Java 只需几行代码即可同时完成这两项任务。
@@ -259,7 +255,6 @@ public class MarkdownMhtmlConverter {
         try {
 ```
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -267,8 +262,3 @@ public class MarkdownMhtmlConverter {
 - [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML 转 PDF（Java）- 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML 转 MHTML（Java）- 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

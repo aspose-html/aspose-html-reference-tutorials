@@ -43,10 +43,6 @@ title: HTML 문서 로드 Java – CSS 및 XPath 쿼리 완전 가이드
 url: /ko/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 로드 Java – CSS 및 XPath 쿼리 완전 가이드
 
 HTML 문서를 로드해야 할 때가 있었지만, CSS 선택자 기능과 XPath 유연성을 모두 제공하는 API가 무엇인지 몰랐나요? 혼자가 아닙니다. 많은 프로젝트—스크레이퍼, 보고서 생성기, 혹은 간단한 콘텐츠 검증기—에서 쿼리 가능한 DOM을 얻는 것이 첫 번째 큰 장애물처럼 느껴집니다.  
@@ -252,7 +248,6 @@ HTML이 다르면, 출력은 선택자와 일치하는 실제 링크와 단락�
 
 ![HTML 문서 로드 Java 예제](/images/load-html-document-java.png "HTML 문서 로드 Java 다이어그램")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -260,8 +255,3 @@ HTML이 다르면, 출력은 선택자와 일치하는 실제 링크와 단락�
 - [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java에서 스트림으로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java에서 파일로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

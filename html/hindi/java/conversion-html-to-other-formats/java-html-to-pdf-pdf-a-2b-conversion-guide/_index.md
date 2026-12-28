@@ -24,10 +24,6 @@ title: जावा एचटीएमएल से पीडीएफ – PDF/A
 url: /hi/java/conversion-html-to-other-formats/java-html-to-pdf-pdf-a-2b-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – PDF/A‑2b रूपांतरण गाइड
 
 क्या आपको कभी **java html to pdf** करने की ज़रूरत पड़ी, लेकिन आप नहीं जानते थे कि बॉक्स से ही एक आर्काइवल‑ग्रेड PDF/A फ़ाइल कैसे प्राप्त करें? आप अकेले नहीं हैं; कई डेवलपर्स इस समस्या का सामना करते हैं जब उन्हें ऐसा PDF चाहिए जो दशकों तक अपनी गुणवत्ता बनाए रखे।  
@@ -186,8 +182,3 @@ Conversion to PDF/A‑2b completed.
 इसे अपने स्वयं के HTML एसेट्स के साथ आज़माएँ, CSS को समायोजित करें, या कोड को बड़े दस्तावेज़‑जनरेशन पाइपलाइन में जोड़ें। संभावनाएँ असीमित हैं, और Aspose.HTML के साथ आप किसी भी PDF/A चुनौती को संभालने के लिए तैयार हैं।
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

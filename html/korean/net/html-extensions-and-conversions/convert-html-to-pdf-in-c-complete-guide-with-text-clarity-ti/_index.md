@@ -54,10 +54,6 @@ title: C#에서 HTML을 PDF로 변환하기 – 텍스트 가독성 팁을 포�
 url: /ko/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PDF로 변환 – 텍스트 선명도 팁을 포함한 완전 가이드
 
 .NET 애플리케이션에서 **HTML을 PDF로 변환**해야 했지만 어떤 설정이 선명하고 읽기 쉬운 결과를 제공하는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 생성된 PDF가 저해상도 화면에서 흐릿하게 보이는 문제에 부딪히곤 합니다. 특히 원본 HTML에 작은 글꼴이나 복잡한 레이아웃이 많이 포함된 경우에 그렇습니다.
@@ -265,8 +261,3 @@ C#에서 **HTML을 PDF로 변환**하는 데 필요한 모든 내용을 다루�
 - [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML을 사용한 .NET에서 EPUB을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Aspose.HTML을 사용한 .NET에서 SVG를 PDF로 변환](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

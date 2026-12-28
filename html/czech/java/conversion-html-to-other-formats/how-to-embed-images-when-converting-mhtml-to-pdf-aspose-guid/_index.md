@@ -24,10 +24,6 @@ title: Jak vložit obrázky při převodu MHTML na PDF – průvodce Aspose
 url: /cs/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky při převodu MHTML na PDF – průvodce Aspose
 
 Už jste se někdy zamýšleli **jak vložit obrázky** během převodu MHTML‑na‑PDF a zároveň udržet výsledný soubor úsporný? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jejich PDF soubory narostou, protože každá zdrojová položka — písma, skripty, dokonce i drobné ikony — se vloží dovnitř. Dobrá zpráva? S Aspose.HTML pro Java můžete konvertoru říci, aby vložil **pouze obrázky**, zatímco vše ostatní zůstane jako externí odkazy. Tato jediná úprava často dramaticky zmenší velikost PDF.
@@ -193,8 +189,3 @@ From here you might:
 Ať už budujete reportingovou službu, pipeline e‑mail‑na‑PDF, nebo jen uklízíte archivované webové stránky, řízení toho, co se vloží, je klíčovým faktorem pro výkon a náklady. Vyzkoušejte to, upravte možnosti a nechte své PDF zůstat co nejštíhlejší.
 
 *Šťastné programování!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

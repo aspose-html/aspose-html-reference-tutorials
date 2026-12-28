@@ -44,10 +44,6 @@ title: Jak przekształcić szablon HTML w plik wynikowy w Javie
 url: /pl/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować szablon HTML do pliku wynikowego w Javie
 
 Jeśli potrzebujesz **przekonwertować szablon HTML** do finalnego pliku HTML, ten przewodnik pokaże Ci, jak to zrobić. Przejdziemy przez ładowanie źródła danych JSON, dołączanie go do szablonu oraz **generowanie HTML z szablonu** przy użyciu kilku linii kodu Java.
@@ -275,17 +271,10 @@ Masz teraz solidne podstawy do zadań **convert HTML template** w Javie. Ekspery
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz dokument HTML w Javie – pobierz JSON i generuj zawartość](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Jak przekonwertować HTML na PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konwertuj HTML na String przy użyciu Aspose.HTML dla Javy](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

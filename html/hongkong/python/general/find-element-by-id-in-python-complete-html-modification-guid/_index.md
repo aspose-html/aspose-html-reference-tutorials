@@ -44,10 +44,6 @@ title: 於 Python 中以 ID 尋找元素 – 完整 HTML 修改指南
 url: /zh-hant/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 於 Python 中依 ID 尋找元素 – 完整 HTML 修改指南
 
 是否曾需要在 HTML 檔案中 **find element by id**，並即時更新頁面標題？你並非唯一有此需求的人。無論是自動化靜態網站遷移，或是在部署前微調模板，能以程式方式 **change html title** 能節省大量手動複製貼上的時間。
@@ -267,7 +263,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 ![Python 腳本：依 ID 尋找元素並變更 HTML 標題](https://example.com/images/find-element-by-id.png "Python 腳本：尋找 ID 並變更 HTML 標題")
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術緊密相關的主題，並可作為後續學習的延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -275,8 +270,3 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 - [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [將 HTML 文件儲存至檔案（Aspose.HTML for Java）](/html/english/java/saving-html-documents/save-html-to-file/)
 - [進階檔案載入（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

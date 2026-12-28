@@ -93,10 +93,6 @@ url: /el/java/message-handling-networking/message-handler-pipeline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF από ZIP με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -247,11 +243,3 @@ document.renderTo(device);
 - [Δημιουργία κρυπτογραφημένου PDF με PdfDevice σε .NET με Aspose.HTML](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

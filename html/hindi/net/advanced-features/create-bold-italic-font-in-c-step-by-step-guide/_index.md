@@ -52,10 +52,6 @@ title: C# में बोल्ड इटैलिक फ़ॉन्ट बन
 url: /hi/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बोल्ड इटैलिक फ़ॉन्ट बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको C# में **बोल्ड इटैलिक फ़ॉन्ट बनाना** है, तो यह गाइड आपको ठीक‑ठीक बताता है कि कैसे करें। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो यह भी दर्शाता है कि **C# में फ़ॉन्ट कैसे बनाएं** मानक .NET `Font` क्लास का उपयोग करके।
@@ -252,8 +248,3 @@ class Program
 - [C# में प्रोग्रामेटिकली फ़ॉन्ट कैसे मिलाएँ – चरण‑दर‑चरण गाइड](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [HTML दस्तावेज़ को स्टाइल्ड टेक्स्ट के साथ बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [docx को png में बदलें – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

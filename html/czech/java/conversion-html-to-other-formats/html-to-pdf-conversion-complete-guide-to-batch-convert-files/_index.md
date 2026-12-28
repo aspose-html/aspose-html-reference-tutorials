@@ -23,10 +23,6 @@ title: html to pdf conversion – Complete Guide to Batch Convert Files with Asp
 url: /cs/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Kompletní průvodce dávkovou konverzí
 
 Už jste někdy potřebovali **html to pdf conversion** pro desítky souborů a přemýšleli, jestli musíte spouštět samostatný proces pro každý z nich? To je běžný problém, zejména když stejný projekt také vyžaduje převod SVG grafiky na PNG obrázky nebo konverzi e‑knih do Word dokumentů. V tomto průvodci vám ukážeme **how to batch convert** smíšenou sadu dokumentů pomocí jediného čistého Java programu.  
@@ -230,8 +226,3 @@ Nyní máte kompletní, produkčně připravený příklad, který demonstruje *
 Jste připraveni na další krok? Zkuste přidat vodoznak do PDF, komprimovat PNG výstup nebo integrovat tuto dávkovou úlohu do microservisu Spring Boot. Stejný vzor škáluje – stačí nadále zařazovat úlohy a nechat dávkový engine vykonat těžkou práci.
 
 Pokud narazíte na problémy nebo máte nápady na další vylepšení, neváhejte zanechat komentář níže. Šťastné programování a užijte si jednoduchost dávkové konverze!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

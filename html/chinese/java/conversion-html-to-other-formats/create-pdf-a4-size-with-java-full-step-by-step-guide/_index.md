@@ -57,10 +57,6 @@ title: 使用 Java 创建 A4 大小 PDF – 完整分步指南
 url: /zh/java/conversion-html-to-other-formats/create-pdf-a4-size-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建 A4 大小 PDF – 完整分步指南
 
 是否曾经需要从网页 **create pdf a4 size**，但不知从何入手？你并不孤单。无论是构建报表工具、发票生成器，还是仅仅需要一种可靠的方法将 *html file to pdf* 转换，合适的代码都能为你节省大量时间。
@@ -307,8 +303,3 @@ A: 使用 `conversionOptions.getFontSettings().setEmbedFonts(true);`。这样可
 - [在 Java 中将 HTML 转换为 PDF – 带页面尺寸设置的分步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [使用 Aspose.HTML for Java 调整 PDF 页面尺寸](/html/english/java/advanced-usage/adjust-pdf-page-size/)
 - [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

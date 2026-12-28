@@ -47,10 +47,6 @@ title: Μετατροπή EPUB σε DOCX με Java – Πλήρης Οδηγός
 url: /el/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EPUB σε DOCX σε Java – Πλήρης Οδηγός Βήμα-Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε αρχεία EPUB** σε επεξεργάσιμα έγγραφα Word χωρίς να χάσετε την αρχική διάταξη; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε τη διαδικασία **μετατροπής EPUB σε DOCX** χρησιμοποιώντας το Aspose.HTML για Java, και θα σας δείξουμε επίσης πώς να **προσθέσετε αλλαγές σελίδας docx** ώστε κάθε κεφάλαιο να ξεκινά σε νέα σελίδα. Στο τέλος, θα έχετε ένα έτοιμο‑για‑εκτέλεση πρόγραμμα Java που μετατρέπει οποιοδήποτε e‑book σε ένα επιμελημένο αρχείο Word—ιδανικό για επεξεργασία, δημοσίευση ή αρχειοθέτηση.
@@ -223,8 +219,3 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 - [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Οδηγός Μετατροπής EPUB σε XPS](/html/english/java/converting-epub-to-xps/)
 - [Μετατροπή EPUB σε Εικόνες Χρησιμοποιώντας Aspose HTML για Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

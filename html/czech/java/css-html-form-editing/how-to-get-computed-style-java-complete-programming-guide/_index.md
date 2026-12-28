@@ -54,10 +54,6 @@ title: Jak získat vypočtený styl v Javě – kompletní programovací průvod
 url: /cs/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat vypočítaný styl v Javě – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli nad **jak získat vypočítaný styl v Javě** pro prvek uvnitř HTML souboru? Nejste v tom sami. Ať už vytváříte web‑scraper, testovací nástroj, nebo jen potřebujete ověřit CSS za běhu, čtení vypočítaného stylu z Javy může připadat jako hledání jehly v kupce sena.  
@@ -293,8 +289,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak upravit CSS – Pokročilé úpravy externího CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Vytvořit html dokument v Javě s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

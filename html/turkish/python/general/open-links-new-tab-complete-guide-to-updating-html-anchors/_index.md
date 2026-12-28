@@ -47,10 +47,6 @@ title: Bağlantıları Yeni Sekmede Aç – HTML Bağlantılarını Güncelleme 
 url: /tr/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantıları Yeni Sekmede Aç – HTML Bağlantılarını Güncelleme Tam Kılavuzu
 
 Statik bir HTML sayfasında **open links new tab** yapmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici, eski siteleri temizlerken veya erişilebilirlik iyileştirmeleri eklerken bu soruna takılıyor. Bu öğreticide **adds target blank**, **changes link target** ve güvenli bir şekilde **saves modified html** yapan pratik bir çözümü birkaç satır Python ile göstereceğiz.
@@ -266,8 +262,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

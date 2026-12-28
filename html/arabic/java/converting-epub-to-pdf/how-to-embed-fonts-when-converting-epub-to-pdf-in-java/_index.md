@@ -22,10 +22,6 @@ title: تعيين حجم صفحة PDF وإدراج الخطوط لتحويل EPU
 url: /ar/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حجم صفحة PDF وتضمين الخطوط لتحويل EPUB إلى PDF في Java
 
 إذا كنت بحاجة إلى **set PDF page size** أثناء **convert EPUB to PDF** وتريد ضمان أن المستند الناتج يبدو تمامًا مثل المصدر، فأنت في المكان الصحيح. في هذا الدرس سنستعرض مثالًا كاملاً وجاهزًا للإنتاج بلغة Java يوضح كيفية **embed fonts pdf**، اختيار **custom pdf page size**، وتشغيل التحويل باستخدام Aspose.HTML. في النهاية ستحصل على برنامج جاهز للتنفيذ ينتج PDF دقيق في كل مرة.
@@ -215,10 +211,3 @@ public class EpubToPdfDemo {
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.HTML for Java 23.10  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hoe recursie in HTML-verwerking te beperken – Complete gids
 url: /nl/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe recursie te beperken bij HTML‑verwerking – Complete gids
 
 Heb je je ooit afgevraagd **hoe je recursie kunt beperken** wanneer je een enorm HTML‑bestand parseert? De kans is groot dat je een stack‑overflow‑fout hebt gekregen of dat je script voor altijd blijft hangen omdat een bron steeds weer andere bronnen binnenhaalt. Kortom, een onbeheerde recursiediepte kan van een eenvoudige transformatie een nachtmerrie maken.  
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

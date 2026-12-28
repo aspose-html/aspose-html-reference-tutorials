@@ -46,10 +46,6 @@ title: Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z zapytaniami 
 url: /pl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z zapytaniami CSS i XPath
 
 Czy kiedykolwiek potrzebowałeś **load HTML document java**, ale nie byłeś pewien, które API zapewni Ci zarówno moc selektorów CSS, jak i elastyczność XPath? Nie jesteś sam. W wielu projektach — scraperach, generatorach raportów czy prostych walidatorach treści — uzyskanie DOM, który można przeszukiwać, wydaje się pierwszą dużą przeszkodą.  
@@ -264,8 +260,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

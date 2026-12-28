@@ -82,10 +82,6 @@ title: Πώς να μετατρέψετε HTML σε PDF σε Java και να δ
 url: /el/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε PDF σε Java και να διαβάσετε το χρώμα φόντου
 
 ## Σύντομες απαντήσεις
@@ -254,11 +250,6 @@ public class SandboxDemo {
 **Tested With:** Aspose.HTML for Java 23.9  
 **Author:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -268,11 +259,3 @@ Computed background color: rgba(255,255,255,1)
 - [Πώς να μετατρέψετε HTML σε PDF Java - Ορισμός περιθωρίων σελίδας με Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Μετατροπή Html σε Pdf σε Java - Ορισμός ανάλυσης μεγέθους σελίδας PDF](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Μετατροπή HTML σε PDF Java – Διαμόρφωση περιβάλλοντος στο Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: Jak uložit HTML pomocí Aspose.Html – průvodce krok za krokem
 url: /cs/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML pomocí Aspose.Html – krok za krokem průvodce
 
 Už jste se někdy zamýšleli **jak uložit html** z C# aplikace, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů potřebuje generovat stránku za běhu – třeba fakturu, zprávu nebo dynamickou šablonu e‑mailu – a poté ji zapsat na disk. Dobrou zprávou je, že Aspose.Html dělá celý proces překvapivě jednoduchým.
@@ -226,8 +222,3 @@ Jste připraveni experimentovat? Zkuste změnit značkování tak, aby zahrnoval
 Pokud se vám tento průvodce hodil, dejte mu palec nahoru, sdílejte ho s kolegou nebo zanechte komentář s vašimi vlastními variantami. Šťastné kódování!
 
 ![Diagram zobrazující tok od HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (diagram toku jak uložit html)](image-placeholder.png "diagram toku jak uložit html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

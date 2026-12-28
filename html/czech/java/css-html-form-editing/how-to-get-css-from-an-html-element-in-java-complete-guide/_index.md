@@ -46,10 +46,6 @@ title: Jak získat CSS z HTML elementu v Javě – Kompletní průvodce
 url: /cs/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat CSS z HTML elementu v Javě – Kompletní průvodce
 
 Jak získat CSS z HTML elementu je otázka, se kterou se setkává mnoho vývojářů Java, když potřebují programově kontrolovat styly. V tomto tutoriálu projdeme konkrétní příklad, který ukazuje **jak získat CSS** bez otevírání prohlížeče, a výsledek bude vytištěn přímo do konzole.
@@ -196,8 +192,6 @@ Rychlý přehled **retrieve computed style**:
 
 Spojením všeho dohromady získáte kompletní, připravený program. Vložte jej do souboru pojmenovaného `CssInspector.java`, přidejte závislost na `jsoup` a ujistěte se, že JavaFX je na vaší modulové cestě (nebo použijte JDK, které jej obsahuje).
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -205,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [vybrat element podle třídy v Javě – Kompletní průvodce](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

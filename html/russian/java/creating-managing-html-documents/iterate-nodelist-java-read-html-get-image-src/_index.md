@@ -24,10 +24,6 @@ title: Итерация NodeList в Java – чтение HTML и получен
 url: /ru/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Итерация NodeList в Java – Чтение HTML и получение атрибута src изображения
 
 Когда‑то вам нужно было **iterate nodelist java**, чтобы вытянуть URL‑адреса изображений из HTML‑страницы? Вы не одиноки — многие разработчики Java сталкиваются с этой проблемой при попытке скрапить или обрабатывать веб‑контент. Хорошая новость: несколько строк кода Aspose.HTML позволяют загрузить HTML‑документ, разобрать его и мгновенно извлечь каждый атрибут `<img>` `src`.
@@ -221,8 +217,3 @@ htmlDoc.getOptions().setEnableCss(false);
 Попробуйте изменить XPath‑запрос на `//a/@href`, если нужны ссылки, или укажите путь к живой веб‑странице (не забудьте сначала загрузить HTML). Шаблон остаётся тем же, а возможности практически безграничны.
 
 Если у вас возникли проблемы или есть идеи по расширению этого руководства, оставляйте комментарий ниже. Приятного кодинга и удачной итерации NodeList!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

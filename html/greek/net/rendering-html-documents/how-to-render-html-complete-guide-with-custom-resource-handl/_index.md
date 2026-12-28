@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε HTML – Πλήρης οδηγός με π
 url: /el/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποδώσετε HTML – Πλήρης Οδηγός με Προσαρμοσμένο Διαχειριστή Πόρων
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** σε bitmap χωρίς να ασχοληθείτε με κάποιο browser engine; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν χρειάζονται ένα γρήγορο screenshot μιας δυναμικής σελίδας για email, αναφορές ή μικρογραφίες. Τα καλά νέα; Με το Aspose.HTML μπορείτε να μετατρέψετε οποιοδήποτε HTML string σε εικόνα — χωρίς UI, χωρίς headless Chrome, μόνο καθαρός κώδικας C#.
@@ -223,8 +219,3 @@ pdf.Save("output.pdf");
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αλλάξετε την έξοδο PNG σε JPEG, πειραματιστείτε με διαφορετικά μεγέθη σελίδας, ή συνδέστε τον διαχειριστή σε ένα επίπεδο caching ώστε οι επαναλαμβανόμενες αποδόσεις να είναι άμεσες. Ο ουρανός είναι το όριο όταν ελέγχετε κάθε πόρο μόνοι σας.
 
 Έχετε ερωτήσεις ή ένα ενδιαφέρον use‑case που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο παρακάτω, και καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

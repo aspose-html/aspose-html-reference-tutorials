@@ -23,10 +23,6 @@ title: 如何在 C# 中压缩 HTML – 完整的逐步指南
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中压缩 HTML – 完整分步指南
 
 是否曾想过 **如何直接在 C# 应用程序中压缩 HTML** 而不借助外部压缩工具？你并不孤单。许多开发者在需要将 HTML 文件及其资源（CSS、图片、脚本）打包成单个归档以便传输时会遇到困难。  
@@ -236,8 +232,3 @@ HTML successfully saved as zip.
 现在，你可以将此模式集成到 Web API、桌面工具或自动化构建流水线中，自动为离线使用打包文档。想进一步提升？可以为 ZIP 添加加密，或将多个 HTML 页面合并成单个归档用于电子书生成。
 
 如果你对压缩 HTML、处理边缘情况或与其他 .NET 库集成还有更多疑问，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

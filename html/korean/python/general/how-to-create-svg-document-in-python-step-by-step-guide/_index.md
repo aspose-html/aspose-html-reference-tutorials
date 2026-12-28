@@ -33,10 +33,6 @@ title: Python에서 SVG 문서 만드는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG 문서 만들기 – 단계별 가이드
 
 프로그램matically **create SVG document**가 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 간단한 벡터 그래픽을 만들고, SVG 이미지를 내보내며, SVG 파일을 디스크에 저장하는 완전한 실행 가능한 예제를 제공합니다.
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG – Complete Guide Using Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

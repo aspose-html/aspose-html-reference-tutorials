@@ -45,10 +45,6 @@ title: Tạo PNG từ HTML – Hướng dẫn Java đầy đủ với độ phâ
 url: /vi/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML – Hướng dẫn Java hoàn chỉnh với Độ phân giải Tùy chỉnh
 
 Bạn đã bao giờ cần **create PNG from HTML** nhưng không chắc thư viện nào sẽ cho kết quả pixel‑perfect? Bạn không đơn độc. Dù bạn đang tạo thumbnail sản phẩm, preview email, hay đồ họa có thể in, việc chuyển một trang web thành PNG độ phân giải cao là một yêu cầu thường gặp.  
@@ -249,8 +245,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

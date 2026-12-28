@@ -52,10 +52,6 @@ title: Kích hoạt Thực thi JavaScript Aspose – Hướng dẫn Java đầy 
 url: /vi/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt thực thi JavaScript Aspose – Hướng dẫn Java toàn diện
 
 Kích hoạt thực thi JavaScript trong Aspose thường là mảnh ghép còn thiếu khi bạn cần render HTML động trong môi trường Java. Gặp khó khăn khi chạy các script phía client trong **Aspose HTML for Java**? Bạn không đơn độc—nhiều nhà phát triển gặp phải rào cản này khi chuyển các quy trình làm việc tập trung vào web sang dịch vụ backend. Trong tutorial này, chúng ta sẽ thiết lập một **sandbox JavaScript**, tải một trang động, và lấy markup cuối cùng từ `HTMLDocument`. Khi hoàn thành, bạn sẽ có một ví dụ chạy được, có thể chèn vào bất kỳ dự án Maven hoặc Gradle nào.
@@ -223,8 +219,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

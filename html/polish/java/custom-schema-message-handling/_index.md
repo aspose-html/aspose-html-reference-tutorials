@@ -39,10 +39,6 @@ url: /pl/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak filtrować wiadomości przy użyciu Aspose.HTML dla Java
 
 ## Wprowadzenie
@@ -126,15 +122,8 @@ A: Wymagana jest komercyjna licencja Aspose.HTML for Java do wdrożeń poza okre
 **Testowano z:** Aspose.HTML for Java 23.12 (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane tutoriale
 
 - [Jak stworzyć niestandardowy handler schematu z Aspose.HTML dla Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Obsługa danych i zarządzanie strumieniami w Aspose.HTML dla Java](/html/java/data-handling-stream-management/)
 - [Obsługa wiadomości i sieci w Aspose.HTML dla Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

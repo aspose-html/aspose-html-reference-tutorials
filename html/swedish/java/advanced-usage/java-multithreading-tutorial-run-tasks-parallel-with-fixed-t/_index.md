@@ -23,10 +23,6 @@ title: 'java-multitrådningshandledning: Kör uppgifter parallellt med en fast t
 url: /sv/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – Parallell exekvering gjort enkelt
 
 Har du någonsin undrat hur man **run tasks parallel** i Java utan att drunkna i låg‑nivå trådhante­ring? I den här **java multithreading tutorial** går vi igenom exakt det: att använda en **fixed thread pool java**, skriva ut varje tråds namn, och på ett rent sätt **shutdown executorservice** när arbetet är klart.  
@@ -139,8 +135,3 @@ Du har nu en solid **java multithreading tutorial** som demonstrerar hur man **r
 Vad blir nästa steg? Prova att byta ut `HTMLDocument` mot din egen HTTP‑klient, experimentera med olika pool‑storlekar, eller integrera en `CompletionService` för att samla resultat när de blir klara. Du kan också utforska `java.util.concurrent.Flow` för reaktiva strömmar om du behöver back‑pressure‑hantering utöver en enkel kö.
 
 Lycka till med kodandet, och kom ihåg: med rätt tråd‑pool‑strategi blir samtidighet en *bit av en kaka*, inte en källa till buggar. Om du har frågor, tveka inte att lämna en kommentar—jag är alltid redo för ett samtal om Java‑konkurrens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

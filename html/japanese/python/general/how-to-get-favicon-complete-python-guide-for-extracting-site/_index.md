@@ -47,10 +47,6 @@ title: Favicon の取得方法 – サイトアイコンを抽出する完全な
 url: /ja/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Favicon の取得方法 – サイトアイコン抽出の完全 Python ガイド
 
 任意のウェブサイトから **how to get favicon** を手動でページソースを調べずに取得したいと思ったことはありませんか？ 開発者、SEO の専門家、デザイナーなど、多くの人がサイトを表す小さなアイコンを必要としています。このチュートリアルでは、URL から HTML を取得し、`<link rel="icon">` タグを見つけ、アイコンの URL を抽出する、クリーンで Python 中心の方法をご紹介します。最後まで読めば、任意のドメインに対して **how to get favicon** を正確に行う方法が分かり、プロジェクトで再利用できるスクリプトが手に入ります。
@@ -279,8 +275,3 @@ response = requests.get(url, headers=headers, timeout=10)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 Java 中读取 XHTML 文件 – XPath 命名空间示例
 url: /zh/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中读取 XHTML 文件 – XPath 命名空间示例
 
 是否曾需要 **读取 XHTML 文件** 并提取其中的所有链接，却被 XML 命名空间卡住了？你并不是唯一遇到这种情况的人。在日常的网页抓取和文档处理工作中，`xmlns` 属性常常成为阻碍——尤其是当你只想快速获取 `href` 值时。
@@ -249,8 +245,3 @@ System.out.println(resolved);
 祝编码愉快，别让命名空间拖慢你的脚步！
 
 ![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "如何读取 XHTML 文件")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

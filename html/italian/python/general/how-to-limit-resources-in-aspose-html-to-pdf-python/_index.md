@@ -51,10 +51,6 @@ title: Come limitare le risorse in Aspose HTML to PDF (Python)
 url: /it/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare le risorse in Aspose HTML to PDF (Python)
 
 Ti sei mai chiesto **come limitare le risorse** quando trasformi una pagina web estesa in un PDF ordinato? Non sei solo—molti sviluppatori si trovano in difficoltà quando CSS, immagini o script esterni si propagano più in profondità del previsto, gonfiando le dimensioni del file o addirittura provocando errori di conversione.  
@@ -261,7 +257,6 @@ Hai domande o un sito ostinato che rifiuta di collaborare? Lascia un commento qu
 
 ![Diagramma che illustra come limitare le risorse nella conversione Aspose HTML to PDF](image-placeholder.png)
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -269,8 +264,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

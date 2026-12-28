@@ -64,10 +64,6 @@ title: 如何将HTML导出为Markdown – 步骤指南
 url: /zh/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 HTML 为 Markdown – 完整的 Python 教程
 
 是否曾想过 **how to export html**（如何导出 HTML）为干净、可读的 Markdown 文件？也许你有一个充满 `<a>` 标签和段落块的旧网站，需要将这些内容迁移到静态站点生成器中。你并不孤单——许多开发者在迁移内容时都会遇到这个障碍。
@@ -259,8 +255,3 @@ A: 不能。内联样式会被剥离，因为 Markdown 没有原生的样式支�
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

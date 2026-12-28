@@ -32,10 +32,6 @@ title: 如何在 Java 中创建用于 HTML 渲染的沙盒环境
 url: /zh/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建用于 HTML 渲染的沙箱环境
 
 如果您需要 **创建沙箱环境** 来渲染网页，本指南将准确展示操作步骤。完成后，您将能够 **设置视口大小**，加载任意本地 HTML 文件，并将渲染过程与应用程序的其他部分隔离。
@@ -194,8 +190,3 @@ Rendered image size: 1024×768
 - [如何使用沙箱 – 设置 User Agent 并获取视口大小](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [如何创建 Aspose 沙箱 Java – 完整指南](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [如何在 Java 中使用沙箱将 HTML 转 PDF – 步骤指南](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

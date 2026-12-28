@@ -50,10 +50,6 @@ title: HTML konvertálása PDF-re Pythonban – lépésről‑lépésre útmutat
 url: /hu/python/general/convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Pythonban – lépésről‑lépésre útmutató
 
 Ha gyorsan **HTML‑t PDF‑re** kell konvertálni, ez a bemutató egy teljes megoldást mutat be Pythonban. Megmutatja, hogyan generálj PDF‑et HTML‑ből, hogyan mentsd el a HTML‑t PDF‑ként, és hogyan irányíthatod a konverziós folyamatot anélkül, hogy elhagynád a kódodat.
@@ -242,7 +238,6 @@ OPTIONS = {
     "margin-left":
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -250,8 +245,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

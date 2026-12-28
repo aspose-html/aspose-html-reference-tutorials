@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε HTML σε PNG – Πλήρης οδηγό�
 url: /el/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε HTML σε PNG – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** σε αρχείο εικόνας χωρίς να ανοίξετε έναν περιηγητή; Δεν είστε μόνοι—πολλοί προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο να μετατρέψουν μια ιστοσελίδα σε PNG για αναφορές, μικρογραφίες ή PDF. Τα καλά νέα είναι ότι το Aspose.HTML κάνει αυτή τη διαδικασία παιχνιδάκι. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία, από τη φόρτωση του εγγράφου HTML μέχρι τον ορισμό του μεγέθους του viewport και του DPI, και τελικά τη μετατροπή της σε εικόνα PNG.
@@ -228,8 +224,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 - **Performance Tuning:** Πειραματιστείτε με διαφορετικές τιμές DPI και επαναχρησιμοποίηση sandbox για να επιταχύνετε μεγάλες εργασίες.
 
 Αν έχετε οποιεσδήποτε ερωτήσεις—π.χ. “Τι γίνεται αν το HTML μου χρησιμοποιεί JavaScript?”—αφήστε ένα σχόλιο παρακάτω. Καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

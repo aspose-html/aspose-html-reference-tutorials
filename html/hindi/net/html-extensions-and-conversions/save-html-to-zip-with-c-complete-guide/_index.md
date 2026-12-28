@@ -26,10 +26,6 @@ title: C# के साथ HTML को ZIP में सहेजें – प�
 url: /hi/net/html-extensions-and-conversions/save-html-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ save html to zip – पूर्ण गाइड
 
 क्या आपको कभी **save html to zip** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन-से API कॉल्स को एक साथ जोड़ना है? आप अकेले नहीं हैं। कई सर्वर‑साइड प्रोजेक्ट्स में हम HTML को तुरंत जेनरेट करते हैं, फिर या तो इसे क्लाइंट को स्ट्रीम करते हैं या बाद में डाउनलोड के लिए इसे एक आर्काइव में बंडल करते हैं। यह ट्यूटोरियल आपको बिल्कुल दिखाता है कि Aspose.HTML का उपयोग करके **save html to zip** कैसे किया जाए, साथ ही Linux पर **render html to image**, **save html as zip**, और **save document to memory** को भी कवर करता है, ताकि अधिकतम लचीलापन मिल सके।
@@ -275,7 +271,3 @@ await response.Body.WriteAsync(zipMemory.ToArray());
 ```csharp
 using var graphics = new Graphics(new Size(1024, 768), ImageFormat.J
 ```
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

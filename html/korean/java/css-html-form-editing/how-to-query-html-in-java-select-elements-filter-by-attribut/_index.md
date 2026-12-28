@@ -22,10 +22,6 @@ title: Java에서 HTML을 쿼리하는 방법 – 요소 선택, 속성으로 �
 url: /ko/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 쿼리하는 방법 – 완전 가이드
 
 정적 페이지에서 데이터를 가져와야 할 때 **HTML을 어떻게 쿼리하는지** 궁금한 적 있나요? 가격 모니터링 도구를 만들거나 카탈로그용 제품 목록을 스크래핑하고 있을 수도 있습니다. 어느 경우든 올바른 노드를 선택하고 텍스트를 추출하는 것이 작업의 핵심이라는 것을 곧 알게 될 것입니다.  
@@ -200,8 +196,3 @@ Aspose.HTML for Java를 사용해 **HTML을 어떻게 쿼리하는지**를 처�
 ![how to query html example](/images/query-html-example.png "how to query html example")
 
 *이미지는 프로그램의 콘솔 출력 예시를 보여주며, 추출된 제품 제목과 가격을 나타냅니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

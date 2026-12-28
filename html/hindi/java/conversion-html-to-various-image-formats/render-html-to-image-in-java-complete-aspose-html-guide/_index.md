@@ -55,10 +55,6 @@ title: जावा में HTML को इमेज में रेंडर
 url: /hi/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image in Java – Complete Aspose.HTML Guide
 
 क्या आपको कभी **HTML को इमेज में रेंडर** करने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन सा Java लाइब्रेरी ब्राउज़र के बिना यह कर सकता है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे ऑटोमेटेड स्क्रीनशॉट सर्विसेज, ईमेल थंबनेल जेनरेटर्स, या PDF‑पहले वर्कफ़्लो—एक लाइव वेबपेज को PNG में बदलना रोज़मर्रा की आवश्यकता है।  
@@ -217,8 +213,3 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [Aspose.HTML for Java के साथ HTML को PNG में बदलें](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML Message Handlers के साथ Java में HTML को PNG में बदलें](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML to Image Java – Aspose.HTML के साथ HTML को TIFF में बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

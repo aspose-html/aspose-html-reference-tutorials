@@ -32,10 +32,6 @@ title: Ładowanie dużego HTML z niestandardową obsługą zasobów w Pythonie
 url: /pl/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie dużego HTML z niestandardową obsługą zasobów w Pythonie
 
 Jeśli potrzebujesz **ładować duże pliki HTML** w Pythonie, ten przewodnik pokazuje, jak to zrobić przy użyciu Aspose.HTML. Korzystając z **niestandardowej obsługi zasobów**, możesz ograniczyć głębokość zagnieżdżonych zasobów, utrzymać przewidywalne zużycie pamięci i uniknąć niekończącej się rekurencji, gdy strona odwołuje się do wielu zewnętrznych zasobów.
@@ -231,8 +227,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Niestandardowy obsługujący zasoby w Aspose HTML – Przewodnik zapisu do strumienia](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Jak spakować HTML w C# – Ładowanie HTML i użycie niestandardowego obsługującego](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

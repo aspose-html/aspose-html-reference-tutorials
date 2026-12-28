@@ -33,10 +33,6 @@ title: Tải tệp SVG bằng Python – Hướng dẫn toàn diện về Xuất
 url: /vi/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải SVG File Python – Hướng dẫn đầy đủ về Xuất, Nhúng & Chuyển đổi
 
 Bạn đã bao giờ tự hỏi cách **load SVG file python** và sau đó làm gì đó hữu ích với nó chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn cần kéo một SVG vào script, chỉnh sửa nó, hoặc chuyển nó thành hình ảnh raster. Trong hướng dẫn này, chúng tôi sẽ đi qua chính xác những điều đó, cùng cách **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG**, và thậm chí **convert SVG to PNG** bằng thư viện Aspose .HTML.
@@ -239,8 +235,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

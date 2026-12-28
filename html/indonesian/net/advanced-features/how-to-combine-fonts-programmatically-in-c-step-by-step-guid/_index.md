@@ -24,10 +24,6 @@ title: Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi
 url: /id/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggabungkan Font Secara Programatis di C#
 
 Pernah bertanya-tanya **bagaimana cara menggabungkan font** dalam satu baris kode C#? Mungkin Anda sedang membuat editor berbasis web, generator PDF, atau UI game, dan Anda memerlukan teks yang **tebal** *dan* *miring* sekaligus. Kabar baiknya, Anda tidak perlu menulis selusin panggilan terpisah—cukup dengan trik bitwise kecil dan Anda siap.
@@ -242,8 +238,3 @@ Kami telah membahas **cara menggabungkan font** di C# dari awal: mendefinisikan 
 Sekarang Anda sudah menguasai triknya, silakan bereksperimen—tambahkan underline, strike‑through, atau bahkan flag khusus untuk efek bayangan atau emboss. Pola ini skalabel dengan indah, memungkinkan kode UI Anda tetap bersih dan ekspresif.
 
 Jika panduan ini membantu, bagikan kepada rekan tim atau beri bintang pada repositori tempat Anda menyimpan utilitas grafis Anda. Selamat coding, semoga teks Anda selalu tampil persis seperti yang Anda bayangkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

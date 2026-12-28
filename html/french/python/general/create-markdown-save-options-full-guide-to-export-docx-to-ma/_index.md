@@ -61,10 +61,6 @@ title: Créer des options d’enregistrement Markdown – Guide complet pour exp
 url: /fr/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des options d’enregistrement markdown – Exporter DOCX en Markdown
 
 Vous vous êtes déjà demandé comment **créer des options d’enregistrement markdown** sans fouiller dans d’interminables documents API ? Vous n'êtes pas le seul. Lorsque vous devez transformer un fichier Word `.docx` en Markdown propre et adapté à Git, les bonnes options d’enregistrement font toute la différence.
@@ -233,8 +229,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Spécifier les options d’enregistrement Aspose HTML pour la conversion EPUB vers XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Convertir HTML en Markdown avec Aspose.HTML pour Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML en Markdown avec Aspose.HTML pour .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

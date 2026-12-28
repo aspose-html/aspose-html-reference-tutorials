@@ -57,10 +57,6 @@ title: fetch json javascript – Complete Java‑gids voor het maken van een HTM
 url: /nl/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – Complete Java-gids voor het maken van een HTML-document
 
 Heb je je ooit afgevraagd hoe je **fetch json javascript** van een openbare API kunt ophalen en het resultaat direct kunt insluiten in een statisch HTML‑bestand dat door Java is gegenereerd? Je bent niet de enige die zich hierover buigt. In veel projecten—denk aan snelle prototype‑dashboards of geautomatiseerde rapportgeneratoren—moet je JSON‑gegevens ophalen en **display json html** zonder een volledige webserver te starten.
@@ -330,8 +326,3 @@ Got questions about error handling or styling?
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

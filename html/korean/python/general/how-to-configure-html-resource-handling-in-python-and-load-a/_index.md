@@ -31,10 +31,6 @@ title: Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드�
 url: /ko/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드하는 방법
 
 HTML 파일을 Python에서 작업할 때 **HTML 리소스 처리 구성**이 필요하다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. 또한 Aspose.HTML for Python 라이브러리를 사용하여 **load HTML document python**을(를) 가장 좋은 방법으로 배우게 되어, 중첩된 리소스를 안전하고 효율적으로 처리할 수 있습니다.
@@ -189,8 +185,3 @@ python configure_html_resource_handling_example.py
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

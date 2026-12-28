@@ -20,10 +20,6 @@ title: アンチエイリアシングを有効にする方法 – C#でHTMLをPN
 url: /ja/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アンチエイリアシングを有効にする方法 – C#でHTMLをPNGにレンダリング
 
 ウェブページを画像に変換するときに **アンチエイリアシングを有効にする方法** を考えたことはありますか？ あなただけではありません—開発者は常に、特に高 DPI 画面で表示される PNG の出力時に、より鮮明なスクリーンショットを求めています。良いニュースは、Aspose.Html を使えばフラグを一つ切り替えるだけで、余分な画像処理テクニックなしに滑らかなエッジを得られることです。
@@ -187,8 +183,3 @@ C# における HTML‑to‑PNG 変換で **アンチエイリアシングを有
 次のステップに挑戦したい方は、**HTML を画像に一括変換** したり、出力フォーマットを変えてみたり、スクリーンショットをオンデマンドで提供する Web API にこのコードを組み込んでみてください。同じ原則が適用され、アンチエイリアシングスイッチが常にプロフェッショナルなビジュアルを保ちます。
 
 Happy coding, and may your pixels always be smooth!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: HTML을 스타일링하고 PNG로 렌더링하는 방법 – 완전한 C#
 url: /ko/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to style html – C#로 HTML을 PNG로 렌더링
 
 Ever wondered **how to style html** and then turn that styled markup into a picture you can drop into a report or an email? You’re not alone. Many developers hit a wall when they need a quick PNG of a paragraph with a custom font, bold‑italic mix, and a precise size—without opening a browser.
@@ -176,8 +172,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - 배치 처리 탐색: HTML 스니펫 컬렉션을 PNG 갤러리로 렌더링합니다.  
 
 이 솔루션을 확장하거나 ASP.NET Core API에 통합하는 방법에 대한 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

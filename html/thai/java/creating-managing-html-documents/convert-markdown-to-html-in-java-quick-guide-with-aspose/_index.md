@@ -23,10 +23,6 @@ title: แปลง Markdown เป็น HTML ใน Java – คู่มื�
 url: /th/java/creating-managing-html-documents/convert-markdown-to-html-in-java-quick-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Markdown เป็น HTML ใน Java – คู่มือด่วนกับ Aspose
 
 เคยสงสัยไหมว่า **แปลง markdown เป็น html** อย่างไรโดยไม่ต้องบิดผม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องเปลี่ยนไฟล์ `.md` ที่เบา ๆ ให้เป็นหน้าเว็บที่พร้อมแสดงในเบราว์เซอร์ โดยเฉพาะในระบบนิเวศของ Java  
@@ -228,8 +224,3 @@ my-markdown-converter/
             <groupId>com.aspose</groupId>
             <
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

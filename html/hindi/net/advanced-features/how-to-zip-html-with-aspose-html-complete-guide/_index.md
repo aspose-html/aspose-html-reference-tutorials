@@ -22,10 +22,6 @@ title: Aspose HTML के साथ HTML को ज़िप कैसे कर
 url: /hi/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML के साथ HTML को Zip कैसे करें – पूर्ण गाइड
 
 क्या आपको कभी **HTML को zip** करने की ज़रूरत पड़ी है, जिसमें सभी इमेज, CSS फ़ाइल और स्क्रिप्ट शामिल हों जो वह संदर्भित करता है? शायद आप ऑफ़लाइन हेल्प सिस्टम के लिए एक डाउनलोड पैकेज बना रहे हैं, या आप सिर्फ एक स्थैतिक साइट को एक ही फ़ाइल के रूप में वितरित करना चाहते हैं। किसी भी स्थिति में, **HTML को zip करने** का तरीका सीखना .NET डेवलपर के टूलबॉक्स में एक उपयोगी कौशल है।
@@ -248,8 +244,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 अब आप आत्मविश्वास के साथ स्थैतिक साइटों के लिए zip पैकेज बना सकते हैं, डॉक्यूमेंटेशन बंडल एक्सपोर्ट कर सकते हैं, या यहाँ तक कि ऑफ़लाइन बैकअप को ऑटोमेट कर सकते हैं—सिर्फ कुछ ही C# लाइनों से।
 
 क्या आपके पास कोई नया तरीका है जिसे आप साझा करना चाहते हैं? कमेंट छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

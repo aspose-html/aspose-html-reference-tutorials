@@ -56,10 +56,6 @@ title: Anpassad resurs‑hanterare i C# – Rendera webbsida till bild
 url: /sv/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassad resurs‑hanterare i C# – Rendera webbsida till bild
 
 Har du någonsin undrat hur du med en **custom resource handler** kan få en perfekt skärmdump av vilken webbplats som helst? Du är inte ensam. Att programatiskt fånga en webbsidas skärmdump kan kännas som att jaga ett rörligt mål, särskilt när du behöver bilder och typsnitt sparade exakt där du vill ha dem.
@@ -243,8 +239,3 @@ Känn dig fri att lämna en kommentar om du stöter på problem eller upptäcker
 - [Hur man sparar HTML i C# – Komplett guide med en Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Skapa HTML från sträng i C# – Guide för Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Tạo sandbox cho HTML trong Java – Hướng dẫn chi tiết từng b�
 url: /vi/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo sandbox cho HTML trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **tạo sandbox cho HTML** trong một ứng dụng Java nhưng không chắc làm sao để ngăn chặn các script độc hại? Bạn không phải là người duy nhất. Trong các ứng dụng Java hiện đại tập trung vào web, việc tải HTML của bên thứ ba mà không có sự cô lập thích hợp là công thức gây rắc rối.  
@@ -266,8 +262,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

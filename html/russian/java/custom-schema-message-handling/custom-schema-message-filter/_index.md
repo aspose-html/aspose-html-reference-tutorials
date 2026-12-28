@@ -58,10 +58,6 @@ url: /ru/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как фильтровать HTML с помощью пользовательского фильтра схем (Java)
 
 ## Введение
@@ -201,11 +197,3 @@ A: Обратитесь через [форум поддержки Aspose](https:
 - [Пользовательский фильтр схем и обработка сообщений в Aspose.HTML for Java](/html/java/custom-schema-message-handling/)
 - [Как создать пользовательский обработчик схем с Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Обработка сообщений и сетевые операции в Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

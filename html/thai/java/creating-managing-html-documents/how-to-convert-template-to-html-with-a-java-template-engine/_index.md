@@ -46,10 +46,6 @@ title: วิธีแปลงเทมเพลตเป็น HTML ด้ว�
 url: /th/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงเทมเพลตเป็น HTML ด้วย Java template engine
 
 หากคุณต้องการ **how to convert template** ให้เป็นหน้า HTML ที่พร้อมให้บริการ คำแนะนำนี้จะให้วิธีแก้ไขแบบครบวงจร คุณจะได้เห็นวิธี **generate HTML from template** ไฟล์, เปิดใช้งานการวนลูปด้วย **how to use foreach**, และทำตามตัวอย่าง **java template engine example** ที่ทำงานกับแหล่งข้อมูล XML หรือ JSON
@@ -335,7 +331,6 @@ class Template {
                                        Template
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
@@ -343,8 +338,3 @@ class Template {
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

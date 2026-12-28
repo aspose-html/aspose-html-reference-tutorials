@@ -25,10 +25,6 @@ title: Cara menyematkan font dalam PDF menggunakan Aspose HTML – panduan mengo
 url: /id/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyematkan font dalam PDF menggunakan Aspose HTML – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyematkan font** dalam PDF tanpa merusak tata letak? Anda tidak sendirian—para pengembang terus-menerus menanyakan hal itu ketika mereka membutuhkan PDF yang dapat diarsipkan dengan andal. Kabar baiknya, Aspose.HTML membuatnya sangat mudah, dan Anda dapat melakukannya sambil **mengonversi epub ke pdf** sekaligus.
@@ -192,8 +188,3 @@ Kami telah membahas **cara menyematkan font** dalam dokumen PDF/A‑3 menggunaka
 - Manfaatkan pola yang sama untuk tugas **aspose html conversion** lainnya.
 
 Siap melangkah ke tahap berikutnya? Coba konversi batch EPUB, tambahkan watermark khusus, atau bereksperimen dengan kepatuhan PDF/A‑2. API Aspose.HTML cukup fleksibel untuk menangani semua itu, dan Anda kini memiliki sebuah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

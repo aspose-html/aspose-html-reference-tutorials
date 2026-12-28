@@ -62,10 +62,6 @@ title: Как ограничить ресурсы при конвертации 
 url: /ru/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить ресурсы при конвертации Aspose HTML в PDF
 
 Когда-нибудь задумывались **как ограничить ресурсы** при конвертации HTML в PDF с помощью Aspose? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда сложная страница подгружает бесконечные стили, скрипты или изображения, и конвертация либо зависает, либо расходует всю память. Хорошая новость? Вы можете указать Aspose, насколько глубоко искать внешние ресурсы, делая процесс быстрым и предсказуемым.
@@ -243,8 +239,3 @@ else:
 - [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Конвертация HTML в PDF на Java — пошаговое руководство с настройкой размеров страниц](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

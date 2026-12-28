@@ -24,10 +24,6 @@ title: Jak tworzyć HTML ze stylowanym tekstem – Kompletny przewodnik C#
 url: /pl/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć HTML ze stylowanym tekstem – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak tworzyć HTML** w C# bez uciążliwego łączenia łańcuchów? Nie jesteś sam. W wielu projektach trzeba wygenerować mały fragment markupu — może treść e‑maila lub dynamiczny raport — zachowując przy tym czyste i łatwe w utrzymaniu style. Dobra wiadomość? Dzięki Aspose.HTML możesz to zrobić programowo i zobaczysz dokładnie **jak zastosować ustawienia czcionki**, **stylizować tekst pogrubiony i kursywa**, oraz **dodać element akapitu** nie opuszczając IDE.
@@ -235,8 +231,3 @@ Wypróbuj, zmień rodzinę czcionki, poeksperymentuj z innymi flagami `WebFontSt
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="zrzut ekranu jak stworzyć html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

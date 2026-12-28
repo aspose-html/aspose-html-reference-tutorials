@@ -31,10 +31,6 @@ title: 在 Java 中执行 JavaScript – 完整的 Aspose.HTML 指南
 url: /zh/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中执行 JavaScript – 完整 Aspose.HTML 指南
 
 是否曾想过 **在 Java 中执行 JavaScript** 而不需要打开浏览器？在许多自动化场景中，你需要评估脚本、读取值，或仅仅从 Java 端记录日志。好消息是 Aspose.HTML 让这变得轻而易举。
@@ -200,7 +196,6 @@ java -cp "out:libs/*" JsEngineDemo
 
 有问题或想分享酷炫的使用案例？在下方留言吧，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -208,8 +203,3 @@ java -cp "out:libs/*" JsEngineDemo
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

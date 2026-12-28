@@ -53,10 +53,6 @@ title: Java와 XPath로 HTML 요소를 세는 방법
 url: /ko/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 XPath를 사용하여 HTML 요소를 세는 방법
 
 Java 애플리케이션에서 웹 페이지의 **HTML 요소를 세는 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 처음 두 문장이 끝날 때쯤이면 HTML 문서를 로드하고, XPath로 노드를 선택하며, 카운트할 수 있는 노드 리스트를 가져오는 방법을 정확히 알게 될 것입니다.
@@ -207,8 +203,3 @@ Found 0 logo images.
 - [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Java에서 HTML 쿼리 방법 – 요소 선택, 속성 필터링 및 텍스트 가져오기](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [HTML 문서 로드 Java – XPath 및 CSS와 함께하는 완전 가이드](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

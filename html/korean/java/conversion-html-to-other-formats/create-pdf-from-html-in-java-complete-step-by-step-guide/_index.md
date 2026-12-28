@@ -22,10 +22,6 @@ title: Java에서 HTML을 PDF로 만들기 – 완전한 단계별 가이드
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 만들기 – 완전 단계별 가이드
 
 HTML을 PDF로 **생성**해야 할 때, 어떤 라이브러리를 선택해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 마케팅 랜딩 페이지, 청구서 템플릿, 혹은 동적으로 생성된 보고서를 인쇄 가능한 PDF로 변환하려 할 때 이 문제에 부딪힙니다.  
@@ -250,8 +246,3 @@ Java에서 **HTML을 PDF로 생성**하는 데 필요한 모든 과정을 다루
 ![HTML에서 PDF 생성 다이어그램](https://example.com/images/create-pdf-from-html.png "HTML → PDF 변환 흐름을 보여주는 다이어그램 – create pdf from html")
 
 *이미지 대체 텍스트: create pdf from html*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

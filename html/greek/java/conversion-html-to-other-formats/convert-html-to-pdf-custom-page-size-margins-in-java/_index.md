@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PDF – Προσαρμοσμένο μέγε�
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF – Προσαρμοσμένο Μέγεθος Σελίδας & Περιθώρια σε Java
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε HTML σε PDF** και αναρωτηθήκατε πώς να ελέγξετε τις διαστάσεις της σελίδας; Σε αυτό το tutorial θα σας καθοδηγήσουμε βήμα‑βήμα μέσα από μια πλήρη, έτοιμη‑για‑εκτέλεση λύση που δείχνει πώς να **μετατρέψετε HTML σε PDF** με *προσαρμοσμένο μέγεθος σελίδας PDF*, πώς να **ορίσετε περιθώρια PDF**, και ακόμη πώς να **ορίσετε το πλάτος της σελίδας PDF** χρησιμοποιώντας το Aspose.HTML for Java.  
@@ -231,8 +227,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

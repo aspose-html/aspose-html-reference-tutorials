@@ -14,10 +14,6 @@ url: /zh/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 转 PNG 转换与 Aspose.HTML 消息处理程序（Java）
 
 ## HTML 转 PNG 转换简介
@@ -157,10 +153,3 @@ A: 代码适用于 Aspose.HTML for Java 22.10 及更高版本。
 **最后更新：** 2026-05-04  
 **测试环境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

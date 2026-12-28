@@ -22,10 +22,6 @@ title: HTML을 PDF로 변환 – Java에서 사용자 정의 페이지 크기 �
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환 – Java에서 사용자 정의 페이지 크기 및 여백
 
 HTML을 **PDF로 변환**해야 할 때 페이지 크기를 어떻게 제어할지 고민해 본 적 있나요? 이 튜토리얼에서는 **HTML을 PDF로 변환**하면서 *사용자 정의 PDF 페이지 크기*를 지정하고, **PDF 여백을 설정**하며, Aspose.HTML for Java를 사용해 **PDF 페이지 너비를 설정**하는 완전한 실행 가능한 솔루션을 단계별로 안내합니다.  
@@ -231,8 +227,3 @@ public class PdfConversionAdvanced {
 ```
 
 이 프로그램을 실행하면 지정한 정확한 치수와 여백을 가진 `output.pdf`가 생성되어
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

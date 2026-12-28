@@ -22,10 +22,6 @@ title: Come abilitare l'antialiasing – Renderizzare HTML in PNG con C#
 url: /it/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare l'Antialiasing – Renderizzare HTML in PNG con C#
 
 Ti sei mai chiesto **come abilitare l'antialiasing** quando trasformi una pagina web in un'immagine? Non sei l'unico: gli sviluppatori chiedono continuamente screenshot più nitidi, soprattutto quando l'output è un PNG che verrà mostrato su schermi ad alta DPI. La buona notizia è che con Aspose.Html basta impostare un singolo flag per ottenere bordi lisci senza ricorrere a trucchi di post‑processing delle immagini.
@@ -189,8 +185,3 @@ Abbiamo coperto tutto ciò che devi sapere per **come abilitare l'antialiasing**
 Se sei pronto per la prossima sfida, prova a **convertire html in immagine** in blocco, sperimenta con diversi formati di output, o integra questo codice in un'API web che fornisce screenshot su richiesta. Gli stessi principi valgono, e l'interruttore antialiasing manterrà i tuoi visual sempre professionali.
 
 Buon coding, e che i tuoi pixel siano sempre lisci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία PNG από HTML – Οδηγός βήμα‑βήμα
 url: /el/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από HTML – Πλήρης Οδηγός Rendering σε C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε PNG από HTML** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει καθαρά, anti‑aliased αποτελέσματα; Δεν είστε μόνοι. Σε πολλές αλυσίδες web‑to‑image το μεγαλύτερο πρόβλημα είναι να κάνετε το κείμενο και τα γραφικά να φαίνονται τόσο οξυμένα όσο στο πρόγραμμα περιήγησης.  
@@ -231,8 +227,3 @@ Now you have a solid, end‑to‑end solution to **create PNG from HTML** using 
 From this point you might experiment with higher DPI, transparent backgrounds, or batch‑processing dozens of HTML snippets. The same pattern applies whether you’re building a thumbnail service, a PDF generation pipeline, or a static site preview tool.
 
 Happy rendering, and feel free to drop a comment if you hit any snags! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

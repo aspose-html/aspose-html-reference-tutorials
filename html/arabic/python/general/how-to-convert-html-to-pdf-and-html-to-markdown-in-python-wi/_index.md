@@ -56,10 +56,6 @@ title: كيفية تحويل HTML إلى PDF وHTML إلى Markdown في باي�
 url: /ar/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-python-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF وHTML إلى Markdown في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PDF** بسرعة، يوضح لك هذا الدليل نهجًا نظيفًا ومبسطًا سطرًا واحدًا باستخدام Aspose.HTML للبايثون. في الوقت نفسه، سترى كيفية **تحويل HTML إلى Markdown** (html to markdown python) دون ترك علامات مائية. في نهاية البرنامج التعليمي ستحصل على سكريبت قابل لإعادة الاستخدام يتعامل مع عمق الموارد، يزيل علامة Aspose المائية الافتراضية، ويسمح لك باختيار الإخراج بين PDF وMarkdown ببضع أسطر من الشيفرة فقط.
@@ -277,8 +273,3 @@ Conversion completed: PDF and Markdown files generated.
 
 - [تحويل HTML إلى PDF في بايثون – دليل كامل مع تصدير إلى Markdown](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
 - [تحويل HTML إلى PDF في بايثون باستخدام محول Aspose HTML](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

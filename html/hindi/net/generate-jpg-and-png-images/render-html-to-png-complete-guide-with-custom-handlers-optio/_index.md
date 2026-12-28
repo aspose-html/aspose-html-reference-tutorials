@@ -42,10 +42,6 @@ title: HTML को PNG में रेंडर करें – कस्ट�
 url: /hi/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर करें – कस्टम हैंडलर्स और विकल्पों के साथ पूर्ण गाइड
 
 क्या आपको कभी **render HTML to PNG** करने की जरूरत पड़ी लेकिन आप नहीं जानते थे कि कौन से API कॉल्स करने हैं? आप अकेले नहीं हैं—कई डेवलपर्स को न्यूज़लेटर, थंबनेल, या PDF‑जैसे प्रीव्यू बनाते समय यह समस्या आती है। अच्छी खबर? कुछ ही C# लाइनों से आप **convert HTML to image** तुरंत कर सकते हैं, और आप *image rendering options* को समायोजित करके तेज़ परिणाम प्राप्त कर सकते हैं।
@@ -284,8 +280,3 @@ class Program
 - [HTML को PNG के रूप में रेंडर करने का तरीका – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML से PNG बनाना – पूर्ण C# रेंडरिंग गाइड](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

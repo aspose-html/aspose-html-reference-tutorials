@@ -42,10 +42,6 @@ title: Stel apparaat‑DPI in Aspose in Java – Complete Sandbox‑gids
 url: /nl/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Java Sandbox Tutorial
 
 Heb je je ooit afgevraagd hoe je **set device dpi aspose** kunt instellen tijdens het renderen van een webpagina in Java? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze willen dat de gerenderde pagina er precies uitziet als op een echt scherm—vooral wanneer DPI van belang is voor lay-outberekeningen.  
@@ -200,7 +196,6 @@ Als je ergens vastloopt, laat dan een reactie achter of raadpleeg de Aspose.HTML
 
 ![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
 
-
 ## What Should You Learn Next?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -208,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

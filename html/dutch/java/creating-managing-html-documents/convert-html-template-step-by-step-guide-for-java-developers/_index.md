@@ -66,10 +66,6 @@ title: HTML-sjabloon converter – stap‑voor‑stap gids voor Java‑ontwikkel
 url: /nl/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑sjabloon converteren – volledige gids voor Java‑ontwikkelaars
 
 Als je een **html‑sjabloon converteren** met dynamische gegevens moet, laat deze tutorial je precies zien hoe je dat in Java doet. Je leert **html genereren vanuit xml**, de XML‑bron aan een sjabloon koppelen en een betrouwbare **html‑naar‑html conversie** uitvoeren in slechts een paar regels code.
@@ -281,7 +277,6 @@ Vervolgens kun je verkennen:
 
 Experimenteer met verschillende sjablonen, grotere datasets en alternatieve uitvoerformaten — je nieuwe skillset zal elk scenario waarin statische HTML dynamische inhoud nodig heeft, stroomlijnen.
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -289,8 +284,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hoe HTML naar MHTML converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [HTML naar String converteren met Aspose.HTML voor Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

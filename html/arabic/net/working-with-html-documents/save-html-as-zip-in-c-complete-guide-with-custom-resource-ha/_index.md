@@ -20,10 +20,6 @@ title: حفظ HTML كملف ZIP في C# – دليل شامل مع معالج م
 url: /ar/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ HTML كملف ZIP في C# – دليل كامل مع معالج الموارد المخصص
 
 هل تساءلت يومًا كيف **تحفظ HTML كملف ZIP** في C# دون أن تزعج نفسك؟ لست الوحيد—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى شحن صفحة HTML مع الصور، CSS، أو ملفات JavaScript. الخبر السار؟ مع Aspose.HTML يمكنك القيام بذلك في بضع خطوات مرتبة، و**معالج الموارد المخصص** يجعل العملية سهلة.
@@ -229,8 +225,3 @@ dotnet run
 ### أفكار ختامية
 
 لقد رأيت للتو مدى سهولة **حفظ HTML كملف ZIP** في C# عندما تسمح لـ Aspose.HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

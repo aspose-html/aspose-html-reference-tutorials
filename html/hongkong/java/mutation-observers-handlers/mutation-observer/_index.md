@@ -58,10 +58,6 @@ url: /zh-hant/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 建立 HTML 文件（Java） – 進階 Mutation Observer
 
 ## 介紹
@@ -209,11 +205,3 @@ System.in.read();
 - [使用 DOM Mutation Observer 將元素附加至 Body（Aspose.HTML for Java）](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [在 Aspose.HTML for Java 中從字串建立 HTML 文件](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中處理文件載入事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

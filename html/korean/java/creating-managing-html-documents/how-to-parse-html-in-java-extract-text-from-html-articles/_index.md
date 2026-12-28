@@ -22,10 +22,6 @@ title: Java로 HTML 파싱하는 방법 – HTML 기사에서 텍스트 추출
 url: /ko/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 파싱하기 – HTML 기사에서 텍스트 추출
 
 데이터 파이프라인이나 빠른 콘텐츠 감사를 위해 원시 기사 텍스트가 필요할 때 **HTML을 파싱하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 HTML 파일을 읽고, 주요 기사를 추출하고, 이를 일반 텍스트로 변환하려고 할 때 계속해서 벽에 부딪칩니다.  
@@ -238,8 +234,3 @@ A: `getTextContent()`는 블록 레벨 요소(`<p>`, `<h1>`)에 대해 이미 �
 **read html file java**에 대해 더 궁금하거나 솔루션 확장이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 파싱 되세요! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

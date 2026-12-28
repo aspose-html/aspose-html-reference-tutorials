@@ -22,11 +22,6 @@ title: C#에서 HTML을 PNG로 만들기 – 단계별 가이드
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 만들기 – 완전 프로그래밍 튜토리얼
 
 .NET 애플리케이션에서 **HTML을 PNG로 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 웹 페이지를 이메일, 보고서, 썸네일용 비트맵으로 변환하려 할 때 이 문제에 부딪힙니다. 좋은 소식은 Aspose.HTML을 사용하면 몇 줄의 코드만으로 HTML을 PNG로 렌더링할 수 있으며, 고품질 안티앨리어싱 및 텍스트 힌팅을 지원하는 **HTML을 이미지로 변환** 기능도 얻을 수 있다는 것입니다.
@@ -188,8 +183,3 @@ class Program
 - **Save HTML as PNG** – 오버레이 그래픽을 위한 투명도 유지하기.  
 
 이 모든 변형은 동일한 핵심 코드를 기반으로 하므로 빠르게 적용할 수 있습니다. 외부 리소스 로드 실패나 메모리 급증 같은 문제가 발생하면 위의 엣지 케이스 표를 다시 참고하세요. 즐거운 렌더링 되시길 바라며, 여러분의 PNG가 언제나 픽셀 완벽하게 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

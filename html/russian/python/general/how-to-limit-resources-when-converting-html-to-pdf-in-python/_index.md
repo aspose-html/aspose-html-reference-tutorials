@@ -35,10 +35,6 @@ title: Как ограничить ресурсы при конвертации 
 url: /ru/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить ресурсы при конвертации HTML в PDF на Python
 
 Если вам нужно **ограничить ресурсы** во время преобразования HTML‑в‑PDF, это руководство предоставляет готовое решение, готовое к запуску. Настраивая обработку ресурсов, вы предотвращаете глубокое скачивание ссылок, загрузку больших изображений или бесконечное выполнение скриптов, что делает конвертацию быстрой и предсказуемой.
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

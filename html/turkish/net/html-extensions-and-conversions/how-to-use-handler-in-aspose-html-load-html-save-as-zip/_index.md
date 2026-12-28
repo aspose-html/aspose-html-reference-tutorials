@@ -22,10 +22,6 @@ title: Aspose.HTML'de işleyiciyi nasıl kullanılır – HTML'yi yükle, ZIP ol
 url: /tr/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML'de Handler Nasıl Kullanılır – HTML'i Yükle, ZIP Olarak Kaydet
 
 Bir .NET uygulamasında bir web sayfasını çekerken **handler nasıl kullanılır** diye merak ettiniz mi? Belki `HtmlDocument.Open` ile HTML'i aldınız, ama resimler, CSS ve fontlar bir anda kayboldu. Bu yaygın bir sorun—kaynaklar, Aspose.HTML'e ne yapması gerektiğini söylemediğiniz sürece kaybolur.  
@@ -175,8 +171,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **Diğer Aspose.HTML özelliklerini keşfedin:** PDF dönüşümü, DOM manipülasyonu veya başsız render.
 
 Belirli bir kullanım senaryosu hakkında sorularınız mı var—örneğin JavaScript'i korumak ya da kimlik doğrulamalı sayfaları işlemek? Aşağıya yorum bırakın; daha derine inmeye hazırım. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

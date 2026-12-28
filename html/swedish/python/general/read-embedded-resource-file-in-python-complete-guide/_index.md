@@ -73,10 +73,6 @@ title: Läs inbäddad resursfil i Python – Komplett guide
 url: /sv/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs inbäddad resursfil i Python – Komplett guide
 
 Har du någonsin behövt **read embedded resource file** i Python men varit osäker på vilken modul du ska använda? Du är inte ensam. Oavsett om du paketerar en licens, en bild eller en liten datafil i ditt wheel, kan det kännas som att lösa ett pussel att extrahera den resursen vid körning.  
@@ -313,8 +309,3 @@ Har du fler frågor om inbäddade resurser eller licensiering? Lämna en komment
 - [Applicera mättad licens i .NET med Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Läs in HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

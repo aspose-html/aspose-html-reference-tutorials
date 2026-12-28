@@ -58,10 +58,6 @@ url: /hu/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása karakterláncra az Aspose.HTML for Java használatával
 
 ## Bevezetés
@@ -190,18 +186,11 @@ A: Használd a `document.save("output.pdf")` vagy `document.save("output.png")` 
 ## Következtetés
 Megtanultad, hogyan **convert HTML to string**, hogyan kezelheted a belső HTML‑t a `setInnerHTML`‑nal, és hogyan kérheted le a külső HTML‑t a `getOuterHTML`‑nal az Aspose.HTML for Java‑ban. Ezek a képességek lehetővé teszik dinamikus webes tartalom építését, e‑mailek generálását vagy a HTML előfeldolgozását tárolás előtt – mind programozottan és hatékonyan. Következő lépésként fedezd fel a könyvtár konvertálási funkcióit, hogy egyetlen API‑hívással HTML‑t PDF‑vé, képpé vagy akár Word dokumentummá alakítsd.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [HTML dokumentumok létrehozása karakterláncból az Aspose.HTML for Java‑ban](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [HTML dokumentumok szerkesztése az Aspose.HTML for Java‑ban](/html/java/editing-html-documents/)
 - [HTML konvertálása PDF‑re Java‑ban – lépésről lépésre útmutató oldalmérettel](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

@@ -24,10 +24,6 @@ title: HTML'den PNG Oluştur – Tam C# Renderleme Kılavuzu
 url: /tr/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PNG Oluştur – Tam C# Render Rehberi  
 
 HTML'den **PNG oluşturmanız** gerektiğinde ama hangi kütüphaneyi seçeceğinizden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok geliştirici, raporlar, e‑postalar veya küçük resimler için bir web sayfasının piksel‑tam bir anlık görüntüsünü istediklerinde aynı sorunla karşılaşıyor.  
@@ -244,8 +240,3 @@ Bundan sonra keşfedebilecekleriniz:
 * Render sonrası su işareti veya kaplama ekleme.  
 
 Deneyin, ayarları özelleştirin ve kütüphanenin işi sizin yerinize yapmasına izin verin. Herhangi bir sorunla karşılaşırsanız yorum bırakın — iyi render'lar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

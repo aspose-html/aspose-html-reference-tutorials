@@ -48,10 +48,6 @@ title: 從 markdown 產生 html – Java 指南與 PDF 輸出
 url: /zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Markdown 產生 HTML – Java 指南與 PDF 輸出
 
 如果您需要在 Java 應用程式中 **generate html from markdown**，同時產生可列印的 PDF，您來對地方了。將 README、技術規格或部落格草稿轉換成可在瀏覽器顯示的網頁以及 PDF 文件，是文件化流程、CI/CD 報告與自動化發佈的常見需求。本教學將一步步帶您完成完整、可直接執行的解決方案，使用 Aspose.HTML for Java 讀取 `.md` 檔案、產生 `.html` 檔案，並再建立相對應的 `.pdf`。不需要外部腳本、命令列技巧——只要純 Java 程式碼，您即可在任何 Maven 或 Gradle 專案中使用。
@@ -276,11 +272,3 @@ A: 能。可建立 `POST /convert` 端點，接受 markdown 內容、執行 `Con
 - [How To Generate Pdf From Markdown In Java Step By Step Guide](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Pdf From Html In Java Complete Step By Step Guide](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

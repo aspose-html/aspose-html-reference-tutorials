@@ -67,10 +67,6 @@ url: /hu/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weboldal betöltése Java – HTML dokumentumok betöltése URL-ről az Aspose.HTML segítségével
 
 ## Bevezetés
@@ -206,14 +202,8 @@ A: The Aspose community forum provides fast assistance; visit it [here](https://
 **Tesztelve:** Aspose.HTML for Java 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML dokumentumok betöltése streamből az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

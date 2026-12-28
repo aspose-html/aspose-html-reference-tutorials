@@ -22,10 +22,6 @@ title: C#에서 HTML을 이미지로 만들기 – 단계별 가이드
 url: /ko/net/generate-jpg-and-png-images/create-image-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 이미지 만들기 – 완전 C# 튜토리얼
 
 HTML을 **이미지로 만들**어야 하는데, 어떤 라이브러리를 사용해야 할지 몰라 고민했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 작은 텍스트나 정밀한 레이아웃을 PNG로 렌더링하려다 흐릿한 결과를 얻는 경우가 많습니다. 좋은 소식은 Aspose.HTML을 사용하면 **HTML을 이미지로 렌더링**을 한 번의 깔끔한 호출만으로 처리할 수 있다는 것입니다—추가적인 번거로운 작업이 필요 없습니다.
@@ -216,8 +212,3 @@ A: 가능합니다. `ImageRenderingOptions`의 `PageNumber`와 `PageCount`를 �
 즐거운 코딩 되시고, 스크린샷이 언제나 픽셀‑완벽하길 바랍니다! 
 
 ![Create image from HTML example](C:/Temp/tiny_text_hinting.png "Create image from HTML output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

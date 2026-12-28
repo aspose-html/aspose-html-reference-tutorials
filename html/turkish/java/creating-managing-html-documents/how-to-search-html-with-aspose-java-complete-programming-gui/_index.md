@@ -32,10 +32,6 @@ title: Aspose Java ile HTML Nasıl Aranır – Tam Programlama Rehberi
 url: /tr/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Java ile HTML Arama – Tam Programlama Rehberi
 
 Hiç **HTML içinde belirli bir kelimeyi** özel bir ayrıştırıcı yazmadan aramayı düşündünüz mü? Tek başınıza değilsiniz—geliştiriciler büyük HTML dosyalarında metin bulmak için güvenilir bir yola sürekli ihtiyaç duyuyor; ister veri çıkarma, içerik doğrulama, ister otomatik test olsun. İyi haber, Aspose.HTML for Java bu görevi neredeyse zahmetsiz hâle getiriyor.
@@ -206,14 +202,8 @@ Bir sonraki adım için hazır mısınız? Çevreleyen paragrafı çıkarın, so
 
 Sorularınız varsa yorumlarda buluşalım—mutlu kodlamalar!
 
-
 ## İlgili Eğitimler
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

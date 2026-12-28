@@ -24,10 +24,6 @@ title: hur man frågar HTML i Java – ladda HTML, CSS‑väljare och extrahera 
 url: /sv/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man frågar html i Java – Fullständig handledning
 
 Har du någonsin undrat **hur man frågar html** från en lokal fil med ren Java? Kanske bygger du en pris‑övervakare, en innehållsscraper, eller bara behöver hämta kapitelrubriker från en e‑bok. Enligt min erfarenhet är det största hindret inte biblioteket – det är att lista ut rätt kombination av inläsning, urval och extrahering av data utan att dra i håret.  
@@ -184,8 +180,3 @@ Om du gillade den här genomgången, prova nästa steg:
 * **Combine with Selenium** för dynamiska sidor som kräver JavaScript‑exekvering.
 
 Lycka till med kodandet, och må dina HTML‑frågor alltid returnera den data du behöver!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

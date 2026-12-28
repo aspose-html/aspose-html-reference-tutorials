@@ -21,15 +21,6 @@ title: สกัดข้อความจาก HTML ด้วย Java – ค
 url: /th/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก HTML – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **ดึงข้อความจาก HTML** แต่ไม่แน่ใจว่าจะใช้ API ไหนไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนา Java หลายคนมองเห็น `<div>` ขนาดใหญ่และสงสัยว่าจะดึงคำที่อ่านได้อย่างไร โดยเฉพาะเมื่อเอกสารถูกแบ่งหน้า  
@@ -234,8 +225,3 @@ System.out.println(allText);
 ลองใช้งาน, ปรับตั้งค่า, และให้ข้อความที่เรนเดอร์ไหลเข้าสู่โปรเจกต์ต่อไปของคุณ  
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

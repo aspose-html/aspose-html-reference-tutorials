@@ -22,10 +22,6 @@ title: 'java html a pdf: Convertir HTML a PDF/A usando Aspose'
 url: /es/java/conversion-html-to-other-formats/java-html-to-pdf-convert-html-to-pdf-a-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – Guía Full‑stack para Convertir HTML a PDF/A
 
 ¿Alguna vez te has preguntado cómo **java html to pdf** sin buscar en interminables hilos de foros? No eres el único. La mayoría de los desarrolladores se topan con un obstáculo cuando necesitan un documento PDF/A‑2u que sea tanto archivable como visualmente idéntico a la página web original.  
@@ -202,8 +198,3 @@ Acabas de aprender **java html to pdf** de extremo a extremo, desde la configura
 ¿Próximos pasos? Prueba cambiar `PDF_A_2U` por `PDF_A_3B` si necesitas funciones PDF/A‑3 incrustadas, o experimenta con fuentes personalizadas llamando a `saveOptions.getFontEmbeddingMode().setEmbedAllFonts(true);`. El mismo patrón funciona para procesamiento por lotes, pipelines CI o micro‑servicios que expongan un endpoint “HTML → PDF/A”.
 
 ¿Tienes más preguntas sobre PDF/A, Aspose o el manejo de archivos en Java? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Lưu HTML dưới dạng ZIP trong C# – Hướng dẫn toàn diện v�
 url: /vi/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng ZIP trong C# – Hướng Dẫn Toàn Diện về Lưu Trữ Tùy Chỉnh
 
 Cần **lưu HTML dưới dạng ZIP** trong một ứng dụng .NET? Bạn không phải là người duy nhất gặp khó khăn này. Trong hướng dẫn này, chúng ta sẽ đi qua cách **lưu HTML dưới dạng ZIP** bằng cách triển khai một lớp lưu trữ tùy chỉnh nhỏ, kết nối nó với pipeline HTML‑to‑ZIP, và sử dụng `MemoryStream` để xử lý trong bộ nhớ.
@@ -283,8 +279,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

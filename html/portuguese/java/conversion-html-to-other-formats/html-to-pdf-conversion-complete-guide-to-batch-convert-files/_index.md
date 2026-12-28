@@ -25,10 +25,6 @@ title: Conversão de HTML para PDF – Guia Completo para Conversão em Lote de 
 url: /pt/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Tutorial Completo de Conversão em Lote
 
 Já precisou de **html to pdf conversion** para dezenas de arquivos e se perguntou se teria que executar um processo separado para cada um? Esse é um ponto de dor comum, especialmente quando o mesmo projeto também exige transformar gráficos SVG em imagens PNG ou converter e‑books em documentos Word. Neste guia vamos mostrar **como converter em lote** um conjunto misto de documentos com um único programa Java limpo.
@@ -252,8 +248,3 @@ Agora você tem um exemplo completo e pronto para produção que demonstra **htm
 Pronto para o próximo passo? Experimente adicionar marca d'água ao PDF, comprimir a saída PNG ou integrar este trabalho em lote a um microserviço Spring Boot. O mesmo padrão escala – basta continuar enfileirando trabalhos e deixar o motor de lote fazer o trabalho pesado.
 
 Se encontrar algum obstáculo ou tiver ideias para melhorias adicionais, sinta‑se à vontade para deixar um comentário abaixo. Boa codificação e aproveite a simplicidade da conversão em lote!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

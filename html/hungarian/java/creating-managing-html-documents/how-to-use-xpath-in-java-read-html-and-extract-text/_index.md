@@ -24,10 +24,6 @@ title: Hogyan használjuk az XPath-et Java-ban – HTML olvasása és szöveg ki
 url: /hu/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az XPath-et Java-ban – HTML olvasása és szöveg kinyerése
 
 Gondolkodtál már azon, **hogyan használjuk az xpath-et**, amikor egy HTML‑fájlt kell beolvasni Java‑ban? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor címeket, fejléceket vagy bármilyen más csomópontot szeretne kinyerni egy web‑generált oldalról. A jó hír? Néhány sor kóddal pontosan úgy tudod lekérdezni a DOM‑ot, ahogy egy böngészőben tennéd, majd kinyered a szükséges szöveget.
@@ -201,8 +197,3 @@ Most már tudod, **hogyan használjuk az xpath-et** Java‑ban HTML fájl olvas�
 A következő lépésként felfedezheted a **xpath select element java** lehetőségeket összetettebb lekérdezésekhez, vagy kombinálhatod ezt a megközelítést a **java extract element text** több csomópontra, hogy egy mini‑crawler‑t építs. A lehetőségek végtelenek, és a most írt kód megbízható építőkövet jelent majd.
 
 Van kérdésed az attribútumok, névterek vagy teljesítmény‑finomhangolás kezelésével kapcsolatban? Írj kommentet alul, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

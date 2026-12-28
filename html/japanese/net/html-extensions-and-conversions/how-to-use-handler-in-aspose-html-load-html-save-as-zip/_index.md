@@ -21,10 +21,6 @@ title: Aspose.HTMLでハンドラを使用する方法 – HTMLをロードし�
 url: /ja/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML でハンドラを使用する方法 – HTML をロードし、ZIP として保存
 
 Web ページを .NET アプリに取り込むときに **handler の使い方** を疑問に思ったことはありませんか？ `HtmlDocument.Open` を使って HTML は取得できても、画像や CSS、フォントがすべて消えてしまうことがあります。これはよくある問題で、Aspose.HTML にリソースの取り扱いを指示しない限り、リソースは失われてしまいます。
@@ -178,8 +174,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **その他の Aspose.HTML 機能を探る:** PDF 変換、DOM 操作、ヘッドレスレンダリング など。
 
 特定のユースケースについて質問がありますか？たとえば JavaScript を保持したり、認証が必要なページを処理したりする必要がある場合は、下にコメントを残してください。詳しく掘り下げてお答えします。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

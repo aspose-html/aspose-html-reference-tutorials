@@ -25,10 +25,6 @@ title: πώς να συμπιέσετε HTML σε C# – οδηγός προσα
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να συμπιέσετε html σε C# – οδηγός προσαρμοσμένου διαχειριστή πόρων
 
 Έχετε ποτέ αναρωτηθεί **πώς να συμπιέσετε html** απευθείας από τον κώδικα C# χωρίς να δημιουργήσετε αρχεία στο δίσκο πρώτα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν πρέπει να συσκευάσουν μια σελίδα HTML μαζί με το CSS, τις εικόνες και τις γραμματοσειρές της για διανομή εκτός σύνδεσης, και καταλήγουν να γράφουν ad‑hoc κώδικα αρχείου που γρήγορα γίνεται εφιάλτης συντήρησης.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Κοινές Παραλλαγές & Ακραίες Περιπτώσεις
 
 | Σενάριο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

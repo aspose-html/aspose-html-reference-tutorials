@@ -70,10 +70,6 @@ url: /cs/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsování JSON v Javě při načítání HTML – automatizace vyplňování formulářů
 
 V moderních Java back‑end službách často potřebujete **parsovat JSON v Javě** po programové interakci s webovou stránkou. Pomocí Aspose.HTML pro Java můžete načíst HTML dokument, vyplnit jeho `<form>` elementy, odeslat požadavek a poté **json parsing java** serverový JSON payload — vše bez headless prohlížeče. Tento tutoriál vás provede každým krokem, od načtení stránky po získání JSON odpovědi, takže můžete automatizaci formulářů vložit přímo do vašich Java aplikací.
@@ -223,11 +219,3 @@ A: Pro technickou podporu navštivte fórum Aspose.HTML **[Aspose.HTML support f
 - [Načíst HTML dokumenty z URL v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Zkontrolovat odeslání formuláře – úprava a odeslání HTML formuláře s Aspose.HTML pro Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

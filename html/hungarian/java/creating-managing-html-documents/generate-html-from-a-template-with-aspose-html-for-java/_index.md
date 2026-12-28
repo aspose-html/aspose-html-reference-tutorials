@@ -36,10 +36,6 @@ title: HTML generálása sablonból az Aspose.HTML for Java segítségével
 url: /hu/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML generálása sablonból az Aspose.HTML for Java segítségével
 
 Ha **HTML-t szeretnél generálni egy sablonból** egy Java alkalmazásban, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **konvertáld a sablont HTML-re** XML vagy JSON adatok betöltésével, a helyőrzők feltöltésével, és a végleges fájl mentésével – mindezt az Aspose.HTML for Java használatával.
@@ -262,8 +258,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Generate New HTML Documents using Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

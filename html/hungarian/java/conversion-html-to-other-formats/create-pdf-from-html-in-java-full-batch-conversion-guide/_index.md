@@ -24,10 +24,6 @@ title: PDF készítése HTML-ből Java-val – Teljes kötegelt konverziós útm
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből Java‑ban – Teljes kötegelt konverziós útmutató
 
 Valaha szükséged volt **PDF létrehozása HTML‑ből** menet közben, de nem tudtad, hogyan méretezheted? Nem vagy egyedül – a fejlesztők folyamatosan kérdezik, hogyan lehet egy mappában lévő weboldalakat kifinomult PDF‑ekké alakítani anélkül, hogy a CPU használat felrobbanna.  
@@ -242,8 +238,3 @@ Röviden:
 Készen állsz a következő lépésre? Próbálj meg egy parancssori argumentumot hozzáadni a párhuzamosság értékéhez, vagy integráld ezt egy Spring Boot REST végpontra, hogy a felhasználók HTML‑t tölthessenek fel és azonnal PDF‑et kapjanak. Továbbá felfedezheted a vízjelek vagy jelszóvédelem hozzáadását az Aspose.PDF‑vel – a te választásod.
 
 Boldog kódolást, és legyenek a PDF‑ek mindig pontosan úgy megjelenítve, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

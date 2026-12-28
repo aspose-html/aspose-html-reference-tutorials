@@ -58,10 +58,6 @@ url: /de/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benutzerdefinierten Handler Java mit Aspose.HTML hinzufügt
 
 ## Einführung
@@ -180,9 +176,3 @@ Durch das Befolgen dieser Schritte wissen Sie jetzt, **wie man benutzerdefiniert
 - [HTML mit URL in .NET laden mit Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Umgebungskonfiguration in .NET mit Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Stream‑Provider in .NET mit Aspose.HTML erstellen](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

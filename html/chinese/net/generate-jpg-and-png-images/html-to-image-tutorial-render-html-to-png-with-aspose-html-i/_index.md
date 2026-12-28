@@ -20,10 +20,6 @@ title: HTML转图片教程 – 使用 Aspose.HTML 在 C# 中将 HTML 渲染为 P
 url: /zh/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image 教程 – 使用 Aspose.HTML 将 HTML 渲染为 PNG
 
 是否曾经需要一个 **html to image 教程** 能够真正端到端运行？也许你已经构建了一个报表仪表盘，现在想要为邮件生成静态快照，或者为 CMS 生成缩略图。无论哪种情况，将 HTML 转换为 PNG 并非火箭科学——但你确实需要正确的步骤和一点代码。
@@ -237,8 +233,3 @@ Aspose.HTML 的渲染引擎 **不** 执行 JavaScript。对于动态内容，请
 **后续步骤：** 试验不同的 `TextOptions`（例如自定义网络字体），如果还需要 PDF 输出，可探索 `PdfRenderingOptions` 类，或将此逻辑集成到 ASP.NET Core 端点，实现即时截图。上述主题自然延伸 **render html to png** 工作流，帮助你更深入掌握 Aspose.HTML。
 
 祝编码愉快，愿你的图像始终渲染完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man eine XHTML-Datei in Java liest – XPath-Namespace-Beispiel
 url: /de/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XHTML-Datei in Java liest – XPath Namespace Beispiel
 
 Haben Sie jemals eine **XHTML-Datei lesen** und jeden Link daraus extrahieren müssen, aber der XML-Namespace hat Sie immer wieder gestört? Sie sind nicht der Einzige. In meiner täglichen Arbeit mit Web‑Scraping und Dokumentenverarbeitung ist das Auftreten des `xmlns`‑Attributs ein häufiges Hindernis – besonders wenn Sie nur eine schnelle Liste von `href`‑Werten wollen.  
@@ -251,8 +247,3 @@ Ab hier können Sie die Lösung erweitern – die URLs in einer Liste speichern,
 Viel Spaß beim Coden und lassen Sie sich von Namespaces nicht ausbremsen!  
 
 ![Diagramm, das zeigt, wie das Java‑Programm eine XHTML‑Datei liest, einen Namespace‑aware XPath anwendet und href‑Werte ausgibt – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "wie man xhtml-Datei liest")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

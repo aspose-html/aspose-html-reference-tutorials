@@ -21,10 +21,6 @@ title: Java에서 HTML 추출하기 – 텍스트 추출 및 단어 강조
 url: /ko/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 추출 – 텍스트 추출 및 단어 강조
 
 거대한 파일에서 **HTML을 추출하는 방법**을 고민해 본 적 있나요? 머리카락이 빠질 정도로 복잡할 수 있습니다. 특정 페이지에서 순수 텍스트를 추출하고, 용어가 등장하는 모든 위치를 표시한 뒤, 강조된 버전을 저장해야 할 때 그 과정은 마치 칼날을 저글링하는 듯합니다.  
@@ -201,8 +197,3 @@ public class TextDemo {
 우리는 Aspose.HTML for Java를 사용해 **HTML을 추출하는 방법**을 살펴보고, **HTML에서 텍스트를 추출하는 방법**, **HTML에서 단어를 강조하는 방법**, 그리고 **HTML을 검색하는 방법**을 단계별로 구현했습니다. 완전한 예제 코드를 통해 바로 복사·붙여넣기·실행할 수 있습니다.
 
 다음 단계는? 빨간 테두리를 다른 스타일로 바꾸어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mengaktifkan Antialiasing – Mengekspor Dokumen ke Gambar dengan C#
 url: /id/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Antialiasing – Mengekspor Dokumen ke Gambar dalam C#
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan antialiasing** saat mengubah dokumen menjadi gambar? Mungkin Anda mencoba pemanggilan cepat `Save` dan hasilnya terlihat bergerigi, terutama pada garis diagonal. Kabar baiknya, Anda tidak memerlukan ahli grafis—hanya beberapa baris C# dan opsi yang tepat.
@@ -217,8 +213,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi penambahan watermark, menyesuaikan D
 Selamat coding, dan nikmati gambar yang tajam dan antialias!
 
 ![PNG yang Dirender dengan antialiasing diaktifkan](output.png "PNG yang Dirender dengan antialiasing diaktifkan")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

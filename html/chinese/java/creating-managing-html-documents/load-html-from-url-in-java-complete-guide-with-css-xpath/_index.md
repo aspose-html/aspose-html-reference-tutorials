@@ -46,10 +46,6 @@ title: 在 Java 中从 URL 加载 HTML – 包含 CSS 与 XPath 的完整指南
 url: /zh/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 URL 加载 HTML – 完整指南（含 CSS 与 XPath）
 
 是否曾需要在 Java 应用中 **从 URL 加载 HTML** 并提取特定链接，却不想编写完整的网络爬虫？你并不孤单。无论是构建下载管理器、内容聚合器，还是仅仅对访问的页面感兴趣，能够获取页面、**使用 CSS 搜索 HTML**，然后 **统计 XPath 节点**，都是一项实用技能。
@@ -296,8 +292,3 @@ XPath found 3 nodes.
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

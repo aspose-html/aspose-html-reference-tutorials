@@ -51,10 +51,6 @@ tags:
 title: "Hur man kör JavaScript i Java med CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör javascript i java med CompletableFuture
 
 Att köra JavaScript inuti en Java‑applikation brukade innebära att blockera UI‑tråden eller starta en extern Node‑process. Idag kan du **run javascript in java** säkert och asynkront med bara några få rader kod. I den här handledningen kommer du att se hur du skapar en sandboxad `ScriptEngine`, lägger till en icke‑blockerande fördröjning och kopplar JavaScript‑promisen till en Java `CompletableFuture`. I slutet har du en kopiera‑och‑klistra‑mall som fungerar i alla Java‑projekt, från skrivbordsverktyg till mikrotjänster.
@@ -232,11 +228,3 @@ A: Ja. Använd `scriptEngine.put("myObject", javaObject)` före utvärdering; ob
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

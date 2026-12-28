@@ -61,10 +61,6 @@ title: HTML'den Belge Oluştur – Görsellerle HTML'yi Dışa Aktarma ve ZIP Ol
 url: /tr/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Belge Oluşturma – Tam Kılavuz
 
 Ever needed to **create document from HTML** but weren’t sure how to keep the images together? You’re not alone. In many web‑to‑document scenarios the images get lost, leaving a broken page that looks nothing like the original.  
@@ -306,8 +302,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C#'ta HTML'yi Zip'lemek – HTML'yi Zip Olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#'ta HTML Kaydetme – Özel Resource Handler Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

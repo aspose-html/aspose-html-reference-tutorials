@@ -59,10 +59,6 @@ title: 将HTML转换为Markdown – 步骤详解Python指南
 url: /zh/python/general/convert-html-to-markdown-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown – 完整 Python 教程
 
 是否曾经需要 **convert HTML to Markdown**，却一直遇到图片链接失效或格式混乱的问题？你并不孤单。许多开发者在将遗留的网页内容迁移到干净、受版本控制的 markdown 仓库时，都会碰到这道墙。
@@ -319,7 +315,6 @@ python convert_html_to_md.py
 
 祝转换愉快，保持 markdown 整洁！ 🚀
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，能够帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -327,8 +322,3 @@ python convert_html_to_md.py
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

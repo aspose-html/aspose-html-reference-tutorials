@@ -22,10 +22,6 @@ title: हेडलेस HTML रेंडरिंग के लिए यू�
 url: /hi/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडलेस HTML रेंडरिंग के लिए यूज़र एजेंट सेट करें – पूर्ण गाइड
 
 क्या आपको कभी साइट स्क्रैप करते समय **यूज़र एजेंट सेट** करने की जरूरत पड़ी लेकिन नहीं पता था कि यह रेंडर किए गए पेज को कैसे प्रभावित करता है? आप अकेले नहीं हैं। कई हेडलेस परिदृश्यों में सर्वर UA स्ट्रिंग के आधार पर भेजे जाने वाले HTML का निर्णय लेता है, इसलिए इसे सही सेट करना एक खाली पेज और वह सामग्री के बीच अंतर हो सकता है जिसकी आपको वास्तव में जरूरत है।  
@@ -192,8 +188,3 @@ Title: Example Domain
 अब, URL को ऐसी साइट से बदलें जो यूए स्ट्रिंग के आधार पर अलग कंटेंट देती है, या उच्च DPI मानों के साथ प्रयोग करें यह देखने के लिए कि CSS लेआउट कैसे बदलते हैं। आप लाइब्रेरी के `HTMLDocument.save` ओवरलोड्स को भी देख सकते हैं ताकि PDFs जेनरेट किए जा सकें—रेंडर किए गए पेजों को आर्काइव करने का एक और उपयोगी तरीका।
 
 कोडिंग का आनंद लें, और आपके स्क्रैपर अनदेखे रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

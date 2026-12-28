@@ -54,10 +54,6 @@ title: كيفية تحويل SVG إلى صورة نقطية في بايثون �
 url: /ar/python/general/how-to-rasterize-svg-in-python-convert-svg-to-png-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تُحوِّل SVG إلى صورة نقطية في بايثون – تحويل SVG إلى PNG بسهولة
 
 إذا كنت بحاجة إلى **how to rasterize svg** لتطبيق ويب، تقرير، أو بناء تلقائي، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية **convert svg to png** ببضع أسطر من بايثون فقط، وستحصل على صورة PNG واضحة يمكنك تخزينها أو تقديمها فورًا.
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 - [How to Rasterize SVG in Python – Complete Guide](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
 - [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Create SVG Document in Python – Convert SVG to PNG Guide](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

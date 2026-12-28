@@ -20,10 +20,6 @@ title: HTMLをPNGとしてレンダリングする方法 – ステップバイ�
 url: /ja/net/rendering-html-documents/how-to-render-html-as-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLをPNGにレンダリングする方法 – 完全なC#チュートリアル
 
 ヘッドレスブラウザを使わずに、**HTMLをレンダリングする方法**を直接画像ファイルに変換したことがありますか？ あなただけではありません。多くの開発者がサムネイル、メールプレビュー、またはWebコンテンツからPDFを生成する必要があり、最も手早い方法はサーバー側で**HTMLをPNGに変換**することです。  
@@ -218,8 +214,3 @@ namespace HtmlToPngDemo
 次のステップに進む準備はできましたか？ 異なる DPI 値で実験したり、出力形式を JPEG（`ImageFormat.Jpeg`）に切り替えたり、Aspose.PDF を使って PNG を直接 PDF に埋め込んだりしてみてください。各バリエーションは、ここで習得したコア原則に基づいています。
 
 このチュートリアルが役立ったと思ったら、シェアしたり、使用例をコメントで教えてくれたり、画像処理やドキュメント自動化に関する他のガイドをチェックしたりしてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

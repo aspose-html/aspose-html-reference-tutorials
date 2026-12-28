@@ -61,10 +61,6 @@ title: 在 Java 中创建 HTML 沙箱 – 完整的分步指南
 url: /zh/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建 HTML 沙箱 – 完整分步指南
 
 是否曾经需要在 Java 应用中 **创建 HTML 沙箱**，却不确定该如何阻止恶意脚本？你并不是唯一的困惑者。在现代以 Web 为中心的 Java 应用中，加载第三方 HTML 而不进行适当隔离是灾难的前兆。
@@ -262,8 +258,3 @@ Document loaded with CSP enforcement.
 - [使用 Aspose.HTML for Java 创建 PDF（沙箱版）](/html/english/java/configuring-environment/implement-sandboxing/)
 - [在 Aspose.HTML for Java 中创建空 HTML 文档](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

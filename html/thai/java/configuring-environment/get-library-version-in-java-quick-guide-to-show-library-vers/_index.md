@@ -51,10 +51,6 @@ title: วิธี java ดึงเวอร์ชันของ jar – ค�
 url: /th/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับเวอร์ชันของไลบรารีใน Java – คู่มือสั้นเพื่อแสดงเวอร์ชันของไลบรารี
 
 เคยต้องการ **get library version** ขณะดีบักแอป Java แล้วไม่แน่ใจว่าจะหาได้จากที่ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อการสร้างดูเหมือน “กล่องลับ”. ข่าวดีคือการดึงเวอร์ชันเป็นเรื่องง่าย—เพียงเรียกครั้งเดียวและคุณสามารถ **show library version** ได้โดยตรงในคอนโซลของคุณ. ในคู่มือนี้เราจะครอบคลุมวิธี **print library version java** สำหรับ Aspose.HTML เพื่อให้คุณไม่ต้องสงสัยว่า jar ใดกำลังทำงานอยู่.
@@ -251,10 +247,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [รับเวอร์ชันไลบรารีใน Java คู่มือสั้นเพื่อแสดงเวอร์ชันไลบรารี](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [อ่านไฟล์ ZIP Java – บทแนะนำ Aspose.HTML Message Handler](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [อ่านรายการ ZIP Java – ZIP Handler ใน Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

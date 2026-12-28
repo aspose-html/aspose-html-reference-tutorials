@@ -7,12 +7,6 @@ weight: 27
 url: /it/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e gestione di documenti HTML in Aspose.HTML per Java
 
 ## Introduzione
@@ -179,7 +173,6 @@ Impara a collegare dati a una tabella HTML e generare tabelle dinamiche in Java 
 ### [Converti modello HTML – guida passo‑a‑passo per sviluppatori Java](./convert-html-template-step-by-step-guide-for-java-developers/)
 Impara a convertire template HTML in Java con Aspose.HTML, seguendo una guida dettagliata passo‑a‑passo.
 
-
 ### [Come convertire un modello HTML in una pagina finale usando Java e Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Scopri come trasformare un modello HTML in una pagina finale con Java e Aspose.HTML, passo dopo passo.
 
@@ -191,9 +184,3 @@ Scopri come creare e salvare HTML in Java con Aspose.HTML, includendo come aggiu
 
 ### [Tutorial Java XPath: estrarre l'attributo src dell'immagine da un file HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Il tutorial Java XPath mostra come leggere un file HTML in Java, caricare un documento HTML in Java ed estrarre l'attributo src delle immagini in Java usando XPath. Include un esempio completo e eseguibile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

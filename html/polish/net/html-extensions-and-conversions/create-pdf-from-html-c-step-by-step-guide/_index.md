@@ -24,10 +24,6 @@ title: Tworzenie PDF z HTML – Przewodnik krok po kroku w C#
 url: /pl/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie PDF z HTML – Przewodnik krok po kroku w C#
 
 Kiedykolwiek potrzebowałeś **utworzyć PDF z HTML**, ale nie byłeś pewien, która biblioteka zapewni wyraźną typografię i pełną kontrolę nad wymiarami stron? Nie jesteś sam. W wielu przepływach od web‑do‑dokumentu największym problemem jest uzyskanie PDF‑a renderowanego dokładnie tak, jak widok w przeglądarce — szczególnie w systemie Linux, gdzie hinting może decydować o czytelności tekstu.  
@@ -187,8 +183,3 @@ Następnie możesz rozważyć dodanie nagłówków/stopki za pomocą CSS `@page`
 Masz pomysł na wariant? Podziel się nim w komentarzach lub otwórz pull request w gist‑ie na GitHub podanym poniżej. Szczęśliwego kodowania i ciesz się ostrymi PDF‑ami!  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

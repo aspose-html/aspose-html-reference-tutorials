@@ -37,10 +37,6 @@ title: HTML in ZIP mit Aspose.HTML speichern – vollständiger Leitfaden
 url: /de/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in ZIP speichern mit Aspose.HTML – vollständige Anleitung
 
 Wenn Sie **HTML in ZIP** schnell speichern müssen, zeigt Ihnen dieses Tutorial genau, wie Sie dies mit Aspose.HTML für .NET erledigen. Am Ende der ersten beiden Sätze verstehen Sie, wie ein **custom resource handler** Ihnen die Kontrolle darüber gibt, wo jede Ressource landet, sodass Sie **convert HTML to ZIP**, **save HTML as ZIP**, oder **create ZIP from HTML** können, und das mit nur wenigen Codezeilen.
@@ -251,8 +247,6 @@ Jetzt enthält das Archiv außerdem `README.txt`, was demonstriert, wie man **cr
 
 Unten finden Sie ein ein‑Datei‑Konsolenprogramm, das Sie kopieren, einfügen und ausführen können. Es enthält alle oben besprochenen Komponenten.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -260,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in C# speichert – Vollständiger Leitfaden mit einem benutzerdefinierten Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Wie man HTML in C# zippt – HTML in ZIP speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML als ZIP speichern – Vollständiges C#‑Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

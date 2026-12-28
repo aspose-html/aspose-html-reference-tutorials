@@ -55,10 +55,6 @@ url: /pt/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF com Aspose.HTML
 
 Se você precisa **converter HTML para PDF com Aspose.HTML** de forma rápida e confiável, está no lugar certo. Aspose.HTML oferece uma API poderosa e multiplataforma que não só transforma páginas HTML em PDFs perfeitos, mas também permite **renderizar HTML como imagem**, **gerar JPG a partir de HTML**, e ainda trabalhar com arquivos EPUB. Neste guia vamos percorrer os tutoriais mais úteis para .NET e Java, explicar por que esses recursos são importantes e mostrar onde encontrar o código exato que você precisa.
@@ -95,9 +91,8 @@ Converter HTML para PDF significa pegar uma página web — ou qualquer marcaç�
 - Conhecimento básico de HTML/CSS e da linguagem de desenvolvimento escolhida.
 
 ## Aspose.HTML para tutoriais .NET
-{{% alert color="primary" %}}
-Descubra tutoriais e exemplos abrangentes para aproveitar as capacidades do Aspose.HTML para .NET. Mergulhe em uma riqueza de recursos para liberar todo o potencial do Aspose.HTML e elevar suas habilidades de desenvolvimento .NET a novos patamares. Seja para analisar, manipular ou **converter HTML para PDF**, nossos tutoriais fornecem o conhecimento e a orientação necessários para que você se destaque em seus projetos.  
-{{% /alert %}}
+> [!NOTE]
+> Descubra tutoriais e exemplos abrangentes para aproveitar as capacidades do Aspose.HTML para .NET. Mergulhe em uma riqueza de recursos para liberar todo o potencial do Aspose.HTML e elevar suas habilidades de desenvolvimento .NET a novos patamares. Seja para analisar, manipular ou **converter HTML para PDF**, nossos tutoriais fornecem o conhecimento e a orientação necessários para que você se destaque em seus projetos.  
 
 Estes são links para alguns recursos úteis:
 
@@ -117,9 +112,8 @@ O tutorial “Renderização de Documentos HTML” mostra como chamar `HtmlRende
 Confira a seção “Extensões e Conversões HTML” – ela inclui código passo a passo para transformar pacotes EPUB em relatórios PDF ou em uma série de páginas PNG/JPG, cobrindo os cenários **convert epub to pdf** e **convert epub to image**.
 
 ## Aspose.HTML para tutoriais Java
-{{% alert color="primary" %}}
-Explore uma coleção abrangente de tutoriais sobre Aspose.HTML para Java, oferecendo orientações detalhadas e insights sobre os recursos versáteis desta poderosa biblioteca. Seja você um desenvolvedor que deseja personalizar margens de página HTML, implementar um DOM Mutation Observer, manipular Canvas HTML5, automatizar preenchimento de formulários HTML, ou dominar a arte de converter diversos formatos como EPUB para imagens e PDF, esses tutoriais fornecem instruções passo a passo e exemplos de código para aprimorar suas habilidades de processamento HTML. Liberte todo o potencial do Aspose.HTML para Java e simplifique suas tarefas de desenvolvimento web e conversão de documentos com facilidade.  
-{{% /alert %}}
+> [!NOTE]
+> Explore uma coleção abrangente de tutoriais sobre Aspose.HTML para Java, oferecendo orientações detalhadas e insights sobre os recursos versáteis desta poderosa biblioteca. Seja você um desenvolvedor que deseja personalizar margens de página HTML, implementar um DOM Mutation Observer, manipular Canvas HTML5, automatizar preenchimento de formulários HTML, ou dominar a arte de converter diversos formatos como EPUB para imagens e PDF, esses tutoriais fornecem instruções passo a passo e exemplos de código para aprimorar suas habilidades de processamento HTML. Liberte todo o potencial do Aspose.HTML para Java e simplifique suas tarefas de desenvolvimento web e conversão de documentos com facilidade.  
 
 Estes são links para alguns recursos úteis:
 
@@ -188,10 +182,3 @@ A: Uma licença comercial remove todas as limitações de avaliação e concede 
 **Última atualização:** 2026-08-28  
 **Testado com:** Aspose.HTML 24.11 for .NET & Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Vytvořte PNG ve vysokém rozlišení z HTML – Kompletní průvodce Jav
 url: /cs/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vysoce rozlišeného PNG z HTML – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit vysoce rozlišené png** obrázky přímo ze souboru HTML, aniž byste ztratili ostrost? Nejste v tom sami. Ať už generujete faktury, náhledy pro galerii nebo tisknutelné materiály, ostré PNG může udělat velký rozdíl.
@@ -290,8 +286,3 @@ Právě jsme probrali vše, co potřebujete k **vytvoření vysoce rozlišených
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: How to Create HTML with Styled Text – Complete C# Guide
 url: /net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create HTML with Styled Text – Complete C# Guide
 
 Ever wondered **how to create HTML** from C# without wrestling with string concatenation? You're not alone. In many projects you need to generate a small snippet of markup—maybe an email body or a dynamic report—while keeping the styling clean and maintainable. The good news? With Aspose.HTML you can do it programmatically, and you’ll see exactly **how to apply font** settings, **style text bold italic**, and **add paragraph element** without leaving your IDE.
@@ -233,8 +229,3 @@ Give it a try, tweak the font family, play with other `WebFontStyle` flags, and 
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="how to create html screenshot"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

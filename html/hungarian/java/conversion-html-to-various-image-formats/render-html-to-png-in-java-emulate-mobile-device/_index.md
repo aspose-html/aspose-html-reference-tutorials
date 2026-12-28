@@ -24,10 +24,6 @@ title: HTML renderelése PNG-be Java-ban – Mobil eszköz emulálása
 url: /hu/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-emulate-mobile-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-be Java‑ban – Mobil eszköz emulálása
 
 Valaha is szükséged volt **HTML PNG‑be renderelésére**, de nem tudtad, hogyan érhetsz el egy valódi mobil megjelenést? Nem vagy egyedül. Sok tesztelési folyamatban egy oldalt úgy kell pillanatképezni, mintha egy telefonon jelenne meg, és a programozott megoldás órákat takarít meg a kézi munka terén.  
@@ -175,8 +171,3 @@ public class SandboxRendering {
         sandbox.setViewportHeight(667);
         sandbox
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

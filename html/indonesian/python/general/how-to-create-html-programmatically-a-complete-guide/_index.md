@@ -36,10 +36,6 @@ title: Cara membuat HTML secara programatis – panduan lengkap
 url: /id/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat HTML Secara Programatis – Panduan Lengkap
 
 Jika Anda perlu **how to create html** dari awal, tutorial ini menunjukkan hal tersebut secara tepat. Anda juga akan menemukan **how to add body**, **how to insert paragraph**, **how to set text**, dan **how to append child** elemen menggunakan pustaka standar Python. Pada akhir panduan, Anda akan memiliki dokumen HTML lengkap yang dapat disimpan ke disk atau disematkan dalam respons web.
@@ -198,8 +194,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Membuat HTML dan Menambahkan Elemen Gaya CSS – Panduan Langkah‑per‑Langkah](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Menambahkan Child dalam Java DOM – Panduan Lengkap Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

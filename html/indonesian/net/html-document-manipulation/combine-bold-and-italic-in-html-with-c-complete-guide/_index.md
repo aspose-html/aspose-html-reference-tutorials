@@ -23,10 +23,6 @@ title: Menggabungkan Teks Tebal dan Miring di HTML dengan C# – Panduan Lengkap
 url: /id/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan Bold dan Italic dalam HTML dengan C# – Panduan Lengkap
 
 Pernah membutuhkan **menggabungkan bold dan italic** dalam potongan HTML tetapi tidak yakin cara melakukannya secara programatis? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat menghasilkan email atau laporan dinamis. Kabar baiknya, dengan beberapa baris C# dan pustaka Aspose.HTML Anda dapat menerapkan gaya font bold‑and‑italic pada dokumen apa pun dan kemudian **menyimpan HTML yang dimodifikasi** untuk penggunaan selanjutnya.
@@ -192,8 +188,3 @@ Anda kini tahu cara **menggabungkan bold dan italic** dalam dokumen HTML menggun
 Apa selanjutnya? Cobalah bereksperimen dengan nilai `WebFontStyle` lainnya—`Underline`, `StrikeThrough`, atau bahkan kelas CSS khusus—untuk memperluas kotak alat styling Anda. Anda juga dapat menjelajahi fitur penanganan gambar atau konversi PDF Aspose.HTML untuk mengubah dokumen ber‑gaya yang sama menjadi PDF secara langsung.
 
 Ada pertanyaan atau kasus edge yang rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan hozhatunk létre képet HTML-ből az Aspose.HTML használatával C
 url: /hu/net/generate-jpg-and-png-images/how-to-create-image-from-html-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre képet HTML-ből az Aspose.HTML használatával C#-ban
 
 Ha .NET alkalmazásban **képet kell létrehozni HTML-ből**, ez az útmutató bemutatja a pontos lépéseket az Aspose.HTML segítségével. Megtanulja, hogyan **renderelje a HTML-t képre**, hogyan válassza a PNG-t kimeneti formátumként, és hogyan szabályozza a kimeneti méreteket, hogy a kép pontosan úgy nézzen ki, ahogy elvárja.
@@ -220,8 +216,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléséhez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML‑kép oktató – HTML renderelése PNG‑re C#‑ban](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [PNG létrehozása HTML‑ből Aspose.Html‑al – Lépésről‑lépésre útmutató](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

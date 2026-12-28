@@ -56,10 +56,6 @@ title: Python에서 HTML 요소 ID 가져오기 – 완전 가이드
 url: /ko/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML 요소 ID 가져오기 – 완전 가이드
 
 Python에서 **HTML 요소 ID를 가져와야** 했지만 원시 바이트를 문서로 로드하는 방법을 몰랐던 적이 있나요? 이 튜토리얼에서는 Aspose.HTML 라이브러리를 사용하여 **바이트를 HTML로 변환**, **ID로 요소를 검색**, 그리고 **HTML 요소를 표시**하는 방법을 보여드립니다.  
@@ -252,8 +248,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [DOM Mutation Observer를 사용한 Aspose.HTML for Java로 Body에 요소 추가](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Java에서 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java에서 Aspose.HTML을 사용해 HTML을 JPEG로 변환하는 방법](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

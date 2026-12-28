@@ -28,10 +28,6 @@ title: Hogyan csomagolj HTML-t DOCX-ből – Teljes C# útmutató
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ZIP-eljük a HTML-t DOCX-ből – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan zip-eljük a html-t**, amit egy Word dokumentumból generálsz? Lehet, hogy egyetlen archívumra van szükséged, amit elküldhetsz egy ügyfélnek vagy a felhőbe tárolhatsz, és nem szeretnél egy mappát tele laza fájlokkal. Ebben az útmutatóban végigvezetünk a .docx fájl HTML‑re konvertálásán, az eredmény ZIP‑be csomagolásán, majd ugyanannak a dokumentumnak a PNG képre renderelésén egy egyedi mérettel és félkövér szöveggel. Útközben kitérünk a *convert docx to html*, *set image size*, *export word to png* és a *how to set bold font* témákra – mindezt egy koherens példában.
@@ -291,8 +287,3 @@ Természetesen. Az Aspose.Words platform‑független; csak győződj meg róla,
 | `OutOfMemoryException` PNG renderelés közben | Nagyon nagy dokumentum vagy hatalmas képméret | Csökkentsd a `Width`/`Height` értékeket, vagy renderelj oldalanként (`ImageRenderer.Render(pageIndex)`). |
 | A ZIP üres `document_files` mappát tartalmaz | `MyResourceHandler` más fájlnevet adott vissza vagy kivételt dobott | Győződj meg róla, hogy a `ResourceSaving` nem szakítja meg a mentést (`args.Cancel = false`). |
 | A szöveg nem félkövér a PNG-ben | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

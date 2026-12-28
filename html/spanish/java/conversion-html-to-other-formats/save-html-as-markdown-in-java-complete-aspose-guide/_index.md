@@ -74,10 +74,6 @@ title: Guardar HTML como Markdown en Java – Guía completa de Aspose
 url: /es/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar HTML como Markdown en Java – Guía Completa de Aspose
 
 ¿Alguna vez te has preguntado cómo **guardar HTML como markdown** sin volverte loco? No eres el único. Ya sea que estés migrando un blog, respaldando documentación, o simplemente necesites una copia limpia de Markdown para control de versiones, convertir HTML a Markdown puede sentirse como descifrar un lenguaje secreto.  
@@ -265,7 +261,6 @@ Te hemos mostrado **cómo guardar HTML como markdown** usando Aspose.HTML para J
 
 ![Diagrama que muestra HTML → Aspose.HTML → Markdown con sabor GitHub](https://example.com/diagram.png "flujo de trabajo para guardar html como markdown")
 
-
 ## ¿Qué Deberías Aprender Después?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -273,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

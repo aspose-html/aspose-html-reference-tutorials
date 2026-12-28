@@ -47,10 +47,6 @@ title: Chuyển đổi HTML sang PDF trong Python – hướng dẫn lập trìn
 url: /vi/python/general/convert-html-to-pdf-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Python – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **chuyển đổi HTML sang PDF** trong một dự án Python, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Chúng tôi sẽ hướng dẫn cài đặt thư viện viewer, cấu hình **html to pdf options**, và cuối cùng **save HTML as PDF** chỉ với vài dòng mã.
@@ -206,8 +202,3 @@ Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ và x
 - [Cách Chuyển Đổi HTML Sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Chuyển Đổi HTML Sang PDF Java – Cấu Hình Môi Trường trong Aspose.HTML](/html/english/java/configuring-environment/)
 - [Chuyển Đổi HTML Sang PDF – Thực Thi Yêu Cầu Web trong Aspose.HTML cho Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: 如何在 HTML 轉 Markdown 的轉換中嵌入圖片
 url: /zh-hant/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML‑to‑Markdown 轉換中嵌入圖片
 
 有沒有想過在需要將網頁轉換成乾淨的 Markdown 時，**如何嵌入圖片**？你並不是唯一有此疑問的人。許多開發者在生成的 Markdown 中只看到斷裂的圖片連結，而不是實際的圖片時，常常卡住。  
@@ -178,8 +174,6 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 
 以下是完整、獨立的腳本，包含所有討論過的步驟。請將 `YOUR_DIRECTORY` 替換為實際存放 HTML 檔案的資料夾路徑。
 
-
-
 ## 接下來你可以學什麼？
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
@@ -187,8 +181,3 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 - [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [在 Aspose.HTML for Java 中轉換 HTML 為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

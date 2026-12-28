@@ -75,10 +75,6 @@ title: Aspose HTML'den PDF'ye Dönüşümde Antialiasing'i Nasıl Etkinleştirir
 url: /tr/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML'den PDF'ye Dönüşümde Antialiasing Nasıl Etkinleştirilir (C#)
 
 Hiç **HTML'yi PDF'ye dönüştürürken antialiasing'i nasıl etkinleştireceğinizi** merak ettiniz mi? Linux sunucusunda ya da yüksek DPI'lı bir iş istasyonunda? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede varsayılan metin pikselli görünür, özellikle çıktı modern ekranlarda görüntülendiğinde.  
@@ -269,14 +265,8 @@ Aspose HTML'den PDF'ye dönüşüm hattında **antialiasing'i nasıl etkinleşti
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Aspose.HTML ile HTML'den PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML ile HTML‑to‑PDF Java için Fontları Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

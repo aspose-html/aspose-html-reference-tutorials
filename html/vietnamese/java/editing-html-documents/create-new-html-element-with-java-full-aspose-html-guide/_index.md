@@ -24,10 +24,6 @@ title: Tạo phần tử HTML mới bằng Java – Hướng dẫn đầy đủ 
 url: /vi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử html mới với Java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách tạo phần tử html mới** từ Java mà không phải vật lộn với các trình phân tích cấp thấp? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **chỉnh sửa html với java** ngay lập tức—như tạo mẫu email, tạo báo cáo động, hoặc chỉnh sửa nội dung đơn giản. Trong hướng dẫn này, chúng ta sẽ tải một tệp HTML, chèn một thẻ `<p>` mới, và lưu kết quả, tất cả đều sử dụng Aspose.HTML cho Java.
@@ -209,8 +205,3 @@ Bước tiếp theo? Hãy thử tải một tài liệu HTML từ URL, thao tác
 Có thêm câu hỏi? Để lại bình luận, thử nghiệm với mã, và chúc bạn lập trình vui vẻ! 
 
 ![create new html element example](image.png "Screenshot showing a new paragraph added to the HTML page – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

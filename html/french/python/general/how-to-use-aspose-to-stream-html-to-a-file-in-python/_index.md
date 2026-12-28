@@ -50,10 +50,6 @@ title: Comment utiliser Aspose pour diffuser du HTML vers un fichier en Python
 url: /fr/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose pour diffuser du HTML vers un fichier en Python
 
 Si vous devez **how to use aspose** pour gérer de gros fichiers HTML, la diffusion du résultat est l'approche la plus efficace en mémoire. Dans ce tutoriel, vous verrez comment diffuser du HTML vers un fichier, convertir le flux HTML en un document enregistré, et éviter de charger l'intégralité du balisage en RAM.
@@ -195,8 +191,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment activer la diffusion dans Aspose HTML pour Python – Guide complet](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Comment utiliser SaveOptions dans Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [Comment charger une licence dans Aspose.HTML Python – Guide complet étape par étape](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

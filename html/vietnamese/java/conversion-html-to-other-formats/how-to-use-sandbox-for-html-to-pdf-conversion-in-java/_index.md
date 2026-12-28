@@ -22,10 +22,6 @@ title: Cách sử dụng Sandbox để chuyển đổi HTML sang PDF trong Java
 url: /vi/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Sandbox để Chuyển Đổi HTML‑to‑PDF trong Java
 
 Bạn đã bao giờ tự hỏi **cách sử dụng sandbox** khi chuyển các trang web thành tệp PDF chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển Java gặp khó khăn khi các quy tắc CSS @media bỏ qua kích thước chúng đã thiết lập, hoặc khi một trang web từ xa chặn user‑agent mặc định. Tin tốt? Sandbox cung cấp cho bạn một môi trường kiểm soát, nơi bạn chỉ định kích thước màn hình, DPI và thậm chí múi giờ, đảm bảo PDF được tạo ra trông chính xác như bạn mong đợi.
@@ -186,8 +182,3 @@ public class SandboxTutorial {
 - **Convert HTML to PDF** một cách an toàn, không gây ảnh hưởng phụ từ hệ điều hành máy chủ.  
 - **Generate PDF from HTML** với một chuỗi **set user agent** tùy chỉnh cho các trang web kiểm soát nội dung.  
 - Xử lý các trường hợp cạnh như thiếu phông chữ, Java  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

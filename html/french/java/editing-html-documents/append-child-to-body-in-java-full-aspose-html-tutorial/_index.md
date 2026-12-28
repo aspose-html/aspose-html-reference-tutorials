@@ -24,10 +24,6 @@ title: Ajouter un enfant au corps en Java – Tutoriel complet Aspose.HTML
 url: /fr/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ajouter un enfant au corps en Java – Guide complet Aspose.HTML
 
 Vous avez déjà eu besoin **d’ajouter un enfant au corps** d’un fichier HTML en travaillant avec Java, mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul. De nombreux développeurs rencontrent le même problème lorsqu’ils veulent **ajouter un paragraphe au html** à la volée, notamment avec des modèles d’e‑mail ou des pages web dynamiques.
@@ -188,8 +184,3 @@ Nous avons commencé avec un fichier HTML simple, **ajouté un enfant au corps**
 Si vous avez suivi le guide, vous disposez maintenant d’une base solide pour la génération dynamique de HTML en Java. N’hésitez pas à ajuster l’exemple, le combiner avec d’autres bibliothèques, ou l’intégrer à un service web plus vaste. Le ciel est la limite.
 
 Bon codage, et que vos manipulations DOM soient toujours fluides !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

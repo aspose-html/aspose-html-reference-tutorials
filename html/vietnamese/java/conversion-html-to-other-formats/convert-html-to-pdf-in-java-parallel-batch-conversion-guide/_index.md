@@ -32,10 +32,6 @@ title: Chuyển đổi HTML sang PDF trong Java – Hướng dẫn chuyển đ�
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – Hướng dẫn Chuyển đổi Hàng loạt Song song
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PDF** nhưng cảm thấy quá trình quá chậm khi xử lý hàng chục tệp? Bạn không đơn độc. Trong nhiều dự án doanh nghiệp, việc biến một đống các trang web thành tài liệu có thể in được có thể trở thành nút thắt—đặc biệt khi quá trình chuyển đổi chạy trên một luồng duy nhất.
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và xây dựng trên các
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

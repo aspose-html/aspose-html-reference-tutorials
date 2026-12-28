@@ -57,10 +57,6 @@ title: Как использовать Aspose для конвертации HTML
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose для конвертации HTML в PDF на Java
 
 Когда‑нибудь вам нужно было **конвертировать HTML в PDF** в Java‑приложении, но вы не знали, с чего начать? **Как использовать Aspose** для этой задачи просто: библиотека обрабатывает HTML, CSS и SVG, позволяет встраивать шрифты и может создавать файлы, соответствующие PDF/A‑2b, всего за несколько строк кода. К концу этого руководства у вас будет готовая к запуску программа и набор рекомендаций, которые можно использовать в любом Java‑проекте.
@@ -239,10 +235,3 @@ A: Да. Бесплатная пробная версия подходит дл�
 - [Конвертация HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Как использовать Aspose.HTML для настройки шрифтов для HTML‑to‑PDF Java](/html/java/configuring-environment/configure-fonts/)
 - [Как конвертировать HTML в PDF Java – Использование Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

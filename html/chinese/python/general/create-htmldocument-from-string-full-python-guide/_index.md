@@ -48,10 +48,6 @@ title: 从字符串创建 HTMLDocument – 完整 Python 指南
 url: /zh/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从字符串创建 HTMLDocument – 完整 Python 教程
 
 有没有想过如何 **create HTMLDocument from string** 而不先触碰文件系统？在许多自动化脚本中，你会收到原始 HTML —— 可能来自 API 或模板引擎 —— 并且需要把它当作真实的文档来处理。好消息是，你可以直接从该字符串生成一个 `HTMLDocument` 对象，**inline SVG in HTML**，然后一次调用即可保存所有内容。
@@ -249,8 +245,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
 - [在 Aspose.HTML for Java 中创建和管理 SVG 文档](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: java 11 httpclient authenticator – Hướng dẫn toàn diện về cá
 url: /vi/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – Hướng Dẫn Toàn Diện về Yêu Cầu Bảo Mật
 
 Bạn đã bao giờ cần một **java 11 httpclient authenticator** để lấy dữ liệu từ một API được bảo vệ chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi một yêu cầu GET đơn giản trở thành lỗi 401 vì máy chủ yêu cầu Basic Auth. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách thiết lập basic auth java** bằng cách sử dụng `HttpClient` hiện đại đi kèm với Java 11, và chúng tôi sẽ kết nối nó với Aspose.HTML để bạn có thể tải tài liệu HTML từ xa một cách dễ dàng.
@@ -219,8 +215,3 @@ Từ đây bạn có thể:
 - Triển khai logic làm mới token cho các endpoint bảo vệ bằng OAuth.
 
 Hãy thử nghiệm, điều chỉnh thông tin xác thực, và xem cách mã Java 11 của bạn có thể giao tiếp với các dịch vụ bảo mật một cách dễ dàng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

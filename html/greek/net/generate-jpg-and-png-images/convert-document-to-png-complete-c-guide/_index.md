@@ -24,10 +24,6 @@ title: Μετατροπή Εγγράφου σε PNG – Πλήρης Οδηγό�
 url: /el/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εγγράφου σε PNG – Πλήρης Οδηγός C# 
 
 Έχετε ποτέ χρειαστεί να **convert document to PNG** αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις παρέχουν ένα καθαρό, σωστά διαστασιοποιημένο αποτέλεσμα; Δεν είστε μόνοι. Σε πολλά έργα—αναφορές, μικρογραφίες ή προεπισκοπήσεις ιστού—η σωστή διάσταση και ποιότητα της εικόνας είναι κρίσιμη, και ο κώδικας παρακάτω δείχνει ακριβώς πώς να το κάνετε.
@@ -235,8 +231,3 @@ class ConvertToPngDemo
 Τώρα ξέρετε πώς να **convert document to PNG** σε C# ενώ ρυθμίζετε ακριβώς **set image dimensions**, **adjust image quality**, και **save rendered image** αποδοτικά. Είτε δημιουργείτε μια μοναδική μικρογραφία είτε μια πλήρη γκαλερί σελίδων, το μοτίβο που παρουσιάζεται εδώ σας δίνει πλήρη έλεγχο του αποτελέσματος.
 
 Next steps? Try swapping `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

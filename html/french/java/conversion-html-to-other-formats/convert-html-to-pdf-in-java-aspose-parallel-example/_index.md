@@ -23,10 +23,6 @@ title: Conversion de HTML en PDF en Java – Exemple parallèle Aspose
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-aspose-parallel-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF en Java – Exemple parallèle Aspose
 
 Vous avez déjà eu besoin de **convertir HTML en PDF** à la volée mais vous vous êtes inquiété des goulets d'étranglement de performance ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils traitent par lots des rapports web, des factures ou des pages de site statiques. La bonne nouvelle, c'est qu'avec Aspose HTML for Java vous pouvez créer un petit pool de threads et faire convertir des dizaines de documents en PDF en parallèle, le tout en quelques lignes de code.
@@ -276,8 +272,3 @@ Nous venons de démontrer une méthode propre et prête pour la production afin 
 Prêt pour le niveau suivant ? Essayez :
 
 - Ajouter un **progress listener**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

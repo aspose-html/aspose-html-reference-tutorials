@@ -58,10 +58,6 @@ url: /hu/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szűrjünk HTML-t egy egyedi séma szűrővel (Java)
 
 ## Bevezetés
@@ -201,11 +197,3 @@ A: Lépjen kapcsolatba a [Aspose támogatási fórumon](https://forum.aspose.com
 - [Egyedi séma szűrő és üzenetkezelés az Aspose.HTML for Java-ban](/html/java/custom-schema-message-handling/)
 - [Hogyan hozzunk létre egyedi séma kezelőt az Aspose.HTML for Java-val](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Üzenetkezelés és hálózat az Aspose.HTML for Java-ban](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

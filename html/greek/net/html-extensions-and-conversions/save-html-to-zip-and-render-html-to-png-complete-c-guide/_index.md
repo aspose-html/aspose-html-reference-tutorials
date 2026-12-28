@@ -24,10 +24,6 @@ title: Αποθήκευση HTML σε ZIP και Απόδοση HTML σε PNG �
 url: /el/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML σε ZIP και Απόδοση HTML σε PNG – Πλήρης Οδηγός C#  
 
 Έχετε ποτέ χρειαστεί να **save HTML to ZIP** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τη διαδικασία εξ ολοκλήρου στη μνήμη και να καταλήξετε με ένα καλοσχηματισμένο αρχείο; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν αυτό το πρόβλημα όταν προσπαθούν να συσκευάσουν web‑assets χωρίς να αγγίξουν το δίσκο δύο φορές.  
@@ -263,8 +259,3 @@ All operations completed. Verify the ZIP and PNG files.
 | **Μπορώ να προσθέσω πολλαπλά αρχεία HTML στο ίδιο ZIP;** | Απόλυτα. Απλώς δημιουργήστε πρόσθετα στιγμιότυπα `HTMLDocument` και καλέστε `Save(zipHandler)` για το καθένα. Κάθε κλήση δημιουργεί μια νέα καταχώρηση με το αρχικό όνομα αρχείου του εγγράφου. |
 | **Τι γίνεται αν το HTML μου αναφέρει εξωτερικές εικόνες;** | Βεβαιωθείτε ότι αυτές οι εικόνες είναι προσβάσιμες μέσω σχετικών διαδρομών και ότι τις αντιγράφετε στο zip πριν την απόδοση, ή ενσωματώστε τις ως base‑64 data URIs. |
 | **Είναι η κλάση `Font` cross‑platform;** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

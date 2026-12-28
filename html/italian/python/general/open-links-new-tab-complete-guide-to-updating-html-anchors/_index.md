@@ -49,10 +49,6 @@ title: Apri i link in una nuova scheda – Guida completa all'aggiornamento dell
 url: /it/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Links New Tab – Complete Guide to Updating HTML Anchors
 
 Ti è mai capitato di dover **open links new tab** su una pagina HTML statica ma non sapevi da dove cominciare? Non sei solo. Molti sviluppatori incontrano questo ostacolo quando puliscono siti legacy o aggiungono miglioramenti di accessibilità. In questo tutorial vedremo una soluzione pratica che **adds target blank**, **changes link target**, e salva in modo sicuro **saves modified html**—tutto con poche righe di Python.
@@ -268,8 +264,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

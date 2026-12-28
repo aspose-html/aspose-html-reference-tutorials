@@ -54,10 +54,6 @@ title: Spara HTML som ZIP med en anpassad resurshanterare i C#
 url: /sv/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara HTML som ZIP med en anpassad resurshanterare i C#
 
 Om du behöver **spara HTML som ZIP** samtidigt som du styr hur länkade resurser lagras, ger den här guiden en komplett lösning. Du kommer att lära dig hur du skapar en anpassad resurshanterare, konfigurerar Aspose.HTML‑s spara‑alternativ och genererar ett portabelt ZIP‑arkiv som innehåller HTML‑filen och dess tillgångar.
@@ -305,17 +301,10 @@ Härifrån kan du:
 
 Experimentera med olika strömtyper, komprimeringsnivåer och mappstrukturer för att passa ditt projekts krav. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

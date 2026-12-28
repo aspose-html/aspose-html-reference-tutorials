@@ -59,10 +59,6 @@ title: Penangan Sumber Daya Kustom di C# – Cara Membuat ZIP dari HTML
 url: /id/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler in C# – How to Create ZIP of HTML
 
 Pernah bertanya-tanya bagaimana cara membuat **custom resource handler** yang mengubah dokumen HTML menjadi file ZIP yang rapi? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus mengemas halaman HTML bersama CSS, gambar, dan skripnya untuk penggunaan offline. Kabar baiknya? Dengan Aspose.HTML Anda dapat melakukannya hanya dengan beberapa baris kode C#—dan Anda mendapatkan kontrol penuh atas tempat setiap sumber daya disimpan.
@@ -303,8 +299,3 @@ Tutorial berikutnya membahas topik‑topik terkait yang memperluas teknik yang d
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)  
 - [Membuat HTML dari String di C# – Panduan Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)  
 - [Cara Meng‑ZIP HTML di C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

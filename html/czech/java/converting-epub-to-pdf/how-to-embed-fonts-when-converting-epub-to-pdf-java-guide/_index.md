@@ -24,10 +24,6 @@ title: Jak vložit písma při převodu EPUB do PDF – Java průvodce
 url: /cs/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při převodu EPUB na PDF – průvodce pro Java
 
 Už jste se někdy zamysleli **jak vložit písma**, když potřebujete převést soubor EPUB na vylepšený PDF? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy výsledné PDF vypadá jako výchozí systémové písmo místo krásné typografie původní e‑knihy.  
@@ -201,8 +197,3 @@ Další kroky, které můžete zkusit:
 - Experimentování s různými hodnotami okrajů pro konkrétní velikosti stránek (`set pdf margins` podle cílové tiskárny).  
 
 Neváhejte upravit kód, vyzkoušet různá písma nebo kombinovat s dalšími funkcemi Aspose, jako je šifrování PDF. Šťastné programování a ať vaše PDF vždy zachovají dokonalou typografii!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

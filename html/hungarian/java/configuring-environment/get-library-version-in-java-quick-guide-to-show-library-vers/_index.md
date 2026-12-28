@@ -51,10 +51,6 @@ title: Hogyan lehet Java-ban lekérni a JAR verziót – gyors útmutató
 url: /hu/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvtár verzió lekérése Java-ban – gyors útmutató a könyvtár verzió megjelenítéséhez
 
 Valaha szükséged volt **get library version**-re egy Java alkalmazás hibakeresése közben, és nem tudtad, hol keresd? Nem vagy egyedül; sok fejlesztő ütközik ebbe a helyzetbe, amikor a build „rejtélyes dobozban” érzi magát. A jó hír, hogy a verzió lekérése gyerekjáték – csak egy hívás, és **show library version**-t közvetlenül a konzolban jelenítheted meg. Ebben az útmutatóban azt is bemutatjuk, hogyan **print library version java** az Aspose.HTML-hez, így soha többé nem fogsz azon tűnődni, melyik jar-t futtatod valójában.
@@ -257,10 +253,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Könyvtár verzió lekérése Java-ban – gyors útmutató a könyvtár verzió megjelenítéséhez](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [ZIP fájl olvasása Java – Aspose.HTML üzenetkezelő tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [ZIP bejegyzés olvasása Java – ZIP kezelő az Aspose.HTML-ben](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

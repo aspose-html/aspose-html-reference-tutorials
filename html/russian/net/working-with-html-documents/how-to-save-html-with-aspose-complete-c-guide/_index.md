@@ -22,10 +22,6 @@ title: Как сохранить HTML с помощью Aspose – Полное
 url: /ru/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML с помощью Aspose – Полное руководство на C#
 
 **Как сохранить HTML** — это распространённая задача, когда нужно заархивировать веб‑страницу, передать её в другой сервис или просто проанализировать её ресурсы офлайн. Задумывались ли вы, как загрузить HTML по URL, использовать Aspose и записать HTML в поток без создания временных файлов? В этом руководстве мы пройдём практическое, сквозное решение, которое делает именно это.
@@ -244,8 +240,3 @@ class Program
 ## Подведение итогов
 
 Мы только что продемонстрировали **how to save HTML** с помощью мощного API Aspose, рассмотрели нюансы **loading html from url**, объяснили **how to use Aspose** для обработки ресурсов и показали чистый способ **write HTML to stream**. Подход лёгкий, не требует временных файлов и может быть адаптирован для облачных функций, фоновых задач,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

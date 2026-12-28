@@ -24,10 +24,6 @@ title: Crea HTML da stringa in C# – Guida al gestore di risorse personalizzato
 url: /it/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea HTML da Stringa in C# – Guida al Gestore di Risorse Personalizzato
 
 Ti è mai capitato di **creare html da stringa** in un'app .NET ma non sapevi come catturare l'output senza scrivere un file temporaneo? Non sei il solo. In molti scenari di automazione vorrai **convertire html in stringa**, inviarlo direttamente a un buffer in memoria e magari **stampare html console** per il debug.  
@@ -236,8 +232,3 @@ Abbiamo coperto l'intero ciclo di vita per trasformare uno snippet HTML grezzo i
 Provalo nel tuo prossimo microservizio, test unitario o script veloce. Il pattern scala, è performante e mantiene il tuo codice pulito.  
 
 Se hai incontrato difficoltà o hai idee per estensioni, lascia un commento qui sotto. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

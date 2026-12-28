@@ -27,10 +27,6 @@ title: Chuyển đổi tệp HTML cục bộ sang PDF bằng C# – Hướng d�
 url: /vi/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi tệp html cục bộ sang pdf bằng C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi tệp html cục bộ sang pdf** nhưng không chắc thư viện nào sẽ giữ nguyên kiểu dáng? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đối mặt với nhu cầu HTML‑to‑PDF, đặc biệt khi tạo hoá đơn hoặc báo cáo nhanh chóng.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /zh/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文件 Java 并设置网络服务 (Aspose.HTML)
 
 ## 介绍
@@ -157,10 +153,3 @@ A: 请查阅 Aspose.HTML for Java 文档以及官方 GitHub 示例页面，了�
 **最后更新：** 2026-04-23  
 **测试环境：** Aspose.HTML for Java 24.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

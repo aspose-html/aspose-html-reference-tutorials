@@ -38,10 +38,6 @@ title: Comment changer la couleur d'arrière-plan en JavaScript en utilisant Jav
 url: /fr/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment changer la couleur d'arrière‑plan javascript avec Java
 
 Si vous devez **changer la couleur d'arrière‑plan javascript** dans un fichier HTML existant, vous pouvez le faire entièrement depuis Java sans ouvrir de navigateur. Ce tutoriel vous montre comment **charger du html en java**, exécuter un petit extrait JavaScript, puis **modifier le html avec java** afin que l'arrière‑plan de la page soit mis à jour.  
@@ -235,14 +231,8 @@ Bonne programmation !
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

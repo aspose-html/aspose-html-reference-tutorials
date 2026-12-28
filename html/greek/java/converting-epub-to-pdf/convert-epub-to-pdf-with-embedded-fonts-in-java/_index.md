@@ -26,10 +26,6 @@ title: Μετατροπή EPUB σε PDF με ενσωματωμένες γραμ
 url: /el/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EPUB σε PDF με ενσωματωμένες γραμματοσειρές σε Java
 
 Κάποτε χρειάστηκε να **μετατρέψετε EPUB σε PDF** αλλά ανησυχατε ότι το παραγόμενο αρχείο θα χάσει την όμορφη τυπογραφία του; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν το PDF επιστρέφει σε γενικές γραμματοσειρές, χαλώντας την εμπειρία ανάγνωσης.  
@@ -204,8 +200,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 Διασχίσαμε ένα πλήρες, εκτελέσιμο παράδειγμα που **μετατρέπει epub σε pdf** ενώ **ενσωματώνει γραμματοσειρές σε pdf**, **πώς να ενσωματώσετε γραμματοσειρές pdf**, **υποσύνολο γραμματοσειρών σε pdf**, και **ενεργοποίηση ενσωμάτωσης γραμματοσειρών pdf**—όλα με λίγες μόνο γραμμές κώδικα Java. Το βασικό συμπέρασμα; Ενεργοποιήστε `setEmbedFonts` και `setSubsetFonts` για να διατηρήσετε την τυπογραφία και να κρατήσετε λογικά τα μεγέθη των αρχείων.  
 
 Δοκιμάστε το με τα δικά σας EPUB, προσαρμόστε τις επιλογές μετατροπής και θα έχετε μια αξιόπιστη αλυσίδα παραγωγής όμορφα αποδομένων PDF κάθε φορά. Έχετε ερωτήσεις ή ένα επίμονο EPUB που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω—καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

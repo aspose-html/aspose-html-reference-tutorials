@@ -21,10 +21,6 @@ title: 如何在 C# 中压缩 HTML – 自定义资源处理程序教程
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中压缩 HTML – 自定义资源处理程序教程
 
 是否曾想过直接在 .NET 应用中 **压缩 HTML** 而不触及文件系统？你并不孤单。许多开发者需要将 HTML 文档及其资源——图片、CSS、脚本——打包成一个 ZIP 文件，以便轻松传输或存储。
@@ -229,8 +225,3 @@ A: Create a separate `HTMLDocument` for each page and call `Save` on the same `M
 准备好下一步了吗？尝试使用 `System.IO.Compression.GZipStream` 进一步压缩输出，或将其集成到 ASP.NET Core 控制器中直接返回 ZIP 给浏览器。可能性无限，而你已经拥有了构建的基石。
 
 祝编码愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

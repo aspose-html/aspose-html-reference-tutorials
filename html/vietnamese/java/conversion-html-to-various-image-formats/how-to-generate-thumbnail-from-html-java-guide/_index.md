@@ -22,10 +22,6 @@ title: Cách tạo hình thu nhỏ từ HTML – Hướng dẫn Java
 url: /vi/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Thumbnail từ HTML – Hướng dẫn Java
 
 Bạn đã bao giờ cần **tạo thumbnail** từ một trang HTML trong Java nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng dịch vụ xem trước cho một CMS hay cần những ảnh chụp nhanh cho kiểm thử tự động, việc chuyển HTML thành thumbnail PNG là một vấn đề thường gặp.  
@@ -206,8 +202,3 @@ Chúng ta đã đề cập **cách tạo thumbnail** từ tệp HTML trong Java,
 Sẵn sàng bước tiếp? Hãy thử nghiệm với các `ImageSaveOptions` khác nhau (như màu nền hoặc mức nén), hoặc tích hợp pool vào endpoint REST nhận HTML thô và trả về thumbnail ngay lập tức. Khi đã nắm vững nền tảng, khả năng của bạn sẽ không giới hạn.
 
 Chúc lập trình vui vẻ, và mong thumbnail của bạn luôn sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

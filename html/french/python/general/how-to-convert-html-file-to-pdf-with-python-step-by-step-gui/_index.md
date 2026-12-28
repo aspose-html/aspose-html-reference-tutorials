@@ -48,10 +48,6 @@ title: Comment convertir un fichier HTML en PDF avec Python – guide étape par
 url: /fr/python/general/how-to-convert-html-file-to-pdf-with-python-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un fichier HTML en PDF avec Python – guide étape par étape
 
 Si vous avez besoin de **how to convert html file to pdf**, ce tutoriel vous fournit une solution complète, prête à l’emploi. Vous verrez comment générer un PDF à partir de code HTML Python en seulement trois lignes, et vous comprendrez pourquoi la bibliothèque Aspose.HTML est un choix fiable pour les charges de travail en production.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

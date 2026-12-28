@@ -62,10 +62,6 @@ title: Cambiar el estilo de párrafo en C# – Guía completa de Aspose.HTML
 url: /es/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el estilo del párrafo en C# – Guía completa de Aspose.HTML
 
 ¿Alguna vez necesitaste **cambiar el estilo del párrafo** en una aplicación C# pero no sabías por dónde empezar? No eres el único—muchos desarrolladores se topan con este problema cuando trabajan por primera vez con Aspose.HTML. La buena noticia es que con unas pocas líneas de código puedes cargar HTML desde una cadena, obtener el elemento por id y **modificar los atributos del elemento HTML** al instante.
@@ -257,7 +253,6 @@ Pruébalos, y verás rápidamente cuán flexible puede ser Aspose.HTML para cual
 
 ![Ejemplo de párrafo con estilo – cambiar estilo del párrafo](https://example.com/images/change-paragraph-style.png "ejemplo de cambiar estilo del párrafo")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -265,8 +260,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Cargar documentos HTML de forma asíncrona en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

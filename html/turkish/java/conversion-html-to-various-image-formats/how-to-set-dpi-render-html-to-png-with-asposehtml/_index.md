@@ -24,10 +24,6 @@ title: dpi nasıl ayarlanır – AsposeHTML ile HTML'yi PNG'ye dönüştürme
 url: /tr/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # dpi nasıl ayarlanır – AsposeHTML ile HTML'yi PNG'ye Render Etme
 
 Web sayfasından oluşturulan ekran görüntüsü benzeri bir görüntünün **dpi nasıl ayarlanır** merak ettiniz mi? Belki baskı için 300 DPI PNG'ye, ya da mobil uygulama için düşük çözünürlüklü bir küçük resme ihtiyacınız var. Hangi durumda olursanız olun, püf noktası, render motoruna istediğiniz mantıksal DPI'yi söylemek ve ardından işin geri kalanını ona bırakmaktır.  
@@ -219,8 +215,3 @@ Sınıfı çalıştırın, ve belirttiğiniz **dpi nasıl ayarlanır** ayarını
 Buradan farklı DPI değerleri, daha büyük viewport'lar deneyebilir ya da URL listelerini toplu işleyebilirsiniz. Tüm bir web sitesini PNG küçük resimlerine dönüştürmek mi istiyorsunuz? URL dizisini döngüye alın ve aynı sandbox yapılandırmasını yeniden kullanın.
 
 Keyifli renderlar, ve ekran görüntüleriniz her zaman piksel‑kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

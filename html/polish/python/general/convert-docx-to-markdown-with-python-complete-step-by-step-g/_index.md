@@ -49,10 +49,6 @@ title: Konwertuj docx na markdown w Pythonie – Kompletny przewodnik krok po kr
 url: /pl/python/general/convert-docx-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konwertowanie docx do markdown w Pythonie – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **convert docx to markdown** bez wyrywania sobie włosów? Nie jesteś jedyną osobą, która patrzy na plik Word i myśli, *„Musi istnieć prostszy sposób, aby wprowadzić to do mojego generatora stron statycznych.”* W tym tutorialu zobaczysz dokładnie, jak **export word as markdown** przy użyciu kilku linii Pythona i otrzymasz skrypt, który możesz wkleić do dowolnego projektu.
@@ -240,8 +236,3 @@ Szczęśliwego kodowania i niech Twój markdown zawsze renderuje się czysto!
 - [Markdown do HTML Java – konwersja przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Konwertuj HTML do Markdown w Aspose.HTML dla Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [convert docx to png – tworzenie archiwum zip tutorial C#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

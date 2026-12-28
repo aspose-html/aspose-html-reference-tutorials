@@ -23,10 +23,6 @@ title: الحصول على النمط المحسوب في جافا – استخ�
 url: /ar/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النمط المحسوب في Java – استخراج لون الخلفية من HTML
 
 هل احتجت يوماً إلى **get computed style java** لعنصر محدد لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—غالبًا ما يواجه المطورون صعوبة عندما يحاولون قراءة القيم النهائية للـ CSS التي سيطبقها المتصفح. في هذا الدرس سنستعرض تحميل مستند HTML document java، تحديد العنصر المستهدف، واستخدام Aspose.HTML لاسترجاع نمطه المحسوب، بما في ذلك لون الخلفية المتقلب.
@@ -221,8 +217,3 @@ public class GetComputedStyleDemo {
 - دمج مع Selenium لاختبار واجهة المستخدم من البداية إلى النهاية حيث تتحقق من الخصائص البصرية.
 
 السماء هي الحد، والنمط يبقى نفسه: تحميل، تحديد، حساب، استخراج. برمجة سعيدة، ولتُحل خصائص CSS دائمًا كما تتوقع!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

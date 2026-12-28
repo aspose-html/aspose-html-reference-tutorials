@@ -27,10 +27,6 @@ title: Απόδοση υψηλής ανάλυσης DPI σε Java – Καταγ
 url: /el/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση Υψηλής Ανάλυσης DPI – Λήψη Στιγμιότυπων Ιστοσελίδων σε Java
 
 Κάποτε χρειάστηκε **απόδοση υψηλής ανάλυσης DPI** για ένα στιγμιότυπο ιστοσελίδας αλλά δεν ήξερα πώς να προσομοιώσω μια οθόνη retina σε Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το αποτέλεσμα φαίνεται θολό σε οθόνες υψηλής ανάλυσης, ειδικά όταν μετατρέπουν HTML σε εικόνα με Java.  
@@ -236,8 +232,3 @@ public class RenderWithSandbox {
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
 
 ![παράδειγμα απόδοσης υψηλής DPI](https://example.com/high-dpi-rendering.png "παράδειγμα απόδοσης υψηλής DPI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

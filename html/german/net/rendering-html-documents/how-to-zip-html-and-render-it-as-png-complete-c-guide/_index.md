@@ -50,10 +50,6 @@ title: Wie man HTML zippt und als PNG rendert – Vollständiger C#‑Leitfaden
 url: /de/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML zippen und als PNG rendern – Vollständiger C# Leitfaden
 
 Haben Sie sich schon einmal gefragt, **how to zip HTML** Dateien zu zippen und gleichzeitig als Bilder vorzuschauen? Vielleicht bauen Sie eine Reporting‑Engine, die stilisiertes HTML zusammen mit einer Schnell‑Vorschau‑PNG‑Miniatur verpacken muss. In diesem Tutorial führen wir Sie Schritt für Schritt durch genau das – wir erstellen ein stilisiertes HTML‑Snippet, wenden **bold underline** Formatierung an, speichern das Ganze als ZIP‑Archiv und rendern schließlich das HTML zu einer PNG, damit Sie Antialiasing und Hinting prüfen können.
@@ -238,8 +234,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

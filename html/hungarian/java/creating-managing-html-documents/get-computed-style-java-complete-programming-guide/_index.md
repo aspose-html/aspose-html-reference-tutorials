@@ -43,10 +43,6 @@ title: A Computed Style lekérése Java-ban – Teljes programozási útmutató
 url: /hu/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számított Stílus Lekérése Java – Teljes Programozási Útmutató
 
 Valaha is elgondolkodtál, hogyan **get computed style java** egy adott elemre, amikor HTML-t elemzel egy Java alkalmazásban? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor a böngésző által alkalmazott végső CSS‑értékeket próbálja kiolvasni. Ebben az útmutatóban végigvezetünk a HTML dokumentum java betöltésén, az elem id alapján történő lekérdezésén java, és végül a számított háttérszín (background‑color) kinyerésén az Aspose.HTML segítségével. A végére egy azonnal futtatható programot kapsz, és alaposan megérted, miért fontos minden egyes lépés.
@@ -231,8 +227,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [HTML dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: PythonでSVGをラスタライズする方法 – 完全ガイド
 url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGをラスター化する方法 – 完全ガイド
 
 ウェブのサムネイルや印刷用画像のビットマップが必要なとき、**PythonでSVGをラスター化する方法**を疑問に思ったことはありませんか？ あなただけではありません。このチュートリアルでは、SVGの読み込み、サイズ変更、PNGへのエクスポートを数行のコードだけで実行する手順を解説します。
@@ -269,8 +265,3 @@ A: Aspose はフル機能の 30 日間トライアルを提供しています。
 - [Aspose.HTML for Java を使用した SVG から画像への変換](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [.NET で Aspose.HTML を使用して SVG ドキュメントを PNG にレンダリング](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [.NET で Aspose.HTML を使用して SVG を PDF に変換](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

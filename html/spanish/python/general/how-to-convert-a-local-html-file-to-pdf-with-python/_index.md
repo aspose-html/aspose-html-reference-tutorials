@@ -37,10 +37,6 @@ title: Cómo convertir un archivo HTML local a PDF con Python
 url: /es/python/general/how-to-convert-a-local-html-file-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir un archivo HTML local a PDF con Python
 
 Si necesitas **convertir un archivo HTML local a PDF** en un proyecto Python, este tutorial te muestra una solución lista‑para‑ejecutar. Verás cómo configurar la biblioteca Aspose.HTML, establecer las opciones de PDF y ejecutar la conversión en solo unas pocas líneas de código. La guía también explica las mejores prácticas para **convert html to pdf python**, de modo que puedas adaptar el código a tus propios flujos de trabajo.
@@ -190,17 +186,10 @@ Desde aquí puedes explorar funciones avanzadas como encriptación de PDF, tama�
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

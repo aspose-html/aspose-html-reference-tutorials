@@ -23,10 +23,6 @@ title: Skapa PDF från HTML – C# steg‑för‑steg guide
 url: /sv/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML – C# steg‑för‑steg guide
 
 Har du någonsin behövt **skapa PDF från HTML** men varit osäker på vilket bibliotek som ger dig skarp typografi och full kontroll över sidans dimensioner? Du är inte ensam. I många web‑till‑dokument‑pipelines är den största huvudvärken att få den renderade PDF‑filen att se exakt ut som webbläsarvyn—särskilt på Linux där hinting kan göra eller bryta textens klarhet.  
@@ -186,8 +182,3 @@ Nästa steg kan vara att lägga till sidhuvuden/sidfötter via CSS `@page`, bäd
 Har du ett eget twist du vill prova? Dela det i kommentarerna, eller skicka in en pull‑request på GitHub‑gist‑länken nedan. Lycka till med kodningen, och njut av de skarpa PDF‑filerna!  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

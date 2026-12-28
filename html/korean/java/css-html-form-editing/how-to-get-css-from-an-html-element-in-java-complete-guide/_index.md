@@ -46,10 +46,6 @@ title: Java에서 HTML 요소의 CSS를 가져오는 방법 – 완벽 가이드
 url: /ko/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 요소의 CSS 가져오기 – 완전 가이드
 
 HTML 요소에서 CSS를 가져오는 방법은 스타일을 프로그래밍 방식으로 검사해야 할 때 많은 Java 개발자들이 마주하는 질문입니다. 이 튜토리얼에서는 **CSS를 가져오는 방법**을 브라우저를 열지 않고도 보여주는 구체적인 예제를 단계별로 살펴보며, 결과가 콘솔에 바로 출력되는 것을 확인할 수 있습니다.
@@ -198,8 +194,6 @@ public class CssInspector {
 
 모든 것을 합치면 다음과 같은 완전한 실행 가능한 프로그램이 됩니다. `CssInspector.java`라는 파일에 붙여넣고, `jsoup` 의존성을 추가한 뒤 JavaFX가 모듈 경로에 포함되어 있는지 확인하세요(또는 JavaFX가 포함된 JDK 사용).
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 작업 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -207,8 +201,3 @@ public class CssInspector {
 - [Java에서 클래스별 요소 선택 – 완전 가이드](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSS 편집 방법 - Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

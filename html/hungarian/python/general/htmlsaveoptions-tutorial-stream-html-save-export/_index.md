@@ -43,10 +43,6 @@ title: 'htmlsaveoptions útmutató: Stream HTML mentés és exportálás'
 url: /hu/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions oktató – Stream HTML mentés és export
 
 Gondolkodtál már azon, hogyan **htmlsaveoptions tutorial**-val tudsz átvészelni hatalmas HTML fájlokon anélkül, hogy a memória kifulladna? Nem vagy egyedül. Amikor HTML‑t kell stream‑módban exportálni, a szokásos `save()` hívás elakadhat gigabájt méretű oldalaknál.  
@@ -246,8 +242,3 @@ A következő oktatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML mentése ZIP‑ként – Teljes C# oktató](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Hogyan zip‑elj HTML‑t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Hogyan mentse el a HTML‑t C#‑ban – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

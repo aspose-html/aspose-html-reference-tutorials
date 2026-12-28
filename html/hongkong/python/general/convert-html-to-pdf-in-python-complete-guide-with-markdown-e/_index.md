@@ -34,10 +34,6 @@ title: 將 HTML 轉換為 PDF（Python）——完整指南與 Markdown 匯出
 url: /zh-hant/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 HTML 轉換為 PDF – 完整指南與 Markdown 匯出
 
 如果你需要 **在 Python 中將 HTML 轉換為 PDF**，本教學提供一個即拿即用的解決方案。你還會學會如何 **將 HTML 儲存為 PDF** 以及 **將 HTML 匯出為 Markdown**，藉由 Aspose.HTML 函式庫，從單一來源檔案同時產生 PDF 報告與受版本控制的文件。
@@ -230,7 +226,6 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 
 祝開發順利！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能進一步深化你的應用。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -238,8 +233,3 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

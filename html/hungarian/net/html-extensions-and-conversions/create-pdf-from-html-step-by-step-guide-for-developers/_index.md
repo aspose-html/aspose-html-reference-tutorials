@@ -24,10 +24,6 @@ title: PDF létrehozása HTML‑ből – Lépésről‑lépésre útmutató fejl
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – Teljes C# útmutató
 
 Valaha is szükséged volt **PDF létrehozására HTML‑ből**, de nem tudtad, mely API‑hívásokat kell használni? Nem vagy egyedül. Akár jelentéskészítő irányítópultot, számlagenerátort vagy statikus weboldal‑exportert építesz, a HTML PDF‑vé alakítása gyakori igény a modern web‑központú alkalmazásokban.
@@ -199,8 +195,3 @@ Nyugodtan kísérletezz különböző opciókkal – például `PdfA` megfelel�
 ---
 
 *Boldog kódolást! Ha bármilyen furcsaságra bukkansz, írj egy megjegyzést alább, vagy nézd meg a könyvtár GitHub‑issues oldalát. A közösség szívesen oszt meg olyan finomításokat, amelyek a **html to pdf conversion**‑t még gördülékenyebbé teszik.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Python 中載入 HTML – 步驟指南
 url: /zh-hant/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中載入 HTML – 完整教學
 
 有沒有想過 **如何在 Python 程式中載入 HTML** 而不抓狂？你並不是唯一有此困擾的人。無論是爬取新聞網站、處理本機報告，或只是需要從電子郵件範本中抓取標題，掌握載入 HTML 的技巧都是每位開發者必備的能力。
@@ -230,8 +226,3 @@ HTML 規範要求 ID 必須唯一，但實務上有時會違規。使用 `soup.f
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

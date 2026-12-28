@@ -24,10 +24,6 @@ title: HTML Belgesi Oluşturma C# – Adım Adım Rehber
 url: /tr/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesi Oluşturma C# – Adım Adım Kılavuz
 
 Hiç **HTML belge C# oluşturma** işini sıfırdan yapıp tek bir paragrafın görünümünü değiştirmek zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok web‑otomasyon projesinde bir HTML dosyası oluşturur, bir etiketi ID'sine göre bulur ve ardından stil uygularsınız—genellikle kalın + italik—tarayıcıya hiç dokunmadan.  
@@ -181,8 +177,3 @@ System.IO.File.WriteAllText("output.html", result);
 Bir sonraki adıma hazır mısınız? `WebFontStyle`'ı `Underline` gibi diğer enum'larla değiştirin ya da birden çok stili manuel olarak birleştirin. Ya da harici bir HTML dosyası yükleyip aynı tekniği yüzlerce elemana uygulamayı deneyin. Ufkunuz sınırsız ve şimdi üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

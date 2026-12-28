@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε HTML – Προσθήκη στοι
 url: /el/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε HTML – Προσθήκη στοιχείων και μορφοποίηση κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε HTML** από C# χωρίς να καταφύγετε σε έναν κατασκευαστή συμβολοσειρών; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αυτοματοποίησης ιστού ή δημιουργίας email χρειάζεστε μια καθαρή, βασισμένη στο DOM προσέγγιση που σας επιτρέπει να προσθέσετε στοιχείο στο σώμα, να το μορφοποιήσετε και να διατηρήσετε όλα τα δεδομένα ασφαλή τύπου.  
@@ -220,8 +216,3 @@ class Program
 - **Επιλογές Εξαγωγής:** Στείλτε το `HTMLDocument` απευθείας στο Aspose.PDF ή Aspose.Words για παραγωγή PDF ή DOCX χωρίς ενδιάμεση συμβολοσειρά.
 
 Νιώστε ελεύθεροι να πειραματιστείτε, να σπάσετε πράγματα και μετά να τα διορθώσετε—είναι ο πιο γρήγορος τρόπος να εσωτερικεύσετε τον προγραμματισμό DOM σε C#. Έχετε ερωτήσεις ή διαφορετική περίπτωση χρήσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

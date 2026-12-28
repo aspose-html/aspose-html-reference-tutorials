@@ -50,10 +50,6 @@ title: Převod docx na zip – Kompletní průvodce s renderováním obrázků
 url: /cs/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převod docx na zip – Kompletní tutoriál s exportem PNG
 
 Už jste se někdy zamysleli, jak **convert docx to zip** a zároveň získat každou stránku jako ostrý PNG obrázek? Nejste v tom sami. Mnoho vývojářů potřebuje vzít soubor Word, zabalit jej a poté vykreslit každou stránku pro náhled nebo generování miniatur – zejména při práci na Linuxových serverech, kde není k dispozici Office interop.
@@ -289,8 +285,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose k renderování HTML do PNG – krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Jak renderovat HTML jako PNG – kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Jak renderovat HTML do PNG s Aspose – kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Tutorial de vinculação de dados em tabela HTML – crie uma tabela HTML
 url: /pt/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – guia completo de programação
 
 Se você precisar de **html table data binding** para transformar uma lista JSON em uma tabela HTML ao vivo, este guia mostra exatamente como fazer isso. Você aprenderá a mesclar dados, percorrer uma coleção e **show first name** ao lado de outros campos sem escrever marcação repetitiva.
@@ -277,8 +273,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Mesclar HTML com Json em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Mesclar HTML com XML em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [Como editar a árvore de documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

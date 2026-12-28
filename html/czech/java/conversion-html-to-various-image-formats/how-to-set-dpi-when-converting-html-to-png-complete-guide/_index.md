@@ -23,10 +23,6 @@ title: Jak nastavit DPI při převodu HTML na PNG – kompletní průvodce
 url: /cs/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit DPI při konverzi HTML na PNG – Kompletní průvodce
 
 Pokud hledáte **jak nastavit DPI** při konverzi HTML na PNG, jste na správném místě. V tomto tutoriálu vás provedeme krok za krokem řešením v Javě, které nejen ukáže **jak nastavit DPI**, ale také demonstruje, jak **převést HTML na PNG**, **exportovat HTML jako PNG** a **vykreslit HTML do obrázku** pomocí Aspose.HTML.
@@ -185,8 +181,3 @@ Probrali jsme vše, co potřebujete vědět o **tom, jak nastavit DPI** při **k
 Neváhejte experimentovat: vyzkoušejte různé šířky, výšky nebo hodnoty DPI; přepněte na JPEG pro menší soubory; nebo spojte více stránek dohromady a vytvořte PDF prezentaci. Koncepty zůstávají stejné – kontrolujete DPI, kontrolujete kvalitu.
 
 Máte otázky ohledně okrajových případů, jako je vykreslování dynamických stránek s těžkým JavaScriptem nebo vkládání fontů? Zanechte komentář níže a společně se do toho ponoříme. Šťastné programování a užívejte si ty ostré PNG!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

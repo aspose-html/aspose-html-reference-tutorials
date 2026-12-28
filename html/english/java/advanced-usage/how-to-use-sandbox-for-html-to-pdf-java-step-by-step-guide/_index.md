@@ -23,10 +23,6 @@ title: How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide
 url: /java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Sandbox for HTML to PDF Java – Complete Guide
 
 Ever wondered **how to use sandbox** when you need to turn an HTML page into a PDF with Java? You're not the only one—many developers hit a wall when their HTML relies on scripts or a specific browser fingerprint, and the conversion ends up looking nothing like the original.  
@@ -233,8 +229,3 @@ We’ve covered **how to use sandbox** for a clean, repeatable **html to pdf jav
 If you’re ready to move beyond the basics, try swapping the device size, enabling network access, or experimenting with different PDF options like compression levels. The same pattern works for converting multiple HTML files in a batch, or even rendering dynamic reports generated on the fly.
 
 Got questions about edge cases, or want to see how to embed fonts for international PDFs? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

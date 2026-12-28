@@ -60,10 +60,6 @@ title: Cách sử dụng HtmlSaveOptions trong C# với Aspose.HTML
 url: /vi/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng HtmlSaveOptions trong C# với Aspose.HTML
 
 Nếu bạn cần kiểm soát cách Aspose.HTML lưu một tài liệu HTML, **việc học cách sử dụng HtmlSaveOptions là rất quan trọng**. Hướng dẫn này sẽ chỉ cho bạn từng bước cách sử dụng HtmlSaveOptions để bật các kiểu phông chữ web in đậm và nghiêng khi lưu tài liệu.
@@ -305,8 +301,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

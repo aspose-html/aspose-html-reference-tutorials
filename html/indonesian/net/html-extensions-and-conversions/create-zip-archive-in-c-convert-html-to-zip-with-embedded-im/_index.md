@@ -24,10 +24,6 @@ title: Buat Arsip Zip di C# – Konversi HTML ke ZIP dengan Gambar Tersemat
 url: /id/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Arsip Zip di C# – Konversi HTML ke ZIP dengan Gambar Tersemat
 
 Pernahkah Anda perlu **membuat arsip zip** dari sebuah halaman HTML tetapi tidak yakin bagaimana cara menggabungkan HTML, gaya‑nya, dan snapshot yang dirender semuanya dalam satu file? Anda tidak sendirian. Dalam banyak skenario web‑ke‑desktop Anda ingin mengirim paket mandiri yang mencakup markup asli **dan** gambar pratinjau—pikirkan dokumen offline, lampiran email, atau demo portabel.
@@ -295,8 +291,3 @@ Menjalankan program mencetak:
 ```
 
 Dan `result.zip` berisi file HTML, CSS yang disuntikkan, semua aset asli, serta `preview.png` yang mencerminkan `<h1>` tebal‑bergaris bawah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

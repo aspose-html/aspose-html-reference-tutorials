@@ -53,10 +53,6 @@ title: Maak opties voor resourcebeheer in Python – volledige gids
 url: /nl/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak resource handling opties in Python – Volledige gids
 
 Heb je je ooit afgevraagd hoe je **resource handling opties maken** voor een enorme HTML‑pagina zonder je geheugen te overbelasten? Je bent niet de enige. Wanneer je een gigantisch document aan een parser geeft, kunnen geneste resources zoals frames, iframes of gekoppelde CSS snel uit de hand lopen.  
@@ -241,8 +237,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML maken vanuit string in C# – Gids voor aangepaste resource handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML opslaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Sandbox maken voor HTML in Java – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

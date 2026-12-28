@@ -22,10 +22,6 @@ title: 샌드박스를 사용하여 웹페이지 스크린샷 캡처하는 방�
 url: /ko/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 샌드박스를 사용하여 웹페이지 스크린샷 캡처하는 방법
 
 샌드박스를 사용하여 웹페이지 스크린샷을 캡처하는 것은 반응형 페이지의 픽셀‑완벽 미리보기가 필요할 때 자주 요구되는 작업입니다. 이 가이드에서는 Aspose.HTML for Java를 사용하여 **HTML을 PNG로 저장**하는 방법도 보여드리며, *html to image conversion*부터 *html to png conversion*까지 모든 과정을 하나의 재현 가능한 예제로 다룹니다.
@@ -193,8 +189,3 @@ A: 변환 전에 `DeviceInfo` 높이를 페이지의 스크롤 높이(`document.
 다음은? PNG 출력을 PDF로 바꾸어 보거나, 레티나 디스플레이를 흉내 내기 위해 다양한 device pixel ratio를 실험해 보세요. 혹은 수십 개의 URL을 배치 처리하도록 자동화할 수도 있습니다. 동일한 샌드박스 기법은 CI 파이프라인, 시각적 회귀 테스트, 혹은 콘텐츠 관리 시스템을 위한 썸네일 생성 등에서 **html to png conversion**에 재활용할 수 있습니다.
 
 문제가 발생하면 언제든 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

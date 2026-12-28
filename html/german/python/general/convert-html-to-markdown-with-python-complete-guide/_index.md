@@ -69,10 +69,6 @@ title: HTML mit Python in Markdown konvertieren – Vollständiger Leitfaden
 url: /de/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML zu Markdown mit Python konvertieren – Vollständiger Leitfaden
 
 Haben Sie jemals **HTML zu Markdown konvertieren** müssen, waren sich aber nicht sicher, welche Python‑Bibliothek sauberen, GitLab‑kompatiblen Output liefert? Sie sind nicht allein. In vielen Projekten – Dokumentationsgeneratoren, statischen Site‑Pipelines oder automatisierten Berichten – ist das zuverlässige Erzeugen von Markdown aus vorhandenem HTML ein tägliches Problem.
@@ -311,8 +307,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

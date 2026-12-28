@@ -25,10 +25,6 @@ title: Jak przeszukiwać HTML w Javie – wybieraj elementy, filtruj po atrybuci
 url: /pl/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapytać HTML w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zapytać HTML**, gdy potrzebujesz pobrać dane ze statycznej strony? Być może tworzysz narzędzie do monitorowania cen lub wyciągasz listy produktów do katalogu. W obu przypadkach szybko odkryjesz, że wybór odpowiednich węzłów i wyodrębnienie ich tekstu to sedno zadania.  
@@ -203,8 +199,3 @@ Wypróbuj kod, dostosuj selektor do własnego markupu i obserwuj, jak dane wypł
 ![how to query html example](/images/query-html-example.png "how to query html example")
 
 *Obraz przedstawia wyjście konsoli programu, ilustrując wyodrębnione tytuły produktów i ich ceny.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

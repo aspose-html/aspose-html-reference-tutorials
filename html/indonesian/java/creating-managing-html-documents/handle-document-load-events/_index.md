@@ -15,10 +15,6 @@ url: /id/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Outer HTML & Tangani Peristiwa Muat di Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -126,10 +122,3 @@ A: Anda dapat meminta lisensi sementara dengan mengunjungi [Aspose temporary lic
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.HTML untuk Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

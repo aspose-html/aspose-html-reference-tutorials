@@ -67,8 +67,8 @@ schemas:
       - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
       - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
@@ -80,10 +80,6 @@ tags:
 title: Αποθήκευση HTML σε Zip – Πλήρης οδηγός C# για αρχεία εν ενόσω στη μνήμη
 url: /el/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Αποθήκευση HTML σε Zip – Πλήρης Οδηγός C# για Αρχεία Μνήμης
 
@@ -312,8 +308,3 @@ byte[] bundle = SaveHtmlToZip("<html>…</html>", @"C:\MySite\Assets");
 
 **Ε: Πρέπει να καλέσω `Dispose` στο `MemoryStream`;**  
 Α: Δεν είναι αυστηρά απαραίτητο—αφού η μέθοδος επιστρέψει, το `using` block
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

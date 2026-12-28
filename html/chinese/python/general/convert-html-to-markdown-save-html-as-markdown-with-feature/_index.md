@@ -46,10 +46,6 @@ title: 将HTML转换为Markdown – 使用功能过滤将HTML保存为Markdown
 url: /zh/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown – 使用特性过滤保存 HTML 为 Markdown
 
 是否曾想过 **将 HTML 转换为 Markdown** 时不把所有杂乱的标签都带进去？你并不是唯一有这种需求的人。许多开发者需要一个干净、轻量的 Markdown 版网页——可能用于静态站点生成器、文档流水线或快速记笔记。好消息是，只需几行代码，你就可以 **将 HTML 保存为 markdown**，并精准挑选你关心的元素。
@@ -223,7 +219,6 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 
 对特定场景下的 *how to convert html* 有疑问吗？在下方留言，让我们一起排查。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
@@ -231,8 +226,3 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

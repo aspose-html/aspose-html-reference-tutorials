@@ -36,10 +36,6 @@ title: Как запустить руководство по преобразо�
 url: /ru/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML в PDF учебник на Python – быстрый гид с Aspose.HTML
 
 Если вам нужен **html to pdf tutorial**, эта статья проведет вас через весь процесс. Вы узнаете, как **generate pdf from html** с помощью Python и конвертера Aspose HTML, не выходя из вашей IDE.
@@ -207,8 +203,3 @@ Converter.convert(html_path, pdf_path, options)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

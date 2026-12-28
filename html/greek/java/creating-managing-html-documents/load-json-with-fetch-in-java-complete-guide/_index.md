@@ -53,10 +53,6 @@ title: Φόρτωση JSON με Fetch στη Java – Πλήρης Οδηγός
 url: /el/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση JSON με Fetch – Πλήρης Οδηγός Java
 
 Σας έχει έρθει ποτέ η σκέψη πώς να **load JSON with fetch** παραμένοντας μέσα σε μια καθαρή εφαρμογή Java; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να καλέσουν ένα σύγχρονο REST endpoint αλλά δεν θέλουν να προσθέσουν μια βαριά βιβλιοθήκη HTTP client. Τα καλά νέα; Μπορείτε να αξιοποιήσετε τη δύναμη της κλάσης `HTMLDocument` που μοιάζει με πρόγραμμα περιήγησης, να δημιουργήσετε μια μηχανή JavaScript και να αφήσετε το `fetch` να κάνει τη βαριά δουλειά—όλα από τη Java.
@@ -285,8 +281,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

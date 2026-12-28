@@ -36,10 +36,6 @@ title: पहले और अंतिम नाम वाले कॉलम �
 url: /hi/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा को डायनामिक HTML टेबल में बाइंड कैसे करें जिसमें प्रथम और अंतिम नाम के कॉलम हों
 
 यदि आपको प्रत्येक रिकॉर्ड के साथ बढ़ने वाली टेबल में **डेटा को बाइंड करने** की आवश्यकता है, तो यह गाइड एक पूर्ण समाधान दिखाता है। आप देखेंगे कि कैसे एक डायनामिक HTML टेबल जेनरेट करें, टेबल की पंक्तियों को भरें, और प्रत्येक व्यक्ति का प्रथम और अंतिम नाम बिना दोहरावदार मार्कअप लिखे प्रदर्शित करें।
@@ -318,8 +314,3 @@ if (items.length === 0) {
 - [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में इनलाइन CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [कैसे संपादित करें HTML दस्तावेज़ ट्री को Aspose.HTML for Java में](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [कैसे सक्षम करें JavaScript को Aspose HTML में – HTML लोड करें और टेक्स्ट प्राप्त करें](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

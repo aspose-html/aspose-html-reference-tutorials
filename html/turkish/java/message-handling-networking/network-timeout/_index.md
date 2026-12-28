@@ -11,10 +11,6 @@ url: /tr/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaman Aşımını Ayarlama – Aspose.HTML for Java’da Ağ Zaman Aşımını Yönetme
 
 ## Giriş
@@ -131,10 +127,3 @@ Yukarıdaki adımları izleyerek **zaman aşımını nasıl ayarlayacağınızı
 **Son Güncelleme:** 2026-02-23  
 **Test Edilen Versiyon:** Aspose.HTML for Java 23.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /ko/java/message-handling-networking/zip-to-jpg/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 ZIP을 JPG로 변환
 
 ## 소개
@@ -227,15 +223,8 @@ A: 지원이 필요하면 [Aspose support forum](https://forum.aspose.com/c/html
 **테스트 환경:** Aspose.HTML for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML를 사용한 .NET에서 ImageDevice로 JPG 이미지 생성](/html/net/generate-jpg-and-png-images/generate-jpg-images-by-imagedevice/)
 - [.NET에서 Aspose.HTML를 사용하여 HTML을 JPEG로 변환](/html/net/html-extensions-and-conversions/convert-html-to-jpeg/)
 - [Aspose를 사용하여 HTML을 PNG로 렌더링하는 단계별 가이드](/html/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

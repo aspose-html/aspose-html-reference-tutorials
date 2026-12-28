@@ -55,10 +55,6 @@ url: /fr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec Aspose.HTML
 
 Si vous devez **convert HTML to PDF with Aspose.HTML** rapidement et de manière fiable, vous êtes au bon endroit. Aspose.HTML vous offre une API puissante et multiplateforme qui non seulement transforme les pages HTML en PDF parfaits, mais vous permet également de **render HTML as image**, **generate JPG from HTML**, et même de travailler avec des fichiers EPUB. Dans ce guide, nous parcourrons les tutoriels les plus utiles pour .NET et Java, expliquerons pourquoi ces capacités sont importantes, et vous montrerons où trouver le code exact dont vous avez besoin.
@@ -95,9 +91,8 @@ Convertir HTML en PDF consiste à prendre une page Web — ou tout balisage HTML
 - Connaissances de base en HTML/CSS et du langage de développement choisi.
 
 ## Tutoriels Aspose.HTML pour .NET
-{{% alert color="primary" %}}
-Découvrez des tutoriels et des exemples complets pour exploiter les capacités d’Aspose.HTML pour .NET. Plongez dans une multitude de ressources pour libérer tout le potentiel d’Aspose.HTML et élever vos compétences de développement .NET à de nouveaux sommets. Que vous cherchiez à analyser, manipuler ou **convert HTML to PDF**, nos tutoriels offrent les connaissances et l’orientation dont vous avez besoin pour exceller dans vos projets de développement.  
-{{% /alert %}}
+> [!NOTE]
+> Découvrez des tutoriels et des exemples complets pour exploiter les capacités d’Aspose.HTML pour .NET. Plongez dans une multitude de ressources pour libérer tout le potentiel d’Aspose.HTML et élever vos compétences de développement .NET à de nouveaux sommets. Que vous cherchiez à analyser, manipuler ou **convert HTML to PDF**, nos tutoriels offrent les connaissances et l’orientation dont vous avez besoin pour exceller dans vos projets de développement.  
 
 Voici des liens vers des ressources utiles :
 - [Extensions et conversions HTML](./net/html-extensions-and-conversions/)
@@ -116,9 +111,8 @@ Le tutoriel « Rendering HTML Documents » vous montre comment appeler `Html
 Consultez la section « HTML Extensions and Conversions » – elle comprend du code étape par étape pour transformer des packages EPUB en rapports PDF ou en une série de pages PNG/JPG, couvrant les scénarios **convert epub to pdf** et **convert epub to image**.
 
 ## Tutoriels Aspose.HTML pour Java
-{{% alert color="primary" %}}
-Explorez une collection complète de tutoriels sur Aspose.HTML pour Java, offrant des conseils approfondis et des informations sur les fonctionnalités polyvalentes de cette puissante bibliothèque. Que vous soyez développeur cherchant à personnaliser les marges des pages HTML, implémenter un observateur de mutation DOM, manipuler le Canvas HTML5, automatiser le remplissage de formulaires HTML, ou maîtriser l’art de convertir divers formats comme EPUB en images et PDF, ces tutoriels fournissent des instructions étape par étape et des exemples de code pour améliorer vos compétences en traitement HTML. Libérez tout le potentiel d’Aspose.HTML pour Java et rationalisez vos tâches de développement web et de conversion de documents avec facilité.  
-{{% /alert %}}
+> [!NOTE]
+> Explorez une collection complète de tutoriels sur Aspose.HTML pour Java, offrant des conseils approfondis et des informations sur les fonctionnalités polyvalentes de cette puissante bibliothèque. Que vous soyez développeur cherchant à personnaliser les marges des pages HTML, implémenter un observateur de mutation DOM, manipuler le Canvas HTML5, automatiser le remplissage de formulaires HTML, ou maîtriser l’art de convertir divers formats comme EPUB en images et PDF, ces tutoriels fournissent des instructions étape par étape et des exemples de code pour améliorer vos compétences en traitement HTML. Libérez tout le potentiel d’Aspose.HTML pour Java et rationalisez vos tâches de développement web et de conversion de documents avec facilité.  
 
 Voici des liens vers des ressources utiles :
 - [Utilisation avancée d’Aspose.HTML Java](./java/advanced-usage/)
@@ -185,10 +179,3 @@ R : Une licence commerciale supprime toutes les limites d’évaluation et vou
 **Dernière mise à jour :** 2026-08-28  
 **Testé avec :** Aspose.HTML 24.11 pour .NET & Java  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

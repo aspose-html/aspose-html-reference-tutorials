@@ -23,10 +23,6 @@ title: Πώς να αποθηκεύσετε HTML και να γράψετε HTML
 url: /el/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αποθηκεύσετε html και να γράψετε html σε αρχείο με C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε html** από μια συμβολοσειρά ή ένα αντικείμενο DOM χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Σε πολλά έργα desktop ή server‑side χρειάζεται να διατηρήσουμε ένα έγγραφο HTML, ίσως να το τροποποιήσουμε, και μετά να το παραδώσουμε σε άλλο σύστημα. Τα καλά νέα; Το παρακάτω απόσπασμα δείχνει έναν καθαρό, επαναχρησιμοποιήσιμο τρόπο για **να γράψετε html σε αρχείο**, και ακόμη σας καθοδηγεί στο πώς να μετατρέψετε το ίδιο markup σε PDF.
@@ -241,8 +237,3 @@ htmlDoc.Save("YOUR_DIRECTORY/out.html", new HTMLSaveOptions());
 Δοκιμάστε τα, και θα έχετε μια σταθερή βάση για οποιοδήποτε workflow αυτοματοποίησης εγγράφων. Έχετε ερωτήσεις ή κάποιο δύσκολο edge case; Αφήστε ένα σχόλιο — χαρούμενο προγραμματισμό!  
 
 ![πώς να αποθηκεύσετε html εικονογράφηση](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

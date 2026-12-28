@@ -25,10 +25,6 @@ title: C#でフォントの太字イタリックを作成する – 完全ガイ
 url: /ja/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でフォントの太字イタリックを作成 – 完全ガイド
 
 C# の Web レンダリングプロジェクトで **フォントの太字イタリックを作成** したいけれど、どの API を呼び出せばいいか分からないことはありませんか？ あなただけではありません—Aspose.Html を初めて扱う多くの開発者が同じ壁にぶつかります。朗報は、**フォントの太字イタリックを作成** できるコードはたった 2 行で済み、さらに **複数のフォントスタイルを適用** したり **フォントサイズとファミリーを設定** したりする方法も同時に学べます。
@@ -173,7 +169,6 @@ class Program
 
 ![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。
@@ -181,8 +176,3 @@ class Program
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF di Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

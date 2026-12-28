@@ -24,10 +24,6 @@ title: Cara Mengemulasi iPhone – Panduan Lengkap dengan Aspose.HTML
 url: /id/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meniru iPhone – Panduan Lengkap dengan Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara meniru iPhone** saat menguji halaman web secara lokal? Mungkin Anda sedang men-debug tata letak responsif dan peramban desktop tidak memadai. Kabar baiknya, Anda tidak memerlukan perangkat fisik—Aspose.HTML’s `DocumentSandbox` memungkinkan Anda meniru layar iPhone, user‑agent, dan device‑pixel‑ratio (DPR) dengan beberapa baris Java.  
@@ -161,8 +157,3 @@ Kami telah membahas **how to emulate iPhone** menggunakan `DocumentSandbox` mili
 Cobalah—ganti dimensi layar, mainkan berbagai user‑agent, dan lihat bagaimana halaman Anda bereaksi. Ketika Anda menguasai pengaturan‑pengaturan ini, men-debug desain responsif menjadi sangat mudah, dan Anda akan menghemat banyak jam mengejar bug di perangkat nyata.
 
 Punya pertanyaan atau ingin berbagi variasi Anda sendiri? Tinggalkan komentar di bawah, dan selamat meniru!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

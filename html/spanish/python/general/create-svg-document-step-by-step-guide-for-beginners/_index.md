@@ -53,10 +53,6 @@ title: Crear documento SVG – Guía paso a paso para principiantes
 url: /es/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento SVG – Guía paso a paso para principiantes
 
 ¿Alguna vez te has preguntado cómo **create SVG document** sin abrir un editor gráfico? No eres el único. Ya sea que necesites un pequeño ícono para una página web o un gráfico dinámico generado al vuelo, poder **create SVG document** programáticamente ahorra tiempo y mantiene todo bajo control de versiones.
@@ -281,8 +277,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

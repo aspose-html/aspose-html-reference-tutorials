@@ -25,10 +25,6 @@ title: C#'ta HTML'yi ZIP'e Kaydet – Tam Adım Adım Rehber
 url: /tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP'e Kaydetme C# – Tam Adım‑Adım Kılavuz
 
 Hiç **HTML'yi ZIP'e kaydetmek** istediğinizde hangi sınıfları kullanmanız gerektiğinden emin olmadınız mı? Tek başınıza değilsiniz—bir HTML sayfasını, ona referans verdiği tüm resimler, CSS ve script dosyalarıyla birlikte tek bir arşivde tutmak isteyen birçok geliştirici aynı sorunla karşılaşıyor.  
@@ -270,8 +266,3 @@ Zip içinde her HTML dosyasına farklı bir ad verin (`info.FileName` yerine `sa
 ---
 
 ## Sonuç
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

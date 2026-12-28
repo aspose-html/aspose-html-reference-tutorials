@@ -51,10 +51,6 @@ title: 如何在 HTML 转 PDF 转换中使用沙箱 – 完整 Java 指南
 url: /zh/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用沙箱进行 HTML‑to‑PDF 转换 – 完整 Java 指南
 
 是否曾想过在需要将网页转换为 PDF 且不想让主应用程序暴露于风险脚本时 **如何使用沙箱**？你并不孤单。许多开发者在尝试 **将 HTML 转换为 PDF** 时会卡住，并担心恶意的 JavaScript 或意外的网络请求。
@@ -238,8 +234,3 @@ public class SandboxExample {
 - [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/english/java/configuring-environment/configure-fonts/)
 - [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

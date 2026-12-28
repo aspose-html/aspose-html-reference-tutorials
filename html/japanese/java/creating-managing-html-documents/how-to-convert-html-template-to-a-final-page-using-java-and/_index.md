@@ -60,10 +60,6 @@ title: Java と Aspose.HTML を使用して HTML テンプレートを最終ペ�
 url: /ja/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLテンプレートを変換する – 完全プログラミングガイド
 
 もし **HTMLテンプレートを変換** してすぐに使えるページにしたい場合は、このガイドが具体的な手順を示します。JavaでJSONデータを読み込み、HTMLファイルとマージし、最終的に **変換されたHTMLファイルを** ディスクに **保存** する方法が分かります。このアプローチは、メール本文、レポート、または動的に生成する任意のウェブコンテンツに適用できます。
@@ -274,8 +270,3 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 - [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML を MHTML に変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Aspose の使用方法 – Java で HTML を PDF にバッチ変換](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: set device pixel ratio in Java – Render HTML to PNG
 url: /java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device pixel ratio in Java – Render HTML to PNG
 
 Ever needed to **set device pixel ratio** while generating a screenshot of a web page in Java? Maybe you’re building a preview service for mobile devices, or you just want a crisp thumbnail that looks right on a Retina screen. Whatever the case, you’re in the right place. In this tutorial we’ll walk through the entire **html to png conversion** process, and you’ll see exactly how to **save webpage as png** using the Aspose.HTML library.
@@ -206,8 +202,3 @@ You now have a solid grasp of how to **set device pixel ratio** in Java, perform
 Ready for the next step? Try swapping the URL for a dynamic page, experiment with different `devicePixelRatio` values, or integrate this snippet into a Spring Boot endpoint that returns PNGs on demand. The sky’s the limit, and with the fundamentals nailed down, you’ll find it a piece of cake to extend this solution.
 
 Happy coding, and feel free to drop a comment
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

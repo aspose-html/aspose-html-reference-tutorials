@@ -23,10 +23,6 @@ title: 如何在 Java 中将 HTML 转换为 WebP – 完整的逐步指南
 url: /zh/java/conversion-html-to-various-image-formats/how-to-convert-html-to-webp-in-java-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 HTML 转换为 WebP – 完整分步指南
 
 是否曾想过 **如何将 HTML 转换为 WebP**，而不必与命令行工具斗争？也许你有一个静态着陆页，需要一张体积小、支持无损的英雄横幅图片。根据我的经验，最快的方法是让库来完成繁重的工作，而 Aspose HTML for Java 正是如此。
@@ -217,8 +213,3 @@ A: 可以链式使用 Aspose HTML → WebP → Aspose PDF。先转换为 Web
 如果本指南对你有帮助，欢迎分享、给仓库加星，或在评论区留下你的技巧。祝编码愉快！
 
 ![如何将 HTML 转换为 WebP 示例](placeholder-image.png "如何将 HTML 转换为 WebP")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บทเรียนแปลง HTML เป็นภาพ – แป�
 url: /th/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการแปลง HTML เป็นภาพ – แสดง HTML เป็น PNG ด้วย Aspose.HTML
 
 เคยต้องการ **html to image tutorial** ที่ทำงานได้จริงตั้งแต่ต้นจนจบหรือไม่? บางทีคุณอาจสร้างแดชบอร์ดรายงานและต้องการภาพสแนปช็อตแบบคงที่สำหรับอีเมล, หรือกำลังสร้างรูปย่อสำหรับ CMS ไม่ว่ากรณีใด การแปลง HTML เป็น PNG ไม่ใช่เรื่องยากเหมือนจรวด—แต่คุณต้องทำตามขั้นตอนที่ถูกต้องและมีโค้ดเล็กน้อย
@@ -239,8 +235,3 @@ Yes, but remember to dispose of streams (`using` statements) to avoid memory lea
 **Next steps:** ทดลองปรับ `TextOptions` ต่าง ๆ (เช่น ฟอนต์เว็บกำหนดเอง), สำรวจคลาส `PdfRenderingOptions` หากต้องการเอาต์พุตเป็น PDF, หรือผสานโลจิกนี้เข้าไปใน endpoint ของ ASP.NET Core เพื่อให้บริการสกรีนช็อตแบบเรียลไทม์ แต่ละหัวข้อเหล่านี้ต่อยอดจากขั้นตอน **render html to png** และช่วยให้คุณเชี่ยวชาญ Aspose.HTML มากยิ่งขึ้น
 
 Happy coding, and may your images always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

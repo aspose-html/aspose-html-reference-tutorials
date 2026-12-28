@@ -22,10 +22,6 @@ title: Tạo PDF từ HTML với kích thước trang tùy chỉnh và phông ch
 url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML với Kích thước Trang Tùy chỉnh và Nhúng Phông chữ
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng gặp khó khăn ở giai đoạn định dạng? Bạn không phải là người duy nhất. Dù bạn đang biến một trang đích marketing thành một brochure có thể in được hay lưu trữ các hoá đơn được tạo trong một ứng dụng web, bạn chắc chắn muốn một PDF có kích thước chính xác theo thương hiệu và giữ mọi phông chữ luôn sắc nét.  
@@ -191,8 +187,3 @@ Muốn tiến xa hơn? Hãy thử nghiệm với:
 Mỗi mục trên đều dựa trên nền tảng mà chúng ta vừa xây dựng, vì vậy bạn sẽ sẵn sàng thực hiện chúng mà không gặp trở ngại.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến các trang web của bạn thành các PDF được định dạng hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

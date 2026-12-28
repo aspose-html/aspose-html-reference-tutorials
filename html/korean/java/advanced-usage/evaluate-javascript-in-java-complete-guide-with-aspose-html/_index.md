@@ -21,10 +21,6 @@ title: Java에서 JavaScript 평가 – Aspose.HTML 완전 가이드
 url: /ko/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 평가하기 – Aspose.HTML 완전 가이드
 
 **Java에서 JavaScript를 평가**해야 할 때가 있었지만 어떤 API가 그 간극을 메워줄지 몰랐던 적이 있나요? 혼자가 아닙니다. 많은 Java 개발자들이 HTML을 조작하거나 서버에서 클라이언트‑사이드 로직을 실행하려 할 때 이 장벽에 부딪힙니다. 좋은 소식은? Aspose.HTML은 **Java에서 JavaScript를 실행**하고, DOM을 변경하며, 함수를 호출할 수 있는 스크립트 엔진을 제공하므로 브라우저 없이도 가능합니다.
@@ -208,8 +204,3 @@ Aspose.HTML을 사용해 **Java에서 JavaScript를 평가**하는 전체 흐름
 자유롭게 실험해 보세요—`add` 함수를 더 복잡한 로직으로 교체하거나 JSON 문자열을 스크립트에 전달해 다시 Java에서 파싱하는 등 가능합니다. 가능성은 브라우저 콘솔만큼 무한하지만, 서버‑사이드 Java 프로세스의 안전성과 성능을 동시에 누릴 수 있습니다.
 
 궁금한 점이 있거나 문제가 발생했나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

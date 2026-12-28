@@ -24,10 +24,6 @@ title: HTML renderelése PNG-be C#-ban – Teljes útmutató
 url: /hu/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a HTML‑t PNG‑re C#‑ban – Teljes útmutató
 
 **How to render html** gyakori kérdés, amikor egy fejlesztőnek statikus képre van szüksége egy weboldalról. Ebben az oktatóanyagban végigvezetünk a **how to render html** folyamatán, hogy egy PNG fájlt hozzunk létre az Aspose.Html könyvtárral, és megmutatjuk, hogyan **convert html to image**, **set output image size**, valamint hogyan kezeljük a szöveg‑hintelést a tisztább eredményért.  
@@ -206,8 +202,3 @@ Nyugodtan kísérletezz különböző méretekkel, színmélységekkel vagy aká
 Boldog kódolást, és élvezd a HTML‑től a tiszta képekig tartó átalakulást!  
 
 ![Hogyan rendereljük a HTML példakimenetet](output.png "hogyan rendereljük a HTML példakimenetet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Create ResourceHandlingOptions Instance for HTML Loading
 url: /python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create ResourceHandlingOptions Instance for HTML Loading
 
 Ever wondered how to **create ResourceHandlingOptions instance** so you can keep a giant HTML page from blowing up your parser? You're not the only one—large documents with nested scripts, frames, or includes can quickly turn a simple scrape into a nightmare.  
@@ -165,14 +161,8 @@ Ready for the next step? Try swapping the depth limit, toggling `ignore_images`,
 
 If you found this guide useful, feel free to share it, star the repo, or drop a comment with your own tips. Happy parsing!
 
-
 ## What Should You Learn Next?
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

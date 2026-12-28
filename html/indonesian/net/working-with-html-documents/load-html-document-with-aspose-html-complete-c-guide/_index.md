@@ -24,10 +24,6 @@ title: Muat Dokumen HTML dengan Aspose.HTML – Panduan Lengkap C#
 url: /id/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML Document with Aspose.HTML – Complete C# Guide
 
 Pernahkah Anda perlu **load HTML document** dalam aplikasi .NET tetapi tidak yakin bagaimana cara menjaga setiap sumber daya—CSS, gambar, bahkan font yang disematkan—tetap di tempat yang Anda butuhkan? Anda tidak sendirian. Dalam tutorial ini kami akan membahas cara memuat dokumen HTML, menggunakan **custom resource handler**, menyematkan font, mengembalikan posisi memory stream, dan akhirnya memanggil **aspose html save** sehingga output siap untuk konsumsi selanjutnya.
@@ -221,8 +217,3 @@ Kami telah menunjukkan cara **load html document** menggunakan Aspose.HTML, meng
 - **Implementasikan lapisan caching** untuk sumber daya yang sering diakses, mengurangi I/O pada penyimpanan berikutnya.
 
 Silakan bereksperimen, coba hal-hal baru, dan kemudian kembali ke panduan ini untuk penyegaran cepat. Selamat coding, semoga HTML Anda selalu ter-render persis seperti yang Anda inginkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

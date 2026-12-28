@@ -24,10 +24,6 @@ title: Hogyan kombináljunk betűtípusokat programozottan C#‑ban – Lépésr
 url: /hu/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kombináljunk betűtípusokat programozottan C#-ban
 
 Gondolkodtál már azon, **hogyan kombináljunk betűtípusokat** egyetlen C# sorban? Lehet, hogy web‑alapú szerkesztőt, PDF generátort vagy játék UI‑t építesz, és olyan szövegre van szükséged, ami egyszerre **félkövér** *és* *dőlt*. A jó hír, hogy nem kell tucatnyi külön hívást írnod – egy apró bitműveleti trükkel már készen is vagy.
@@ -226,8 +222,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 Most, hogy ismered a trükköt, bátran kísérletezz – adj hozzá aláhúzást, áthúzást, vagy akár egyedi zászlókat az árnyék vagy domborítás hatásához. A minta szépen skálázható, így a UI kódod tiszta és kifejező marad.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapattagokkal, vagy csillagozd meg azt a repót, ahol a grafikus segédprogramjaidat tárolod. Boldog kódolást, és legyen a szöveged mindig pontosan úgy, ahogy elképzelted!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

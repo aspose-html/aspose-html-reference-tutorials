@@ -31,10 +31,6 @@ title: Come usare SaveOptions in Python – Ridurre le pagine HTML
 url: /it/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare SaveOptions in Python – Ridurre le pagine HTML
 
 Ti sei mai chiesto **come usare SaveOptions** per ridurre un enorme file HTML senza rompere nulla? Non sei l'unico. Quando includi una pagina che contiene decine di risorse annidate — pensa a CSS, JS o anche altri frammenti HTML — il risultato può gonfiarsi incontrollabilmente.  
@@ -218,8 +214,3 @@ Provalo, sperimenta con diversi valori di `max_handling_depth` e lascia che le p
 - [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Come renderizzare HTML come PNG – Guida completa C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Come comprimere HTML in C# – Salva HTML in Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

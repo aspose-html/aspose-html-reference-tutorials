@@ -47,10 +47,6 @@ title: Convert HTML template to HTML using Aspose.HTML for Java
 url: /java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML template to HTML using Aspose.HTML for Java
 
 If you need to **convert a template** into a ready‑to‑serve HTML page, this guide provides a complete solution. You will see how to **generate HTML from template** files, enable looping with **foreach**, and walk through a **Java template engine example** that works with XML or JSON data sources.
@@ -368,9 +364,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Convert HTML to PDF with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Edit HTML using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String with Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

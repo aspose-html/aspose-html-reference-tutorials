@@ -30,10 +30,6 @@ title: 在 C# 中將 HTML 儲存為 ZIP – 步驟教學
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 儲存為 ZIP – 步驟指南
 
 如果您需要在 .NET 應用程式中 **將 HTML 儲存為 ZIP**，本指南將展示完整的工作流程。您將學習如何 **載入 HTML 字串**、實作 **自訂資源處理程式**，以及在不寫入中間檔案到磁碟的情況下產生 ZIP 壓縮檔。
@@ -310,8 +306,3 @@ class Program
 - [將 HTML 儲存為 ZIP – 完整 C# 教學](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [從字串建立 HTML（C#） – 自訂資源處理程式指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

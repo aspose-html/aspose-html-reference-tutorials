@@ -63,10 +63,6 @@ title: Docx maken van html – Java-gids voor het converteren van HTML naar DOCX
 url: /nl/java/conversion-html-to-other-formats/create-docx-from-html-java-guide-to-convert-html-to-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak docx van html – Java‑gids om HTML naar DOCX te converteren
 
 Als je **docx van html wilt maken** en een betrouwbare, productie‑klare oplossing zoekt, is Aspose.HTML for Java de bibliotheek die het zware werk voor je doet. In deze tutorial zie je hoe je een ruwe HTML‑bestand—of zelfs een live webpagina—omzet in een gepolijst Word‑document met slechts een paar regels Java‑code.
@@ -313,11 +309,3 @@ Veel programmeerplezier, en geniet van de productiviteitsboost die Aspose.HTML a
 
 - [HTML naar Markdown converteren in Java volledige stap‑voor‑stap‑gids](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/)
 - [HTML‑document maken in Java stap‑voor‑stap‑gids met Aspose Htm](/html/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

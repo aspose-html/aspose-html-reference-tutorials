@@ -35,10 +35,6 @@ title: Come collegare i dati a una tabella HTML dinamica con colonne nome e cogn
 url: /it/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come associare dati a una tabella HTML dinamica con colonne nome e cognome
 
 Se hai bisogno di **come associare dati** a una tabella che cresce con ogni record, questa guida mostra una soluzione completa. Vedrai come generare una tabella HTML dinamica, popolare le righe della tabella e visualizzare il nome e il cognome di ogni persona senza scrivere markup ripetitivo.
@@ -317,8 +313,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

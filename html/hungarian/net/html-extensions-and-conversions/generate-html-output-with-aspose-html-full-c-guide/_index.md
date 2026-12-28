@@ -25,10 +25,6 @@ title: HTML kimenet generálása az Aspose.HTML segítségével – Teljes C# ú
 url: /hu/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML kimenet generálása Aspose.HTML – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **generálj HTML kimenetet** egy sablonból anélkül, hogy a fájlrendszert érintenéd? Nem vagy egyedül. Sok szerver‑oldali helyzetben a HTML‑t streamként kell használni — például zip‑eléshez, HTTP‑n keresztüli küldéshez vagy egy másik dokumentumba ágyazáshoz.  
@@ -238,8 +234,3 @@ A következő lépések lehetnek:
 * **Az eredmény stream‑elése egy ASP.NET Core végpontra** a valós‑idő PDF konverzióhoz.
 
 Próbáld ki ezeket, és hamarosan látni fogod, mennyire rugalmas az Aspose.HTML renderelő motor. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

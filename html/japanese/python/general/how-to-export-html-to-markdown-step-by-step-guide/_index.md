@@ -63,10 +63,6 @@ title: HTMLをMarkdownにエクスポートする方法 – ステップバイ�
 url: /ja/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown にエクスポートする方法 – 完全 Python チュートリアル
 
 HTML を **クリーンで読みやすい Markdown ファイル** にエクスポートしたいと思ったことはありませんか？ たとえば `<a>` タグや段落ブロックが多数あるレガシーサイトがあり、そのコンテンツを静的サイトジェネレータに移行したいとします。この壁にぶつかる開発者は少なくありません。
@@ -260,8 +256,3 @@ Happy coding, and may your Markdown always be clean!
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

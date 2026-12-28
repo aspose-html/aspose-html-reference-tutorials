@@ -38,10 +38,6 @@ url: /ar/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصفية الرسائل باستخدام Aspose.HTML for Java
 
 ## مقدمة
@@ -122,15 +118,8 @@ weight: 24
 **تم الاختبار مع:** Aspose.HTML for Java 23.12 (latest)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء معالج مخطط مخصص مع Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [معالجة البيانات وإدارة التدفقات في Aspose.HTML for Java](/html/java/data-handling-stream-management/)
 - [معالجة الرسائل والشبكات في Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

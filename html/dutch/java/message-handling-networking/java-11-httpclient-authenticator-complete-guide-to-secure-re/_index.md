@@ -23,10 +23,6 @@ title: java 11 httpclient authenticator – Complete gids voor beveiligde verzoe
 url: /nl/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – Complete gids voor beveiligde verzoeken
 
 Heb je ooit een **java 11 httpclient authenticator** nodig gehad om gegevens op te halen van een beveiligde API? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer een eenvoudige GET‑verzoek verandert in een 401 omdat de server Basic Auth verwacht. In deze tutorial laten we je **how to set basic auth java** zien met behulp van de moderne `HttpClient` die wordt geleverd met Java 11, en we koppelen het aan Aspose.HTML zodat je moeiteloos externe HTML‑documenten kunt laden.
@@ -219,8 +215,3 @@ Vanaf hier kun je:
 - Implementeer token‑verversingslogica voor OAuth‑beveiligde eindpunten.
 
 Probeer het uit, pas de referenties aan, en zie hoe moeiteloos je Java 11‑code met beveiligde services kan communiceren. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

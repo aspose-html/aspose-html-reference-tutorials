@@ -66,10 +66,6 @@ title: HTML sablon konvertálása – lépésről‑lépésre útmutató Java fe
 url: /hu/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sablon konvertálása – teljes útmutató Java fejlesztőknek
 
 Ha dinamikus adatokkal szeretnél **convert html template**, ez a tutorial pontosan megmutatja, hogyan teheted ezt Java-ban. Megtanulod, hogyan **generate html from xml**, hogyan csatold az XML forrást egy sablonhoz, és hogyan hajts végre megbízható **html to html conversion** csak néhány sor kóddal.
@@ -284,8 +280,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

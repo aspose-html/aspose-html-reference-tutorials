@@ -63,10 +63,6 @@ title: 將 HTML 轉換為 Markdown – 完整程式設計指南
 url: /zh-hant/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 Markdown – 完整程式指南
 
 有沒有想過要 **convert HTML to markdown** 時，如何不遺失內嵌圖片？你並不是唯一遇到這個問題的人。許多開發者在 markdown 檔案中會出現圖片連結失效，甚至整張圖片完全消失的窘況。
@@ -269,14 +265,8 @@ A: 將 `resource_opts.embed_images = False`。轉換器會產生指向原始檔�
 
 ![將 HTML 轉換為 Markdown 範例](/images/convert-html-to-markdown.png "顯示嵌入圖片結果的螢幕截圖")
 
-
 ## 相關教學
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

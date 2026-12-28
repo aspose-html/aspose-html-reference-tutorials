@@ -30,10 +30,6 @@ title: SVG aus HTML extrahieren – Vollständiger Leitfaden zum Exportieren von
 url: /de/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG aus HTML extrahieren – Vollständige Anleitung zum Exportieren von SVG-Dateien
 
 Haben Sie jemals **SVG aus HTML extrahieren** müssen, waren sich aber nicht sicher, welche API‑Aufrufe Ihnen tatsächlich eine saubere, eigenständige Datei liefern? Sie sind nicht allein. In vielen Web‑Automatisierungsprojekten steckt das SVG in einer Seite versteckt, und es herauszuholen, während das ursprüngliche Styling erhalten bleibt, ist ein wenig knifflig.  
@@ -170,8 +166,6 @@ Diese kleine Anpassung ermöglicht es Ihnen, **export svg file** massenhaft zu e
 
 Unten finden Sie das gesamte Skript, bereit, in ein ExtendScript‑Toolkit‑Fenster eingefügt und ausgeführt zu werden. Ersetzen Sie `YOUR_DIRECTORY` durch den Ordner, der Ihre HTML‑Datei enthält.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -179,8 +173,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

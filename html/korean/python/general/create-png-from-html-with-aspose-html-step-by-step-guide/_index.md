@@ -58,10 +58,6 @@ title: Aspose.HTML를 사용하여 HTML에서 PNG 만들기 – 단계별 가이
 url: /ko/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용하여 HTML에서 PNG 만들기 – 단계별 가이드
 
 HTML에서 **create PNG from HTML**을(를) 만들어야 했지만 어떤 라이브러리가 픽셀 단위로 완벽한 결과를 제공할지 몰라 고민한 적이 있나요? 혼자가 아닙니다. 많은 웹 자동화 프로젝트에서 스타일이 적용된 페이지를 고해상도 이미지로 변환하는 작업은 일상적인 일이며, 처음부터 올바르게 수행하면 디버깅에 드는 시간을 크게 절감할 수 있습니다.
@@ -287,14 +283,8 @@ if __name__ == "__main__":
 
 ![HTML에서 PNG로 변환 예시](/images/create-png-from-html.png "Aspose.HTML를 사용해 HTML에서 생성된 PNG 일러스트레이션")
 
-
 ## Related Tutorials
 
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML for Java를 사용해 HTML을 JPEG로 변환하는 방법](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Aspose.HTML for Java를 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

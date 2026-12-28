@@ -67,10 +67,6 @@ title: HTML 表格資料綁定教學 – 建立動態 HTML 表格
 url: /zh-hant/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – 完整程式指南
 
 如果你需要 **html table data binding** 將 JSON 清單轉換為即時 HTML 表格，本指南會精確示範如何操作。你將學會合併資料、遍歷集合，並在不撰寫重複標記的情況下 **show first name** 與其他欄位一起顯示。
@@ -272,8 +268,3 @@ A: 分頁屬於另一個議題。只渲染想顯示的集合切片，使用者�
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

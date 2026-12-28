@@ -52,10 +52,6 @@ title: Převod HTML do ZIP pomocí Aspose.HTML – Kompletní průvodce C#
 url: /cs/net/html-extensions-and-conversions/convert-html-to-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na ZIP pomocí Aspose.HTML – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **převést HTML na ZIP**, ale nebyli jste si jisti, jak udržet připojené obrázky pohromadě? Nejste v tom sami. V mnoha scénářích převodu webu na dokument máte úryvek HTML, který odkazuje na obrázky, skripty nebo styly, a chcete mít jeden archiv, který můžete odeslat nebo uložit.  
@@ -339,8 +335,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním Resource Handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Čtení ZIP souboru v Java – Tutoriál Aspose.HTML Message Handler](/html/english/java/handling-zip-files/zip-archive-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Python में HTML लोड कैसे करें और बड�
 url: /hi/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML लोड करना और बड़े HTML पेजों को पार्स करना
 
 यदि आपको बड़े दस्तावेज़ों को प्रोसेस करने वाले Python स्क्रिप्ट में **how to load HTML** की आवश्यकता है, तो यह गाइड एक पूर्ण समाधान दिखाता है। आप लोड के दौरान संसाधनों को सीमित करना, गहरी नेस्टेड पुनरावृत्ति से बचना, और मेमोरी समाप्त हुए बिना **parse large HTML pages** को विश्वसनीय रूप से करना सीखेंगे।
@@ -243,8 +239,3 @@ H2: Installation
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

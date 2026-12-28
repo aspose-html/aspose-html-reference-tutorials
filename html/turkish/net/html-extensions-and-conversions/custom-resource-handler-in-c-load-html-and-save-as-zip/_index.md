@@ -24,10 +24,6 @@ title: C#'ta Özel Kaynak İşleyicisi – HTML Yükle ve ZIP Olarak Kaydet
 url: /tr/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Kaynak İşleyici – URL'den HTML Yükle ve HTML'yi ZIP Olarak Kaydet
 
 Canlı bir sayfayı çekmek, tüm resimleri, scriptleri ve stil sayfalarını saklamak ve ardından hepsini düzenli bir ZIP dosyası olarak göndermek için **custom resource handler**'a hiç ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Birçok otomasyon projesinde—örneğin çevrim dışı okuyucular, arşivleme araçları veya test paketleri—**load HTML from URL** yapmak, tüm dış kaynakları yakalamak ve ardından **save HTML as ZIP** yapmak istersiniz, diske dokunmadan.  
@@ -212,8 +208,3 @@ Bir **custom resource handler**'ın **load HTML from URL**, her bağlı varlığ
 Sonraki adımlar? `MemoryStream`i dosya tabanlı bir akışla değiştirerek büyük siteleri işleyebilir veya `HtmlSaveOptions` ile çıktı düzenini özelleştirebilirsiniz. Ayrıca **download HTML with resources** işlemini ZIP yerine PDF olarak yapmak isterseniz Aspose.HTML'in PDF dönüşüm yeteneklerini keşfedebilirsiniz.
 
 Kodlamaktan keyif alın ve arşivleriniz her zaman düzenli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

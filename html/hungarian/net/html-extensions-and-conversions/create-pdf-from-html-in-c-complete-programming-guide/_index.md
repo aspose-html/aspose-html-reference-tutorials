@@ -54,10 +54,6 @@ title: PDF létrehozása HTML‑ből C#‑ban – Teljes programozási útmutat�
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből C#-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre PDF-et HTML-ből** anélkül, hogy egy tucat parancssori eszközzel küzdenél? Nem vagy egyedül. A legtöbb fejlesztő ebbe a helyzetbe kerül, amikor egy dinamikus weboldalt nyomtatható jelentéssé, számlává vagy letölthető brosúrává kell alakítania.
@@ -243,8 +239,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑re – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

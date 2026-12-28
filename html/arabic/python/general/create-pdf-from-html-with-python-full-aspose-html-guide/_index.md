@@ -71,10 +71,6 @@ title: إنشاء PDF من HTML باستخدام بايثون – دليل Aspos
 url: /ar/python/general/create-pdf-from-html-with-python-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML باستخدام Python – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا كيف **إنشاء PDF من HTML** دون التعامل مع أدوات خارجية أو العبث بحيل سطر الأوامر؟ لست الوحيد. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل صفحة ويب ديناميكية إلى PDF قابل للطباعة، خاصةً عندما يكون المشروع بلغة Python.  
@@ -282,8 +278,3 @@ Converter.convert(input_path, output_path, SaveOptions(pdf_options), load_opts)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

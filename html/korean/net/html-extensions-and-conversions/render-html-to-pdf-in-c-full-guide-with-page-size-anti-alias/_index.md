@@ -22,10 +22,6 @@ title: C#에서 HTML을 PDF로 렌더링하기 – 페이지 크기 및 안티�
 url: /ko/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF – Complete C# Tutorial
 
 HTML을 PDF로 **렌더링**해야 하는데 어떤 설정이 선명하고 인쇄 가능한 결과를 주는지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 웹‑투‑문서 프로젝트에서 출력물이 흐릿하거나, 페이지 크기가 맞지 않거나, 텍스트가 제대로 정렬되지 않는 경우가 있습니다. 좋은 소식은? Aspose.Html을 사용하면 페이지 크기부터 안티‑앨리어싱까지 모든 세부 사항을 제어할 수 있어 최종 PDF가 브라우저 화면과 정확히 동일하게 나옵니다.
@@ -249,8 +245,3 @@ class Program
 다음 단계로는 **export html as pdf**에 워터마크, 암호화, 디지털 서명 같은 추가 기능을 적용해 볼 수 있습니다—모두 방금 마스터한 렌더링 파이프라인을 기반으로 합니다. 다양한 페이지 크기, DPI 설정, 텍스트 렌더링 힌트를 실험해 보며 최종 문서가 어떻게 변하는지 확인해 보세요.
 
 궁금한 점이나 새로운 아이디어가 있으면 댓글로 공유해 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

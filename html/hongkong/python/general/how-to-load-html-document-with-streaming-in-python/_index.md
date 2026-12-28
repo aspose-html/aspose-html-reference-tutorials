@@ -57,10 +57,6 @@ title: 如何在 Python 中使用串流載入 HTML 文件
 url: /zh-hant/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中以串流方式載入 HTML 文件
 
 如果您需要 **載入 html 文件**，且檔案大小達到數百 MB 甚至更大，記憶體使用量很快就會成為問題。本指南提供一個完整、可直接執行的解決方案，利用 **HTML 串流** 讓記憶體消耗保持在低水平，同時仍能完整存取文件內容。
@@ -230,8 +226,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

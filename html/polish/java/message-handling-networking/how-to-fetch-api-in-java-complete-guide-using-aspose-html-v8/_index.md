@@ -25,10 +25,6 @@ title: Jak korzystać z Fetch API w Javie – Kompletny przewodnik z użyciem si
 url: /pl/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pobrać API w Javie – Kompletny przewodnik z użyciem silnika Aspose HTML V8
 
 Zastanawiałeś się kiedyś **jak pobrać API** z Javy bez wprowadzania ciężkiego klienta HTTP? Nie jesteś jedyny. Wielu programistów sięga po Apache HttpClient lub OkHttp, po czym patrzy na kod szablonowy i myśli: „Musi istnieć prostszy sposób.”  
@@ -193,8 +189,3 @@ Kompletne rozwiązanie to zaledwie kilka linii, a jednocześnie eliminuje potrze
 Śmiało eksperymentuj — zamień przykładowe API na własne, dopasuj wyodrębnianie JSON lub nawet renderuj pobrane dane w szablonie HTML przy użyciu funkcji manipulacji DOM Aspose HTML. Nie ma granic, gdy połączysz solidność Javy z elastycznością JavaScript.
 
 Miłego kodowania i ciesz się prostotą pobierania API w stylu **jak pobrać API**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

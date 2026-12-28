@@ -24,10 +24,6 @@ title: Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního sp
 url: /cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML v C# – Kompletní průvodce s vlastním Resource Handlerem
 
 Už jste se někdy zamysleli **jak uložit HTML** bez zásahu do souborového systému? Možná budujete cloud‑native službu, která potřebuje za běhu vygenerovat HTML stránku, zabalit ji do zipu nebo ji rovnou odeslat klientovi. V takovém případě je přístup založený jen na paměti přesně to, co potřebujete.  
@@ -257,8 +253,3 @@ Tento přístup je lehký, vhodný pro testování a ideální pro cloud‑first
 - Streamování výsledku přímo do HTTP odpovědi v ASP.NET Core.
 
 Vyzkoušejte to, upravte handler podle svých potřeb a nechte magii paměti zjednodušit váš HTML processing pipeline. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Cách truy vấn HTML trong Java – Trích xuất URL hình ảnh
 url: /vi/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Truy Vấn HTML trong Java – Trích Xuất URL Ảnh
 
 Bạn đã bao giờ tự hỏi **cách truy vấn HTML** trong Java để lấy ra mọi hình ảnh trên một trang chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn cần đọc các tệp HTML, thu thập ảnh, và sau đó làm gì đó hữu ích với các URL. Trong tutorial này chúng ta sẽ đi qua một ví dụ thực tế cho thấy **cách truy vấn HTML**, đọc tệp HTML theo kiểu Java, và lấy URL ảnh bằng Java.
@@ -187,8 +183,3 @@ Trong hướng dẫn này chúng ta đã bao quát **cách truy vấn HTML** tro
 Hãy tự do điều chỉnh mã để phù hợp với nhu cầu thu thập dữ liệu của bạn—cho dù bạn muốn lấy các thuộc tính khác, xử lý thẻ `<a>`, hoặc đưa các URL vào một công cụ tải xuống. Mô hình vẫn giữ nguyên: tải, truy vấn, lặp, và thực hiện.
 
 Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú vị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

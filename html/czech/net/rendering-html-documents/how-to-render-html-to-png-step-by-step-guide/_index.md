@@ -23,10 +23,6 @@ title: Jak renderovat HTML do PNG – krok za krokem
 url: /cs/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG – kompletní C# tutoriál
 
 Už jste se někdy zamýšleli **jak renderovat HTML** do souboru s obrázkem, aniž byste museli ručně spouštět prohlížeč? Možná potřebujete generovat miniatury pro e‑maily, archivovat stránku pro soulad s předpisy, nebo jednoduše převést dynamickou zprávu na sdíletelný obrázek. Ať je důvod jakýkoli, dobrá zpráva je, že to můžete udělat programově pomocí několika řádků C#.
@@ -253,8 +249,3 @@ Probrali jsme **jak renderovat HTML** do PNG souboru, rozebrali nuance **převod
 Další kroky? Vyzkoušejte výměnu `ImageFormat.Jpeg` za menší soubor, poexperimentujte s `Width = 1200` pro vysoce rozlišené sociální náhledy, nebo integrujte tuto funkci do ASP.NET endpointu, který na požádání vrací screenshoty. Možnosti jsou neomezené, jakmile ovládnete základy.
 
 Máte další otázky nebo zajímavý případ užití, který byste chtěli sdílet? Zanechte komentář níže — šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

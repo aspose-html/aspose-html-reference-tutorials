@@ -59,10 +59,6 @@ title: Chuyển đổi HTML sang PDF với phông chữ in đậm‑nghiêng b�
 url: /vi/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF với phông chữ in đậm‑nghiêng bằng Aspose.HTML
 
 Nếu bạn cần **chuyển đổi HTML sang PDF** và muốn kết quả giữ nguyên văn bản in đậm và nghiêng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.HTML. Bạn sẽ học cách *lưu HTML dưới dạng PDF* đồng thời cấu hình các tùy chọn render để hình ảnh mượt mà và văn bản rõ ràng.
@@ -231,17 +227,10 @@ Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho môi trường 
 
 Từ đây, bạn có thể khám phá các tùy chỉnh bổ sung—như nhúng phông chữ tùy chỉnh, thay đổi lề trang, hoặc áp dụng watermark. Hãy thử nghiệm các tùy chọn render khác nhau mà Aspose.HTML cung cấp để tinh chỉnh PDF cho bất kỳ kịch bản nào. Chúc bạn lập trình vui vẻ!
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

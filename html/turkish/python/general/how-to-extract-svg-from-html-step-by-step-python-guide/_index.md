@@ -60,10 +60,6 @@ title: HTML'den SVG Nasıl Çıkarılır – Adım Adım Python Rehberi
 url: /tr/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den SVG Nasıl Çıkarılır – Tam Python Rehberi
 
 HTML sayfasından **SVG nasıl çıkarılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, raporlar, tasarım sistemleri veya çevrim dışı belgeler için web sayfalarından vektör grafikler çekmek zorunda kalıyor. İyi haber? Birkaç satır Python ve Aspose.HTML ile tüm süreci otomatikleştirebilirsiniz—sürükle‑bırak gerekmez.
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [.NET'te Aspose.HTML ile SVG'yi PDF'e Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

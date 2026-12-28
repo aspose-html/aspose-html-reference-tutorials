@@ -24,10 +24,6 @@ title: Cách Kết Hợp Các Phông Chữ Theo Chương Trình Trong C# – Hư
 url: /vi/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kết Hợp Các Phông Chữ Theo Chương Trình trong C#
 
 Bạn đã bao giờ tự hỏi **cách kết hợp các phông chữ** trong một dòng mã C# chưa? Có thể bạn đang xây dựng một trình soạn thảo web, một trình tạo PDF, hoặc giao diện người dùng trong game, và bạn cần văn bản vừa **đậm** *vừa* *nghiêng* cùng một lúc. Tin tốt là bạn không cần viết hàng tá lời gọi riêng biệt—chỉ cần một mẹo bitwise nhỏ và bạn đã sẵn sàng.
@@ -242,8 +238,3 @@ Chúng ta đã khám phá **cách kết hợp các phông chữ** trong C# từ 
 Bây giờ bạn đã nắm được thủ thuật, hãy thử nghiệm—thêm gạch dưới, gạch ngang, hoặc thậm chí các cờ tùy chỉnh cho bóng đổ hoặc hiệu ứng nổi. Mẫu này mở rộng một cách tuyệt vời, giúp mã UI của bạn luôn sạch sẽ và biểu đạt.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp hoặc đánh dấu sao cho repository nơi bạn lưu trữ các tiện ích đồ họa. Chúc lập trình vui vẻ, và hy vọng văn bản của bạn luôn hiển thị đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 Java 中按類別選取 div – 完整 XPath 指南
 url: /zh-hant/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中依 class 選取 div – 完整 XPath 教學
 
 是否曾在 Java 專案中**依 class 選取 div**，卻不確定哪個 API 能提供可靠的結果？你並不孤單。大多數開發者在嘗試解析 HTML 檔案、等待載入完成，然後執行回傳 `NodeSet` 的 XPath 表達式時，都會卡在同一個問題上。
@@ -221,8 +217,3 @@ filter(//div, function($n){lower-case($n/@class) = 'test'})
 接下來可以嘗試將斷言換成其他屬性、實驗 `map` 或 `for-each` XPath 函式，或將此程式碼片段整合至更大的網路爬蟲流程。現在你已掌握 **載入 HTML Java**、**等待 HTML 載入**、以及 **在 Java 中評估 XPath** 的核心技巧。
 
 祝編程愉快，歡迎在留言區提出問題——沒有問題太小，讓我們一起精通 Java 中的 XPath 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Πώς να προσθέσετε πρόθεμα σε επικεφαλίδ
 url: /el/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Πρόθεμα σε HTML Επικεφαλίδες με Python – Πλήρης Οδηγός
 
 Το πώς να προσθέσετε πρόθεμα σε HTML επικεφαλίδες χρησιμοποιώντας Python είναι μια συχνή ανάγκη όταν διαχειρίζεστε έναν ιστότοπο που λαμβάνει συχνές ενημερώσεις. Σε αυτόν τον οδηγό θα δούμε πώς να επιλέγουμε πολλαπλές επικεφαλίδες, να αλλάζουμε τους τίτλους HTML και να αποθηκεύουμε το τροποποιημένο HTML—όλα χωρίς να αφήσετε τον επεξεργαστή σας.
@@ -269,8 +265,3 @@ for html_path in source_dir.glob("*.html"):
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

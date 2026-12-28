@@ -24,10 +24,6 @@ title: Mettre le texte en gras et italique en C# – Guide rapide pour styliser 
 url: /fr/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre le texte en gras italique en C# – Guide rapide pour le style HTML
 
 Vous avez déjà eu besoin de **mettre du texte en gras italique** dans un fichier HTML depuis une application C# ? Vous n'êtes pas seul ; c'est une demande fréquente lors de la génération de rapports, d'e‑mails ou d'extraits web dynamiques. Bonne nouvelle ? Vous pouvez le faire en quelques lignes seulement avec Aspose.HTML.
@@ -207,8 +203,3 @@ Vous savez maintenant comment **mettre du texte en gras italique** dans un fichi
 Vous avez d’autres questions sur la manipulation HTML en C# ? N’hésitez pas à explorer des sujets connexes comme *load html document c#*, *use GetElementsByTagName* ou *set font style programmatically* pour aller plus loin. Bon codage !
 
 ![exemple de texte en gras italique](image.png "Capture d'écran montrant un paragraphe rendu en gras et italique après l'application du style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

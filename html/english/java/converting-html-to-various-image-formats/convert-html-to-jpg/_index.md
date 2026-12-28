@@ -14,10 +14,6 @@ keywords:
 - generate jpg from html
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to JPG with Aspose.HTML for Java
 
 In this tutorial you’ll learn **how to convert HTML to JPG** using the powerful Aspose.HTML library for Java. Whether you need to generate thumbnails, create image reports, or archive web pages as pictures, converting HTML to JPG is a common requirement in modern applications. We’ll walk through the prerequisites, import the necessary packages, and break the conversion process into clear, manageable steps so you can master the workflow quickly.
@@ -152,10 +148,3 @@ If you have any further questions or need support, feel free to visit the [Aspos
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

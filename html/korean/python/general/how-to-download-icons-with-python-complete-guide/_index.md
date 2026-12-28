@@ -30,10 +30,6 @@ title: Python으로 아이콘을 다운로드하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 아이콘 다운로드하기 – 완전 가이드
 
 웹사이트에서 **아이콘을 다운로드하는 방법**을 수동으로 오른쪽 클릭하지 않고도 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 브랜드 감사 도구를 만들든, 마주치는 모든 파비콘을 로컬에 복사하고 싶든, 이 작업을 마스터하면 시간과 타이핑을 크게 절약할 수 있습니다.
@@ -244,8 +240,3 @@ for index, href in enumerate(icon_hrefs):
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

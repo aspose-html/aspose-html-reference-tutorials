@@ -24,10 +24,6 @@ title: HTML-document maken met Java – JSON ophalen en inhoud genereren
 url: /nl/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken – Volledige Java-tutorial
 
 Heb je ooit **HTML-document maken** on-the-fly moeten **maken**, maar wist je niet hoe je externe gegevens erin kon halen? Je bent niet de enige. In veel projecten wil je JSON ophalen met JavaScript, het resultaat in een pagina injecteren en vervolgens de uiteindelijke markup opslaan als een statisch bestand. Deze gids laat je precies zien hoe je dat doet met Aspose.HTML voor Java.
@@ -220,8 +216,3 @@ Je weet nu hoe je programmatically in Java **HTML-document** kunt **maken**, **f
 Probeer vervolgens het script uit te breiden om over een array van objecten te itereren, CSS‑styling toe te voegen, of meerdere pagina's te genereren met dezelfde techniek. Je kunt ook de `fetch`‑URL vervangen door je eigen API om dynamische gegevens om te zetten in statische snapshots—perfect voor SEO‑vriendelijke pre‑rendering.
 
 Veel plezier met coderen, en deel gerust je experimenten in de reacties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

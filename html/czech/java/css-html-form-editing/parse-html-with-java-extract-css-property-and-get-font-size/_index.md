@@ -24,10 +24,6 @@ title: 'Analyzovat HTML v Javě: Extrahovat CSS vlastnost a získat velikost pí
 url: /cs/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyzování HTML v Javě – Kompletní průvodce extrakcí CSS vlastnosti a získáním velikosti písma
 
 Už jste se někdy zamysleli, jak **parse HTML with Java** a získat přesné stylování elementu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují přečíst barvu odstavce nebo jeho velikost písma přímo z markup, zejména když stránka používá externí styly nebo inline pravidla.
@@ -250,8 +246,3 @@ Každé z těchto rozšíření staví na jádrové technice, kterou jsme probra
 ## Závěr
 
 Prošli jsme kompletním, spustitelným příkladem, který ukazuje, jak **parse HTML with Java**,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

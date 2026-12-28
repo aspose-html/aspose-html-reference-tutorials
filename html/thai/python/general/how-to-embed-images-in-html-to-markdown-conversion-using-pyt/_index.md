@@ -57,10 +57,6 @@ title: วิธีฝังรูปภาพในการแปลง HTML �
 url: /th/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพในการแปลง HTML เป็น Markdown ด้วย Python
 
 หากคุณต้องการ **วิธีฝังรูปภาพ** ระหว่างการแปลงไฟล์ HTML เป็น Markdown, บทแนะนำนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน ด้วย Aspose.HTML สำหรับ Python คุณสามารถแปลง HTML เป็น Markdown, ฝังรูปภาพทุกภาพเป็นสตริง Base64, และบันทึกผลลัพธ์ด้วยการเรียกเพียงครั้งเดียว
@@ -238,8 +234,3 @@ python embed_html_to_markdown.py
 - [วิธีบันทึก HTML เป็น GIF ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Créer du markdown à partir de HTML – Guide complet Python (Aspose.HTM
 url: /fr/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer du markdown à partir de HTML – Guide complet Python (Aspose.HTML)
 
 Vous avez déjà eu besoin de **créer du markdown à partir de HTML** sans savoir quelle bibliothèque choisir ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le problème de trouver une méthode fiable pour *convertir du HTML en markdown* sans se battre avec des expressions régulières désordonnées.  
@@ -308,17 +304,10 @@ N’hésitez pas à expérimenter—modifiez les options, essayez différentes s
 *Image : Une capture d’écran du résultat de la conversion (sample.md) montrant du Markdown propre après utilisation d’Aspose.HTML.*  
 **Texte alternatif :** *créer du markdown à partir de html – fichier Markdown d’exemple généré par Aspose.HTML pour Python*
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

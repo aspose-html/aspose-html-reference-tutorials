@@ -22,10 +22,6 @@ title: ดึงสไตล์ที่คำนวณขององค์ป�
 url: /th/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับสไตล์ที่คำนวณแล้วขององค์ประกอบใน Java – คู่มือเต็มขั้นตอน
 
 เคยต้องการ **get element computed style** ใน Java แต่ไม่แน่ใจว่าจะใช้ API ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อย้ายจากการเขียนสคริปต์ด้านเบราว์เซอร์ไปสู่การประมวลผลด้านเซิร์ฟเวอร์ ข่าวดีคือด้วย Aspose.HTML คุณสามารถโหลดไฟล์ HTML, เลือกองค์ประกอบตามคลาส, และดึงคุณสมบัติ CSS ใด ๆ—including the elusive background color—โดยไม่ต้องออกจาก Java.
@@ -209,8 +205,3 @@ if (highlightedDiv == null) {
 ขั้นตอนต่อไป? ลองขยายตัวอย่างเพื่อวนลูปผ่านทุกองค์ประกอบที่มีคลาสที่กำหนด, หรือเขียนสไตล์ที่ดึงออกเป็นไฟล์ JSON เพื่อการวิเคราะห์ต่อไป คุณอาจรวมกับ Aspose.PDF เพื่อสร้างรายงานที่รวมสีที่คำนวณไว้—เหมาะสำหรับ pipeline การทดสอบ UI อัตโนมัติ
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น หรือดูเอกสารอย่างเป็นทางการของ Aspose สำหรับการเจาะลึก API ของ DOM. ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับพลังของการดึง CSS ด้านเซิร์ฟเวอร์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

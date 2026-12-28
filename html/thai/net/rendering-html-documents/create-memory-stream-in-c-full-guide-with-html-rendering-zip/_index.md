@@ -24,10 +24,6 @@ title: สร้าง Memory Stream ใน C# – คู่มือเต็�
 url: /th/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Memory Stream ใน C# – คู่มือเต็มพร้อมการเรนเดอร์ HTML & การส่งออก ZIP
 
 เคยสงสัยไหมว่า **create memory stream** ใน C# แล้วแปลงเอกสาร HTML ให้เป็นภาพ PNG, ไฟล์ ZIP, หรือแม้กระทั่งเปลี่ยนสไตล์ฟอนต์แบบเรียลไทม์? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการตัวแทนเอกสารในหน่วยความจำโดยไม่ต้องสัมผัสระบบไฟล์  
@@ -273,8 +269,3 @@ class Program
 - **Combine multiple HTML pages** เป็น ZIP เดียวสำหรับการส่งออกเป็นกลุ่ม
 
 ทดลองเล่นได้ตามสบาย, และอย่าลังเลที่จะคอมเมนต์หากเจออุปสรรค. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /it/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica di moduli CSS e HTML con Aspose.HTML per Java
 
 ## Introduzione
@@ -54,20 +50,8 @@ Scopri come estrarre i CSS da una pagina web usando Aspose.HTML per Java in ques
 ### [Come leggere CSS in Java – Guida passo‑passo](./how-to-read-css-in-java-step-by-step-guide/)
 Scopri come leggere e analizzare i file CSS in Java utilizzando Aspose.HTML, con esempi pratici e consigli passo‑passo.
 
-
-
-
-
-
-
 ### [Recupera lo stile calcolato Java – Estrai il colore di sfondo da HTML](./get-computed-style-java-extract-background-color-from-html/)
 Scopri come ottenere lo stile calcolato di un elemento e estrarre il colore di sfondo da un documento HTML usando Aspose.HTML per Java.
-
-
-
-
-
-
 
 ### [Come leggere CSS da HTML con Aspose.HTML in Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
 Scopri come leggere i file CSS da un documento HTML usando Aspose.HTML per Java in questa guida dettagliata.
@@ -138,9 +122,3 @@ Scopri come estrarre le regole CSS da un elemento HTML usando Aspose.HTML per Ja
 
 ### [Come leggere il CSS ed estrarre il colore di sfondo da un file HTML in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Come leggere il CSS in Java ed estrarre il colore di sfondo da un elemento. Impara a analizzare un file HTML, ottenere lo stile dell'elemento e leggere il colore di sfondo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

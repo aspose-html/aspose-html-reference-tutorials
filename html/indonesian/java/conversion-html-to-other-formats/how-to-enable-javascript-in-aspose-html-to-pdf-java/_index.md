@@ -24,10 +24,6 @@ title: Cara Mengaktifkan JavaScript di Aspose HTML ke PDF (Java)
 url: /id/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan JavaScript di Aspose HTML ke PDF (Java)
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan javascript** saat mengubah halaman web menjadi PDF dengan Java? Mungkin Anda memiliki dashboard yang membangun tabel secara dinamis, atau formulir yang memvalidasi dirinya sendiri dengan skrip sisi‑klien. Tanpa dukungan JavaScript, konverter hanya akan mengekspor HTML mentah dan Anda akan kehilangan semua konten dinamis itu.  
@@ -207,8 +203,3 @@ Kami telah membahas **cara mengaktifkan javascript** dalam pipeline konversi Asp
 Siap untuk tantangan berikutnya? Cobalah mengonversi situs multi‑halaman, bereksperimen dengan fitur keamanan PDF, atau integrasikan konversi ke dalam microservice Spring Boot. Prinsip yang sama—mengaktifkan JavaScript, mengelola batas waktu, dan menangani sumber daya—berlaku di semua skenario tersebut.
 
 Selamat coding, semoga PDF Anda selalu ter-render persis seperti yang Anda bayangkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

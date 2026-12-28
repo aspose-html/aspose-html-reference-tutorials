@@ -36,10 +36,6 @@ title: Πώς να φορτώσετε έγγραφο HTML από αρχείο μ
 url: /el/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε έγγραφο HTML από αρχείο με Aspose.HTML σε C#
 
 Εάν χρειάζεται να **φορτώσετε έγγραφο HTML από αρχείο** και να ελέγξετε την απόδοσή του, αυτό το tutorial σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να ρυθμίσετε την απόδοση εικόνων, να ενεργοποιήσετε το text hinting και να παρέχετε έναν προσαρμοσμένο διαχειριστή πόρων που επιστρέφει κενά streams για εξωτερικά assets. Στο τέλος του οδηγού μπορείτε να αποθηκεύσετε το επεξεργασμένο HTML σε ένα memory stream ή σε οποιονδήποτε άλλο προορισμό προτιμάτε.
@@ -229,8 +225,3 @@ class MemoryResourceHandler : ResourceHandler
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

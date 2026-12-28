@@ -48,10 +48,6 @@ title: Cómo habilitar ClearType – habilitar el modo de suavizado en .NET
 url: /es/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar Clear Type – Activar el modo de suavizado en .NET
 
 ¿Alguna vez te has preguntado **cómo habilitar Clear Type** para tu UI de .NET y lograr que el texto se vea ultra‑nítido? No estás solo. Muchos desarrolladores se topan con una pared cuando las etiquetas de su aplicación se ven borrosas en pantallas de alta DPI, y la solución es sorprendentemente simple. En este tutorial recorreremos paso a paso los pasos exactos para habilitar Clear Type **y** activar el modo de suavizado para que tus gráficos tengan ese acabado pulido.
@@ -207,8 +203,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 A continuación tienes un fragmento de proyecto WinForms autocontenido que puedes pegar en una nueva clase de formulario. Incluye todas las piezas que discutimos, desde las directivas `using` hasta el método `OnPaint`.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -216,8 +210,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo habilitar Antialiasing en C# – Bordes suaves](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Cómo habilitar Antialiasing al convertir DOCX a PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

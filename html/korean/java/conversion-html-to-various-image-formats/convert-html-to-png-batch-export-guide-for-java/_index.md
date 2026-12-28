@@ -71,10 +71,6 @@ title: HTML을 PNG로 변환 – Java 배치 내보내기 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환 – 완전한 Java 배치 내보내기 튜토리얼
 
 한두 개의 파일만 가지고 **HTML을 PNG로 변환**해야 하는 상황에서 파일을 하나씩 실행할 시간이 없었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 파이프라인—예를 들어 청구서 생성기, 썸네일 제작기, 정적 사이트 스냅샷 등—에서 개발자는 **여러 HTML 파일을 한 번에 변환**해야 합니다. 좋은 소식은? Aspose.HTML for Java를 사용하면 *병렬 처리 스레드 풀*을 만들고 각 작업마다 **이미지 해상도 DPI**를 설정할 수 있으며, IDE를 떠날 필요도 없습니다.
@@ -295,8 +291,3 @@ A: 예, Selenium + headless Chrome이나 wkhtmltoimage 같은 방법도 있지�
 
 **Q: 스레드 풀은 하이퍼스레딩을 고려하나요?**  
 A: 기본적으로 풀 크기는 `Runtime.getRuntime().availableProcessors()`와 동일합니다. 논리 코어를 포함하므로 하이퍼스레딩도 자동으로 활용됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

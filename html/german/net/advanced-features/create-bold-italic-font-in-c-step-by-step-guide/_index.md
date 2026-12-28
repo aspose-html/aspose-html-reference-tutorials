@@ -53,10 +53,6 @@ title: Fett‑kursiven Font in C# erstellen – Schritt‑für‑Schritt‑Anlei
 url: /de/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fetter kursiver Font in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 If you need to **create bold italic font** in C#, this guide shows you exactly how to do it. You’ll see a complete, runnable example that also demonstrates how to **create font in C#** using the standard .NET `Font` class.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Wie man Schriftarten programmgesteuert in C# kombiniert – Schritt‑für‑Schritt‑Anleitung](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [HTML‑Dokument mit formatiertem Text erstellen und als PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [docx in png konvertieren – ZIP‑Archiv erstellen C#‑Tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

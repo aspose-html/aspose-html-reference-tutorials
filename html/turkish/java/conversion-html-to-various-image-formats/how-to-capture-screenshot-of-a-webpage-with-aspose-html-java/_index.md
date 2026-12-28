@@ -25,10 +25,6 @@ title: Aspose HTML ile bir web sayfasının ekran görüntüsünü nasıl alabil
 url: /tr/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML – Java ile bir web sayfasının ekran görüntüsünü nasıl yakalarız
 
 Dinamik bir web sayfasının **ekran görüntüsünü nasıl yakalarız** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—test, izleme veya içerik arşivleme—HTML'yi bir bitmap dosyasına dönüştürmenin güvenilir bir yoluna ihtiyacınız var. İyi haber? Aspose.HTML for Java bunu çocuk oyuncağı haline getiriyor.
@@ -161,8 +157,3 @@ Denemekten çekinmeyin: baskı kalitesinde varlıklar için DPI'yi değiştirin,
 **how to convert html** hakkında başka ortamlarla ilgili sorularınız varsa ya da kimlik doğrulama ipuçlarıyla ilgili yardıma ihtiyacınız varsa, aşağıya bir yorum bırakın, iyi kodlamalar!  
 
 ![Aspose HTML Java kullanarak bir web sayfasının ekran görüntüsünü yakalama](https://example.com/assets/screenshot-demo.png "Aspose HTML Java kullanarak bir web sayfasının ekran görüntüsünü yakalama")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

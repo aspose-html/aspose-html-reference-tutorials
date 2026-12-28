@@ -47,10 +47,6 @@ title: Obtener datos de la API en Java con Aspose.HTML - Guía completa
 url: /es/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener datos de la API en Java con Aspose.HTML – Guía completa
 
 ¿Alguna vez te has preguntado cómo **fetch api data** en Java sin salir de la comodidad de tu IDE? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan llamar a un servicio remoto desde una página HTML renderizada por Aspose.HTML y luego traer el resultado de vuelta a Java.  
@@ -275,8 +271,3 @@ Cada uno de estos se basa en las mismas ideas centrales: **execute async javascr
 - [Cómo ejecutar JavaScript en Java – Guía completa](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Agregar elemento al cuerpo con Aspose.HTML para Java usando un observador de mutación DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Cómo establecer tiempo de espera – Gestionar el tiempo de espera de red en Aspose.HTML para Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

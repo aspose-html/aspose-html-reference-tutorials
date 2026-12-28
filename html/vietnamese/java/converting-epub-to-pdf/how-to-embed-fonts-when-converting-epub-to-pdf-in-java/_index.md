@@ -22,10 +22,6 @@ title: Thiết lập kích thước trang PDF & nhúng phông chữ cho EPUB san
 url: /vi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kích Thước Trang PDF & Nhúng Phông Chữ cho EPUB sang PDF trong Java
 
 Nếu bạn cần **đặt kích thước trang PDF** trong khi **chuyển EPUB sang PDF** và đảm bảo tài liệu kết quả trông giống hệt nguồn, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ Java hoàn chỉnh, sẵn sàng cho môi trường sản xuất, cho thấy cách **nhúng phông chữ pdf**, chọn **kích thước trang pdf tùy chỉnh**, và thực hiện chuyển đổi với Aspose.HTML. Khi kết thúc, bạn sẽ có một chương trình sẵn sàng chạy và tạo ra PDF chính xác mỗi lần.
@@ -218,10 +214,3 @@ Chúc lập trình vui vẻ, và mong các PDF của bạn luôn trông đúng n
 **Cập nhật lần cuối:** 2026-04-12  
 **Kiểm tra với:** Aspose.HTML for Java 23.10  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

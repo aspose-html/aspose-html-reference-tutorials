@@ -54,10 +54,6 @@ title: Java aanroepen vanuit javascript – host object toevoegen en javascript 
 url: /nl/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java aanroepen vanuit JavaScript – hostobject toevoegen en JavaScript uitvoeren in Java
 
 Heb je ooit **java vanuit javascript** moeten aanroepen binnen een Java‑applicatie? Misschien bouw je een dynamische HTML‑rapportengine of wil je simpelweg een Java‑logger beschikbaar maken voor een script dat je beheert. In deze tutorial zie je precies hoe je een hostobject toevoegt, JavaScript uitvoert in Java, en zelfs **logt vanuit JavaScript** terug naar de JVM — allemaal met Aspose.HTML.
@@ -322,10 +318,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Scriptuitvoering inschakelen in Java – Complete Aspose HTML Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Javascript uitvoeren in Java – Complete Guide to Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Hoe JavaScript sandboxen – Complete Aspose HTML Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

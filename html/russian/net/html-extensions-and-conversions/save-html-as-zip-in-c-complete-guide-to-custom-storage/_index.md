@@ -53,10 +53,6 @@ title: Сохранить HTML в ZIP в C# – Полное руководст
 url: /ru/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить HTML в ZIP в C# – Полное руководство по пользовательскому хранилищу
 
 Нужно **сохранить HTML в ZIP** в .NET приложении? Вы не единственный, кто сталкивается с этой проблемой. В этом руководстве мы подробно покажем, как **сохранить HTML в ZIP**, реализовав небольшой класс пользовательского хранилища, подключив его к конвейеру HTML‑в‑ZIP и используя `MemoryStream` для обработки в памяти.
@@ -283,8 +279,3 @@ class Program
 - [Сохранить HTML в ZIP в C# – Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Как упаковать HTML в ZIP в C# – Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

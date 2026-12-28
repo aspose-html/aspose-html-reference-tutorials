@@ -22,10 +22,6 @@ title: HTML에서 썸네일 생성 방법 – Java 가이드
 url: /ko/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 썸네일 생성하기 – Java 가이드
 
 Java에서 HTML 페이지의 **썸네일 생성**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. CMS용 미리보기 서비스를 구축하거나 자동 테스트를 위한 빠른 스냅샷이 필요하든, HTML을 PNG 썸네일로 변환하는 것은 흔한 어려움입니다.  
@@ -206,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 다음 단계가 준비되셨나요? 배경색이나 압축 수준과 같은 다양한 `ImageSaveOptions`를 실험해 보거나, 풀을 원시 HTML을 받아 즉시 썸네일을 반환하는 REST 엔드포인트에 통합해 보세요. 기본을 마스터하면 가능성은 무한합니다.
 
 코딩을 즐기세요, 그리고 여러분의 썸네일이 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

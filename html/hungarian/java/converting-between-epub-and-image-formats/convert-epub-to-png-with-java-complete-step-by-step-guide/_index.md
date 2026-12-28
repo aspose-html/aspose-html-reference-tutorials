@@ -24,10 +24,6 @@ title: EPUB konvertálása PNG-re Java-val – Teljes lépésről‑lépésre ú
 url: /hu/java/converting-between-epub-and-image-formats/convert-epub-to-png-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása PNG-re – Teljes Java útmutató
 
 Valaha szükséged volt **convert EPUB to PNG**-re, de nem tudtad, melyik könyvtár teszi ezt egyetlen sorban? Nem vagy egyedül. Sok fejlesztő ugyanabba a falba ütközik, amikor egy e‑könyvet képpé akar alakítani bélyegképek, előnézetek vagy közösségi média megosztás céljából.  
@@ -249,8 +245,3 @@ A következő lépések lehetnek:
 Nyugodtan kísérletezz DPI‑vel, képformátumokkal vagy kötegelt feldolgozással – ezek a finomhangolások gyakran a legnagyobb különbséget jelentik a valós projektekben.
 
 Van kérdésed vagy egy nehéz e‑könyv eset? Hagyd meg a megjegyzést, és örömmel segítek. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

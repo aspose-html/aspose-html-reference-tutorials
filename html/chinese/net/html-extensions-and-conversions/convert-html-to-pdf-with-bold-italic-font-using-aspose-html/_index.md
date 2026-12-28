@@ -55,10 +55,6 @@ title: 使用 Aspose.HTML 将 HTML 转换为 PDF 并使用粗斜体字体
 url: /zh/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 将 HTML 转换为 PDF 并使用粗斜体字体
 
 如果您需要 **将 HTML 转换为 PDF** 并希望输出保留粗体和斜体文本，本指南将向您展示如何使用 Aspose.HTML 完成此操作。您将学习如何 *将 HTML 保存为 PDF*，并配置渲染选项以获得平滑的图像和清晰的文本。
@@ -232,8 +228,3 @@ class Program
 - [在 Java 中将 HTML 转换为 PDF – 完整指南，包含字体嵌入](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [在 Java 中将 HTML 转换为 PDF – 设置 PDF 页面尺寸、分辨率并保存 HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [如何使用 Aspose – 在 Java 中批量将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

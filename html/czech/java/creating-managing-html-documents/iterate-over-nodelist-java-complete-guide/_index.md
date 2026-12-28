@@ -24,10 +24,6 @@ title: Iterace přes NodeList v Javě – Kompletní průvodce
 url: /cs/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate over NodeList Java – Kompletní průvodce
 
 Potřebujete **iterate over NodeList Java** a získat URL odkazů? V tomto tutoriálu vás provedeme reálným příkladem, který přesně to dělá. Ať už vytváříte crawler, skript pro migraci dat, nebo jen potřebujete stáhnout několik značek anchor, níže uvedené kroky vás dostanou od surového HTML souboru k seznamu hodnot `href` během několika sekund.
@@ -142,8 +138,3 @@ Nyní víte, jak **iterate over NodeList Java**, použít **how to queryselector
 Co dál? Zkuste vyměnit selektor za jiné elementy (`x|div`, `x|span[data-id]`) nebo exportovat sesbírané URL do CSV souboru. Můžete také experimentovat s asynchronním načítáním, pokud zpracováváte desítky souborů paralelně.
 
 Neváhejte zanechat komentář, pokud narazíte na problém, a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

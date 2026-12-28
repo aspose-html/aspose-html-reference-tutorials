@@ -58,10 +58,6 @@ title: Hoe een HTML-document te laden met streaming in Python
 url: /nl/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe html‑document te laden met streaming in Python
 
 Als je **html-document** bestanden nodig hebt die enkele honderden megabytes of groter zijn, loop je snel tegen geheugen‑gebruik problemen aan. Deze gids toont je een complete, kant‑klaar oplossing die **HTML streaming** gebruikt om het geheugenverbruik laag te houden terwijl je nog steeds volledige toegang tot de inhoud van het document krijgt.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

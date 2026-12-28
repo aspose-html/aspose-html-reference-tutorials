@@ -23,10 +23,6 @@ title: HTML kép renderelése C#-ban – Teljes Aspose.Html útmutató
 url: /hu/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML kép renderelése C#‑ban – Teljes Aspose.Html útmutató
 
 Valaha szükséged volt **HTML képet renderelni** egy markup részletből, de nem tudtad, melyik API‑t válaszd? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja dinamikus HTML‑t PNG‑re vagy JPEG‑re konvertálni futás közben. A jó hír? Az Aspose.Html ezt gyerekjátékká teszi, és még egy egyedi kezelőt is csatlakoztathatsz, hogy meghatározd, hová kerülnek az erőforrások.
@@ -258,8 +254,3 @@ Készen állsz a következő kihívásra? Próbáld meg a `ImageSaveOptions`‑t
 Ha elakadsz, vagy van ötleted a további fejlesztésekre, nyugodtan hagyj megjegyzést. Jó kódolást, és élvezd a HTML‑ből pixel‑kép készítését!
 
 ![Diagram a render html image munkafolyamatáról](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

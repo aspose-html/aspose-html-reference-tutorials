@@ -16,10 +16,6 @@ url: /vi/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -154,10 +150,3 @@ if (configuration != null) {
 **Cập nhật lần cuối:** 2026-04-05  
 **Đã kiểm tra với:** Aspose.HTML cho Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

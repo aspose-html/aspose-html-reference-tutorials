@@ -54,10 +54,6 @@ title: Hoe antialiasing inschakelen tijdens het renderen van HTML naar PNG
 url: /nl/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing in te schakelen tijdens het renderen van HTML naar PNG
 
 Als je **antialiasing wilt inschakelen** bij het converteren van webpagina’s naar bitmap‑bestanden, laat deze gids je de exacte stappen zien. Aan het einde van de tutorial kun je **HTML naar PNG renderen**, vet‑en‑cursieve letterstijlen toepassen en een afbeelding van hoge kwaliteit uit elk HTML‑document produceren.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

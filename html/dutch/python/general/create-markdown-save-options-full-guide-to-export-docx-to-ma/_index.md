@@ -60,10 +60,6 @@ title: Maak markdown‑opslagopties – Volledige gids voor het exporteren van D
 url: /nl/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak markdown‑opslagopties – Exporteer DOCX naar Markdown
 
 Heb je je ooit afgevraagd hoe je **markdown‑opslagopties kunt maken** zonder eindeloos door API‑documentatie te zoeken? Je bent niet de enige. Wanneer je een Word `.docx`‑bestand wilt omzetten naar schone, Git‑vriendelijke Markdown, maken de juiste opslagopties het verschil.
@@ -232,8 +228,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Specificeer Aspose HTML Save Options voor EPUB naar XPS conversie](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [HTML naar Markdown converteren voor Java met Aspose.HTML](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren voor .NET met Aspose.HTML](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

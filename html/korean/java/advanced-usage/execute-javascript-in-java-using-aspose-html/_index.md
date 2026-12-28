@@ -50,10 +50,6 @@ title: Aspose.HTML를 사용하여 Java에서 JavaScript 실행
 url: /ko/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 – 완전 단계별 가이드
 
 HTML 문자열 안에 있는 스크립트를 어떻게 실행해야 할지 몰라 **Java에서 JavaScript 실행**이 필요했던 적이 있나요? 혼자가 아닙니다. 많은 Java 개발자들이 웹 페이지 자동화, 동적 콘텐츠 스크래핑, 혹은 브라우저 없이 클라이언트‑사이드 로직을 테스트하려 할 때 이 문제에 부딪힙니다.  
@@ -215,8 +211,3 @@ public class JsExecutionExample {
 - [Java에서 JavaScript 실행 – 완전 가이드](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Aspose.HTML for Java에서 파일로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

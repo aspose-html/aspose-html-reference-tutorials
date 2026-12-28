@@ -50,10 +50,6 @@ title: Maak een aangepaste resourcehandler in C# voor het laden van HTML
 url: /nl/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak aangepaste resourcehandler in C# voor HTML laden
 
 Als je **create custom resource handler** voor HTML‑bestanden moet maken, laat deze gids je precies zien hoe. Je leert afbeeldingen, CSS en andere assets te onderscheppen tijdens het laden van een HTML‑document, met behulp van `HTMLLoadOptions` en een geheugen‑gebaseerde stream.
@@ -292,8 +288,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML maken vanuit string in C# – Custom Resource Handler gids](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – HTML naar ZIP converteren tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Hoe HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

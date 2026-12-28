@@ -43,10 +43,6 @@ title: Как встраивать изображения при конверт�
 url: /ru/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать изображения при конвертации HTML‑to‑Markdown
 
 Когда-нибудь задумывались **как встраивать изображения**, когда нужно превратить веб‑страницу в чистый Markdown? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда сгенерированный Markdown содержит битые ссылки на изображения вместо самих картинок.  
@@ -166,8 +162,6 @@ These tips help you refine the **html to markdown conversion** pipeline for prod
 
 Below is the complete, self‑contained script that incorporates every step discussed. Replace `YOUR_DIRECTORY` with the actual folder where your HTML file lives.
 
-
-
 ## Что стоит изучить дальше?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -175,8 +169,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

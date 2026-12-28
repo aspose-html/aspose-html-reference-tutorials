@@ -52,10 +52,6 @@ title: Java에서 HTML을 PNG로 렌더링 – 전체 Aspose HTML 튜토리얼
 url: /ko/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PNG로 렌더링 – 전체 Aspose HTML 튜토리얼
 
 Java에서 직접 **HTML을 PNG로 렌더링**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—개발자들은 보고서, 썸네일, 이메일 미리보기 등을 위해 실시간 웹 페이지를 이미지로 변환해야 합니다. 이 가이드에서는 Aspose.HTML for Java를 사용하여 원격 웹 페이지를 PNG 파일로 변환하는 과정을 단계별로 살펴보고, 뷰포트 크기 설정부터 DPI 조정까지 깨끗한 결과를 얻는 모든 방법을 다룹니다.
@@ -262,14 +258,8 @@ A: 물론입니다. sandbox는 메모리만으로 실행되며 GUI가 필요하�
 
 **Q: JavaScript가 많이 포함된 사이트도 렌더링할 수 있나요?**
 
-
 ## 관련 튜토리얼
 
 - [HTML to PNG Java - Aspose.HTML를 사용해 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML for Java를 사용해 HTML을 PNG로 변환](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Java에서 Aspose.HTML 메시지 핸들러를 사용해 HTML을 PNG로 변환](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

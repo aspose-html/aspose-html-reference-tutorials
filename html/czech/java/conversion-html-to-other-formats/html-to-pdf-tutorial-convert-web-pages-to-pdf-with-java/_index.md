@@ -22,10 +22,6 @@ title: 'HTML do PDF tutoriál: Převod webových stránek do PDF pomocí Javy'
 url: /cs/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML do PDF tutoriál – Převod jakékoli webové stránky do PDF pomocí Javy
 
 Už jste někdy potřebovali **HTML do PDF tutoriál**, protože chcete poskytnout tisknutelnou verzi zprávy, faktury nebo marketingové stránky? Nejste v tom sami. V mnoha projektech je nejrychlejší způsob, jak sdílet stylovaný dokument, převést webovou stránku přímo do PDF. Naštěstí Aspose HTML for Java umožňuje tuto konverzi jedním řádkem.
@@ -241,8 +237,3 @@ Co dál? Zkuste předat dynamicky generované HTML (např. z šablonového engin
 Máte otázky nebo jste narazili na podivný hraniční případ? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné programování!
 
 ![HTML do PDF tutoriál](image.png "HTML do PDF tutoriál"){: alt="HTML do PDF tutoriál"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

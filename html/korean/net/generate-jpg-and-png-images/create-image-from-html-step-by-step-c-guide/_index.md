@@ -22,10 +22,6 @@ title: HTML에서 이미지 만들기 – 단계별 C# 가이드
 url: /ko/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 이미지 만들기 – 완전 C# 튜토리얼
 
 HTML에서 이미지를 만들어야 했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 썸네일용 작은 글꼴 조각이나 PDF 워터마크용 PNG 스냅샷이 필요할 때 같은 벽에 부딪칩니다. 좋은 소식은 Aspose.Html을 사용하면 몇 줄의 코드로 가능하고, **set image size**, **render HTML to PNG**, **enable font hinting**을 배울 수 있다는 것입니다.
@@ -238,8 +234,3 @@ class Program
 <img src="output/hinted.png" alt="HTML에서 이미지 생성 예시, 힌팅된 작은 텍스트가 렌더링된 모습">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

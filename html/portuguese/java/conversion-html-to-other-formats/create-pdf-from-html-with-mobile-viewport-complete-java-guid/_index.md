@@ -25,10 +25,6 @@ title: Criar PDF a partir de HTML com Viewport Móvel – Guia Completo de Java
 url: /pt/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de HTML com Viewport Mobile – Guia Java Completo
 
 Já precisou **criar PDF a partir de HTML** mas a saída parecia uma página de desktop em uma tela de telefone minúscula? Você não está sozinho. Quando converte um site responsivo para PDF, o viewport padrão costuma ignorar os pontos de interrupção mobile, deixando‑o com uma bagunça apertada.  
@@ -240,8 +236,3 @@ Pronto para o próximo desafio? Experimente combinar esta abordagem com Aspose.P
 Feliz codificação, e que seus PDFs estejam sempre tão nítidos no papel quanto em uma tela de telefone! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

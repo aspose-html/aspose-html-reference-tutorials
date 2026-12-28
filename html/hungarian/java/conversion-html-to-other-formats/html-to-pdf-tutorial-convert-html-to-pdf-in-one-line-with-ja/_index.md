@@ -23,10 +23,6 @@ title: HTML‑PDF útmutató – HTML konvertálása PDF‑re egy sorban Java‑
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – HTML PDF-re konvertálása egy sorban Java-val
 
 Valaha szükséged volt egy **html to pdf tutorial**-ra, ami tényleg már az első próbálkozáskor működik? Nem vagy egyedül – sok fejlesztő bámulja a dokumentációt, és azon tűnődik, miért érződik egy egyszerű konverzió úgy, mint rakétatudomány. A jó hír, hogy az Aspose.HTML for Java-val **create pdf from html**-t egyetlen kódsorral is megvalósíthatod.  
@@ -213,8 +209,3 @@ Most befejeztél egy **html to pdf tutorial**-t, amely végigvezeti a PDF létre
 Következő lépések? Próbáld meg konvertálni egy servlet által generált dinamikus HTML jelentést, vagy kísérletezz a PDF/A megfelelőséggel a `PdfSaveOptions` módosításával. Ugyanez a minta működik kötegelt konverziókhoz – csomagold be az egy‑sorost egy ciklusba, és egy erőteljes PDF-generáló csővezetéked lesz.  
 
 Van kérdésed a szélhelyzetekkel vagy a licenceléssel kapcsolatban? Hagyj megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

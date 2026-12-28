@@ -66,10 +66,6 @@ title: HTML'yi Markdown'a Nasıl Dışa Aktarırsınız – Adım Adım Rehber
 url: /tr/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'e Dışa Aktarma – Tam Python Öğreticisi
 
 Hiç **html'yi nasıl dışa aktarılır** temiz, okunabilir bir Markdown dosyasına merak ettiniz mi? Belki `<a>` etiketleri ve paragraf bloklarıyla dolu eski bir web siteniz var ve bu içeriği bir static‑site generator'ına taşımanız gerekiyor. Yalnız değilsiniz—birçok geliştirici içerik taşıma sırasında tam olarak bu engelle karşılaşıyor.
@@ -263,8 +259,3 @@ Kodlamaktan keyif alın ve Markdown'ınız her zaman temiz olsun!
 - [Aspose.HTML ile .NET'te HTML'yi Markdown'e Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java ile HTML'yi Markdown'e Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

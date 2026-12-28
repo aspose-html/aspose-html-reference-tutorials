@@ -58,10 +58,6 @@ title: Create markdown save options – Full Guide to Export DOCX to Markdown
 url: /python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create markdown save options – Export DOCX to Markdown
 
 Ever wondered how to **create markdown save options** without hunting through endless API docs? You're not the only one. When you need to turn a Word `.docx` file into clean, Git‑friendly Markdown, the right save options make all the difference.
@@ -223,17 +219,10 @@ Now that you have a reliable conversion pipeline, feel free to experiment: tweak
 
 Got more questions or a tricky DOCX you can’t convert? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

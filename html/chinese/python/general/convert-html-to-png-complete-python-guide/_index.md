@@ -28,10 +28,6 @@ title: 将HTML转换为PNG – 完整的Python指南
 url: /zh/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 PNG – 完整 Python 指南
 
 有没有想过在不使用浏览器的情况下 **convert HTML to PNG**？你并不是唯一有此疑问的人。无论是需要为电子邮件生成缩略图、归档网页，还是将图像输入机器学习流水线，将 HTML 文件转换为清晰的 PNG 都是一个非常实用的技巧。
@@ -194,8 +190,3 @@ python convert_html_to_png.py
 - [HTML 转 PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

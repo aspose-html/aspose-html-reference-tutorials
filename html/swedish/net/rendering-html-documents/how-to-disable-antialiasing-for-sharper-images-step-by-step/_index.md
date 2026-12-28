@@ -50,10 +50,6 @@ title: Hur du inaktiverar kantutjämning för skarpare bilder – Steg‑för‑
 url: /sv/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så inaktiverar du kantutjämning för skarpare bilder – Steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man inaktiverar antialiasing** när man renderar HTML till en bild? Du är inte ensam. Många utvecklare stöter på problem när deras ikoner eller scheman blir suddiga eftersom renderaren jämnar varje kant som standard. Den goda nyheten? Att stänga av antialiasing är en endaste rad, och det förbättrar omedelbart **bildskärpan** för de pixel‑perfekta scenarierna.
@@ -215,14 +211,8 @@ Om du fann den här guiden hjälpsam, ge den en tumme upp, dela den med en kolle
 
 ![exempel på hur man inaktiverar antialiasing](/images/disable-antialiasing.png "exempel på hur man inaktiverar antialiasing")
 
-
 ## Relaterade handledningar
 
 - [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5‑ och Canvas‑rendering med Aspose.HTML för Java](/html/english/java/html5-canvas-rendering/)
 - [Hur man använder Aspose.HTML för Java – Mästar HTML5 Canvas‑rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

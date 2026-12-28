@@ -21,10 +21,6 @@ title: 使用 Java 轉換 SVG 為 PNG 時如何設定 DPI
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 SVG 轉換為 PNG 時設定 DPI
 
 有沒有想過 **如何設定 DPI** 以便將 SVG 轉成 PNG 後，印刷海報的效果依然銳利？你並不是唯一有此需求的人。無論是行銷傳單、UI 原型圖，或是技術圖表，從 SVG 輸出高解析度 PNG 往往是必須的。
@@ -147,8 +143,3 @@ public class SvgToPng {
 ![如何設定 DPI](placeholder-image.png "Java 轉換工作流程中的 DPI 設定示意圖")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe HTML op te slaan in C# – Complete stap‑voor‑stap gids
 url: /nl/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan in C# – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je html kunt opslaan** vanuit een `HTMLDocument` zonder het bestandssysteem aan te raken? Misschien bouw je een web‑service die de gegenereerde markup als respons moet teruggeven, of je wilt gewoon alles in het geheugen houden voor tests. Hoe dan ook, je bent hier op het juiste adres.
@@ -239,8 +235,3 @@ Voel je vrij om te experimenteren: vervang de HTML‑string door een Razor‑vie
 Heb je meer scenario’s waar je nieuwsgierig naar bent? Laat een reactie achter, en happy coding! 
 
 ![Voorbeeld van HTML opslaan](/images/save-html.png "illustratie hoe html op te slaan")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

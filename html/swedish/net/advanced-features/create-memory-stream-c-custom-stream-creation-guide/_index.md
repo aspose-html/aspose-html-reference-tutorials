@@ -24,10 +24,6 @@ title: Skapa minnesström c# – Guide för att skapa anpassade strömmar
 url: /sv/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa minnesström c# – Guide för anpassad strömskapning
 
 Har du någonsin behövt **create memory stream c#** men varit osäker på vilket API du ska välja? Du är inte ensam. I många äldre projekt hittar du `IOutputStorage`, medan nyare kodbaser föredrar `ResourceHandler`. Oavsett är målet detsamma: producera en `Stream` som ditt ramverk kan konsumera.
@@ -259,8 +255,3 @@ A: Den moderna `ResourceHandler` lägger till en liten overhead för den extra b
 Vi har precis gått igenom **create memory stream c#** ur alla vinklar du kan stöta på i praktiken. Du vet nu **how to create stream** med både det äldre `IOutputStorage`‑mönstret och den nyare `ResourceHandler`‑klassen, samt har sett praktiska tips för **how to handle resources** på ett ansvarsfullt sätt och hur du kan utöka mönstret med **custom stream creation** för stora filer eller async‑scenarier.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

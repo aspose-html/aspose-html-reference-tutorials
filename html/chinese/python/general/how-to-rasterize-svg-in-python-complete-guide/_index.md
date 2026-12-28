@@ -60,10 +60,6 @@ title: 如何在 Python 中将 SVG 栅格化 – 完整指南
 url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中光栅化 SVG – 完整指南
 
 是否曾好奇在需要网页缩略图或可打印图像的位图时，**如何在 Python 中光栅化 SVG**？你并不孤单。在本教程中，我们将演示如何加载 SVG、修改其尺寸并将其导出为 PNG——只需几行代码。
@@ -268,8 +264,3 @@ print(f"✅ Done! SVG edited at {OUTPUT_SVG} and rasterized PNG saved at {OUTPUT
 - [如何使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 文档渲染为 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta HTML'yi PNG'ye Dönüştür – Hızlı, Güvenilir Rehber
 url: /tr/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Complete C# Tutorial
 
 Hiç **HTML'yi PNG'ye dönüştürmek** istediğinizde hangi kütüphanenin piksel‑tam sonuçlar vereceğinden emin olmadınız mı? Tek başınıza değilsiniz. Birçok geliştirici, bir web sayfasını sabit bir görüntüye çevirmekle uğraşıyor—özellikle çıktıyı raporlar, küçük resimler veya e‑posta ön izlemeleri için kullanmaları gerektiğinde.  
@@ -257,8 +253,3 @@ Artık **HTML'yi PNG olarak kaydedebilir**, **html to image conversion** yapabil
 Bir sonraki meydan okumaya hazır mısınız? JPEG'e özel sıkıştırma ile dışa aktarın ya da baskı‑hazır grafikler için dinamik DPI ayarlarıyla deneyler yapın. Aynı API bu senaryolara da ölçeklenir, böylece görüntü renderlama araç kutunuzu bir üst seviyeye taşıyabilirsiniz.
 
 Happy coding, and may your PNGs always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

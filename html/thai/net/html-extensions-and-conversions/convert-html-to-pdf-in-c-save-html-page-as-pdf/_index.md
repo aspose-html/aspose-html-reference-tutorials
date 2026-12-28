@@ -44,10 +44,6 @@ title: แปลง HTML เป็น PDF ด้วย C# – บันทึก
 url: /th/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-save-html-page-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ใน C# – บันทึกหน้า HTML เป็น PDF
 
 เคยสงสัยไหมว่า **แปลง HTML เป็น PDF** โดยตรงจากแอปพลิเคชัน C# โดยไม่ต้องพึ่งบริการของบุคคลที่สาม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, เก็บสำเนาเว็บคอนเทนต์, หรือแค่ต้องการวิธีง่าย ๆ เพื่อแปลงหน้าเว็บเป็นเอกสารที่พิมพ์ได้ การทำความเข้าใจการแปลงนี้เป็นทักษะที่มีคุณค่า
@@ -272,8 +268,3 @@ class Program
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [แปลง EPUB เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Jak vložit obrázky při konverzi HTML na Markdown
 url: /cs/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky při konverzi HTML‑to‑Markdown
 
 Už jste se někdy zamýšleli **jak vložit obrázky**, když potřebujete převést webovou stránku na čistý Markdown? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když vygenerovaný Markdown obsahuje nefunkční odkazy na obrázky místo samotných obrázků.  
@@ -191,7 +187,6 @@ from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHa
 def convert_html_to_markdown_with_images(html
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -199,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Jak převést HTML na PDF v Java – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

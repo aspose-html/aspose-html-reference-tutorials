@@ -44,10 +44,6 @@ title: Wie man SVG aus HTML mit Python extrahiert – Vollständige Anleitung
 url: /de/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG aus HTML mit Python extrahiert – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man SVG** aus einer unordentlichen HTML‑Seite extrahiert, ohne sich die Haare zu raufen? Sie sind nicht allein. Egal, ob Sie einen Web‑Scraper, eine Design‑Pipeline bauen oder einfach Icons stapelweise exportieren müssen, das Wissen **wie man SVG extrahiert** ist ein praktischer Trick, der Zeit und Kopfschmerzen spart.
@@ -265,8 +261,3 @@ Jedes dieser Themen berührt unsere sekundären Schlüsselwörter – **read HTM
 - [SVG‑Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
 - [Wie man SVG mit Aspose.HTML für Java in XPS konvertiert](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [SVG‑Dokument im .NET‑Format PNG mit Aspose.HTML rendern](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

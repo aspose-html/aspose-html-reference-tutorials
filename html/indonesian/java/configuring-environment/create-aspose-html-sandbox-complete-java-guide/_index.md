@@ -50,10 +50,6 @@ title: Cara membuat Aspose sandbox java – panduan lengkap
 url: /id/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat Aspose sandbox java – panduan lengkap
 
 Pernah membutuhkan untuk **membuat sandbox Aspose HTML** tetapi tidak yakin bagaimana menjaga halaman yang dimuat terisolasi dari JVM utama Anda? Mungkin Anda sedang membangun web‑scraper, harness pengujian, atau hanya ingin bereksperimen dengan halaman remote tanpa menimbulkan efek samping. Dalam tutorial ini kami akan membahas hal tersebut, dan juga akan menunjukkan **cara mengambil judul halaman java** dari dalam sandbox.  
@@ -254,11 +250,3 @@ J: Ya. Setelah memuat dokumen, panggil `document.save("snapshot.png", SaveFormat
 - [Cara Menggunakan Sandbox Untuk Html Ke Pdf Java Panduan Langkah demi Langkah](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Buat PDF dari HTML menggunakan Aspose.HTML untuk Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Aktifkan Eksekusi Skrip di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

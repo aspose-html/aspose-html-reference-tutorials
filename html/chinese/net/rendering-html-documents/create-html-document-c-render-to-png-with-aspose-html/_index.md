@@ -20,10 +20,6 @@ title: 创建 HTML 文档 C# – 使用 Aspose.Html 渲染为 PNG
 url: /zh/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 C# – 使用 Aspose.Html 渲染为 PNG
 
 是否曾需要 **创建 HTML 文档 C#** 并将其转换为报告或邮件缩略图的图片？你并不孤单。在许多 .NET 项目中，我们经常需要将 HTML 片段即时生成 PNG，而手动操作非常麻烦。  
@@ -183,8 +179,3 @@ public static void RenderHtmlToPng(string htmlContent, string outputPath)
 ---
 
 *祝编码愉快！如果遇到奇怪的问题或有改进想法，欢迎在下方留言。我们会持续交流。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

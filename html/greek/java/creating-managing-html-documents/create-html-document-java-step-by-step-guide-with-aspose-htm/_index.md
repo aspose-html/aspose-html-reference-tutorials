@@ -63,10 +63,6 @@ title: Δημιουργία εγγράφου HTML Java – Οδηγός βήμα
 url: /el/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML Java – Πλήρης Οδηγός Προγραμματισμού
 
 Κάποτε χρειάστηκε να **δημιουργήσετε έγγραφο HTML Java** από το μηδέν αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος/ή. Είτε δημιουργείς πρότυπα email, είτε χτίζεις στατικές ιστοσελίδες εν κινήσει, είτε αυτοματοποιείς την παραγωγή αναφορών, η γνώση του πώς να συναρμολογείς προγραμματιστικά ένα αρχείο HTML σε Java μπορεί να σου εξοικονομήσει ώρες χειροκίνητης αντιγραφής‑επικόλλησης.
@@ -251,8 +247,3 @@ public class BuildHtmlDocument {
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

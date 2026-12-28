@@ -54,10 +54,6 @@ title: Python में SVG से PNG कैसे बनाएं – पू�
 url: /hi/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में SVG से PNG कैसे बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 यदि आपको जल्दी से **SVG से PNG बनाना** है, तो यह गाइड आपको Python के साथ इसे कैसे करें दिखाता है। चाहे आप थंबनेल सर्व करने वाली वेब सेवा बना रहे हों या मोबाइल ऐप के लिए एसेट तैयार कर रहे हों, आप कुछ ही कोड लाइनों में **SVG को PNG में बदलना** सीखेंगे।
@@ -248,8 +244,3 @@ Format: PNG, Size: (1500, 1500), Mode: RGBA
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

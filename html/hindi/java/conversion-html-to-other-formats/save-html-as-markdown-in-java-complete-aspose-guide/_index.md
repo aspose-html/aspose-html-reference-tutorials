@@ -76,10 +76,6 @@ title: जावा में HTML को Markdown के रूप में �
 url: /hi/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML को मार्कडाउन के रूप में सहेजें – पूर्ण Aspose गाइड
 
 क्या आपने कभी सोचा है कि **HTML को मार्कडाउन के रूप में सहेजें** बिना सिरदर्द के? आप अकेले नहीं हैं। चाहे आप एक ब्लॉग को माइग्रेट कर रहे हों, दस्तावेज़ों का बैकअप ले रहे हों, या केवल संस्करण नियंत्रण के लिए एक साफ़ मार्कडाउन कॉपी चाहिए, HTML को मार्कडाउन में बदलना एक गुप्त भाषा को डिकोड करने जैसा महसूस हो सकता है।  
@@ -267,7 +263,6 @@ A: `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);` उपयोग करें�
 
 ![HTML → Aspose.HTML → GitHub‑flavored Markdown दिखाता हुआ आरेख](https://example.com/diagram.png "HTML को मार्कडाउन के रूप में सहेजने का वर्कफ़्लो")
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -275,8 +270,3 @@ A: `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);` उपयोग करें�
 - [Markdown को HTML में जावा - Aspose.HTML के साथ रूपांतरण](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Document maken vanuit HTML – Complete gids voor het exporteren van HTML
 url: /nl/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document maken vanuit HTML – Volledige tutorial
 
 Heb je ooit moeten **document maken vanuit HTML** maar wist je niet hoe je de afbeeldingen bij elkaar kon houden? Je bent niet de enige. In veel web‑naar‑document scenario's gaan de afbeeldingen verloren, waardoor een kapotte pagina ontstaat die er niets uitziet als het origineel.  
@@ -304,8 +300,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML zippen in C# – HTML opslaan als Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML opslaan als ZIP – Complete C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [HTML opslaan in C# – Complete gids met een aangepaste Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

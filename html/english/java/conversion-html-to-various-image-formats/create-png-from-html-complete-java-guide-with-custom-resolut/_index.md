@@ -45,10 +45,6 @@ title: Create PNG from HTML – Complete Java Guide with Custom Resolution
 url: /java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG from HTML – Complete Java Guide with Custom Resolution
 
 Ever needed to **create PNG from HTML** but weren’t sure which library would give you pixel‑perfect results? You’re not alone. Whether you’re generating product thumbnails, email previews, or printable graphics, turning a web page into a high‑resolution PNG is a frequent ask.  
@@ -244,17 +240,10 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 ![Diagram showing HTML input → Aspose rendering engine → PNG output (300 DPI)](image-placeholder.png "Create PNG from HTML workflow – high‑resolution conversion")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

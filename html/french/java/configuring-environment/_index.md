@@ -10,10 +10,6 @@ url: /fr/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF Java – Configuration de l'environnement dans Aspose.HTML
 
 ## Introduction
@@ -150,11 +146,3 @@ Apprenez à configurer la résolution DPI dans le sandbox Aspose.HTML pour Java 
 
 ### [Comment créer un environnement sandbox pour le rendu HTML en Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Créer un environnement sandbox en Java et définir la taille du viewport pour rendre le HTML. Apprenez comment charger des fichiers HTML en toute sécurité avec un code étape par étape.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

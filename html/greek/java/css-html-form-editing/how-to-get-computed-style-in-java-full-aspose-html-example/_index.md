@@ -25,10 +25,6 @@ title: Πώς να λάβετε το υπολογισμένο στυλ σε Java
 url: /el/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε το Υπολογισμένο Στυλ σε Java – Πλήρες Παράδειγμα Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε το υπολογισμένο στυλ** ενός στοιχείου όταν αναλύετε HTML στην πλευρά του διακομιστή; Δεν είστε μόνοι—πολλοί προγραμματιστές Java αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται τις τελικές, υπολογισμένες από το πρόγραμμα περιήγησης τιμές CSS (όπως το ακριβές `color` που εμφανίζεται στην οθόνη).  
@@ -191,8 +187,3 @@ license.setLicense("Aspose.Total.Java.lic");
 * Εξερευνήστε τις μεθόδους **DOM traversal** (`children`, `parentElement`) για πιο σύνθετα ερωτήματα.  
 
 Έχετε ερωτήσεις ή ένα δύσκολο stylesheet που δεν μπορείτε να λύσετε; Αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

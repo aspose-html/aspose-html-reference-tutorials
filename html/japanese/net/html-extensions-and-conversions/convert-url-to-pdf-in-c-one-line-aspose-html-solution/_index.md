@@ -21,10 +21,6 @@ title: C#でURLをPDFに変換 – ワンラインAspose HTMLソリューショ�
 url: /ja/net/html-extensions-and-conversions/convert-url-to-pdf-in-c-one-line-aspose-html-solution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で URL を PDF に変換 – ワンライン Aspose HTML ソリューション
 
 ライブで **URL を PDF に変換** したいことはありませんか？どのライブラリがピクセル単位で正確に変換できるか迷うことも多いでしょう。レポートサービス、アーカイブツール、あるいは社内イントラネットの「PDF として保存」ボタンなど、ライブウェブページを PDF ファイルに変換するのは一般的な課題です。
@@ -218,8 +214,3 @@ Aspose.HTML を使った C# での **URL を PDF に変換** 方法をすべて�
 次のステップに進みませんか？カスタムヘッダー/フッターの追加、複数ページの結合、または ASP.NET Core API に組み込んでユーザーがオンデマンドで PDF を取得できるようにするなど、可能性は無限です。Aspose.HTML があればスケールも自由自在です。
 
 Happy coding, and may your PDFs always look exactly like the source pages!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Dodaj element do body – Kompletny przewodnik C# z Aspose.HTML
 url: /pl/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj element do body – Kompletny przewodnik C# z Aspose.HTML
 
 Czy kiedykolwiek potrzebowałeś **append element to body** dokumentu HTML z C# i zastanawiałeś się, dlaczego przykłady zawsze wyglądają na półgotowe? Nie jesteś sam. W wielu szybkich fragmentach kodu zobaczysz, że dodawany jest akapit, ale szczegóły stylizacji — takie jak ustawienie **set font weight bold** lub użycie **set font family arial** — są pomijane.  
@@ -282,8 +278,3 @@ Masz własny pomysł, który wypróbowałeś? Podziel się nim w komentarzach i 
 <img src="append-element-to-body.png" alt="append element to body example" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: जावा में HTML को WebP में बदलें – प
 url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को WebP में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **convert html to webp** को बिना सिर दर्द के कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को जब उन्हें *save html as webp* की जरूरत पड़ती है, तो वे रेस्पॉन्सिव साइट्स या कम‑बैंडविड्थ ईमेल न्यूज़लेटर्स के लिए अटक जाते हैं।
@@ -229,8 +225,3 @@ public class ConvertHtmlToWebP {
 - [HTML को इमेज Java – Aspose.HTML के साथ HTML को TIFF में बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg को png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML for Java का उपयोग करके EPUB को इमेज में बदलें – कस्टम पेज साइज सेट करें](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: كيفية تمكين التنعيم في تحويل Aspose من HTML إ�
 url: /ar/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم في تحويل Aspose HTML إلى PDF (C#)
 
 هل تساءلت يومًا **كيف يتم تمكين التنعيم** أثناء **تحويل HTML إلى PDF** على خادم Linux أو محطة عمل ذات دقة عالية DPI؟ لست وحدك. في العديد من المشاريع الواقعية يبدو النص الافتراضي متعرجًا، خاصةً عندما يتم عرض النتيجة على شاشات حديثة.  
@@ -272,8 +268,3 @@ class MyResourceHandler : ResourceHandler
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لـ HTML‑to‑PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でHTMLから画像を生成する – 完全ステップバイステ�
 url: /ja/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML から画像を作成する – 完全ステップバイステップガイド
 
 **HTML から画像を作成**したいけれど、どのライブラリを選べばいいか分からない…という経験はありませんか？同じ壁にぶつかる開発者は多いです。Web スタイルのレポートを PNG に変換してメール添付やサムネイルにしたいときに特に悩みます。
@@ -223,8 +219,3 @@ HTML rendered and saved to memory stream.
 C# で Aspose.HTML を使い **HTML から画像を作成**する方法、**HTML を画像にレンダリング**する手順、**HTML を PNG に変換**する流れ、そして **ストリームを書き出す**最適な方法を習得しました。コードはクリーンで完全にマネージド、かつクロスプラットフォームで動作します。
 
 ぜひ試してみて、サイズやフォーマットを調整したり、JPEG に変えてみたり、Web サービスに組み込んでみてください。問題があればコメントで教えてくださいね。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

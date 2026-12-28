@@ -54,10 +54,6 @@ title: Cách lưu HTML trong C# – Hướng dẫn đầy đủ với lưu trữ
 url: /vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML trong C# – Hướng Dẫn Đầy Đủ với Bộ Lưu Trữ Đầu Ra Tùy Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách lưu HTML** từ một ứng dụng C# mà không gặp phải các tệp rải rác hay luồng bị khóa chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như mẫu email, tạo báo cáo nhanh, hoặc một CMS nhỏ—bạn cần chuyển một chuỗi hoặc tệp HTML thành một đầu ra sạch sẽ, có thể di chuyển được. Tin tốt? Aspose.HTML giúp việc này trở nên dễ dàng, và với một `ResourceHandler` tùy chỉnh, bạn sẽ có toàn quyền kiểm soát nơi kết quả được lưu.
@@ -238,17 +234,10 @@ Hãy thử nghiệm—thay đổi bộ lưu trữ, tinh chỉnh DOM, hoặc kế
 
 *Chúc lập trình vui! Nếu gặp khó khăn hoặc có ý tưởng mở rộng mẫu này, hãy để lại bình luận bên dưới. Chúng ta sẽ cùng nhau tìm ra cách **cách lưu HTML** tốt nhất.*
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Panggil java dari javascript – tambahkan host object dan jalankan javas
 url: /id/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panggil java dari javascript – tambahkan objek host dan jalankan javascript di java
 
 Pernah membutuhkan untuk **memanggil java dari javascript** di dalam aplikasi Java? Mungkin Anda sedang membangun mesin laporan HTML dinamis atau Anda hanya ingin mengekspos logger Java ke skrip yang Anda kontrol. Dalam tutorial ini Anda akan melihat secara tepat cara menambahkan objek host, menjalankan JavaScript di Java, dan bahkan **mencatat dari JavaScript** kembali ke JVM—semua dengan Aspose.HTML.
@@ -316,11 +312,6 @@ Cobalah, ubah kelas `Logger` atau `Utils`, dan lihat sejauh mana Anda dapat meng
 **Diuji Dengan:** Aspose.HTML for Java 23.10  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -334,11 +325,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Aktifkan Eksekusi Skrip di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Jalankan Javascript di Java Panduan Lengkap Menjalankan Js Dari](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Cara Membuat Sandbox Javascript Panduan Lengkap Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

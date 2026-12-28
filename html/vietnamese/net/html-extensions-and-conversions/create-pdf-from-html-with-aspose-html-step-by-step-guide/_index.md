@@ -22,10 +22,6 @@ title: Tạo PDF từ HTML với Aspose.HTML – Hướng dẫn từng bước
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ cần **create pdf from html** nhưng không chắc thư viện nào sẽ cho bạn khả năng kiểm soát chi tiết về phông chữ, kích thước trang và kiểu dáng? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế mà **convert html to pdf** bằng thư viện Aspose.HTML cho .NET, đồng thời chỉ cho bạn cách **set pdf page size** và **append style to head** cho phông chữ tùy chỉnh.
@@ -217,8 +213,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử **convert html to pdf** v�
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị chính xác như mong muốn! 
 
 ![Ví dụ tạo PDF từ HTML](/images/create-pdf-from-html.png "Ảnh chụp màn hình hiển thị PDF đã tạo – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

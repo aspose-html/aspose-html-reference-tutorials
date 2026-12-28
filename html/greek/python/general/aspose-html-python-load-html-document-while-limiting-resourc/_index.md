@@ -36,10 +36,6 @@ title: 'Aspose HTML Python: φόρτωση εγγράφου HTML με περιο
 url: /el/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: φόρτωση εγγράφου HTML με περιορισμό πόρων
 
 Αν χρειάζεστε **φόρτωση εγγράφου HTML με Aspose HTML Python**, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να ρυθμίσετε τη βιβλιοθήκη ώστε οι ένθετοι πόροι να σταματούν μετά από ένα καθορισμένο βάθος, το οποίο **αποτρέπει την άπειρη επανάληψη** όταν μια σελίδα παραπέμπει στον εαυτό της επανειλημμένα.
@@ -161,8 +157,3 @@ Number of processed resources: 4
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Φόρτωση Εγγράφων HTML από URL στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Φόρτωση Εγγράφων HTML από Stream με Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

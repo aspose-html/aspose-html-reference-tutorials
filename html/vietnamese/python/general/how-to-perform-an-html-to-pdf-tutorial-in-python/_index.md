@@ -50,10 +50,6 @@ title: Cách thực hiện hướng dẫn chuyển đổi HTML sang PDF bằng P
 url: /vi/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện hướng dẫn html sang pdf bằng Python
 
 Nếu bạn cần một **hướng dẫn html sang pdf**, hướng dẫn này sẽ chỉ cho bạn cách **lưu html dưới dạng pdf**, **chuyển đổi html sang pdf**, và **xuất html ra pdf** bằng Python. Bạn cũng sẽ học cách cấu hình các tùy chọn **resource handling pdf** để quá trình chuyển đổi luôn nhanh chóng và đáng tin cậy.
@@ -228,8 +224,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Convert HTML to PDF in Java in One Line](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

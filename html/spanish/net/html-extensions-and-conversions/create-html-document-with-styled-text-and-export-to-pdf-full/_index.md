@@ -24,10 +24,6 @@ title: Crear documento HTML con texto con estilo y exportar a PDF – Guía comp
 url: /es/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento HTML con texto con estilo y exportar a PDF
 
 ¿Alguna vez necesitaste **crear un documento HTML** sobre la marcha y convertirlo en PDF sin salir de tu código C#? Tal vez estés construyendo un motor de informes, un generador de facturas o simplemente una vista previa rápida para los usuarios. La buena noticia es que puedes hacerlo en unas pocas líneas usando Aspose.HTML, y tendrás control total familia de fuentes, el tamaño de fuente e incluso el estilo negrita‑cursiva.
@@ -188,8 +184,3 @@ Hemos cubierto cómo **crear documento HTML** en C#, **establecer la familia de 
 - Explora la conformidad PDF/A si necesitas documentos de grado archivístico.  
 
 Siéntete libre de ajustar la fuente, el tamaño o los colores —no hay límite a lo que puedes generar programáticamente. ¡Feliz codificación, y que tus PDFs siempre se rendericen exactamente como lo imaginas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε HTML προγραμματιστι�
 url: /el/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε HTML προγραμματιστικά – ένας πλήρης οδηγός
 
 Αν χρειάζεστε **how to create html** από το μηδέν, αυτό το tutorial σας δείχνει ακριβώς αυτό. Θα ανακαλύψετε επίσης **how to add body**, **how to insert paragraph**, **how to set text**, και **how to append child** στοιχεία χρησιμοποιώντας τη στάνταρ βιβλιοθήκη της Python. Στο τέλος του οδηγού θα έχετε ένα πλήρως διαμορφωμένο έγγραφο HTML που μπορείτε να αποθηκεύσετε στο δίσκο ή να ενσωματώσετε σε μια απάντηση web.
@@ -198,8 +194,3 @@ if __name__ == '__main__':
 - [Πώς να δημιουργήσετε HTML και να προσθέσετε στοιχείο στυλ CSS – Οδηγός βήμα‑βήμα](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [Πώς να προσθέσετε CSS – Inline CSS σε έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να προσθέσετε Child σε Java DOM – Πλήρης οδηγός Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

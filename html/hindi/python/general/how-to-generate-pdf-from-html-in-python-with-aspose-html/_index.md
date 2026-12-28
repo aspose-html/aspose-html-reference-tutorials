@@ -52,10 +52,6 @@ title: Python में Aspose.HTML के साथ HTML से PDF कैस�
 url: /hi/python/general/how-to-generate-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML के साथ HTML से PDF कैसे जनरेट करें
 
 यदि आपको Python प्रोजेक्ट में **HTML से PDF जनरेट** करना है, तो यह गाइड आपको सटीक चरणों के माध्यम से ले जाएगा। आप देखेंगे कि एक स्थानीय HTML फ़ाइल को एक ही मेथड कॉल से PDF में कैसे परिवर्तित किया जाता है, और प्रत्येक ऑपरेशन के पीछे का कारण समझेंगे।
@@ -261,8 +257,3 @@ python convert.py
 - [Aspose.HTML के साथ HTML को PDF में कन्वर्ट करें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [Aspose.HTML के साथ HTML को PDF में कन्वर्ट करें – पूर्ण स्टेप‑बाय‑स्टेप गाइड](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML को PDF में कन्वर्ट करने का तरीका Java – Aspose.HTML for Java का उपयोग](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

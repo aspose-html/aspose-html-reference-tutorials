@@ -20,10 +20,6 @@ title: 在 Java 中获取元素的计算样式——完整分步指南
 url: /zh/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中获取元素的计算样式 – 完整分步指南
 
 是否曾经需要在 Java 中**获取元素的计算样式**却不确定该使用哪个 API？你并非唯一遇到此问题的开发者——许多开发者在从浏览器端脚本转向服务器端处理时都会碰到这道墙。好消息是，使用 Aspose.HTML，你可以加载 HTML 文件、按类选择元素，并提取任意 CSS 属性——包括难以获取的 background color——而无需离开 Java。
@@ -213,8 +209,3 @@ if (highlightedDiv == null) {
 下一步？可以尝试扩展示例，对给定类的所有元素进行循环，或将提取的样式写入 JSON 文件以便进一步分析。你还可以将其与 Aspose.PDF 结合，生成包含计算颜色的报告——这对自动化 UI 测试流水线非常适用。
 
 还有其他问题吗？欢迎留言，或查阅 Aspose 官方文档深入了解 DOM API。祝编码愉快，尽情享受服务器端 CSS 提取的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Comment activer l'anticrénelage lors du rendu HTML en PNG – Guide comp
 url: /fr/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage lors du rendu HTML en PNG – Guide complet
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** dans votre pipeline HTML‑vers‑PNG ? Vous n'êtes pas le seul. Lorsque vous rendez une page HTML sous forme d'image, les bords dentelés et le texte flou peuvent gâcher un rendu autrement soigné. La bonne nouvelle ? En quelques lignes de code Aspose.HTML, vous pouvez lisser ces lignes, améliorer la lisibilité et même appliquer des styles de police gras‑italique en une seule fois.
@@ -242,8 +238,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Comment rendre HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Rendre HTML en PNG dans .NET avec Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

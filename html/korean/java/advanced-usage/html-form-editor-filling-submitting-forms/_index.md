@@ -69,10 +69,6 @@ url: /ko/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 로드하면서 Java에서 JSON 파싱 – 양식 자동 채우기
 
 현대 Java 백엔드 서비스에서는 웹 페이지와 프로그래밍 방식으로 상호 작용한 후 **Java에서 JSON을 파싱**해야 할 경우가 많습니다. Aspose.HTML for Java를 사용하면 HTML 문서를 로드하고, `<form>` 요소를 채운 뒤 요청을 제출하며, 서버의 JSON 페이로드를 **json parsing java**—헤드리스 브라우저 없이도 가능합니다. 이 튜토리얼은 페이지 로드부터 JSON 응답 추출까지 모든 단계를 안내하므로, Java 애플리케이션에 양식 자동화를 직접 삽입할 수 있습니다.
@@ -222,11 +218,3 @@ A: 기술 지원은 Aspose.HTML 지원 포럼 **[Aspose.HTML support forum](http
 - [Aspose.HTML for Java에서 URL로 HTML 문서 로드하기](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [양식 제출 확인 - Aspose.HTML for Java를 사용한 HTML 양식 편집 및 제출](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

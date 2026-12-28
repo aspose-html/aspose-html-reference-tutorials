@@ -25,10 +25,6 @@ title: 在 C# 中创建粗体斜体字体 – 完整指南
 url: /zh/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建粗斜体字体 – 完整指南
 
 是否曾在 C# Web 渲染项目中需要**创建粗斜体字体**却不确定该调用哪个 API？你并非唯一遇到此问题的人——许多开发者在首次使用 Aspose.Html 时都会碰到这个难题。好消息是，你只需两行代码就能**创建粗斜体字体**，同时还能学习如何**应用多种字体样式**以及**设置字体大小族**。
@@ -173,7 +169,6 @@ class Program
 
 ![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
 
-
 ## What Should You Learn Next?
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -181,8 +176,3 @@ class Program
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF di Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

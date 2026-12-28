@@ -31,10 +31,6 @@ title: HTML betöltése URL-ről és weboldal ikonok lekérése – Teljes útmu
 url: /hu/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML betöltése URL-ről és weboldal ikonok lekérése – Teljes útmutató
 
 Valaha is szükséged volt **load HTML from URL**-re, csak hogy lekérd egy oldal apró logóját? Nem vagy egyedül. Akár egy könyvjelző-kezelőt, egy SEO műszerfalat vagy csak egy személyes hobbi projektet építesz, a weboldal ikonok beszerzése egy kis, de lényeges része a feladványnak.
@@ -204,8 +200,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

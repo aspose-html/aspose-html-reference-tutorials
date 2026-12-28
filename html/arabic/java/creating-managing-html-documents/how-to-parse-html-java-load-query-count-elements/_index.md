@@ -22,10 +22,6 @@ title: كيفية تحليل HTML باستخدام Java – التحميل، ا�
 url: /ar/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل HTML Java – التحميل، الاستعلام وعد العناصر
 
 هل تساءلت يومًا **كيف يتم تحليل HTML Java** عندما تحتاج إلى استخراج بيانات المنتجات أو تحليل صفحة ويب؟ لست وحدك—المطورون يواجهون صعوبة مستمرة في قراءة ملف HTML ثابت واستخراج الأجزاء التي يهتمون بها.  
@@ -172,8 +168,3 @@ Aspose.HTML يتضمن محللًا متسامحًا يُصلح معظم الع�
 إذا وجدت هذا الدليل مفيدًا، اضغط إعجابًا، شاركه مع زميل، أو اترك تعليقًا أدناه بحالتك الخاصة. parsing سعيد!  
 
 ![مثال على كيفية تحليل HTML Java](/images/how-to-parse-html-java.png)<!-- alt: كيفية تحليل html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

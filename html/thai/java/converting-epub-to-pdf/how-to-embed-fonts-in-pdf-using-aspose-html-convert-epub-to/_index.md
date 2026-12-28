@@ -23,10 +23,6 @@ title: วิธีฝังฟอนต์ใน PDF ด้วย Aspose HTML �
 url: /th/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน PDF ด้วย Aspose HTML – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** ใน PDF โดยไม่ทำให้เค้าโครงเสียหายหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามเรื่องนี้เมื่อพวกเขาต้องการ PDF ที่เชื่อถือได้และพร้อมสำหรับการเก็บถาวร ข่าวดีคือ Aspose.HTML ทำให้เรื่องนี้ง่ายอย่างน่าประหลาดใจ และคุณสามารถทำได้ขณะ **แปลง epub เป็น pdf** ทั้งหมดในขั้นตอนเดียว
@@ -190,8 +186,3 @@ public class EpubToPdfA3 {
 - ใช้รูปแบบเดียวกันสำหรับงาน **aspose html conversion** อื่น ๆ
 
 พร้อมก้าวต่อไปหรือยัง? ลองแปลงชุดของ EPUB, เพิ่มลายน้ำแบบกำหนดเอง, หรือทดลองกับการปฏิบัติตาม PDF/A‑2. API ของ Aspose.HTML ยืดหยุ่นพอที่จะจัดการทั้งหมดนี้, และตอนนี้คุณมี a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

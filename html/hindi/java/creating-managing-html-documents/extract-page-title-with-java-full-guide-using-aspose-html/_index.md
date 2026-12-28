@@ -55,10 +55,6 @@ title: जावा के साथ पेज शीर्षक निका�
 url: /hi/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ पेज टाइटल निकालें – Aspose.HTML का उपयोग करके पूर्ण गाइड
 
 क्या आपको कभी **पेज टाइटल निकालना** पड़ा है किसी रिमोट साइट से, लेकिन आप नहीं चाहते थे कि आपका ऐप हर एक CSS फ़ाइल, स्क्रिप्ट या इमेज डाउनलोड करे? आप अकेले नहीं हैं। कई ऑटोमेशन परिदृश्यों में—जैसे SEO ऑडिट या कंटेंट मॉनिटरिंग—हमें केवल पेज के मेटाडेटा की ज़रूरत होती है, पूरी विज़ुअल रेंडरिंग की नहीं।  
@@ -235,7 +231,6 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 ![Screenshot showing console output of extracting page title using Aspose.HTML sandbox](extract-page-title.png "extract page title using Aspose.HTML sandbox")
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूरी कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन शामिल है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -243,8 +238,3 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

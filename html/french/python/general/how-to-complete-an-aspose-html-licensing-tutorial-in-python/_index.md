@@ -48,10 +48,6 @@ title: Comment terminer un tutoriel de licence Aspose HTML en Python
 url: /fr/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel de licence Aspose HTML pour Python – guide complet
 
 Si vous devez exécuter un **aspose html licensing tutorial** en Python, ce guide montre exactement comment appliquer votre fichier de licence Aspose.HTML. Vous verrez pourquoi la licence est importante, comment charger la licence, et quoi faire si le fichier est introuvable.
@@ -229,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Appliquer une licence à comptage dans .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Appliquer une licence à comptage dans .NET avec Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Utiliser une licence à comptage dans .NET avec Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

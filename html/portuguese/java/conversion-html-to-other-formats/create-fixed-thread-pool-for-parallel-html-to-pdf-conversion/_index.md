@@ -25,10 +25,6 @@ title: Criar pool de threads fixas para conversão paralela de HTML para PDF
 url: /pt/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pool de Threads Fixas para Conversão Paralela de HTML para PDF
 
 Já se perguntou como **criar um pool de threads fixas** que possa *converter HTML em PDF* sem sobrecarregar sua CPU? Você não está sozinho — muitos desenvolvedores esbarram em um obstáculo quando precisam **processar vários arquivos** rapidamente. A boa notícia é que o `ExecutorService` do Java torna tudo simples, especialmente quando usado com Aspose.HTML. Neste tutorial vamos percorrer a configuração de um pool de threads fixas, carregar cada arquivo HTML, **adicionar parágrafo HTML** para sinalizar o processamento e, finalmente, **salvar HTML como PDF**. Ao final, você terá um exemplo completo, pronto para produção, que pode ser inserido em qualquer projeto Java.
@@ -210,8 +206,3 @@ Mostramos como **criar um pool de threads fixas** em Java, usá‑lo para **conv
 Pronto para o próximo passo? Experimente adicionar uma folha de estilos CSS antes da conversão, ou teste diferentes estratégias de pool de threads como `ForkJoinPool`. A base que você construiu aqui servirá bem para qualquer trabalho em lote que precise processar documentos HTML rapidamente.
 
 Se este guia foi útil, dê uma estrela, compartilhe com a equipe ou deixe um comentário com suas próprias adaptações. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

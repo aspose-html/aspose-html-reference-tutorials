@@ -20,10 +20,6 @@ title: 如何在 Java 中读取 CSS —— 步骤式提取计算样式
 url: /zh/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中读取 CSS – 逐步提取计算样式
 
 是否曾想过 **如何在编写 Java 代码时读取 HTML 文件中的 CSS**？也许你需要获取高亮段落的背景颜色，或正在构建一个能够适配用户自定义样式的主题引擎。简而言之，你想 **按类选择元素**，获取其计算样式，然后 **提取 CSS 属性** 以便进一步处理。
@@ -221,8 +217,3 @@ public class CssExtractionTutorial {
 有问题或想分享有趣的使用案例？欢迎在下方留言，祝编码愉快！
 
 ![Diagram showing how Java reads CSS, selects an element by class, and extracts computed style – how to read css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

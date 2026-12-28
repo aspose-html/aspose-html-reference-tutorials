@@ -7,10 +7,6 @@ weight: 30
 url: /cs/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání HTML dokumentů v Aspose.HTML pro Java
 
 ## Zavedení
@@ -57,10 +53,3 @@ Naučte se ukládat HTML dokumenty jako MHTML pomocí Aspose.HTML for Java pomoc
 Naučte se, jak uložit webovou stránku jako soubor MHTML pomocí Aspose.HTML pro Java v podrobném průvodci krok za krokem.
 ### [Uložit vygenerovaný HTML výsledek – Kompletní průvodce zpracováním šablony](./save-generated-html-result-full-template-processing-guide/)
 Naučte se uložit vygenerovaný HTML výsledek pomocí plného zpracování šablony v Aspose.HTML pro Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

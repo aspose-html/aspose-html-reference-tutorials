@@ -26,10 +26,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов – Захват HTML‑вывода с помощью Aspose HTML
 
 Когда‑нибудь вам нужен был **custom resource handler**, чтобы перехватывать каждый файл, который Aspose HTML записывает во время конвертации? Возможно, вы хотели направлять HTML, изображения или CSS сразу в память, а не на диск. Это очень распространённый сценарий при построении веб‑сервиса, который должен оставаться без состояния, или когда просто нужно **save HTML to stream** для последующей обработки.
@@ -280,8 +276,3 @@ class SaveToStreamTutorial
 - **Streaming directly to an HTTP response** в ASP.NET Core для мгновенной загрузки.
 
 Попробуйте, и вы увидите, насколько мощным может быть настроенный **custom resource handler** в реальных сценариях. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

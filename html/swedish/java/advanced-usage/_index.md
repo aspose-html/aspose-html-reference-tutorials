@@ -10,10 +10,6 @@ url: /sv/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidnummer med Aspose.HTML Java – Avancerad användning
 
 I modern webbutveckling kan finjustering av utseendet på ditt HTML‑utdata göra en enorm skillnad för läsbarhet och professionalism. **Med Aspose.HTML för Java kan du enkelt lägga till sidnummer, ange marginaler och kontrollera dokumentlayout**—allt utan att lämna Java. I den här guiden går vi igenom flera avancerade scenarier, från anpassning av sidmarginaler till övervakning av DOM‑ändringar, manipulering av HTML5 Canvas, automatisering av formulärifyllning och justering av PDF/XPS‑sidstorlekar.
@@ -113,7 +109,6 @@ A: Nej. En enda Aspose.HTML för Java‑licens täcker alla utdataformat, inklus
 
 ## Avancerad användning av Aspose.HTML Java‑handledningar
 
-
 ### [Anpassa HTML‑sidmarginaler med Aspose.HTML](./css-extensions-adding-title-page-number/)
 Lär dig hur du anpassar sidmarginaler, lägger till sidnummer och titlar i HTML‑dokument med Aspose.HTML för Java.
 ### [DOM‑mutationsobservatör med Aspose.HTML för Java](./dom-mutation-observer-observing-node-additions/)
@@ -198,12 +193,6 @@ Lär dig hur du kör JavaScript i Java‑applikationer med Aspose.HTML, med exem
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ### [Extrahera HTML från MHTML – Komplett Java‑guide](./extract-html-from-mhtml-complete-java-guide/)
 Lär dig hur du extraherar HTML‑innehåll från MHTML‑filer med Aspose.HTML för Java i en komplett steg‑för‑steg‑guide.
 
@@ -213,12 +202,6 @@ Lär dig hur du extraherar HTML‑innehåll från MHTML‑filer med Aspose.HTML 
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ### [Kör JavaScript i Java – Komplett guide för att köra JS från Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Lär dig hur du exekverar JavaScript‑kod från Java med Aspose.HTML, inklusive konfiguration och exempel.
 
@@ -227,12 +210,6 @@ Lär dig hur du exekverar JavaScript‑kod från Java med Aspose.HTML, inklusive
 **Last Updated:** 2025-11-29  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
-
-
-
-
-
-
 
 ### [Hur man använder Sandbox för HTML till PDF Java – Steg‑för‑steg‑guide](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Lär dig hur du använder Sandbox för att konvertera HTML till PDF med Java i en steg‑för‑steg‑guide.
@@ -247,10 +224,3 @@ Lär dig hur du exekverar JavaScript‑kod i Java‑applikationer med Aspose.HTM
 **Last Updated:** 2025-11-29  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

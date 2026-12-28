@@ -65,10 +65,6 @@ title: Преобразование HTML в Markdown – Полное руко�
 url: /ru/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в Markdown – Полное руководство по программированию
 
 Задумывались ли вы когда‑нибудь, как **преобразовать HTML в markdown** без потери встроенных изображений? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их markdown‑файлы содержат битые ссылки на изображения или, что ещё хуже, полностью теряют картинки.  
@@ -271,14 +267,8 @@ A: Установите `resource_opts.embed_images = False`. Конвертер
 
 ![Пример преобразования HTML в Markdown](/images/convert-html-to-markdown.png "Снимок экрана, показывающий результат конвертации с встроенными изображениями")
 
-
 ## Похожие руководства
 
 - [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — преобразование с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

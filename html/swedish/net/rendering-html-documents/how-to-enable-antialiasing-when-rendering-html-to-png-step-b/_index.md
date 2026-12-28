@@ -75,10 +75,6 @@ title: Hur du aktiverar kantutjämning vid rendering av HTML till PNG – Steg�
 url: /sv/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning vid rendering av HTML till PNG – Komplett guide
 
 Har du någonsin funderat **hur man aktiverar kantutjämning** när du renderar HTML till PNG? Kanske har du provat en snabb skärmdump och texten såg hackig ut, eller så var linjerna lite ojämna i kanterna. Det är ett vanligt problem, särskilt när du behöver skarpa grafik för rapporter eller marknadsföringsmaterial. I den här handledningen går vi igenom ett rent, produktionsklart sätt att **rendera HTML till PNG** med mjuka kanter, anpassade dimensioner och en enradig sparoperation.
@@ -282,17 +278,10 @@ Om du stöter på problem eller har idéer för utökningar, lämna gärna en ko
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "How to enable antialiasing when rendering HTML to PNG")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

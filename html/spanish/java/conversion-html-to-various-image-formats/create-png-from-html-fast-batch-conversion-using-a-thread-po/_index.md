@@ -26,10 +26,6 @@ title: Crear PNG a partir de HTML – Conversión por lotes rápida usando un po
 url: /es/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PNG a partir de HTML – Conversión por lotes rápida usando un pool de hilos
 
 ¿Alguna vez necesitaste **crear PNG a partir de HTML** pero sentiste que el proceso era dolorosamente lento? No eres el único: los desarrolladores a menudo se topan con un muro cuando tienen docenas de páginas que rasterizar. La buena noticia es que con unas pocas líneas de Java y la poderosa biblioteca Aspose.HTML, puedes **convertir HTML a PNG** en paralelo, **acelerar dramáticamente la conversión** y **convertir por lotes archivos HTML** sin escribir un motor de procesamiento de imágenes personalizado.
@@ -231,8 +227,3 @@ Acabamos de mostrar cómo **crear PNG a partir de HTML** de forma limpia y paral
 ¡Feliz codificación, y que tus conversiones siempre terminen antes de que se enfríe tu café!
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

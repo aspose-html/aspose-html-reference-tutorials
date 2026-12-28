@@ -70,10 +70,6 @@ title: Convertir le HTML en PDF en C# – Améliorer la qualité du texte PDF
 url: /fr/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre du HTML en PDF en C# – Améliorer la qualité du texte PDF
 
 Vous avez déjà eu besoin de **render HTML to PDF** mais vous vous êtes inquiété que le texte résultant soit flou ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils essaient pour la première fois de convertir des pages web en documents imprimables. La bonne nouvelle ? Avec quelques petits ajustements, vous pouvez obtenir des glyphes d'une netteté exceptionnelle, grâce au rendu sous‑pixel, et le processus complet reste un appel C# unique et propre.
@@ -249,8 +245,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un document HTML avec texte stylisé et l’exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

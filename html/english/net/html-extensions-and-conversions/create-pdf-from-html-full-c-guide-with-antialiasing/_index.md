@@ -22,10 +22,6 @@ title: Create PDF from HTML – Full C# Guide with Antialiasing
 url: /net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from HTML – Complete C# Tutorial
 
 Ever needed to **create PDF from HTML** but weren’t sure which library would give you crisp text and smooth graphics? You’re not alone. Many developers wrestle with converting web pages into printable PDFs while preserving layout, fonts, and image quality.  
@@ -300,8 +296,3 @@ Next, you might explore **how to convert HTML to PDF** with custom headers/foote
 Got more questions? Drop a comment, experiment with the options, and happy coding! 
 
 ![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

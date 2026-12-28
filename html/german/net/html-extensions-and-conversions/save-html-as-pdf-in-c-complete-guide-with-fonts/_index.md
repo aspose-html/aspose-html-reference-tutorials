@@ -24,10 +24,6 @@ title: HTML in PDF in C# speichern – Vollständiger Leitfaden mit Schriftarten
 url: /de/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF speichern in C# – Vollständige Anleitung mit Schriftarten
 
 Haben Sie jemals **HTML als PDF** aus einer C#‑Anwendung speichern müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollten? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn sie Rechnungen, Berichte oder druckbare Quittungen direkt aus Web‑Inhalten versenden wollen.  
@@ -269,8 +265,3 @@ Indem Sie dieser Anleitung folgen, können Sie auch **HTML zu PDF konvertieren**
 - Dieser Workflow in eine ASP.NET Core‑API integrieren, sodass Ihr Web‑Service PDFs auf Abruf zurückgeben kann.  
 
 Haben Sie Fragen zu Sonderfällen oder benötigen Hilfe beim Feintuning der Rendering‑Pipeline? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Aangepaste resourcehandler in C# – Converteer HTML naar stream
 url: /nl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste Resource Handler in C# – HTML naar Stream converteren
 
 Heb je je ooit afgevraagd hoe je met een **custom resource handler** je weg kunt vinden door HTML-conversie terwijl alles in het geheugen blijft? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *HTML naar stream moeten converteren* zonder het bestandssysteem aan te raken, vooral in cloud‑native of sandbox‑omgevingen.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML maken vanuit string in C# – Gids voor Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

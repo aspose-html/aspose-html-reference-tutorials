@@ -25,10 +25,6 @@ title: HTML banner létrehozása és PNG-re renderelése – Teljes Java útmuta
 url: /hu/java/conversion-html-to-various-image-formats/create-html-banner-and-render-to-png-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML banner létrehozása és PNG-re renderelése – Teljes Java útmutató
 
 Valaha is szükséged volt **HTML banner** létrehozására, amely pontosan ugyanúgy néz ki, amikor képpé alakítod? Lehet, hogy e‑mail sablont, közösségi média előnézetet vagy PDF borítóoldalt építesz, és a végső megjelenést PNG fájlként szeretnéd. A jó hír, hogy mindezt tisztán Java‑ban, böngésző nélkül megteheted, köszönhetően az Aspose.HTML for Java‑nak.
@@ -191,8 +187,3 @@ Most megtanultad, hogyan **hozz létre HTML bannert**, **futtass JavaScriptet HT
 Készen állsz a következő kihívásra? Próbálj meg CSS animációkat hozzáadni a bannerhez, vagy állítsd át a kimenetet PDF‑re nyomtatható anyagokhoz. Bármit is választasz, ugyanaz a minta – load, script, render – tartja tisztán és hatékonyan a munkafolyamatot.
 
 Boldog kódolást, és ne feledd kísérletezni a beállításokkal; a legjobb megoldások gyakran egy kis próbálgatásból születnek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

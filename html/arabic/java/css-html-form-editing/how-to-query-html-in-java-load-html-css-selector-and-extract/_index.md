@@ -24,10 +24,6 @@ title: كيفية استعلام HTML في Java – تحميل HTML، محدد C
 url: /ar/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعلام HTML في Java – دليل شامل
 
 هل تساءلت يومًا **كيفية استعلام HTML** من ملف محلي باستخدام Java عادية؟ ربما تقوم بإنشاء مراقب أسعار، أو أداة استخراج محتوى، أو تحتاج فقط إلى سحب عناوين الفصول من كتاب إلكتروني. في تجربتي، أكبر عقبة ليست المكتبة—إنها معرفة التركيبة الصحيحة للتحميل، والاختيار، واستخراج البيانات دون أن تفقد صبرك.  
@@ -200,8 +196,3 @@ Heading 2: Chapter 2 – Getting Started
 * **دمج مع Selenium** للصفحات الديناميكية التي تحتاج إلى تنفيذ JavaScript.
 
 برمجة سعيدة، ولتُعيد استعلامات HTML دائمًا البيانات التي تحتاجها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Cara memuat file HTML di Python dengan Aspose.HTML
 url: /id/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat file HTML di Python dengan Aspose.HTML
 
 Jika Anda perlu **load HTML file python** dan bekerja dengan DOM-nya, tutorial ini menunjukkan alur kerja lengkap. Anda akan melihat cara mengimpor pustaka Aspose.HTML, memuat file HTML, memanipulasi DOM dengan menambahkan elemen, dan akhirnya **convert HTML to PDF**—semua dengan kode yang jelas dan dapat dijalankan.
@@ -197,8 +193,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

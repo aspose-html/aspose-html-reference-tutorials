@@ -65,10 +65,6 @@ title: HTML konvertálása PNG-re – Kötegelt konverziós útmutató
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG-re – Tömeges konverziós útmutató
 
 Valaha szükséged volt **html png-re konvertálásra**, de csak néhány fájl állt rendelkezésedre? Nem vagy egyedül – a fejlesztők gyakran szembesülnek ezzel a dilemmával, amikor bélyegképeket, e‑mail előnézeteket vagy automatizált jelentéseket készítenek. A jó hír, hogy néhány Java sorral és az Aspose.HTML könyvtárral **html-t png‑ként mentheted** tömegesen, manuális kattintás nélkül.
@@ -296,10 +292,3 @@ Ha bármilyen problémába ütköztél, vagy ötleteid vannak további fejleszt�
 - [HTML PNG-re konvertálás – Tömeges konverziós útmutató](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML WebP-re konvertálás – Teljes Java útmutató az Aspose HTML-lel](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [HTML PDF-re konvertálás Java-ban – Párhuzamos fix szálkészlet útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

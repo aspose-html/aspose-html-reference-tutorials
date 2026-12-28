@@ -7,10 +7,6 @@ weight: 28
 url: /tr/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.HTML'de HTML Belgelerini Düzenleme
 
 ## giriiş
@@ -90,10 +86,3 @@ Java ile DOM'u nasıl manipüle edeceğinizi ve Aspose.HTML ile dinamik HTML iş
 
 ### [Java ile bağlantıları yeni sekmede nasıl açılır](./how-to-open-links-in-a-new-tab-with-java/)
 HTML'i Java'da ayrıştırarak dış bağlantıları bulup `target="_blank"` ekleyerek linklerin yeni sekmede açılmasını öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

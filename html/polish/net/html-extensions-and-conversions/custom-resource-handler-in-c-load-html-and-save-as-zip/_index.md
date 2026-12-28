@@ -26,10 +26,6 @@ title: Niestandardowy obsługiwacz zasobów w C# – Ładowanie HTML i zapisywan
 url: /pl/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy Obsługujący Zasoby – Ładowanie HTML z URL i Zapisywanie HTML jako ZIP
 
 Kiedykolwiek potrzebowałeś **custom resource handler**, aby pobrać żywą stronę, zachować każdy obraz, skrypt i arkusz stylów, a następnie dostarczyć całość jako schludny plik ZIP? Nie jesteś jedyny. W wielu projektach automatyzacji — myśl o czytnikach offline, narzędziach archiwizacyjnych lub zestawach testowych — chcesz **load HTML from URL**, przechwycić każdy zewnętrzny zasób, a następnie **save HTML as ZIP** bez zapisywania na dysku.  
@@ -214,8 +210,3 @@ Właśnie pokazaliśmy, jak **custom resource handler** może być kluczem do **
 Kolejne kroki? Spróbuj zamienić `MemoryStream` na strumień oparty na pliku, aby obsłużyć ogromne witryny, lub eksperymentuj z `HtmlSaveOptions`, aby dostosować układ wyjścia. Możesz także zbadać możliwości konwersji PDF w Aspose.HTML, jeśli kiedykolwiek będziesz potrzebował **download HTML with resources** jako PDF zamiast ZIP.
 
 Miłego kodowania i niech Twoje archiwa zawsze będą uporządkowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

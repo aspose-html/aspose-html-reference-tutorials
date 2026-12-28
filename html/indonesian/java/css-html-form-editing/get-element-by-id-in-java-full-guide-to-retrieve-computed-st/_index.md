@@ -26,10 +26,6 @@ title: Dapatkan elemen berdasarkan ID di Java – Panduan Lengkap untuk Mengambi
 url: /id/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan elemen berdasarkan id di Java – Panduan Lengkap untuk Mengambil Gaya yang Dihitung
 
 Pernahkah Anda perlu **get element by id** di Java tetapi tidak yakin cara mengambil nilai CSS tepat yang akhirnya dirender oleh browser? Anda tidak sendirian. Dalam banyak proyek otomasi web atau pemrosesan HTML, triknya bukan hanya menemukan node, tetapi juga meminta mesin rendering untuk nilai *computed*—terutama ketika Anda ingin **retrieve background color java** untuk pengujian UI dinamis.
@@ -231,8 +227,3 @@ Dengan pola ini Anda dapat mengambil font, margin, opacity, atau atribut CSS apa
 Silakan bereksperimen: ubah CSS, tambahkan lebih banyak ID, atau bahkan parsing halaman HTML remote. API cukup fleksibel untuk menangani sebagian besar skenario yang akan Anda temui dalam aplikasi Java modern.
 
 Selamat coding, semoga kueri gaya Anda selalu mengembalikan warna yang tepat!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

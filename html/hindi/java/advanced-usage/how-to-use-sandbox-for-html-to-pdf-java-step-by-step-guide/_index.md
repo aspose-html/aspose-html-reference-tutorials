@@ -24,10 +24,6 @@ title: HTML से PDF जावा के लिए सैंडबॉक्स
 url: /hi/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में बदलने के लिए Sandbox का उपयोग कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **sandbox का उपयोग कैसे करें** जब आपको Java के साथ एक HTML पेज को PDF में बदलना हो? आप अकेले नहीं हैं—कई डेवलपर्स को तब समस्या आती है जब उनका HTML स्क्रिप्ट्स या किसी विशेष ब्राउज़र फ़िंगरप्रिंट पर निर्भर करता है, और परिणामी PDF मूल जैसा नहीं दिखता।  
@@ -234,8 +230,3 @@ public class SandboxExample {
 यदि आप बुनियादी से आगे बढ़ना चाहते हैं, तो डिवाइस आकार बदलें, नेटवर्क एक्सेस सक्षम करें, या संपीड़न स्तर जैसी विभिन्न PDF विकल्पों के साथ प्रयोग करें। वही पैटर्न कई HTML फ़ाइलों को बैच में बदलने या रन‑टाइम पर जनरेट किए गए डायनेमिक रिपोर्ट को रेंडर करने के लिए भी काम करता है।
 
 किसी भी किनारे के केस के बारे में प्रश्न हों, या अंतर्राष्ट्रीय PDFs के लिए फ़ॉन्ट एम्बेड करने का तरीका देखना चाहते हों? नीचे टिप्पणी करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

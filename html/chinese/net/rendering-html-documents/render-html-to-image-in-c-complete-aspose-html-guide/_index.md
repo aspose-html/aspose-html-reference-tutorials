@@ -66,10 +66,6 @@ title: 在 C# 中将 HTML 渲染为图像 – 完整的 Aspose.HTML 指南
 url: /zh/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为图像 – 完整 Aspose.HTML 指南
 
 是否曾经需要**将 HTML 渲染为图像**却不确定哪个库能提供像素级完美的效果？你并不孤单——许多开发者在尝试将实时网页转换为 PNG 用于报告、缩略图或邮件预览时都会遇到这个难题。
@@ -231,7 +227,6 @@ htmlDoc.RenderTo(imageDevice);
 
 有疑问或发现棘手的边缘情况？在下方留言——祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术之上进一步提升。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并探索替代实现方式。
@@ -239,8 +234,3 @@ htmlDoc.RenderTo(imageDevice);
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Java ile XPath kullanarak HTML öğelerini nasıl sayılır
 url: /tr/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da XPath ile HTML öğelerini sayma
 
 Bir Java uygulamasından bir web sayfasındaki **HTML öğelerini sayma** ihtiyacınız varsa, bu kılavuz size eksiksiz, anında çalıştırılabilir bir çözüm sunar. İlk iki cümlenin sonunda, bir HTML belgesini nasıl yükleyeceğinizi, XPath ile düğümleri nasıl seçeceğinizi ve sayabileceğiniz bir düğüm listesi nasıl alacağınızı tam olarak öğreneceksiniz.
@@ -209,8 +205,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [HTML Java'yi Ayrıştırma – Yükleme, Sorgulama ve Öğeleri Sayma](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Java'da HTML sorgulama – Öğeleri seçme, öznitelikle filtreleme ve metin alma](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [HTML Belgesi Java'yı Yükleme – XPath & CSS ile Tam Kılavuz](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

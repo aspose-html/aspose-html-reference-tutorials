@@ -25,10 +25,6 @@ title: Aspose HTML के साथ जावा में जावास्क
 url: /hi/java/message-handling-networking/fetch-json-javascript-in-java-with-aspose-html-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose HTML के साथ fetch json javascript – पूर्ण गाइड
 
 क्या आपको कभी Java में HTML फ़ाइल को प्रोसेस करते हुए रिमोट API से **fetch json javascript** डेटा प्राप्त करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। कई डेवलपर्स को क्लाइंट‑साइड JavaScript के `fetch` को सर्वर‑साइड HTML पार्सिंग के साथ मिलाने में दिक्कत होती है। अच्छी ख़बर? Aspose.HTML for Java के साथ आप वही async स्क्रिप्ट चला सकते हैं जो आप ब्राउज़र में लिखते, फिर उत्पन्न DOM को अपने Java कोड में वापस ला सकते हैं।
@@ -229,8 +225,3 @@ Injected JSON: {"userId":1,"id":1,"title":"delectus aut autem","completed":false
 *इसे आज़माने के लिए तैयार हैं? Aspose.HTML Maven आर्टिफैक्ट प्राप्त करें, कोड को अपने IDE में डालें, और कंसोल में JSON प्रिंट होते देखें। यदि कोई समस्या आती है, तो टिप्पणी छोड़ें—हैप्पी कोडिंग!*
 
 ![fetch json javascript उदाहरण](/images/fetch-json-javascript-demo.png "fetch json javascript प्रदर्शन")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

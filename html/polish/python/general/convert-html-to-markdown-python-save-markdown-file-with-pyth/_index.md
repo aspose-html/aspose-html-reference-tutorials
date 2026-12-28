@@ -45,10 +45,6 @@ title: Konwertuj HTML na Markdown w Pythonie – zapisz plik Markdown przy użyc
 url: /pl/python/general/convert-html-to-markdown-python-save-markdown-file-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konwersja html do markdown python – Pełny przewodnik
 
 Zastanawiałeś się kiedyś **jak konwertować html do markdown python** bez tracenia włosów? Nie jesteś jedyny. Wielu programistów musi wziąć fragment HTML — może to być wpis na blogu, szablon e‑maila lub pobrana strona — i przekształcić go w czysty Markdown dla generatorów stron statycznych lub potoków dokumentacji.  
@@ -259,8 +255,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konwertuj HTML do Markdown w Aspose.HTML dla Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown do HTML Java — konwersja przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

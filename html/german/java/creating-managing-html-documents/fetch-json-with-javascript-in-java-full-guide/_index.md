@@ -29,10 +29,6 @@ title: JSON mit JavaScript in Java abrufen – Vollständige Anleitung
 url: /de/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON mit JavaScript in Java abrufen – Vollständige Anleitung
 
 Haben Sie jemals **JSON mit JavaScript abrufen** müssen, während Sie in einer Java-Anwendung laufen? Sie sind nicht der Einzige. In vielen Integrationsszenarien möchten Sie entfernte Daten abrufen, ein Skript sie verarbeiten lassen und dann das gerenderte HTML erfassen – alles ohne einen Browser zu starten.
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML‑Dokumente asynchron in Aspose.HTML für Java erstellen](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Dokumenten‑Lade‑Ereignisse in Aspose.HTML für Java behandeln](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Sandbox für HTML in Java erstellen – Schritt‑für‑Schritt‑Anleitung](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

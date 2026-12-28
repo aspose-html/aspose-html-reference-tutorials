@@ -20,10 +20,6 @@ title: HTML 문서 생성 C# – 맞춤 리소스 핸들러와 함께하는 완�
 url: /ko/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 C# 만들기 – 사용자 정의 리소스 핸들러 완전 가이드
 
 정적 파일을 디스크에 쓰지 않고 **create HTML document C#** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이메일 본문, 동적 보고서, 서버‑사이드 렌더링 등과 같이 즉시 HTML을 생성해야 하지만 파일 시스템을 오염시키고 싶어하지 않습니다.  
@@ -229,8 +225,3 @@ namespace HtmlGenerationDemo
 다음 단계는? 핸들러를 통해 CSS 스타일시트를 추가하거나, HTML을 ASP.NET Core 응답(`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`)에 직접 스트리밍해 보세요. 또한 출력을 PDF 변환기나 HTML‑to‑image 라이브러리에 연결해 보다 풍부한 워크플로를 구현할 수도 있습니다.
 
 이미지 처리, 비동기 저장, 다른 라이브러리와의 통합 등에 대한 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

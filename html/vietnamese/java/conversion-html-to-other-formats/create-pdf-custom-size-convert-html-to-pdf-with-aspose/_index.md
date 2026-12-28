@@ -24,10 +24,6 @@ title: Tạo PDF kích thước tùy chỉnh – Chuyển đổi HTML sang PDF v
 url: /vi/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Kích Thước Tùy Chỉnh – Chuyển Đổi HTML sang PDF với Aspose
 
 Bạn đã bao giờ cần **tạo PDF kích thước tùy chỉnh** từ một tệp HTML chưa? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **chuyển đổi HTML sang PDF** và thiết lập kích thước trang PDF bằng Aspose.HTML cho Java.  
@@ -188,8 +184,3 @@ Bây giờ bạn đã biết cách **tạo PDF kích thước tùy chỉnh** t�
 Hãy tự do thử nghiệm—thay `PageSize.LETTER` bằng kích thước legal, điều chỉnh lề, hoặc nhúng phông chữ của bạn. Tiếp theo, bạn có thể khám phá **thêm watermark**, **mã hoá PDF**, hoặc **xử lý hàng loạt nhiều tệp HTML**. Tất cả các chủ đề này dựa trên cùng các khái niệm cốt lõi mà chúng ta vừa đề cập.  
 
 Có câu hỏi nào về trường hợp đặc biệt? Để lại bình luận bên dưới, tôi sẽ giúp bạn khắc phục. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

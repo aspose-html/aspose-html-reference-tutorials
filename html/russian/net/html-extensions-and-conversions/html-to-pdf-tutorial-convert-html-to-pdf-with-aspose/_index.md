@@ -23,10 +23,6 @@ title: Учебник по преобразованию HTML в PDF – Конв
 url: /ru/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML в PDF Руководство – Преобразование HTML в PDF с Aspose
 
 Задумывались когда-нибудь, как превратить беспорядочную веб‑страницу в чёткий PDF‑файл, не теряя волосы? Вы не одиноки. В этом **html to pdf tutorial** мы покажем вам точно, как **render html as pdf** с помощью Aspose HTML for .NET, включая выполнение JavaScript и сглаживание, чтобы результат выглядел профессионально.
@@ -186,8 +182,3 @@ class Program
 Что дальше? Попробуйте передать конвертеру URL вместо локального файла, поэкспериментируйте с CSS‑медиа‑запросами для печати или интегрируйте код в endpoint ASP.NET Core, чтобы пользователи могли мгновенно скачивать PDF. Возможности безграничны, когда вы сочетаете гибкость Aspose с хорошим пониманием конвейера рендеринга.
 
 Есть вопросы о крайних случаях, лицензировании или производительности? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

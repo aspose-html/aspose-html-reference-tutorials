@@ -58,10 +58,6 @@ title: Comment créer un document HTML et modifier son contenu en Python
 url: /fr/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document html et modifier son contenu en Python
 
 Si vous avez besoin de **create html document** à partir de zéro et de modifier ses éléments de manière programmatique, ce guide vous montre exactement comment faire. Vous verrez un petit script exécutable qui crée un fichier, sélectionne un paragraphe avec un sélecteur CSS, met à jour le texte et écrit le résultat sur le disque.
@@ -233,8 +229,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un document HTML avec Aspose.HTML – Guide étape par étape](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Comment modifier l'arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

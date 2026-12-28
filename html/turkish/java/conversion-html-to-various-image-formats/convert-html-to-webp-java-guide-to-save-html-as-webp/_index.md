@@ -22,10 +22,6 @@ title: HTML'yi WebP'ye Dönüştür – HTML'yi WebP Olarak Kaydetmek İçin Jav
 url: /tr/java/conversion-html-to-various-image-formats/convert-html-to-webp-java-guide-to-save-html-as-webp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi WebP'ye Dönüştür – Java ile HTML'yi WebP Olarak Kaydetme Kılavuzu
 
 Daha hızlı sayfa yüklemeleri için **HTML'yi WebP'ye dönüştürmeniz** mi gerekiyor? Doğru yerdesiniz. Bu öğreticide, sadece birkaç satır Java kodu ile **HTML'yi WebP olarak kaydetmenin** tam olarak nasıl yapılacağını göstereceğiz, karmaşık komut‑satırı hilelerine gerek kalmadan.
@@ -180,8 +176,3 @@ Java ve Aspose.HTML kullanarak **HTML'yi WebP'ye dönüştürmenin** nasıl yap�
 Sırada ne var? `ImageFormat.WEBP` değerini başka bir enum değeriyle değiştirerek farklı görüntü formatları (PNG, JPEG) ile denemeler yapın veya bu kodu bir Spring Boot REST uç noktasına entegre edin; böylece web hizmetiniz isteğe bağlı olarak WebP anlık görüntülerini dönebilir. Olasılıklar neredeyse sınırsızdır.
 
 **html nasıl dönüştürülür** konusunda bulut ortamında sorularınız mı var ya da bunu binlerce sayfa için ölçeklendirme konusunda tavsiye mi arıyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

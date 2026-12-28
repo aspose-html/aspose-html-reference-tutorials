@@ -7,10 +7,6 @@ weight: 30
 url: /ar/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستندات HTML في Aspose.HTML لـ Java
 
 ## مقدمة
@@ -57,10 +53,3 @@ url: /ar/java/saving-html-documents/
 ### [حفظ صفحة الويب كملف MHTML باستخدام Aspose HTML لـ Java – دليل خطوة بخطوة](./save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/)
 تعرف على كيفية حفظ صفحة الويب كملف MHTML باستخدام Aspose.HTML لـ Java من خلال دليل خطوة بخطوة شامل.
 ### [حفظ نتيجة HTML المُولَّدة – دليل معالجة القالب الكامل](./save-generated-html-result-full-template-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

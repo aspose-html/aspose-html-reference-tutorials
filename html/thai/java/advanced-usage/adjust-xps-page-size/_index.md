@@ -74,10 +74,6 @@ url: /th/java/advanced-usage/adjust-xps-page-size/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดหน้า XPS เมื่อแปลง HTML เป็น XPS ใน Java
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีปรับขนาดหน้า XPS** ขณะแปลง HTML เป็น XPS ด้วย Aspose.HTML for Java ไม่ว่าคุณจะต้องการใบแจ้งหนี้ที่พิมพ์ได้ รายงานเก็บถาวร หรือป้ายขนาดกำหนดเอง การควบคุมขนาดหน้าจะทำให้แน่ใจว่า XPS สุดท้ายดูตรงตามที่ต้องการ เราจะพาคุณผ่านการตั้งค่าสภาพแวดล้อม ตัวเลือกการเรนเดอร์ และการสร้าง XPS สุดท้าย เพื่อให้คุณสามารถฝังความสามารถนี้ลงในแอปพลิเคชัน Java ของคุณได้โดยตรง
@@ -236,10 +232,3 @@ A: รองรับ, ใช้ `PageSetup.setMarginTop()`, `setMarginBottom()`
 - [แปลง HTML เป็น XPS ด้วย Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [ปรับขนาดหน้า PDF ด้วย Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [การแปลง EPUB เป็น XPS ด้วย Aspose.HTML for Java](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

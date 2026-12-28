@@ -20,10 +20,6 @@ title: 在 C# 中將 Word 轉換為圖像 – 完整指南
 url: /zh-hant/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 Word 轉換為圖像 – 完整指南
 
 是否曾經需要 **convert Word to image** 卻不確定該使用哪個 API 呼叫？您並不孤單；許多開發者在嘗試為文件預覽產生縮圖時都會遇到這個問題。好消息是，只要幾行 C# 程式碼，就能將 DOCX 頁面渲染成清晰的 PNG、啟用字形 hinting 以獲得更銳利的文字，並套用 antialiasing 以平滑邊緣。本教學將完整說明 *how to render docx* 檔案、*how to use hinting*、以及 *apply antialiasing to image*，讓您能毫無障礙地 *export word page png*。
@@ -191,8 +187,3 @@ A: 在 `foreach (var file in Directory.GetFiles(folder, "*.docx"))` 迴圈中呼
 不妨在下一個專案中試試看——無論是文件管理系統、預覽服務，或是報表儀表板，這個模式都能為您節省大量 UI 開發時間。若有任何問題或想分享自訂的流程，歡迎在下方留言，我很樂意協助。
 
 祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

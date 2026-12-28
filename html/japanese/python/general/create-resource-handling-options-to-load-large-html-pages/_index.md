@@ -32,10 +32,6 @@ title: 大きなHTMLページを読み込むためのリソース処理オプシ
 url: /ja/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 大規模HTMLページを読み込むためのリソースハンドリングオプションの作成
 
 大容量のHTMLファイルに対して **リソースハンドリングオプションを作成** する必要がある場合、このガイドではそれらの設定方法と **大きなHTMLページ** のコンテンツを安全に読み込む方法を正確に示します。大規模なページは、深く入れ子になったスクリプト、画像、外部リソースを含むことが多く、パーサーが無限に再帰してしまう可能性があります。自動読み込みの深さを制限することで、メモリ使用量を予測可能に保ち、タイムアウトを回避できます。
@@ -183,8 +179,3 @@ Root children count: 42
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

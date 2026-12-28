@@ -24,10 +24,6 @@ title: Hang kinyerése HTML-ből – Hogyan nyerjünk ki médiát és videót
 url: /hu/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-ből hang kinyerése – Teljes‑verziós média kinyerési útmutató
 
 Valaha szükséged volt **hang kinyerésére HTML-ből**, de nem tudtad, melyik könyvtár végezheti a nehéz munkát? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy weboldal videókat vagy podcastokat ágyaz be, és a nyers fájlokra van szükségük offline feldolgozáshoz.  
@@ -195,8 +191,3 @@ Mindezt lefedtük, ami a **hang kinyeréséhez HTML-ből** szükséges, és köz
 Következő lépések? Próbáld meg iterálni az összes médiaelemet, kísérletezz különböző kimeneti formátumokkal, vagy integráld a kinyerőt egy nagyobb web‑kaparó csővezetékbe. A lehetőségek olyan korlátlanok, mint maga a web.
 
 Van kérdésed vagy furcsa esetbe ütköztél? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

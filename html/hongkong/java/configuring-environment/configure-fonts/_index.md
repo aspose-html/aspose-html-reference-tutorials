@@ -14,10 +14,6 @@ url: /zh-hant/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 HTML‑to‑PDF Java 的字型（使用 Aspose.HTML）
 
 ## 簡介
@@ -189,10 +185,3 @@ A: 臨時授權會解除評估模式下的 10 頁限制與浮水印，讓您能�
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.HTML for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 遍歷 NodeList（Java）– 讀取 HTML 並取得圖片 src
 url: /zh-hant/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遍歷 NodeList Java – 讀取 HTML 並取得圖片 src
 
 是否曾需要 **iterate nodelist java** 從 HTML 頁面中提取圖片 URL？你並非唯一遇到此問題的開發者——許多 Java 開發者在抓取或處理網頁內容時都會碰到這個障礙。好消息是，只要幾行 Aspose.HTML 程式碼，就能載入 HTML 文件、解析它，並瞬間提取所有 `<img>` `src` 屬性。
@@ -219,8 +215,3 @@ htmlDoc.getOptions().setEnableCss(false);
 不妨試試看——若需要取得連結，可將 XPath 改為 `//a/@href`；或將檔案路徑改為指向即時網頁（記得先抓取 HTML）。模式不變，應用無限。
 
 如果在實作過程中遇到任何問題，或有想法想延伸本教學，歡迎在下方留言。祝編程愉快，盡情遍歷那些 NodeList 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

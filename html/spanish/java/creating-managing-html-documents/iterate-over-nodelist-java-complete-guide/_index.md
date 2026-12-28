@@ -25,10 +25,6 @@ title: Iterar sobre NodeList Java – Guía completa
 url: /es/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterar sobre NodeList Java – Guía completa
 
 ¿Necesitas **iterar sobre NodeList Java** para extraer las URLs de los enlaces? En este tutorial te guiaremos paso a paso con un ejemplo real que hace exactamente eso. Ya sea que estés construyendo un rastreador, un script de migración de datos o simplemente necesites extraer algunas etiquetas de anclaje, los pasos siguientes te llevarán de un archivo HTML crudo a una lista de valores `href` en segundos.
@@ -143,8 +139,3 @@ Ahora sabes cómo **iterar sobre NodeList Java**, usar **how to queryselectorall
 ¿Qué sigue? Prueba cambiar el selector por otros elementos (`x|div`, `x|span[data-id]`) o exporta las URLs recopiladas a un archivo CSV. También podrías experimentar con carga asíncrona si procesas decenas de archivos en paralelo.
 
 ¡Deja un comentario si encuentras algún problema y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

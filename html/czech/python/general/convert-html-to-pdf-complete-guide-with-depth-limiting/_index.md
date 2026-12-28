@@ -59,10 +59,6 @@ title: Převod HTML do PDF – Kompletní průvodce s omezením hloubky
 url: /cs/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF – Kompletní průvodce s omezením hloubky
 
 Už jste někdy potřebovali **převést HTML do PDF**, ale obávali se, že nekonečné propojené zdroje nafouknou velikost souboru? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když se snaží **uložit webovou stránku jako PDF** a najednou skončí s masivním dokumentem plným externího CSS, JavaScriptu a obrázků, které tam vůbec neměly být.
@@ -286,8 +282,3 @@ Pokud narazíte na problémy, zanechte komentář níže – rád pomohu. Šťas
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak číst HTML a extrahovat text v Javě – průvodce krok po kroku
 url: /cs/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst HTML a extrahovat text v Javě – krok za krokem průvodce
 
 Pokud potřebujete **jak číst html** z lokálního souboru, tento průvodce poskytuje kompletní řešení. Naučíte se načíst HTML dokument, extrahovat čistý text a volitelně převést HTML na text s jemnou kontrolou. Na konci tutoriálu můžete spustit ukázkový kód a vidět extrahovaný text vytištěný v konzoli.
@@ -300,7 +296,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 Konzole zobrazí jak jednoduchou extrakci, tak podrobnou
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
@@ -308,8 +303,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít XPath v Javě – Číst HTML a extrahovat text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Jak parsovat HTML v Javě – Extrahovat text z HTML článků](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extrahovat text z HTML pomocí Javy – Kompletní krok‑za‑krokem průvodce](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

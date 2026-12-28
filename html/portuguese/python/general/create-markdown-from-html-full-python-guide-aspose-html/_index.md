@@ -65,10 +65,6 @@ title: Criar markdown a partir de HTML – Guia completo de Python (Aspose.HTML)
 url: /pt/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie markdown a partir de html – Guia Completo em Python (Aspose.HTML)
 
 Já precisou **criar markdown a partir de html** mas não sabia qual biblioteca confiar? Você não está sozinho. Muitos desenvolvedores encontram o obstáculo de encontrar uma forma confiável de *converter html para markdown* sem lutar com expressões regulares bagunçadas.  
@@ -308,7 +304,6 @@ Sinta‑se à vontade para experimentar — troque opções, teste diferentes fo
 *Imagem: Uma captura de tela do resultado da conversão (sample.md) mostrando Markdown limpo após o uso do Aspose.HTML para Python.*  
 **Texto alternativo:** *crie markdown a partir de html – exemplo de arquivo Markdown gerado pelo Aspose.HTML para Python*
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -316,8 +311,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

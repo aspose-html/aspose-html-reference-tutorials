@@ -22,10 +22,6 @@ title: HTML-elementen extraheren in Java – Complete handleiding
 url: /nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-elementen extraheren in Java – Volledige tutorial
 
 Heb je je ooit afgevraagd **hoe je html-elementen kunt extraheren** uit een Java‑programma zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze gegevens uit een statische catalogus moeten halen of een eenvoudige pagina moeten scrapen, en de gebruikelijke DOM‑trucs aanvoelen onhandig.  
@@ -252,8 +248,3 @@ Heb je een lastige selector of een randgeval dat je niet kunt kraken? Laat een r
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

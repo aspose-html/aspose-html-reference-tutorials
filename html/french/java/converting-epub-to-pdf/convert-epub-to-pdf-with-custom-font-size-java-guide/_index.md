@@ -25,10 +25,6 @@ title: Convertir EPUB en PDF avec taille de police personnalisée – Guide Java
 url: /fr/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir EPUB en PDF avec taille de police personnalisée – Guide Java
 
 Vous avez déjà eu besoin de **convertir epub en pdf** mais le PDF résultant apparaît minuscule à l’écran ? C’est une plainte courante — les EPUB sont souvent livrés avec des polices par défaut très petites, et les bibliothèques de conversion les conservent telles quelles. La bonne nouvelle, c’est que vous pouvez intervenir avant la conversion, injecter une règle CSS et imposer une taille de police de base plus grande. Dans ce guide, nous parcourrons chaque étape, vous montrerons le code Java complet et expliquerons *pourquoi* chaque élément est important, afin que vous obteniez un PDF réellement lisible.
@@ -200,8 +196,3 @@ Expérimentez avec différentes valeurs `font-size`, combinez des ajustements `l
 Nous venons de vous montrer une méthode propre, de bout en bout, pour **convertir epub en pdf** tout en contrôlant l’apparence visuelle grâce au CSS. En chargeant l’EPUB comme `HTMLDocument`, en injectant un élément `<style>` pour **définir la taille de police de base**, puis en appelant `Converter.convertEpubToPdf`, vous obtenez un PDF qui respecte vos préférences typographiques. Le modèle est réutilisable, fonctionne avec n’importe quelle version prise en charge d’Aspose.HTML, et peut être étendu pour couvrir les marges, les couleurs ou même les filigranes.
 
 Essayez-le avec votre propre collection d’EPUB, ajustez la `font-size` jusqu’à ce qu’elle vous convienne, puis passez à des styles plus avancés. Bon codage, et que vos PDFs restent toujours lisibles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

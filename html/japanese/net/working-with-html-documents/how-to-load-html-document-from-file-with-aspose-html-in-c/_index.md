@@ -33,10 +33,6 @@ title: C#でAspose.HTMLを使用してファイルからHTMLドキュメント�
 url: /ja/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用して C# でファイルから HTML ドキュメントをロードする方法
 
 ファイルから **HTML ドキュメントをロード** し、そのレンダリングを制御したい場合、このチュートリアルでは完全で実行可能なソリューションを示します。画像レンダリングの設定方法、テキストヒンティングの有効化、外部アセットに対して空のストリームを返すカスタムリソースハンドラの提供方法が分かります。ガイドの最後までに、処理した HTML をメモリストリームや任意の他の宛先に保存できるようになります。
@@ -226,8 +222,3 @@ class MemoryResourceHandler : ResourceHandler
 - [Aspose.HTML を使用した .NET でリモートサーバーから HTML をロードする](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Aspose.HTML を使用した .NET で URL から HTML をロードする](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

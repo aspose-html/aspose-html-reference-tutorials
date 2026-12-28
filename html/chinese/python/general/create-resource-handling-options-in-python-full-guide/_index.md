@@ -49,10 +49,6 @@ title: 在 Python 中创建资源处理选项 – 完整指南
 url: /zh/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建资源处理选项 – 完整指南
 
 有没有想过如何在不耗尽内存的情况下为巨大的 HTML 页面**创建资源处理选项**？你并不是唯一有此困惑的人。当你将一个庞大的文档喂给解析器时，像 frames、iframe 或链接的 CSS 等嵌套资源会迅速失控。  
@@ -237,8 +233,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [在 C# 中从字符串创建 HTML – 自定义资源处理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 Java 中为 HTML 创建沙箱 – 步骤指南](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

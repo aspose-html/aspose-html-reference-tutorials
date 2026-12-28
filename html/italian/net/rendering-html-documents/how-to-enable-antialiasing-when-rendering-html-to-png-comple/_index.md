@@ -31,10 +31,6 @@ title: Come abilitare l'antialiasing durante il rendering di HTML in PNG – Gui
 url: /it/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare l'anti-aliasing durante il rendering di HTML in PNG – Guida completa
 
 Ti sei mai chiesto **come abilitare l'anti-aliasing** nella tua pipeline HTML‑to‑PNG? Non sei l'unico. Quando rendi una pagina HTML come immagine, bordi seghettati e testo sfocato possono rovinare un aspetto altrimenti curato. La buona notizia? Con poche righe di codice Aspose.HTML puoi levigare quelle linee, migliorare la leggibilità e persino applicare stili di carattere grassetto‑corsivo in un solo passaggio.
@@ -235,7 +231,6 @@ Se incontri problemi o hai idee per estensioni, lascia un commento qui sotto. Bu
 
 ![PNG renderizzato che mostra intestazione antialiasata e paragrafo chiaro – come abilitare l'anti-aliasing durante il rendering di HTML in PNG](rendered-output.png "come abilitare l'anti-aliasing durante il rendering di HTML in PNG")
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -243,8 +238,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Renderizza HTML come PNG in .NET con Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

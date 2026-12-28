@@ -25,10 +25,6 @@ title: Как захватить скриншот веб‑страницы с �
 url: /ru/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как захватить скриншот веб‑страницы с помощью Aspose HTML – руководство для Java
 
 Когда‑нибудь задавались вопросом **как захватить скриншот** динамической веб‑страницы без открытия браузера? Вы не одиноки. Во многих проектах — тестировании, мониторинге или архивировании контента — вам нужен надёжный способ превратить HTML в растровый файл. Хорошая новость? Aspose.HTML for Java делает это проще простого.
@@ -161,8 +157,3 @@ for (String url : urls) {
 Есть вопросы о **how to convert html** в других средах или нужна помощь с приёмами аутентификации? Оставьте комментарий ниже, и счастливого кодинга!
 
 ![как захватить скриншот веб‑страницы с помощью Aspose HTML Java](https://example.com/assets/screenshot-demo.png "как захватить скриншот веб‑страницы с помощью Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

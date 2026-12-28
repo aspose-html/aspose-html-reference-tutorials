@@ -22,10 +22,6 @@ title: تحويل HTML إلى صورة – دليل شامل لتحويل HTML �
 url: /ar/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة – دليل C# الكامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى صورة** لكن لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في تحويل جزء من صفحة ويب إلى JPEG لاستخدامه كصورة مصغرة في البريد الإلكتروني أو ملفات PDF أو لوحات التقارير. الخبر السار؟ باستخدام Aspose.HTML يمكنك **تحويل HTML إلى صورة** ببضع أسطر من كود C# فقط، وستتعلم أيضًا كيفية **تحويل HTML إلى JPEG**، **حفظ HTML كـ JPG**، و**إنشاء صورة من مستند HTML** دون مغادرة بيئة التطوير المتكاملة.
@@ -212,8 +208,3 @@ using (FileStream fs = new FileStream(outputPath, FileMode.Create))
 الخطوة التالية؟ جرّب تغيير صيغة الإخراج إلى PNG، جرب إعدادات DPI مختلفة، أو دمج الكود في نقطة نهاية ASP.NET Core حتى يتمكن تطبيق الويب الخاص بك من إرجاع معاينات JPEG فورًا. الاحتمالات لا حصر لها، ومع المعرفة التي اكتسبتها الآن، أنت جاهز للانطلاق.
 
 برمجة سعيدة، ولتظل صورك دائمًا حادة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

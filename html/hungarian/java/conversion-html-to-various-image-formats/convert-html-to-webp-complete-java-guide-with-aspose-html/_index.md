@@ -52,10 +52,6 @@ title: Hogyan használjuk az Aspose HTML Maven-t a HTML WebP-re konvertálásáh
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose HTML Maven-t HTML WebP‑re konvertáláshoz – teljes Java útmutató
 
 Ha egy Java alkalmazásban **HTML‑t WebP‑re** kell konvertálni, a legmegbízhatóbb módja a **Aspose HTML Maven** használata. Ez a könyvtár fej nélküli HTML renderelést, betűtípus beágyazást és WebP kódolást kezel néhány kódsorral. A következő szakaszokban megmutatjuk, hogyan adhatja hozzá a Maven‑artifaktust, hogyan konfigurálhatja a képminőséget, és még AVIF‑et is generálhat modern tartalékformátumként – mindezt külső eszközök nélkül.
@@ -313,11 +309,3 @@ V: Minden modern böngésző (Chrome, Edge, Firefox, Safari 14+) natívan tám
 - [HTML képpé Java – HTML konvertálása TIFF‑re az Aspose.HTML segítségével](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [HTML konvertálása PNG‑re Aspose.HTML üzenetkezelőkkel Java‑ban](/html/java/configuring-environment/use-message-handlers/)
 - [svg png java – SVG konvertálása képpé az Aspose.HTML for Java segítségével](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

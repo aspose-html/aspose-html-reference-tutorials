@@ -22,10 +22,6 @@ title: Δημιουργία αρχείου HTML από DOCX – Οδηγός β�
 url: /el/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου HTML από DOCX – Πλήρης Εγχειρίδιο C# Tutorial
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αρχείο HTML από DOCX** αλλά δεν ήσασταν σίγουροι πώς να συσσωρεύσετε τα παραγόμενα αρχεία σε ένα ενιαίο πακέτο; Δεν είστε οι μόνοι. Είτε δημιουργείτε μια λειτουργία προεπισκόπησης στο web είτε εξάγετε έγγραφα για χρήση εκτός σύνδεσης, η μετατροπή ενός αρχείου Word σε ένα αυτόνομο HTML ZIP είναι μια συχνή απαίτηση.  
@@ -194,8 +190,3 @@ styles.css   (auto‑generated stylesheet)
 Τώρα μπορείτε να ενσωματώσετε αυτό το κομμάτι κώδικα σε μεγαλύτερες εφαρμογές—web APIs, υπηρεσίες παρασκηνίου ή ακόμη και εργαλεία επιφάνειας εργασίας. Στη συνέχεια, δοκιμάστε να πειραματιστείτε με προσαρμοσμένο CSS, ενσωμάτωση γραμματοσειρών ή προσθήκη JSON manifest για πιο πλούσιες ενσωματώσεις.
 
 Αν αντιμετωπίσετε προβλήματα ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Java에서 API를 가져오는 방법 – Aspose HTML V8 엔진을 이�
 url: /ko/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 API 가져오기 – Aspose HTML V8 엔진을 활용한 완전 가이드
 
 Java에서 무거운 HTTP 클라이언트를 사용하지 않고 **how to fetch API**를 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Apache HttpClient나 OkHttp를 사용하려고 하다가 보일러플레이트 코드를 보고 “더 깔끔한 방법이 있을 거야”라고 생각합니다.  
@@ -191,8 +187,3 @@ A: 각 `HTMLDocument`는 자체 엔진 인스턴스를 가집니다. 병렬 실�
 자유롭게 실험해 보세요—플레이스홀더 API를 자신의 API로 교체하고, JSON 추출을 조정하거나, Aspose HTML의 DOM 조작 기능을 사용해 가져온 데이터를 HTML 템플릿에 렌더링할 수도 있습니다. Java의 견고함과 JavaScript의 유연성을 결합하면 가능성은 무한합니다.
 
 코딩을 즐기시고, **how to fetch api** 방식으로 API를 가져오는 단순함을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

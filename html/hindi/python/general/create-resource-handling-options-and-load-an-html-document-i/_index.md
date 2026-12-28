@@ -50,10 +50,6 @@ title: संसाधन प्रबंधन विकल्प बनाए�
 url: /hi/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML दस्तावेज़ को लोड करने और रिसोर्स हैंडलिंग विकल्प बनाने के लिए
 
 यदि आपको HTML इम्पोर्ट के लिए **create resource handling options** की आवश्यकता है, तो यह गाइड आपको बिल्कुल वही दिखाता है। चाहे आप एक साधारण पेज के साथ काम कर रहे हों या *large HTML page* जो कई बाहरी एसेट्स को खींचता है, नीचे दिए गए चरण आपको गहराई को नियंत्रित करने, सर्कुलर रेफ़रेंसेज़ से बचने और मेमोरी उपयोग को पूर्वानुमानित रखने में मदद करेंगे।
@@ -227,8 +223,3 @@ Fetched 8 external resources (max depth = 3).
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

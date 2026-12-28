@@ -23,10 +23,6 @@ title: Aspose.HTML로 웹페이지를 ZIP으로 저장하기 – 완전 C# 튜�
 url: /ko/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용한 웹페이지 ZIP 저장 – 완전 C# 튜토리얼
 
 오프라인 보관, 자동 테스트, 혹은 사이트 스냅샷을 배포하고 싶을 때 **웹페이지를 ZIP으로 저장**해야 하나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 **URL을 ZIP으로 변환**, **HTML을 ZIP으로 내보내기**, 그리고 **웹페이지를 ZIP으로 다운로드**하는 방법을 몇 줄의 깔끔한 C# 코드로 살펴보겠습니다.  
@@ -209,8 +205,3 @@ A: 내장 `ZipArchive`는 암호화를 지원하지 않습니다. 이 경우 Asp
 
 - **`ZipHandler` 재사용** – 배치 처리 시 여러 페이지를 순차적으로 처리하려면 각 실행 사이에 기본 `MemoryStream`만 초기화하면 됩니다.  
 - **로그**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

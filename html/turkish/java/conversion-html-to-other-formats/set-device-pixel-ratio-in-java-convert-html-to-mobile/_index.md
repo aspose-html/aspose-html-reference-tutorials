@@ -24,10 +24,6 @@ title: Java'da Cihaz Piksel Oranını Ayarla – HTML'yi Mobil'e Dönüştür
 url: /tr/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Cihaz Piksel Oranını Ayarla – HTML’yi Mobil’e Dönüştür
 
 HTML’nizin bir telefonda göründüğü gibi görünmesi için Java’da **device pixel ratio** (cihaz piksel oranı) nasıl ayarlanır diye hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, gerçek bir cihaz olmadan **HTML’yi mobil’e dönüştürmeye** çalışırken bir duvara çarpar ve düzenlerinin gerçekten çalışıp çalışmadığını tahmin etmek zorunda kalır.  
@@ -168,8 +164,3 @@ C: HTML’nize web‑font linkleri ekleyin veya `@font-face` ile fontları göm�
 ## Özet
 
 Artık **set device pixel ratio** iş akışına sahipsiniz; **convert HTML to mobile** işlemini sorunsuz bir şekilde gerçekleştirebilir, render edilmiş HTML dosyasını kaydedebilir ve **test responsive HTML**i yerel ortamda ya da CI süreçlerinizde güvenle yapabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

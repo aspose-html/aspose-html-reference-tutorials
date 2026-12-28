@@ -10,10 +10,6 @@ url: /vi/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML
 
 ## Giới thiệu
@@ -140,10 +136,3 @@ Tìm hiểu cách trích xuất tiêu đề từ tài liệu HTML trong Java và
 
 ### [Cách tạo môi trường sandbox cho việc render HTML trong Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Tạo môi trường sandbox trong Java và đặt kích thước viewport để hiển thị HTML. Tìm hiểu cách tải các tệp HTML một cách an toàn với mã từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

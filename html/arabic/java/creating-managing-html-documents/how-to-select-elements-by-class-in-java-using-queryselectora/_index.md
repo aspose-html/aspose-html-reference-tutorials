@@ -48,10 +48,6 @@ title: كيفية اختيار العناصر حسب الفئة في جافا ب
 url: /ar/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اختيار العناصر حسب الفئة في Java باستخدام querySelectorAll
 
 إذا كنت بحاجة إلى **select elements by class** أثناء معالجة ملف HTML في Java، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم كيفية قراءة HTML من ملف، واستخدام `querySelectorAll` للعثور على الروابط الخارجية، وتكرار `NodeList` الناتج بأمان.
@@ -244,8 +240,3 @@ External link: https://openai.com
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

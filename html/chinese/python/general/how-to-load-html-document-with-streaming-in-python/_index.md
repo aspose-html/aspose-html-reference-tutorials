@@ -57,10 +57,6 @@ title: 如何在 Python 中通过流式方式加载 HTML 文档
 url: /zh/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用流式加载 HTML 文档
 
 如果你需要 **加载 html 文档** 文件，且文件大小达到数百兆甚至更大，你很快就会遇到内存使用问题。本指南展示了一个完整、可直接运行的解决方案，使用 **HTML 流式** 方式在保持低内存消耗的同时，仍然可以完整访问文档内容。
@@ -223,7 +219,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 祝编码愉快，尽情享受在大规模 **load html document** 时的内存友好方式！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -231,8 +226,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

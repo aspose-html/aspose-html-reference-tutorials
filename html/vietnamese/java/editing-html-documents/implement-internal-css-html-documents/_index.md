@@ -65,10 +65,6 @@ url: /vi/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phần tử style vào tài liệu HTML trong Java với Aspose.HTML
 
 ## Giới thiệu
@@ -202,11 +198,3 @@ Bạn giờ đã có một ví dụ hoàn chỉnh, từ đầu đến cuối v�
 - [Cách thêm CSS – CSS nội tuyến vào tài liệu HTML trong Aspose.HTML cho Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Thêm CSS vào tài liệu HTML với Aspose.HTML cho Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

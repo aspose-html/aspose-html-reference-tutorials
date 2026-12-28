@@ -23,10 +23,6 @@ title: HTML Nasıl Kaydedilir – Aspose HTMLDocument Tam Rehberi
 url: /tr/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Nasıl Kaydedilir – Aspose HTMLDocument Tam Kılavuzu
 
 Canlı bir siteden kaynağı manuel olarak indirmeden **html nasıl kaydedilir** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler genellikle bir sayfayı arşivlemek, bir e‑posta içinde gömmek veya başka bir servise beslemek zorunda kalırlar. Bu öğreticide **url'den html yükleme**, **özel bir kaynak işleyicisi** kullanma ve sonunda **web sayfası varlıklarını** bir bellek akışına yakalama adımlarını baştan sona göstereceğiz.
@@ -305,8 +301,3 @@ Programı çalıştırın, yakalanan HTML'in başlangıcını konsolda göreceks
 ## Sonuç
 
 Artık **html nasıl kaydedilir** konusunda sağlam, üretim‑hazır bir deseniniz var
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cách chuyển đổi tệp HTML sang tài liệu Word và hình ảnh PN
 url: /vi/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi tệp HTML sang tài liệu Word và hình ảnh PNG bằng Python
 
 Nếu bạn cần **chuyển đổi tệp HTML sang tài liệu Word** một cách nhanh chóng, hướng dẫn này sẽ cho bạn biết chính xác cách thực hiện. Bạn cũng sẽ học cách tạo ảnh chụp PNG từ cùng một nguồn HTML, chỉ với vài dòng mã Python.
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chuyển đổi HTML sang PNG trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

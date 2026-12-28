@@ -29,10 +29,6 @@ title: URLからHTMLをロードし、ウェブサイトのアイコンを取得
 url: /ja/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL から HTML を読み込み、ウェブサイトのアイコンを取得する – 完全ガイド
 
 サイトの小さなロゴだけを取得したいときに **URL から HTML を読み込む** 必要があること、ありませんか？ブックマークマネージャーや SEO ダッシュボード、あるいは個人の趣味プロジェクトを作っているときでも、ウェブサイトのアイコンを取得することは小さくても重要なパズルのピースです。
@@ -202,8 +198,3 @@ Python の `requests` と `BeautifulSoup` だけを使って、**URL から HTML
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

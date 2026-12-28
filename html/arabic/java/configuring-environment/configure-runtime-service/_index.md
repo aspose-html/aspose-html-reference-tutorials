@@ -54,10 +54,6 @@ url: /ar/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين مهلة لتحويل html إلى png في خدمة Aspose.HTML Runtime للغة Java
 
 ## مقدمة
@@ -188,15 +184,8 @@ try {
 **س: أين يمكنني العثور على مساعدة إذا واجهت مشاكل؟**  
 ج: زر [منتدى Aspose.HTML](https://forum.aspose.com/c/html/29) للحصول على مساعدة من المجتمع والموظفين.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إنشاء ملف HTML باستخدام Java وإعداد خدمة الشبكة (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [كيفية تعيين مهلة – إدارة مهلة الشبكة في Aspose.HTML للغة Java](/html/java/message-handling-networking/network-timeout/)
 - [تحويل HTML إلى PNG باستخدام Aspose.HTML للغة Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

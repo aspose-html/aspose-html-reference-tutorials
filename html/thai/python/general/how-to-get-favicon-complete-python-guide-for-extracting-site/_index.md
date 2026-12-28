@@ -48,10 +48,6 @@ title: วิธีดึง Favicon – คู่มือ Python ฉบับ�
 url: /th/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึง Favicon – คู่มือ Python ฉบับสมบูรณ์สำหรับการดึงไอคอนของเว็บไซต์
 
 เคยสงสัย **วิธีการดึง favicon** จากเว็บไซต์ใด ๆ โดยไม่ต้องขุดค้นในซอร์สโค้ดของหน้าเว็บด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนา, ผู้เชี่ยวชาญ SEO, และแม้แต่ดีไซเนอร์บ่อยครั้งต้องการไอคอนขนาดเล็กที่เป็นตัวแทนของเว็บไซต์นั้น ในบทแนะนำนี้เราจะสาธิตวิธีที่สะอาดและเน้น Python เพื่อโหลด HTML จาก URL, ค้นหาแท็ก `<link rel="icon">` และดึง URL ของไอคอนออกมา เมื่อเสร็จสิ้นคุณจะรู้ **วิธีการดึง favicon** สำหรับโดเมนใด ๆ อย่างแม่นยำและมีสคริปต์ที่นำกลับไปใช้ซ้ำได้สำหรับโปรเจกต์ของคุณ
@@ -280,8 +276,3 @@ response = requests.get(url, headers=headers, timeout=10)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

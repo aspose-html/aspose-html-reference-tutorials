@@ -25,10 +25,6 @@ title: जावा में ऑथराइज़ेशन हेडर से
 url: /hi/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑथराइज़ेशन हेडर सेट करें – Aspose.HTML के साथ URL से HTML लोड करें
 
 क्या आपको कभी जावा में सुरक्षित वेब पेज को प्राप्त करते समय **ऑथराइज़ेशन हेडर सेट** करने की ज़रूरत पड़ी है? शायद आप किसी आंतरिक API से रिपोर्ट ले रहे हैं, या ऐसे डैशबोर्ड को स्क्रैप कर रहे हैं जिसे केवल आपका सर्विस टोकन अनलॉक कर सकता है। अच्छी खबर यह है कि आपको लो‑लेवल `HttpURLConnection` कोड को हैक करने की जरूरत नहीं है। Aspose.HTML के साथ आप कस्टम HTTP हेडर—*सहित* महत्वपूर्ण `Authorization` हेडर—सीधे डॉक्यूमेंट लोडर में अटैच कर सकते हैं।
@@ -209,8 +205,3 @@ public class UrlWithHeaders {
 आगे, आप POST अनुरोधों के लिए **add HTTP headers Java** करना चाह सकते हैं, प्राप्त DOM को पार्स करें, या इस स्निपेट को बड़े वेब‑स्क्रैपिंग फ्रेमवर्क में इंटीग्रेट करें। आप जो भी चुनें, पैटर्न वही रहेगा: हेडर मैप बनाएं, उसे `HTMLDocumentLoadOptions` के माध्यम से अटैच करें, और Aspose.HTML को भारी काम करने दें।
 
 कोडिंग का आनंद लें, और आपके HTTP कॉल हमेशा आवश्यक डेटा लौटाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

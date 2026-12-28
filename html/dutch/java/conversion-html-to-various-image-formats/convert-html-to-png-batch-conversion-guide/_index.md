@@ -65,10 +65,6 @@ title: HTML naar PNG converteren – Gids voor batchconversie
 url: /nl/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PNG converteren – Batchconversiegids
 
 Heb je ooit **convert html to png** moeten converteren, maar had je slechts een handvol bestanden beschikbaar? Je bent niet de enige—ontwikkelaars staan vaak voor hetzelfde dilemma bij het maken van miniaturen, e‑mailvoorbeelden of geautomatiseerde rapporten. Het goede nieuws is dat je met een paar regels Java en de Aspose.HTML‑bibliotheek **save html as png** in bulk kunt **opslaan**, zonder handmatig te klikken.
@@ -298,11 +294,3 @@ Als je tegen problemen aanloopt of ideeën hebt voor verdere verbeteringen—mis
 - [HTML naar PNG batchconversiegids](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML naar WebP volledige Java‑gids met Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [HTML naar PDF in Java parallel vaste thread‑pool gids](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

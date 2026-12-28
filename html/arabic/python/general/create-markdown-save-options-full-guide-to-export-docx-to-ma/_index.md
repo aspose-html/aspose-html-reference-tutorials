@@ -58,10 +58,6 @@ title: إنشاء خيارات حفظ ماركداون – الدليل الكا
 url: /ar/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات حفظ markdown – تصدير DOCX إلى Markdown
 
 هل تساءلت يومًا كيف **إنشاء خيارات حفظ markdown** دون البحث في وثائق API اللامتناهية؟ لست وحدك. عندما تحتاج إلى تحويل ملف Word `.docx` إلى Markdown نظيف وصديق لـ Git، فإن خيارات الحفظ الصحيحة تصنع الفارق.
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 - [تحديد خيارات حفظ Aspose HTML لتحويل EPUB إلى XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [تحويل HTML إلى Markdown باستخدام Aspose.HTML للـ Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown باستخدام Aspose.HTML مع .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

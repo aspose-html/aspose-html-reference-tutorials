@@ -42,10 +42,6 @@ title: 如何在 Java 中使用 Aspose 实现并行 HTML 转 PDF 转换
 url: /zh/java/conversion-html-to-other-formats/how-to-use-aspose-for-parallel-html-to-pdf-conversion-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose 进行并行 HTML 转 PDF 转换
 
 是否曾想过 **how to use Aspose** 将一批 HTML 文件转换为 PDF，而不让任何外部调用泄漏？你并非唯一有此需求的人。在许多企业流水线中，需要确保转换在沙箱中运行——没有外部网络流量，没有意外。  
@@ -247,8 +243,3 @@ java -cp ".:path/to/aspose-html.jar" ParallelConversion
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

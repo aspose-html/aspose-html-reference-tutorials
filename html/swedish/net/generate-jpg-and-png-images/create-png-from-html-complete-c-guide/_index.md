@@ -23,10 +23,6 @@ title: Skapa PNG från HTML – Komplett C#‑guide
 url: /sv/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG från HTML – Komplett C#‑guide
 
 Har du någonsin behövt **skapa PNG från HTML** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. I många web‑till‑desktop‑scenarier—tänk e‑post‑miniatyrer, rapportsnapshots eller PDF‑förhandsgranskningar—är det vanligt, men förvånansvärt knepigt, att omvandla en HTML‑sida till en PNG‑bild.  
@@ -175,8 +171,3 @@ Ge det ett försök—byt ut bredden, lek med DPI, eller prova en mörk bakgrund
 * Använd `ImageDevice`‑metoden för att generera miniatyrer för en gallerivy.
 
 Om något känns oklart, lämna en kommentar nedan. Happy coding, and enjoy turning HTML into beautiful PNGs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

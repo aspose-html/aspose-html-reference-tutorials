@@ -50,10 +50,6 @@ title: Как выбрать элементы по классу в Java с по�
 url: /ru/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выбрать элементы по классу в Java с помощью querySelectorAll
 
 Если вам нужно **выбирать элементы по классу** при обработке HTML‑файла в Java, это руководство покажет, как это сделать. Вы научитесь читать HTML из файла, использовать `querySelectorAll` для поиска внешних ссылок и безопасно перебрать полученный `NodeList`.
@@ -246,8 +242,3 @@ External link: https://openai.com
 - [Как выполнять запросы к HTML в Java — Выбирать элементы, фильтровать по атрибуту и получать текст](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Итерация NodeList в Java — Чтение HTML и получение src изображений](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

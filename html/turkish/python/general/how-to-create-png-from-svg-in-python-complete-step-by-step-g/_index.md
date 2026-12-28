@@ -54,10 +54,6 @@ title: Python’da SVG’den PNG Oluşturma – Tam Adım Adım Rehber
 url: /tr/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da SVG’den PNG Oluşturma – tam adım‑adım rehber
 
 Eğer **SVG’den PNG oluşturmanız** gerekiyorsa, bu rehber Python ile bunu nasıl yapacağınızı tam olarak gösterir. İster küçük resimler sunan bir web servisi oluşturuyor olun, ister bir mobil uygulama için varlıklar hazırlıyor olun, sadece birkaç satır kodla **SVG’yi PNG’ye dönüştürmeyi** öğreneceksiniz.
@@ -246,8 +242,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Java’da SVG’den PNG Oluşturma – Tam Adım‑Adım Rehber](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [.NET’te Aspose.HTML ile SVG Belgesini PNG Olarak Render Et](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

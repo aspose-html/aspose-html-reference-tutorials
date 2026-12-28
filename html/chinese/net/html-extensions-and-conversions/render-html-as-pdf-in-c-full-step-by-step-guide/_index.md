@@ -50,10 +50,6 @@ title: 在 C# 中将 HTML 渲染为 PDF – 完整分步指南
 url: /zh/net/html-extensions-and-conversions/render-html-as-pdf-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PDF – 完整分步指南
 
 是否曾经需要 **render HTML as PDF**，但不确定该为 .NET 项目选择哪个库？你并不孤单。在许多行业应用中，你会发现自己需要 **convert HTML to PDF C#** 来生成发票、报告或营销手册——基本上，只要想要网页的可打印版本时，都需要这样做。
@@ -300,8 +296,3 @@ namespace HtmlToPdfDemo
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

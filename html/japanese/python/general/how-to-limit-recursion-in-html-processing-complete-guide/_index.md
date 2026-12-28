@@ -52,10 +52,6 @@ title: HTML処理における再帰の制限方法 – 完全ガイド
 url: /ja/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML処理における再帰の制限方法 – 完全ガイド
 
 大量のHTMLファイルを解析するときに **再帰をどのように制限するか** と思ったことはありませんか？スタックオーバーフローエラーが発生したり、リソースが次々に別のリソースを呼び出すためにスクリプトが永遠に停止したりした経験があるかもしれません。要するに、制御されていない再帰の深さは、単純な変換を悪夢に変えてしまいます。  
@@ -250,8 +246,3 @@ HTMLドキュメントを扱う際の **再帰制限** 方法について、エ�
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

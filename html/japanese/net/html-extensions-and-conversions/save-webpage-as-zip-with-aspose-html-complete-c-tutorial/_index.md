@@ -23,10 +23,6 @@ title: Aspose.HTMLでウェブページをZIPとして保存 – 完全なC#チ�
 url: /ja/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用した Web ページの ZIP 保存 – 完全 C# チュートリアル
 
 オフライン アーカイブ、テストの自動化、またはサイトのスナップショットを配布したいときに **Web ページを ZIP として保存** したいですか？ あなたは一人ではありません。このチュートリアルでは、**URL を ZIP に変換**、**HTML を ZIP にエクスポート**、さらには **Web ページを ZIP としてダウンロード** する方法を、数行のクリーンな C# コードで解説します。
@@ -209,8 +205,3 @@ A: 標準の `ZipArchive` は暗号化をサポートしていません。その
 
 - **`ZipHandler` を再利用** してバッチ処理で複数ページを処理する場合は、各実行間で基になる `MemoryStream` をリセットしてください。  
 - **ログ** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

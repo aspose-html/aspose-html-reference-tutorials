@@ -32,10 +32,6 @@ title: الحصول على النمط المحسوب جافا – دليل شا�
 url: /ar/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النمط المحسوب Java – دليل كامل لاستخراج CSS
 
 هل احتجت يومًا إلى **get computed style java** لعنصر ما لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—غالبًا ما يواجه المطورون صعوبة عندما يحاولون استخراج القيم النهائية بالبكسل من صفحة HTML حية باستخدام Java.  
@@ -200,7 +196,6 @@ public class CssComputedExample {
 
 ![لقطة شاشة لمخرجات وحدة التحكم تُظهر نتائج get computed style java](images/computed-style-output.png "نتيجة get computed style java")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -208,8 +203,3 @@ public class CssComputedExample {
 - [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [كيفية تعديل شجرة مستند HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

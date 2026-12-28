@@ -23,10 +23,6 @@ title: 在 Java 中將 HTML 轉換為 PDF – 完整沙盒指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 HTML 轉換為 PDF – 完整 Sandbox 教學
 
 是否曾經需要在 Java 中 **將 HTML 轉換為 PDF**，卻不確定哪個函式庫能在速度與還原度之間取得最佳平衡？你並不孤單。許多開發者在嘗試 **從 HTML 產生 PDF** 時，都會碰到渲染怪異、DPI 設定以及神祕的 user‑agent 字串等問題。  
@@ -179,8 +175,3 @@ sandboxOptions.setUserAgent("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www
 將程式碼套用到自己的專案、調整路徑，即可開始轉換網頁。需要一次處理數十檔？把程式碼包在迴圈裡，調整 `PdfSaveOptions`，即可建構可擴充的管線。  
 
 若在使用過程中遇到問題，或想分享你為 SEO 產生 PDF 所做的 user‑agent 客製化，歡迎留言討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

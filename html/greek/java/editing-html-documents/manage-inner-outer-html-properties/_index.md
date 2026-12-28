@@ -58,10 +58,6 @@ url: /el/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε String χρησιμοποιώντας το Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -190,18 +186,11 @@ A: Χρησιμοποιήστε `document.save("output.pdf")` ή `document.save(
 ## Συμπέρασμα
 Έχετε μάθει πώς να **convert HTML to string**, να διαχειρίζεστε το inner HTML με `setInnerHTML` και να ανακτάτε το outer HTML χρησιμοποιώντας το `getOuterHTML` στο Aspose.HTML for Java. Αυτές οι δυνατότητες σας επιτρέπουν να δημιουργείτε δυναμικό περιεχόμενο ιστού, να παράγετε email ή να προεπεξεργάζεστε HTML πριν από την αποθήκευση — όλα προγραμματιστικά και αποδοτικά. Στη συνέχεια, εξερευνήστε τις δυνατότητες μετατροπής της βιβλιοθήκης για να μετατρέψετε το HTML σας σε PDF, εικόνες ή ακόμη και έγγραφα Word με μία μόνο κλήση API.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Επεξεργασία Εγγράφων HTML στο Aspose.HTML για Java](/html/java/editing-html-documents/)
 - [Μετατροπή Html σε Pdf σε Java Βήμα‑Βήμα Οδηγός με Μέγεθος Σελίδας](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

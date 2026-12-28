@@ -31,10 +31,6 @@ title: Lấy Computed Style Java – Hướng Dẫn Toàn Diện về Trích Xu�
 url: /vi/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style Java – Hướng Dẫn Toàn Diện về Trích Xuất CSS
 
 Bạn đã bao giờ cần **get computed style java** cho một phần tử nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cố gắng lấy giá trị pixel cuối cùng từ một trang HTML đang chạy bằng Java.  
@@ -224,8 +220,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Query HTML trong Java – Tutorial Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cách Thêm CSS – Inline CSS vào Tài Liệu HTML trong Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

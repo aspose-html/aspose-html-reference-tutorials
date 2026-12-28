@@ -64,10 +64,6 @@ title: Come limitare la profondità delle risorse annidate con Aspose.HTML in Py
 url: /it/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare la profondità delle risorse nidificate con Aspose.HTML in Python
 
 Se hai bisogno di **limitare la profondità delle risorse nidificate** durante la conversione di HTML con Aspose.HTML, questa guida ti mostra esattamente come farlo in Python. Controllare la proprietà `max_handling_depth` evita ricorsioni incontrollate quando una pagina include risorse profondamente nidificate come frame o fogli di stile collegati.
@@ -204,14 +200,8 @@ Pronto per approfondire? Prova a combinare il limite di profondità con `max_res
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

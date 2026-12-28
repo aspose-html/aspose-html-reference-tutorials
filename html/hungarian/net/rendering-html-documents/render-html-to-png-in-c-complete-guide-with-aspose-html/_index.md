@@ -24,10 +24,6 @@ title: HTML renderelése PNG-be C#-ban – Teljes útmutató az Aspose.HTML hasz
 url: /hu/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-re C#-ban – Teljes útmutató az Aspose.HTML használatával
 
 Valaha is szükséged volt **HTML PNG-re renderelésére**, de nem tudtad, melyik könyvtár adja a legélesebb eredményt? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor egy élő weboldalt szeretnének pillanatképként rögzíteni jelentésekhez, bélyegképekhez vagy e‑mail előnézetekhez.  
@@ -202,8 +198,3 @@ Ezzel az alapokkal **konvertálhatod a weboldalt képpé**, **mentheted az HTML�
 - Több renderelést kombinálj egyetlen sprite sheet‑be UI asset pipeline‑okhoz.
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Render HTML ke PNG dalam C# – Panduan Cepat dan Andal
 url: /id/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PNG – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **render HTML ke PNG** tetapi tidak yakin library mana yang akan memberikan hasil pixel‑perfect? Anda tidak sendirian. Banyak pengembang berjuang mengonversi halaman web menjadi gambar statis—terutama ketika mereka membutuhkan output untuk laporan, thumbnail, atau pratinjau email.  
@@ -257,8 +253,3 @@ Sekarang Anda dapat dengan yakin **menyimpan HTML sebagai PNG**, melakukan **kon
 Siap untuk tantangan berikutnya? Cobalah mengekspor ke JPEG dengan kompresi khusus, atau bereksperimen dengan pengaturan DPI dinamis untuk grafik siap cetak. API yang sama dapat di‑scale ke skenario tersebut, jadi Anda siap meningkatkan kotak peralatan rendering gambar Anda.
 
 Selamat coding, semoga PNG Anda selalu tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

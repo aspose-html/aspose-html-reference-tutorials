@@ -23,10 +23,6 @@ title: Konwertowanie HTML do PDF – Kompletny przewodnik zapisywania PDF w Azur
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do PDF – Kompletny przewodnik po zapisywaniu PDF w Azure Blob
 
 Czy kiedykolwiek potrzebowałeś **konwertować HTML do PDF** i od razu umieścić PDF w magazynie Azure Blob? Nie jesteś jedyny. Wielu programistów napotyka ten sam problem przy budowaniu potoków raportowania, generatorów faktur lub eksporterów stron statycznych. Dobra wiadomość? Dzięki Aspose HTML Cloud możesz to zrobić w kilku linijkach Java — bez konieczności używania lokalnych bibliotek PDF.
@@ -176,8 +172,3 @@ Masz teraz kompletny, gotowy do produkcji wzorzec dla **convert html to pdf** i 
 Co dalej? Spróbuj zamienić `PdfSaveOptions` na `ImageSaveOptions`, aby generować PNG zamiast PDF, lub podłącz funkcję do wyzwalacza Azure Event Grid, aby każdy nowy plik HTML był konwertowany automatycznie. Nie ma granic, gdy połączysz przechowywanie w chmurze z konwersją na żądanie.
 
 Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek problemy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

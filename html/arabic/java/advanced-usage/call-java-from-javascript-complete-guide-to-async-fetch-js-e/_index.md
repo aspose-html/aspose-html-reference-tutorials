@@ -61,10 +61,6 @@ tags:
 title: "كيفية استدعاء Java من JavaScript باستخدام fetch غير المتزامن ومحرك JS"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استدعاء Java من JavaScript باستخدام fetch غير المتزامن ومحرك JS
 
 في هذا البرنامج التعليمي ستكتشف **كيفية استدعاء Java من JavaScript** باستخدام Aspose.HTML، تشغيل JavaScript غير المتزامن باستخدام **fetch API** الحديثة، واسترجاع بيانات JSON مرة أخرى إلى Java. المثال يعمل بالكامل داخل مستند HTML مدعوم بـ Java—بدون خادم ويب خارجي أو مكتبات إضافية. في النهاية ستحصل على مقتطف جاهز للتنفيذ يوضح جسرًا نظيفًا بين Java و JavaScript، مثالي للتصيير من جانب الخادم أو سيناريوهات البرمجة المخصصة.
@@ -311,9 +307,3 @@ Fetched data: {"userId":1,"id":1,"title":"delectus aut autem","completed":false}
 - [استدعاء Java من Javascript وإضافة كائن مضيف وتشغيل Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [كيفية تشغيل Javascript في Java دليل كامل](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [تمكين تنفيذ السكريبت في Java دليل Aspose Html كامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: แปลง HTML เป็น PDF – คู่มือครบถ้�
 url: /th/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF – คู่มือเต็มพร้อมการจำกัดระดับความลึก
 
 เคยต้องการ **convert HTML to PDF** แต่กังวลว่าทรัพยากรที่เชื่อมโยงไม่มีที่สิ้นสุดจะทำให้ไฟล์ของคุณใหญ่เกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหานี้เมื่อพยายาม **save webpage as PDF** แล้วจู่ๆ ก็ได้เอกสารขนาดมหึมาที่เต็มไปด้วย CSS, JavaScript, และรูปภาพภายนอกที่ไม่ได้ตั้งใจให้รวมอยู่
@@ -284,8 +280,3 @@ print(f"✅ Conversion complete! PDF saved to: {OUTPUT_FILE}")
 - [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็ม](/html/english/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

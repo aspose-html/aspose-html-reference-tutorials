@@ -7,10 +7,6 @@ weight: 25
 url: /cs/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování zpráv a vytváření sítí v Aspose.HTML pro Javu
 
 ## Zavedení
@@ -61,9 +57,3 @@ Naučte se, jak nastavit vlastní User-Agent při načítání webových stráne
 
 ### [Načtení dat z API v Javě pomocí Aspose.HTML – Kompletní průvodce](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Kompletní průvodce, jak v Javě pomocí Aspose.HTML načíst data z API a zpracovat je v HTML dokumentech.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

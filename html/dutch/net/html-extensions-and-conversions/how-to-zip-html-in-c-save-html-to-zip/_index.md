@@ -23,10 +23,6 @@ title: Hoe HTML zippen in C# – HTML opslaan in een zip
 url: /nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML zippen in C# – HTML opslaan naar zip
 
 HTML zippen in C# is een veelvoorkomende behoefte wanneer je webpagina's wilt verpakken voor offline gebruik. Of je nu één pagina met bijbehorende afbeeldingen bundelt of een volledige site exporteert, **HTML opslaan naar zip** houdt alles netjes en draagbaar. In deze tutorial lopen we een complete, kant‑klaar oplossing door die niet alleen de HTML‑markup zippt, maar ook elke verwezen bron rechtstreeks in het archief streamt.
@@ -221,8 +217,3 @@ image.png
 Als je het bestand uitpakt en `index.html` in een browser opent, wordt de afbeelding correct weergegeven omdat het relatieve pad behouden blijft.
 
 ## Veelgestelde vragen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

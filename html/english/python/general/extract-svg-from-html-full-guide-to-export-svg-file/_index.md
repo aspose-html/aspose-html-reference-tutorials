@@ -30,10 +30,6 @@ title: Extract SVG from HTML – Full Guide to Export SVG File
 url: /python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract SVG from HTML – Full Guide to Export SVG File
 
 Ever needed to **extract svg from html** but weren’t sure which API calls actually give you a clean, standalone file? You’re not alone. In many web‑automation projects the SVG lives tucked inside a page, and pulling it out while keeping the original styling is a bit of a head‑scratch.  
@@ -200,17 +196,10 @@ svgDoc.save(outputPath, svgOptions);
 // 🎉 Done! The file "extracted.svg" now contains
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

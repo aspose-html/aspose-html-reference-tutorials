@@ -36,10 +36,6 @@ title: 'Cómo crear HTML programáticamente: una guía completa'
 url: /es/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear HTML programáticamente – una guía completa
 
 Si necesitas **cómo crear html** desde cero, este tutorial te muestra exactamente eso. También descubrirás **cómo agregar body**, **cómo insertar párrafo**, **cómo establecer texto** y **cómo anexar hijo** utilizando la biblioteca estándar de Python. Al final de la guía tendrás un documento HTML completamente formado que podrás guardar en disco o incrustar en una respuesta web.
@@ -198,8 +194,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear HTML y agregar un elemento de estilo CSS – Guía paso a paso](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo anexar hijo en Java DOM – Guía completa de Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

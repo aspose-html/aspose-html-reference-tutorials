@@ -50,10 +50,6 @@ title: تنفيذ JavaScript في Java – دليل كامل لتشغيل JS م�
 url: /ar/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ JavaScript في Java – دليل كامل لتشغيل JS من Java
 
 كان تشغيل JavaScript من جانب العميل داخل تطبيق Java يبدو كالمشي على حبل مشدود: أي سكريبت غير مُحكم قد يتسبب في تجميد JVM أو يفتح ثغرات أمنية. مع صندوق العزل (sandbox) الخاص بـ Aspose.HTML تحصل على بيئة محصورة تحدّ من زمن التنفيذ، واستخدام الذاكرة، والوصول إلى نظام الملفات. في هذا الدرس ستتعلم كيفية **تحميل ملف HTML في Java**، واستدعاء JavaScript بأمان من Java، واسترجاع النتيجة — كل ذلك مع الحفاظ على استقرار وأمان الخادم.
@@ -265,11 +261,3 @@ function add(a, b) { return a + b; }
 - [إنشاء دليل كامل لإنشاء صندوق عزل Aspose Html في Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [كيفية تمكين JavaScript في Aspose Html تحميل HTML استخراج النص](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [تمكين تنفيذ السكريبت في Java دليل كامل لـ Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

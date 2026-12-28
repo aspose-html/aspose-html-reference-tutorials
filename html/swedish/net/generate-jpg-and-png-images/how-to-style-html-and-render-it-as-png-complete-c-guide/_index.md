@@ -24,10 +24,6 @@ title: Hur man stylar HTML och renderar det som PNG – komplett C#‑guide
 url: /sv/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man stylar html – Rendera HTML till PNG med C#
 
 Har du någonsin undrat **hur man stylar html** och sedan omvandlar den stylade markupen till en bild som du kan lägga in i en rapport eller ett e‑mail? Du är inte ensam. Många utvecklare stöter på problem när de behöver en snabb PNG av ett stycke med ett anpassat teckensnitt, fet‑kursiv blandning och en exakt storlek—utan att öppna en webbläsare.
@@ -178,8 +174,3 @@ Samma stylingskod fungerar oförändrad, vilket visar hur flexibel **hur man sty
 - Utforska batch‑bearbetning: rendera en samling HTML‑snuttar till ett galleri av PNG‑bilder.  
 
 Har du frågor om att skala denna lösning eller integrera den i ett ASP.NET Core‑API? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

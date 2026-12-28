@@ -22,10 +22,6 @@ title: Ekstrak teks dari HTML dengan Java – Panduan Lengkap Langkah demi Langk
 url: /id/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari HTML – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **mengekstrak teks dari HTML** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang Java menatap `<div>` yang besar dan bertanya‑tanya bagaimana cara mengambil hanya kata‑kata yang dapat dibaca, terutama ketika dokumen dipaginasi.  
@@ -230,8 +226,3 @@ Anda kini memiliki cara yang solid dan siap produksi untuk **mengekstrak teks da
 Cobalah, sesuaikan pengaturannya, dan biarkan teks yang dirender mengalir ke proyek besar berikutnya.  
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

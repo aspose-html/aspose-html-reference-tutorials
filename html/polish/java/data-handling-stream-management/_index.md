@@ -7,10 +7,6 @@ weight: 22
 url: /pl/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa danych i zarządzanie strumieniami w Aspose.HTML dla Java
 
 ## Wstęp
@@ -28,10 +24,3 @@ Po pierwsze, porozmawiajmy o tym, czym są strumienie pamięci. Wyobraź sobie s
 Konwertuj HTML na JPEG za pomocą Aspose.HTML dla Java przy użyciu strumieni pamięci. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać bezproblemową konwersję HTML na obraz.
 ### [Java Fixed Thread Pool: zliczanie obrazów w równoległych plikach](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Użyj stałego puli wątków w Javie, aby równolegle przetwarzać pliki i zliczać obrazy. Przewodnik krok po kroku pokazuje wydajne rozwiązanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

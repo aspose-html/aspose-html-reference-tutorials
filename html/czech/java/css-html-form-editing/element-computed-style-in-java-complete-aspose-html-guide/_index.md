@@ -32,10 +32,6 @@ title: Vypočtený styl elementu v Javě – Kompletní průvodce Aspose.HTML
 url: /cs/java/css-html-form-editing/element-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet stylu elementu v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli, **jak dotazovat styl elementu** z HTML souboru pomocí Javy?  
@@ -188,8 +184,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [vybrat element podle třídy v Javě – Kompletní průvodce](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

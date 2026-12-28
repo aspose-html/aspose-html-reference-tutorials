@@ -37,10 +37,6 @@ title: Đọc tài liệu HTML trong Python – hướng dẫn chi tiết từng
 url: /vi/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc tài liệu HTML trong Python – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **đọc tài liệu HTML trong Python**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Dù bạn muốn phân tích một tệp HTML trong Python, lấy HTML từ một trang web trong Python, hoặc chỉ đơn giản là tải HTML trong Python để trích xuất dữ liệu, giải pháp dưới đây bao phủ mọi kịch bản phổ biến.
@@ -267,8 +263,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

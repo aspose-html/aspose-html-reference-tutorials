@@ -58,10 +58,6 @@ title: Uložení vygenerovaného HTML výsledku – Kompletní průvodce zpracov
 url: /cs/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení vygenerovaného HTML výsledku – Kompletní průvodce zpracováním šablony
 
 Už jste se někdy zamysleli, jak **uložit vygenerovaný HTML výsledek** bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už budujete statický generátor stránek, e‑mailový templating engine, nebo jen potřebujete vypsat nějaká data na hezky naformátovanou stránku, kroky jsou překvapivě jednoduché, když je rozdělíte na jednotlivé části.
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

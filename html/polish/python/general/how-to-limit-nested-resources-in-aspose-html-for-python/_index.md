@@ -51,10 +51,6 @@ title: Jak ograniczyć zagnieżdżone zasoby w Aspose.HTML dla Pythona
 url: /pl/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć zagnieżdżone zasoby w Aspose.HTML dla Pythona
 
 Jeśli potrzebujesz **ograniczyć zagnieżdżone zasoby** podczas ładowania dokumentu HTML przy użyciu Aspose.HTML, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Kontrolowanie głębokości obsługi zasobów **zapobiega nieskończonej rekurencji**, gdy strona odwołuje się do siebie poprzez CSS, skrypty lub obrazy.
@@ -227,17 +223,10 @@ Gotowy na kolejny krok? Zapoznaj się z powiązanymi tematami:
 
 ![Diagram illustrating limit nested resources setting in Aspose.HTML](limit_nested_resources.png "limit nested resources diagram")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

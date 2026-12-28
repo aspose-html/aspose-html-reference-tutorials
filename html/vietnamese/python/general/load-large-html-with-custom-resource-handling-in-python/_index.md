@@ -31,10 +31,6 @@ title: Tải HTML lớn với xử lý tài nguyên tùy chỉnh trong Python
 url: /vi/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải HTML lớn với xử lý tài nguyên tùy chỉnh trong Python
 
 Nếu bạn cần **tải các tệp HTML lớn** trong Python, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.HTML. Bằng **xử lý tài nguyên tùy chỉnh** bạn có thể giới hạn độ sâu tài nguyên lồng nhau, giữ mức tiêu thụ bộ nhớ dự đoán được và tránh vòng lặp vô hạn khi một trang tham chiếu nhiều tài nguyên bên ngoài.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn Lưu vào Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Cách nén HTML trong C# – Tải HTML & Sử dụng Trình xử lý tùy chỉnh](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

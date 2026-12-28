@@ -23,10 +23,6 @@ title: Cara Menyorot HTML – Cari Teks & Ganti dengan <mark>
 url: /id/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyorot HTML – Cari Teks & Ganti dengan `<mark>`
 
 Pernah bertanya‑tanya **cara menyorot HTML** ketika sebuah kata muncul berkali‑kali? Mungkin Anda sedang membangun situs dokumentasi, mesin blog, atau hanya perlu menekankan nama merek di halaman statis. Kabar baiknya? Ini cukup sederhana setelah Anda tahu cara mencari teks dalam HTML dan membungkus hasilnya dengan elemen `<mark>`.
@@ -194,8 +190,3 @@ Langkah selanjutnya? Coba kembangkan skrip dengan:
 Variasi tersebut akan memperdalam pemahaman Anda tentang API Aspose.HTML serta pola pemrosesan teks secara umum.  
 
 Jika Anda mengalami kendala atau memiliki ide untuk perbaikan lebih lanjut, tinggalkan komentar di bawah. Selamat menyorot!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

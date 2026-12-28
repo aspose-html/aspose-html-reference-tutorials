@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/advanced-features/create-stream-provider/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поставщика потока в .NET с помощью Aspose.HTML
 
 В мире веб-разработки и обработки документов Aspose.HTML для .NET выступает в качестве мощного инструмента. Это руководство проведет вас через процесс использования Aspose.HTML для .NET, разбив каждый шаг и объяснив его важность. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете, это руководство поможет вам эффективно использовать возможности Aspose.HTML для .NET.
@@ -138,9 +134,3 @@ A1: Aspose.HTML для .NET — это мощная библиотека, кот
 ### В5. Где я могу обратиться за помощью или обсудить вопросы, связанные с Aspose.HTML для .NET?
 
  A5: Вы можете посетить форумы Aspose для поддержки и обсуждений по адресу[эта ссылка](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

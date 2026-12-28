@@ -26,10 +26,6 @@ title: EPUB naar PDF converteren in Java – Voeg een inhoudsopgave toe en volle
 url: /nl/java/converting-epub-to-pdf/convert-epub-to-pdf-in-java-add-toc-and-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB naar PDF converteren in Java – Complete programmeergids
 
 Heb je ooit **epub naar pdf converteren** moeten, maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit obstakel aan bij het bouwen van e‑reading apps of geautomatiseerde publicatie‑pijplijnen. Het goede nieuws? Met een paar regels Java en Aspose.HTML kun je een EPUB‑bestand omzetten naar een nette PDF—volledig met een klikbare inhoudsopgave.  
@@ -194,8 +190,3 @@ Je hebt nu een solide, end‑to‑end oplossing om **convert epub to pdf** te ge
 Klaar voor de volgende uitdaging? Probeer een batch eBooks te converteren, experimenteer met aangepaste CSS voor styling, of integreer deze routine in een Spring Boot‑service die PDFs on‑demand levert. De mogelijkheden zijn eindeloos, en met Aspose.HTML ben je uitgerust om ze allemaal aan te pakken.
 
 Veel plezier met coderen, en moge je PDF’s altijd perfecte inhoudsopgaven hebben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

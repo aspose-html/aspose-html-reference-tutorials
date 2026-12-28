@@ -29,10 +29,6 @@ title: สร้างหน่วยความจำเอกสาร HTML �
 url: /th/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างหน่วยความจำเอกสาร HTML ด้วย Aspose.HTML – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะแบบ **create HTML document memory** ใน C# โดยไม่ต้องสัมผัสระบบไฟล์? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการสร้าง HTML อย่างรวดเร็ว ปรับแต่งทรัพยากร แล้วส่งทั้งหมดเป็นสตรีม—เหมาะสำหรับเว็บ API, เนื้อหาอีเมล, หรือ pipeline การประมวลผลในหน่วยความจำ  
@@ -197,8 +193,3 @@ Generated HTML:
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

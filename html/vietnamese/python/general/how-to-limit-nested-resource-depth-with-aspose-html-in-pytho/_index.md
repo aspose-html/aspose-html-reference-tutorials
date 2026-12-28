@@ -63,10 +63,6 @@ title: Cách giới hạn độ sâu tài nguyên lồng nhau với Aspose.HTML 
 url: /vi/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn độ sâu tài nguyên lồng nhau với Aspose.HTML trong Python
 
 Nếu bạn cần **giới hạn độ sâu tài nguyên lồng nhau** khi chuyển đổi HTML bằng Aspose.HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Python. Kiểm soát thuộc tính `max_handling_depth` ngăn ngừa việc đệ quy không kiểm soát khi một trang bao gồm các tài nguyên lồng sâu như khung (frames) hoặc stylesheet được liên kết.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn lưu vào Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Xử lý tin nhắn và mạng trong Aspose.HTML cho Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

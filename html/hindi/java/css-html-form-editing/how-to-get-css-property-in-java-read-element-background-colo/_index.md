@@ -25,10 +25,6 @@ title: जावा में CSS प्रॉपर्टी कैसे प�
 url: /hi/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Get CSS Property in Java – Read Element Background Color
 
 क्या आपने कभी सोचा है **कैसे किसी विशिष्ट तत्व की CSS प्रॉपर्टी** को Java में HTML फ़ाइल पार्स करते समय प्राप्त किया जाए? शायद आप एक वेब‑स्क्रैपर, PDF कनवर्टर बना रहे हैं, या पेज शिप करने से पहले स्टाइलिंग नियमों की जाँच करना चाहते हैं। अच्छी खबर यह है कि आपको ब्राउज़र चलाने या कस्टम पार्सर लिखने की ज़रूरत नहीं—Aspose.HTML for Java आपके लिए यह काम कर देता है।
@@ -250,8 +246,3 @@ A: Aspose.HTML is optimized for speed, but loading megabyte‑scale documents wi
 हमने **कैसे किसी विशिष्ट तत्व की CSS प्रॉपर्टी प्राप्त करें**, **load html document java** को प्रदर्शित किया, **read element background color** दिखाया, और `rgb` तथा hex दोनों फॉर्मेट में **extract background-color java** किया। इस ज्ञान के साथ आप स्टाइल्स की जाँच, डिज़ाइन इम्प्लीमेंटेशन की वैधता, या CSS मानों को डाउनस्ट्रीम प्रोसेसिंग पाइपलाइन में फीड करने में आत्मविश्वास महसूस करेंगे।
 
 क्या आपके पास इस उदाहरण पर कोई नया ट्विस्ट है? शायद आपको पैराग्राफ का `color` या बटन की `border` निकालनी हो। टिप्पणी छोड़ें, और बातचीत जारी रखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

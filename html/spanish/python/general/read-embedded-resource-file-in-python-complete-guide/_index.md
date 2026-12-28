@@ -75,10 +75,6 @@ title: Leer archivo de recurso incrustado en Python – Guía completa
 url: /es/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer archivo de recurso incrustado en Python – Guía completa
 
 ¿Alguna vez necesitaste **leer un archivo de recurso incrustado** en Python pero no estabas seguro de qué módulo usar? No estás solo. Ya sea que estés empaquetando una licencia, una imagen o un pequeño archivo de datos dentro de tu wheel, extraer ese recurso en tiempo de ejecución puede sentirse como resolver un rompecabezas.  
@@ -301,8 +297,3 @@ Hemos cubierto todo lo que necesitas para **leer un archivo de recurso incrustad
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Crear HTML a partir de una cadena en C# – Guía del manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

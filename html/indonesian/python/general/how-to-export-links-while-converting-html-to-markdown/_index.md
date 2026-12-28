@@ -35,10 +35,6 @@ title: Cara mengekspor tautan saat mengonversi HTML ke Markdown
 url: /id/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor tautan saat mengonversi HTML ke Markdown
 
 Jika Anda perlu **how to export links** dari halaman HTML dan mengubah hasilnya menjadi **html to markdown file** yang bersih, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan menemukan **how to extract paragraphs** sehingga output markdown berisi konten utama yang Anda inginkan. Pada akhir tutorial Anda dapat menjawab pertanyaan “**how to convert html** to markdown” dengan skrip siap‑jalankan.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

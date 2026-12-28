@@ -7,12 +7,7 @@ weight: 11
 url: /zh-hant/net/working-with-html-documents/creating-a-simple-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 .NET 中建立簡單文檔
-
 
 ## 介紹
 
@@ -158,10 +153,3 @@ Aspose.HTML for .NET 是一個 .NET 函式庫，提供以各種方式處理 HTML
 ### 5. 在哪裡可以獲得 Aspose.HTML for .NET 支援？
 
 您可以在以下位置取得 Aspose.HTML for .NET 的支援並提出問題：[Aspose論壇](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

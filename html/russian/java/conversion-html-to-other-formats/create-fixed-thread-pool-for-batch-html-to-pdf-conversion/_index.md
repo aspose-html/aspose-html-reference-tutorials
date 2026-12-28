@@ -24,10 +24,6 @@ title: Создать фиксированный пул потоков для п
 url: /ru/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание фиксированного пула потоков для пакетного преобразования HTML в PDF
 
 Задумывались ли вы когда‑нибудь, как **создать фиксированный пул потоков**, который превращает кучу HTML‑файлов в PDF без перегрузки процессора? Вы не одиноки. Когда у вас десятки — а иногда и сотни — страниц для обработки, выполнять их по одной — это утомительно, но запуск неограниченного пула потоков может быстро исчерпать память.  
@@ -155,8 +151,3 @@ try {
 - `shutdownNow()` пытается отменить запущенные задачи — полезно для принудительной остановки.
 
 Если какая‑то конвертация завершится с ошибкой, `RuntimeException`, который мы бросаем, поднимается до исполнителя и по умолчанию выводится в консоль. В продакшене стоит подключить собственный `ThreadPoolExecutor` с переопределённым методом `afterExecute` для записи в файл или систему мониторинга.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

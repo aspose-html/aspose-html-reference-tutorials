@@ -21,10 +21,6 @@ title: تحويل SVG إلى PNG في جافا – دليل عالي الدقة
 url: /ar/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-high-resolution-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل SVG إلى PNG في Java – دليل عالي الدقة
 
 هل احتجت إلى **convert SVG to PNG** لكن لم تكن متأكدًا من كيفية الحفاظ على وضوح الصورة؟ ربما تكون تبني أداة تقارير، أو مولد صور مصغرة، أو فقط تحتاج نسخة نقطية من شعار متجه. مهما كان السبب، أنت في المكان الصحيح. في هذا الدرس سنستعرض تصدير SVG كـ PNG بدقة DPI محددة، لتحصل على صورة نقطية عالية الدقة تبدو تمامًا كما تتوقع.
@@ -204,8 +200,3 @@ for (File svgFile : folder.listFiles((dir, name) -> name.endsWith(".svg"))) {
 الخطوة التالية؟ جرّب دمج هذه الدالة في نقطة نهاية REST حتى يتمكن خدمتك الويب من قبول تحميلات SVG وإرجاع PNG عالية الدقة مباشرة. أو جرب صيغ Aspose.HTML الأخرى—ربما تحتاج إلى **save SVG as PNG** ثم تضمينه في PDF. في كلتا الحالتين، الأساسيات التي تم تغطيتها هنا ستشكل قاعدة موثوقة.
 
 هل لديك أسئلة حول الحالات الخاصة، الترخيص، أو تحسين الأداء؟ اترك تعليقًا، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

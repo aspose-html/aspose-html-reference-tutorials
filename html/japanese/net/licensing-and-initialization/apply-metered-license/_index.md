@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/licensing-and-initialization/apply-metered-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用して .NET で従量制ライセンスを適用する
 
 このチュートリアルでは、Aspose.HTML を使用して .NET アプリケーションに従量制ライセンスを適用する手順を説明します。従量制ライセンスは、HTML 操作のニーズに合わせてライセンスを管理する便利な方法です。以下の手順に従うと、Aspose.HTML for .NET プロジェクトに従量制ライセンスを適用できます。
@@ -94,9 +90,3 @@ using Aspose.Html;
 
 ### Aspose.HTML for .NET に関するサポートを受けたり質問したりするにはどこに行けばよいですか?
 コミュニティに参加してサポートを求めることができます[Aspose フォーラム](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

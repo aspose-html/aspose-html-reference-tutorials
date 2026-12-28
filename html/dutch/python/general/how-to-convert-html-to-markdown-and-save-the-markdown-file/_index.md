@@ -49,10 +49,6 @@ title: Hoe HTML naar Markdown te converteren en het Markdown‑bestand op te sla
 url: /nl/python/general/how-to-convert-html-to-markdown-and-save-the-markdown-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML naar Markdown te converteren en het Markdown‑bestand op te slaan
 
 Als je **HTML naar Markdown wilt converteren**, laat deze gids je zien hoe je dat doet met een beknopt Python‑script. Je leert ook hoe je **het Markdown‑bestand opslaat** en **HTML exporteert als Markdown** in één geautomatiseerde stap.
@@ -188,7 +184,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **batch‑conversie 
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -196,8 +191,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown naar HTML converteren – Java‑gids met PDF‑output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

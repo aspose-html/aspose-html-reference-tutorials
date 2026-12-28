@@ -23,10 +23,6 @@ title: Hoe HTML te queryen met Aspose.HTML – Complete Java-gids
 url: /nl/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe html te query'en met Aspose.HTML – Complete Java-gids
 
 Heb je je ooit afgevraagd **hoe je html kunt query'en** wanneer je specifieke elementen uit een pagina moet halen? Misschien bouw je een scraper, een testharnas, of moet je gewoon image‑tags valideren in een intern portaal. Naar mijn ervaring is de meest eenvoudige manier om een solide bibliotheek het zware werk te laten doen, en **Aspose.HTML for Java** voldoet daar perfect aan.  
@@ -176,8 +172,3 @@ Probeer vervolgens de `alt='logo'`‑conditie te vervangen door iets complexers�
 Als je deze gids nuttig vond, deel hem dan, laat een reactie achter, of verken andere Aspose.HTML‑onderwerpen zoals het aanpassen van de DOM of renderen naar PDF. Veel plezier met query'en!  
 
 ![voorbeeld hoe html te queryen](/images/aspose-html-query.png "voorbeeld hoe html te queryen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

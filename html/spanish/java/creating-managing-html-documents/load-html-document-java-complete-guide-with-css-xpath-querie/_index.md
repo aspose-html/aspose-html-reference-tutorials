@@ -45,10 +45,6 @@ title: Cargar documento HTML en Java – Guía completa con consultas CSS y XPat
 url: /es/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar documento HTML Java – Guía completa con consultas CSS y XPath
 
 ¿Alguna vez necesitaste **load HTML document java** pero no estabas seguro de qué API te daría tanto el poder de los selectores CSS como la flexibilidad de XPath? No estás solo. En muchos proyectos—scrapers, generadores de informes o validadores de contenido simples—obtener un DOM que puedas consultar se siente como el primer gran obstáculo.  
@@ -256,7 +252,6 @@ Si encontraste algún problema o tienes ideas para ampliar este patrón, deja un
 
 ![Load HTML document Java example](/images/load-html-document-java.png "load html document java diagram")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -264,8 +259,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cargar documentos HTML desde URL en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Cargar documentos HTML desde Stream con Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

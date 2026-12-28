@@ -25,10 +25,6 @@ title: C# में ज़िप आर्काइव बनाएं – ए�
 url: /hi/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Zip Archive बनाएं – HTML को ZIP में बदलें साथ में एम्बेडेड इमेजेज
 
 क्या आपको कभी **HTML पेज से zip archive** बनाना पड़ा लेकिन यह नहीं पता था कि HTML, उसकी स्टाइल्स और रेंडर किया गया स्नैपशॉट एक ही फ़ाइल में कैसे बंडल करें? आप अकेले नहीं हैं। कई web‑to‑desktop परिदृश्यों में आप एक self‑contained पैकेज शिप करना चाहते हैं जिसमें मूल markup **और** एक प्रीव्यू इमेज दोनों हों—जैसे ऑफ़लाइन डॉक्यूमेंट्स, ईमेल अटैचमेंट्स, या पोर्टेबल डेमो।
@@ -296,8 +292,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 और `result.zip` में HTML फ़ाइल, इन्जेक्टेड CSS, सभी मूल एसेट्स, और एक `preview.png` होगा जो bold‑underlined `<h1>` को दर्शाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

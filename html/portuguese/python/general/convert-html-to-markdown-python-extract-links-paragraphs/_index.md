@@ -50,10 +50,6 @@ title: Converter HTML para Markdown em Python – extrair links e parágrafos
 url: /pt/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para Markdown Python – extrair links e parágrafos
 
 Se você precisa **converter HTML para Markdown**, este tutorial mostra uma maneira prática de fazer isso em Python enquanto extrai seletivamente **links do HTML** e **parágrafos do HTML**. Você verá um exemplo completo e executável que salva o conteúdo filtrado como um arquivo Markdown limpo.
@@ -164,8 +160,6 @@ md_options.features = link_only_features
 
 Executar a conversão com esta configuração produz um arquivo Markdown onde cada link aparece em sua própria linha, por exemplo:
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -173,8 +167,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Converter HTML para Markdown no Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

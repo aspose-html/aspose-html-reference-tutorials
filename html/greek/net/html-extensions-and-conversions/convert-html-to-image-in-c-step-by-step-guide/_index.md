@@ -50,10 +50,6 @@ title: Μετατροπή HTML σε Εικόνα σε C# – Οδηγός Βήμ
 url: /el/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Εικόνα σε C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε HTML σε εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αποτελέσματα pixel‑perfect; Δεν είστε ο μόνος. Είτε δημιουργείτε μια υπηρεσία μικρογραφιών, είτε αρχειοθετείτε μια ιστοσελίδα, είτε παράγετε προεπισκοπήσεις για τα κοινωνικά δίκτυα, η μετατροπή μιας ζωντανής ιστοσελίδας σε PNG είναι ένα χρήσιμο κόλπο στο εργαλείο σας.
@@ -295,8 +291,3 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 - [HTML σε PNG Java - Μετατροπή HTML σε PNG με Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Μετατροπή HTML σε PNG σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Πώς να Αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

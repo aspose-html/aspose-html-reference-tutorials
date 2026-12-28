@@ -25,10 +25,6 @@ title: Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obs�
 url: /pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów
 
 Zastanawiałeś się kiedyś, **jak zapisać HTML** bez dotykania systemu plików? Być może tworzysz usługę cloud‑native, która musi generować stronę HTML w locie, spakować ją do zip‑a lub od razu zwrócić klientowi. W takim wypadku podejście wyłącznie w pamięci jest dokładnie tym, czego potrzebujesz.  
@@ -258,8 +254,3 @@ To podejście jest lekkie, przyjazne testom i idealne dla architektur cloud‑fi
 - Strumieniowe przesyłanie wyniku bezpośrednio w odpowiedzi HTTP w ASP.NET Core.
 
 Spróbuj, dostosuj obsługiwacz do swoich potrzeb i pozwól, aby magia przetwarzania w pamięci uprościła Twój pipeline przetwarzania HTML. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

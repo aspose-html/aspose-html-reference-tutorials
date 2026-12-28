@@ -34,10 +34,6 @@ title: 'Utwórz PDF z HTML w Pythonie – Poradnik: HTML do PDF w Pythonie'
 url: /pl/python/general/create-pdf-from-html-in-python-html-to-pdf-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML w Pythonie – Pełny poradnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć PDF z HTML**, ale nie byłeś pewien, którą bibliotekę Pythona wybrać? Nie jesteś sam — wielu programistów napotyka ten problem, gdy próbują przekształcić raport internetowy, fakturę lub stronę marketingową w drukowalny PDF.  
@@ -226,8 +222,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które budują na tech
 - [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Kompletny przewodnik manipulacji](/html/english/)
 - [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Utwórz PDF z HTML – Przewodnik krok po kroku w C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

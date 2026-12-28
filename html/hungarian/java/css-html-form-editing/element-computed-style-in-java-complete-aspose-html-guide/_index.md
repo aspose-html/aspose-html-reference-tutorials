@@ -33,10 +33,6 @@ title: Elem számított stílusa Java-ban – Teljes Aspose.HTML útmutató
 url: /hu/java/css-html-form-editing/element-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elem számított stílusa Java-ban – Teljes Aspose.HTML útmutató
 
 Valaha is elgondolkodtál **how to query element** stílusok lekérdezésén egy HTML fájlból Java használatával?  
@@ -189,8 +185,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan kérdezzük le a HTML-t Java-ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [elem kiválasztása osztály alapján Java-ban – Teljes útmutató](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Hogyan adjunk hozzá CSS-t – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

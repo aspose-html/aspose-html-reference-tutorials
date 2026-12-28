@@ -40,10 +40,6 @@ title: 如何在 Python 中调整 SVG 大小 – 步骤指南
 url: /zh/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中调整 SVG 大小 – 完整教程
 
 是否曾想过 **如何在不打开图形编辑器的情况下调整 SVG 大小**？也许你有一个徽标需要在网页横幅中宽度为 200 px，或者你正在为移动应用准备数十个图标。好消息是？你完全可以在 Python 中完成——无需 Photoshop、无需 Inkscape UI，只需几行代码。
@@ -234,7 +230,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 对处理渐变、嵌入字体，或将其集成到 Flask 应用有疑问？留下评论，我们一起探索这些细节。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -242,8 +237,3 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 - [使用 Aspose.HTML 将 SVG 转换为图像（.NET）](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [使用 Aspose.HTML 将 SVG 转换为 PDF（.NET）](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [使用 Aspose.HTML 将 SVG 文档呈现为 PNG（.NET）](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

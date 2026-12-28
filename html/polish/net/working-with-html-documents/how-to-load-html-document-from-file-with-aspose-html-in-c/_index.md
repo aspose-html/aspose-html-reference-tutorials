@@ -37,10 +37,6 @@ title: Jak wczytać dokument HTML z pliku przy użyciu Aspose.HTML w C#
 url: /pl/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać dokument HTML z pliku przy użyciu Aspose.HTML w C#
 
 Jeśli potrzebujesz **wczytać dokument HTML z pliku** i kontrolować jego renderowanie, ten tutorial pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak skonfigurować renderowanie obrazów, włączyć hinting tekstu oraz dostarczyć własny handler zasobów, który zwraca puste strumienie dla zewnętrznych zasobów. Po zakończeniu przewodnika będziesz mógł zapisać przetworzony HTML do strumienia pamięci lub dowolnego innego docelowego miejsca, które preferujesz.
@@ -250,8 +246,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wczytywanie HTML przy użyciu zdalnego serwera w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Wczytywanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego handlera zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

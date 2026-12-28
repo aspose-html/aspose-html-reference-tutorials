@@ -57,10 +57,6 @@ url: /pl/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do ciągu znaków przy użyciu Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -189,18 +185,11 @@ O: Użyj `document.save("output.pdf")` lub `document.save("output.png")`, aby ko
 ## Zakończenie
 Nauczyłeś się, jak **konwertować HTML na ciąg znaków**, zarządzać wewnętrznym HTML przy pomocy `setInnerHTML` oraz pobierać zewnętrzny HTML za pomocą `getOuterHTML` w Aspose.HTML dla Javy. Te możliwości pozwalają budować dynamiczną treść webową, generować e‑maile lub wstępnie przetwarzać HTML przed przechowywaniem — wszystko programowo i efektywnie. Następnie odkryj funkcje konwersji biblioteki, aby zamienić HTML na PDF, obrazy czy nawet dokumenty Word jednym wywołaniem API.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Editing HTML Documents in Aspose.HTML for Java](/html/java/editing-html-documents/)
 - [Convert Html To Pdf In Java Step By Step Guide With Page Siz](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

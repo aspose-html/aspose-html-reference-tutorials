@@ -50,10 +50,6 @@ title: إنشاء خيارات معالجة الموارد وتحميل مستن
 url: /ar/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات معالجة الموارد وتحميل مستند HTML في بايثون
 
 إذا كنت بحاجة إلى **إنشاء خيارات معالجة الموارد** لاستيراد HTML، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سواء كنت تتعامل مع صفحة بسيطة أو *صفحة HTML كبيرة* تجلب العديد من الأصول الخارجية، فإن الخطوات أدناه تتيح لك التحكم في العمق، وتجنب الإشارات الدائرية، والحفاظ على استهلاك الذاكرة بشكل متوقع.
@@ -225,8 +221,3 @@ Fetched 8 external resources (max depth = 3).
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

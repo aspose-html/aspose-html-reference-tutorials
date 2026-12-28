@@ -24,10 +24,6 @@ title: Hogyan lehet CSS-t lekérni Java-ban – querySelector és Computed Style
 url: /hu/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerezhetünk CSS-t Java-ban – querySelector és Computed Style használatával
 
 Gondoltad már, **hogyan szerezhetünk CSS-t** egy HTML csomópontból, miközben Java kódot írunk? Nem vagy egyedül. Sok fejlesztő akad el, amikor a tényleges renderelt stílusra van szüksége – például egy `<p>` végső `color` értékére, amelyre több kaszkádoló szabály vonatkozik. A jó hír? Az Aspose.HTML segítségével lekérdezheted a DOM-ot, megkérdezheted a motorot a *computed* stílusról, és pontosan azt kapod, amire szükséged van.
@@ -204,8 +200,3 @@ Az Aspose.HTML a szabványos renderelésre törekszik, de finom eltérések elő
 Áttekintettük, **hogyan szerezhetünk CSS-t** Java-ban az Aspose.HTML használatával, bemutattuk a teljes **query selector java** munkafolyamatot, és megmutattuk, hogyan **get computed style**-t kapunk, valamint bármely tulajdonságot kiolvashatsz. Ezzel a mintával a CSS kinyerése a HTML-ből gyerekjáték – többé nem kell tippelni, melyik szabály nyeri a kaszkádot.
 
 Próbáld ki, módosítsd a szelektort, nyerj ki különböző tulajdonságokat, és hamarosan látni fogod, miért ez a legjobb megoldás a szerver‑oldali stílus ellenőrzéshez. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้างแบนเนอร์ HTML และแปลงเป�
 url: /th/java/conversion-html-to-various-image-formats/create-html-banner-and-render-to-png-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแบนเนอร์ HTML และแปลงเป็น PNG – คู่มือ Java ฉบับเต็ม
 
 เคยต้องการ **สร้างแบนเนอร์ HTML** ที่ดูเหมือนเดิมเมื่อนำไปแปลงเป็นภาพหรือไม่? บางทีคุณอาจกำลังสร้างเทมเพลตอีเมล, ตัวอย่างสื่อสังคมออนไลน์, หรือหน้าปก PDF และต้องการให้ผลลัพธ์เป็นไฟล์ PNG ข่าวดีคือคุณสามารถทำทั้งหมดนี้ด้วย Java แท้ ๆ โดยไม่ต้องใช้เบราว์เซอร์ ด้วยความช่วยเหลือของ Aspose.HTML for Java.
@@ -189,8 +185,3 @@ Converter.convertDocument(document, "YOUR_DIRECTORY/withBanner.jpg", options);
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเพิ่มแอนิเมชัน CSS ให้กับแบนเนอร์, หรือเปลี่ยนผลลัพธ์เป็น PDF สำหรับเอกสารที่ต้องการพิมพ์ ไม่ว่าคุณจะเลือกอะไร, รูปแบบเดียวกัน—โหลด, สคริปต์, เรนเดอร์—จะทำให้กระบวนการทำงานของคุณสะอาดและมีประสิทธิภาพ.
 
 ขอให้สนุกกับการเขียนโค้ด, และอย่าลืมทดลองใช้ตัวเลือกต่าง ๆ; วิธีแก้ที่ดีที่สุดมักมาจากการลองและผิดพลาดเล็กน้อย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

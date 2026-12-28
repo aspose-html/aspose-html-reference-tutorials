@@ -24,10 +24,6 @@ title: πώς να μορφοποιήσετε το HTML και να το απο�
 url: /el/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να μορφοποιήσετε html – Απόδοση HTML σε PNG με C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να μορφοποιήσετε html** και στη συνέχεια να μετατρέψετε το μορφοποιημένο markup σε μια εικόνα που μπορείτε να ενσωματώσετε σε μια αναφορά ή ένα email; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται γρήγορο PNG μιας παραγράφου με προσαρμοσμένη γραμματοσειρά, συνδυασμό έντονης‑πλάγιας γραφής και ακριβές μέγεθος—χωρίς να ανοίξουν έναν περιηγητή.
@@ -178,8 +174,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - Εξερευνήστε επεξεργασία σε batch: αποδόστε μια συλλογή αποσπασμάτων HTML σε μια γκαλερί PNG.  
 
 Έχετε ερωτήσεις σχετικά με την κλιμάκωση αυτής της λύσης ή την ενσωμάτωσή της σε ASP.NET Core API; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

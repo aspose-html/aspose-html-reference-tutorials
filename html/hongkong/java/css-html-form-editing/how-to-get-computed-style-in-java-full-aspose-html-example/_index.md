@@ -22,10 +22,6 @@ title: 如何在 Java 中取得已計算樣式 – 完整 Aspose.HTML 範例
 url: /zh-hant/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中取得計算後的樣式 – 完整 Aspose.HTML 範例
 
 有沒有想過在伺服器端解析 HTML 時，如何取得元素的**如何取得計算後樣式**？你並不孤單——許多 Java 開發者在需要最終、瀏覽器計算出的 CSS 值（例如螢幕上實際呈現的 `color`）時，都會碰到這個問題。  
@@ -182,8 +178,3 @@ license.setLicense("Aspose.Total.Java.lic");
 * 探索 **DOM traversal** 方法（`children`、`parentElement`），以進行更複雜的查詢。  
 
 有任何問題或遇到難以破解的樣式表嗎？在下方留言吧——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Изменение стиля абзаца в C# – Полное рук
 url: /ru/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение стиля абзаца в C# – Полное руководство по Aspose.HTML
 
 Когда‑нибудь вам нужно было **изменить стиль абзаца** в приложении на C#, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые работают с Aspose.HTML. Хорошая новость в том, что с помощью нескольких строк кода вы можете загрузить HTML из строки, получить элемент по id и **изменить атрибуты HTML‑элемента** мгновенно.
@@ -259,8 +255,3 @@ paragraph.ClassName = "highlight";
 - [Загрузка HTML по URL в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Загрузка HTML с удалённого сервера в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Асинхронная загрузка HTML‑документов в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

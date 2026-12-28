@@ -23,10 +23,6 @@ title: Hogyan tömörítsük a HTML-t C#‑ban – Egyedi erőforráskezelő út
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk ZIP-be a HTML-t C#‑ban – Egyedi erőforráskezelő oktatóanyag
 
 Gondolkodtál már azon, **hogyan zip‑eljük a HTML‑t** közvetlenül a .NET alkalmazásodból anélkül, hogy a fájlrendszert érintenénk? Nem vagy egyedül. Sok fejlesztőnek kell egy HTML‑dokumentumot a hozzá tartozó erőforrásokkal – képek, CSS, szkriptek – egyetlen ZIP‑fájlba csomagolnia, hogy könnyen szállítható vagy tárolható legyen.  
@@ -233,8 +229,3 @@ Most már rendelkezel egy robusztus **hogyan zip‑eljük a HTML‑t** recepttel
 Készen állsz a következő lépésre? Próbáld meg a kezelőt tovább tömöríteni a `System.IO.Compression.GZipStream`‑mel, vagy integráld egy ASP.NET Core vezérlőbe, amely közvetlenül a böngészőnek adja vissza a ZIP‑et. A lehetőségek határtalanok, és most már megvan az alap, amire építhetsz.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

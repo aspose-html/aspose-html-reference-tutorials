@@ -53,10 +53,6 @@ title: Hogyan nyerjünk ki szöveget HTML-ből Java-ban az Aspose HTML könyvtá
 url: /hu/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyerhetünk ki szöveget HTML-ből Java-ban az Aspose HTML könyvtár segítségével
 
 Ebben az oktatóanyagban megtanulja, hogyan **nyerhet ki szöveget HTML-ből Java-ban** az Aspose.HTML könyvtár segítségével. Végigvezetjük a JavaScript engedélyezését, egy szkripteket tartalmazó HTML fájl betöltését, és végül az elem szövegének kinyerését a renderelt DOM-ból. A végére megérti, hogyan **töltsön be HTML-t JS-sel**, **nyerjen ki elem szöveget Java-ban**, és hogyan tartsa biztonságban a sandboxot.
@@ -303,10 +299,3 @@ public class JsSandbox {
 - [Hogyan engedélyezzük a JavaScript-et az Aspose HTML-ben HTML betöltése és szöveg lekérése](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

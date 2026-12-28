@@ -23,10 +23,6 @@ title: Cách lưu HTML và ghi HTML vào tệp bằng C#
 url: /vi/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách lưu html và ghi html vào tệp với C#
 
 Bạn đã bao giờ tự hỏi **cách lưu html** từ một chuỗi hoặc một đối tượng DOM mà không làm rối mình chưa? Bạn không phải là người duy nhất. Trong nhiều dự án desktop hoặc server‑side, chúng ta cần lưu trữ một tài liệu HTML, có thể chỉnh sửa nó, rồi chuyển sang hệ thống khác. Tin tốt? Đoạn mã dưới đây cho thấy một cách sạch sẽ, có thể tái sử dụng để **ghi html vào tệp**, và thậm chí hướng dẫn bạn chuyển cùng một markup thành PDF.
@@ -241,8 +237,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thử những điều này, và bạn sẽ có nền tảng vững chắc cho bất kỳ quy trình tự động hoá tài liệu nào. Có câu hỏi hoặc trường hợp khó khăn? Để lại bình luận—chúc lập trình vui!  
 
 ![hình minh hoạ cách lưu html](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

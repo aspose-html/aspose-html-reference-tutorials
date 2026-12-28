@@ -65,10 +65,6 @@ title: Utwórz markdown z HTML – Pełny przewodnik Pythona (Aspose.HTML)
 url: /pl/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz markdown z HTML – Pełny przewodnik Python (Aspose.HTML)
 
 Czy kiedykolwiek potrzebowałeś **utworzyć markdown z html**, ale nie byłeś pewien, której biblioteki zaufać? Nie jesteś sam. Wielu programistów napotyka problem ze znalezieniem niezawodnego sposobu na *konwersję html do markdown* bez walki z niechlujnymi wyrażeniami regularnymi.  
@@ -308,7 +304,6 @@ Teraz możesz:
 *Obraz: Zrzut ekranu wyniku konwersji (sample.md) pokazujący czysty Markdown po użyciu Aspose.HTML.*  
 **Alt text:** *utwórz markdown z html – przykładowy plik Markdown wygenerowany przez Aspose.HTML dla Pythona*
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
@@ -316,8 +311,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown do HTML w Javie — konwersja przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

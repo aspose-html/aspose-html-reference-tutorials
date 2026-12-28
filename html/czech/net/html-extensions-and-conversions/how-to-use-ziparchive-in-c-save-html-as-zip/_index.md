@@ -22,10 +22,6 @@ title: Jak používat ZipArchive v C# – Uložit HTML jako ZIP
 url: /cs/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat ZipArchive v C# – Uložit HTML jako ZIP
 
 Už jste se někdy zamýšleli, jak použít ZipArchive v C#, když potřebujete distribuovat HTML stránku spolu s obrázky, CSS a fonty? Nejste v tom sami. V mnoha scénářích web‑to‑desktop je nejjednodušší způsob, jak přesunout celou stránku, zabalit vše do ZIP souboru.  
@@ -247,8 +243,3 @@ Právě jsme ukázali **jak používat ZipArchive** k **ukládání HTML jako zi
 Nyní můžete tento vzor integrovat do web‑to‑desktop exportérů, generátorů offline dokumentace nebo jakéhokoli scénáře, kde je potřeba zabalit HTML stránku s jejími zdroji.  
 
 Chcete jít dál? Zkuste komprimovat více HTML stránek do jednoho archivu, nebo přidejte soubor manifestu, který vypíše všechny položky. Můžete také prozkoumat šifrování the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

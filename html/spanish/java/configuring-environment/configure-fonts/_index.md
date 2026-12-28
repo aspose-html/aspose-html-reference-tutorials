@@ -15,10 +15,6 @@ url: /es/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar fuentes para HTML‑to‑PDF Java con Aspose.HTML
 
 ## Introducción
@@ -192,10 +188,3 @@ R: La licencia temporal elimina el límite de 10 páginas y la marca de agua que
 **Última actualización:** 2026-04-05  
 **Probado con:** Aspose.HTML for Java 24.12 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

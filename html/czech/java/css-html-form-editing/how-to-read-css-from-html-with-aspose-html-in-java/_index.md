@@ -61,10 +61,6 @@ title: Jak načíst CSS z HTML pomocí Aspose.HTML v Javě
 url: /cs/java/css-html-form-editing/how-to-read-css-from-html-with-aspose-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst CSS z HTML pomocí Aspose.HTML v Javě
 
 Pokud potřebujete **jak číst css** z HTML souboru v Java aplikaci, tento průvodce vám přesně ukáže, jak na to. Na konci prvních dvou vět budete vědět, jak vybrat prvek podle id, získat vypočtený styl a zobrazit barvu pozadí — vše s Aspose.HTML.
@@ -259,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak získat CSS v Javě – Získat vypočtený styl s Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
 - [jak číst css v Javě – Kompletní průvodce s Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
 - [Získat vypočtený styl Java – Extrahovat barvu pozadí z HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

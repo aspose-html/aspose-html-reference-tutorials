@@ -26,10 +26,6 @@ title: Hur man zippar HTML från DOCX – Komplett C#-guide
 url: /sv/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man zippar HTML från DOCX – Komplett C#-guide
 
 Har du någonsin undrat **how to zip html** som du genererar från ett Word-dokument? Kanske behöver du ett enda arkiv att skicka till en kund eller lagra i molnet, och du vill inte ha en mapp full av lösa filer. I den här handledningen går vi igenom hur man konverterar en .docx‑fil till HTML, packar resultatet i en ZIP‑fil och sedan renderar samma dokument till en PNG‑bild med anpassad storlek och fet text. På vägen täcker vi även *convert docx to html*, *set image size*, *export word to png* och *how to set bold font*—allt i ett sammanhängande exempel.
@@ -289,8 +285,3 @@ Absolut. Aspose.Words är plattformsoberoende; se bara till att du har rätt .NE
 | `OutOfMemoryException` during PNG render | Mycket stort dokument eller enorma bilddimensioner | Minska `Width`/`Height` eller rendera sidor individuellt (`ImageRenderer.Render(pageIndex)`). |
 | ZIP contains empty `document_files` folder | `MyResourceHandler` returnerade ett annat filnamn eller kastade ett undantag | Säkerställ att `ResourceSaving` inte avbryter sparandet (`args.Cancel = false`). |
 | Text not bold in PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

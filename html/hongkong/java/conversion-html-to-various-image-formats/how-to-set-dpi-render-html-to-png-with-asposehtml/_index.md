@@ -22,10 +22,6 @@ title: 如何設定 DPI – 使用 AsposeHTML 將 HTML 渲染為 PNG
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 DPI – 使用 AsposeHTML 將 HTML 渲染為 PNG
 
 有沒有想過 **如何設定 DPI** 以產生類似螢幕截圖的網頁圖像？也許你需要 300 DPI 的 PNG 以供列印，或是低解析度的縮圖供手機應用程式使用。無論哪種情況，關鍵在於告訴渲染引擎你想要的邏輯 DPI，然後讓它自行處理。  
@@ -215,8 +211,3 @@ public class RenderHtmlToPng {
 從此您可以嘗試不同的 DPI 值、較大的視口，甚至批次處理多個 URL。想將整個網站轉換為 PNG 縮圖？只需對 URL 陣列迴圈，重複使用相同的 sandbox 設定即可。
 
 祝渲染順利，願您的螢幕截圖永遠保持像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

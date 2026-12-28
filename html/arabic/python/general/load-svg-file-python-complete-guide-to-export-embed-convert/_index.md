@@ -33,10 +33,6 @@ title: تحميل ملف SVG في بايثون – دليل شامل للتصد�
 url: /ar/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف SVG بايثون – دليل كامل للتصدير، الإدراج والتحويل
 
 هل تساءلت يومًا كيف **load SVG file python** ثم تفعل شيئًا مفيدًا به؟ لست وحدك—المطورون يحتاجون باستمرار إلى جلب SVG إلى سكريبت، تعديلها، أو تحويلها إلى صورة نقطية. في هذا الدرس سنستعرض ذلك بالضبط، بالإضافة إلى كيفية **export SVG from HTML**، **embed SVG in HTML**، **convert HTML to SVG**، وحتى **convert SVG to PNG** باستخدام مكتبة Aspose .HTML.
@@ -239,8 +235,3 @@ Resized PNG saved.
 - [تحويل SVG إلى صورة في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [تحويل SVG إلى XPS في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

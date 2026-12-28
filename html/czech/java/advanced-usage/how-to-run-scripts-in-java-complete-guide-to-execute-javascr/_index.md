@@ -24,10 +24,6 @@ title: Jak spouštět skripty v Javě – Kompletní průvodce pro provádění 
 url: /cs/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spouštět skripty v Javě – Kompletní průvodce pro vykonání JavaScriptu a extrahování dat
 
 Už jste se někdy zamýšleli **jak spouštět skripty**, které jsou uvnitř HTML souboru, z čistého Java programu? Možná jste si stáhli stránku, ale potřebná data se objeví až po spuštění JavaScriptu na stránce. To je častý problém, zejména při práci s dynamickými weby.  
@@ -248,8 +244,3 @@ Chcete jít dál? Vyzkoušejte:
 - Kombinovat tento přístup se Selenium pro vizuální validaci.
 
 Vyzkoušejte to, upravte HTML a uvidíte, jak flexibilní řešení je. Pokud narazíte na problémy, zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

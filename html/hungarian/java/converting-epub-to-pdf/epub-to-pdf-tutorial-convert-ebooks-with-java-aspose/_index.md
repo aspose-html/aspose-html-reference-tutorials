@@ -25,10 +25,6 @@ title: 'epub to pdf útmutató: e‑könyvek konvertálása Java‑val és Aspos
 url: /hu/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub to pdf tutorial – EPUB konvertálása PDF-be beágyazott betűtípusokkal
 
 Egy valóban működő **epub to pdf tutorial**-ra van szüksége? Ebben az útmutatóban végigvezetjük, hogyan **konvertálhatja az epub** fájlokat PDF-be, minden betűtípust beágyazva az Aspose HTML for Java segítségével.  
@@ -188,8 +184,3 @@ Most már rendelkezik egy **complete epub to pdf tutorial**-ral, amely pontosan 
 - Merüljön el más Aspose formátumokban, például HTML vagy SVG PDF-be konvertálásában, hogy bővítse dokumentum-automatizálási eszköztárát.
 
 Boldog kódolást, és élvezze annak szabadságát, hogy bármely e‑könyvet hibátlan PDF-be alakíthat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

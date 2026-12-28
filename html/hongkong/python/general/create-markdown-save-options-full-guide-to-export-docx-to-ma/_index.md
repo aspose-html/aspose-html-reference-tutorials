@@ -58,10 +58,6 @@ title: 建立 Markdown 儲存選項 – 完整的 DOCX 轉 Markdown 匯出指南
 url: /zh-hant/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Markdown 儲存選項 – 從 DOCX 匯出為 Markdown
 
 有沒有想過 **建立 Markdown 儲存選項** 時，必須在海量 API 文件中搜尋？你並不是唯一的使用者。當你需要將 Word `.docx` 檔案轉換成乾淨、適合 Git 的 Markdown 時，正確的儲存選項會產生巨大的差異。
@@ -230,8 +226,3 @@ A: 會以內嵌引用 (`[^1]`) 形式呈現，並在檔案末端加入腳註區�
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

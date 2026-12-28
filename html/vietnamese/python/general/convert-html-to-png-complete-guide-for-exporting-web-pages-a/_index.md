@@ -52,10 +52,6 @@ title: Chuyển đổi HTML sang PNG – Hướng dẫn toàn diện để xuấ
 url: /vi/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PNG – Hướng dẫn đầy đủ để xuất trang web dưới dạng hình ảnh
 
 Bạn đã bao giờ cần **convert HTML to PNG** nhưng không chắc thư viện nào sẽ thực hiện công việc mà không có hàng triệu phụ thuộc? Bạn không phải là người duy nhất. Dù bạn đang xây dựng dịch vụ tạo thumbnail, tạo biên lai từ web receipt, hoặc chỉ cần một ảnh chụp nhanh cho tài liệu, việc thành thạo cách **convert HTML to image** là một kỹ năng hữu ích trong bộ công cụ của bất kỳ nhà phát triển nào.
@@ -209,8 +205,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

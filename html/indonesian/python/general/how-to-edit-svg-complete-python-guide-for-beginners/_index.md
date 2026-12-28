@@ -59,10 +59,6 @@ title: Cara Mengedit SVG – Panduan Python Lengkap untuk Pemula
 url: /id/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengedit SVG – Panduan Python Lengkap untuk Pemula
 
 Pernah bertanya‑tanya **cara mengedit SVG** tanpa membuka editor grafis? Mungkin Anda perlu mengubah warna ikon secara cepat atau menghasilkan sekumpulan logo yang disesuaikan untuk kampanye pemasaran. Kabar baiknya, semua itu—and lebih—bisa dilakukan langsung dari Python. Dalam tutorial ini kita akan memandu Anda memuat sebuah SVG, mengubah warna isinya, serta menjelajahi beberapa trik tambahan untuk manipulasi SVG dengan Python yang handal.
@@ -280,8 +276,3 @@ Tutorial berikutnya membahas topik terkait yang memperluas teknik yang ditunjukk
 - [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

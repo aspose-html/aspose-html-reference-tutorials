@@ -45,10 +45,6 @@ title: Clear Type の有効化方法 – .NET でスムージングモードを�
 url: /ja/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NETで Clear Type を有効にする – スムージングモードを有効にする
 
 あなたは .NET UI で **Clear Type を有効にする** 方法や、テキストを鋭く見せる方法について考えたことがありますか？ あなただけではありません。多くの開発者が高 DPI 画面でラベルがぼやけて見える壁にぶつかりますが、解決策は意外とシンプルです。このチュートリアルでは、Clear Type を **有効にし** **かつ** スムージングモードも有効にする正確な手順を解説し、グラフィックに磨き上げられた仕上がりを実現します。
@@ -202,8 +198,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 以下は、単体で動作する WinForms プロジェクトのスニペットで、新しいフォームクラスに貼り付けて使用できます。using ディレクティブから `OnPaint` メソッドまで、ここで説明したすべての要素が含まれています。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -211,8 +205,3 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 - [C# でアンチエイリアスを有効にする方法 – エッジを滑らかに](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [DOCX を PNG/JPG に変換する際のアンチエイリアス有効化方法](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [HTML を PNG としてレンダリングする方法 – 完全 C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

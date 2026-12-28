@@ -22,10 +22,6 @@ title: Chạy JavaScript từ Java – Đặt User-Agent tùy chỉnh với Aspo
 url: /vi/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy JavaScript từ Java – Đặt Custom User-Agent với Aspose.HTML
 
 Bạn đã bao giờ cần **chạy JavaScript từ Java** trong khi giả vờ mình là một trình duyệt thực? Có thể bạn đang thu thập dữ liệu từ một trang web chặn các agent không xác định, hoặc bạn chỉ muốn thử nghiệm một script mà không mở Chrome. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thực hiện điều đó, đồng thời cũng sẽ đề cập đến **cách đặt user-agent** để máy chủ từ xa nghĩ rằng bạn đang sử dụng một trình duyệt desktop thông thường.
@@ -256,8 +252,3 @@ Mỗi chủ đề này dựa trên nền tảng chúng tôi đã xây dựng ở
 ## ## Kết luận
 
 Chúng tôi đã hướng dẫn qua một ví dụ hoàn chỉnh, có thể chạy được, cho bạn thấy cách **chạy JavaScript từ Java**, đặt một custom user‑agent, và hoàn toàn **cấu hình window settings** để **mô phỏng hành vi browser java**. Cách tiếp cận này nhẹ nhàng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

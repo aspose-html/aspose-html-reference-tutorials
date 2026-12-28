@@ -23,10 +23,6 @@ title: إنشاء نص على الـ Canvas – دليل شامل لتصميم �
 url: /ar/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نص على القماش – دليل التقديم الكامل
 
 هل احتجت يوماً إلى **إنشاء نص على القماش** لكن لم تكن متأكدًا من كيفية الحصول على حروف واضحة على كل منصة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدو النص غير واضح على لينكس، خاصةً عند تحويل HTML إلى صورة.  
@@ -227,8 +223,3 @@ class Program
 ---  
 
 *صورة توضح قماشًا بنص واضح (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

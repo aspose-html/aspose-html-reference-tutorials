@@ -24,10 +24,6 @@ title: Cómo guardar HTML en C# – Guía completa usando un controlador de recu
 url: /es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML en C# – Guía completa usando un controlador de recursos personalizado
 
 ¿Alguna vez te has preguntado **cómo guardar HTML** sin tocar el sistema de archivos? Tal vez estés construyendo un servicio nativo de la nube que necesita generar una página HTML al vuelo, comprimirla en un zip o enviarla directamente de vuelta a un cliente. En ese caso, un enfoque solo en memoria es exactamente lo que necesitas.  
@@ -257,8 +253,3 @@ El enfoque es ligero, amigable para pruebas, y perfecto para arquitecturas cloud
 - Transmitir el resultado directamente a una respuesta HTTP en ASP.NET Core.
 
 Pruébalo, ajusta el controlador según tus necesidades, y deja que la magia en memoria simplifique tu canal de procesamiento HTML. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

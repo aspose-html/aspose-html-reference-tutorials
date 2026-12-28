@@ -58,10 +58,6 @@ title: Python'da HTML Öğesi Kimliğini Al – Tam Rehber
 url: /tr/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da HTML Element ID’sini Almak – Tam Kılavuz
 
 Python’da **HTML element ID’sini almanız** gerektiğinde ama ham baytları belge olarak nasıl yükleyeceğinizi bilemediğiniz oldu mu? Bu öğreticide **baytları HTML’e dönüştürmeyi**, **ID ile elementi almayı** ve Aspose.HTML kütüphanesini kullanarak **HTML elementini görüntülemeyi** göstereceğiz.  
@@ -254,8 +250,3 @@ Zor bir HTML parçacığı mı var, çözemiyor musunuz? Aşağıya yorum bırak
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

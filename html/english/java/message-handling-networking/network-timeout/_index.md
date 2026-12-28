@@ -8,10 +8,6 @@ url: /java/message-handling-networking/network-timeout/
 date: 2026-02-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java
 
 ## Introduction
@@ -128,10 +124,3 @@ By following the steps above you now know **how to set timeout** and **configure
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.HTML for Java 23.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

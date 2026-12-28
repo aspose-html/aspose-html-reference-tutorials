@@ -49,10 +49,6 @@ title: Cách chạy JavaScript trong Java – hướng dẫn đầy đủ
 url: /vi/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy JavaScript trong Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **chạy JavaScript trong Java** mà không khởi chạy trình duyệt đầy đủ, bạn đang ở đúng nơi. Việc thao tác HTML phía máy chủ, tạo email động và kiểm thử tự động thường yêu cầu thực thi JavaScript bên trong một tiến trình Java. Hướng dẫn này sẽ dẫn bạn qua việc tạo tài liệu HTML kiểu Java, gắn một engine script nhẹ, thực thi đoạn mã **modify html java**, và cuối cùng lấy kết quả **get outer html java** để sử dụng tiếp.
@@ -355,11 +351,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

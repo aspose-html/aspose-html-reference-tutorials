@@ -24,10 +24,6 @@ title: HTML dokumentum létrehozása és HTML PNG-re renderelése – Teljes C# 
 url: /hu/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása és HTML PNG‑re renderelése – Teljes C# útmutató
 
 Valaha is szükséged volt arra, hogy programozottan **HTML dokumentumot hozz létre** és azt egy olyan képpé alakítsd, amelyet beágyazhatsz egy jelentésbe? Nem vagy egyedül. Sok műszerfalon, e‑mail hírlevélben vagy automatizált tesztelési folyamatokban a fejlesztőknek **HTML‑t PNG‑re renderelni** kell valós időben.
@@ -218,8 +214,3 @@ Innen tovább felfedezheted:
 Próbáld ki, módosítsd a méreteket, cseréld ki a jelölőnyelvet, és lásd, milyen egyszerű bármely HTML‑részletet tiszta PNG‑képpé alakítani. Ha problémába ütközöl, nézd át újra a „Gyakori kérdések” táblázatot vagy hagyj megjegyzést – jó kódolást!  
 
 ![HTML dokumentum PNG‑ként renderelve](images/create-html-doc.png "HTML dokumentum létrehozása")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.HTML for Pythonでライセンスを適用する方法
 url: /ja/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python のライセンス適用方法
 
 If you need to **ライセンスの適用方法** in Aspose.HTML for Python, this guide gives you a complete, ready‑to‑run solution. By the end of the first two sentences you’ll know exactly how to set license path so the library works without trial‑mode limitations.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.HTML を使用した .NET の従量課金ライセンスの適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose HTML を使用して HTML を PDF に変換する方法 – 非同期 Java ガイド](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

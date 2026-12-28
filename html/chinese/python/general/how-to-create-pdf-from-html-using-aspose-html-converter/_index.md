@@ -53,10 +53,6 @@ title: 如何使用 Aspose HTML Converter 将 HTML 转换为 PDF
 url: /zh/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML Converter 将 HTML 转换为 PDF
 
 如果您需要在 Python 项目中 **create PDF from HTML**，本指南将展示完整的操作流程。您将学习如何将 HTML 转换为 PDF、将 HTML 保存为 PDF，并使用 Aspose HTML Converter 库处理常见的边缘情况。
@@ -215,8 +211,3 @@ for filename in os.listdir(folder):
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

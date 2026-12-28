@@ -23,10 +23,6 @@ title: 如何在 Java 中加载 HTML – 完整的 Aspose.HTML 异步示例
 url: /zh/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中加载 HTML – 完整的 Aspose.HTML 异步示例
 
 是否曾经想过 **如何在 Java 程序中加载 HTML** 而不启动完整的浏览器？你并不是唯一有此困惑的人。许多开发者在需要在无头环境中评估一个小脚本——比如获取数据的 async 函数——时会碰壁。好消息是？使用 Aspose.HTML，你可以创建一个 `HTMLDocument`，将字符串喂给它，让嵌入的 JavaScript 运行至完成。
@@ -247,8 +243,3 @@ document.getWindow().setConsole(new Console() {
 动手尝试这些想法，你会快速体会到此方案的多样性。有什么新奇的尝试吗？在下方留言——我们很乐意听到开发者们的创新玩法。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

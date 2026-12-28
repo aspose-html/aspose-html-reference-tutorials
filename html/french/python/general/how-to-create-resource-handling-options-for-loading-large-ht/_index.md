@@ -67,10 +67,6 @@ title: Comment créer des options de gestion des ressources pour charger de gros
 url: /fr/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des options de gestion des ressources pour charger de gros documents HTML en Python
 
 Si vous devez **créer des options de gestion des ressources** pour un fichier HTML massif, ce tutoriel vous montre exactement comment procéder. Le chargement de gros documents HTML peut rapidement consommer de la mémoire ou atteindre les limites de récursion, mais en configurant les bonnes options, vous maintenez le processus stable et performant.
@@ -265,8 +261,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Créer du HTML à partir d’une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Créer un document HTML avec Aspose.HTML – Guide étape par étape](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

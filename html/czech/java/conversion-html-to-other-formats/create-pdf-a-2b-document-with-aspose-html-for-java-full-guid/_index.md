@@ -46,10 +46,6 @@ title: Vytvořte PDF/A-2b dokument pomocí Aspose HTML pro Java – kompletní p
 url: /cs/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF/A-2b dokumentu s Aspose HTML pro Java – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit PDF/A-2b dokument** z HTML faktury, ale nebyli jste si jisti, která knihovna vám zajistí soulad s archivními standardy? Nejste v tom sami. V mnoha regulovaných odvětvích – například finance, zdravotnictví nebo právní služby – není soulad s PDF/A‑2b volitelný; je to přísná požadavek.  
@@ -234,7 +230,6 @@ public class HtmlToPdfA2b {
         System.out.println("PDF/A‑2b
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -242,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Vytvořit PDF z HTML – nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Vytvořit PDF z HTML pomocí Aspose.HTML pro Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

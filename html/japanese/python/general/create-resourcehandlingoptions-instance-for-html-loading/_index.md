@@ -29,10 +29,6 @@ title: HTML 読み込み用の ResourceHandlingOptions インスタンスを作�
 url: /ja/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML ローディング用 ResourceHandlingOptions インスタンスの作成
 
 巨大な HTML ページがパーサーをクラッシュさせないように **ResourceHandlingOptions インスタンスを作成** する方法を考えたことはありませんか？ あなただけではありません—入れ子になったスクリプトやフレーム、インクルードを含む大規模なドキュメントは、シンプルなスクレイピングをすぐに悪夢に変えてしまいます。  
@@ -169,8 +165,3 @@ if __name__ == "__main__":
 - [C# で文字列から HTML を作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [.NET でストリームプロバイダーを作成 – Aspose.HTML を使用](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

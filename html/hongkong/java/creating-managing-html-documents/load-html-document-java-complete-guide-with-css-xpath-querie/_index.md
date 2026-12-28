@@ -43,10 +43,6 @@ title: 載入 HTML 文件（Java） – 完整指南，含 CSS 與 XPath 查詢
 url: /zh-hant/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 HTML 文件（Java） – 完整指南，包含 CSS 與 XPath 查詢
 
 你是否曾需要 **load HTML document java**，卻不確定哪個 API 能同時提供 CSS 選擇器的威力與 XPath 的彈性？你並不孤單。在許多專案——爬蟲、報表產生器或簡單的內容驗證器——取得可查詢的 DOM 往往是第一個大關卡。  
@@ -254,7 +250,6 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 
 ![Load HTML document Java example](/images/load-html-document-java.png "load html document java diagram")
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
@@ -262,8 +257,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [在 Aspose.HTML for Java 中從 URL 載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [在 Aspose.HTML for Java 中從串流載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

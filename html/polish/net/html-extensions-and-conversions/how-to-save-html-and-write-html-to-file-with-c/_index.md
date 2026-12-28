@@ -23,10 +23,6 @@ title: jak zapisać HTML i zapisać go do pliku w C#
 url: /pl/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zapisać html i zapisać html do pliku w C#
 
 Zastanawiałeś się kiedyś **jak zapisać html** z łańcucha znaków lub obiektu DOM, nie tracąc włosów? Nie jesteś jedyny. W wielu projektach desktopowych lub po stronie serwera musimy zachować dokument HTML, ewentualnie go zmodyfikować, a następnie przekazać do innego systemu. Dobre wieści? Poniższy fragment pokazuje czysty, wielokrotnego użytku sposób na **zapisanie html do pliku**, a także prowadzi Cię przez konwersję tego samego markupu do PDF.
@@ -241,8 +237,3 @@ Następnie możesz zbadać:
 Wypróbuj te pomysły, a zyskasz solidne podstawy do każdego przepływu automatyzacji dokumentów. Masz pytania lub trudny przypadek brzegowy? zostaw komentarz — miłego kodowania!  
 
 ![ilustracja jak zapisać html](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

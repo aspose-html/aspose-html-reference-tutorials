@@ -48,10 +48,6 @@ title: Külső képek letiltása a weboldal PNG-re renderelése közben Java-ban
 url: /hu/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső képek letiltása weboldal PNG-re renderelésekor Java-ban
 
 Volt már szükséged arra, hogy **letiltsd a külső képeket**, amikor egy weboldalt PNG-re renderelsz Java-ban? Lehet, hogy egy bélyegkép‑szolgáltatást építesz, amelynek el kell zárnia a nyilvános internetet, vagy egyszerűen csak biztosítani szeretnéd, hogy a konverzió során ne szivárogjanak ki harmadik fél képei. Bármelyik esetben a megfelelő helyen vagy.
@@ -262,8 +258,3 @@ Boldog kódolást, és ne felejtsd el megosztani a sikertörténeteidet a hozzá
 - [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hogyan renderelj HTML‑t PNG‑re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Hogyan szerkessz CSS‑t – Haladó külső CSS szerkesztés Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

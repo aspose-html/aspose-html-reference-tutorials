@@ -52,10 +52,6 @@ tags:
 title: "Cách chạy javascript trong java với CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy javascript trong java với CompletableFuture
 
 Running JavaScript inside a Java application used to mean blocking the UI thread or spawning an external Node process. Today you can **run javascript in java** safely and asynchronously with just a few lines of code. In this tutorial you’ll see how to create a sandboxed `ScriptEngine`, add a non‑blocking delay, and bridge the JavaScript promise to a Java `CompletableFuture`. By the end you’ll have a copy‑and‑paste template that works in any Java project, from desktop tools to micro‑services.
@@ -231,10 +227,3 @@ A: Có. Sử dụng `scriptEngine.put("myObject", javaObject)` trước khi đá
 - [Cách chạy Javascript bất đồng bộ bằng Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Kích hoạt thực thi script trong Java – Hướng dẫn đầy đủ Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Thực thi Javascript trong Java – Hướng dẫn đầy đủ về chạy Js từ](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

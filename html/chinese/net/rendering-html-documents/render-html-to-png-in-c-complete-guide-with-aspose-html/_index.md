@@ -22,10 +22,6 @@ title: 在 C# 中将 HTML 渲染为 PNG – Aspose.HTML 完整指南
 url: /zh/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PNG – 使用 Aspose.HTML 的完整指南
 
 是否曾需要 **render HTML to PNG**，但不确定哪个库能提供清晰的效果？你并不孤单——许多开发者在尝试为报告、缩略图或电子邮件预览截取实时网页时都会遇到这个难题。  
@@ -198,8 +194,3 @@ Aspose.HTML 会自动加载通过 `@font-face` 引用的网络字体。如果你
 - 将多个渲染合并为单个精灵图，用于 UI 资产流水线。  
 
 有问题或遇到困难？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

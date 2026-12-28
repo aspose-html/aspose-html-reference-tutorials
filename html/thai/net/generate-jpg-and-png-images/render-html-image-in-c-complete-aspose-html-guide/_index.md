@@ -22,10 +22,6 @@ title: เรนเดอร์รูปภาพ HTML ใน C# – คู่�
 url: /th/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์ภาพ HTML ใน C# – คู่มือ Aspose.Html ฉบับสมบูรณ์
 
 เคยต้อง **เรนเดอร์ภาพ HTML** จากส่วนของ markup แต่ไม่แน่ใจว่าจะเลือก API ไหนใช่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องแปลง HTML แบบไดนามิกเป็น PNG หรือ JPEG แบบเรียลไทม์ ข่าวดีคือ Aspose.Html ทำให้เรื่องนี้ง่ายดาย และคุณยังสามารถเชื่อมต่อ handler แบบกำหนดเองเพื่อควบคุมตำแหน่งที่เก็บทรัพยากรได้อีกด้วย
@@ -257,8 +253,3 @@ class Program
 หากเจอปัญหาหรือมีไอเดียปรับปรุงเพิ่มเติม อย่าลังเลที่จะคอมเมนต์ไว้ ขอให้สนุกกับการเขียนโค้ดและสนุกกับการแปลง HTML เป็นพิกเซล!
 
 ![Diagram showing render html image workflow](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

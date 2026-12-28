@@ -22,10 +22,6 @@ title: 'Java 멀티스레딩 튜토리얼: 고정 스레드 풀로 작업을 병
 url: /ko/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 멀티스레딩 튜토리얼 – 병렬 실행을 쉽게 만들기
 
 Java에서 **작업을 병렬로 실행**하면서 저수준 스레드 관리를 헤매고 싶지 않으신가요? 이 **java 멀티스레딩 튜토리얼**에서는 바로 그 방법을 알려드립니다: **고정 스레드 풀 java**를 사용하고, 각 스레드의 이름을 출력하며, 작업이 끝나면 **shutdown executorservice**를 깔끔하게 수행합니다.  
@@ -138,8 +134,3 @@ pool-1-thread-4 – Example D
 다음 단계는 무엇일까요? `HTMLDocument`를 직접 만든 HTTP 클라이언트로 교체해 보거나, 다양한 풀 크기를 실험해 보세요. 혹은 `CompletionService`를 도입해 작업이 끝나는 대로 결과를 수집하는 방법도 있습니다. 백프레셔 처리가 필요하면 `java.util.concurrent.Flow`를 탐색해 보는 것도 좋습니다.
 
 코딩을 즐기세요! 올바른 스레드 풀 전략만 있으면 동시성은 **케이크 한 조각**처럼 쉬워집니다. 질문이 있으면 언제든 댓글을 남겨 주세요—Java 동시성에 대해 언제든 이야기 나눌 준비가 되어 있습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Aspose.HTML के साथ HTML को ZIP में बदलें �
 url: /hi/net/html-extensions-and-conversions/convert-html-to-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML को ZIP में बदलें – पूर्ण C# गाइड
 
 क्या आपको कभी **HTML को ZIP में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि लिंक्ड इमेजेज़ को साथ कैसे रखें? आप अकेले नहीं हैं। कई वेब‑से‑डॉक्यूमेंट परिदृश्यों में आपके पास एक HTML स्निपेट होता है जो चित्रों, स्क्रिप्ट्स या स्टाइल्स को संदर्भित करता है, और आप एक एकल आर्काइव चाहते हैं जिसे आप भेज या संग्रहीत कर सकें।  
@@ -337,8 +333,3 @@ Aspose.HTML डिफ़ॉल्ट नेटवर्क सेटिंग्
 - [C# में HTML को सहेजने का तरीका – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java में ZIP फ़ाइल पढ़ें – Aspose.HTML मैसेज हैंडलर ट्यूटोरियल](/html/english/java/handling-zip-files/zip-archive-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,8 +38,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -50,10 +50,6 @@ tags:
 title: converteer html naar markdown met Python – html naar markdown bibliotheek
 url: /nl/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # converteer html naar markdown – volledige Python walkthrough
 
@@ -253,8 +249,3 @@ Voeg een `keep_tables`‑vlag toe aan de functiesignatuur en stel deze in op `Tr
 `markdownify` vertaalt automatisch `<strong>` → `**bold**` en `<em>` → `*italic*`. Als je alleen links en alinea’s wilt, worden die regels door ons filter verwijderd, maar je kunt het filter versoepelen om ze te behouden.
 
 ### 3. Is de conversie Unicode‑veilig?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

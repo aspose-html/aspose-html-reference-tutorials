@@ -63,10 +63,6 @@ url: /zh-hant/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read zip file java – Aspose.HTML 訊息處理器
 
 ## 介紹
@@ -215,11 +211,3 @@ A: 完全可以。它可與 Aspose.HTML 的網路堆疊整合，嵌入任何 Jav
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [How to remove files from zip with Aspose.HTML for Java](/html/java/handling-zip-files/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 C# 创建 PDF 文档 – 使用 Aspose 将 HTML 渲染为 PDF
 url: /zh/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF 文档 C# – 使用 Aspose 将 HTML 渲染为 PDF
 
 是否曾需要从动态 HTML 字符串 **create PDF document C#** 并且想知道为什么在 Linux 上文本看起来模糊？你并不是唯一感到困惑的人。好消息是 Aspose HTML 让 **render HTML to PDF** 变得轻而易举，并且通过几个额外选项，即使在无头服务器上也能获得锐利的字形。
@@ -223,8 +219,3 @@ return File(pdfBytes, "application/pdf", "report.pdf");
 - 将此转换与后台作业队列（例如 Hangfire）结合，以按需生成 PDF。
 
 祝编码愉快，愿您的 PDF 永远保持清晰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

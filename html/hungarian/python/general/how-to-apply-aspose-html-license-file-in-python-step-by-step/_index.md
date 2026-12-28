@@ -61,10 +61,6 @@ title: Hogyan alkalmazzuk az Aspose.HTML licencfájlt Pythonban – lépésről 
 url: /hu/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzuk az Aspose.HTML licencfájlt Pythonban – lépésről‑lépésre útmutató
 
 Ha **alkalmazni szeretnél egy Aspose.HTML licencfájlt** egy Python projektben, ez az útmutató megmutatja a pontos kódot, amire szükséged van. Akár web‑kaparó eszközt építesz, akár HTML jelentéseket generálsz, a licenc helyes betöltése feloldja a teljes funkciókészletet a kiértékelési vízjelek nélkül.
@@ -220,7 +216,6 @@ Innen tovább felfedezheted az Aspose.HTML fejlettebb funkcióit, mint a DOM man
 
 *Készen állsz a mélyebb merülésre? Nézd meg a következő tutorialokat: “Aspose.HTML HTML to PDF conversion in Python” és “Manipulating DOM with Aspose.HTML for Python”.*
 
-
 ## Mit érdemes még megtanulnod?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -228,8 +223,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

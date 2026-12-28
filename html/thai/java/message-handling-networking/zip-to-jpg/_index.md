@@ -60,10 +60,6 @@ url: /th/java/message-handling-networking/zip-to-jpg/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง ZIP เป็น JPG ด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -231,14 +227,8 @@ A: คุณสามารถเยี่ยมชม [Aspose support forum](ht
 **ทดสอบด้วย:** Aspose.HTML for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างภาพ JPG ด้วย ImageDevice ใน .NET ด้วย Aspose.HTML](/html/net/generate-jpg-and-png-images/generate-jpg-images-by-imagedevice/)
 - [แปลง HTML เป็น JPEG ใน .NET ด้วย Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-jpeg/)
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ Html เป็น Png คู่มือขั้นตอนโดยขั้นตอน](/html/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

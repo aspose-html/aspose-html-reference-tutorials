@@ -22,10 +22,6 @@ title: キャンバステキストの作成 – 画像上にテキストを描�
 url: /ja/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # キャンバステキストの作成 – 完全レンダリングガイド
 
 **キャンバステキストを作成**したいけど、すべてのプラットフォームでくっきりしたグリフを得る方法が分からない…ということはありませんか？ あなたは一人ではありません。HTML を画像に変換したときに、Linux でテキストがぼやけて見えるという壁にぶつかる開発者は多いです。
@@ -226,8 +222,3 @@ class Program
 ---  
 
 *Image illustrating a canvas with crisp text (alt text: “create canvas text example showing hinted rendering on Linux”).*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

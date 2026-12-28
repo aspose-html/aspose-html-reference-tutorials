@@ -22,10 +22,6 @@ title: كيفية تعيين DPI – تحويل HTML إلى PNG باستخدام
 url: /ar/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط DPI – تحويل HTML إلى PNG باستخدام AsposeHTML
 
 هل تساءلت يومًا **كيف يتم ضبط DPI** لصورة تشبه لقطة شاشة تم إنشاؤها من صفحة ويب؟ ربما تحتاج إلى صورة PNG بدقة 300 DPI للطباعة، أو صورة مصغرة منخفضة الدقة لتطبيق هاتف محمول. في كلتا الحالتين، الحيلة هي إخبار محرك العرض ما هو DPI المنطقي الذي تريده، ثم تركه يقوم بالعمل الشاق.  
@@ -217,8 +213,3 @@ public class RenderHtmlToPng {
 من هنا يمكنك تجربة قيم DPI مختلفة، أو نوافذ عرض أكبر، أو حتى معالجة مجموعة من عناوين URL دفعة واحدة. هل تريد تحويل موقع كامل إلى صور PNG مصغرة؟ فقط كرّر حلقة عبر مصفوفة من عناوين URL وأعد استخدام نفس تكوين sandbox.
 
 نتمنى لك عرضًا موفقًا، ولتكن لقطات الشاشة دائمًا ذات دقة بكسلية مثالية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

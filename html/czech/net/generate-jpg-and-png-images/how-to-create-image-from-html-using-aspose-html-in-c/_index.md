@@ -36,10 +36,6 @@ title: Jak vytvořit obrázek z HTML pomocí Aspose.HTML v C#
 url: /cs/net/generate-jpg-and-png-images/how-to-create-image-from-html-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek z HTML pomocí Aspose.HTML v C#
 
 Pokud potřebujete **vytvořit obrázek z HTML** v .NET aplikaci, tento průvodce vám ukáže přesné kroky s Aspose.HTML. Naučíte se, jak **renderovat HTML do obrázku**, vybrat PNG jako výstupní formát a řídit rozměry výstupu, aby obrázek vypadal přesně tak, jak očekáváte.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML na obrázek – renderování HTML do PNG v C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Vytvořit PNG z HTML s Aspose.Html – krok za krokem](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Ανάκτηση της τιμής εμφάνισης στοιχείου 
 url: /el/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Τιμής Εμφάνισης Στοιχείου σε Java – Οδηγός Sandbox Aspose HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **get element display value** από μια ζωντανή σελίδα HTML ενώ προσποιείστε ότι βρίσκεστε σε τηλέφωνο; Δεν είστε μόνοι. Σε πολλές περιπτώσεις δοκιμών ή αυτοματοποίησης χρειάζεται να γνωρίζετε αν μια γραμμή πλοήγησης είναι κρυφή, εμφανιζόμενη ή εναλλασσόμενη από ερωτήματα CSS media. Αυτό το tutorial σας καθοδηγεί ακριβώς σε αυτό—χρησιμοποιώντας τη λειτουργία sandbox του Aspose.HTML for Java για να φορτώσετε ένα έγγραφο HTML, να διαμορφώσετε έναν user agent παρόμοιο με κινητό, να κάνετε query ένα στοιχείο με selector, και τελικά να διαβάσετε το υπολογισμένο του στυλ.
@@ -231,8 +227,3 @@ public class CustomSandboxDemo {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

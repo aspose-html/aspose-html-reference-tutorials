@@ -73,10 +73,6 @@ title: Aspose HTML을 PDF로 변환할 때 안티앨리어싱을 활성화하는
 url: /ko/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF 변환에서 안티앨리어싱 활성화 방법 (C#)
 
 Linux 서버나 고‑DPI 워크스테이션에서 **HTML을 PDF로 변환**할 때 **안티앨리어싱을 활성화하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 실제 프로젝트에서 기본 텍스트가 울퉁불퉁하게 보이며, 특히 최신 디스플레이에서 출력물을 볼 때 그렇습니다.  
@@ -270,8 +266,3 @@ class MyResourceHandler : ResourceHandler
 - [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java에서 HTML‑to‑PDF용 폰트 설정 – Aspose.HTML 사용](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

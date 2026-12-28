@@ -24,10 +24,6 @@ title: aspose html para pdf em Java – Adicionar margens de página e PDF/A‑2
 url: /pt/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf em Java – Adicionar Margens de Página & PDF/A‑2b
 
 Já precisou de **aspose html to pdf** mas também precisava garantir conformidade de nível de arquivamento PDF/A‑2b e margens uniformes? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao transformar conteúdo web em PDFs estáveis a longo prazo.
@@ -196,8 +192,3 @@ Agora que você dominou **aspose html to pdf** com margens personalizadas e conf
 ### Conclusão
 
 Percorremos uma solução completa e autônoma para **aspose html to pdf** em Java, cobrindo **add page margins pdf**, **set pdf page margins** e **convert html to pdfa**. Agora você tem uma classe executável, uma compreensão clara do porquê de cada configuração ser importante e um conjunto de dicas de boas práticas para manter seu código
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

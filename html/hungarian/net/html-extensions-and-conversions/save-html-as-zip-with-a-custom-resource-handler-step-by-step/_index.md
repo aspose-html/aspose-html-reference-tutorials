@@ -24,10 +24,6 @@ title: HTML mentése ZIP-fájlba egy egyedi erőforráskezelővel – lépésrő
 url: /hu/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html mentése zip‑ként – Teljes útmutató
 
 Valaha szükséged volt már **save html as zip**‑re, hogy egy teljes oldalt a képeivel, CSS‑ével és scriptjeivel egy rendezett csomagban küldhess? Talán egy crawler‑t építesz, amely cikkeket archivál, vagy egyszerűen csak egy gyors “download html as zip” gombot szeretnél a felhasználóidnak. Mindegy, valószínűleg azon tűnődsz, hogyan csináld anélkül, hogy millió sor fájl‑IO kódot írnál.
@@ -233,8 +229,3 @@ Nyugodtan kísérletezz – tárold a streameket lemezen, felhőben vagy akár a
 *Kép alternatív szövege:* **html mentése zip munkafolyamat diagram**
 
 Ha hasznosnak találtad ezt a tutorialt, hagyj egy megjegyzést, oszd meg egy kollégával, vagy csillagozd a repót, ahol a segédszkripteket tárolod. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

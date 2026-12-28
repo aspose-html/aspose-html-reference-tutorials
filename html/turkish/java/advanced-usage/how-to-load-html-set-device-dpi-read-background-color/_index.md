@@ -82,10 +82,6 @@ title: Java'da HTML'yi PDF'ye dönüştürme ve arka plan rengini okuma
 url: /tr/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Java'da PDF'ye Dönüştürme ve Arka Plan Rengini Okuma
 
 Java'da **HTML'yi PDF'ye dönüştürmek** ve aynı zamanda programlı olarak CSS değerlerini incelemek istiyorsanız doğru yerdesiniz. Bu öğreticide, bir HTML dosyasını Aspose.HTML ile nasıl yükleyeceğinizi, belirli bir cihaz DPI'sını taklit edeceğinizi, sanal ekran boyutunu tanımlayacağınızı ve sonunda herhangi bir öğenin hesaplanmış arka plan rengini okuyacağınızı göstereceğiz—PDF oluşturma, ekran görüntüsü otomasyonu veya UI testi için mükemmeldir. Sonunda, tam arka plan rengi değerini yazdıran çalıştırmaya hazır bir Java kod parçacığına sahip olacaksınız.
@@ -265,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [HTML'yi Java'da PDF'ye Dönüştürme - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java'da Html'yi Pdf'ye Dönüştürme - Pdf Sayfa Boyutu Çözünürlüğünü Ayarlama](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML'yi PDF'ye Java – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

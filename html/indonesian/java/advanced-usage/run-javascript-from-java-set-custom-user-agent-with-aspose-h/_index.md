@@ -22,10 +22,6 @@ title: Jalankan JavaScript dari Java – Atur User-Agent Kustom dengan Aspose.HT
 url: /id/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan JavaScript dari Java – Atur User-Agent Kustom dengan Aspose.HTML
 
 Pernah membutuhkan untuk **menjalankan JavaScript dari Java** sambil berpura-pura menjadi browser sungguhan? Mungkin Anda sedang melakukan scraping pada situs yang memblokir agen tidak dikenal, atau Anda hanya ingin menguji skrip tanpa membuka Chrome. Dalam tutorial ini kami akan menunjukkan secara tepat cara melakukannya, dan kami juga akan membahas **cara mengatur user-agent** sehingga server remote mengira Anda menggunakan browser desktop biasa.
@@ -256,8 +252,3 @@ Setiap topik ini dibangun di atas fondasi yang telah kami buat di sini: **run ja
 ## ## Kesimpulan
 
 Kami telah melewati contoh lengkap yang dapat dijalankan yang menunjukkan cara **menjalankan JavaScript dari Java**, mengatur user‑agent kustom, dan sepenuhnya **mengonfigurasi pengaturan jendela** untuk **simulate browser java**. Pendekatannya ringan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

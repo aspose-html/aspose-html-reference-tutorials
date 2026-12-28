@@ -56,10 +56,6 @@ title: Cara Membatasi Sumber Daya di Aspose.HTML Python
 url: /id/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membatasi Sumber Daya di Aspose.HTML Python
 
 Pernah bertanya-tanya **bagaimana cara membatasi sumber daya** saat memuat file HTML raksasa? Anda tidak sendirian. Ketika sebuah halaman menampung puluhan gambar, skrip, dan stylesheet, loader default dapat menghabiskan memori lebih cepat daripada anak kecil yang makan permen. Kabar baiknya? Aspose.HTML memberi Anda kontrol yang sangat detail, dan panduan ini menunjukkan **bagaimana cara membatasi sumber daya** langkah demi langkah.
@@ -200,8 +196,3 @@ Dalam tutorial ini kami membahas **bagaimana cara membatasi sumber daya** saat m
 - [Cara Mengatur Timeout – Mengelola Timeout Jaringan di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/network-timeout/)
 - [Cara Mengatur Timeout di Layanan Runtime Aspose.HTML untuk Java](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Cara Mengatur Charset di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

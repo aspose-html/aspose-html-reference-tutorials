@@ -23,10 +23,6 @@ title: Criar PDF a partir de HTML em Java – Guia de Conversão em Lote Paralel
 url: /pt/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de HTML – Conversão em Lote Paralela com Java
 
 Já precisou **criar PDF a partir de HTML** e se sentiu preso tentando lidar com dezenas de arquivos um a um? Você não está sozinho. Em muitos projetos—geradores de faturas, arquivadores de sites estáticos ou pipelines automatizados de relatórios—transformar uma pilha de páginas HTML em PDFs é uma tarefa diária.  
@@ -249,8 +245,3 @@ Lembre‑se, as ideias centrais—**convert html to pdf**, **how to use threadpo
 Pronto para o próximo passo? Experimente adicionar `PdfSaveOptions` personalizados, teste a varredura dinâmica de diretórios ou integre este trecho em um microserviço Spring Boot que aceita uploads de HTML via REST. O céu é o limite, e agora você tem uma base sólida para construir.
 
 Feliz codificação, e que seus PDFs sempre renderizem perfeitamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

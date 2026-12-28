@@ -23,10 +23,6 @@ title: java 11 httpclient authenticator – الدليل الكامل للطلب
 url: /ar/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – دليل كامل للطلبات الآمنة
 
 هل احتجت إلى **java 11 httpclient authenticator** لسحب البيانات من API محمية؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يتحول طلب GET بسيط إلى 401 لأن الخادم يتوقع Basic Auth. في هذا الدرس سنوضح لك **how to set basic auth java** باستخدام `HttpClient` الحديث المدمج مع Java 11، وسنربطه بـ Aspose.HTML لتتمكن من تحميل مستندات HTML عن بُعد بسهولة.
@@ -219,8 +215,3 @@ return new PasswordAuthentication(user, token.toCharArray());
 - تنفيذ منطق تجديد الرموز للوصول إلى نقاط النهاية المحمية بـ OAuth.
 
 جرّبه، عدّل بيانات الاعتماد، وشاهد كيف يتواصل كود Java 11 الخاص بك بسهولة مع الخدمات المؤمنة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

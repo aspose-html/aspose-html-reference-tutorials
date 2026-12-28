@@ -74,10 +74,6 @@ title: Cách bật khử răng cưa khi chuyển đổi HTML sang PNG – Hướ
 url: /vi/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Bật Antialiasing Khi Render HTML sang PNG – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách bật antialiasing** khi render HTML sang PNG chưa? Có thể bạn đã thử chụp nhanh màn hình và văn bản trông bị răng cưa, hoặc các đường nét hơi thô ở các góc. Đó là một vấn đề phổ biến, đặc biệt khi bạn cần đồ họa sắc nét cho báo cáo hoặc tài liệu marketing. Trong tutorial này, chúng ta sẽ đi qua một cách sạch sẽ, sẵn sàng cho môi trường production để **render HTML sang PNG** với các cạnh mượt, kích thước tùy chỉnh, và một dòng lệnh lưu file.
@@ -281,7 +277,6 @@ Nếu gặp bất kỳ vấn đề nào hoặc có ý tưởng mở rộng, hãy
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "Cách bật antialiasing khi render HTML sang PNG")
 
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -289,8 +284,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Sử Dụng Aspose Để Render HTML Sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cách Render HTML Sang PNG Với Aspose – Hướng Dẫn Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML sang PNG Java - Chuyển Đổi HTML Sang PNG Với Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

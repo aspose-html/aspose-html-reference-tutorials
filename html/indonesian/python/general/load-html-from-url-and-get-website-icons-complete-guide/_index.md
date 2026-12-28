@@ -31,10 +31,6 @@ title: Muat HTML dari URL dan Dapatkan Ikon Situs Web – Panduan Lengkap
 url: /id/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat HTML dari URL dan Dapatkan Ikon Situs Web – Panduan Lengkap
 
 Pernahkah Anda perlu **load HTML from URL** hanya untuk mengambil logo kecil sebuah situs? Anda tidak sendirian. Baik Anda sedang membangun manajer bookmark, dasbor SEO, atau hanya proyek hobi pribadi, mendapatkan ikon situs web adalah bagian kecil namun penting dari puzzle.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Tangani Peristiwa Muat Dokumen di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

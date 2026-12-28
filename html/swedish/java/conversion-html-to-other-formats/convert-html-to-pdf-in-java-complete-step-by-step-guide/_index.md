@@ -75,10 +75,6 @@ title: Hur man konverterar HTML till PDF med anpassad PDF-sidstorlek i Java
 url: /sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så konverterar du HTML till PDF med anpassad PDF-sidstorlek i Java
 
 Har du någonsin behövt **konvertera HTML till PDF med en anpassad PDF-sidstorlek** men varit osäker på vilket bibliotek som ger ett rent, utskriftsklart resultat? Du är inte ensam. Många Java‑utvecklare stirrar på en webbläsarrenderad sida och undrar hur man omvandlar den markupen till ett portabelt dokument utan att förlora CSS‑styling.  
@@ -295,11 +291,3 @@ A: Ja, skicka den fjärr‑URL:en som källa‑`URI` till `Converter.convert`; b
 - [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/java/configuring-environment/)
 - [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

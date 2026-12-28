@@ -57,10 +57,6 @@ title: Jak zapisać pliki SVG ze strony HTML – przewodnik krok po kroku
 url: /pl/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać pliki SVG z strony HTML – przewodnik krok po kroku
 
 Jeśli potrzebujesz **how to save svg** z strony internetowej, ten samouczek pokaże Ci dokładnie, jak to zrobić. Nauczysz się konwertować HTML do SVG, wyodrębniać SVG z HTML oraz eksportować SVG ze strony internetowej przy użyciu małego programu w Pythonie.
@@ -254,8 +250,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Zapisz dokument SVG w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Jak konwertować SVG do XPS przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

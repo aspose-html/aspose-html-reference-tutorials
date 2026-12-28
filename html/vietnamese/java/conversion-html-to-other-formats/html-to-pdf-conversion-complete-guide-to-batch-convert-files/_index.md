@@ -25,10 +25,6 @@ title: Chuyển đổi HTML sang PDF – Hướng dẫn đầy đủ để chuy�
 url: /vi/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi html sang pdf – Hướng dẫn chuyển đổi hàng loạt đầy đủ tính năng
 
 Bạn đã bao giờ cần **chuyển đổi html sang pdf** cho hàng chục tệp và tự hỏi liệu có phải chạy một tiến trình riêng cho mỗi tệp không? Đó là một vấn đề phổ biến, đặc biệt khi cùng dự án còn yêu cầu chuyển đổi đồ họa SVG sang ảnh PNG hoặc chuyển đổi sách điện tử sang tài liệu Word. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách chuyển đổi hàng loạt** một tập hợp tài liệu hỗn hợp bằng một chương trình Java sạch sẽ.
@@ -252,8 +248,3 @@ Bạn đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trường sả
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm watermark vào PDF, nén đầu ra PNG, hoặc tích hợp batch này vào microservice Spring Boot. Mẫu thiết kế này có thể mở rộng — chỉ cần tiếp tục xếp hàng các công việc và để engine batch thực hiện phần còn lại.
 
 Nếu gặp khó khăn hoặc có ý tưởng cải tiến, đừng ngần ngại để lại bình luận bên dưới. Chúc bạn coding vui vẻ và tận hưởng sự đơn giản của batch conversion!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

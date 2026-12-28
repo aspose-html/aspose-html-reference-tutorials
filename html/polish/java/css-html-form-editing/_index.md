@@ -7,10 +7,6 @@ weight: 21
 url: /pl/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edycja formularzy CSS i HTML za pomocą Aspose.HTML dla Java
 
 ## Wstęp
@@ -48,12 +44,6 @@ Dowiedz się, jak w Javie wczytywać dokumenty HTML, używać selektorów CSS i 
 
 ### [Pobierz obliczony styl w Javie – wyodrębnij kolor tła z HTML](./get-computed-style-java-extract-background-color-from-html/)
 Dowiedz się, jak w Javie uzyskać obliczone style elementu i wyodrębnić kolor tła z kodu HTML przy użyciu Aspose.HTML.
-
-
-
-
-
-
 
 ### [Pobieranie obliczonego stylu elementu w Javie – Kompletny przewodnik krok po kroku](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Dowiedz się, jak w Javie uzyskać obliczony styl elementu przy użyciu Aspose.HTML, krok po kroku.
@@ -131,10 +121,3 @@ Dowiedz się, jak pobrać style CSS z elementu HTML w Javie, korzystając z Aspo
 
 ### [Jak odczytać CSS i wyodrębnić kolor tła z pliku HTML w Javie](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Jak odczytać CSS w Javie i wyodrębnić kolor tła z elementu. Dowiedz się, jak parsować plik HTML, pobrać styl elementu i odczytać kolor tła.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,11 +26,6 @@ title: Hogyan ágyazzunk be betűtípusokat PDF-be az Aspose HTML használatáva
 url: /hu/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat PDF-be az Aspose HTML használatával – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat** egy PDF-be anélkül, hogy a layout megsérülne? Nem vagy egyedül – a fejlesztők gyakran kérdezik ezt, amikor megbízható, archiválásra kész PDF-re van szükségük. A jó hír, hogy az Aspose.HTML meglepően egyszerűvé teszi, és mindezt megteheted, miközben **convert epub to pdf** egy lépésben.
@@ -194,8 +189,3 @@ Futtasd a programot, nyisd meg a keletkezett PDF‑et, és minden betűtípust b
 - Alkalmazd ugyanazt a mintát más **aspose html conversion** feladatokra.
 
 Készen állsz a következő lépésre? Próbálj meg egy kötegelt EPUB‑konverziót, adj hozzá egyedi vízjelet, vagy kísérletezz PDF/A‑2 megfelelőséggel. Az Aspose.HTML API elég rugalmas ahhoz, hogy mindezt kezelje, és most már a kezedben van egy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

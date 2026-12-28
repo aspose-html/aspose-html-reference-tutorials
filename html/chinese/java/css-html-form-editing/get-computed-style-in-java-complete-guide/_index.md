@@ -21,10 +21,6 @@ title: 在 Java 中获取计算样式——完整指南
 url: /zh/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中获取计算样式 – 完整指南
 
 是否曾需要 **get computed style**（获取计算样式）但不确定该调用哪个 API？你并非唯一遇到此问题的人——许多 Java 开发者在处理动态 HTML 时都会碰到这个难题。  
@@ -205,8 +201,3 @@ Computed background-color: rgb(255, 102, 0)
 随意尝试——更换选择器、修改 CSS，或将结果接入更大的处理流水线。该 API 足够灵活，既适用于快速脚本，也适用于完整的应用程序。
 
 祝编码愉快，愿你的样式始终正确计算！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Создание HTML‑документа и рендеринг HTML в 
 url: /ru/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа и рендеринг HTML в PNG – Полное руководство на C#
 
 Когда‑нибудь нужно **создать html‑документ** программно, а затем превратить его в изображение, которое можно вставить в отчёт? Вы не одиноки. Во многих дашбордах, email‑рассылках или автоматизированных тестовых конвейерах разработчики вынуждены **render html to png** «на лету».  
@@ -226,8 +222,3 @@ namespace HtmlToPngDemo
 Попробуйте, измените размеры, замените разметку и посмотрите, как легко превратить любой HTML‑фрагмент в чёткое PNG‑изображение. Если возникнут проблемы, обратитесь к таблице «Common Questions» или оставьте комментарий — happy coding!  
 
 ![создать html документ, отрендеренный как PNG](images/create-html-doc.png "создать html документ, отрендеренный как PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

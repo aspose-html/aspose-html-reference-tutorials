@@ -37,10 +37,6 @@ schemas:
       evaluation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Filter Messages Using Aspose.HTML for Java
 
 ## Introduction
@@ -122,15 +118,8 @@ A: A commercial Aspose.HTML for Java license is required for deployment beyond e
 **Tested With:** Aspose.HTML for Java 23.12 (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to create custom schema handler with Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/java/data-handling-stream-management/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

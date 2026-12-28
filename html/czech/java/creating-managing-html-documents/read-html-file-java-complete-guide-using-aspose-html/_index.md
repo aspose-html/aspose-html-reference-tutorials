@@ -49,10 +49,6 @@ title: Čtení HTML souboru v Javě – Kompletní průvodce s použitím Aspose
 url: /cs/java/creating-managing-html-documents/read-html-file-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení HTML souboru v Javě – Kompletní průvodce s Aspose.HTML
 
 Už jste se někdy zamýšleli, jak **read HTML file Java** a získat konkrétní odkazy, aniž byste museli psát vlastní parser? Nejste v tom sami. V mnoha reálných projektech – například webové crawlery, SEO nástroje nebo automatizované testování – je každodenní potřebou načíst HTML dokument a dotazovat se na jeho elementy.  
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

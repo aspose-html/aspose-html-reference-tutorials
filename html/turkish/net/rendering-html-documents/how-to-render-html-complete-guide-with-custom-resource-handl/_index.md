@@ -24,10 +24,6 @@ title: HTML Nasıl Render Edilir – Özel Kaynak İşleyicili Tam Kılavuz
 url: /tr/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Nasıl Render Edilir – Özel Kaynak İşleyici ile Tam Kılavuz
 
 Kendiniz bir tarayıcı motoru ile uğraşmadan **HTML nasıl render edilir** bir bitmap'e dönüştürmeyi hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, e-postalar, raporlar veya küçük resimler için dinamik bir sayfanın hızlı bir ekran görüntüsüne ihtiyaç duyduğunda bir engelle karşılaşıyor. İyi haber? Aspose.HTML ile herhangi bir HTML dizesini bir görüntüye dönüştürebilirsiniz—UI yok, headless Chrome yok, sadece saf C# kodu.
@@ -223,8 +219,3 @@ pdf.Save("output.pdf");
 Bir sonraki adıma hazır mısınız? PNG çıktısını JPEG ile değiştirin, farklı sayfa boyutlarıyla deney yapın veya işleyiciyi bir önbellek katmanına bağlayarak tekrar eden renderları anında yapın. Her kaynağı kendiniz kontrol ettiğinizde sınır yoktur.
 
 Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz mu var? Aşağıya bir yorum bırakın, iyi renderlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

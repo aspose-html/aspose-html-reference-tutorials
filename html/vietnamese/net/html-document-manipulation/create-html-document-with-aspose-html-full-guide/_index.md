@@ -47,10 +47,6 @@ title: Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn đầy đủ
 url: /vi/net/html-document-manipulation/create-html-document-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu HTML với Aspose.HTML – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **create HTML document** từ mã C# và tự hỏi tại sao các ví dụ luôn trông chưa hoàn thiện? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp sạch sẽ, từ đầu đến cuối, cho thấy chính xác **how to style text**, cách **append element to body**, và cách **set paragraph font** bằng Aspose.HTML. Khi kết thúc, bạn sẽ có một đoạn mã sẵn sàng chạy mà có thể chèn vào bất kỳ dự án .NET nào.
@@ -240,8 +236,3 @@ Chúc lập trình vui vẻ! 🚀
 - [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Thêm phần tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Tạo tài liệu HTML với văn bản có kiểu và xuất ra PDF – Hướng dẫn đầy đủ](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

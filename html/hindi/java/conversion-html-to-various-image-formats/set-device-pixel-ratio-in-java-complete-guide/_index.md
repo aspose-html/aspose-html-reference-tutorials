@@ -24,10 +24,6 @@ title: जावा में डिवाइस पिक्सेल अनु
 url: /hi/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में डिवाइस पिक्सेल रेशियो सेट करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि जावा से वेब पेज रेंडर करते समय **set device pixel ratio** कैसे सेट किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को हाई‑DPI मोबाइल स्क्रीन का अनुकरण करना पड़ता है ताकि स्क्रीनशॉट साफ़ दिखें, विशेषकर जब वे बाद में रिपोर्ट या मार्केटिंग एसेट्स के लिए **save html as image** करते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से इसे दिखाएंगे—और साथ ही आपको **set custom user agent**, **get page title java**, और Aspose.HTML का उपयोग करके **convert html to png** कैसे करना है, भी बताएँगे।
@@ -210,8 +206,3 @@ public class SandboxDemo {
 यदि आपको यह गाइड उपयोगी लगा, तो **PDF generation with Aspose.HTML**, **headless Chrome alternatives**, या **batch rendering of multiple URLs** जैसे संबंधित विषयों को एक्सप्लोर करें। हैप्पी कोडिंग, और आपके स्क्रीनशॉट हमेशा तेज़‑धार हों!
 
 ![जावा सैंडबॉक्स में डिवाइस पिक्सेल रेशियो सेट करें](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

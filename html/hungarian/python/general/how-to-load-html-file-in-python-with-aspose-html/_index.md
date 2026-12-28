@@ -56,10 +56,6 @@ title: Hogyan töltsünk be HTML fájlt Pythonban az Aspose.HTML segítségével
 url: /hu/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML fájlt Pythonban az Aspose.HTML segítségével
 
 Ha **load HTML file python**-ra van szükséged, és a DOM-mal szeretnél dolgozni, ez a bemutató a teljes munkafolyamatot mutatja be. Megmutatjuk, hogyan importáld az Aspose.HTML könyvtárat, tölts be egy HTML fájlt, manipuláld a DOM-ot elemek hozzáadásával, és végül **convert HTML to PDF**-t hajts végre — mindezt tiszta, futtatható kóddal.
@@ -195,8 +191,3 @@ Boldog kódolást!
 - [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/english/)
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML konvertálása PDF-be Java-ban – Az Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

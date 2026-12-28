@@ -48,10 +48,6 @@ title: كيفية تحويل HTML إلى Markdown واستخراج الرواب�
 url: /ar/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى Markdown واستخراج الروابط في Python
 
 إذا كنت بحاجة إلى **تحويل HTML إلى Markdown**، فإن هذا الدليل يقدم لك حلاً كاملاً جاهزًا للتنفيذ. ستتعرف على كيفية استخراج الروابط من HTML، اختيار مُنسق Markdown بنكهة GitLab، وحفظ النتيجة ببضع أسطر من الشيفرة فقط.
@@ -234,8 +230,3 @@ python convert_html_to_markdown.py
 - [تحويل HTML إلى Markdown Python – استخراج الروابط والفقرات](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [تحويل HTML إلى Markdown في Python – دليل بنكهة GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [تحويل HTML إلى Markdown مع Python – دليل كامل](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

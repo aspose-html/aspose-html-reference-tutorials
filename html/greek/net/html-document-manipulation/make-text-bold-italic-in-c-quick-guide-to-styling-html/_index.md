@@ -26,10 +26,6 @@ title: Κάντε το κείμενο έντονο και πλάγιο σε C# �
 url: /el/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κάντε το Κείμενο Έντονο Πλάγιο σε C# – Σύντομος Οδηγός για Στυλιζάρισμα HTML
 
 Έχετε χρειαστεί ποτέ να **κάνετε το κείμενο έντονο πλάγιο** σε ένα αρχείο HTML από μια εφαρμογή C#; Δεν είστε μόνοι· είναι ένα συχνό αίτημα όταν δημιουργείτε αναφορές, email ή δυναμικά αποσπάσματα web. Τα καλά νέα; Μπορείτε να το πετύχετε με λίγες μόνο γραμμές χρησιμοποιώντας το Aspose.HTML.
@@ -225,8 +221,3 @@ firstParagraph.Style.TextDecoration = TextDecoration.Underline;
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

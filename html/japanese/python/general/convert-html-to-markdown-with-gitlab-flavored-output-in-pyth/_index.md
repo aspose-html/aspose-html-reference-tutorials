@@ -54,10 +54,6 @@ title: PythonでGitLabフレーバー出力のHTMLをMarkdownに変換する
 url: /ja/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で GitLab 風マークダウン出力に HTML を変換する
 
 HTML を **マークダウンに変換** したい場合、このガイドはすぐに実行できる完全なソリューションを示します。大規模な静的サイトのドキュメント化や単一記事のエクスポートに関わらず、以下の例は膨大なページを処理し、GitLab 風マークダウン構文を適用し、ワンコールで結果を保存します。
@@ -236,8 +232,3 @@ if __name__ == "__main__":
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

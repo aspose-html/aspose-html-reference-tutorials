@@ -25,10 +25,6 @@ title: docx konvertálása png-re – zip archívum létrehozása C# útmutató
 url: /hu/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx konvertálása png-re – zip archívum létrehozása C# tutorial
 
 Valaha szükséged volt **convert docx to png**-re, és egyben a eredeti fájlt ZIP archívumba csomagolni? Nem vagy egyedül. Sok fejlesztő találkozik ezzel a helyzettel, amikor dokumentum‑feldolgozó szolgáltatásokat épít webalkalmazásokhoz, CI csővezetékekhez vagy Linux‑alapú mikroszolgáltatásokhoz.  
@@ -195,8 +191,3 @@ Ha a konzol listázza az `input.docx`‑t és a PNG mérete nem nulla, akkor sik
 - **Több oldal:** Ciklus `for (int i = 0; i < doc.PageCount; i++)` és nevezd el minden PNG‑t `output_page_{i}.png`‑nek.  
 - **Különböző képformátumok:** Cseréld ki a `ImageFormat.Jpeg` vagy `ImageFormat.Bmp`‑t a `RenderToStream`‑ben.  
 - **Jelszóval védett ZIP:** Használd a `System.IO.Compression.ZipArchive`‑t with
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Obtener título HTML Java – Renderizar página en sandbox con ancho de 
 url: /es/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener título HTML Java – Renderizar página en Sandbox con ancho de pantalla
 
 ¿Alguna vez necesitaste **get HTML title java** pero no estabas seguro de cómo evitar sorpresas de red o renderizado inconsistente? No estás solo. En muchos proyectos de automatización el título de la página es el primer dato que buscas, sin embargo obtenerlo de forma fiable puede ser un dolor de cabeza—especialmente cuando la página depende de un tamaño de viewport específico.  
@@ -171,8 +167,3 @@ Hemos demostrado cómo **get HTML title java** de forma fiable creando un sandbo
 Pruébalo, ajusta las dimensiones de pantalla y observa cómo cambian los títulos entre puntos de quiebre. Cuando te sientas cómodo, extiende el patrón para extraer meta descripciones, etiquetas Open Graph o incluso fragmentos completos del DOM. ¡Feliz codificación, y que tus títulos siempre sean precisos! 
 
 ![Ejemplo de salida de Get HTML title Java](https://example.com/images/get-html-title-java.png "Get HTML title Java – salida de consola mostrando el título extraído")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

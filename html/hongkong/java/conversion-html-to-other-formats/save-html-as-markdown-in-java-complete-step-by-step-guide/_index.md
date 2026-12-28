@@ -20,10 +20,6 @@ title: 在 Java 中將 HTML 另存為 Markdown – 完整逐步指南
 url: /zh-hant/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 HTML 保存為 Markdown – 完整步驟指南
 
 有沒有想過如何在不抓狂的情況下 **save HTML as markdown**？你並不孤單。許多 Java 開發者在需要為靜態網站生成器或文件管道 *export html to markdown* 時，常常卡住。  
@@ -174,8 +170,3 @@ Welcome to **my website**. This paragraph was originally in HTML.
 想更進一步嗎？試著轉換整個目錄、探索其他 `MarkdownSaveOptions` 旗標，或將流程整合至 CI/CD 管線。無論選擇何種方式，你現在都有堅實且值得引用的基礎，能在任何 Java 專案中匯出 HTML 為 markdown。
 
 祝程式開發順利，願你的 Markdown 永遠乾淨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose για τη μετ
 url: /el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose – Απόδοση HTML σε PNG με C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε ένα μικρό απόσπασμα HTML σε ένα καθαρό αρχείο PNG; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζεται να *αποδώσουν HTML σε PNG* σε διακομιστή Linux ή μέσα σε μια CI pipeline, και καταλήγουν να ξαναεφευρίσκουν τον τροχό.
@@ -194,8 +190,3 @@ for (int y = 0; y < totalHeight; y += pageHeight)
 - Αποδώστε σε ένα `Bitmap` και αποθηκεύστε ως PNG (ή οποιαδήποτε άλλη μορφή χρειάζεστε).  
 
 Από εδώ, μπορείτε να πειραματιστείτε με υψηλότερες ρυθμίσεις DPI, απόδοση πολλαπλών σελίδων, ή ακόμη και να διοχετεύσετε το PNG σε έναν δημιουργό PDF για πλήρεις ροές εργασίας εγγράφων. Η ευελιξία του Aspose.HTML σημαίνει ότι δεν υπάρχουν όρια—είτε δημιουργείτε υπηρεσία μικρογραφιών, γεννήτρια αναφορών, ή εργαλείο headless screenshot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

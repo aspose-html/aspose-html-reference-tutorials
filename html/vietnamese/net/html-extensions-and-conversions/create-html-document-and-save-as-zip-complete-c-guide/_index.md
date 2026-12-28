@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML và lưu dưới dạng ZIP – Hướng dẫn C# 
 url: /vi/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML và lưu dưới dạng zip – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo tài liệu html** một cách nhanh chóng và đóng gói nó vào file ZIP để truyền tải chưa? Có thể bạn đang xây dựng một dịch vụ báo cáo xuất ra một gói HTML tự chứa, hoặc bạn chỉ muốn lưu trữ một trang được tạo ra cùng với các hình ảnh, CSS và font. Dù sao, bạn đang ở đúng chỗ.
@@ -216,8 +212,3 @@ Bây giờ bạn đã biết cách **create html document**, **convert html to z
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế `MemoryStream` rỗng bằng các hình ảnh thực, lấy CSS từ CDN, hoặc thậm chí nhúng font. Mẫu này cũng áp dụng cho các báo cáo lớn, mẫu email, hoặc bất kỳ trường hợp nào cần một bundle HTML tự chứa.
 
 Chúc lập trình vui vẻ, và hy vọng các ZIP của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

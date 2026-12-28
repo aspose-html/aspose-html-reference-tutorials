@@ -23,10 +23,6 @@ title: تحويل EPUB إلى PDF في جافا – إضافة جدول المح
 url: /ar/java/converting-epub-to-pdf/convert-epub-to-pdf-in-java-add-toc-and-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل EPUB إلى PDF في Java – دليل برمجة كامل
 
 هل احتجت يومًا إلى **convert epub to pdf** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه العقبة عند بناء تطبيقات القراءة الإلكترونية أو خطوط النشر الآلية. الخبر السار؟ ببضع أسطر من Java و Aspose.HTML يمكنك تحويل ملف EPUB إلى PDF مصقول — مع جدول محتويات قابل للنقر.  
@@ -191,8 +187,3 @@ public class EpubToPdf {
 هل أنت مستعد للتحدي التالي؟ جرّب تحويل دفعة من الكتب الإلكترونية، جرب CSS مخصص للتنسيق، أو دمج هذه العملية في خدمة Spring Boot التي تقدم PDFs عند الطلب. الاحتمالات لا حصر لها، ومع Aspose.HTML أنت مجهز للتعامل معها جميعًا.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا ذات جداول محتويات مثالية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

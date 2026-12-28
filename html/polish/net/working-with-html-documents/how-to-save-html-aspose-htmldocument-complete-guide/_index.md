@@ -23,10 +23,6 @@ title: Jak zapisać HTML – Kompletny przewodnik po Aspose HTMLDocument
 url: /pl/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML – Kompletny przewodnik po Aspose HTMLDocument
 
 Zastanawiałeś się kiedyś **jak zapisać html** z działającej witryny bez ręcznego pobierania źródła? Nie jesteś jedyny — programiści często muszą archiwizować stronę, osadzać ją w e‑mailu lub przekazywać do innej usługi. W tym samouczku przeprowadzimy czyste, kompleksowe rozwiązanie, które **ładuje html z url**, używa **niestandardowego obsługującego zasoby** i w końcu **przechwytuje zasoby strony internetowej** do strumienia pamięci.
@@ -287,8 +283,3 @@ Uruchom program, a zobaczysz początek przechwyconego HTML wypisanego w konsoli.
 ## Zakończenie
 
 Masz teraz solidny, gotowy do produkcji wzorzec **jak zapisać**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

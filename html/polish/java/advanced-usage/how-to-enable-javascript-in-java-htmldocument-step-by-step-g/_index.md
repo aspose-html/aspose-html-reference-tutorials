@@ -25,10 +25,6 @@ title: Jak włączyć JavaScript w Java HTMLDocument – przewodnik krok po krok
 url: /pl/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć JavaScript w Java HTMLDocument – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak włączyć JavaScript**, gdy ładować plik HTML z Javy? Może tworzysz generator raportów, web‑scraper lub bezgłowy silnik podglądu i potrzebujesz, aby logika po stronie klienta działała. Dobre wieści? Z Aspose.HTML możesz zamienić to „może” w solidne „tak, działa”.
@@ -238,8 +234,3 @@ Każdy z tych tematów opiera się bezpośrednio na fundamencie **load html with
 ### Końcowe przemyślenia
 
 Właśnie nauczyłeś się **jak włączyć JavaScript** w Java HTMLDocument, wykonałeś skrypt strony i pobrałeś wynik z powrotem do swojej aplikacji. To prosty wzorzec, który odblokowuje wiele ukrytych funkcji w pozornie statycznych plikach HTML. Śmiało modyfikuj przykład, eksperymentuj z różnymi skryptami i integruj podejście w większych projektach. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /hu/java/editing-html-documents/apply-external-css-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből és CSS hozzáadása az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -253,8 +249,3 @@ A: Közösségi támogatást a [Aspose fórumon](https://forum.aspose.com/c/html
 - [PDF létrehozása HTML-ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/java/configuring-environment/set-user-style-sheet/)
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszünk CSS‑t – Haladó külső CSS szerkesztés az Aspose.HTML for Java-ban](/html/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

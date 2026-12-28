@@ -60,10 +60,6 @@ title: Как преобразовать HTML‑шаблон в готовую �
 url: /ru/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML‑шаблона с помощью Java – полное руководство по программированию
 
 Если вам нужно **convert HTML template** в готовую к использованию страницу, это руководство покажет вам, как именно это сделать. Вы увидите, как загрузить JSON‑данные в Java, объединить их с HTML‑файлом и, наконец, **save the converted HTML file** на диск. Этот подход подходит для тел электронных писем, отчетов или любого динамического веб‑контента, генерируемого «на лету».
@@ -274,8 +270,3 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 - [Как преобразовать HTML в PDF на Java – используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как преобразовать HTML в MHTML с помощью Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Как использовать Aspose – пакетное преобразование HTML в PDF на Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

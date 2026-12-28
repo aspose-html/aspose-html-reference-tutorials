@@ -7,10 +7,6 @@ weight: 21
 url: /ru/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактирование CSS и HTML-форм с помощью Aspose.HTML для Java
 
 ## Введение
@@ -54,18 +50,8 @@ url: /ru/java/css-html-form-editing/
 ### [Как читать CSS в Java – пошаговое руководство](./how-to-read-css-in-java-step-by-step-guide/)
 Узнайте, как программно считывать CSS‑файлы в Java с помощью Aspose.HTML, следуя пошаговым инструкциям.
 
-
-
-
-
 ### [Получить вычисленный стиль Java – извлечь цвет фона из HTML](./get-computed-style-java-extract-background-color-from-html/)
 Узнайте, как с помощью Aspose.HTML для Java получить вычисленный стиль и извлечь цвет фона из HTML‑страницы.
-
-
-
-
-
-
 
 ### [Получить вычисленный стиль элемента в Java – Полное пошаговое руководство](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Узнайте, как получить вычисленный стиль HTML‑элемента в Java с помощью Aspose.HTML, следуя полному пошаговому руководству.
@@ -133,9 +119,3 @@ url: /ru/java/css-html-form-editing/
 
 ### [Как прочитать CSS и извлечь цвет фона из HTML‑файла в Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Как читать CSS в Java и извлекать цвет фона из элемента. Научитесь разбирать HTML‑файл, получать стиль элемента и считывать цвет фона.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

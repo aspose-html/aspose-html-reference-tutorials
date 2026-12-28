@@ -20,10 +20,6 @@ title: 在 Java 中從 HTML 產生 PDF – 完整逐步指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 HTML 建立 PDF – 完整步驟指南
 
 是否曾需要 **從 HTML 建立 PDF**，卻不確定該選哪個函式庫？你並不孤單。許多 Java 開發者在想把行銷著陸頁、發票範本或動態產生的報表轉成可列印的 PDF 時，都會卡在這裡。
@@ -248,8 +244,3 @@ PDF created at C:/my-project/output.pdf
 ![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "說明 HTML → PDF 轉換流程的圖示 – create pdf from html")
 
 *圖片替代文字：create pdf from html*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

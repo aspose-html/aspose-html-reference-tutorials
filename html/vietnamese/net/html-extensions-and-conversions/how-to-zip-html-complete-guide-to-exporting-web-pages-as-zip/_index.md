@@ -56,10 +56,6 @@ title: Cách Nén HTML – Hướng Dẫn Toàn Diện về Xuất Trang Web dư
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML – Hướng Dẫn Toàn Diện Xuất Trang Web thành ZIP
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** mà không phải tải xuống từng tài nguyên một không? Bạn không phải là người duy nhất. Dù bạn cần lưu trữ một trang web để tuân thủ, tạo bản sao lưu ngoại tuyến, hoặc đóng gói một trang tĩnh thành một gói duy nhất, việc nắm vững quy trình “cách nén html” sẽ giúp bạn tiết kiệm thời gian và tránh những rắc rối.
@@ -276,8 +272,3 @@ Hãy thoải mái thử nghiệm, tùy chỉnh `ZipResourceHandler` theo quy ư�
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

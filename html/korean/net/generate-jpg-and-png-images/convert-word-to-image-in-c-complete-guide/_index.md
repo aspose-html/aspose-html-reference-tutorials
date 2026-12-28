@@ -22,10 +22,6 @@ title: C#에서 Word를 이미지로 변환하기 – 완전 가이드
 url: /ko/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word를 이미지로 변환하기 – 완전 가이드
 
 Word를 **이미지로 변환**해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 문서 미리보기를 위한 썸네일을 만들 때 이 문제에 부딪히곤 합니다. 좋은 소식은, 몇 줄의 C# 코드만으로 DOCX 페이지를 선명한 PNG로 렌더링하고, 텍스트를 더 선명하게 만들기 위해 글리프 힌팅을 활성화하며, 가장자리를 부드럽게 하기 위해 안티앨리어싱을 적용할 수 있다는 점입니다. 이 튜토리얼에서는 *docx 파일을 어떻게 렌더링하는지*, *힌팅을 어떻게 사용하는지*, 그리고 *이미지에 안티앨리어싱을 적용하는지*를 정확히 보여주어 *워드 페이지 PNG를 문제 없이 내보낼* 수 있게 합니다.
@@ -199,8 +195,3 @@ C#에서 **convert Word to image** 를 완전하고 프로덕션 수준으로 �
 다음 프로젝트에 바로 적용해 보세요—문서 관리 시스템, 미리보기 서비스, 보고서 대시보드 등 어느 상황에서도 이 패턴이 UI 작업 시간을 크게 절감해 줄 것입니다. 질문이 있거나 파이프라인을 커스터마이징한 경험을 공유하고 싶다면 아래 댓글에 남겨 주세요. 도움이 될 수 있다면 언제든 답변해 드리겠습니다.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

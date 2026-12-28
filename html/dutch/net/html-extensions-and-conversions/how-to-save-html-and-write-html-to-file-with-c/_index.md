@@ -23,10 +23,6 @@ title: hoe html opslaan en html naar bestand schrijven met C#
 url: /nl/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe html op te slaan en html naar bestand te schrijven met C#
 
 Heb je je ooit afgevraagd **hoe je html** kunt opslaan vanuit een string of een DOM‑object zonder je haar uit je hoofd te trekken? Je bent niet de enige. In veel desktop‑ of server‑side projecten moeten we een HTML‑document behouden, eventueel aanpassen, en het vervolgens doorgeven aan een ander systeem. Het goede nieuws? Het fragment hieronder toont een schone, herbruikbare manier om **html naar bestand te schrijven**, en het leidt je zelfs door het omzetten van dezelfde markup naar een PDF.
@@ -241,8 +237,3 @@ Vervolgens kun je verkennen:
 Probeer het uit, en je hebt een solide basis voor elke document‑automatiseringsworkflow. Vragen of een lastig randgeval? Laat een reactie achter—happy coding!  
 
 ![illustratie hoe html op te slaan](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

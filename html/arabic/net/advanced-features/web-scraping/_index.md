@@ -7,12 +7,7 @@ weight: 13
 url: /ar/net/advanced-features/web-scraping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج البيانات من الويب في .NET باستخدام Aspose.HTML
-
 
 في العصر الرقمي الحالي، يعد التعامل مع المعلومات واستخراجها من مستندات HTML مهمة شائعة للمطورين. Aspose.HTML for .NET هي أداة قوية تبسط معالجة HTML ومعالجتها في تطبيقات .NET. في هذا البرنامج التعليمي، سنستكشف جوانب مختلفة من Aspose.HTML for .NET، بما في ذلك المتطلبات الأساسية ومساحات الأسماء والأمثلة خطوة بخطوة لمساعدتك على الاستفادة من إمكاناتها الكاملة.
 
@@ -210,9 +205,3 @@ public static void CSSSelectorUsageExample()
 ### س5. هل Aspose.HTML for .NET متوافق مع أحدث إصدارات .NET؟
 
 A5: يتم تحديث Aspose.HTML لـ .NET بانتظام لضمان التوافق مع أحدث إصدارات .NET والتقنيات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

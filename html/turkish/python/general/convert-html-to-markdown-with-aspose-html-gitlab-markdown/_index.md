@@ -38,10 +38,6 @@ title: Aspose.HTML ile HTML'yi Markdown'a Dönüştür – GitLab markdown
 url: /tr/python/general/convert-html-to-markdown-with-aspose-html-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML ile HTML'yi Markdown'a Dönüştür – GitLab markdown
 
 HTML'yi **markdown'a dönüştürmeniz** gerektiğinde, bu kılavuz Python'da Aspose.HTML kullanarak nasıl yapılacağını gösterir. Örnek ayrıca **GitLab‑tarzı markdown**, HTML başlığını değiştirme ve markdown dosyasını kaydetme konularını da kapsar.  
@@ -185,8 +181,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.HTML için Java'da HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

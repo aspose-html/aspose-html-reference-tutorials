@@ -42,10 +42,6 @@ title: Como adicionar prefixo a títulos HTML com Python – Guia passo a passo
 url: /pt/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Prefixo a Cabeçalhos HTML com Python – Tutorial Completo
 
 Adicionar prefixo a cabeçalhos HTML usando Python é uma necessidade comum quando você mantém um site que recebe atualizações frequentes. Neste guia, percorreremos a seleção de múltiplos cabeçalhos, a alteração de títulos HTML e a gravação do HTML modificado — tudo sem sair do seu editor.  
@@ -268,8 +264,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

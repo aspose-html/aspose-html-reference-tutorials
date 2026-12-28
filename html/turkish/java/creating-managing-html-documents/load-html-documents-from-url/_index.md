@@ -66,10 +66,6 @@ url: /tr/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Sayfası Java Yükleme – URL'den HTML Belgelerini Aspose.HTML ile Yükleme
 
 ## Giriş
@@ -205,15 +201,8 @@ C: Aspose topluluk forumu hızlı yardım sağlar; [buradan](https://forum.aspos
 **Test Edilen:** Aspose.HTML for Java 24.10  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.HTML for Java'da Dosyadan HTML Belgelerini Yükleme](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java ile Akıştan HTML Belgelerini Yükleme](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

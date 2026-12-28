@@ -23,10 +23,6 @@ title: Jak číst CSS v Javě – Kompletní průvodce s Aspose.HTML
 url: /cs/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak číst css v Javě – Kompletní průvodce s Aspose.HTML
 
 Už jste se někdy zamysleli **jak číst css** z HTML dokumentu, když píšete Java kód? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují skutečnou vykreslenou hodnotu stylu – například přesnou barvu odstavce – místo surového textu stylu.  
@@ -177,8 +173,3 @@ Probrali jsme **how to read css** v Javě od začátku do konce: načtení HTML 
 Jste připraveni na další výzvu? Zkuste extrahovat jiné vlastnosti jako `font-size`, nebo experimentujte s více selektory pro vytvoření kompletního nástroje pro audit stylů. Můžete také kombinovat tento přístup s generováním PDF, zachycením screenshotu nebo automatizovaným UI testováním – jakýkoli scénář, kde je důležitý *skutečný* vykreslený CSS.  
 
 Máte otázky nebo jiný případ použití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Απόδοση HTML σε PNG και ZIP στη μνήμη – Πλήρη�
 url: /el/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG και ZIP στη Μνήμη – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PNG** άμεσα και να συσκευάσετε την πηγή μαζί με τους πόρους της; Ίσως να χτίζετε μια υπηρεσία μικρογραφιών, έναν γεννήτρια προεπισκόπησης email ή ένα εργαλείο αναφορών που αποστέλλει ένα αυτόνομο πακέτο HTML. Όποια και αν είναι η περίπτωση, το πρόβλημα είναι συνήθως το ίδιο: έχετε μια συμβολοσειρά markup, θέλετε να τη μορφοποιήσετε, χρειάζεστε μια ραστερ εικόνα και θα θέλατε όλα να συμπιεστούν σε ZIP χωρίς να αγγίξετε το σύστημα αρχείων.
@@ -230,8 +226,3 @@ class Program
 Διασχίσαμε μια πλήρη ροή εργασίας **render html to png** ενώ ταυτόχρονα **create zip in memory**, **load html from string**, **add bold style html**, και **save html as zip**. Ο κώδικας είναι αυτόνομος, χρησιμοποιεί μόνο Aspose.HTML και τη βασική βιβλιοθήκη .NET, και δείχνει τόσο την ραστερ εξαγωγή όσο και την αρχειοθέτηση.
 
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το PNG με JPEG, πειραματιστείτε με CSS transforms, ή ρέξτε το ZIP απευθείας σε HTTP απόκριση για λήψη. Μπορείτε επίσης να ενσωματώσετε πολλαπλές σελίδες HTML στο ίδιο αρχείο—απλώς δημιουργήστε επιπλέον αντικείμενα `Document` και καλέστε `doc.Save` με τον ίδιο `resourceHandler`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

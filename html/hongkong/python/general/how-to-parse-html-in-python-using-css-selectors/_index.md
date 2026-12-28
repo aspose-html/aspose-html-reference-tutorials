@@ -30,10 +30,6 @@ title: 如何在 Python 中使用 CSS 選擇器解析 HTML
 url: /zh-hant/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 CSS 選擇器解析 HTML
 
 如果你需要在 Python 腳本中 **how to parse html**，本指南將會完整示範。你將學習如何載入 HTML 文件、如何使用 selector 語法找出元素，以及如何在不自行編寫解析器的情況下從 html 中擷取超連結。
@@ -214,8 +210,3 @@ if __name__ == "__main__":
 - [如何在 Python 中設定 HTML 資源處理並載入 HTML 文件](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [如何在 Python 中解析 HTML – 完整指南](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [如何在 Python 中載入 HTML – 步驟說明指南](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

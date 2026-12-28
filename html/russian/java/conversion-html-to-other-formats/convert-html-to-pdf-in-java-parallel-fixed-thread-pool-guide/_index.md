@@ -50,10 +50,6 @@ title: Конвертировать html в pdf java с fixed thread pool
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование html в pdf java с фиксированным пулом потоков
 
 Если вам нужно **convert html to pdf java** и ваш текущий однопоточный скрипт зависает при обработке десятков файлов, вы попали в нужное место. Во многих веб‑ориентированных приложениях мы генерируем пакет HTML‑отчетов, которые необходимо архивировать, отправлять по электронной почте или сохранять в виде PDF для соответствия требованиям. Используя **fixed thread pool java**, вы можете **process files in parallel**, резко сократив время конвертации, при этом сохраняя предсказуемое использование памяти.
@@ -277,11 +273,3 @@ A: You can increment an `AtomicInteger` inside each task and print the value aft
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java Thread Pool Tutorial Convert Multiple Html Files To Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf In Java Quick Step By Step Guide](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: แปลง docx เป็น markdown ด้วย Aspose.Words – ค
 url: /th/python/general/convert-docx-to-markdown-with-aspose-words-complete-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น markdown ด้วย Aspose.Words – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแปลง **docx เป็น markdown** อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนต้องการ **บันทึก word เป็น markdown** สำหรับ static‑site generators, pipeline ของเอกสาร, หรือการดูตัวอย่างอย่างรวดเร็ว และวิธีคัดลอก‑วางแบบเดิมก็ไม่พอ.
@@ -269,8 +265,3 @@ A: ตัวแปลง GFM จะเปลี่ยนสไตล์อัก
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

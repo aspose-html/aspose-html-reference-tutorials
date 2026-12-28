@@ -32,10 +32,6 @@ title: Πώς να κατεβάσετε εικονίδια με Python – Πλ�
 url: /el/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κατεβάσετε Εικονίδια με Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κατεβάσετε εικονίδια** από έναν ιστότοπο χωρίς να κάνετε δεξί κλικ σε κάθε ένα; Δεν είστε ο μόνος. Είτε δημιουργείτε ένα εργαλείο ελέγχου μάρκας είτε απλώς θέλετε ένα τοπικό αντίγραφο κάθε favicon που συναντάτε, η εξοικείωση με αυτήν την εργασία σας εξοικονομεί χρόνο και πληκτρολογήσεις.
@@ -246,8 +242,3 @@ for index, href in enumerate(icon_hrefs):
 - [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

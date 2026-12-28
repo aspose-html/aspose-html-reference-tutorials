@@ -24,10 +24,6 @@ title: Nastavení poměru pixelů zařízení v Javě – Kompletní průvodce
 url: /cs/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení Device Pixel Ratio v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **set device pixel ratio** při vykreslování webové stránky z Javy? Nejste v tom sami. Mnoho vývojářů potřebuje emulovat vysokodpi mobilní obrazovky, aby snímky vypadaly ostré, zejména když je později **save html as image** pro zprávy nebo marketingové materiály. V tomto tutoriálu projdeme praktickým příkladem, který přesně to dělá — a zároveň vám ukážeme, jak **set custom user agent**, **get page title java**, a **convert html to png** pomocí Aspose.HTML.
@@ -196,8 +192,3 @@ Neváhejte experimentovat — změňte DPR na 3.0, vyměňte user‑agent za
 Pokud se vám tento průvodce líbil, zvažte prozkoumání souvisejících témat, jako je **PDF generation with Aspose.HTML**, **headless Chrome alternatives**, nebo **batch rendering of multiple URLs**. Šťastné kódování a ať jsou vaše snímky vždy ostré jako břitva!
 
 ![set device pixel ratio in Java sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

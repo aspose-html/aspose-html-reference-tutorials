@@ -7,12 +7,7 @@ weight: 16
 url: /ru/net/html-document-manipulation/saving-a-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение документа в .NET с помощью Aspose.HTML
-
 
 В сегодняшнюю цифровую эпоху создание и обработка документов HTML и SVG имеет важное значение для многих разработчиков программного обеспечения и предприятий. Aspose.HTML для .NET — это мощная библиотека, которая упрощает эти задачи, предлагая различные функции для работы с HTML, SVG и многим другим. В этом всеобъемлющем руководстве мы погрузимся в основы Aspose.HTML для .NET, разбив каждый пример на простые для понимания шаги. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете, вы найдете это руководство бесценным для использования возможностей Aspose.HTML.
 
@@ -172,9 +167,3 @@ A4: Да, Aspose.HTML для .NET поддерживает преобразов�
 ### В5: Где я могу получить поддержку по Aspose.HTML для .NET?
 
  A5: Вы можете найти поддержку и ответы на свои вопросы на форуме сообщества Aspose.HTML.[здесь](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

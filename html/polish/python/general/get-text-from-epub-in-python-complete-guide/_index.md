@@ -61,10 +61,6 @@ title: Pobierz tekst z EPUB w Pythonie – Kompletny przewodnik
 url: /pl/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie tekstu z EPUB w Python – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak czytać EPUB** bez otwierania ciężkiego czytnika? Może potrzebujesz wyciągnąć pierwszy rozdział do analizy, albo po prostu chcesz **konwertować EPUB na tekst** dla szybkiego wyszukiwania. Niezależnie od powodu, jesteś we właściwym miejscu. W tym tutorialu pokażemy, jak **pobrać tekst z EPUB** przy użyciu kilku linii Pythona oraz wyjaśnimy, dlaczego każdy krok jest potrzebny, abyś mógł dostosować rozwiązanie do dowolnej książki.
@@ -260,8 +256,3 @@ Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak konwertować EPUB na PDF w Javie – przy użyciu Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Konwertowanie EPUB na obrazy przy użyciu Aspose HTML dla Javy](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Konwertowanie EPUB na PDF i obrazy przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

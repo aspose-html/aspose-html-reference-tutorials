@@ -52,10 +52,6 @@ title: C# 中的自定义资源处理程序 – 将网页渲染为图像
 url: /zh/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的自定义资源处理程序 – 将网页渲染为图像
 
 有没有想过如何通过 **custom resource handler** 实现任意站点的完美截图？你并不是唯一有此需求的人。以编程方式捕获网页截图常常像在追逐移动的目标，尤其是当你需要将图像和字体精确保存到指定位置时。
@@ -239,8 +235,3 @@ class Program
 - [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

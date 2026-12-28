@@ -22,10 +22,6 @@ title: 'วิเคราะห์ HTML ด้วย Java: ดึงคุณ�
 url: /th/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกวิเคราะห์ HTML ด้วย Java – คู่มือฉบับสมบูรณ์ในการดึงคุณสมบัติ CSS และรับขนาดฟอนต์
 
 เคยสงสัยไหมว่า **parse HTML with Java** และดึงสไตล์ที่แม่นยำขององค์ประกอบออกมา? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องอ่านสีของย่อหน้าหรือขนาดฟอนต์โดยตรงจากมาร์กอัป โดยเฉพาะเมื่อหน้าใช้สไตล์ชีตภายนอกหรือกฎแบบอินไลน์
@@ -248,8 +244,3 @@ Paragraph font‑size: 18px
 ## สรุป
 
 เราได้เดินผ่านตัวอย่างครบถ้วนที่สามารถรันได้จริงซึ่งแสดงวิธี **parse HTML with Java**,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

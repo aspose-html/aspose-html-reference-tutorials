@@ -10,10 +10,6 @@ url: /th/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF – การดำเนินการ Web Request ใน Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -164,10 +160,3 @@ document.save("output/modifiedDocument.html");
 **อัปเดตล่าสุด:** 2026-02-23  
 **ทดสอบกับ:** Aspose.HTML สำหรับ Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

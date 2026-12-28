@@ -23,10 +23,6 @@ title: SVG konvertálása PNG-re Java‑ban – Magas felbontású útmutató
 url: /hu/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-high-resolution-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG konvertálása PNG-re Java‑ban – Magas felbontású útmutató
 
 Szükséged volt már **SVG‑t PNG‑re konvertálni**, de nem tudtad, hogyan tartsd meg a kép élességét? Lehet, hogy jelentéskészítő eszközt, bélyegkép‑generátort építesz, vagy egyszerűen csak egy raszteres másolatot akarsz egy vektorgrafikából. Bármi is legyen az ok, jó helyen jársz. Ebben a tutorialban lépésről‑lépésre bemutatjuk, hogyan exportáljunk egy SVG‑t PNG‑ként pontos DPI‑vel, így egy magas felbontású bitmapet kapsz, amely pontosan úgy néz ki, ahogy elvárod.
@@ -222,8 +218,3 @@ Most már van egy stabil, termelés‑kész recepted a **convert SVG to PNG** fe
 Mi legyen a következő lépés? Próbáld meg ezt a rutin beépíteni egy REST endpointba, hogy a webszolgáltatásod SVG‑feltöltéseket fogadjon, és helyben generáljon magas felbontású PNG‑ket. Vagy kísérletezz más Aspose.HTML formátumokkal – talán **save SVG as PNG** után PDF‑be kell ágyaznod. Bármelyik útvonalat is választod, a itt lefektetett alapok megbízható kiindulópontot nyújtanak.
 
 Van kérdésed a széljegyekkel, licenceléssel vagy teljesítményhangolással kapcsolatban? Írj kommentet, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Créer un PDF à partir de HTML – Guide complet avec Aspose.Html
 url: /fr/net/html-extensions-and-conversions/create-pdf-from-html-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML – Guide complet avec Aspose.Html
 
 Vous avez déjà eu besoin de **créer un PDF à partir de HTML** mais vous n'étiez pas sûr de quelle bibliothèque vous offrirait un texte net et un rendu fiable ? Vous n'êtes pas seul. De nombreux développeurs luttent avec le labyrinthe de la *conversion html en pdf*, surtout lorsque le résultat apparaît flou ou que la mise en page se décale.  
@@ -203,8 +199,3 @@ Chacun de ces sujets peut être abordé avec quelques lignes supplémentaires, m
 Nous avons parcouru **comment créer un PDF à partir de HTML** avec Aspose.Html, démontré **rendre le html en pdf** avec le hinting activé, et expliqué le pourquoi de **l’amélioration de la qualité du texte pdf**. Le code complet, prêt à copier‑coller ci‑dessus vous offre une base solide pour tout projet .NET nécessitant une **conversion html en pdf** fiable.  
 
 N’hésitez pas à expérimenter — remplacez le HTML, basculez `UseHinting`, ou intégrez votre propre CSS. Lorsque vous serez prêt pour le prochain défi, explorez l’incorporation de polices ou la génération de rapports multi‑pages. Bon codage, et que vos PDFs soient toujours d’une netteté exceptionnelle !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

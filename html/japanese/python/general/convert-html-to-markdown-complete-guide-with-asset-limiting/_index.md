@@ -49,10 +49,6 @@ title: HTML を Markdown に変換 – アセット制限付き完全ガイド
 url: /ja/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – アセット制限付き完全ガイド
 
 HTML を **Markdown に変換** したいけれど、画像やスクリプト、深くネストされたアセットに悩まされたことはありませんか？ あなただけではありません。多くのプロジェクト—静的サイトジェネレータ、ドキュメントパイプライン、またはコンテンツの迅速な移行—で、リッチな HTML からクリーンな Markdown を取得することは日常的な課題です。  
@@ -293,8 +289,3 @@ Python の `os.path` モジュールが抽象化してくれます。ハード�
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML で Markdown を HTML に変換（Java）](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML で .NET における HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

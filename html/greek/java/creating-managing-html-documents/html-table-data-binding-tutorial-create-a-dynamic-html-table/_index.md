@@ -72,10 +72,6 @@ title: Μάθημα σύνδεσης δεδομένων πίνακα HTML – δ
 url: /el/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – πλήρης οδηγός προγραμματισμού
 
 Αν χρειάζεστε **html table data binding** για να μετατρέψετε μια λίστα JSON σε έναν ζωντανό πίνακα HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να συγχωνεύετε δεδομένα, να επαναλαμβάνετε μια συλλογή και **show first name** μαζί με άλλα πεδία χωρίς να γράφετε επαναλαμβανόμενο markup.
@@ -277,8 +273,3 @@ A: Η σελιδοποίηση είναι ξεχωριστό ζήτημα. Απ�
 - [Συγχώνευση HTML με Json σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Συγχώνευση HTML με XML σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

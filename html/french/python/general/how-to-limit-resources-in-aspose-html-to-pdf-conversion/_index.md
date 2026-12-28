@@ -62,10 +62,6 @@ title: Comment limiter les ressources lors de la conversion HTML en PDF avec Asp
 url: /fr/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources lors de la conversion Aspose HTML vers PDF
 
 Vous vous êtes déjà demandé **comment limiter les ressources** lors de la conversion HTML en PDF avec Aspose ? Vous n'êtes pas seul — de nombreux développeurs se retrouvent bloqués lorsqu’une page complexe charge d'innombrables styles, scripts ou images, et que la conversion se bloque ou explose la mémoire. Bonne nouvelle : vous pouvez indiquer à Aspose jusqu’à quel niveau il doit suivre ces actifs externes, ce qui rend le processus rapide et prévisible.
@@ -233,17 +229,10 @@ Vous avez une page HTML difficile qui continue de poser problème ? Laissez un
 
 ![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "how to limit resources")
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

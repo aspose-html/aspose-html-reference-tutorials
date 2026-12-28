@@ -48,10 +48,6 @@ title: Cara Mendapatkan CSS dari Elemen HTML di Java – Panduan Lengkap
 url: /id/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan CSS dari Elemen HTML di Java – Panduan Lengkap
 
 Mendapatkan CSS dari sebuah elemen HTML adalah pertanyaan yang dihadapi banyak pengembang Java ketika mereka perlu memeriksa gaya secara programatis. Dalam tutorial ini kami akan membahas contoh konkret yang menunjukkan **cara mendapatkan CSS** tanpa membuka peramban, dan Anda akan melihat hasilnya dicetak langsung ke konsol.
@@ -200,8 +196,6 @@ Penjelasan singkat tentang **retrieve computed style**:
 
 Menggabungkan semuanya, berikut program lengkap yang siap dijalankan. Tempelkan ke dalam file bernama `CssInspector.java`, tambahkan dependensi `jsoup`, dan pastikan JavaFX berada di jalur modul Anda (atau gunakan JDK yang menyertakannya).
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -209,8 +203,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [memilih elemen berdasarkan kelas di Java – Panduan Lengkap How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit CSS - Pengeditan CSS Eksternal Tingkat Lanjut dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

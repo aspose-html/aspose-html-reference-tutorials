@@ -32,10 +32,6 @@ title: Chuyển đổi HTML sang PDF trong C# – đặt kiểu phông chữ b�
 url: /vi/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong C# – thiết lập kiểu phông chữ bằng mã
 
 Nếu bạn cần **chuyển đổi HTML sang PDF** trong một ứng dụng .NET, hướng dẫn này sẽ dẫn bạn qua một giải pháp hoàn chỉnh, sẵn sàng cho môi trường sản xuất. Bạn sẽ thấy cách **thiết lập kiểu phông chữ bằng mã**, cải thiện việc hiển thị hình ảnh và bật hinting cho văn bản — tất cả mà không rời khỏi mã C# của mình.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Tạo tài liệu HTML với văn bản có kiểu và xuất ra PDF – Hướng dẫn đầy đủ](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Chuyển đổi SVG sang PDF trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Jak przekonwertować HTML na strumień przy użyciu własnego handlera w 
 url: /pl/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować HTML na strumień przy użyciu własnego obsługującego w C#
 
 Jeśli potrzebujesz **przekonwertować HTML na strumień** w aplikacji .NET, ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, dlaczego *własny obsługujący zasoby* jest zalecaną metodą przechwytywania wygenerowanego wyjścia HTML bezpośrednio do `MemoryStream`, oraz otrzymasz dokładny kod, który możesz wkleić do swojego projektu już dziś.
@@ -291,8 +287,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: تحويل HTML إلى PDF باستخدام Fixed Thread Pool في Java �
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF باستخدام مجموعة خيوط ثابتة في Java – دليل كامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF** لكن شعرت أن نهجك أحادي الخيط يمثل عنق زجاجة؟ لست وحدك. في العديد من سيناريوهات المعالجة الدفعية—مثل النشرات الإخبارية، الفواتير، أو بناء المواقع الثابتة—السرعة مهمة، ويمكن لمجموعة الخيوط الثابتة أن تمنحك الدفعة التي تحتاجها.  
@@ -325,10 +321,3 @@ public class ParallelConversionTutorial {
 - [إنشاء مجموعة خيوط ثابتة للتحويل المتوازي من Html إلى Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [حفظ Html كملف Pdf باستخدام Java – دليل كامل باستخدام مجموعة الخيوط](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [تحويل Html إلى Pdf في Java ضبط حجم صفحة Pdf والدقة و](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

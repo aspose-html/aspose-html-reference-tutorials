@@ -24,10 +24,6 @@ title: Skapa HTML från en sträng i C# – Guide för anpassad resurs‑hantera
 url: /sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare
 
 Har du någonsin behövt **create html from string** i en .NET‑app men varit osäker på hur du fångar utdata utan att skriva en tillfällig fil? Du är inte ensam. I många automatiseringsscenarier vill du **convert html to string**, skicka den direkt till en minnesbuffert och kanske **output html console** för felsökning.  
@@ -236,8 +232,3 @@ Vi har gått igenom hela livscykeln för att omvandla en rå HTML‑snutt till e
 Prova det i din nästa mikrotjänst, enhetstest eller snabba skript. Mönstret skalar, är prestandaeffektivt och håller din kodbas prydlig.  
 
 Om du stöter på problem eller har idéer för utökningar, lämna en kommentar nedanför. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

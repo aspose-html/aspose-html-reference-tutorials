@@ -53,10 +53,6 @@ url: /zh-hant/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Java Runtime Service 中設定 html to png 轉換的逾時
 
 ## 簡介
@@ -187,14 +183,8 @@ A: 當然可以 — 只要將 `TimeSpan.fromSeconds()` 的參數改為符合您�
 **Q: 若遇到問題，我該去哪裡尋求協助？**  
 A: 前往 [Aspose.HTML forum](https://forum.aspose.com/c/html/29) 尋求社群與官方人員的協助。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [建立 HTML 檔案 (Java) 並設定 Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [如何設定逾時 – 在 Aspose.HTML for Java 中管理 Network Timeout](/html/java/message-handling-networking/network-timeout/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

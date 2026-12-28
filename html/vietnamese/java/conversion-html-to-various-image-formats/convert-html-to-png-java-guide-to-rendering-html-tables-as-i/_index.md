@@ -24,10 +24,6 @@ title: Chuyển đổi HTML sang PNG – Hướng dẫn Java để chuyển bả
 url: /vi/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – Hướng dẫn Java để render bảng HTML thành hình ảnh
 
 Bạn đã bao giờ cần **convert html to png** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi phải chuyển một đoạn HTML động—đặc biệt là đoạn được tạo bằng JavaScript—thành một hình ảnh tĩnh. Trong tutorial này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy ngay, lấy một trang HTML nhỏ, điền dữ liệu vào bảng bằng JavaScript, và cuối cùng render nó thành file PNG bằng Aspose.HTML for Java.  
@@ -200,8 +196,3 @@ Hình ảnh hiển thị một bảng 5‑hàng với mẫu “Row 1 – O
 Bạn giờ đã có một công thức vững chắc, sẵn sàng cho môi trường production để **convert html to png** bằng Java thuần. Tutorial đã bao quát mọi thứ từ tạo tài liệu HTML trống, viết markup, **populate html table javascript**, cấu hình các tùy chọn **render html to png**, và cuối cùng thực hiện chuyển đổi.  
 
 Hãy thoải mái thử nghiệm: dùng bảng lớn hơn, thay đổi theme CSS, hoặc thậm chí nhúng đồ họa SVG. Khi đã sẵn sàng, khám phá các tính năng khác của Aspose.HTML như chuyển đổi PDF hoặc HTML‑to‑DOCX. Chúc lập trình vui vẻ, và mong rằng các screenshot của bạn luôn pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

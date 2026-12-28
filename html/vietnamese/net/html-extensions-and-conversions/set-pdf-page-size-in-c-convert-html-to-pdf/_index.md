@@ -22,10 +22,6 @@ title: Đặt kích thước trang PDF trong C# – Chuyển đổi HTML sang PD
 url: /vi/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kích Thước Trang PDF trong C# – Chuyển Đổi HTML sang PDF
 
 Bạn đã bao giờ cần **đặt kích thước trang PDF** khi *chuyển đổi HTML sang PDF* và tự hỏi tại sao kết quả luôn bị lệch trung tâm? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **đặt kích thước trang PDF** chính xác bằng Aspose.HTML, lưu HTML dưới dạng PDF, và thậm chí tạo một PDF A4 với chế độ gợi ý văn bản sắc nét.
@@ -188,8 +184,3 @@ Chúng tôi đã hướng dẫn toàn bộ quy trình để **đặt kích thư�
 Tiếp theo bạn có thể thử thay đổi kích thước A4 thành kích thước biên lai tùy chỉnh, thử nghiệm các `TextOptions` khác (như `FontEmbeddingMode`), hoặc nối nhiều đoạn HTML thành một PDF đa trang. Thư viện rất linh hoạt—vì vậy hãy thoải mái khám phá giới hạn.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các mẹo của bạn. Chúc lập trình vui vẻ, và tận hưởng những PDF có kích thước hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

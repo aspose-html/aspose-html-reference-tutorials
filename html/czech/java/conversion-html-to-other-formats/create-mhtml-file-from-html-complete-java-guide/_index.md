@@ -25,10 +25,6 @@ title: Vytvořte soubor MHTML z HTML – Kompletní průvodce Java
 url: /cs/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souboru MHTML z HTML – Kompletní průvodce v Javě
 
 Už jste někdy potřebovali **vytvořit soubor MHTML** z lokální webové stránky, ale nebyli jste si jisti, kterou API zavolat? Nejste v tom sami. V mnoha firemních intranetech je archivace stránky jako jediného, samostatného souboru nutností a nejjednodušší způsob je **programově převést HTML na MHTML**.
@@ -246,8 +242,3 @@ A: Knihovna zvládá soubory až na několik stovek megabajtů, ale spotřeba pa
 Nyní máte solidní, produkčně připravený vzor pro **vytvoření souboru MHTML** z libovolného HTML zdroje pomocí Javy. Kroky — načtení, konfigurace, uložení a ověření — pokrývají celý životní cyklus a kód funguje jak pro přípony `.mhtml`, tak `.mht`, čímž uspokojuje scénáře **convert html to mhtml**, **save html as mhtml** a **export html to mht**.
 
 Dále můžete
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

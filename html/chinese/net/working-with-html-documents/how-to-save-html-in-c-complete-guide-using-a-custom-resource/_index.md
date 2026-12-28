@@ -20,10 +20,6 @@ title: 如何在 C# 中保存 HTML – 使用自定义资源处理程序的完�
 url: /zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南
 
 是否曾想过 **如何保存 HTML** 而不触及文件系统？也许你正在构建一个云原生服务，需要即时生成 HTML 页面、压缩它，或直接返回给客户端。在这种情况下，纯内存方式正是你所需要的。
@@ -253,8 +249,3 @@ class Program
 - 在 ASP.NET Core 中直接将结果流式返回给 HTTP 响应。
 
 动手尝试，依据需求定制处理器，让内存魔法简化你的 HTML 处理管道。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

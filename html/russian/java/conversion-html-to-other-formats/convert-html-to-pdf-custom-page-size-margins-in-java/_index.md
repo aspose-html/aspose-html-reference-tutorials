@@ -24,10 +24,6 @@ title: Преобразовать HTML в PDF – пользовательски
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация HTML в PDF – Пользовательский размер страницы и поля в Java
 
 Когда‑нибудь вам нужно было **конвертировать HTML в PDF** и вы задавались вопросом, как управлять размерами страницы? В этом руководстве мы пройдемся по полному, готовому к запуску решению, которое показывает, как **конвертировать HTML в PDF** с *пользовательским размером PDF‑страницы*, как **установить поля PDF**, и даже как **установить ширину страницы PDF** с помощью Aspose.HTML for Java.  
@@ -231,8 +227,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

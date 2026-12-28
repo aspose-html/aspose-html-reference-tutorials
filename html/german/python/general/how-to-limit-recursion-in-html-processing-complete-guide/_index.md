@@ -56,10 +56,6 @@ title: Wie man Rekursion bei der HTML‑Verarbeitung begrenzt – Vollständiger
 url: /de/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rekursion bei der HTML‑Verarbeitung begrenzt – Komplett‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Rekursion begrenzt**, wenn Sie eine riesige HTML‑Datei parsen? Wahrscheinlich sind Sie schon einmal auf einen Stack‑Overflow‑Fehler gestoßen oder Ihr Skript hat sich endlos aufgehängt, weil eine Ressource immer wieder weitere Ressourcen nachlädt. Kurz gesagt, eine unkontrollierte Rekursionstiefe kann eine einfache Transformation in einen Alptraum verwandeln.  
@@ -250,13 +246,7 @@ Haben Sie weitere Fragen zu Rekursions‑Grenzen, Ressourcen‑Verarbeitung oder
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

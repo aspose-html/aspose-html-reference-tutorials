@@ -22,10 +22,6 @@ title: วิธีแยกวิเคราะห์ HTML ด้วย Java �
 url: /th/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแยกวิเคราะห์ HTML ใน Java – ดึงข้อความจากบทความ HTML
 
 เคยสงสัย **how to parse HTML** เมื่อคุณต้องการข้อความดิบของบทความสำหรับ data‑pipeline หรือการตรวจสอบเนื้อหาอย่างรวดเร็วหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องอ่านไฟล์ HTML, ดึงบทความหลัก, และแปลงเป็นข้อความธรรมดา  
@@ -242,8 +238,3 @@ A: `getTextContent()` already inserts line breaks for block‑level elements (`<
 มีคำถามเพิ่มเติมเกี่ยวกับ **read html file java** หรืออยากได้ความช่วยเหลือในการขยายโซลูชัน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการแยกวิเคราะห์! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "ตัวอย่างผลลัพธ์คอนโซล – วิธีการแยกวิเคราะห์ html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

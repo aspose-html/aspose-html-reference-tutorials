@@ -20,10 +20,6 @@ title: HTML を PNG に変換する際の DPI 設定方法 – 完全ガイド
 url: /ja/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換するときの DPI 設定方法 – 完全ガイド
 
 HTML を PNG に変換するときの **DPI の設定方法** を探しているなら、ここが正解です。このチュートリアルでは、**DPI の設定方法** を示すだけでなく、Aspose.HTML を使って **HTML を PNG に変換**、**HTML を PNG としてエクスポート**、そして **HTML を画像としてレンダリング** するステップバイステップの Java ソリューションをご紹介します。
@@ -182,8 +178,3 @@ Aspose.HTML を使って Java で **HTML を PNG に変換**する際の **DPI �
 ぜひ色々試してみてください：幅や高さ、DPI の値を変えてみる、ファイルサイズを小さくしたい場合は JPEG に切り替える、複数ページを連結して PDF スライドショーを作るなど。概念は同じです—DPI を制御すれば品質を制御できます。
 
 動的な JavaScript 重いページやフォント埋め込みなど、エッジケースに関する質問があればコメントで教えてください。一緒に深掘りしていきましょう。コーディングを楽しんで、鮮明な PNG を手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

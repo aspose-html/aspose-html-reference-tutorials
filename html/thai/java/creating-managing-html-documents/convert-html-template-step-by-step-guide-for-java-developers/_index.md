@@ -64,10 +64,6 @@ title: แปลงเทมเพลต HTML – คู่มือขั้น
 url: /th/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเทมเพลต html – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา Java
 
 หากคุณต้องการ **convert html template** ด้วยข้อมูลแบบไดนามิก บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องทำอย่างไรใน Java คุณจะได้เรียนรู้การ **generate html from xml**, การแนบแหล่งข้อมูล XML ไปยังเทมเพลต, และการทำ **html to html conversion** อย่างน่าเชื่อถือด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -284,8 +280,3 @@ A: หลังจากขั้นตอน **convert html template**, ส่�
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

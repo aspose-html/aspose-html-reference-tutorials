@@ -27,10 +27,6 @@ title: Buscar JSON com JavaScript em Java – Guia Completo
 url: /pt/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # buscar json com javascript em Java – Guia Completo
 
 Já precisou **buscar json com javascript** enquanto executa dentro de uma aplicação Java? Você não está sozinho. Em muitos cenários de integração você desejará obter dados remotos, deixar um script processá‑los e então capturar o HTML renderizado — tudo sem abrir um navegador.  
@@ -218,8 +214,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar documentos HTML assincronamente no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Manipular eventos de carregamento de documento no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Criar sandbox para HTML em Java – Guia passo a passo](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

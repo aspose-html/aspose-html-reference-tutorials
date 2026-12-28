@@ -36,10 +36,6 @@ title: Ustaw niestandardowy agent użytkownika i wymiary ekranu w Aspose.HTML dl
 url: /pl/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw niestandardowy user‑agent i wymiary ekranu w Aspose.HTML dla Javy
 
 Jeśli potrzebujesz **ustawić niestandardowy user‑agent** podczas renderowania HTML przy użyciu Aspose.HTML dla Javy, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Konfigurując sandbox, zyskujesz również możliwość **ustawienia wirtualnego rozmiaru ekranu**, zapewniając, że układ odpowiada rzeczywistemu widokowi przeglądarki.
@@ -184,8 +180,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Renderowanie w wysokiej rozdzielczości w Javie – przechwytywanie zrzutów ekranu stron internetowych z niestandardowym user‑agentem](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [Jak załadować HTML, ustawić DPI urządzenia i odczytać kolor tła](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Utwórz plik HTML w Javie i skonfiguruj usługę sieciową (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

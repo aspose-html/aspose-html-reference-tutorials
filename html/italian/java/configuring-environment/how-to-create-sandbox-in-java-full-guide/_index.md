@@ -49,10 +49,6 @@ title: Come creare sandbox java – guida completa
 url: /it/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare sandbox java – guida completa
 
 Ti sei mai chiesto **come creare sandbox java** per il rendering di contenuti web non attendibili in Java? Non sei solo. Molti sviluppatori hanno bisogno di un'area sicura dove l'HTML possa essere renderizzato senza rischiare il sistema host, e Aspose.HTML Sandbox lo rende un gioco da ragazzi. In questo tutorial vedremo come impostare la dimensione dello schermo, disabilitare l'accesso di rete, caricare un documento HTML e infine renderizzarlo—tutto all'interno di un ambiente sandbox.
@@ -244,10 +240,3 @@ A: Sì—Aspose.HTML richiede una licenza valida per le distribuzioni in produzi
 - [Guida passo passo all'uso del sandbox per Html to Pdf Java](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Guida completa alla creazione di Aspose Html Sandbox in Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Guida completa alla creazione di sandbox in Java](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

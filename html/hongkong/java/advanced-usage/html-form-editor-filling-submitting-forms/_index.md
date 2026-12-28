@@ -68,10 +68,6 @@ url: /zh-hant/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在載入 HTML 時的 Json 解析 Java – 自動填寫表單
 
 在現代的 Java 後端服務中，您常常需要在程式化與網頁互動後 **parse JSON in Java**。使用 Aspose.HTML for Java，您可以載入 HTML 文件、填寫其 `<form>` 元素、提交請求，然後 **json parsing java** 伺服器的 JSON 資料——全部不需要無頭瀏覽器。本教學將逐步說明從載入頁面到擷取 JSON 回應的每個步驟，讓您能將表單自動化直接嵌入 Java 應用程式。
@@ -223,11 +219,3 @@ A: 如需技術支援，請造訪 Aspose.HTML 支援論壇 **[Aspose.HTML suppor
 - [從 URL 載入 HTML 文件（Aspose.HTML for Java）](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [檢查表單提交 - 使用 Aspose.HTML for Java 進行 HTML 表單編輯與提交](/html/java/css-html-form-editing/html-form-editing/)
 - [處理 Aspose.HTML for Java 中的文件載入事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

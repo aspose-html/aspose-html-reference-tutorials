@@ -22,10 +22,6 @@ title: HTML na obrázek tutoriál – Vykreslete HTML do PNG pomocí Aspose.HTML
 url: /cs/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial převodu HTML na obrázek – Render HTML to PNG with Aspose.HTML
 
 Už jste někdy potřebovali **html to image tutorial**, který skutečně funguje od začátku do konce? Možná jste vytvořili dashboard pro reportování a nyní chcete statický snímek pro e‑mail, nebo generujete miniatury pro CMS. V každém případě převod HTML na PNG není raketová věda – ale potřebujete správné kroky a trochu kódu.
@@ -239,8 +235,3 @@ Nyní máte solidní **html to image tutorial**, který pokrývá vše od načte
 **Další kroky:** experimentujte s různými `TextOptions` (např. vlastní webové fonty), prozkoumejte třídu `PdfRenderingOptions`, pokud potřebujete také PDF výstup, nebo integrujte tuto logiku do ASP.NET Core endpointu pro generování screenshotů na požádání. Každé z těchto témat přirozeně rozšiřuje **render html to png** workflow a prohlubuje vaši znalost Aspose.HTML.
 
 Happy coding, and may your images always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

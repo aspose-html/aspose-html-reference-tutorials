@@ -10,10 +10,6 @@ url: /es/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el color de fondo de la imagen para la conversión de EPUB a imagen
 
 En los flujos de trabajo modernos de web y documentos, **Aspose.HTML for Java** te brinda la capacidad de convertir libros electrónicos como EPUB en imágenes raster mientras mantienes un control total sobre la salida visual. Al usar la opción **set image background color** junto con un **custom page size**, puedes producir imágenes que coincidan perfectamente con componentes de UI, diseños de impresión o cualquier requisito de procesamiento posterior. En esta guía recorreremos todo el proceso —desde los requisitos previos hasta la conversión final— para que puedas **convert EPUB to image** con confianza.
@@ -155,10 +151,3 @@ Have questions or need assistance? Reach out to the [Aspose.HTML community](http
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

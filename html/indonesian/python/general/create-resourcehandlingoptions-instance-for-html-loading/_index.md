@@ -31,10 +31,6 @@ title: Buat Instance ResourceHandlingOptions untuk Memuat HTML
 url: /id/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Instance ResourceHandlingOptions untuk Memuat HTML
 
 Pernah bertanya-tanya bagaimana **membuat instance ResourceHandlingOptions** sehingga Anda dapat mencegah halaman HTML raksasa membuat parser Anda meledak? Anda tidak sendirian—dokumen besar dengan skrip bersarang, frame, atau include dapat dengan cepat mengubah proses scraping sederhana menjadi mimpi buruk.  
@@ -171,8 +167,3 @@ Jika Anda merasa panduan ini berguna, silakan bagikan, beri bintang pada repo, a
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

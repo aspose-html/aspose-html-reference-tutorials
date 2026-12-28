@@ -26,10 +26,6 @@ title: PDF készítése HTML‑ből mobil nézetporttal – Teljes Java útmutat
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből mobil nézetablakkal – Teljes Java útmutató
 
 Valaha szükséged volt **PDF létrehozására HTML-ből**, de a kimenet úgy nézett ki, mint egy asztali oldal egy apró telefon képernyőjén? Nem vagy egyedül. Amikor egy reszponzív weboldalt PDF-be konvertálsz, az alapértelmezett nézetablak gyakran figyelmen kívül hagyja a mobil töréspontokat, és egy zsúfolt káoszt eredményez.
@@ -219,8 +215,3 @@ Most már egy stabil **PDF létrehozása HTML-ből** munkafolyamatod van, amely 
 Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a megközelítést az Aspose.PDF-vel vízjelek hozzáadásához, több PDF egyesítéséhez, vagy a dokumentum jelszóval való védelméhez. És ne felejts el más eszközökkel kísérletezni – csak módosítsd a `Size` és `DeviceScaleFactor` értékeket, hogy megfeleljenek a szükséges képpontsűrűségnek.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig olyan élesek papíron, mint egy telefon képernyőjén!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

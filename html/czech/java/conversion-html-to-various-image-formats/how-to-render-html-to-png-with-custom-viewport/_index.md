@@ -25,10 +25,6 @@ title: Jak renderovat HTML do PNG s vlastním viewportem
 url: /cs/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG s vlastním viewportem
 
 Už jste se někdy zamýšleli **jak renderovat html** a získat pixel‑dokonalý PNG pro mobilně‑první design? Nejste v tom sami. Ať už vytváříte automatizované testy vizuální regresie, generujete náhledy pro CMS, nebo jen potřebujete rychlý snímek responzivní stránky, schopnost **convert html to png** za běhu je skutečným zvýšením produktivity.
@@ -153,8 +149,3 @@ Probrali jsme **how to render html** do souboru PNG pomocí Aspose.HTML for Java
 Jste připraveni na další výzvu? Zkuste renderovat PDF místo PNG, nebo experimentujte s CSS media queries pro zachycení portrétu i krajiny. Stejné sandboxové mechaniky platí, takže už máte připravený základ pro celou řadu úloh generování obrázků.
 
 Pokud narazíte na problém, zkontrolujte, že používáte nejnovější Aspose.HTML JAR soubory a že vaše Java runtime odpovídá požadavkům knihovny. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

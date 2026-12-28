@@ -24,10 +24,6 @@ title: แปลง HTML เป็น ZIP ใน C# – คู่มือคร
 url: /th/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น ZIP ใน C# – คู่มือเต็ม
 
 เคยต้องการ **แปลง HTML เป็น ZIP** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องการบรรจุหน้าเว็บพร้อมทรัพยากรของมันเพื่อใช้งานออฟไลน์หรือเพื่อการแจกจ่ายที่ง่าย  
@@ -248,8 +244,3 @@ You should see the console messages and find `output.zip` in the project folder.
 ขั้นตอนต่อไป? ลองเปลี่ยน `MemoryStream` เป็น `FileStream` ใน `MyHandler` เพื่อจัดการกับรูปภาพขนาดกิกะไบต์, หรือรวมตรรกะนี้เข้าไปใน endpoint ของ ASP.NET Core ที่ส่งคืน ZIP ตามคำขอ คุณยังสามารถสำรวจระดับการบีบอัด, การป้องกันด้วยรหัสผ่าน, หรือการประมวลผลต่อของ ZIP ด้วย `System.IO.Compression`  
 
 ทดลองได้ตามสบายและบอกเราในคอมเมนต์ว่าการปรับเปลี่ยนแบบใดทำงานดีที่สุดสำหรับโปรเจกต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

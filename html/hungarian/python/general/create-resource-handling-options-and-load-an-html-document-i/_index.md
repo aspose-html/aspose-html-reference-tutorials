@@ -53,10 +53,6 @@ title: Erőforrás-kezelési opciók létrehozása és HTML-dokumentum betölté
 url: /hu/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre erőforrás‑kezelési beállításokat, és töltsön be egy HTML dokumentumot Pythonban
 
 Ha **erőforrás‑kezelési beállításokat** kell létrehoznia egy HTML importhoz, ez az útmutató pontosan megmutatja, hogyan teheti meg. Akár egy egyszerű oldallal, akár egy *nagy HTML oldallal* dolgozik, amely sok külső erőforrást tölt be, az alábbi lépések segítségével szabályozhatja a mélységet, elkerülheti a körkörös hivatkozásokat, és a memóriahasználatot kiszámíthatóvá teheti.
@@ -230,8 +226,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

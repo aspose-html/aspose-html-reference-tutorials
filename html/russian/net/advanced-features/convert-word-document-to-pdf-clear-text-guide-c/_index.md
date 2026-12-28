@@ -68,10 +68,6 @@ title: Конвертировать документ Word в PDF – Понят
 url: /ru/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация Word документа в PDF – Пошаговое руководство (C#)
 
 Когда‑то вам нужно было **конвертировать Word документ в PDF**, и вы задавались вопросом, почему полученный текст иногда выглядит слегка размытым? Вы не одиноки. Во многих проектах PDF выглядит нормально на экране, но теряет чёткость на мониторах с высоким DPI или при печати. Хорошая новость? Небольшая настройка параметров рендеринга может значительно улучшить чёткость текста в PDF.
@@ -244,8 +240,3 @@ namespace WordToPdfClearText
 - [Конвертировать HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Конвертировать EPUB в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Конвертировать SVG в PDF в .NET с Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

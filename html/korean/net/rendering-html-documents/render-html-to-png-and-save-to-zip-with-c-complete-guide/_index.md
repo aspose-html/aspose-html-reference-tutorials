@@ -23,10 +23,6 @@ title: C#로 HTML을 PNG로 렌더링하고 ZIP으로 저장하기 – 완전 �
 url: /ko/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 HTML을 PNG로 렌더링하고 ZIP에 저장하기 – 완전 가이드
 
 HTML을 **PNG로 렌더링**하고 이미지와 원본 마크업을 함께 보관하는 방법을 몰라 고민한 적 있나요? 혼자가 아닙니다—보고서 도구, 이메일 썸네일, 오프라인 문서 번들을 만들 때 많은 개발자들이 바로 이 문제에 부딪히곤 합니다.  
@@ -272,8 +268,3 @@ A: 기본 `ZipArchive`는 암호화를 지원하지 않습니다. 암호화가 �
 ## 결론
 
 이제
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

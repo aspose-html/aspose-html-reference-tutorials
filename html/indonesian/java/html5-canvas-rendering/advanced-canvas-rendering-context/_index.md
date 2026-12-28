@@ -86,10 +86,6 @@ url: /id/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar gradien pada Canvas dengan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -234,15 +230,8 @@ Anda kini telah mempelajari **how to draw gradient** pada HTML5 Canvas menggunak
 **Diuji dengan:** Aspose.HTML for Java (latest release)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Convert HTML to PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/java/configuring-environment/)
 - [Create PDF from Canvas using Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [How to Use Aspose.HTML for Java - Menguasai Rendering HTML5 Canvas](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

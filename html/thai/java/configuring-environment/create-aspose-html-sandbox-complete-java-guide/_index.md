@@ -48,10 +48,6 @@ title: วิธีสร้าง Aspose sandbox java – คู่มือเ
 url: /th/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Aspose sandbox java – คู่มือเต็ม
 
 เคยต้องการ **create Aspose HTML sandbox** แต่ไม่แน่ใจว่าจะทำให้หน้าที่โหลดแยกจาก JVM หลักของคุณอย่างไร? บางทีคุณอาจกำลังสร้าง web‑scraper, testing harness, หรือแค่ต้องการทดลองกับหน้าเว็บระยะไกลโดยไม่เสี่ยงต่อผลข้างเคียง. ในบทแนะนำนี้เราจะอธิบายขั้นตอนนั้นอย่างละเอียด และเราจะยังแสดงให้คุณเห็น **how to retrieve page title java** จากภายใน sandbox.  
@@ -252,11 +248,3 @@ A: มี. หลังจากโหลดเอกสาร, เรียก 
 - [วิธีใช้ Sandbox สำหรับ Html ไปยัง Pdf Java คู่มือขั้นตอน](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [สร้าง PDF จาก HTML ด้วย Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [เปิดใช้งานการรัน Script ใน Java คู่มือ Aspose Html ฉบับเต็ม](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

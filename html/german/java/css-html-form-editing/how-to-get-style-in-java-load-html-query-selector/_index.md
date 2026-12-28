@@ -24,10 +24,6 @@ title: Wie man Stil in Java bekommt – HTML laden & Query-Selektor
 url: /de/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Stil in Java abruft – HTML laden & Query Selector verwenden
 
 Haben Sie sich jemals gefragt, **wie man den Stil** eines Elements ermittelt, wenn Sie HTML mit Java parsen? Vielleicht bauen Sie einen Scraper, ein Test‑Tool oder müssen einfach visuelle Hinweise auf einer erzeugten Seite prüfen. Die gute Nachricht: Aspose.HTML macht das kinderleicht. In diesem Tutorial zeigen wir, wie man ein HTML‑Dokument lädt, ein **Query‑Selector‑Beispiel** verwendet und schließlich die **background‑color‑Eigenschaft** eines `<div>`‑Elements ausliest. Kein Hexenwerk, nur klarer Java‑Code, den Sie kopieren, einfügen und ausführen können.
@@ -179,8 +175,3 @@ Hat das `<div>` keine Hintergrundfarbe, wird eine leere Zeile ausgegeben – das
 Sie wissen jetzt, **wie man Stil** eines beliebigen Elements ermittelt, wenn Sie ein **HTML‑Dokument laden** mit Aspose.HTML, ein **query selector example** ausführen und die **background‑color‑Eigenschaft** extrahieren. Der Code ist eigenständig, läuft auf jedem aktuellen JDK und behandelt fehlende Elemente oder undefinierte Stile elegant. Von hier aus können Sie das Vorgehen erweitern, um Schriftgrößen, Abstände oder sogar berechnete Werte nach JavaScript‑Ausführung zu holen (Aspose.HTML unterstützt ebenfalls Skriptauswertung).  
 
 Probieren Sie es aus, passen Sie den Selektor an und entdecken Sie weitere CSS‑Schätze. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

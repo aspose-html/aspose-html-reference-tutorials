@@ -51,10 +51,6 @@ title: Cách tải HTML và phân tích các trang HTML lớn bằng Python
 url: /vi/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML và phân tích các trang HTML lớn trong Python
 
 Nếu bạn cần **how to load HTML** trong một script Python xử lý các tài liệu khổng lồ, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ học cách giới hạn tài nguyên trong quá trình tải, tránh đệ quy sâu, và một cách đáng tin cậy **parse large HTML pages** mà không làm cạn kiệt bộ nhớ.
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

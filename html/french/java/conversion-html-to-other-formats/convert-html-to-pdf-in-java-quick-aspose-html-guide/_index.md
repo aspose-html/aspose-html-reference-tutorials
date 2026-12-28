@@ -66,10 +66,6 @@ title: Comment générer un PDF à partir de HTML en Java avec Aspose.HTML
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-quick-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un PDF à partir de HTML en Java avec Aspose.HTML
 
 Si vous devez **générer un PDF à partir de HTML** dans une application Java, vous avez probablement rencontré des bibliothèques qui nécessitent des navigateurs lourds ou une configuration complexe. Ces solutions ajoutent de la latence et une charge de maintenance, surtout lorsque vous voulez simplement transformer un modèle de facture ou un rapport web en PDF portable. Avec **Aspose.HTML for Java**, vous pouvez réaliser une conversion fiable de HTML‑vers‑PDF en quelques lignes de code seulement, sans aucun navigateur externe.
@@ -311,10 +307,3 @@ Si vous rencontrez des problèmes de mise en page ou avez des exigences de forma
 ```groovy
 implementation 'com.aspose:aspose-html:23.10'
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как использовать обработчик в Aspose.HTML – �
 url: /ru/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как использовать обработчик в Aspose.HTML – загрузить HTML, сохранить как ZIP
 
 Когда‑нибудь задумывались **как использовать обработчик** при загрузке веб‑страницы в ваше .NET‑приложение? Возможно, вы пробовали `HtmlDocument.Open` и получили HTML, но изображения, CSS и шрифты исчезли. Это распространённая проблема — ресурсы теряются, если не указать Aspose.HTML, что с ними делать.  
@@ -177,8 +173,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **Изучить другие возможности Aspose.HTML:** Конвертация в PDF, манипуляции DOM, рендеринг без окна браузера.
 
 Есть вопросы по конкретному случаю — возможно, нужно сохранить JavaScript или работать со страницами, защищёнными аутентификацией? Оставляйте комментарий ниже; с радостью помогу разобраться. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

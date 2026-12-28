@@ -23,10 +23,6 @@ title: عدّ أحرف HTML في Java – دليل كامل مع Aspose HTML
 url: /ar/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عدّ أحرف HTML في Java – دليل شامل مع Aspose HTML
 
 هل احتجت يومًا إلى **عدّ أحرف HTML** في ملف ضخم ولم تعرف من أين تبدأ؟ لست وحدك—معظم المطورين يواجهون هذه العقبة عندما يحاولون أول مرة تحليل محتوى تم جمعه من الويب. الخبر السار هو أنه باستخدام Aspose HTML for Java يمكنك القيام بذلك ببضع أسطر فقط، مع تعلم كيفية *استخراج النص من HTML*، وإجراء **بحث غير حساس لحالة الأحرف في Java**، و**استرجاع فهرس الحرف** لأي مصطلح يهمك.
@@ -168,8 +164,3 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 ما الخطوة التالية؟ جرّب استبدال “Aspose” بكلمة مفتاحية يحددها المستخدم، أو وسّع الحلقة لجمع *كل* المطابقات. يمكنك أيضًا تمرير عدد الأحرف إلى لوحة تحكم SEO، أو استخدام الفهرس لتظليل نتائج البحث في واجهة ويب.
 
 إذا أعجبك هذا الدليل، اطلع على مواضيع ذات صلة مثل **الحصول على نص HTML صافي بدون علامات**، **تدفق ملفات HTML الكبيرة**، أو **بناء محرك بحث نصي كامل بسيط باستخدام Java**. برمجة سعيدة، ولتكن عدّات أحرفك دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

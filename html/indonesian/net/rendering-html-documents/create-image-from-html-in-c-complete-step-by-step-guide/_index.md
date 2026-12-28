@@ -24,10 +24,6 @@ title: Buat gambar dari HTML di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar dari HTML di C# – Panduan Lengkap Langkah demi Langkah
 
 Pernah perlu **membuat gambar dari HTML** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika ingin mengubah laporan bergaya web menjadi PNG untuk lampiran email atau thumbnail.  
@@ -227,8 +223,3 @@ HTML rendered and saved to memory stream.
 Sekarang Anda tahu **cara membuat gambar dari HTML** di C# menggunakan Aspose.HTML, **cara merender HTML ke gambar**, **mengonversi HTML ke PNG**, serta cara **menulis stream ke file** tanpa menulis ke disk secara interim. Pendekatannya bersih, sepenuhnya terkelola, dan bekerja di semua platform.  
 
 Cobalah, ubah dimensi, coba JPEG, atau hubungkan kode ini ke layanan web – kemungkinannya tak terbatas. Jika menemukan kendala, silakan tinggalkan komentar; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

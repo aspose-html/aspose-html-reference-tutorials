@@ -23,10 +23,6 @@ title: ดำเนินการ JavaScript ใน Java – รัน JS จ�
 url: /th/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียกใช้ JavaScript ใน Java – รัน JS จาก HTML
 
 เคยสงสัยไหมว่า **execute JavaScript in Java** อย่างไรโดยไม่ต้องเปิดเบราว์เซอร์? คุณไม่ได้เป็นคนเดียวที่คิดแบบนี้ นักพัฒนาจำนวนมากต้องการรันสคริปต์เล็ก ๆ ที่อยู่ในไฟล์ HTML—อาจเพื่อคำนวณค่า ตรวจสอบข้อมูล หรือเพียงดึงตัวแปรเข้าสู่ตรรกะ Java ของคุณ  
@@ -252,8 +248,3 @@ Expression result: 134.0
 - ผสานเทคนิคนี้กับ Selenium สำหรับการทดสอบ UI แบบ headless ที่ต้องตรวจสอบค่าที่คำนวณได้  
 
 ลองใช้ ปรับแต่งโค้ดสั้น ๆ แล้วให้เอนจิน JavaScript ทำงานหนักในขณะที่โค้ด Java ของคุณยังคงสะอาดและปลอดภัยต่อประเภท. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

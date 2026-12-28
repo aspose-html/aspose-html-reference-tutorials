@@ -21,10 +21,6 @@ title: cách tạo html với Aspose – Tìm phần tử, Đặt in đậm
 url: /vi/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách tạo html với Aspose – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **cách tạo html** với một thư viện xử lý các chi tiết rắc rối cho bạn chưa? Bạn không đơn độc. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tìm phần tử theo id và **cách áp dụng in đậm** bằng cách sử dụng API Aspose.HTML cho .NET, để bạn có thể tạo các trang sạch sẽ, có kiểu dáng mà không phải vật lộn với việc nối chuỗi.
@@ -174,8 +170,3 @@ Chúng tôi đã trình bày **cách tạo html** với Aspose từ đầu, minh
 Hãy thoải mái thử nghiệm—thay đổi văn bản, thay đổi kiểu, hoặc nối nhiều thuộc tính `Style` lại với nhau. API Aspose.HTML được thiết kế trực quan, và với các mẫu trong hướng dẫn này, bạn đã sẵn sàng tạo HTML phức tạp một cách lập trình.
 
 Có câu hỏi về **cách sử dụng aspose** cho các kịch bản nâng cao hơn? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /th/java/html5-canvas-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์ HTML5 และ Canvas ด้วย Aspose.HTML สำหรับ Java
 
 ## การแนะนำ
@@ -32,9 +28,3 @@ url: /th/java/html5-canvas-rendering/
 เรียนรู้วิธีการสร้างและแปลง HTML5 Canvas เป็น PDF โดยใช้ Aspose.HTML สำหรับ Java คู่มือนี้เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงโครงการเว็บของตน
 ### [วิธีจำลอง iPhone – คู่มือฉบับสมบูรณ์ด้วย Aspose.HTML](./how-to-emulate-iphone-complete-guide-with-aspose-html/)
 เรียนรู้วิธีจำลองการแสดงผลของ iPhone บนเว็บโดยใช้ Aspose.HTML เพื่อทดสอบและสร้างประสบการณ์ผู้ใช้ที่เหมาะสม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

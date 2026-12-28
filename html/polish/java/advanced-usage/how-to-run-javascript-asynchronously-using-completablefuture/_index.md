@@ -52,10 +52,6 @@ tags:
 title: "Jak uruchomić JavaScript w Java z CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić JavaScript w Javie przy użyciu CompletableFuture
 
 Uruchamianie JavaScript wewnątrz aplikacji Java kiedyś oznaczało blokowanie wątku UI lub uruchamianie zewnętrznego procesu Node. Dziś możesz **run javascript in java** bezpiecznie i asynchronicznie przy użyciu zaledwie kilku linii kodu. W tym tutorialu zobaczysz, jak stworzyć sandboxowy `ScriptEngine`, dodać nieblokujące opóźnienie oraz połączyć obietnicę JavaScript z Java `CompletableFuture`. Na końcu będziesz mieć szablon copy‑and‑paste działający w każdym projekcie Java, od narzędzi desktopowych po mikro‑serwisy.
@@ -232,11 +228,3 @@ A: Tak. Użyj `scriptEngine.put("myObject", javaObject)` przed oceną; obiekt st
 - [Jak uruchomić JavaScript asynchronicznie przy użyciu CompletableFuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Włącz wykonywanie skryptów w Javie – kompletny przewodnik Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Wykonaj JavaScript w Javie – kompletny przewodnik po uruchamianiu JS](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

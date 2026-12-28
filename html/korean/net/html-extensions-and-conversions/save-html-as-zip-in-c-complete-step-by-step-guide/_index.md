@@ -18,10 +18,6 @@ title: C#에서 HTML을 ZIP으로 저장하기 – 완전 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 ZIP으로 저장 – 완전 단계별 가이드
 
 HTML을 **ZIP으로 저장**해야 할 때가 있었지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 페이지와 CSS, 이미지 및 기타 자산을 하나의 아카이브로 묶으려 할 때 벽에 부딪힙니다. 좋은 소식은? Aspose.HTML for .NET을 사용하면 **HTML을 ZIP으로 변환**을 몇 줄의 코드만으로 할 수 있습니다—수동 파일‑시스템 작업이 필요 없습니다.
@@ -230,8 +226,3 @@ zipSaveOptions.CompressionLevel = CompressionLevel.Optimal;
 - 폴더 내 여러 HTML 파일을 일괄 변환 자동화  
 
 궁금한 점이나 특이한 상황이 발생했나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

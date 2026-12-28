@@ -40,10 +40,6 @@ title: 如何使用 Python 为 HTML 标题添加前缀——一步一步指南
 url: /zh/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 为 HTML 标题添加前缀 – 完整教程
 
 在维护经常更新的网站时，使用 Python 为 HTML 标题添加前缀是一项常见需求。在本指南中，我们将逐步演示如何选择多个标题、修改 HTML 标题，并保存修改后的 HTML——全部在编辑器中完成。  
@@ -252,8 +248,3 @@ for html_path in source_dir.glob("*.html"):
 - [如何使用 Aspose.HTML for Java 编辑 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [如何在 Aspose.HTML for Java 中为 HTML 文档添加 CSS – 内联 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

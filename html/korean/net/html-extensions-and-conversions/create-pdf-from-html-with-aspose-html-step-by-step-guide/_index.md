@@ -22,10 +22,6 @@ title: Aspose.HTML를 사용해 HTML에서 PDF 만들기 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 – 완전한 Aspose.HTML 튜토리얼
 
 Ever needed to **create pdf from html** but weren’t sure which library would give you fine‑grained control over fonts, page size, and styling? You’re not alone. In this guide we’ll walk through a real‑world example that **convert html to pdf** using the Aspose.HTML for .NET library, while also showing you how to **set pdf page size** and **append style to head** for custom fonts.
@@ -209,8 +205,3 @@ class Program
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 의도한 대로 정확히 표시되길 바랍니다! 
 
 ![HTML에서 PDF 생성 예시](/images/create-pdf-from-html.png "생성된 PDF를 보여주는 스크린샷 – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

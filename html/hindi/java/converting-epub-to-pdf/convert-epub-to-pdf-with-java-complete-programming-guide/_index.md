@@ -54,10 +54,6 @@ title: जावा के साथ EPUB को PDF में बदलें �
 url: /hi/java/converting-epub-to-pdf/convert-epub-to-pdf-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ EPUB को PDF में बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **EPUB को PDF में बदलने** की ज़रूरत पड़ी है लेकिन आप यह नहीं जानते थे कि कौन सी लाइब्रेरी लेआउट को बरकरार रखेगी? आप अकेले नहीं हैं। चाहे आप एक ई‑लर्निंग प्लेटफ़ॉर्म बना रहे हों या सिर्फ एक डिजिटल किताब को आर्काइव करना चाहते हों, EPUB फ़ाइल को प्रिंटेबल PDF में बदलना एक आम चुनौती है। इस गाइड में हम एक व्यावहारिक समाधान दिखाएंगे जो Aspose.HTML का उपयोग करके **EPUB से PDF उत्पन्न** करता है, और साथ ही दिखाएंगे कि कमांड लाइन से वही रूपांतरण कैसे चलाया जाए।
@@ -298,15 +294,8 @@ java -jar epub-to-pdf.jar mybook.epub mybook.pdf
 
 यदि आप इसे एक सिंगल runnable JAR (टार्गेट मशीन पर Maven नहीं) के रूप में शिप करना चाहते हैं, तो Maven Shade प्लगइन का उपयोग करें:
 
-
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.HTML for Java के साथ EPUB को PDF और इमेज में बदलें](/html/english/java/conversion-epub-to-image-and-pdf/)
 - [Java में EPUB को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [HTML को PDF में Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

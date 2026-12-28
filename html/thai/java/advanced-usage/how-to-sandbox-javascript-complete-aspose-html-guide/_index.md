@@ -46,10 +46,6 @@ title: วิธีการ sandbox JavaScript – คู่มือ Aspose.HT
 url: /th/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแยก sandbox JavaScript – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัย **how to sandbox JavaScript** ว่าอย่างไรเพื่อป้องกันสคริปต์ที่ไม่ประสงค์ดีไม่ให้เจาะระบบของคุณหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลาย ๆ สายงานการทำเว็บ‑automation หรือการประมวลผล HTML คุณต้องให้หน้าเว็บรันสคริปต์ของตนเอง แต่ต้องจำกัดสคริปต์เหล่านั้นให้ทำงานในขอบเขตที่กำหนด—ไม่มีการเรียกเครือข่าย, ไม่มีลูปไม่สิ้นสุด, และไม่มีการเปลี่ยนแปลงขนาดหน้าจอที่ไม่คาดคิด บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนเหล่านั้นอย่างชัดเจน และยังตอบคำถามที่เกี่ยวข้อง **how to run JavaScript in sandbox** ด้วยไลบรารี Aspose.HTML สำหรับ Java อีกด้วย
@@ -251,9 +247,3 @@ A: รองรับ, เอนจิน V8‑based ในตัวสนับ
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

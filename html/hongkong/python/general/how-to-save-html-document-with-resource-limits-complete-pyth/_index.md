@@ -63,10 +63,6 @@ title: 如何在資源限制下儲存 HTML 文件 – 完整 Python 指南
 url: /zh-hant/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 HTML 文件 – 完整 Python 指南
 
 有沒有想過 **how to save html document** 同時緊握其連結資源的大小？也許你已爬取了一個龐大的網站，但匯出的 HTML 因為每個 CSS 和 JavaScript 檔案都會再拉取更多檔案，而這些檔案又會再拉取更多。總之，你需要一種方式告訴儲存器，「在幾層之後停止抓取」。
@@ -264,8 +260,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

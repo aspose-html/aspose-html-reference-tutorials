@@ -55,10 +55,6 @@ url: /ja/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFページサイズをAspose.HTML for Javaで調整する
 
 HTMLからPDFを生成することは、請求書、レポート、電子書籍、コンプライアンス文書などで頻繁に必要とされます。**adjust pdf page size** を行うことで、最終的なPDFがHTMLで設計したレイアウトと一致し、切り取られたコンテンツや不要な余白を防止できます。このチュートリアルでは、HTMLをPDFにレンダリングし、カスタムPDFサイズを設定し、ページが最も幅の広い要素に自動的に拡張するかどうかを制御する方法を学びます。Aspose.HTML for Java を使用した完全なハンズオン例を通じて、プロジェクトでPDFページサイズを自信を持って変更できるようになります。
@@ -231,11 +227,3 @@ PDFページサイズの **adjust**, HTML の **render html to pdf**, カスタ�
 - [Aspose Html 完全 Java ガイドで PDF ページサイズを設定する](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Java で HTML を PDF に変換し、PDF ページサイズと解像度を設定する](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML を XPS に変換し、Aspose.HTML for Java で XPS ページサイズを調整する](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

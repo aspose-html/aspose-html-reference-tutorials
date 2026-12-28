@@ -60,10 +60,6 @@ title: 如何在 Python 中光柵化 SVG – 完整指南
 url: /zh-hant/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中光柵化 SVG – 完整指南
 
 有沒有想過 **如何在 Python 中光柵化 SVG**，當你需要一個網頁縮圖或可列印的位圖時？你並不孤單。在本教學中，我們將一步步示範如何載入 SVG、變更尺寸，並以 PNG 輸出——只需幾行程式碼。
@@ -270,8 +266,3 @@ A: Aspose 提供 30 天完整功能的試用版。長期專案可依需求選擇
 - [如何使用 Aspose.HTML for Java 將 SVG 轉換為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

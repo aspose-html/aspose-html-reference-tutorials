@@ -23,10 +23,6 @@ title: Cách Chuyển Đổi HTML Sang PNG – Hướng Dẫn Chi Tiết Từng 
 url: /vi/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML thành PNG – Hướng Dẫn Chi Tiết Từng Bước
 
 Nếu bạn đang tìm kiếm **cách render html** thành một hình ảnh, bạn đã đến đúng nơi. Cho dù bạn cần **chuyển đổi trang web thành hình ảnh** cho các thumbnail, lưu trữ một trang dưới dạng PNG, hoặc tạo các bản xem trước trên mạng xã hội một cách nhanh chóng, quy trình có thể bất ngờ đơn giản với thư viện phù hợp.
@@ -217,8 +213,3 @@ Chúng tôi đã bao quát mọi thứ bạn cần biết về **cách render ht
 Hãy thử với các URL của bạn, thử nghiệm các kích thước khác nhau, và có thể tự động tạo thumbnail cho danh mục sản phẩm của bạn. Không gì là không thể khi bạn đã nắm vững các kiến thức cơ bản của **render html to png**.
 
 *Sẵn sàng nâng cấp?* Tải gói NuGet, chèn mã vào dự án của bạn, và bắt đầu chuyển đổi các trang web thành hình ảnh ngay hôm nay. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận—chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

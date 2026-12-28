@@ -24,10 +24,6 @@ title: Δημιουργία PNG από Word – Οδηγός C# βήμα‑βή�
 url: /el/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από Word – Πλήρες Tutorial C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε PNG από Word** αλλά δεν ήξερες ποιο API να επιλέξεις; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται μια μικρογραφία για προεπισκόπηση εγγράφου ή μια εικόνα γρήγορης προβολής για email.  
@@ -206,8 +202,3 @@ htmlRenderOptions.PageCount = 1;   // export just one page
 Καλή προγραμματιστική δουλειά, και τα PNG σας να παραμένουν πάντα καθαρά!
 
 ![δημιουργία png από word παράδειγμα](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

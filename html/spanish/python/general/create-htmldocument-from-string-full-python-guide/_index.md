@@ -52,10 +52,6 @@ title: Crear HTMLDocument a partir de una cadena – Guía completa de Python
 url: /es/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear HTMLDocument a partir de una cadena – Guía completa de Python
 
 ¿Alguna vez te has preguntado cómo **crear HTMLDocument a partir de una cadena** sin tocar el sistema de archivos primero? En muchos scripts de automatización recibirás HTML sin procesar – tal vez de una API o de un motor de plantillas – y necesitas tratarlo como un documento real. ¿La buena noticia? Puedes crear un objeto `HTMLDocument` directamente a partir de esa cadena, incrustar un **SVG en línea en HTML**, y luego guardar todo con una sola llamada.  
@@ -253,8 +249,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Crear y gestionar documentos SVG en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

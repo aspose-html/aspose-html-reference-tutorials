@@ -23,10 +23,6 @@ title: Cara Menggunakan ZipArchive di C# – Simpan HTML sebagai ZIP
 url: /id/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan ZipArchive di C# – Menyimpan HTML sebagai ZIP
 
 Pernah bertanya-tanya bagaimana cara menggunakan ZipArchive di C# ketika Anda perlu mengirimkan sebuah halaman HTML beserta gambar, CSS, dan font? Anda tidak sendirian. Dalam banyak skenario web‑to‑desktop, cara termudah untuk memindahkan seluruh halaman adalah dengan mengemas semuanya ke dalam file ZIP.  
@@ -248,8 +244,3 @@ Kami baru saja menunjukkan **cara menggunakan ZipArchive** untuk **menyimpan HTM
 Sekarang Anda dapat mengintegrasikan pola ini ke dalam exporter web‑to‑desktop, generator dokumentasi offline, atau skenario apa pun yang memerlukan pengemasan halaman HTML beserta aset‑asetsnya.  
 
 Ingin melangkah lebih jauh? Cobalah mengompres beberapa halaman HTML ke dalam satu arsip, atau tambahkan file manifest yang mencantumkan semua entri. Anda juga dapat mengeksplorasi enkripsi pada
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

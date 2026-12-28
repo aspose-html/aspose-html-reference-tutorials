@@ -22,10 +22,6 @@ title: HTML 저장 방법 – Aspose HTMLDocument 완전 가이드
 url: /ko/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 저장 방법 – Aspose HTMLDocument 완전 가이드
 
 실시간 사이트에서 소스를 직접 가져오지 않고 **HTML을 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 종종 페이지를 보관하거나 이메일에 삽입하거나 다른 서비스에 전달해야 합니다. 이 튜토리얼에서는 **URL에서 HTML을 로드**하고, **맞춤 리소스 핸들러**를 사용하며, 마지막으로 **웹 페이지 자산을** 메모리 스트림에 **캡처**하는 깔끔한 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다.
@@ -284,8 +280,3 @@ class Program
 ## 결론
 
 이제 **HTML을 저장하는 방법**에 대한 견고하고 프로덕션 준비된 패턴을 갖게 되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Memóriastream létrehozása C#-ban – Teljes útmutató HTML renderelé
 url: /hu/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memóriafolyam létrehozása C#‑ban – Teljes útmutató HTML rendereléssel és ZIP exporttal
 
 Gondolkodtál már azon, hogyan **hozz létre memóriafolyamot** C#‑ban, majd egy HTML dokumentumot PNG‑képpé, ZIP‑fájllá alakíts, vagy akár futás közben megváltoztasd a betűstílusát? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy dokumentum memória‑alapú reprezentációjára van szüksége, de nem akar a fájlrendszert érinteni.  
@@ -277,8 +273,3 @@ Ha tovább szeretnél menni, próbáld ki:
 - **Több HTML‑oldal egyesítése** egy ZIP‑be a tömeges exporthoz.
 
 Kísérletezz nyugodtan, és ne habozz kommentet írni, ha elakadsz. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

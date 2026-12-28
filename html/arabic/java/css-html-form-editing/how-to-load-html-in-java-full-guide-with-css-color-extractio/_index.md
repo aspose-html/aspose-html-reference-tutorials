@@ -23,10 +23,6 @@ title: كيفية تحميل HTML في جافا – دليل كامل لاستخ
 url: /ar/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML في Java – دليل كامل مع استخراج لون CSS
 
 هل تساءلت يومًا **كيف يتم تحميل html** في تطبيق Java ثم استخراج نمط مثل لون النص؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى قراءة ملف HTML، استعراض الـ DOM، والسؤال “ما هو اللون الذي أراه فعليًا؟” دون فتح متصفح.
@@ -185,8 +181,3 @@ Computed color: rgb(255, 0, 0)
 لا تتردد في التجربة – الـ API مرن بما يكفي لأي مهمة تحليل ثابتة يمكنك تخيلها.
 
 **هل لديك أسئلة أو حالة استخدام مميزة؟** اترك تعليقًا أدناه أو افتح قضية في مستودع GitHub حيث تحتفظ بمقتطفاتك. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

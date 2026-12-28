@@ -22,13 +22,6 @@ title: C# のカスタムリソースハンドラ – メモリ上の HTML を Z
 url: /ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムリソースハンドラ – メモリ上で HTML を ZIP アーカイブに変換
 
 Ever needed a **custom resource handler** to grab every image, CSS file, or script that an HTML page pulls in, and then zip everything up without touching the disk? You're not the only one. In many web‑automation or email‑templating scenarios you want the whole page bundled as a single, portable package, and you’d rather keep everything in RAM for speed and security.
@@ -288,8 +281,3 @@ ZIP 内の `index.html` を任意のブラウザで開くと、ファイルシ�
 ---
 
 *レベルアップの準備はできましたか？* 次は Aspose.HTML を使って **convert HTML to PDF** を試したり、ZIP を暗号化してセキュリティを高める実験をしてみましょう。C# でインメモリストリーミングをマスターすれば、可能性は無限です。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

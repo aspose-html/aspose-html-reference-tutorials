@@ -44,10 +44,6 @@ title: JavaでHTML要素からCSSを取得する方法 – 完全ガイド
 url: /ja/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTML要素からCSSを取得する方法 – 完全ガイド
 
 HTML要素からCSSを取得する方法は、プログラムでスタイルを検査する必要がある多くのJava開発者が直面する質問です。このチュートリアルでは、**CSSの取得方法**をブラウザを開かずに示す具体的な例を順に解説し、結果がコンソールに直接出力される様子を確認できます。
@@ -235,7 +231,6 @@ public class CssInspector {
                         """;
 ```
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -243,8 +238,3 @@ public class CssInspector {
 - [Javaでクラスで要素を選択 – 完全ハウツーガイド](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [CSSの追加方法 – Aspose.HTML for JavaでHTMLドキュメントにインラインCSSを追加](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSSの編集方法 – Aspose.HTML for Javaで高度な外部CSS編集](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

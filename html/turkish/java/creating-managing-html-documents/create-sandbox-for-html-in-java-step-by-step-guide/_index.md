@@ -21,10 +21,6 @@ title: Java'da HTML'i nasıl engelleyebiliriz – Sandbox oluştur ve başlığ�
 url: /tr/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML’i Engelleme – Tam Kılavuz
 
 If you’ve ever needed **how to block HTML** while processing third‑party pages in a Java application, you know the pain of unexpected network calls and script execution. In this tutorial we’ll show you exactly how to create a sandbox, **open HTML file sandbox** safely, and **retrieve HTML title Java** without letting any external resources slip through. The steps are concise, the code is ready‑to‑run, and you’ll understand why each setting matters.
@@ -177,8 +173,3 @@ You should see the two‑line output shown earlier, confirming that you have suc
 **Son Güncelleme:** 2026-04-12  
 **Test Edilen Versiyon:** Aspose.HTML for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

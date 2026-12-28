@@ -69,10 +69,6 @@ title: Απόδοση HTML σε PDF σε C# – Βελτιώστε την ποι
 url: /el/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PDF με C# – Βελτίωση Ποιότητας Κειμένου PDF
 
 Έχετε ποτέ χρειαστεί να **render HTML to PDF** αλλά ανησυχείτε ότι το κείμενο που προκύπτει φαίνεται θολό; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν για πρώτη φορά να μετατρέψουν ιστοσελίδες σε εκτυπώσιμα έγγραφα. Τα καλά νέα; Με μερικές μικρές ρυθμίσεις μπορείτε να έχετε άκρως καθαρούς γλύφους, χάρη στην subpixel rendering, και όλη η διαδικασία παραμένει μια ενιαία, καθαρή κλήση C#.
@@ -248,8 +244,3 @@ namespace HtmlToPdfDemo
 - [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Διαχείρισης](/html/english/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

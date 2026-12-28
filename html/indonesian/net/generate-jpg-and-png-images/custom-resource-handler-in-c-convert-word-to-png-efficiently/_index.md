@@ -47,10 +47,6 @@ title: Penangan Sumber Daya Kustom di C# – Mengonversi Word ke PNG Secara Efis
 url: /id/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Mengonversi Word ke PNG dengan Font Tebal dan Font Hinting
 
 Pernah bertanya-tanya bagaimana **custom resource handler** dapat mengubah file .docx langsung menjadi gambar PNG yang tajam? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan kontrol yang detail atas cara dokumen Word di‑stream dan di‑render, terutama ketika ingin **menetapkan font tebal** atau mengaktifkan **font hinting** untuk teks yang lebih jelas.
@@ -314,8 +310,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

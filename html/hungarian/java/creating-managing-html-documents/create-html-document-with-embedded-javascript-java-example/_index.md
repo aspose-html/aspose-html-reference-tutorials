@@ -48,10 +48,6 @@ title: HTML-dokumentum létrehozása beágyazott JavaScript-tel – Java példa
 url: /hu/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása beágyazott JavaScript‑el – Java példa
 
 Valaha is szükséged volt **HTML dokumentum** létrehozására Java kódból, és azon tűnődtél, hogyan ágyazz be JavaScriptet? Ebben az útmutatóban pontosan ezt mutatjuk be lépésről‑lépésre, és egy működő script‑motor példát kapsz, amely kiírja a végső számláló értékét.
@@ -299,7 +295,6 @@ public class HtmlJsDemo {
           + "  document.getElementById('counter').innerHTML = i
 ```
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -307,8 +302,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Üres HTML dokumentumok létrehozása Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [HTML dokumentumok létrehozása karakterláncból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [HTML dokumentum mentése Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

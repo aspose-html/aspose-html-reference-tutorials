@@ -24,10 +24,6 @@ title: تعيين حجم صفحة PDF في Java – دليل Java لتحويل H
 url: /ar/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد حجم صفحة PDF في Java – دليل Java HTML إلى PDF
 
 هل احتجت إلى **تحديد حجم صفحة PDF** من Java لكن لم تكن متأكدًا من أي استدعاء API تستخدم؟ لست وحدك. في العديد من المشاريع يبدو ملف PDF النهائي مضغوطًا أو ممدودًا لأن أبعاد الصفحة الافتراضية لا تتطابق مع تخطيط HTML الأصلي.
@@ -220,8 +216,3 @@ PDF باسم `output.pdf` يطابق أبعاد ورقة A4، يعرض أي مخ
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بملفات PDF ذات الحجم المثالي!
 
 ![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

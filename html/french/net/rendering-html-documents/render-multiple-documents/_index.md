@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/rendering-html-documents/render-multiple-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher plusieurs documents dans .NET avec Aspose.HTML
 
 Dans le monde en constante évolution du développement Web et du traitement de documents, il est essentiel de disposer des bons outils. Aspose.HTML pour .NET est une bibliothèque puissante qui permet aux développeurs de manipuler et de restituer des documents HTML sans effort. Dans ce didacticiel, nous allons nous plonger dans le rendu de plusieurs documents à l'aide d'Aspose.HTML pour .NET.
@@ -97,10 +93,3 @@ Aspose.HTML pour .NET est une bibliothèque .NET qui permet aux développeurs de
 
 ### 5. Où puis-je obtenir de l'aide pour Aspose.HTML pour .NET ?
  Vous pouvez trouver du soutien et des discussions communautaires sur le[Forum Aspose.HTML](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

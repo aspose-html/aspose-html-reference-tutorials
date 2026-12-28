@@ -20,10 +20,6 @@ title: 從 DOCX 建立 HTML 檔案 – 一步一步教學
 url: /zh-hant/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 DOCX 建立 HTML 壓縮檔 – 完整 C# 教學
 
 是否曾需要 **從 DOCX 建立 HTML 壓縮檔**，卻不確定要如何把產生的檔案打包成單一檔案？你並不是唯一有此需求的人。無論是要建置網頁預覽功能，或是將文件匯出供離線使用，將 Word 檔案轉換成自包含的 HTML ZIP 是常見需求。
@@ -196,8 +192,3 @@ styles.css   (auto‑generated stylesheet)
 現在，你可以把這段程式碼嵌入更大的應用程式——Web API、背景服務，甚至桌面工具。接下來可以嘗試自訂 CSS、嵌入字型，或加入 JSON manifest 以實作更豐富的整合。
 
 如果在實作過程中遇到問題，或有想法想分享，歡迎在下方留言。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

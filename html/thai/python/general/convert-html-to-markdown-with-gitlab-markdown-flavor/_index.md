@@ -33,10 +33,6 @@ title: แปลง HTML เป็น Markdown ด้วยรูปแบบ Ma
 url: /th/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ด้วยรูปแบบ GitLab markdown
 
 หากคุณต้องการ **แปลง HTML เป็น Markdown** คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจรที่เปิดใช้งาน **รูปแบบ GitLab markdown** คุณจะได้เรียนรู้วิธีเปิดใช้งานฟีเจอร์ markdown เฉพาะของ GitLab และแปลงไฟล์ HTML ให้เป็น `README.md` ที่สะอาดพร้อมใช้ในที่เก็บของ GitLab
@@ -251,8 +247,3 @@ if __name__ == "__main__":
 - [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

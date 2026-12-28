@@ -22,10 +22,6 @@ title: 從 HTML 產生 PDF – 開發者逐步指南
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – 完整 C# 教學
 
 是否曾需要 **create PDF from HTML** 但不確定該使用哪個 API 呼叫？你並不孤單。無論你是在建立報表儀表板、發票產生器，或是靜態網站匯出工具，將 HTML 轉換成 PDF 是現代以 Web 為中心的應用程式常見需求。
@@ -197,8 +193,3 @@ using (var pdfReader = new PdfReader(outputPath))
 ---
 
 *祝編程愉快！若遇到任何問題，歡迎在下方留言或查看函式庫的 GitHub issue 頁面。社群熱衷分享各種技巧，使 **html to pdf conversion** 更加順暢。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

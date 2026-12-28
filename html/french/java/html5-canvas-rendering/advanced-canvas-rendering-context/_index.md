@@ -85,10 +85,6 @@ url: /fr/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner un dégradé sur Canvas avec Aspose.HTML pour Java
 
 ## Introduction
@@ -233,15 +229,8 @@ Vous avez maintenant appris **comment dessiner un dégradé** sur un Canvas HTML
 **Testé avec :** Aspose.HTML pour Java (dernière version)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/java/configuring-environment/)
 - [Créer un PDF à partir du Canvas avec Aspose.HTML pour Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Comment utiliser Aspose.HTML pour Java – Maîtriser le rendu Canvas HTML5](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -13,10 +13,6 @@ url: /ko/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.HTML으로 문자 집합 설정 방법
 
 ## 소개
@@ -158,10 +154,3 @@ A: [Aspose 릴리스 페이지](https://releases.aspose.com/)에서 체험판을
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.HTML for Java 24.12 (작성 시 최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

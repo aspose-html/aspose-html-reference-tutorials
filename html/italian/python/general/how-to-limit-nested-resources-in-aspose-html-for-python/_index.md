@@ -51,10 +51,6 @@ title: Come limitare le risorse annidate in Aspose.HTML per Python
 url: /it/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare le risorse nidificate in Aspose.HTML per Python
 
 Se hai bisogno di **limitare le risorse nidificate** durante il caricamento di un documento HTML con Aspose.HTML, questa guida ti mostra esattamente come farlo. Controllare la profondità della gestione delle risorse **previene anche la ricorsione infinita** quando una pagina si riferisce a sé stessa tramite CSS, script o immagini.
@@ -227,17 +223,10 @@ Sentiti libero di sperimentare con valori di profondità diversi e condividi le 
 
 ![Diagramma che illustra l'impostazione di limitazione delle risorse nidificate in Aspose.HTML](limit_nested_resources.png "diagramma limitazione risorse nidificate")
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

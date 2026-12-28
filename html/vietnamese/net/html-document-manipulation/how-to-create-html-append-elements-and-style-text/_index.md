@@ -24,10 +24,6 @@ title: Cách tạo HTML – Thêm phần tử và Định dạng văn bản
 url: /vi/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo HTML – Thêm Phần Tử và Định Dạng Văn Bản
 
 Bạn đã bao giờ tự hỏi **cách tạo HTML** từ C# mà không phải dùng string builder chưa? Bạn không phải là người duy nhất. Trong nhiều trường hợp tự động hoá web hoặc tạo email, bạn cần một cách tiếp cận dựa trên DOM sạch sẽ, cho phép bạn thêm phần tử vào body, định dạng nó, và vẫn giữ tính an toàn kiểu dữ liệu.  
@@ -220,8 +216,3 @@ Nếu bạn đã quen với mẫu này, có thể mở rộng để tạo các t
 - **Tùy Chọn Xuất:** Đưa `HTMLDocument` trực tiếp vào Aspose.PDF hoặc Aspose.Words để tạo PDF hoặc DOCX mà không cần chuỗi trung gian.
 
 Hãy thoải mái thử nghiệm, phá vỡ và sau đó sửa lại—đó là cách nhanh nhất để nắm vững lập trình DOM trong C#. Có câu hỏi hoặc trường hợp sử dụng khác? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

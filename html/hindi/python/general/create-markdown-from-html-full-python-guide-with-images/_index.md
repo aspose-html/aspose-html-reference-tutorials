@@ -51,10 +51,6 @@ title: HTML से मार्कडाउन बनाएं – इमेज�
 url: /hi/python/general/create-markdown-from-html-full-python-guide-with-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से Markdown बनाएं – इमेजेज़ के साथ पूर्ण Python गाइड
 
 क्या आपको कभी **create markdown from html** पड़ा है लेकिन चित्रों को जीवित रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। चाहे आप एक ब्लॉग माइग्रेट कर रहे हों, static‑site generator बना रहे हों, या सिर्फ दस्तावेज़ीकरण के लिए एक साफ़ copy‑and‑paste चाहिए, HTML को Markdown में बदलते समय एसेट्स को संरक्षित रखना जले हुए मशालों को संभालने जैसा लग सकता है।
@@ -294,8 +290,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένος Διαχειριστής Πόρων – Μετατροπή HTML σε ZIP σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **custom resource handler** τη διαδρομή σας από ακατέργαστο HTML κατευθείαν σε αρχείο ZIP; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να συσκευάσουν μια σελίδα HTML με τα περιουσιακά της στοιχεία χωρίς να γεμίσουν το δίσκο με προσωρινά αρχεία. Τα καλά νέα; Με το Aspose.HTML μπορείτε να το κάνετε όλα στη μνήμη, και το κόλπο βρίσκεται σε έναν προσαρμοσμένο διαχειριστή πόρων.
@@ -237,8 +233,3 @@ public class HtmlZipController : ControllerBase
 *Εικόνα που απεικονίζει τη ροή ενός προσαρμοσμένου διαχειριστή πόρων που μετατρέπει HTML σε αρχείο ZIP.*
 
 ![ροή εργασίας προσαρμοσμένου διαχειριστή πόρων](https://example.com/placeholder-image.png "ροή εργασίας προσαρμοσμένου διαχειριστή πόρων")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

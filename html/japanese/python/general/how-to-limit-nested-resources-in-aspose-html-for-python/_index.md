@@ -48,10 +48,6 @@ title: Python 用 Aspose.HTML でネストされたリソースを制限する�
 url: /ja/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Pythonでネストされたリソースを制限する方法
 
 Aspose.HTMLでHTMLドキュメントを読み込む際に**ネストされたリソースを制限**する必要がある場合、本ガイドでその手順を正確に示します。リソース処理の深さを制御することで、ページがCSS、スクリプト、画像などで自分自身を参照したときの**無限再帰を防止**することもできます。
@@ -231,8 +227,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Aspose HTMLのカスタムリソースハンドラ – ストリーム保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [JavaScriptをサンドボックス化する方法 – 完全なAspose.HTMLガイド](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Aspose.HTMLでHTMLをPDFにレンダリング – ステップバイステップガイド](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

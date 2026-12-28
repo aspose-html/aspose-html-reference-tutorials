@@ -66,10 +66,6 @@ title: HTML को Markdown में निर्यात कैसे कर�
 url: /hi/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में निर्यात कैसे करें – पूर्ण Python ट्यूटोरियल
 
 क्या आप कभी सोचते थे **how to export html** को एक साफ़, पठनीय Markdown फ़ाइल में बदलने के बारे में? शायद आपके पास एक लेगेसी वेबसाइट है जिसमें `<a>` टैग और पैराग्राफ ब्लॉक्स भरपूर हैं, और आपको वह सामग्री एक static‑site generator में ले जानी है। आप अकेले नहीं हैं—कई डेवलपर्स को कंटेंट माइग्रेशन के दौरान यही समस्या आती है।
@@ -261,8 +257,3 @@ A: नहीं। Inline स्टाइल्स हटाए जाते ह
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Java में HTML को PDF में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

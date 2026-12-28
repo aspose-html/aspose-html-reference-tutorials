@@ -51,10 +51,6 @@ title: استدعاء java من javascript – إضافة كائن مضيف وت
 url: /ar/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استدعاء جافا من جافاسكريبت – إضافة كائن مضيف وتشغيل جافاسكريبت في جافا
 
 هل احتجت إلى **call java from javascript** داخل تطبيق جافا؟ ربما تقوم ببناء محرك تقارير HTML ديناميكي أو تريد ببساطة كشف مسجل جافا إلى سكريبت تتحكم فيه. في هذا الدرس ستتعرف بالضبط على كيفية إضافة كائن مضيف، تشغيل JavaScript في جافا، وحتى **log from JavaScript** إلى الـ JVM — كل ذلك باستخدام Aspose.HTML.
@@ -316,10 +312,3 @@ javaLogger.log('Hello from JavaScript!');
 - [تمكين تنفيذ السكريبت في جافا – دليل Aspose HTML الكامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [تنفيذ جافاسكريبت في جافا – دليل كامل لتشغيل Js من](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [كيفية عزل جافاسكريبت – دليل Aspose HTML الكامل](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

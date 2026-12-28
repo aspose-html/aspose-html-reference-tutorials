@@ -24,10 +24,6 @@ title: Crear PNG a partir de HTML con Aspose.Html – Guía paso a paso
 url: /es/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PNG a partir de HTML con Aspose.Html – Guía completa
 
 ¿Alguna vez necesitaste **crear PNG a partir de HTML** pero no estabas seguro de qué biblioteca podía manejar gráficos vectoriales, antialiasing y tamaños personalizados? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando intentan convertir una página web en un bitmap para miniaturas de correo electrónico, informes o vistas previas en redes sociales.  
@@ -202,8 +198,3 @@ Siéntete libre de experimentar—quizá agregar una marca de agua, o combinar v
 ¡Feliz codificación, y disfruta convirtiendo tus páginas web en PNG nítidos!  
 
 ![Crear PNG a partir de HTML ejemplo](/images/create-png-from-html.png "crear png desde html ejemplo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

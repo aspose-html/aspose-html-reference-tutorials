@@ -54,10 +54,6 @@ title: Převod EPUB do PDF pomocí Javy – Kompletní programovací průvodce
 url: /cs/java/converting-epub-to-pdf/convert-epub-to-pdf-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB do PDF pomocí Javy – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **převést EPUB na PDF**, ale nebyli jste si jisti, která knihovna zachová rozvržení? Nejste v tom sami. Ať už budujete platformu e‑learningu nebo jen chcete archivovat digitální knihu, převod souboru EPUB na tisknutelný PDF je běžná překážka. V tomto průvodci vás provedeme praktickým řešením, které **generuje PDF z EPUB** pomocí Aspose.HTML, a také ukážeme, jak spustit stejný převod z příkazové řádky.
@@ -298,15 +294,8 @@ java -jar epub-to-pdf.jar mybook.epub mybook.pdf
 
 Pokud chcete tento nástroj distribuovat jako jediný spustitelný JAR (bez Maven na cílovém stroji), použijte Maven Shade plugin:
 
-
-
 ## Související tutoriály
 
 - [Převod EPUB do PDF a obrázků pomocí Aspose.HTML pro Java](/html/english/java/conversion-epub-to-image-and-pdf/)
 - [Jak vložit písma při převodu EPUB do PDF v Javě](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

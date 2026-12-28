@@ -24,10 +24,6 @@ title: Создание нового HTML‑элемента на Java – По�
 url: /ru/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нового html‑элемента с Java – Полное руководство Aspose.HTML
 
 Когда‑нибудь задавались вопросом **как создать новый html‑элемент** из Java без борьбы с низкоуровневыми парсерами? Вы не одиноки. Многие разработчики нуждаются в **модификации html с java** «на лету» — будь то шаблонизация писем, динамическая генерация отчетов или простое изменение контента. В этом руководстве мы загрузим HTML‑файл, вставим новый тег `<p>` и сохраним результат, используя Aspose.HTML для Java.
@@ -209,8 +205,3 @@ paragraph.setAttribute("style", "color:#0066CC;font-weight:bold;");
 Есть вопросы? Оставляйте комментарии, экспериментируйте с кодом и удачной разработки! 
 
 ![create new html element example](image.png "Screenshot showing a new paragraph added to the HTML page – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment activer JavaScript dans Java HTMLDocument – Guide étape par é
 url: /fr/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer JavaScript dans Java HTMLDocument – Guide complet
 
 Vous vous êtes déjà demandé **comment activer JavaScript** lorsque vous chargez un fichier HTML depuis Java ? Peut-être que vous créez un générateur de rapports, un extracteur web, ou un moteur de prévisualisation sans tête et vous avez besoin que la logique côté client de la page s’exécute. Bonne nouvelle ? Avec Aspose.HTML, vous pouvez transformer ce « peut‑être » en un solide « oui, ça fonctionne ».
@@ -224,8 +220,3 @@ Chacun de ces sujets s’appuie directement sur les bases du **load html with ja
 ### Réflexions finales
 
 Vous venez d’apprendre **comment activer JavaScript** dans un Java HTMLDocument, d’exécuter un script de page et de récupérer le résultat dans votre application. C’est un modèle simple qui débloque de nombreuses fonctionnalités cachées dans des fichiers HTML autrement statiques. N’hésitez pas à ajuster l’exemple, à expérimenter avec différents scripts et à intégrer cette approche dans des projets plus importants. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

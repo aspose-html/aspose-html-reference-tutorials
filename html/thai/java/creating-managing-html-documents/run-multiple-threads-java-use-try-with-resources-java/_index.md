@@ -22,10 +22,6 @@ title: รันหลายเธรดใน Java – ใช้ try‑with‑r
 url: /th/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # run multiple threads java – use try with resources java
 
 เคยสงสัยไหมว่า **run multiple threads java** จะทำอย่างไรโดยไม่ทำให้กันและกันชนกัน? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกันเมื่อต้องแชร์อ็อบเจกต์ที่เปลี่ยนแปลงได้ระหว่างเธรด ข่าวดีคือ? มีวิธีที่สะอาดและทันสมัยในการทำเช่นนั้น และเริ่มต้นด้วยคำสั่ง `try‑with‑resources`.
@@ -250,8 +246,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - เพิ่มการจัดการข้อผิดพลาดที่ซับซ้อนหรือ logic การ retry สำหรับ I/O ที่ไม่เสถียร
 
 ลองใช้ ปรับจำนวน worker แล้วดูผลลัพธ์ในคอนโซลยังคงเป็นระเบียบ—no
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

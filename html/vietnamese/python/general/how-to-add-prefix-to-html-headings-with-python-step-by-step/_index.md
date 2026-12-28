@@ -42,10 +42,6 @@ title: Cách Thêm Tiền Tố vào Các Tiêu Đề HTML bằng Python – Hư�
 url: /vi/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Tiền Tố vào Tiêu Đề HTML bằng Python – Hướng Dẫn Toàn Diện
 
 Cách thêm tiền tố vào tiêu đề HTML bằng Python là một nhu cầu phổ biến khi bạn duy trì một trang web thường xuyên được cập nhật. Trong hướng dẫn này, chúng ta sẽ đi qua việc chọn nhiều tiêu đề, thay đổi tiêu đề HTML, và lưu lại HTML đã chỉnh sửa — tất cả mà không rời khỏi trình soạn thảo của bạn.  
@@ -263,14 +259,8 @@ Bước tiếp theo? Hãy thử thêm dấu thời gian thay vì thẻ tĩnh, ho
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Chỉnh Sửa HTML Bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cách Thêm CSS – Inline CSS vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

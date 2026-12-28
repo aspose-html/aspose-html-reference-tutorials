@@ -23,12 +23,6 @@ title: Jak parsować HTML w Javie – wczytywanie, zapytania i liczenie element�
 url: /pl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak parsować HTML w Javie – Ładowanie, zapytania i liczenie elementów
 
 Zastanawiałeś się kiedyś **jak parsować HTML w Javie**, gdy potrzebujesz zeskrobać dane produktów lub przeanalizować stronę internetową? Nie jesteś jedyny — programiści ciągle napotykają problemy, próbując odczytać statyczny plik HTML i wyciągnąć tylko te fragmenty, które ich interesują.  
@@ -175,8 +169,3 @@ Gotowy na kolejny krok? Spróbuj zamienić wyrażenie XPath, aby pobrać nazwy p
 Jeśli ten przewodnik był dla Ciebie pomocny, daj łapkę w górę, podziel się nim z kolegą lub zostaw komentarz poniżej z własnym przypadkiem użycia. Szczęśliwego parsowania!  
 
 ![Przykład parsowania HTML w Javie](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

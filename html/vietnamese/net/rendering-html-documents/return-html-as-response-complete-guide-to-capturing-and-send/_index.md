@@ -52,10 +52,6 @@ title: Trả về HTML dưới dạng phản hồi – Hướng dẫn toàn di�
 url: /vi/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trả về HTML dưới dạng Response – Hướng dẫn đầy đủ về việc bắt và gửi HTML với Aspose.HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trả về HTML dưới dạng response** từ một endpoint .NET mà không cần ghi các tệp tạm thời vào đĩa? Bạn không phải là người duy nhất. Trong nhiều micro‑service hoặc hàm serverless, bạn cần markup HTML ngay lập tức, có thể để nhúng vào email hoặc truyền lại cho trình duyệt.  
@@ -247,8 +243,3 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Chuyển đổi HTML sang PDF trong Java – Hướng dẫn Pool Luồng 
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – Hướng dẫn Thread Pool Song song  
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi HTML sang PDF** mà không làm chậm giao diện người dùng hay phải đợi từng tệp hoàn thành một‑một? Bạn không phải là người duy nhất. Trong nhiều kịch bản doanh nghiệp, chúng ta có hàng chục báo cáo, hoá đơn, hoặc trang marketing cần được chuyển thành PDF đồng thời, và việc thực hiện tuần tự không hiệu quả.  
@@ -283,14 +279,8 @@ Thay `libs/*` bằng đường dẫn thực tới các JAR của Aspose.
 
 Bạn đã có một công thức đã được kiểm chứng để **chuyển đổi HTML sang PDF** trong Java bằng **fixed thread pool**, xử lý **nhiều tệp HTML** một cách hiệu quả và **tắt ExecutorService** đúng cách. Chỉ cần đưa mã vào dự án của bạn
 
-
 ## Bạn nên học gì tiếp theo?
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

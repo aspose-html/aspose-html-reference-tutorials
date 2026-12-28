@@ -24,10 +24,6 @@ title: Skapa HTML-dokument och rendera HTML till PNG – Fullständig C#-guide
 url: /sv/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-dokument och rendera HTML till PNG – Komplett C#-guide
 
 Har du någonsin behövt **create html document** programatiskt och sedan omvandla det till en bild som du kan bädda in i en rapport? Du är inte ensam. I många instrumentpaneler, e‑nyhetsbrev eller automatiserade testpipeline måste utvecklare **render html to png** i farten.  
@@ -222,8 +218,3 @@ Från här kan du utforska:
 Prova, justera dimensionerna, byt ut markupen, och se hur enkelt det är att omvandla vilket HTML‑utdrag som helst till en skarp PNG‑bild. Om du stöter på problem, gå tillbaka till tabellen “Vanliga frågor” eller lämna en kommentar—lycklig kodning!  
 
 ![create html document rendered as PNG](images/create-html-doc.png "create html document")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

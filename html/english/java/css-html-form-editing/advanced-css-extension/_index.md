@@ -59,10 +59,6 @@ schemas:
       DOCX, PNG, JPEG, etc.).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use aspose: Advanced CSS Extension Techniques with Aspose.HTML for Java
 
 ## Introduction
@@ -216,11 +212,3 @@ You now know **how to use Aspose.HTML for Java** to apply advanced CSS extension
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

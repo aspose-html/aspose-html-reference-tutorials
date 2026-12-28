@@ -38,10 +38,6 @@ title: Egyéni felhasználói ügynök és képernyőméretek beállítása az A
 url: /hu/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi felhasználói ügynök és képernyőméretek beállítása az Aspose.HTML for Java-ban
 
 Ha **egyedi felhasználói ügynököt** kell beállítania HTML renderelésekor az Aspose.HTML for Java-val, ez az útmutató pontosan megmutatja, hogyan teheti ezt. A sandbox konfigurálásával lehetősége van **virtuális képernyőméret beállítására** is, biztosítva, hogy a layout egy valódi böngésző nézetablakhoz igazodjon.
@@ -186,8 +182,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Nagy DPI renderelés Java-ban – Weboldalak képernyőképeinek rögzítése egyedi felhasználói ügynökkel](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [Hogyan töltsünk be HTML-t, állítsunk be eszköz DPI-t és olvassuk ki a háttérszínt](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [HTML fájl létrehozása Java-ban és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

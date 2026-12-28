@@ -60,10 +60,6 @@ title: Jak použít HtmlSaveOptions v C# s Aspose.HTML
 url: /cs/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat HtmlSaveOptions v C# s Aspose.HTML
 
 Pokud potřebujete řídit, jak Aspose.HTML ukládá HTML dokument, **je nezbytné se naučit, jak používat HtmlSaveOptions**. Tento tutoriál vám krok za krokem ukáže, jak pomocí HtmlSaveOptions povolit tučné a kurzívní web‑fontové styly při ukládání dokumentu.
@@ -305,8 +301,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Jak použít Aspose k renderování HTML do PNG v C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Maak een HTML-document en sla op als zip – Complete C#‑gids
 url: /nl/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak html-document en sla op als zip – Complete C# Gids
 
 Heb je ooit moeten **html-document maken** on the fly en het in een ZIP-bestand verpakken voor transport? Misschien bouw je een rapportageservice die een zelf‑bevat HTML‑pakket oplevert, of wil je gewoon een gegenereerde pagina archiveren samen met de afbeeldingen, CSS en lettertypen. Hoe dan ook, je bent op de juiste plek.
@@ -216,8 +212,3 @@ Je weet nu hoe je **create html document**, **convert html to zip**, en **genera
 Klaar voor de volgende stap? Probeer de lege `MemoryStream` te vervangen door echte afbeeldingen, haal CSS van een CDN, of embed lettertypen. Hetzelfde patroon werkt voor grotere rapporten, e‑mail‑templates, of elke situatie waarin een zelf‑bevat HTML‑bundel waardevol is.
 
 Veel plezier met coderen, en moge je ZIP‑bestanden altijd netjes zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

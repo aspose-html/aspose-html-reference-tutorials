@@ -10,10 +10,6 @@ url: /ar/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML
 
 ## المقدمة
@@ -146,10 +142,3 @@ HTML الديناميكي غالبًا ما يحتوي على سكريبتات �
 
 ### [كيفية إنشاء بيئة عزل لعرض HTML في Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 إنشاء بيئة عزل (sandbox) في جافا وتحديد حجم نافذة العرض لعرض HTML. تعلم كيفية تحميل ملفات HTML بأمان باستخدام كود خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /zh-hant/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 建立自訂結構描述處理程式
 
 ## 介紹
@@ -179,11 +175,3 @@ A: 可前往 Aspose HTML 論壇取得支援 [here](https://forum.aspose.com/c/ht
 - [Aspose.HTML for Java 中的自訂結構過濾器與訊息處理](/html/java/custom-schema-message-handling/)
 - [如何使用自訂結構過濾器過濾 HTML（Java）](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Aspose.HTML for Java 的訊息處理與網路功能](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

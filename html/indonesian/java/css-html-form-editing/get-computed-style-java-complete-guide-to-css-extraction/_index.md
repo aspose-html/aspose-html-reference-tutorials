@@ -32,10 +32,6 @@ title: Dapatkan Computed Style Java – Panduan Lengkap Ekstraksi CSS
 url: /id/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Computed Style Java – Panduan Lengkap untuk Ekstraksi CSS
 
 Pernah membutuhkan **get computed style java** untuk sebuah elemen tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—para pengembang sering menemui kebuntuan ketika mencoba mengambil nilai piksel akhir dari halaman HTML yang hidup menggunakan Java.  
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Men-query HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

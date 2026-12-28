@@ -24,10 +24,6 @@ title: Cómo habilitar el antialiasing al renderizar HTML a PNG en C#
 url: /es/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar el antialiasing al renderizar HTML a PNG en C#
 
 ¿Alguna vez te has preguntado **cómo habilitar el antialiasing** cuando conviertes una página web en un mapa de bits? Es un obstáculo frecuente para cualquiera que haya intentado generar capturas de pantalla nítidas a partir de HTML en Linux o Windows. En esta guía recorreremos un ejemplo completo, listo para ejecutar, que renderiza HTML a PNG con bordes suaves y hinting de texto usando la biblioteca Aspose.HTML.
@@ -168,8 +164,3 @@ Después de ejecutar el programa deberías ver un archivo llamado `hinted.png` e
 Hemos cubierto **cómo habilitar el antialiasing** al renderizar HTML a PNG en C#, demostrado **render html to png**, mostrado cómo **add paragraph to html**, y recorrido **create html document c#** usando Aspose.HTML. El ejemplo completo y ejecutable prueba que puedes generar imágenes de alta calidad con solo unas pocas líneas de código, y los consejos adicionales abordan los obstáculos típicos que podrías encontrar en distintas plataformas.
 
 ¿Listo para el siguiente paso? Prueba a sustituir el párrafo por una tabla compleja, experimenta con gráficos SVG o aumenta el DPI para una salida lista para impresión. El mismo patrón se aplica: crea el documento, configura el renderizado
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

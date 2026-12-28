@@ -22,10 +22,6 @@ title: Dapatkan Judul HTML Java – Render Halaman di Sandbox dengan Lebar Layar
 url: /id/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Judul HTML Java – Render Halaman di Sandbox dengan Lebar Layar
 
 Pernah membutuhkan **get HTML title java** tetapi tidak yakin bagaimana menghindari kejutan jaringan atau rendering yang tidak konsisten? Anda tidak sendirian. Dalam banyak proyek otomasi, judul halaman adalah data pertama yang Anda cari, namun mengambilnya secara andal dapat menjadi sakit kepala—terutama ketika halaman bergantung pada ukuran viewport tertentu.  
@@ -171,8 +167,3 @@ Kami telah menunjukkan cara **get HTML title java** secara andal dengan membuat 
 Cobalah, ubah dimensi layar, dan lihat bagaimana judul berubah di berbagai breakpoint. Setelah Anda merasa nyaman, perluas pola ini untuk mengekstrak meta description, tag Open Graph, atau bahkan fragmen DOM lengkap. Selamat coding, semoga judul Anda selalu akurat! 
 
 ![Contoh output Get HTML title Java](https://example.com/images/get-html-title-java.png "Get HTML title Java – output konsol yang menampilkan judul yang diekstrak")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

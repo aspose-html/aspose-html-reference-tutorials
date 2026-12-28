@@ -20,10 +20,6 @@ title: JavaでCSSを読む方法 – モバイル画面をシミュレートし�
 url: /ja/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSSを読む方法 – モバイル画面をシミュレートしメディアクエリをテスト
 
 実際のHTMLドキュメントから **CSSを読む方法** を、電話を使っているかのように疑似的に確認したことはありますか？レスポンシブなヒーローバナーを調整していて、メディアクエリが生成する背景色を確認したい場合などに役立ちます。このチュートリアルでは、**モバイル画面をシミュレート**し、**デバイスピクセル比を設定**し、**要素のスタイルを取得**し、**メディアクエリをテスト**できる、Aspose HTML for Java を使用した完全な実行可能ソリューションをご紹介します。
@@ -202,8 +198,3 @@ public class SandboxTutorial {
 次のステップに進む準備はできましたか？他の計算済みプロパティ（フォントサイズ、マージンなど）を抽出したり、セレクタのリストをループしたり、このロジックを JUnit テストスイートに組み込んでみてください。同じパターンは、検証が必要なあらゆるレスポンシブコンポーネントに適用できます。
 
 コーディングを楽しんで、メディアクエリが常に期待通りに動作しますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,8 +67,8 @@ schemas:
       - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
       - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
@@ -80,10 +80,6 @@ tags:
 title: HTML को Zip में सहेजें – इन‑मेमोरी आर्काइव के लिए पूर्ण C# गाइड
 url: /hi/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML को Zip में सहेजें – इन‑मेमोरी आर्काइव्स के लिए पूर्ण C# गाइड
 
@@ -312,8 +308,3 @@ A: हैंडलर रिसोर्स को डाउनलोड कर�
 
 **Q: क्या मुझे `MemoryStream` पर `Dispose` कॉल करना आवश्यक है?**  
 A: कठोरता से नहीं—एक बार मेथड रिटर्न हो जाने पर `using` ब्लॉक अपने आप स्ट्रीम को डिस्पोज़ कर देगा, लेकिन स्पष्ट रूप से डिस्पोज़ करना हमेशा एक अच्छा अभ्यास है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

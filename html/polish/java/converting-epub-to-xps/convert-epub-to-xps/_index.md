@@ -13,10 +13,6 @@ url: /pl/java/converting-epub-to-xps/convert-epub-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz XPS z EPUB przy użyciu Aspose.HTML dla Javy
 
 Czy chcesz **utworzyć XPS z plików EPUB** przy użyciu Javy? Aspose.HTML dla Javy upraszcza ten proces. Ten przewodnik krok po kroku przeprowadzi Cię przez całą procedurę, od wymagań wstępnych po import niezbędnych pakietów i podział każdego przykładu na wiele łatwych do śledzenia kroków.
@@ -130,10 +126,3 @@ Jeśli masz dodatkowe pytania lub potrzebujesz dalszej pomocy, zajrzyj na [Aspos
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowano z:** Aspose.HTML for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

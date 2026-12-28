@@ -48,10 +48,6 @@ title: สร้างเอกสาร SVG – คู่มือเต็ม�
 url: /th/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร SVG – คู่มือเต็มสำหรับการฝัง, บันทึกและดึง SVG
 
 เคยสงสัยไหมว่า **สร้างเอกสาร SVG** แบบโปรแกรมได้โดยไม่ต้องเปิดโปรแกรมแก้ไขกราฟิก? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการโลโก้แบบไดนามิกสำหรับเว็บแอปหรือแผนภูมิอย่างรวดเร็วสำหรับรายงาน การสร้าง SVG แบบอัตโนมัติสามารถประหยัดเวลาหลายชั่วโมงจากการทำงานด้วยมือ ในบทเรียนนี้เราจะเดินผ่านการสร้างเอกสาร SVG, ฝัง SVG นั้นในหน้า HTML, บันทึกไฟล์ SVG, และสุดท้ายดึง SVG กลับออกมา—ทั้งหมดโดยใช้ Aspose.HTML for Python
@@ -282,8 +278,3 @@ Happy vector coding!
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

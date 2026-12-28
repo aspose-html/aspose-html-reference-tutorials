@@ -50,10 +50,6 @@ title: HTML'yi Zipleyip PNG Olarak Render Etme – Tam C# Rehberi
 url: /tr/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Zipleyip PNG Olarak Render Etme – Tam C# Rehberi
 
 Hiç **HTML zip nasıl yapılır** dosyalarını ziplerken aynı zamanda resim olarak önizleyebileceğinizi merak ettiniz mi? Belki stillendirilmiş HTML'i hızlı bir PNG küçük resmiyle paketlemesi gereken bir raporlama motoru geliştiriyorsunuzdur. Bu öğreticide tam olarak bunu adım adım göstereceğiz—stilize bir HTML parçacığı oluşturma, **kalın altı çizili** biçimlendirme uygulama, tümünü bir ZIP arşivi olarak kaydetme ve sonunda HTML'i bir PNG'ye render ederek antialiasing ve hinting'i kontrol etme.
@@ -238,8 +234,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML'yi PNG Olarak Render Etme – Tam C# Rehberi](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

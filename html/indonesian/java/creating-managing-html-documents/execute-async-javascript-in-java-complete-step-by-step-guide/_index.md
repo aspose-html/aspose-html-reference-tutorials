@@ -23,10 +23,6 @@ title: Eksekusi JavaScript Asinkron di Java – Panduan Lengkap Langkah demi Lan
 url: /id/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menjalankan async javascript di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **execute async javascript** dari aplikasi Java tetapi tidak yakin harus mulai dari mana? Anda bukan satu‑satunya; banyak pengembang mengalami hal ini saat mencoba menjembatani Java sisi‑server dengan skrip sisi‑klien. Kabar baiknya, dengan Aspose.HTML Anda dapat menjalankan panggilan `fetch` lengkap, membaca file JSON lokal, dan mendapatkan hasilnya kembali ke kode Java Anda—tanpa browser.
@@ -234,8 +230,3 @@ Selanjutnya, Anda dapat mengeksplorasi:
 Semua ekstensi ini tetap berputar di sekitar ide inti memuat HTML, membaca JSON, dan menjalankan JavaScript fetch—jadi Anda sudah siap untuk eksperimen yang lebih mendalam.
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

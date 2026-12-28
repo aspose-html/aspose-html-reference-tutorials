@@ -21,10 +21,6 @@ title: トップレベルawaitの例 – JavaScriptでawait delayを使用する
 url: /ja/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # トップレベルawaitの例 – JavaScriptでawait delayを使用する
 
 モジュールの実行を async IIFE でラップせずに一時停止させる方法を考えたことはありますか？それこそが **top level await example** が可能にすることです。このチュートリアルでは、`await delay javascript` を使って処理を遅延させ、**public class fields javascript** を活用した `increment counter class` を作成する小さなウェブページを順に解説します。最後まで読むと、任意のモダンブラウザで動作する完全なコピー＆ペースト可能なスニペットが手に入ります。
@@ -161,8 +157,3 @@ A: カウンタ自体には必要ありませんが、static ブロックはコ�
 ここからは、より複雑な非同期フローを試したり、遅延を実際の API 呼び出しに置き換えたり、クラスに追加メソッドを拡張したりできます。モダンな JavaScript では、モジュールをファーストクラスの非同期エンティティとして扱えることを覚えておいてください—余分なラッパーは不要です。
 
 コーディングを楽しんで、コメントであなたのバリエーションをぜひ共有してください。このガイドが役立ったら、async パターンに苦戦しているチームメイトと共有しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

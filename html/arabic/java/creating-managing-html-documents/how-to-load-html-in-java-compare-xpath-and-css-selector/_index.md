@@ -23,10 +23,6 @@ title: كيفية تحميل HTML في جافا – مقارنة XPath ومحد�
 url: /ar/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML في Java – مقارنة XPath ومحدد CSS
 
 هل احتجت يوماً إلى **كيفية تحميل html** في تطبيق Java لكنك لم تكن متأكدًا أي طريقة استعلام تختار؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يبدأون في استخراج HTML أو تعديل DOM. الخبر السار؟ مع Aspose.HTML يمكنك تحميل ملف HTML بسطر واحد ثم تقرر ما إذا كان XPath أو محدد CSS يمنحك أنظف النتائج.
@@ -174,8 +170,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

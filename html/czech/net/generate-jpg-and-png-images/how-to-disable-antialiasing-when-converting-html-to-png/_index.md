@@ -23,10 +23,6 @@ title: Jak zakázat antialiasing při převodu HTML na PNG
 url: /cs/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zakázat antialiasing při převodu HTML na PNG
 
 Už jste se někdy zamysleli **jak zakázat antialiasing**, aby váš převod HTML‑to‑PNG vypadal přesně jako zdrojový markup? Možná vytváříte generátor miniatur pro UI komponenty a rozmazané hrany ničí vizuální věrnost. Nejste v tom sami — mnoho vývojářů narazí na tento problém, když se snaží **převést HTML na PNG** pro pixel‑perfektní snímky obrazovky.
@@ -230,8 +226,3 @@ Probrali jsme **jak zakázat antialiasing**, když **převádíte HTML na PNG**,
 Pokud chcete jít dál, zkuste experimentovat s různými formáty obrázků (JPEG, BMP), prozkoumat triky pro škálování vektor‑na‑raster, nebo integrovat tento úryvek do webové služby, která generuje miniatury za běhu. Stejné principy platí, ať už budujete generátor dokumentace, nástroj pro vizuální regresní testování nebo exportér dynamických grafů.
 
 Máte další otázky ohledně renderovacích zvláštností nebo funkcí Aspose.HTML? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

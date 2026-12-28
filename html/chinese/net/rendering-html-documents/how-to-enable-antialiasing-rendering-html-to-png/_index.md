@@ -61,10 +61,6 @@ title: 如何在将HTML渲染为PNG时启用抗锯齿
 url: /zh/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在渲染 HTML 为 PNG 时启用抗锯齿
 
 是否曾经想过在将网页转换为清晰的 PNG 图像时 **如何启用抗锯齿**？你并不孤单——许多开发者在输出出现锯齿或模糊时会遇到难题。好消息是，使用 Aspose.HTML 只需几行代码即可平滑这些边缘。在本教程中，我们将逐步演示将 HTML 渲染为 PNG、将 HTML 转换为图像，以及最终 **将 HTML 保存为 PNG** 并开启抗锯齿的完整步骤。
@@ -200,8 +196,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 下面是一个独立的控制台应用程序，整合了所有内容。复制粘贴，调整 `YOUR_DIRECTORY` 占位符，然后使用 .NET 6 或更高版本运行。
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源均包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -209,8 +203,3 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [.NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose.HTML Sandbox'ta DPI Nasıl Ayarlanır – Tam Java Rehberi
 url: /tr/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Sandbox'ta DPI Nasıl Ayarlanır – Tam Java Rehberi
 
 Aspose.HTML ile bir web sayfasını render ederken **DPI nasıl ayarlanır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok test senaryosunda düzenin belirli bir ekran yoğunluğuna uyması gerekir—baskıya hazır PDF'ler ya da yüksek çözünürlüklü ekran görüntüleri gibi. İyi haber şu ki, Aspose.HTML sandbox DPI, viewport boyutu ve hatta user‑agent dizesini tek bir paket içinde kontrol etmenizi sağlıyor.
@@ -235,8 +231,3 @@ Farklı DPI değerleri, viewport kombinasyonları ve user‑agent'larla deney ya
 - **User‑Agent Spoofing** – bazı sitelerin user‑agent dizesine göre alternatif işaretleme sunduğunu keşfedin.
 
 Sorularınız veya zor bir durumunuz mu var? Bir yorum bırakın, birlikte sorunları çözelim. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 如何在 Aspose HTML 转 PDF（Python）中限制资源
 url: /zh/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML 转 PDF（Python）中限制资源
 
 有没有想过在将一个庞大的网页转换为整洁的 PDF 时**如何限制资源**？你并不孤单——许多开发者在外部 CSS、图片或脚本的层层嵌套超出预期时会遇到瓶颈，导致文件体积膨胀甚至转换失败。
@@ -255,10 +251,7 @@ python convert.py
 
 有疑问或遇到顽固的网站无法转换？在下方留言，让我们一起排查。祝编码愉快！  
 
-
-
 ![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 
 ## 接下来应该学习什么？
 
@@ -267,8 +260,3 @@ python convert.py
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

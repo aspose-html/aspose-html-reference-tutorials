@@ -23,10 +23,6 @@ title: How to Save HTML in C# – Custom Resource Handlers & ZIP
 url: /net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML in C# – Custom Resource Handlers & ZIP
 
 Ever wondered **how to save HTML** in C# without touching the file system? Maybe you need the markup for an email template, or you want to stream it straight to a browser. Either way, the problem is the same: you have an `HTMLDocument` object, but you don’t know where the output should go.
@@ -285,8 +281,3 @@ When you use `MemoryResourceHandler`, everything lives in RAM, which is fine for
 ## Conclusion
 
 You now know **how to save HTML** in C# using a custom `MemoryResourceHandler`, and you’ve seen a concrete implementation of **how to create ZIP** archives with a `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

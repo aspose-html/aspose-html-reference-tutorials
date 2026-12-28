@@ -55,10 +55,6 @@ title: Trích xuất tiêu đề trang bằng Java – Hướng dẫn đầy đ�
 url: /vi/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tiêu đề trang bằng Java – Hướng dẫn đầy đủ sử dụng Aspose.HTML
 
 Bạn đã bao giờ cần **trích xuất tiêu đề trang** từ một trang web từ xa nhưng không muốn ứng dụng của mình tải xuống mọi tệp CSS, script hay hình ảnh không cần thiết? Bạn không phải là người duy nhất. Trong nhiều kịch bản tự động—như kiểm tra SEO hay giám sát nội dung—chúng ta chỉ quan tâm đến siêu dữ liệu của trang, không phải việc hiển thị đầy đủ.
@@ -235,17 +231,10 @@ Sẵn sàng tích hợp vào crawler lớn hơn? Thêm thread pool, đưa danh s
 
 ![Ảnh chụp màn hình hiển thị kết quả console khi trích xuất tiêu đề trang bằng sandbox Aspose.HTML](extract-page-title.png "trích xuất tiêu đề trang bằng sandbox Aspose.HTML")
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 캔버스 텍스트 만들기 – 이미지에 텍스트 렌더링 완전
 url: /ko/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 캔버스 텍스트 만들기 – 완전 렌더링 가이드
 
 캔버스 텍스트를 **create canvas text** 해야 할 때마다 모든 플랫폼에서 선명한 글리프를 얻는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 HTML을 이미지로 변환할 때 Linux에서 텍스트가 흐릿하게 보이는 문제에 부딪힙니다.  
@@ -227,8 +223,3 @@ class Program
 ---  
 
 *캔버스에 선명한 텍스트가 표시된 이미지 (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

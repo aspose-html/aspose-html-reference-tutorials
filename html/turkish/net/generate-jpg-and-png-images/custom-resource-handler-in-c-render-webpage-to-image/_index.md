@@ -56,10 +56,6 @@ title: C#'ta Özel Kaynak İşleyicisi – Web Sayfasını Görsele Dönüştür
 url: /tr/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Özel Kaynak İşleyici – Web Sayfasını Görüntüye Dönüştür
 
 Herhangi bir sitenin mükemmel ekran görüntüsüne **custom resource handler** ile ulaşmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Bir web sayfasının ekran görüntüsünü programlı olarak yakalamak, özellikle görüntüleri ve yazı tiplerini tam istediğiniz yerde kaydetmeniz gerektiğinde, hareketli bir hedefi kovalamak gibi hissettirebilir.
@@ -243,8 +239,3 @@ Bir sorunla karşılaşırsanız veya akıllı bir ayar keşfederseniz yorum bı
 - [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Rehberi](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

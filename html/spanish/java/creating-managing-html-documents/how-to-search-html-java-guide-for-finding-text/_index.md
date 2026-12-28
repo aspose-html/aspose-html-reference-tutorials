@@ -25,10 +25,6 @@ title: cómo buscar HTML – Guía Java para encontrar texto
 url: /es/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo buscar html – Guía Java para encontrar texto
 
 ¿Alguna vez te has preguntado **cómo buscar html** en archivos desde una aplicación Java? En este tutorial te mostraremos cómo cargar un documento HTML, buscar texto en HTML y extraer las posiciones de cada coincidencia, todo con Aspose HTML for Java. Ya sea que necesites encontrar una sola palabra o ejecutar una consulta **search text case insensitive**, los pasos a continuación te cubren.
@@ -135,8 +131,3 @@ Ahora sabes **cómo buscar html** usando Aspose HTML for Java, desde cargar el
 ¿Qué sigue? Prueba a sustituir el término codificado por una cadena suministrada por el usuario, o combina los resultados con una rutina de resaltado que inyecte etiquetas `<mark>` de vuelta en el DOM. También podrías explorar el método `replaceText` de la biblioteca para realizar actualizaciones masivas, útil para automatización SEO o tareas de migración de contenido.
 
 Si te ha gustado esta guía, consulta nuestros otros tutoriales sobre temas relacionados con **load html document java**, como renderizar HTML a PDF o extraer imágenes de una página. ¡Feliz codificación, y que tus búsquedas siempre devuelvan los resultados esperados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

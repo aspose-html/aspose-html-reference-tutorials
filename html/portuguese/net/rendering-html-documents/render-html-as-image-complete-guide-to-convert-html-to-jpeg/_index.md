@@ -23,10 +23,6 @@ title: Renderizar HTML como Imagem – Guia Completo para Converter HTML em JPEG
 url: /pt/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML como Imagem – Tutorial Completo em C#
 
 Já precisou **renderizar HTML como imagem** mas não sabia qual biblioteca escolher? Você não está sozinho. Muitos desenvolvedores se deparam com esse desafio quando querem transformar um trecho de página web em JPEG para miniaturas de e‑mail, PDFs ou painéis de relatórios. A boa notícia? Com Aspose.HTML você pode **renderizar HTML como imagem** em apenas algumas linhas de código C#, e ainda aprenderá a **converter HTML para JPEG**, **salvar HTML como JPG** e **gerar imagem a partir de documento HTML** sem sair do seu IDE.
@@ -213,8 +209,3 @@ Cobremos tudo o que você precisa para **renderizar HTML como imagem** usando As
 Próximos passos? Experimente trocar o formato de saída para PNG, teste diferentes valores de DPI, ou integre o código em um endpoint ASP.NET Core para que sua aplicação web retorne pré‑visualizações JPEG sob demanda. As possibilidades são infinitas, e com o conhecimento adquirido, você está pronto para avançar.
 
 Bom código, e que suas imagens estejam sempre nítidas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: single file html – Spara en webbsida som en HTML-fil i C#
 url: /sv/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Spara en webbsida som en HTML‑fil i C#
 
 Har du någonsin behövt en **single file html** som du kan klistra in i ett e‑postmeddelande eller bädda in i en rapport utan att jaga efter externa resurser? Du är inte ensam. De flesta webbläsare delar upp en sida i HTML, CSS, bilder och teckensnitt, vilket gör delning besvärligt. Lyckligtvis kan du med Aspose.Html ladda en sida från en URL, inline‑alla CSS‑ och bildresurser och skriva resultatet till en enda fil – allt på några rader C#.
@@ -220,8 +216,3 @@ Det täcker huvudflödet för att konvertera vilken åtkomlig sida som helst til
 - Utforska Aspose.Html:s PDF‑ eller bildrenderingsalternativ om du behöver ett icke‑HTML‑arkivformat.
 
 Happy coding, and enjoy the simplicity of a true **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

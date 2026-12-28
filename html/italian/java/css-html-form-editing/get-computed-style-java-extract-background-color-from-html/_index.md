@@ -26,10 +26,6 @@ title: Recupera lo stile calcolato Java – Estrai il colore di sfondo da HTML
 url: /it/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni lo Stile Calcolato Java – Estrai il Colore di Sfondo da HTML
 
 Ti è mai capitato di dover **get computed style java** per un elemento specifico ma non sapevi da dove cominciare? Non sei l'unico—gli sviluppatori spesso si trovano di fronte a un ostacolo quando cercano di leggere i valori CSS finali che il browser applicherebbe. In questo tutorial vedremo come caricare un documento HTML java, individuare l'elemento target e usare Aspose.HTML per recuperare il suo stile calcolato, incluso il sfuggente colore di sfondo.
@@ -218,8 +214,3 @@ Now that the basics are under your belt, consider extending the example:
 - Combina con Selenium per test UI end‑to‑end dove verifichi le proprietà visive.
 
 The sky’s the limit, and the pattern stays the same: load, locate, compute, extract. Happy coding, and may your CSS always resolve exactly as you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

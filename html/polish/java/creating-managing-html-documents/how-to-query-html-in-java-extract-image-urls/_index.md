@@ -26,10 +26,6 @@ title: Jak przeszukiwać HTML w Javie – wyodrębnić adresy URL obrazów
 url: /pl/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapytać HTML w Javie – wyodrębnić adresy URL obrazów
 
 Zastanawiałeś się kiedyś **jak zapytać HTML** w Javie, aby wyciągnąć każde zdjęcie na stronie? Nie jesteś jedyny — programiści stale muszą czytać pliki HTML, pobierać obrazy i potem coś z nimi zrobić. W tym samouczku przeprowadzimy praktyczny przykład, który dokładnie pokazuje **jak zapytać HTML**, jak odczytać plik HTML w stylu Java oraz jak uzyskać adresy URL obrazów w Javie.
@@ -187,8 +183,3 @@ W tym przewodniku omówiliśmy **jak zapytać HTML** w Javie od początku do ko�
 Śmiało dostosuj kod do własnych potrzeb scrapowania — niezależnie od tego, czy chcesz pobierać inne atrybuty, obsługiwać tagi `<a>`, czy przekazywać adresy URL do pobieracza. Wzorzec pozostaje ten sam: wczytaj, zapytaj, iteruj i działaj.
 
 Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

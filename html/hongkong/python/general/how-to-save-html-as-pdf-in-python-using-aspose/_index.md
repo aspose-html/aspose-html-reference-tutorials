@@ -53,10 +53,6 @@ title: 如何在 Python 中使用 Aspose 將 HTML 保存為 PDF
 url: /zh-hant/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose 將 HTML 另存為 PDF
 
 如果您需要 **快速將 HTML 另存為 PDF**，Aspose.HTML for Python 提供了簡潔的一行 API。無論您是建立報告服務還是需要歸檔網頁，本指南都會示範如何以 Python 方式將 HTML 轉換為 PDF，並在處理大型文件時避免記憶體不足的問題。
@@ -260,8 +256,3 @@ print(f"Conversion complete: '{OUTPUT_PATH}' has been created.")
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [.NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

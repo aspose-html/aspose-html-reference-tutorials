@@ -56,10 +56,6 @@ title: Egyéni erőforráskezelő C#‑ban – Weboldal renderelése képpé
 url: /hu/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni erőforráskezelő C#‑ban – Weboldal renderelése képpé
 
 Gondolkodtál már azon, hogyan lehet **custom resource handler**-rel tökéletes képernyőképet készíteni bármely oldalról? Nem vagy egyedül. A weboldal képernyőképének programozott rögzítése olyan, mintha egy mozgó célt próbálnál elkapni, különösen akkor, ha a képeket és betűtípusokat pontosan oda szeretnéd menteni, ahová szükséged van.
@@ -243,8 +239,3 @@ Nyugodtan hagyj megjegyzést, ha elakadsz vagy találsz egy okos trükköt. Bold
 - [Hogyan mentsünk HTML‑t C#‑ban – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hogyan rendereljünk HTML‑t PNG‑ként – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

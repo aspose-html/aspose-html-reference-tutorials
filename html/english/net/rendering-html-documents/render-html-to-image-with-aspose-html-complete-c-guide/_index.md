@@ -43,10 +43,6 @@ title: Render HTML to Image with Aspose.HTML – Complete C# Guide
 url: /net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image with Aspose.HTML – Complete C# Guide
 
 Ever wondered how to **render html to image** directly from a .NET application? You’re not alone—many developers need a quick way to turn a complex web page into a PNG or JPEG for reports, thumbnails, or email previews. In this tutorial we’ll walk through a full, runnable example that not only renders HTML to an image but also shows you **how to convert html to pdf**, zip up the original resources, and sprinkle a few performance‑tuning tips along the way.
@@ -266,17 +262,10 @@ Run the program (`dotnet run`), and watch the console output confirm each step. 
 | *Can I render to JPEG instead of PNG?* | Absolutely. Change the file extension in `RenderToImage` to `.jpg` and optionally set `ImageRenderingOptions.ImageFormat = ImageFormat.Jpeg`. |
 | *Do I need a license for Aspose.HTML?* | A free evaluation works for development, but for production you’ll need a valid license to remove watermarks and lift usage limits. |
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

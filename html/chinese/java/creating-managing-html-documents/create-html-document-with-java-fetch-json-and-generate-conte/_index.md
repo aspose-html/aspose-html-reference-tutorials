@@ -22,10 +22,6 @@ title: 使用 Java 创建 HTML 文档——获取 JSON 并生成内容
 url: /zh/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 – 完整的 Java 教程
 
 是否曾需要**动态创建 HTML 文档**却不知如何将远程数据拉入其中？你并不孤单。在许多项目中，你会想要使用 JavaScript 获取 JSON，将结果注入页面，然后将最终的标记保存为静态文件。本指南将展示如何使用 Aspose.HTML for Java 完成此操作。
@@ -218,8 +214,3 @@ public class JsFetchExample {
 接下来，尝试让脚本循环遍历对象数组、添加 CSS 样式，或使用相同技术生成多页。你也可以将 `fetch` URL 替换为自己的 API，将动态数据转为静态快照——这对 SEO 友好的预渲染非常有用。
 
 祝编码愉快，欢迎在评论区分享你的实验成果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 建立 ResourceHandlingOptions 實例以載入 HTML
 url: /zh-hant/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 ResourceHandlingOptions 實例以載入 HTML
 
 有沒有想過要 **建立 ResourceHandlingOptions 實例**，才能防止巨大的 HTML 頁面把你的解析器炸掉？你不是唯一有此困擾的人——大型文件若包含多層腳本、框架或 include，會很快把簡單的爬取變成噩夢。
@@ -168,8 +164,3 @@ if __name__ == "__main__":
 - [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 .NET 中使用 Aspose.HTML 建立 Stream Provider](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

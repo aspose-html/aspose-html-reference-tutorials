@@ -24,10 +24,6 @@ title: Как стилизовать HTML и преобразовать его �
 url: /ru/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как стилизовать html – Render HTML to PNG with C#
 
 Когда‑то задавались вопросом **как стилизовать html** и затем превратить эту стилизованную разметку в изображение, которое можно вставить в отчёт или письмо? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужен быстрый PNG‑файл абзаца с пользовательским шрифтом, сочетанием жирного и курсивного начертаний и точным размером — без открытия браузера.
@@ -178,8 +174,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - Исследуйте пакетную обработку: отрисовывайте набор HTML‑фрагментов в галерею PNG‑изображений.  
 
 Есть вопросы о масштабировании решения или интеграции его в ASP.NET Core API? Оставляйте комментарий, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

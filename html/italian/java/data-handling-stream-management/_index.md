@@ -7,10 +7,6 @@ weight: 22
 url: /it/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei dati e gestione dei flussi in Aspose.HTML per Java
 
 ## Introduzione
@@ -29,10 +25,3 @@ Converti HTML in JPEG con Aspose.HTML per Java usando flussi di memoria. Segui q
 
 ### [Pool di thread fisso Java: contare le immagini in file paralleli](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Conta le immagini in più file HTML in parallelo usando un pool di thread fisso in Java con Aspose.HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

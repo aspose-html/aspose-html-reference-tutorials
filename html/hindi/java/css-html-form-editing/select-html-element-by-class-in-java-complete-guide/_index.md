@@ -46,10 +46,6 @@ title: जावा में क्लास द्वारा HTML एलि�
 url: /hi/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में क्लास द्वारा HTML एलिमेंट चुनें – पूर्ण गाइड
 
 क्या आपको **जावा में क्लास द्वारा HTML एलिमेंट चुनने** की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को स्क्रैपर बनाते समय, UI कंपोनेंट्स का परीक्षण करते समय, या स्थैतिक पेजों से रिपोर्ट जेनरेट करते समय यह समस्या आती है। इस ट्यूटोरियल में हम एक HTML फ़ाइल लोड करेंगे, दस्तावेज़ को पार्स करेंगे, और **टार्गेटेड एलिमेंट की CSS रंग प्रॉपर्टी** निकालेंगे, वह भी पूरी तरह जावा कोड का उपयोग करके।
@@ -305,8 +301,3 @@ Computed color: rgb(34, 34, 34)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

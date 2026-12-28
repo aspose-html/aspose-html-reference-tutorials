@@ -25,10 +25,6 @@ title: hoe HTML te zippen in C# – gids voor aangepaste resourcehandler
 url: /nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html zippen in C# – handleiding voor aangepaste resource‑handler
 
 Heb je je ooit afgevraagd **hoe je html kunt zippen** rechtstreeks vanuit je C#‑code zonder eerst bestanden naar schijf te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze een HTML‑pagina moeten bundelen met de bijbehorende CSS, afbeeldingen en lettertypen voor offline distributie, en ze eindigen met ad‑hoc bestands‑systeemcode die al snel een onderhoudsmine wordt.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Common Variations & Edge Cases
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

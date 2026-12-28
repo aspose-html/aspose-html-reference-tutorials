@@ -28,10 +28,6 @@ title: Gestionnaire de ressources personnalisé en C# – Convertir le HTML en a
 url: /fr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestionnaire de ressources personnalisé – Convertir HTML en archive ZIP depuis la mémoire
 
 Vous avez déjà eu besoin d’un **custom resource handler** pour récupérer chaque image, fichier CSS ou script qu’une page HTML charge, puis compresser le tout sans toucher le disque ? Vous n’êtes pas le seul. Dans de nombreux scénarios d’automatisation web ou de génération d’e‑mails, vous souhaitez que la page entière soit empaquetée en un seul fichier portable, et vous préférez tout garder en RAM pour la rapidité et la sécurité.
@@ -268,8 +264,3 @@ Essayez‑le — remplacez `YOUR_DIRECTORY/input.html` par n’importe quelle 
 ---
 
 *Prêt à passer au niveau supérieur ?* Ensuite, explorez comment **convert HTML to PDF** avec Aspose.HTML, ou expérimentez le chiffrement du ZIP pour plus de sécurité. Le ciel est la limite quand vous maîtrisez le streaming en mémoire en C#. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

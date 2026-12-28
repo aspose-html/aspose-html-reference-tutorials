@@ -61,10 +61,6 @@ url: /hu/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk az aspose-ot: Fejlett CSS kiterjesztési technikák az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -208,11 +204,3 @@ Most már tudod, **hogyan használjuk az Aspose.HTML for Java‑t** a fejlett CS
 - [Hogyan szerkesszünk CSS‑t – Fejlett külső CSS szerkesztés az Aspose.HTML for Java‑val](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [HTML dokumentum létrehozása Java‑ban belső CSS‑szel az Aspose.HTML használatával](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

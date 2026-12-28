@@ -30,10 +30,6 @@ title: Konvertera HTML till PDF i Java – Guide för parallell batchkonverterin
 url: /sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till PDF i Java – Guide för parallell batchkonvertering
 
 Har du någonsin behövt **konvertera HTML till PDF** men känt att processen var smärtsamt långsam när du hanterade dussintals filer? Du är inte ensam. I många företagsprojekt kan det bli en flaskhals att omvandla en hög av webbsidor till utskrivbara dokument—särskilt när konverteringen körs i en enda tråd.
@@ -221,8 +217,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/english/java/configuring-environment/)
 - [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Fixed thread pool java – Parallell HTML‑rengöring med ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

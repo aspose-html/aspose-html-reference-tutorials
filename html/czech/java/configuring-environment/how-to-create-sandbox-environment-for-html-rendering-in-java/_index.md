@@ -36,10 +36,6 @@ title: Jak vytvořit sandboxové prostředí pro renderování HTML v Javě
 url: /cs/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sandboxové prostředí pro vykreslování HTML v Javě
 
 Pokud potřebujete **vytvořit sandboxové prostředí** pro vykreslování webových stránek, tento návod vám přesně ukáže, jak na to. Na konci budete schopni **nastavit velikost viewportu**, načíst libovolný lokální HTML soubor a udržet proces vykreslování izolovaný od zbytku vaší aplikace.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat Sandbox – nastavit User Agent a získat velikost viewportu](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Jak vytvořit Aspose sandbox v Javě – kompletní průvodce](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Jak používat Sandbox pro HTML do PDF v Javě – krok za krokem průvodce](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

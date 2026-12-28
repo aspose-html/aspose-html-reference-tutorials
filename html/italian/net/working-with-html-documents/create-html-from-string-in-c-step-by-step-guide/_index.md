@@ -23,10 +23,6 @@ title: Crea HTML da una stringa in C# – Guida passo passo
 url: /it/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea HTML da stringa in C# – Guida passo‑passo
 
 Ti è mai capitato di dover **creare HTML da stringa** in un'app .NET e non sapere da dove cominciare? Non sei solo. Molti sviluppatori incontrano questo ostacolo quando vogliono generare pagine dinamiche, corpi di email o markup pronto per PDF al volo. La buona notizia? Con Aspose.HTML puoi trasformare una stringa grezza in un documento HTML completo, decidere esattamente come salvarlo e persino inviare il risultato direttamente in uno stream di memoria. In questo tutorial percorreremo l’intero processo—**come salvare HTML**, **convertire HTML in stream** e collegare un **custom resource handler** usando `HtmlSaveOptions`.
@@ -214,8 +210,3 @@ Se ti è piaciuto questo walkthrough, prova a sostituire il costruttore `HTMLDoc
 ### TL;DR
 
 Ora sai come **creare HTML da stringa** in C#, controllare **come salvare HTML**, **convertire HTML in stream** e collegare un **custom resource handler** tramite `Aspose.HtmlSaving.HtmlSaveOptions`. Il codice è completamente eseguibile, le spiegazioni coprono sia il *cosa* sia il *perché*, e hai a disposizione consigli per casi d’uso reali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

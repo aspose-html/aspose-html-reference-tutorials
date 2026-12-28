@@ -66,10 +66,6 @@ url: /cs/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst webovou stránku Java – Načíst HTML dokumenty z URL pomocí Aspose.HTML
 
 ## Úvod
@@ -204,15 +200,8 @@ A: Fórum komunity Aspose poskytuje rychlou pomoc; navštivte jej [zde](https://
 **Testováno s:** Aspose.HTML for Java 24.10  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Načíst HTML dokumenty ze streamu s Aspose.HTML pro Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Zpracovat události načítání dokumentu v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

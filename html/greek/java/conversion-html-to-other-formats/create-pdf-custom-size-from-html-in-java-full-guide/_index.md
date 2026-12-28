@@ -53,10 +53,6 @@ title: Πώς να ορίσετε το μέγεθος σελίδας PDF κατ�
 url: /el/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το μέγεθος σελίδας PDF κατά τη μετατροπή HTML σε PDF σε Java
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αρχεία PDF προσαρμοσμένου μεγέθους** από μια πηγή HTML αλλά δεν ήσασταν σίγουροι πώς να ελέγξετε τις διαστάσεις ή την ευκρίνεια της εικόνας; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν η προεπιλεγμένη έξοδος A4 φαίνεται λανθασμένη για τα πρότυπα τιμολογίων ή τα φυλλάδια μάρκετινγκ τους.  
@@ -231,11 +227,3 @@ A: Απαιτείται εμπορική άδεια Aspose.HTML για παρα�
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert Canvas to PDF with Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

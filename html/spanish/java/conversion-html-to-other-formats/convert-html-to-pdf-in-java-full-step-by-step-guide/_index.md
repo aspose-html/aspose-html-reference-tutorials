@@ -44,10 +44,6 @@ title: Convertir HTML a PDF en Java – Guía completa paso a paso
 url: /es/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF en Java – Guía Completa Paso a Paso
 
 ¿Necesitas **convertir HTML a PDF** en Java? Convertir HTML a PDF es un requisito frecuente cuando deseas generar facturas, informes o libros electrónicos imprimibles directamente desde contenido web. En este tutorial recorreremos un ejemplo del mundo real que no solo muestra cómo **generar PDF a partir de un archivo HTML**, sino que también responde a la pregunta persistente **cómo convertir HTML a PDF Java** usando la biblioteca Aspose.HTML.
@@ -223,17 +219,10 @@ Ahora dispones de un ejemplo sólido y listo para producción que muestra exacta
 
 ![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
 
-
 ## ¿Qué Deberías Aprender a Continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Convertir HTML a PDF Java – Configuración del Entorno en Aspose.HTML](/html/english/java/configuring-environment/)
 - [Cómo Convertir HTML a PDF Java - Establecer Márgenes de Página con Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convertir HTML a PDF en Java – Guía Paso a Paso con Configuración de Tamaño de Página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

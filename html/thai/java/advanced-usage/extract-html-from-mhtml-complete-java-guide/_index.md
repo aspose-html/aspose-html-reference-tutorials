@@ -51,10 +51,6 @@ title: สกัด HTML จาก MHTML – คู่มือ Java ฉบั�
 url: /th/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึง HTML จาก MHTML – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **extract HTML from MHTML** แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้. ไฟล์ MHTML จะบรรจุหน้าเว็บ, CSS, สคริปต์, และรูปภาพไว้ในไฟล์เดียว—สะดวกสำหรับการบันทึก, แต่ทำให้ยุ่งเมื่อคุณต้องการดึงส่วนต่าง ๆ กลับมา. ในบทแนะนำนี้เราจะแสดงวิธีดึง mhtml, แปลง mhtml เป็นไฟล์, และแม้กระทั่งดึงรูปภาพจาก mhtml ด้วย Aspose.HTML for Java.
@@ -175,8 +171,6 @@ A: เขียนลูปง่าย ๆ ที่วนลูปไฟล์
 **ทดสอบด้วย:** Aspose.HTML for Java 23.10  
 **ผู้เขียน:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -226,11 +220,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [วิธีแปลง HTML เป็น PDF Java – ด้วย Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น XPS ด้วย Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

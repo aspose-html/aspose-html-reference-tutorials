@@ -23,10 +23,6 @@ title: تعيين نسبة بكسل الجهاز في جافا – تحويل HT
 url: /ar/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط نسبة بكسل الجهاز في جافا – تحويل HTML إلى هاتف محمول
 
 هل تساءلت يوماً كيف **تضبط نسبة بكسل الجهاز** في جافا بحيث يبدو ملف HTML كما لو كان على هاتف؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **تحويل HTML إلى هاتف محمول** دون جهاز فعلي، وينتهي بهم الأمر إلى التخمين ما إذا كان التصميم يعمل فعلاً.  
@@ -167,8 +163,3 @@ public class MobileSandbox {
 ## الخلاصة
 
 أصبح لديك الآن سير عمل ثابت **يضبط نسبة بكسل الجهاز** يتيح لك **تحويل HTML إلى هاتف محمول**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

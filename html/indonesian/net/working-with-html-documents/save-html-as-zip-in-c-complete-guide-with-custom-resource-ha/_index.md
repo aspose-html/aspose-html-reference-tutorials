@@ -22,10 +22,6 @@ title: Simpan HTML sebagai ZIP di C# – Panduan Lengkap dengan Penangan Sumber 
 url: /id/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan HTML sebagai ZIP di C# – Panduan Lengkap dengan Penangan Sumber Daya Kustom
 
 Pernah bertanya-tanya bagaimana cara **menyimpan HTML sebagai ZIP** di C# tanpa membuat frustasi? Anda bukan satu-satunya—banyak pengembang mengalami kebuntuan ketika harus mengirimkan halaman HTML bersama gambar, CSS, atau file JavaScript. Kabar baik? Dengan Aspose.HTML Anda dapat melakukannya dalam beberapa langkah rapi, dan **penangan sumber daya kustom** membuat prosesnya mudah.
@@ -217,8 +213,3 @@ Semua ini dibangun di atas pola **penangan sumber daya kustom** yang sama dan te
 ### Pemikiran Akhir
 
 Anda baru saja melihat betapa mudahnya **menyimpan HTML sebagai ZIP** di C# ketika Anda membiarkan Aspose.HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

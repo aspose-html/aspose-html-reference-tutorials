@@ -76,10 +76,6 @@ title: HTML mentése Markdown formátumban Java-ban – Teljes Aspose útmutató
 url: /hu/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése Markdown formátumba Java‑ban – Teljes Aspose útmutató
 
 Valaha is elgondolkodtál, hogyan **HTML-t Markdown‑ba** menthetsz anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Legyen szó blog migrálásáról, dokumentáció mentéséről, vagy egyszerűen csak egy tiszta Markdown másolatról a verziókezeléshez, a HTML Markdown‑ra alakítása olyan, mintha egy titkos nyelvet fejtenél meg.
@@ -267,7 +263,6 @@ Van egy ötleted, amit megosztanál? Írj egy megjegyzést, vagy forkold a péld
 
 ![Diagram, amely bemutatja a HTML → Aspose.HTML → GitHub‑flavored Markdown folyamatot](https://example.com/diagram.png "HTML mentése Markdown munkafolyamat")
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat, és alternatív megvalósítási megközelítéseket felfedezni saját projektjeidben.
@@ -275,8 +270,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Markdown to HTML Java – Konvertálás Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML konvertálása Markdown‑ra Aspose.HTML for Java‑ban](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να αναλύσετε HTML σε Java – Εξαγωγή κειμ
 url: /el/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναλύσετε HTML σε Java – Εξαγωγή Κειμένου από Άρθρα HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναλύσετε HTML** όταν χρειάζεστε το ακατέργαστο κείμενο του άρθρου για μια γραμμή δεδομένων ή έναν γρήγορο έλεγχο περιεχομένου; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν δυσκολίες προσπαθώντας να διαβάσουν ένα αρχείο HTML, να εξάγουν το κύριο άρθρο και να το μετατρέψουν σε απλό κείμενο.  
@@ -246,8 +242,3 @@ A: Η `getTextContent()` ήδη εισάγει αλλαγές γραμμής γ�
 Έχετε περισσότερες ερωτήσεις σχετικά με **read html file java** ή χρειάζεστε βοήθεια για την κλιμάκωση της λύσης; Αφήστε ένα σχόλιο παρακάτω, και καλή ανάλυση! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak renderovat HTML do PNG pomocí Aspose.Html – krok za krokem
 url: /cs/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG pomocí Aspose.Html – krok za krokem průvodce
 
 Už jste se někdy zamysleli nad tím, **jak renderovat HTML** do bitmapového souboru? V tomto průvodci vám ukážeme, **jak renderovat HTML** do PNG pomocí Aspose.Html pro .NET. Ať už vytváříte reportingovou službu, generujete náhledy pro e‑maily, nebo jen potřebujete rychlý vizuál úryvku, převod HTML na obrázek je užitečný trik.
@@ -216,8 +212,3 @@ Prošli jsme **jak renderovat HTML** do PNG obrázku pomocí Aspose.Html, pokrý
 Co dál? Zkuste vyměnit formát PNG za JPEG, pokud záleží na velikosti souboru, experimentujte s vyššími DPI nastavení pro výstup v tiskové kvalitě, nebo vložte vygenerované PNG do PDF generátoru pro kompletní dokumentový workflow. API je dostatečně flexibilní, aby zvládlo všechny tyto scénáře.
 
 Pokud narazíte na nějaké potíže – například chybějící font nebo neočekávané rozložení – zanechte komentář níže. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

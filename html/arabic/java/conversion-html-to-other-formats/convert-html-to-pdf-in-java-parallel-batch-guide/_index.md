@@ -53,10 +53,6 @@ title: تحويل HTML إلى PDF في جافا – دليل الدُفعات ا
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في Java – دليل التحويل المتوازي
 
 هل تساءلت يوماً كيف **تحويل HTML إلى PDF في Java** دون أن تثقل وحدة المعالجة المركزية؟ ربما لديك مجلد مليء بالتقارير أو الفواتير أو صفحات التسويق وتحتاج إلى تحويلها إلى ملفات PDF بسرعة. الخبر السار؟ يمكنك **تحويل ملفات HTML متعددة إلى PDF** بشكل متوازي، مما يوفر دقائق كانت ستستغرقها حلقة أحادية الخيط مملة.
@@ -277,8 +273,3 @@ java.io.IOException: ...
 
 **س: ماذا لو أردت التحويل إلى صيغ أخرى، مثل PNG؟**  
 ج:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

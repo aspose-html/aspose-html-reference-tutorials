@@ -22,10 +22,6 @@ title: DOCX를 PNG/JPG로 변환할 때 안티앨리어싱을 활성화하는 �
 url: /ko/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 PNG/JPG로 변환할 때 안티앨리어싱을 활성화하는 방법
 
 **안티앨리어싱을 활성화**하면 변환된 DOCX 이미지가 거친 대신 선명하게 보이게 할 수 있다는 생각을 해보셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 워드 문서를 PNG 또는 JPG로 변환해야 할 때 선과 텍스트 가장자리가 흐릿해지는 문제에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 거친 출력을 픽셀‑완벽 그래픽으로 바꿀 수 있다는 것입니다—타사 이미지 편집기가 필요 없습니다.
@@ -251,8 +247,3 @@ class Program
 ## Conclusion
 
 **DOCX를 PNG 또는 JPG로 변환할 때 안티앨리어싱을 활성화하는 방법**을 살펴보았습니다. 이를 통해 **convert docx to png**, **convert docx to jpg**는 물론 **how to render docx**까지 완벽히 수행할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

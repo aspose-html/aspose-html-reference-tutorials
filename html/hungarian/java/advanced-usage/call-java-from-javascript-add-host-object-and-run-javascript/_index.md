@@ -54,10 +54,6 @@ title: java hívása javascriptből – host objektum hozzáadása és javascrip
 url: /hu/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java hívása JavaScriptből – host objektum hozzáadása és JavaScript futtatása Java-ban
 
 Valaha is szükséged volt **call java from javascript** egy Java alkalmazáson belül? Lehet, hogy egy dinamikus HTML jelentésmotorral dolgozol, vagy egyszerűen csak egy Java naplózót szeretnél elérhetővé tenni egy általad irányított szkript számára. Ebben az útmutatóban pontosan megmutatjuk, hogyan adhatunk hozzá egy host objektumot, futtathatunk JavaScriptet Java-ban, és akár **log from JavaScript** vissza a JVM-be – mindezt az Aspose.HTML segítségével.
@@ -314,11 +310,6 @@ Próbáld ki, módosítsd a `Logger` vagy `Utils` osztályokat, és nézd meg, m
 **Tesztelve ezzel:** Aspose.HTML for Java 23.10  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -332,11 +323,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Java-ban a szkript végrehajtásának engedélyezése – Teljes Aspose HTML útmutató](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java-ban a JavaScript végrehajtása – Teljes útmutató a JS futtatásához](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Hogyan szandbox-oljuk a JavaScriptet – Teljes Aspose HTML útmutató](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

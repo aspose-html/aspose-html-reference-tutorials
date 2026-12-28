@@ -34,10 +34,6 @@ title: Stel licentiepad aspose.html in Python – volledige gids
 url: /nl/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel licentiepad aspose.html in Python – volledige gids
 
 Als je de **set license path aspose.html** moet instellen voor je Python‑project, laat deze gids je precies zien hoe je het Aspose.HTML‑licentiebestand laadt. Je vermijdt beperkingen van de evaluatiemodus en ontgrendelt de volledige functionaliteit van de **Aspose.HTML Python** SDK.
@@ -182,7 +178,6 @@ Voel je vrij om te experimenteren met verschillende licentielocaties en de snipp
 
 ![voorbeeld diagram set license path aspose.html](license_path_diagram.png)
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -190,8 +185,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Metered‑licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Metered‑licentie gebruiken in .NET met Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

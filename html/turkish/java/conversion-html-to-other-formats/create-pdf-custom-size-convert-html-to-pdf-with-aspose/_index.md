@@ -25,10 +25,6 @@ title: Özel Boyutta PDF Oluştur – Aspose ile HTML'yi PDF'ye Dönüştür
 url: /tr/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Özel Boyut Oluşturma – HTML'yi Aspose ile PDF'ye Dönüştürme
 
 Hiç **HTML dosyasından PDF özel boyut** oluşturmanız gerekti mi? Bu öğreticide **HTML'yi PDF'ye dönüştürme** ve PDF sayfa boyutunu Aspose.HTML for Java kullanarak ayarlama adımlarını göstereceğiz.  
@@ -189,8 +185,3 @@ Artık Aspose.HTML for Java kullanarak bir HTML kaynağından **PDF özel boyut*
 Deney yapmaktan çekinmeyin—`PageSize.LETTER` yerine legal boyut kullanın, kenar boşluklarını ayarlayın ya da kendi yazı tiplerinizi gömün. Sonraki adım olarak **filigran ekleme**, **PDF şifreleme** veya **birden çok HTML dosyasını toplu işleme** konularını keşfedebilirsiniz. Tüm bu konular, az önce ele aldığımız temel kavramlar üzerine inşa edilir.
 
 Belirli bir kenar durumu hakkında sorunuz mu var? Aşağıya yorum bırakın, size yardımcı olayım. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

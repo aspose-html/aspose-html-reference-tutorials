@@ -31,10 +31,6 @@ title: Create PNG from HTML with Aspose.HTML – Full C# Guide
 url: /net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG from HTML with Aspose.HTML – Full C# Guide
 
 Need to **create PNG from HTML** in a .NET project? You’re not alone—many developers hit this exact roadblock when they need a quick snapshot of a webpage for reports, thumbnails, or email previews.  
@@ -230,14 +226,8 @@ Run the program (`dotnet run`) and you’ll see the PNG appear in your project f
 - **Dynamic sizing:** Use `document.Body.GetBoundingClientRect()` to calculate the natural height of the content, then feed those dimensions back into `ImageRenderingOptions`.
 - **Embedding fonts:** Load custom web fonts into a `MemoryStream` and assign them via `@font-face` rules
 
-
 ## What Should You Learn Next?
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

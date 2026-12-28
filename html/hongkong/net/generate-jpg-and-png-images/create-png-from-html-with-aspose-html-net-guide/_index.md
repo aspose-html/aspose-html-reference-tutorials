@@ -53,10 +53,6 @@ title: 使用 Aspose.HTML 從 HTML 產生 PNG – .NET 指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-net-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 於 .NET 建立 PNG 於 HTML – 指南
 
 有沒有想過如何 **從 HTML 建立 PNG**，而不必與無頭瀏覽器搏鬥或玩弄命令列工具？你並非唯一有此需求的人。在許多以 Web 為中心的應用程式中，你需要快速截取頁面的畫面——例如電郵縮圖、PDF 報告或社交媒體預覽。好消息是 Aspose.HTML 讓整個流程變得輕鬆如散步。
@@ -245,17 +241,10 @@ using System;
 using Aspose.Html
 ```
 
-
 ## 接下來你可以學什麼？
-
 
 以下教學與本指南所示技巧密切相關，並可作為進一步的延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [在 .NET 使用 Aspose.HTML 將 HTML 呈現為 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [如何使用 Aspose 將 HTML 呈現為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Afbeelding maken van HTML in C# – Complete stap‑voor‑stap gids
 url: /nl/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak afbeelding van HTML in C# – Complete stapsgewijze handleiding
 
 Heb je ooit **een afbeelding van HTML moeten maken** maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze een web‑gestylede rapport willen omzetten naar een PNG voor e‑mailbijlagen of miniaturen.  
@@ -207,8 +203,3 @@ HTML rendered and saved to memory stream.
 Je weet nu **hoe je een afbeelding van HTML maakt** in C# met Aspose.HTML, hoe je **HTML rendert naar een afbeelding**, **HTML naar PNG converteert**, en de juiste manier om **een stream naar een bestand te schrijven** zonder tussentijdse schijf‑writes. De aanpak is schoon, volledig beheerd, en werkt op meerdere platformen.  
 
 Probeer het, pas de afmetingen aan, probeer JPEG, of koppel de code aan een webservice – de mogelijkheden zijn eindeloos. Als je ergens tegenaan loopt, laat gerust een reactie achter; happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

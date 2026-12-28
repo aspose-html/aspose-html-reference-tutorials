@@ -47,10 +47,6 @@ title: Converti EPUB in DOCX in Java – Guida completa passo passo
 url: /it/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti EPUB in DOCX in Java – Guida completa passo‑passo
 
 Ti sei mai chiesto **come convertire i file EPUB** in documenti Word modificabili senza perdere il layout originale? Non sei solo. In questo tutorial ti guideremo passo dopo passo nel **convertire EPUB in DOCX** usando Aspose.HTML per Java, e ti mostreremo anche **come aggiungere interruzioni di pagina docx** in modo che ogni capitolo inizi su una nuova pagina. Alla fine avrai un programma Java pronto da eseguire che trasforma qualsiasi e‑book in un file Word rifinito—perfetto per modificare, pubblicare o archiviare.
@@ -217,7 +213,6 @@ Se apri il file Word e premi `Ctrl+End`, arriverai alla fine dell’ultimo capit
 | **Interruzioni di pagina non inserite** | Hai chiamato `Conversion.convert` senza passare `DocxSaveOptions`. | Ricorda di usare la sovraccarico a tre argomenti (`Conversion.convert(source, target, options)`). |
 | **Percorso di output errato** | I percorsi relativi possono |
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -225,8 +220,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/english/java/converting-epub-to-xps/)
 - [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

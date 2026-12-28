@@ -68,10 +68,6 @@ title: 'บทเรียน HTML ไป PDF: แปลง HTML เป็น PD
 url: /th/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำ HTML เป็น PDF – แปลง HTML เป็น PDF ด้วย Java
 
 เคยต้องการ **HTML to PDF tutorial** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? ในคู่มือนี้เราจะอธิบายขั้นตอนการแปลงไฟล์ HTML เป็นเอกสาร PDF ด้วย Java และไลบรารี Aspose.HTML หากคุณเคยสงสัย **how to convert HTML** โดยไม่ต้องต่อสู้กับโค้ดการเรนเดอร์ระดับต่ำ คุณมาถูกที่แล้ว
@@ -285,8 +281,3 @@ In this **HTML to PDF tutorial** we:
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan menthetünk HTML-t C#-ban egy egyedi erőforráskezelővel
 url: /hu/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk HTML-t C#‑ban egy egyedi erőforráskezelővel
 
 Gondoltad már, **hogyan menthetünk html‑t** közvetlenül egy karakterláncból anélkül, hogy előbb a lemezre írnánk? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor gyorsan kell jelentéseket generálni vagy tartalmat streamelni egy böngészőnek. A jó hír, hogy az Aspose.HTML a teljes folyamatot gyerekjátékká teszi, és még saját tárolási logikát is beilleszthetsz egy egyedi erőforráskezelővel.
@@ -236,8 +232,3 @@ Nyisd meg a `result.html` fájlt bármely böngészőben, és a “Hello, Aspose
 
 - **Megváltoztatható a kódolás?**  
   Igen – állítsd be a `saveOptions.Encoding = Encoding.UTF8`‑t (vagy bármely más kódolást).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเองใน C# – วิธีสร้าง ZIP ของ HTML
 
 เคยสงสัยไหมว่าจะสร้าง **ตัวจัดการทรัพยากรแบบกำหนดเอง** ที่แปลงเอกสาร HTML ให้เป็นไฟล์ ZIP ที่เรียบร้อยได้อย่างไร? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้องบรรจุหน้า HTML พร้อมกับ CSS, รูปภาพ, และสคริปต์เพื่อการใช้งานแบบออฟไลน์ ข่าวดีคือ? ด้วย Aspose.HTML คุณทำได้เพียงไม่กี่บรรทัดของโค้ด C# — และคุณจะได้การควบคุมเต็มที่ว่าทรัพยากรแต่ละรายการจะถูกเก็บไว้ที่ไหน
@@ -302,8 +298,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

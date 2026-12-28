@@ -32,10 +32,6 @@ title: 在 Python 中從 HTML 建立 PDF – HTML 轉 PDF Python 教學
 url: /zh-hant/python/general/create-pdf-from-html-in-python-html-to-pdf-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中從 HTML 建立 PDF – 完整功能教學
 
 是否曾需要 **從 HTML 建立 PDF**，卻不確定該選擇哪個 Python 函式庫？您並不孤單——許多開發者在嘗試將網頁報告、發票或行銷頁面轉換成可列印的 PDF 時，都會碰到這個問題。  
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [從 HTML 建立 PDF – C# 步驟教學指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

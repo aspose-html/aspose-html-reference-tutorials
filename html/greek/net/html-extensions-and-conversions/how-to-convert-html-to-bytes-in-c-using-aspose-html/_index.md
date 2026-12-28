@@ -54,10 +54,6 @@ title: Πώς να μετατρέψετε το HTML σε bytes σε C# χρησ�
 url: /el/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε bytes σε C# χρησιμοποιώντας Aspose.Html
 
 Αν χρειάζεστε **μετατροπή HTML σε bytes** σε μια εφαρμογή .NET, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα στη διαδικασία. Θα δείτε πώς να **αποθηκεύσετε το HTML ως ροή**, να ενσωματώσετε έναν **προσαρμοσμένο διαχειριστή πόρων**, και τέλος να ανακτήσετε έναν πίνακα byte που μπορείτε να αποθηκεύσετε, να μεταδώσετε ή να ενσωματώσετε αλλού.
@@ -249,8 +245,3 @@ Byte array written to output.html (10234 bytes)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta HTML Nasıl Zip'lenir – HTML'yi Zip'e Kaydet
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML Nasıl Zip'lenir – HTML'yi Zip'e Kaydet
 
 C#'ta HTML zip'leme, web sayfalarını çevrim dışı kullanım için paketlemek istediğinizde sıkça karşılaşılan bir ihtiyaçtır. Tek bir sayfayı görselleriyle birlikte paketlemek ya da tüm bir siteyi dışa aktarmak isterken, **HTML'yi zip'e kaydetmek** her şeyi düzenli ve taşınabilir tutar. Bu öğreticide, HTML işaretlemesini zip'lemenin yanı sıra, her başvurulan kaynağı doğrudan arşive akıtacak tam, çalıştırılabilir bir çözümü adım adım inceleyeceğiz.
@@ -222,8 +218,3 @@ image.png
 Dosyayı unzip edip `index.html` dosyasını bir tarayıcıda açtığınızda, göreli yol korunduğu için görsel doğru şekilde görüntülenir.
 
 ## Sık Sorulan Sorular
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

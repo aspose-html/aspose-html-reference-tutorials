@@ -52,10 +52,6 @@ title: Get page title java – tutorial de definição da device pixel ratio no 
 url: /pt/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter título da página java – definir proporção de pixels do dispositivo no tutorial de sandbox Java
 
 Já precisou **definir a proporção de pixels do dispositivo** ao testar um site responsivo em Java? Você não está sozinho. Muitos desenvolvedores se deparam com o problema de que a página parece perfeita no desktop, mas quebra em telefones de alta DPI. A boa notícia? Com o sandbox do Aspose.HTML você pode emular um iPhone X (ou qualquer dispositivo) diretamente do seu código Java — sem necessidade de navegador.
@@ -246,11 +242,3 @@ Feliz codificação, e que seus layouts móveis estejam sempre nítidos — inde
 - [Obter Título HTML Java Renderizar Página no Sandbox com Largura da Tela](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Criar Sandbox Aspose Html Guia Completo Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Definir Proporção de Pixels do Dispositivo em Java Guia Completo](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

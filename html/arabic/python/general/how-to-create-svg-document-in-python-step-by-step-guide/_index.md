@@ -33,10 +33,6 @@ title: كيفية إنشاء مستند SVG في بايثون – دليل خط�
 url: /ar/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند SVG في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء مستند SVG** برمجيًا، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. ستحصل على مثال كامل قابل للتنفيذ ينشئ رسمًا متجهيًا بسيطًا، يصدر صورة SVG، ويحفظ ملف SVG على القرص.
@@ -233,8 +229,3 @@ if __name__ == "__main__":
 - [إنشاء وإدارة مستندات SVG في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [حفظ مستند SVG في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [كيفية تحويل SVG – دليل كامل باستخدام Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

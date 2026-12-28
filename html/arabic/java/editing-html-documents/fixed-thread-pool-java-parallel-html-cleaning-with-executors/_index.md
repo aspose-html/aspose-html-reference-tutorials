@@ -60,10 +60,6 @@ title: Fixed thread pool java – تنظيف HTML المتوازي باستخد�
 url: /ar/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fixed thread pool java – تنظيف HTML متوازي باستخدام ExecutorService
 
 هل احتجت يومًا إلى **fixed thread pool java** لتسريع معالجة HTML الضخمة؟ لست وحدك. عندما يكون لديك العشرات—أو حتى المئات—من ملفات HTML المملوءة بعناصر `<script>`، فإن تنفيذ العمل تسلسليًا قد يشعر كأنك تشاهد الطلاء يجف.
@@ -300,14 +296,7 @@ All files cleaned successfully!
 **تم الاختبار مع:** Aspose.HTML 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [إنشاء مستندات HTML بشكل غير متزامن في Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [كيفية استعلام HTML في Java – دليل كامل](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

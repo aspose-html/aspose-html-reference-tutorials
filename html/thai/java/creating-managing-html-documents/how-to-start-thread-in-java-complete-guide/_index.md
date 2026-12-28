@@ -30,10 +30,6 @@ title: วิธีเริ่มต้นเธรดใน Java – คู่
 url: /th/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเริ่ม thread ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเริ่ม thread** ใน Java โดยไม่ต้องเจอกับโค้ดซ้ำซ้อนหรือเปล่า? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเว็บครอเลอร์, ตัวอัปเดต UI, หรือแค่ต้องการย้ายการคำนวณหนักออกไป การเชี่ยวชาญการสร้าง thread เป็นทักษะที่จำเป็นสำหรับนักพัฒนา Java ทุกคน
@@ -238,8 +234,3 @@ Worker-2: 2567
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

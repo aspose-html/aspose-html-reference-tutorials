@@ -24,10 +24,6 @@ title: ضبط نسبة بكسل الجهاز في جافا – دليل محاك
 url: /ar/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين device pixel ratio في Java – دليل محاكاة الهاتف المحمول
 
 هل احتجت يومًا إلى **set device pixel ratio** في Java لترى كيف يبدو الصفحة على هاتف جاهز لشاشة Retina؟ لست وحدك. باستخدام Aspose.HTML يمكنك إنشاء sandbox، **set custom user agent**، وحتى **retrieve element background** للألوان—كل ذلك دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -160,8 +156,3 @@ Header background: rgb(255, 255, 255)
 لا تتردد في تعديل أبعاد viewport، تجربة URL مختلف، أو تجربة خصائص CSS أخرى مثل `font-size` أو `margin`. النمط نفسه يعمل مع أي عنصر تحتاج إلى فحصه، مما يجعل هذا النهج أداة متعددة الاستخدامات في صندوق أدوات اختبار الويب الخاص بك.
 
 إذا وجدت هذا الدليل مفيدًا، ففكر في مشاركته مع زملائك أو وضع نجمة على مستودع Aspose.HTML على GitHub. ترميز سعيد، ولتنجح اختباراتك ذات الدقة البكسلية دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

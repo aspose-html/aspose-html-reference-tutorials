@@ -23,10 +23,6 @@ title: Απόδοση HTML ως εικόνα σε C# – Πλήρης οδηγό
 url: /el/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML ως Εικόνα σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε html ως εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται μια μικρογραφία μιας ιστοσελίδας, μια προεπισκόπηση PDF ή ένα banner email που δημιουργείται άμεσα.  
@@ -277,8 +273,3 @@ class Program
 - Παίξτε με το `ImageRenderingOptions.BackgroundColor` για να δημιουργήσετε εικόνες με προσαρμοσμένα φόντα.  
 
 Αν αντιμετωπίσετε οποιεσδήποτε ιδιομορφίες—όπως ελλιπείς γραμματοσειρές ή εξωτερικούς πόρους—ανατρέξτε ξανά στην ενότητα “Συχνές Ερωτήσεις” ή αφήστε ένα σχόλιο παρακάτω. Καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Criar documento HTML e salvar como zip – Guia Completo de C#
 url: /pt/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento html e salvar como zip – Guia Completo C#
 
 Já precisou **criar documento html** rapidamente e empacotá‑lo em um arquivo ZIP para transporte? Talvez você esteja construindo um serviço de relatórios que gera um pacote HTML autônomo, ou simplesmente queira arquivar uma página gerada junto com suas imagens, CSS e fontes. De qualquer forma, você está no lugar certo.
@@ -216,8 +212,3 @@ Agora você sabe como **create html document**, **convert html to zip**, e **gen
 Pronto para o próximo passo? Experimente substituir o `MemoryStream` vazio por imagens reais, buscar CSS de um CDN, ou até incorporar fontes. O mesmo padrão funciona para relatórios maiores, templates de e‑mail, ou qualquer cenário onde um bundle HTML autônomo seja valioso.
 
 Happy coding, and may your ZIPs always be tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

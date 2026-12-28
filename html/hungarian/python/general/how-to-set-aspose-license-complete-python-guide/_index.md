@@ -70,10 +70,6 @@ title: Hogyan állítsuk be az Aspose licencet – Teljes Python útmutató
 url: /hu/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be az Aspose licencet** a Python projektedben anélkül, hogy az értékelési korlátokba ütköznél? Nem vagy egyedül. Sok fejlesztő elakad, amikor megjelenik az első értékelési üzenet, és a megoldás valójában elég egyszerű, ha ismered a megfelelő lépéseket.
@@ -197,8 +193,3 @@ Boldog kódolást, és legyenek a PDF-jeid vízjel‑mentesek!
 - [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hogyan állítsuk be a timeout-ot az Aspose.HTML Java futtatási szolgáltatásban](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

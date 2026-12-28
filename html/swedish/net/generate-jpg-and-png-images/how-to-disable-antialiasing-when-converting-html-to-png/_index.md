@@ -23,10 +23,6 @@ title: Hur man inaktiverar kantutjämning när man konverterar HTML till PNG
 url: /sv/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man inaktiverar kantutjämning vid konvertering av HTML till PNG
 
 Har du någonsin funderat **hur man inaktiverar kantutjämning** så att din HTML‑till‑PNG‑konvertering ser exakt ut som källkoden? Kanske bygger du en miniatyrgenerator för UI‑komponenter och de suddiga kanterna förstör den visuella kvaliteten. Du är inte ensam—många utvecklare stöter på detta problem när de försöker **konvertera HTML till PNG** för pixel‑perfekta skärmdumpar.
@@ -232,8 +228,3 @@ Vi har gått igenom **hur man inaktiverar kantutjämning** när du **konverterar
 Om du vill gå längre, experimentera med olika bildformat (JPEG, BMP), utforska vektor‑till‑raster‑skalningstricks, eller integrera detta kodexempel i en webbtjänst som genererar miniatyrer i realtid. Samma principer gäller oavsett om du bygger en dokumentationsgenerator, ett verktyg för visuell regressions‑testning eller en dynamisk diagramexportör.
 
 Har du fler frågor om renderingsdetaljer eller Aspose.HTML‑funktioner? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/conversion-canvas-to-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 캔버스에서 PDF 만들기
 
 ## 빠른 답변
@@ -101,10 +97,3 @@ A: Aspose.HTML는 필요에 따라 PDF/A‑1b 또는 PDF/A‑2b 준수 문서를
 **마지막 업데이트:** 2025-12-10  
 **테스트 환경:** Aspose.HTML for Java 23.12 (작성 시 최신 버전)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

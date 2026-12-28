@@ -23,10 +23,6 @@ title: Jak použít getcomputedstyle v Javě – Získat barvu pozadí a další
 url: /cs/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít getcomputedstyle v Javě – Extrahovat barvu pozadí a další CSS vlastnosti
 
 Už jste se někdy zamýšleli **jak použít getcomputedstyle**, abyste přečetli přesné barvy, které prohlížeč aplikuje na prvek? Možná budujete sadu vizuálních regresních testů, nebo jen potřebujete získat konečnou velikost písma pro export do PDF. Ať už je to jakkoli, výzva je stejná: máte HTML soubor, potřebujete *vypočtené* CSS, ne jen surová pravidla stylu.
@@ -277,8 +273,3 @@ Další kroky? Zkuste rozšířit pomocníka o:
 - Integraci s headless prohlížečem pro plnohodnotnou podporu media‑queries.
 
 Neváhejte experimentovat a dejte nám vědět
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

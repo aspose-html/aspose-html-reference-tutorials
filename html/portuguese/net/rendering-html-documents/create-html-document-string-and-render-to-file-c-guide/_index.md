@@ -23,10 +23,6 @@ title: Criar string de documento HTML e renderizar para arquivo – Guia C#
 url: /pt/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar String de Documento HTML e Renderizar para Arquivo – Guia C#
 
 Já precisou **create html document string** rapidamente e se perguntou como obter um arquivo real a partir dele? Você não está sozinho. Em muitos cenários de automação web ou geração de relatórios você começa com um pequeno trecho de HTML, então precisa **render html to file** para que navegadores, clientes de e‑mail ou serviços downstream possam consumi‑lo.  
@@ -295,8 +291,3 @@ Abrir `result.html` em qualquer navegador exibirá o título estilizado, o pará
 ## Conclusão
 
 Agora você sabe **how to create html document string**, alimentá‑lo ao Aspose.HTML e **render html to file** enquanto preserva CSS e imagens. O tutorial cobriu tudo desde o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

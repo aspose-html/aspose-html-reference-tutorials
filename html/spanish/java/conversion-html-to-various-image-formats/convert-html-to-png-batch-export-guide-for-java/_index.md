@@ -73,10 +73,6 @@ title: convertir html a png – Guía de exportación por lotes para Java
 url: /es/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir html a png – Tutorial completo de exportación por lotes en Java
 
 ¿Alguna vez necesitaste **convertir html a png** pero solo tenías un puñado de archivos y no tenías tiempo para ejecutarlos uno por uno? No eres el único. En muchos flujos de automatización —piense en generadores de facturas, creadores de miniaturas o instantáneas de sitios estáticos— los desarrolladores deben **convertir múltiples archivos html** de una sola vez. ¿La buena noticia? Con Aspose.HTML para Java puedes crear un *pool de hilos de procesamiento paralelo* y **establecer la resolución de imagen dpi** para cada trabajo, todo sin salir de tu IDE.
@@ -297,8 +293,3 @@ R: Sí, podrías usar Selenium + Chrome sin cabeza o wkhtmltoimage, pero esos en
 
 **P: ¿El pool de hilos respeta el hyper‑threading?**  
 R: Por defecto, el tamaño del pool es igual a `Runtime.getRuntime().availableProcessors()`. Eso incluye los núcleos lógicos, por lo que el hyper‑threading se aprovecha automáticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML C# – Kết xuất sang PNG với phông chữ in
 url: /vi/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML C# – Render thành PNG với phông chữ in đậm nghiêng
 
 Bạn có bao giờ tự hỏi làm thế nào để **create HTML document C#** và ngay lập tức có được một file PNG? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **render HTML to PNG** cho ảnh thu nhỏ email, bảng điều khiển báo cáo, hoặc chỉ để xem nhanh.  
@@ -161,8 +157,3 @@ Chúng tôi vừa trình diễn cách **create HTML document C#**, cấu hình q
 Tiếp theo? Hãy thử thay thế `<div>` bằng một trang HTML đầy đủ, thử nghiệm với các giá trị `DpiX/DpiY` khác nhau để có đầu ra độ phân giải cao, hoặc tích hợp mã vào một endpoint ASP.NET trả về PNG ngay lập tức. Các khả năng gần như vô hạn.
 
 Nếu bạn gặp bất kỳ vấn đề nào hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

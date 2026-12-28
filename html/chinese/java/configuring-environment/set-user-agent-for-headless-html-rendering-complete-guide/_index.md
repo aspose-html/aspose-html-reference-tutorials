@@ -20,10 +20,6 @@ title: 为无头HTML渲染设置用户代理 – 完整指南
 url: /zh/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置用户代理以进行无头 HTML 渲染 – 完整指南
 
 是否曾在爬取网站时需要 **设置用户代理**，但不确定它如何影响渲染的页面？你并不孤单。在许多无头场景中，服务器会根据 UA 字符串决定发送何种 HTML，因此正确设置可能决定是得到空白页面还是你真正需要的内容。
@@ -186,8 +182,3 @@ Title: Example Domain
 接下来，尝试将 URL 替换为根据 UA 字符串提供不同内容的站点，或尝试更高的 DPI 值，观察 CSS 布局的变化。你也可以探索库的 `HTMLDocument.save` 重载，以生成 PDF——这是一种便捷的渲染页面归档方式。
 
 祝编码愉快，愿你的爬虫保持隐蔽！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

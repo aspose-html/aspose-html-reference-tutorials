@@ -23,10 +23,6 @@ title: الحصول على نمط العنصر المحسوب في جافا – 
 url: /ar/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على نمط العنصر المحسوب في Java – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **get element computed style** في Java لكنك لم تكن متأكدًا من أي API تستخدم؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما ينتقلون من البرمجة على جانب المتصفح إلى المعالجة على جانب الخادم. الخبر السار هو أنه باستخدام Aspose.HTML يمكنك تحميل ملف HTML، اختيار عنصر حسب الفئة، واستخراج أي خاصية CSS—بما في ذلك لون الخلفية المتعثر—دون مغادرة Java.
@@ -222,8 +218,3 @@ if (highlightedDiv == null) {
 الخطوات التالية؟ حاول توسيع المثال لتكرار جميع العناصر ذات الفئة المحددة، أو كتابة الأنماط المستخرجة إلى ملف JSON لمزيد من التحليل. يمكنك أيضًا دمج ذلك مع Aspose.PDF لإنشاء تقرير يتضمن الألوان المحسوبة—مثالي لأنابيب اختبار واجهة المستخدم الآلية.
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، أو اطلع على الوثائق الرسمية لـ Aspose لمزيد من التفاصيل حول DOM API. برمجة سعيدة، واستمتع بقوة استخراج CSS من جانب الخادم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

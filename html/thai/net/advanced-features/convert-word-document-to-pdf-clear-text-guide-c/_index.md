@@ -66,10 +66,6 @@ title: แปลงเอกสาร Word เป็น PDF – คู่มื�
 url: /th/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเอกสาร Word เป็น PDF – คู่มือข้อความชัดเจน (C#)
 
 เคยต้องการ **แปลงเอกสาร Word เป็น PDF** แล้วสงสัยว่าทำไมข้อความที่ได้บางครั้งดูเบลอบ้างไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ PDF ดูดีบนหน้าจอแต่สูญเสียความคมชัดบนจอ DPI สูงหรือเมื่อพิมพ์ ข่าวดีคือ? การปรับเล็กน้อยในตัวเลือกการเรนเดอร์สามารถปรับปรุงความคมชัดของข้อความใน PDF ได้อย่างมาก
@@ -242,8 +238,3 @@ namespace WordToPdfClearText
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

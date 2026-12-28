@@ -22,10 +22,6 @@ title: 在 Java 中將 HTML 轉換為 Markdown – 完整逐步指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 HTML 轉換為 Markdown – 完整逐步指南
 
 有沒有想過如何在 **Java 中將 HTML 轉換為 Markdown** 而不至於抓狂？你並不孤單。許多開發者需要將網頁轉換成乾淨的文字格式，才能順利配合 Git 與靜態網站產生器使用。  
@@ -230,8 +226,3 @@ MarkdownSaveOptions options = new MarkdownSaveOptions().setPreserveFrontMatter(f
 試試看，調整各項設定，讓 Markdown 流入你的文件、部落格或 README 檔案中。祝開發愉快！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

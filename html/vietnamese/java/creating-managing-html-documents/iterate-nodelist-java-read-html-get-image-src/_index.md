@@ -24,10 +24,6 @@ title: Lặp qua NodeList trong Java – Đọc HTML & Lấy src ảnh
 url: /vi/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp qua NodeList Java – Đọc HTML & Lấy src của Ảnh
 
 Bạn đã bao giờ cần **iterate nodelist java** để lấy URL ảnh từ một trang HTML chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển Java gặp phải rào cản này khi cố gắng thu thập hoặc xử lý nội dung web. Tin tốt là gì? Chỉ với vài dòng mã Aspose.HTML, bạn có thể tải tài liệu HTML, phân tích nó và trích xuất mọi thuộc tính `<img>` `src` trong chớp mắt.
@@ -221,8 +217,3 @@ Chúng ta vừa hoàn thành quy trình đầy đủ cho **iterate nodelist java
 Hãy thử nghiệm—thay đổi truy vấn XPath thành `//a/@href` nếu bạn cần lấy liên kết, hoặc đổi đường dẫn tệp để trỏ tới một trang web thực (đừng quên tải HTML trước). Mẫu này vẫn giữ nguyên, và khả năng ứng dụng gần như vô hạn.
 
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng hướng dẫn này, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc lặp qua các NodeList!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

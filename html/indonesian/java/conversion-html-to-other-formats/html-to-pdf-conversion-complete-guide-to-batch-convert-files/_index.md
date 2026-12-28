@@ -25,10 +25,6 @@ title: Konversi HTML ke PDF – Panduan Lengkap untuk Mengonversi File Secara Ba
 url: /id/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konversi html ke pdf – Tutorial Konversi Batch Fitur Lengkap
 
 Pernah membutuhkan **html to pdf conversion** untuk puluhan file dan bertanya-tanya apakah Anda harus menjalankan proses terpisah untuk masing‑masing? Itu adalah titik sakit yang umum, terutama ketika proyek yang sama juga memerlukan mengubah grafik SVG menjadi gambar PNG atau mengonversi e‑book menjadi dokumen Word. Dalam panduan ini kami akan menunjukkan **how to batch convert** sekumpulan dokumen campuran dengan satu program Java yang bersih.
@@ -252,8 +248,3 @@ Anda kini memiliki contoh lengkap yang siap produksi yang mendemonstrasikan **ht
 Siap untuk langkah berikutnya? Coba tambahkan watermark pada PDF, kompres output PNG, atau integrasikan batch job ini ke dalam microservice Spring Boot. Pola yang sama dapat diskalakan—cukup terus antre pekerjaan dan biarkan mesin batch melakukan pekerjaan berat.
 
 Jika Anda menemui kendala atau memiliki ide untuk peningkatan lebih lanjut, silakan tinggalkan komentar di bawah. Selamat coding, dan nikmati kesederhanaan konversi batch!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

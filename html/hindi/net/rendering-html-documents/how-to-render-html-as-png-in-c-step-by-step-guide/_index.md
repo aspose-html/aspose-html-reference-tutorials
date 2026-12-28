@@ -24,10 +24,6 @@ title: C# में HTML को PNG के रूप में रेंडर �
 url: /hi/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PNG के रूप में रेंडर कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **HTML को कैसे रेंडर** किया जाए सीधे PNG फ़ाइल में बिना ब्राउज़र के झंझट के? शायद आपको ईमेल में वेबपेज की एक छोटी स्नैपशॉट एम्बेड करनी है, या आप CMS के लिए थंबनेल सेवा बना रहे हैं। किसी भी तरह, समस्या मूल रूप से मार्कअप को एक बिटमैप में बदलने की है जिसे आप स्टोर या सर्व कर सकते हैं।  
@@ -217,8 +213,3 @@ class Program
 ---
 
 ![HTML को PNG के रूप में रेंडर करने का उदाहरण](https://example.com/placeholder.png "HTML को PNG के रूप में रेंडर करना – नमूना आउटपुट")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

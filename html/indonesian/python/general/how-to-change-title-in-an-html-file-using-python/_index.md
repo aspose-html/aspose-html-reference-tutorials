@@ -35,10 +35,6 @@ title: Cara mengubah judul dalam file HTML menggunakan Python
 url: /id/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah judul dalam file HTML menggunakan Python
 
 Jika Anda perlu **cara mengubah judul** dalam dokumen HTML secara programatis, Python membuat pekerjaan ini menjadi mudah. Pada tutorial ini Anda akan membaca file HTML, memperbarui elemen `<title>`, dan menyimpan HTML yang telah dimodifikasi kembali ke disk—semua dengan kode yang jelas dan dapat dijalankan.
@@ -250,17 +246,10 @@ Anda kini tahu cara **cara mengubah judul** dalam dokumen HTML apa pun menggunak
 
 Selanjutnya, jelajahi topik terkait seperti **membaca html dengan python** untuk mengekstrak meta tag, atau teknik **memuat file html python** untuk menangani markup yang rusak. Bereksperimenlah dengan pemrosesan batch untuk memperbarui judul di seluruh situs—keterampilan baru Anda menjadi dasar bagi banyak tugas otomasi web. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

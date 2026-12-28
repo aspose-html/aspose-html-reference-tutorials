@@ -13,10 +13,6 @@ url: /hu/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # üres html java létrehozása az Aspose.HTML használatával
 
 ## Bevezetés
@@ -98,10 +94,3 @@ Igen, újra megnyithatod a mentett dokumentumot, és szükség szerint módosít
 **Utoljára frissítve:** 2026-04-03  
 **Tesztelve ezzel:** Aspose.HTML for Java 23.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML-document maken in C# – Renderen naar PNG met Aspose.Html
 url: /nl/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken C# – Renderen naar PNG met Aspose.Html
 
 Heb je ooit **HTML-document C#** moeten **maken** en omzetten naar een afbeelding voor een rapport of een e‑mail‑thumbnail? Je bent niet de enige. In veel .NET‑projecten eindigen we met fragmenten HTML die direct naar PNG’s moeten worden omgezet, en dit handmatig doen is een pijn.  
@@ -187,8 +183,3 @@ Voel je vrij om te experimenteren met verschillende lettertypen, kleuren of zelf
 ---
 
 *Veel plezier met coderen! Als je tegen vreemde problemen aanloopt of ideeën voor verbetering hebt, laat dan een reactie achter. We houden het gesprek gaande.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

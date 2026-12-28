@@ -25,10 +25,6 @@ title: تحميل مستند HTML في جافا – دليل كامل مع XPath
 url: /ar/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستند HTML Java – دليل كامل مع XPath و CSS
 
 هل احتجت يوماً إلى **load HTML document Java** ثم استخراج عناصر محددة دون أن تزعج نفسك؟ لست وحدك. سواء كنت تقوم بجمع بيانات صفحة منتج أو بناء زاحف خفيف الوزن، فإن إتقان كيفية **parse html file java** هو مهارة أساسية.  
@@ -220,8 +216,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 ما الخطوات التالية؟ جرّب استبدال تعبير XPath بشيء مثل `//div[@id='content']//p` أو جرب محددات CSS أكثر تعقيدًا (`figure.photo img[data-large]`). يمكنك أيضًا استكشاف طريقة `HTMLDocument.save` في Aspose.HTML لكتابة نسخة منقحة من المصدر إلى القرص.
 
 هل لديك محدد معقد لا تستطيع حله؟ اترك تعليقًا وسنساعدك في حل المشكلة معًا. parsing سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

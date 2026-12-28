@@ -37,10 +37,6 @@ title: Cara membatasi sumber daya bersarang dengan Aspose.HTML untuk Python
 url: /id/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi sumber daya bersarang dengan Aspose.HTML untuk Python
 
 Jika Anda perlu **membatasi sumber daya bersarang** saat memuat halaman HTML besar, panduan ini menunjukkan cara andal untuk menghentikan rekursi mendalam menggunakan Aspose.HTML untuk Python. Dengan mengonfigurasi `ResourceHandlingOptions` Anda dapat mencegah parser mengejar frame, iframe, atau impor CSS yang tak berujung yang sebaliknya akan menghabiskan memori.
@@ -200,8 +196,3 @@ Jika file tidak dapat ditemukan atau terjadi kesalahan lain, skrip akan mencetak
 Anda kini tahu cara **membatasi sumber daya bersarang** saat memuat HTML dengan Aspose.HTML untuk Python. Dengan membuat objek `ResourceHandlingOptions`, mengatur `max_handling_depth`, dan memberikannya ke `HTMLDocument`, Anda melindungi aplikasi dari rekursi tak terkendali sambil tetap menangani sumber daya yang diperlukan. Sesuaikan kedalaman sesuai kebutuhan performa dan kelengkapan, serta gabungkan teknik ini dengan fitur Aspose.HTML lainnya untuk pipeline pemrosesan HTML yang lengkap.
 
 Siap memproses lebih banyak HTML? Cobalah bereksperimen dengan `ResourceLoadingMode` untuk mengontrol bagaimana gambar dan skrip diambil, atau rangkaikan dokumen yang dimuat ke API konversi PDF untuk pembuatan laporan otomatis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

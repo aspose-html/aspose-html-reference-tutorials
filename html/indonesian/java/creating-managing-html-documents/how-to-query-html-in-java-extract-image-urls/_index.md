@@ -26,10 +26,6 @@ title: Cara Mengkueri HTML di Java – Ekstrak URL Gambar
 url: /id/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menanyakan HTML di Java – Ekstrak URL Gambar
 
 Pernah bertanya-tanya **cara menanyakan HTML** di Java untuk mengambil setiap gambar pada sebuah halaman? Anda tidak sendirian—para pengembang terus-menerus perlu membaca file HTML, meng-scrape gambar, dan kemudian melakukan sesuatu yang berguna dengan URL‑nya. Dalam tutorial ini kami akan membahas contoh praktis yang menunjukkan secara tepat **cara menanyakan HTML**, membaca file HTML gaya Java, dan mendapatkan URL gambar secara Java‑wise.
@@ -187,8 +183,3 @@ Dalam panduan ini kami membahas **cara menanyakan HTML** di Java dari awal hingg
 Silakan sesuaikan kode ini sesuai kebutuhan scraping Anda—baik itu mengambil atribut lain, menangani tag `<a>`, atau mengirim URL ke downloader. Polanya tetap sama: muat, tanyakan, iterasi, dan aksi.
 
 Punya pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

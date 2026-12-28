@@ -42,10 +42,6 @@ title: الحصول على النمط المحسوب في جافا – دليل 
 url: /ar/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النمط المحسوب في Java – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **get computed style java** لعنصر محدد عندما تقوم بتحليل HTML في تطبيق Java؟ لست وحدك—العديد من المطورين يواجهون هذه العقبة عند محاولة قراءة القيم النهائية للـ CSS التي سيطبقها المتصفح. في هذا الدرس سنستعرض كيفية تحميل مستند HTML java، استرجاع عنصر بواسطة id java، وأخيرًا استخراج لون الخلفية المحسوب باستخدام Aspose.HTML. في النهاية ستحصل على برنامج جاهز للتنفيذ وفهم عميق لأهمية كل خطوة.
@@ -230,8 +226,3 @@ public class ComputedStyleExample {
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

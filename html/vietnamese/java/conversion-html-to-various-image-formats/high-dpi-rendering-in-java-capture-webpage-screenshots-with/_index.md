@@ -25,10 +25,6 @@ title: Kết xuất DPI cao trong Java – Chụp ảnh màn hình trang web v�
 url: /vi/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất DPI cao – Chụp ảnh màn hình trang web bằng Java
 
 Bạn đã bao giờ cần **kết xuất DPI cao** cho ảnh chụp màn hình một trang web nhưng không chắc làm sao để mô phỏng màn hình retina trong Java? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi kết quả bị mờ trên các màn hình độ phân giải cao, đặc biệt khi họ chuyển đổi HTML sang ảnh bằng Java.  
@@ -234,8 +230,3 @@ Hãy thoải mái thử nghiệm — thay đổi URL, điều chỉnh DPI, hoặ
 Có câu hỏi nào thêm? Để lại bình luận, chúc bạn lập trình vui vẻ!
 
 ![ví dụ kết xuất dpi cao](https://example.com/high-dpi-rendering.png "ví dụ kết xuất dpi cao")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

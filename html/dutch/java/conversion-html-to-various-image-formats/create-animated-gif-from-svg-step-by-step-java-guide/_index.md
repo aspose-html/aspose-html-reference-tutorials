@@ -47,10 +47,6 @@ title: Maak een geanimeerde GIF van SVG – Stapsgewijze Java‑gids
 url: /nl/java/conversion-html-to-various-image-formats/create-animated-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een geanimeerde gif van svg – Complete Java Tutorial
 
 Heb je je ooit afgevraagd hoe je **een geanimeerde gif van svg kunt maken** zonder te rommelen met tientallen command‑line tools? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een lichte animatie nodig hebben voor een webbanner of een e‑mailhandtekening, terwijl hun artwork bestaat als een scherp SVG‑vector. Het goede nieuws? Met een paar regels Java en de Aspose.HTML‑bibliotheek kun je **svg naar geanimeerde gif converteren** in een handomdraai.
@@ -255,7 +251,6 @@ Als je klaar bent om dieper te duiken, bekijk dan de documentatie van Aspose ove
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -263,8 +258,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG‑documenten maken en beheren in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Hoe maak je een gif van html met Aspose.HTML voor Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

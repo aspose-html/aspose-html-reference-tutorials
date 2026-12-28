@@ -56,10 +56,6 @@ title: 使用 Aspose 转换 HTML 模板 – 步骤指南
 url: /zh/java/conversion-html-to-other-formats/convert-html-template-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 转换 HTML 模板 – 步骤指南
 
 如果您需要**将 HTML 模板**转换为填充好的 HTML 文件，本教程将向您展示具体步骤。通过加载 XML 数据并使用 Aspose HTML Converter for Java，您可以在无需编写自定义字符串操作代码的情况下，实现从 XML 自动生成 HTML。
@@ -275,8 +271,3 @@ public class PopulateTemplateFromXml {
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

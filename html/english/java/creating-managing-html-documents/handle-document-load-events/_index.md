@@ -14,10 +14,6 @@ keywords:
 - aspose html example
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Outer HTML & Handle Load Events in Aspose.HTML for Java
 
 ## Introduction
@@ -125,10 +121,3 @@ A: You can request a temporary license by visiting the [Aspose temporary license
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

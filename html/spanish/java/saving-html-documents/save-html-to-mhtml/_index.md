@@ -7,10 +7,6 @@ weight: 13
 url: /es/java/saving-html-documents/save-html-to-mhtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar HTML en MHTML en Aspose.HTML para Java
 
 ## Introducción
@@ -115,9 +111,3 @@ Sí, Aspose.HTML admite varios formatos de archivos, lo que le permite convertir
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.HTML para Java?
  Puede encontrar documentación completa y ejemplos en[Página de documentación HTML de Aspose](https://reference.aspose.com/html/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

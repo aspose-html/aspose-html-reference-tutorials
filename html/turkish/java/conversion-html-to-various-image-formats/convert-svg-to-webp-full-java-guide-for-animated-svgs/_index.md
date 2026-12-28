@@ -61,10 +61,6 @@ title: svg'yi webp'ye dönüştür – Animasyonlu SVG'ler için Tam Java Rehber
 url: /tr/java/conversion-html-to-various-image-formats/convert-svg-to-webp-full-java-guide-for-animated-svgs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert svg to webp – Tam Java Rehberi Animasyonlu SVG'ler İçin
 
 Hiç **convert svg to webp** nasıl yapılır diye forum dizilerini dolaşmadan merak ettiniz mi? Tek başınıza değilsiniz. İster bir web galerisini güzelleştiriyor olun ister mobil için hafif bir animasyona ihtiyacınız olsun, bir SVG animasyonunu WebP dosyasına dönüştürmek bant genişliğini tasarruf ettirir ve sitenizin hızlı kalmasını sağlar.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 在 Python 中加载 HTML – 提取 SVG 图像的完整指南
 url: /zh/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中加载 HTML – 提取 SVG 图像的完整指南
 
 是否曾经需要 **在 Python 中加载 HTML** 只为从页面中提取所有 SVG 图形？你并不是唯一有此需求的人。无论你是在构建网页爬虫、生成资产报告，还是仅仅对站点使用的图标感到好奇，了解如何 **提取 SVG 图像** 都能为你省去大量手动搜索的时间。
@@ -239,8 +235,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

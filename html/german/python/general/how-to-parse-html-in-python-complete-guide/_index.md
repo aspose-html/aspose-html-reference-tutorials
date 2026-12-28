@@ -52,10 +52,6 @@ title: HTML in Python parsen – Vollständiger Leitfaden
 url: /de/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in Python parst – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** in einem Python‑Skript parst, ohne einen schweren Browser zu verwenden? Sie sind nicht allein. Die meisten von uns müssen nur **eine HTML‑Datei laden**, ein paar Überschriften auslesen und vielleicht ein oder zwei Download‑Links holen. In diesem Tutorial zeige ich Ihnen genau das – mit einer winzigen Bibliothek, einem CSS‑Selektor und einem XPath contains‑Beispiel, um **href‑Attribute** zu erhalten.
@@ -253,8 +249,3 @@ Viel Spaß beim Parsen und denken Sie daran – sobald Sie diese Grundlagen behe
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

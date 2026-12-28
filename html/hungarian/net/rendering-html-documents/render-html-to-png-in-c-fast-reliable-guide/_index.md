@@ -24,10 +24,6 @@ title: HTML konvertálása PNG-re C#-ban – Gyors, megbízható útmutató
 url: /hu/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG‑re – Teljes C# útmutató
 
 Valaha is szükséged volt **HTML renderelésére PNG‑ként**, de nem tudtad, melyik könyvtár adja a pixel‑tökéletes eredményt? Nem vagy egyedül. Sok fejlesztő küzd a weboldal statikus képpé alakításával – különösen, ha a kimenetet jelentésekhez, bélyegképekhez vagy e‑mail előnézetekhez kell használni.  
@@ -257,8 +253,3 @@ Most már magabiztosan **menthetsz HTML‑t PNG‑ként**, végezhetsz **html to
 Készen állsz a következő kihívásra? Próbáld ki a JPEG‑re exportálást egyedi tömörítéssel, vagy kísérletezz dinamikus DPI‑beállításokkal nyomtatásra kész grafikákhoz. Ugyanaz az API skálázható ezekhez a forgatókönyvekhez, így készen állsz a kép‑renderelési eszköztárad bővítésére.
 
 Boldog kódolást, és legyenek a PNG‑eid mindig élesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

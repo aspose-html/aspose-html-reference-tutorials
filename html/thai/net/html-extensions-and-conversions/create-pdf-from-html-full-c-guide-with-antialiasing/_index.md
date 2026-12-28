@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML – คู่มือ C# ฉบับ
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – คำแนะนำเต็มสำหรับ C#
 
 เคยต้องการ **สร้าง PDF จาก HTML** แต่ไม่แน่ใจว่าคลังใดจะให้ข้อความคมชัดและกราฟิกเรียบเนียนหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องต่อสู้กับการแปลงหน้าเว็บเป็น PDF ที่พิมพ์ได้โดยคงรูปแบบ, ฟอนต์, และคุณภาพของภาพไว้  
@@ -296,8 +292,3 @@ Antialiasing ทำให้ขอบเรียบเนียนแต่ไ�
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น, ทดลองกับตัวเลือกต่าง ๆ, และขอให้สนุกกับการเขียนโค้ด!  
 
 ![แผนภาพแสดงกระบวนการจากไฟล์ HTML → เอนจิน Aspose.HTML → ไฟล์ PDF (สร้าง pdf จาก html)](image-placeholder.png "กระบวนการแปลง HTML เป็น PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Создание параметров сохранения в Markdown �
 url: /ru/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание параметров сохранения markdown – Экспорт DOCX в Markdown
 
 Задумывались когда‑нибудь, как **создать параметры сохранения markdown** без бесконечного поиска в документации API? Вы не одиноки. Когда нужно превратить файл Word `.docx` в чистый, удобный для Git Markdown, правильные параметры сохранения имеют решающее значение.
@@ -233,8 +229,3 @@ if __name__ == "__main__":
 - [Указание параметров сохранения Aspose HTML для конвертации EPUB в XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Преобразование HTML в Markdown в Aspose.HTML для .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Jak stáhnout ikony pomocí Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stáhnout ikony pomocí Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak stáhnout ikony** z webové stránky, aniž byste museli ručně pravým tlačítkem kliknout na každou z nich? Nejste sami. Ať už vytváříte nástroj pro audit značek nebo jen chcete mít lokální kopii každé favikony, na kterou narazíte, zvládnutí tohoto úkolu vám ušetří čas i úsilí.
@@ -245,8 +241,3 @@ Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte koment
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

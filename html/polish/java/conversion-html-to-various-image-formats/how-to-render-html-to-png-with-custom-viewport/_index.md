@@ -25,10 +25,6 @@ title: Jak renderować HTML do PNG z niestandardowym viewportem
 url: /pl/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderować html do PNG z niestandardowym viewportem
 
 Zastanawiałeś się kiedyś **jak renderować html** i uzyskać pikselowo‑idealny PNG dla projektu mobile‑first? Nie jesteś sam. Niezależnie od tego, czy tworzysz zautomatyzowane testy regresji wizualnej, generujesz miniatury dla CMS, czy po prostu potrzebujesz szybkiego zrzutu responsywnej strony, możliwość **konwersji html do png** w locie to prawdziwy przyspieszacz produktywności.
@@ -153,8 +149,3 @@ Omówiliśmy **jak renderować html** do pliku PNG przy użyciu Aspose.HTML for 
 Gotowy na kolejny wyzwanie? Spróbuj renderować PDF zamiast PNG lub eksperymentuj z zapytaniami media CSS, aby uchwycić zarówno orientację portretową, jak i krajobrazową. Te same mechanizmy sandboxu mają zastosowanie, więc jesteś już przygotowany do całej gamy zadań generowania obrazów.
 
 Jeśli napotkasz problem, sprawdź, czy używasz najnowszych JAR‑ów Aspose.HTML oraz czy Twoje środowisko Java spełnia wymagania biblioteki. Szczęśliwego renderowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

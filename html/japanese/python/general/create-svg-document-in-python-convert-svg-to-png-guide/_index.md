@@ -27,10 +27,6 @@ title: PythonでSVGドキュメントを作成 – SVGをPNGに変換するガ�
 url: /ja/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGドキュメントを作成 – SVGをPNGに変換するガイド
 
 Pythonで**SVGドキュメントを作成**したいと思ったことはありませんか？でもどこから始めればいいか分からない…という方は多いです。開発者は常に「外部ツールを使わずにベクタードローイングをPNGに変換するにはどうすればいいか？」と質問します。良いニュースは、Aspose.HTML for Python を使えば、数行のコードでSVGを生成し、**SVGファイルを保存**し、**SVGをPNGとしてエクスポート**できることです。
@@ -199,7 +195,6 @@ print("Custom rectangle PNG created.")
 
 ![SVGドキュメント作成ワークフローの図](https://example.com/images/svg-to-png-workflow.png "SVGドキュメント作成ワークフローの図")
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -207,8 +202,3 @@ print("Custom rectangle PNG created.")
 - [Java 用 Aspose.HTML で SVG ドキュメントを保存](/html/english/java/saving-html-documents/save-svg-document/)
 - [Java で svg to png – Aspose.HTML for Java を使用して SVG を画像に変換](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [.NET 用 Aspose.HTML で SVG ドキュメントを PNG としてレンダリング](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

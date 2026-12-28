@@ -9,14 +9,6 @@ url: /th/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขโครงสร้างต้นไม้เอกสาร HTML ใน Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -177,10 +169,3 @@ A: Java 11 หรือใหม่กว่าให้สภาพแวด�
 **อัปเดตล่าสุด:** 2026-02-12  
 **ทดสอบกับ:** Aspose.HTML สำหรับ Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

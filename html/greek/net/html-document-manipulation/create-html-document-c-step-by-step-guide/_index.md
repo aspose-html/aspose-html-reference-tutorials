@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML C# – Οδηγός βήμα�
 url: /el/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML C# – Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **δημιουργήσετε έγγραφο HTML C#** από το μηδέν και μετά να τροποποιήσετε την εμφάνιση μιας παραγράφου; Δεν είστε ο μόνος. Σε πολλά έργα αυτοματοποίησης web θα δημιουργήσετε ένα αρχείο HTML, θα εντοπίσετε ένα στοιχείο με το ID του και θα εφαρμόσετε στυλ—συχνά έντονο + πλάγιο—χωρίς ποτέ να ανοίξετε έναν περιηγητή.  
@@ -183,8 +179,3 @@ System.IO.File.WriteAllText("output.html", result);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το `WebFontStyle` με άλλες enum τιμές όπως `Underline` ή συνδυάστε πολλαπλά στυλ χειροκίνητα. Ή πειραματιστείτε με τη φόρτωση εξωτερικού αρχείου HTML και την εφαρμογή της ίδιας τεχνικής σε εκατοντάδες στοιχεία. Ο ουρανός είναι το όριο, και τώρα έχετε μια σταθερή βάση για να χτίσετε πάνω της.
 
 Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: HTML'yi Python'da Markdown'a Dönüştür – Bağlantıları ve Paragraf
 url: /tr/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Python'da Markdown'e Dönüştür – Bağlantıları ve Paragrafları Kolayca Çıkar
 
 Eğer sadece faydalı kısımları tutarak **HTML'yi Markdown'e dönüştürmeniz** gerekiyorsa, bu rehber size sadece birkaç Python satırıyla bunu nasıl yapacağınızı gösterir. Blog gönderilerini kazıyor, dokümantasyonu arşivliyor ya da e-posta gövdelerini temizliyor olun, HTML'den bağlantıları çıkarmanın ve HTML'yi Markdown olarak kaydetmenin güvenilir bir yolunu öğreneceksiniz.
@@ -262,8 +258,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [HTML'yi .NET'te Aspose.HTML ile Markdown'e Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java için Aspose.HTML ile HTML'yi Markdown'e Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Java'da HTML'yi Markdown'e Dönüştürürken Ofset Nasıl Ayarlanır](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

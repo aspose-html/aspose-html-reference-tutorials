@@ -22,10 +22,6 @@ title: 建立 HTML 文件並儲存為 ZIP 檔 – 完整 C# 指南
 url: /zh-hant/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 文件並儲存為 ZIP – 完整 C# 指南
 
 有沒有曾經需要即時 **create html document** 並將其打包成 ZIP 檔案以便傳輸？也許你正在建立一個報告服務，輸出自包含的 HTML 套件，或只是想將產生的頁面連同圖片、CSS 與字型一起封存。無論哪種情況，你都來對地方了。
@@ -214,8 +210,3 @@ ZIP created successfully. Contents:
 準備好進一步了嗎？試著將空的 `MemoryStream` 換成真實的圖片，從 CDN 取得 CSS，甚至嵌入字型。相同的模式同樣適用於較大的報告、電子郵件範本，或任何需要自包含 HTML 包裝的情境。
 
 祝程式開發順利，願你的 ZIP 檔永遠整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

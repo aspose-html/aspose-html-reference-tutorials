@@ -14,10 +14,6 @@ keywords:
 - html thumbnail generator
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML File Java & Set Up Network Service (Aspose.HTML)
 
 ## Introduction
@@ -156,10 +152,3 @@ A: Check the Aspose.HTML for Java documentation and the official GitHub samples 
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

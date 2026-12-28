@@ -28,10 +28,6 @@ title: Recupera JSON con JavaScript in Java – Guida completa
 url: /it/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperare JSON con JavaScript in Java – Guida completa
 
 Ti è mai capitato di **fetch json with javascript** mentre lavori all'interno di un'applicazione Java? Non sei l'unico. In molti scenari di integrazione vorrai recuperare dati remoti, lasciare che uno script li elabori e poi catturare l'HTML renderizzato—tutto senza avviare un browser.  
@@ -219,8 +215,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Creare documenti HTML in modo asincrono in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Gestire gli eventi di caricamento del documento in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Creare sandbox per HTML in Java – Guida passo‑passo](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

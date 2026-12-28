@@ -15,10 +15,6 @@ url: /ar/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملفات HTML في Java باستخدام Aspose.HTML
 
 ## مقدمة
@@ -124,10 +120,3 @@ Aspose.HTML for Java هي مكتبة قوية صُممت لمعالجة مستن
 **آخر تحديث:** 2026-05-04  
 **تم الاختبار مع:** Aspose.HTML for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

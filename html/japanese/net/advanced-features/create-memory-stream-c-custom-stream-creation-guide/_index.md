@@ -21,10 +21,6 @@ title: メモリストリームの作成 C# – カスタムストリーム作�
 url: /ja/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create memory stream c# – カスタムストリーム作成ガイド
 
 Ever needed to **create memory stream c#** but weren't sure which API to pick? You're not the only one. In many legacy projects you’ll find `IOutputStorage`, while newer codebases prefer `ResourceHandler`. Either way, the goal is the same: produce a `Stream` that your framework can consume.
@@ -260,8 +256,3 @@ A: モダンな `ResourceHandler` は追加のベースクラスロジックに�
 ここまでで、実際の現場で遭遇する可能性のあるすべての観点から **create memory stream c#** をカバーしました。レガシーな `IOutputStorage` パターンと新しい `ResourceHandler` クラスの両方を使った **how to create stream** の方法が分かり、**how to handle resources** を責任を持って扱う実践的なヒントや、大きなファイルや非同期シナリオ向けの **custom stream creation** の拡張方法も学びました。
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

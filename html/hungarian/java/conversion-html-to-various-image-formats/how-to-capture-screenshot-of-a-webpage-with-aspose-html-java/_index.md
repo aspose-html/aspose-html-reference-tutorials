@@ -25,10 +25,6 @@ title: Hogyan készítsünk képernyőképet egy weboldalról az Aspose HTML seg
 url: /hu/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan készítsünk képernyőképet egy weboldalról az Aspose HTML – Java útmutatóval
 
 Valaha is elgondolkodtál **hogyan készíts képernyőképet** egy dinamikus weboldalról anélkül, hogy böngészőt nyitnál? Nem vagy egyedül. Sok projektben – tesztelés, monitorozás vagy tartalomarchiválás – megbízható módra van szükség, hogy a HTML‑t bitmap fájlba konvertáljuk. A jó hír? Az Aspose.HTML for Java ezt gyerekjátékká teszi.
@@ -163,8 +159,3 @@ Nyugodtan kísérletezz: változtasd a DPI‑t nyomtatási minőségű anyagokho
 Van kérdésed **html konvertálásáról** más környezetekben, vagy segítségre van szükséged a hitelesítési trükkökhöz? Írj egy megjegyzést alább, és jó kódolást!  
 
 ![hogyan készíts képernyőképet egy weboldalról az Aspose HTML Java használatával](https://example.com/assets/screenshot-demo.png "hogyan készíts képernyőképet egy weboldalról az Aspose HTML Java használatával")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: สร้าง HTMLDocument จากสตริง – คู่มื
 url: /th/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTMLDocument จากสตริง – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **สร้าง HTMLDocument จากสตริง** อย่างไรโดยไม่ต้องสัมผัสไฟล์ระบบก่อน? ในสคริปต์อัตโนมัติมากมายคุณจะได้รับ HTML ดิบ – อาจมาจาก API หรือเทมเพลตเอนจิน – และคุณต้องการจัดการมันเหมือนเอกสารจริง ข่าวดีคือ? คุณสามารถสร้างอ็อบเจกต์ `HTMLDocument` ตรงจากสตริงนั้น, ฝัง **inline SVG ใน HTML**, แล้วบันทึกทุกอย่างด้วยการเรียกครั้งเดียว  
@@ -251,8 +247,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [บันทึก HTML Document ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [สร้างและจัดการเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [สร้าง HTML Documents จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Java에서 Aspose.HTML을 사용하여 HTML에서 PDF 생성하는 방법
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-quick-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.HTML을 사용하여 HTML에서 PDF 생성하기
 
 Java 애플리케이션 내에서 **HTML에서 PDF를 생성**해야 할 때, 무거운 브라우저가 필요하거나 복잡한 설정을 요구하는 라이브러리를 접해보았을 것입니다. 이러한 솔루션은 지연 시간과 유지 보수 비용을 증가시키며, 특히 청구서 템플릿이나 웹 보고서를 휴대용 PDF로 변환하고 싶을 때 불편합니다. **Aspose.HTML for Java**를 사용하면 외부 브라우저 없이 몇 줄의 코드만으로 신뢰할 수 있는 HTML‑to‑PDF 변환을 구현할 수 있습니다.
@@ -308,10 +304,3 @@ A: 물론 가능합니다. 대상 스트림으로 `ByteArrayOutputStream`을 사
 ```groovy
 implementation 'com.aspose:aspose-html:23.10'
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

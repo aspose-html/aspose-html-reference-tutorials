@@ -49,10 +49,6 @@ title: Cómo realizar un tutorial de HTML a PDF en Python
 url: /es/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar un tutorial de html a pdf en Python
 
 Si necesitas un **tutorial de html a pdf**, esta guía te muestra cómo **guardar html como pdf**, **convertir html a pdf** y **exportar html a pdf** usando Python. También aprenderás a configurar las opciones de **resource handling pdf** para que la conversión sea rápida y fiable.
@@ -227,8 +223,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Convert HTML to PDF in Java in One Line](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

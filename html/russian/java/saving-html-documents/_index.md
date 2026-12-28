@@ -7,10 +7,6 @@ weight: 30
 url: /ru/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение HTML-документов в Aspose.HTML для Java
 
 ## Введение
@@ -58,9 +54,3 @@ url: /ru/java/saving-html-documents/
 Узнайте, как сохранять документы SVG с помощью Aspose.HTML для Java, с помощью этого простого пошагового руководства, полного примеров.
 ### [Сохранить сгенерированный HTML‑результат — Полное руководство по обработке шаблона](./save-generated-html-result-full-template-processing-guide/)
 Узнайте, как сохранять сгенерированный HTML‑результат, используя полное руководство по обработке шаблонов в Aspose.HTML для Java.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak zapisać HTML w C# – Kompletny przewodnik z niestandardowym przecho
 url: /pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML w C# – Kompletny przewodnik z niestandardowym przechowywaniem wyjścia
 
 Zastanawiałeś się kiedyś **jak zapisać HTML** z aplikacji C# bez kończenia z porozrzucanymi plikami lub zablokowanymi strumieniami? Nie jesteś jedyny. W wielu projektach — pomyśl o szablonach e‑mail, generowaniu raportów w locie lub małym CMS — musisz przekształcić ciąg lub plik HTML w czysty, przenośny wynik. Dobre wieści? Aspose.HTML sprawia, że jest to bezproblemowe, a dzięki niestandardowemu `ResourceHandler` masz pełną kontrolę nad tym, gdzie trafia rezultat.
@@ -243,8 +239,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak spakować HTML w C# – Zapisz HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

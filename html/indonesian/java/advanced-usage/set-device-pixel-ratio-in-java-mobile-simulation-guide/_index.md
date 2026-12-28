@@ -24,10 +24,6 @@ title: Atur rasio piksel perangkat di Java – Panduan simulasi seluler
 url: /id/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device pixel ratio in Java – Mobile simulation guide
 
 Pernah perlu **set device pixel ratio** di Java untuk melihat bagaimana tampilan halaman pada ponsel retina‑ready? Anda tidak sendirian. Dengan Aspose.HTML Anda dapat membuat sandbox, **set custom user agent**, dan bahkan **retrieve element background** warna—semua tanpa meninggalkan IDE Anda.
@@ -160,8 +156,3 @@ Anda baru saja mempelajari cara **set device pixel ratio** di Java, mengonfigura
 Silakan ubah dimensi viewport, coba URL lain, atau bereksperimen dengan properti CSS lain seperti `font-size` atau `margin`. Pola yang sama berlaku untuk elemen apa pun yang ingin Anda inspeksi, menjadikan pendekatan ini alat yang serbaguna dalam kotak peralatan pengujian web Anda.
 
 Jika Anda menemukan panduan ini berguna, pertimbangkan untuk membagikannya dengan rekan tim atau memberi bintang pada repositori Aspose.HTML di GitHub. Selamat coding, dan semoga tes pixel‑perfect Anda selalu berhasil!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

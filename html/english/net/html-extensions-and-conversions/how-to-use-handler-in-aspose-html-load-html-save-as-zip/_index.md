@@ -22,10 +22,6 @@ title: how to use handler in Aspose.HTML – Load HTML, Save as ZIP
 url: /net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use handler in Aspose.HTML – Load HTML, Save as ZIP
 
 Ever wondered **how to use handler** when pulling a web page into your .NET app? Maybe you’ve tried `HtmlDocument.Open` and got the HTML, but the images, CSS, and fonts vanished into thin air. That’s a common snag—resources get lost unless you tell Aspose.HTML what to do with them.  
@@ -175,8 +171,3 @@ We’ve covered **how to use handler** to intercept external resources, demonstr
 - **Explore other Aspose.HTML features:** PDF conversion, DOM manipulation, or headless rendering.
 
 Got questions about a specific use case—maybe you need to preserve JavaScript or handle authentication‑protected pages? Drop a comment below; I’ll be happy to dive deeper. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

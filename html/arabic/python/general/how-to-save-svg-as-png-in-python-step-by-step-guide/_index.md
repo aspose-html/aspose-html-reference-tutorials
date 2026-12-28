@@ -52,10 +52,6 @@ title: كيفية حفظ SVG كـ PNG في بايثون – دليل خطوة ب
 url: /ar/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ SVG كـ PNG في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **حفظ SVG كـ PNG** بسرعة، يقدم لك هذا الدليل حلاً كاملاً وقابلاً للتنفيذ. سترى كيف **تحول SVG إلى PNG**، وتضبط معلمات التصدير الاختيارية، وتشغل السكريبت على أي منصة تدعم بايثون.  
@@ -238,7 +234,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -246,8 +241,3 @@ Image size: (800, 600) (pixels), mode: RGB
 - [تحويل SVG إلى PNG في بايثون – دليل التصدير عالي الدقة](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [تحويل SVG إلى PNG في بايثون – دليل خطوة بخطوة كامل](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [تحويل SVG إلى PNG في بايثون باستخدام Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

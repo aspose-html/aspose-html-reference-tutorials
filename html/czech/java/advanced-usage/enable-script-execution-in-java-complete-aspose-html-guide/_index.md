@@ -24,10 +24,6 @@ title: Povolení spouštění skriptů v Javě – Kompletní průvodce Aspose.H
 url: /cs/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolení spouštění skriptů v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli, jak **povolit spouštění skriptů** při zpracování HTML souboru v Javě? Možná vytváříte server‑side renderér, nebo jednoduše potřebujete získat hodnoty generované JavaScriptem za běhu. V tomto tutoriálu uvidíte přesně, jak zapnout spouštění skriptů, **nastavit časový limit skriptu** a získat vypočtenou barvu pozadí z dynamického elementu – vše pomocí Aspose.HTML.
@@ -191,8 +187,3 @@ Jste připraveni na další krok? Zkuste extrahovat vypočtené šířky, výšk
 Šťastné kódování a nezapomeňte experimentovat s časovým limitem a variantami selektorů, aby vyhovovaly vašemu konkrétnímu případu! 🚀
 
 ![Snímek obrazovky ukazující povolení spouštění skriptů v Aspose.HTML](/images/enable-script-execution.png "Příklad povolení spouštění skriptů v Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

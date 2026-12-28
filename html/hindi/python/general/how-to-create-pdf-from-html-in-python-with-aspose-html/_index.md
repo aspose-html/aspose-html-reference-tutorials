@@ -51,10 +51,6 @@ title: Python में Aspose.HTML के साथ HTML से PDF कैस�
 url: /hi/python/general/how-to-create-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML के साथ HTML से PDF कैसे बनाएं
 
 यदि आपको Python प्रोजेक्ट में **HTML से PDF बनाना** है, तो यह गाइड एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। चाहे आप रिपोर्टिंग सर्विस, इनवॉइस जेनरेटर, या स्टैटिक‑साइट एक्सपोर्टर बना रहे हों, आप कुछ ही लाइनों के कोड से किसी भी HTML पेज को उच्च‑गुणवत्ता वाले PDF में बदल सकते हैं।
@@ -288,16 +284,9 @@ PDF को Adobe Acrobat Reader, Foxit, या किसी भी आधुन�
 * `PdfSaveOptions` पेज इवेंट्स के साथ कस्टम हेडर/फ़ूटर जोड़ना।
 * Con
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF from HTML with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

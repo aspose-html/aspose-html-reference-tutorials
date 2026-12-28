@@ -50,10 +50,6 @@ title: Πώς να επιλέξετε στοιχεία κατά κλάση στ�
 url: /el/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επιλέξετε στοιχεία κατά κλάση σε Java χρησιμοποιώντας querySelectorAll
 
 Αν χρειάζεστε **select elements by class** ενώ επεξεργάζεστε ένα αρχείο HTML σε Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να διαβάζετε HTML από αρχείο, να χρησιμοποιείτε `querySelectorAll` για να βρείτε εξωτερικούς συνδέσμους και να επαναλαμβάνετε με ασφάλεια το προκύπτον `NodeList`.
@@ -246,8 +242,3 @@ A: Αφού αποκτήσετε κάθε `Element`, μπορείτε να κα�
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

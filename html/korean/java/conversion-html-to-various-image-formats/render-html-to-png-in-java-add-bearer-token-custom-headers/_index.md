@@ -23,10 +23,6 @@ title: Java에서 HTML을 PNG로 렌더링 – 베어러 토큰 및 커스텀 �
 url: /ko/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PNG로 렌더링 – 완전 가이드
 
 보안된 엔드포인트를 다루면서 Java에서 **HTML을 PNG로 렌더링**해야 했던 적이 있나요? Aspose.HTML를 사용하면 보호된 페이지를 로드하고, **베어러 토큰을 추가**하며, **HTML을 PNG로 저장**할 수 있습니다—몇 줄만으로 가능합니다.  
@@ -163,8 +159,3 @@ Java에서 **HTML을 PNG로 렌더링**하는 전체 워크플로우를 다루�
 헤더 맵을 자유롭게 조정하고, 토큰 제공자를 교체하거나 코드를 더 큰 마이크로서비스에 통합해 보세요. 가능성은 사실상 무한하며, 핵심 패턴—**커스텀 헤더 사용 → 문서 로드 → PNG 변환**—은 언제나 동일합니다.
 
 Happy coding, and may your screenshots always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Java 執行緒池教學 – 將多個 HTML 檔案轉換為 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java thread pool tutorial – 平行 HTML‑to‑PDF 轉換
 
 有沒有想過在有十幾份 HTML 報告等著轉成 PDF 時，如何加快 **java thread pool tutorial** 風格的轉換速度？你並不孤單。在許多後勤流程中，逐一將 HTML 轉成 PDF 根本無法滿足需求——尤其是當你需要為一批發票或儀表板 *convert html to pdf* 時。
@@ -178,8 +174,3 @@ A: 那是另一個議題——Aspose.PDF for Java 提供 `PdfConverter` 類別�
 歡迎自行嘗試上述想法，讓 **java thread pool tutorial** 成為你文件處理服務中可重複使用的組件。
 
 祝開發順利！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

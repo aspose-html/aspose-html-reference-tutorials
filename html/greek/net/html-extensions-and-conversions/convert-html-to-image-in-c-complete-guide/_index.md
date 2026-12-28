@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε Εικόνα με C# – Πλήρης Οδη
 url: /el/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Εικόνα σε C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **μετατρέψετε HTML σε εικόνα** για μια μικρογραφία πίνακα ελέγχου, μια προεπισκόπηση email ή μια αναφορά PDF; Είναι ένα σενάριο που εμφανίζεται πιο συχνά από όσο θα περιμένατε, ειδικά όταν δουλεύετε με δυναμικό web περιεχόμενο που πρέπει να ενσωματωθεί κάπου αλλού.  
@@ -182,8 +178,3 @@ class HtmlToPngDemo
 Από απλές λήψεις οθόνης μέχρι αυτοματοποιημένη δημιουργία αναφορών, αυτή η τεχνική κλιμακώνεται άψογα. Στη συνέχεια, δοκιμάστε άλλες μορφές εξόδου όπως JPEG ή BMP, ή ενσωματώστε τον κώδικα σε ένα ASP.NET Core API που επιστρέφει το PNG απευθείας στους καλούντες. Οι δυνατότητες είναι πρακτικά απεριόριστες.
 
 Καλή προγραμματιστική, και οι αποδομένες εικόνες σας να είναι πάντα pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

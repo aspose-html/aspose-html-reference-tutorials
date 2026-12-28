@@ -29,10 +29,6 @@ title: HTML betöltése Pythonban – Teljes útmutató SVG képek kinyeréséhe
 url: /hu/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML betöltése Pythonban – Teljes útmutató SVG képek kinyeréséhez
 
 Valaha szükséged volt **HTML betöltése Pythonban** csak azért, hogy minden SVG grafikont kinyerj egy oldalról? Nem vagy egyedül. Akár web‑scrapert építesz, eszközjelentést generálsz, vagy egyszerűen csak kíváncsi vagy, hogy milyen ikonokat használ egy weboldal, a **SVG képek kinyerésének** ismerete rengeteg manuális keresést takarít meg.
@@ -241,8 +237,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [svg png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG konvertálása képpé .NET-ben az Aspose.HTML használatával](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Hogyan konvertáljuk az SVG-t XPS-re az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

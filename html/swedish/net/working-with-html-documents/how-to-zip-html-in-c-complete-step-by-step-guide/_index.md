@@ -24,10 +24,6 @@ title: hur man zippar HTML i C# – komplett steg‑för‑steg‑guide
 url: /sv/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man zippar html i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **how to zip html** filer så att du kan leverera en sida med dess CSS, bilder och skript som ett enda paket? Du är inte ensam. I många webb‑implementeringsscenarier vill du ha ett bärbart paket som en kollega kan släppa i en mapp och öppna omedelbart. Den goda nyheten är att med några rader C# och Aspose.HTML‑biblioteket kan du **save html with css**, bädda in bilder och **create zip archive c#** utan några temporära mappar.
@@ -261,8 +257,3 @@ Redo för nästa utmaning? Prova att paketera flera HTML‑sidor i en enda ZIP, 
 Om du fann den här guiden hjälpsam, dela den, lämna en kommentar med dina egna justeringar, eller utforska Aspose.HTML‑dokumentationen för mer avancerade scenarier som PDF‑konvertering eller HTML‑till‑bild‑rendering. Lycka till med kodandet! 
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="how to zip html illustration"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

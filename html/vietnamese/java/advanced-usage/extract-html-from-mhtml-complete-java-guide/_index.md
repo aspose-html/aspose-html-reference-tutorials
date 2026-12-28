@@ -53,10 +53,6 @@ title: Trích xuất HTML từ MHTML – Hướng dẫn Java đầy đủ
 url: /vi/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất HTML từ MHTML – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **trích xuất HTML từ MHTML** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Các tệp MHTML gói một trang web, CSS, script và hình ảnh vào một file duy nhất—tiện lợi để lưu, nhưng lại gây rắc rối khi muốn lấy lại các thành phần. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách trích xuất mhtml, chuyển mhtml thành các tệp, và thậm chí lấy ra hình ảnh từ mhtml bằng Aspose.HTML cho Java.
@@ -177,8 +173,6 @@ Có kịch bản khó khăn hoặc trường hợp sử dụng thú vị? Hãy c
 **Kiểm tra với:** Aspose.HTML cho Java 23.10  
 **Tác giả:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -228,11 +222,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to XPS with Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

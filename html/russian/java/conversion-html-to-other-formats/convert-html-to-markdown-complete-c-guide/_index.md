@@ -66,10 +66,6 @@ title: Html в markdown c# – пошаговое руководство по к
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html в markdown c# – пошаговое руководство по конвертации
 
 Когда‑нибудь вам нужно было **конвертировать HTML в markdown**, но вы не знали, с чего начать? Вы не одиноки. Будь то миграция блога, наполнение генератора статических сайтов или просто очистка текста, преобразование HTML в аккуратный markdown является распространённой проблемой для многих разработчиков.  
@@ -349,10 +345,3 @@ A: Да. Блок YAML соответствует стандартному фо�
 - [Загрузить HTML‑документы из файла в Aspose.HTML для Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Markdown в HTML Java — конвертация с помощью Aspose.HTML](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Полное руководство по конвертации Html в Markdown на C](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

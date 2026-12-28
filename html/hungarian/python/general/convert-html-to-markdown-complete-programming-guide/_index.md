@@ -66,10 +66,6 @@ title: HTML konvertálása Markdown-re – Teljes programozási útmutató
 url: /hu/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdownre – Teljes programozási útmutató
 
 Valaha is azon tűnődtél, hogyan **konvertálhatod a HTML‑t markdownre** anélkül, hogy elveszítenéd a beágyazott képeket? Nem vagy egyedül. Sok fejlesztő akad el, amikor a markdown fájljaik törött kép hivatkozásokat vagy, még rosszabbul, teljesen hiányzó képeket tartalmaznak.  
@@ -272,14 +268,8 @@ Próbáld ki, finomítsd a beállításokat a projektedhez, és hagyd, hogy a be
 
 ![HTML konvertálása Markdownre példa](/images/convert-html-to-markdown.png "Képernyőkép, amely a beágyazott képekkel együtt mutatja a konverzió eredményét")
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [HTML konvertálása Markdownre Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdownre .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java – Konvertálás Aspose.HTML‑del](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

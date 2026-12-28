@@ -57,10 +57,6 @@ url: /cs/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na řetězec pomocí Aspose.HTML pro Java
 
 ## Úvod
@@ -189,18 +185,11 @@ A: Použijte `document.save("output.pdf")` nebo `document.save("output.png")` pr
 ## Závěr
 Naučili jste se, jak **převádět HTML na řetězec**, spravovat vnitřní HTML pomocí `setInnerHTML` a získávat vnější HTML pomocí `getOuterHTML` v Aspose.HTML pro Java. Tyto možnosti vám umožní vytvářet dynamický webový obsah, generovat e‑maily nebo předzpracovávat HTML před uložením – vše programově a efektivně. Dále prozkoumejte konverzní funkce knihovny a převeďte své HTML do PDF, obrázků nebo dokonce Word dokumentů jediným voláním API.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit HTML dokumenty ze řetězce v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Úprava HTML dokumentů v Aspose.HTML pro Java](/html/java/editing-html-documents/)
 - [Převod HTML na PDF v Javě – krok za krokem s nastavením stránky](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

@@ -24,10 +24,6 @@ title: HTML दस्तावेज़ C# बनाएं – Aspose.Html क�
 url: /hi/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ C# बनाएं – Aspose.Html के साथ PNG में रेंडर करें
 
 क्या आपको कभी **create HTML document C#** को रिपोर्ट या ईमेल थंबनेल के लिए चित्र में बदलने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। कई .NET प्रोजेक्ट्स में हमें HTML के स्निपेट्स मिलते हैं जिन्हें तुरंत PNG में बदलना पड़ता है, और इसे मैन्युअल रूप से करना कष्टदायक होता है।  
@@ -187,8 +183,3 @@ public static void RenderHtmlToPng(string htmlContent, string outputPath)
 ---
 
 *कोडिंग का आनंद लें! यदि आपको कोई अजीब समस्या मिलती है या सुधार के लिए विचार हैं, तो नीचे टिप्पणी छोड़ें। हम बातचीत जारी रखेंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

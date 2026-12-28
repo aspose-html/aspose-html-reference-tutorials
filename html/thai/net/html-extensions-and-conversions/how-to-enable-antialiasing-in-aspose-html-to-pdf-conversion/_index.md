@@ -73,10 +73,6 @@ title: วิธีเปิดใช้งาน Antialiasing ในการ�
 url: /th/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing ในการแปลง Aspose HTML เป็น PDF (C#)
 
 เคยสงสัย **วิธีเปิดใช้งาน antialiasing** ขณะคุณ **แปลง HTML เป็น PDF** บนเซิร์ฟเวอร์ Linux หรือเวิร์กสเตชันที่มี DPI สูงหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลายโครงการจริง ๆ ข้อความเริ่มต้นมักดูเป็นหยัก ๆ โดยเฉพาะเมื่อผลลัพธ์ถูกดูบนจอแสดงผลสมัยใหม่  
@@ -270,8 +266,3 @@ The following tutorials cover closely related topics that build on the technique
 - [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/english/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF ด้วย Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: javaでjarバージョンを取得する方法 – クイックガイド
 url: /ja/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでライブラリのバージョンを取得 – ライブラリバージョンを表示するクイックガイド
 
 デバッグ中に **get library version** が必要になったことはありませんか？どこを見ればいいか分からないことも多いでしょう。多くの開発者がビルドが「ミステリーボックス」的になる壁にぶつかります。良いニュースは、バージョン取得はとても簡単で、1回の呼び出しでコンソールに **show library version** を表示できることです。このガイドでは Aspose.HTML の **print library version java** の方法も紹介するので、実際にどの JAR が実行されているか迷うことはありません。
@@ -251,11 +247,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Get Library Version In Java Quick Guide To Show Library Vers](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

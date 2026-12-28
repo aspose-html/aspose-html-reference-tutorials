@@ -64,10 +64,6 @@ title: Cách tạo các tùy chọn xử lý tài nguyên để tải tài liệ
 url: /vi/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tùy chọn xử lý tài nguyên để tải các tài liệu HTML lớn trong Python
 
 Nếu bạn cần **tạo tùy chọn xử lý tài nguyên** cho một tệp HTML khổng lồ, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Việc tải các tài liệu HTML lớn có thể nhanh chóng tiêu tốn bộ nhớ hoặc gặp giới hạn đệ quy, nhưng bằng cách cấu hình các tùy chọn phù hợp, bạn sẽ giữ cho quá trình ổn định và hiệu suất.
@@ -264,8 +260,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Tạo Tài Liệu HTML với Aspose.HTML – Hướng Dẫn Từng Bước](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

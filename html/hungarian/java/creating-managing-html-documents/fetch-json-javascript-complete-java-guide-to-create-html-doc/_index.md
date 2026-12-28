@@ -57,10 +57,6 @@ title: fetch json javascript – Teljes Java útmutató HTML dokumentum létreho
 url: /hu/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – Teljes útmutató HTML dokumentum létrehozásához Java‑val
 
 Gondoltad már, hogyan **fetch json javascript**‑et lehet lekérni egy nyilvános API‑ból, és az eredményt közvetlenül egy Java által generált statikus HTML fájlba ágyazni? Nem vagy egyedül ezzel a kérdéssel. Sok projektben – legyen szó gyors prototípus‑dashboardokról vagy automatizált jelentéskészítőkről – szükség van JSON adatok lekérésére és **display json html** megjelenítésére anélkül, hogy teljes körű webszervert indítanánk.
@@ -330,8 +326,3 @@ Van kérdésed a hibakezeléssel vagy a stílusozással kapcsolatban?
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

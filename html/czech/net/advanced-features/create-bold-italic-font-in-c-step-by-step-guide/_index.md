@@ -51,10 +51,6 @@ title: Vytvořte tučné kurzívní písmo v C# – krok za krokem průvodce
 url: /cs/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření tučného kurzívy písma v C# – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit tučné kurzívní písmo** v C#, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který také demonstruje, jak **vytvořit písmo v C#** pomocí standardní třídy .NET `Font`.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

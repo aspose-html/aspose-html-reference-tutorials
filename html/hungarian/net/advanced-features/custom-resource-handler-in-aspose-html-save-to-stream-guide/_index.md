@@ -24,10 +24,6 @@ title: Egyéni erőforráskezelő az Aspose HTML-ben – Útmutató a streambe
 url: /hu/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni erőforráskezelő – HTML kimenet rögzítése az Aspose HTML-lel
 
 Volt már szükséged **custom resource handler**‑re, hogy elkapja minden fájlt, amelyet az Aspose HTML egy konverzió során ír? Lehet, hogy a HTML‑t, képeket vagy CSS‑t közvetlenül a memóriába szeretnéd irányítani a lemez helyett. Ez egy nagyon gyakori helyzet, amikor web‑szolgáltatást építesz, amelynek állapotmentesnek kell maradnia, vagy egyszerűen csak **HTML mentése stream‑be** szeretnéd későbbi feldolgozáshoz.
@@ -262,8 +258,3 @@ Ezután érdemes lehet felfedezni:
 - **Közvetlen streamelés HTTP válaszba** az ASP.NET Core‑ban az azonnali letöltéshez.
 
 Próbáld ki ezeket, és meglátod, milyen erőteljes egy testreszabott **custom resource handler** a valós helyzetekben. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

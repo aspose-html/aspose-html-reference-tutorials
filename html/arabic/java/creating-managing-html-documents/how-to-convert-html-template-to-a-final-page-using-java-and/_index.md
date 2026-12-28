@@ -60,10 +60,6 @@ title: كيفية تحويل قالب HTML إلى صفحة نهائية باست
 url: /ar/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل قالب HTML باستخدام Java – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **convert HTML template** إلى صفحة جاهزة للاستخدام، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى كيفية تحميل بيانات JSON في Java، دمجها مع ملف HTML، وأخيرًا **save the converted HTML file** على القرص. تعمل هذه الطريقة مع محتوى رسائل البريد الإلكتروني، التقارير، أو أي محتوى ويب ديناميكي تقوم بإنشائه مباشرة.
@@ -276,8 +272,3 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية تحويل HTML إلى MHTML باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [كيفية استخدام Aspose – تحويل دفعة من HTML إلى PDF في Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

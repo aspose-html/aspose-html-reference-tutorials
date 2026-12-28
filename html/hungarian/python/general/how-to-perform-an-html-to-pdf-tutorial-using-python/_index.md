@@ -36,10 +36,6 @@ title: Hogyan hajtsunk végre egy HTML‑PDF oktatóanyagot Python használatáv
 url: /hu/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre egy html to pdf tutorial-t Pythonban
 
 Ha **html to pdf tutorial**-ra van szükséged, ez az útmutató pontosan megmutatja, hogyan generálj PDF-et HTML-ből néhány Python sorral. Akár jelentéskészítést automatizálsz, akár webes tartalmat exportálsz offline olvasáshoz, az Aspose.HTML könyvtár gond nélkül végzi a konverziót.
@@ -251,8 +247,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF-re konvertálása Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

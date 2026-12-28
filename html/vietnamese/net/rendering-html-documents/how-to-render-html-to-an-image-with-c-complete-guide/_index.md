@@ -22,10 +22,6 @@ title: Cách kết xuất HTML thành hình ảnh bằng C# – Hướng dẫn t
 url: /vi/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách render html thành hình ảnh với C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách render html** thành bitmap mà không cần kéo một engine trình duyệt nặng nề chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần một PNG nhanh cho một đoạn mã, một trang đầy đủ, hoặc thậm chí một tài liệu HTML được nén ZIP. Trong tutorial này, chúng ta sẽ đi qua một giải pháp thực tế cho phép **bật antialiasing**, **tải một tệp HTML**, hỗ trợ **HTML từ chuỗi**, và chỉ cho bạn cách áp dụng **kiểu chữ đậm** — tất cả bằng C# thuần.
@@ -230,8 +226,3 @@ Bước tiếp theo? Thử thay `WebFontStyle.Bold` bằng `Italic` hoặc một
 Có câu hỏi thêm về render HTML, mẹo antialiasing, hoặc đóng gói ZIP? Hãy để lại bình luận, chúc bạn coding vui!
 
 ![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

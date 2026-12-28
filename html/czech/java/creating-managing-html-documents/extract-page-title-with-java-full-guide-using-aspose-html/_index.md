@@ -55,10 +55,6 @@ title: Extrahování názvu stránky v Javě – Kompletní průvodce s využit�
 url: /cs/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování názvu stránky pomocí Java – Kompletní průvodce s Aspose.HTML
 
 Už jste někdy potřebovali **extrahovat název stránky** ze vzdáleného webu, ale nechtěli, aby vaše aplikace stahovala každou CSS, skript nebo obrázek? Nejste v tom sami. V mnoha automatizačních scénářích – například při SEO auditech nebo monitorování obsahu – nás zajímají jen metadata stránky, ne její kompletní vizuální vykreslení.  
@@ -235,7 +231,6 @@ Jste připraveni použít to ve větším crawleru? Přidejte thread pool, nasaj
 
 ![Snímek obrazovky zobrazující výstup konzole při extrahování názvu stránky pomocí sandboxu Aspose.HTML](extract-page-title.png "extrahovat název stránky pomocí sandboxu Aspose.HTML")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -243,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst HTML dokumenty z URL v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Zpracovat události načítání dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Vytvořit sandbox pro HTML v Javě – krok za krokem](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

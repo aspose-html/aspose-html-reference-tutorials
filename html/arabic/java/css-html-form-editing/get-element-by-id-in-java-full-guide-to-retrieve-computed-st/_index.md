@@ -24,10 +24,6 @@ title: الحصول على العنصر بواسطة المعرف في جافا 
 url: /ar/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على عنصر بواسطة المعرف في جافا – دليل كامل لاسترجاع الأنماط المحسوبة
 
 هل احتجت إلى **get element by id** في جافا لكن لم تكن متأكدًا من كيفية سحب قيم CSS الدقيقة التي سيعرضها المتصفح في النهاية؟ لست وحدك. في العديد من مشاريع أتمتة الويب أو معالجة HTML، الحيلة ليست فقط في تحديد العقدة، بل أيضًا في طلب القيم *المحسوبة* من محرك العرض—خاصة عندما تريد **retrieve background color java** للنمط لاختبار واجهة مستخدم ديناميكي.
@@ -229,8 +225,3 @@ Computed background‑color: rgb(76, 175, 80)
 لا تتردد في التجربة: غيّر CSS، أضف المزيد من المعرفات، أو حتى حلل صفحات HTML عن بُعد. الـ API مرن بما يكفي للتعامل مع معظم السيناريوهات التي قد تواجهها في تطبيقات جافا الحديثة.
 
 برمجة سعيدة، ولتُعيد استعلامات الأنماط دائمًا الألوان الدقيقة التي تتوقعها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

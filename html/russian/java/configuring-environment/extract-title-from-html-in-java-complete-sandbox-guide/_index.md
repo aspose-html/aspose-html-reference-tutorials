@@ -23,10 +23,6 @@ title: Извлечение заголовка из HTML в Java — Полно
 url: /ru/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение заголовка из HTML в Java – Полное руководство по песочнице
 
 Когда‑нибудь вам нужно было **извлечь заголовок из HTML**, но вы не знали, как безопасно выполнить страницу?  
@@ -180,8 +176,3 @@ catch (com.aspose.html.environment.ScriptTimeoutException toe) {
 Если вы столкнётесь с особенностями, оставьте комментарий или ознакомьтесь с документацией Aspose HTML for Java — там множество примеров по работе с фреймами, SVG и прочим.
 
 Счастливого кодинга, и пусть ваши заголовки всегда будут точными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

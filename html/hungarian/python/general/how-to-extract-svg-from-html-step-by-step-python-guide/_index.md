@@ -60,10 +60,6 @@ title: Hogyan nyerjünk ki SVG-t HTML‑ből – Lépésről lépésre Python ú
 url: /hu/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki SVG-t HTML‑ből – Teljes Python útmutató
 
 Valaha is elgondolkodtál **hogyan vonjunk ki SVG-t** egy HTML‑oldalról anélkül, hogy manuálisan másolnád a markup‑ot? Nem vagy egyedül. Sok fejlesztőnek kell vektorgrafikákat kinyernie a weboldalakról jelentésekhez, tervezési rendszerekhez vagy offline dokumentációhoz. A jó hír? Néhány Python‑sorral és az Aspose.HTML‑lel automatizálhatod a teljes folyamatot – nincs szükség drag‑and‑drop‑ra.
@@ -270,8 +266,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: PDF egyedi méret létrehozása – HTML PDF-re konvertálása az Aspose-
 url: /hu/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF egyedi méret létrehozása – HTML PDF‑re konvertálása Aspose‑szal
 
 Szükséged volt már **PDF egyedi méret** létrehozására egy HTML‑fájlból? Ebben az útmutatóban megmutatjuk, hogyan **konvertálhatod a HTML‑t PDF‑re**, és állíthatod be a PDF oldalméretét az Aspose.HTML for Java segítségével.  
@@ -189,8 +185,3 @@ Most már tudod, hogyan **hozhatsz létre PDF egyedi méretet** egy HTML forrás
 Nyugodtan kísérletezz – cseréld le a `PageSize.LETTER`‑t jogi méretre, finomítsd a margókat, vagy ágyazz be saját betűtípusokat. Következő lépésként felfedezheted a **vízjelek hozzáadását**, **PDF titkosítását**, vagy **tömeges HTML‑fájlok feldolgozását**. Mindezek a témák ugyanazokra az alapelvekre épülnek, amelyeket most megtanultál.
 
 Van kérdésed egy konkrét szélsőséges esettel kapcsolatban? Írj egy megjegyzést alul, és segítek a hibaelhárításban. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

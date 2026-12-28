@@ -18,10 +18,6 @@ title: HTMLタイトル取得（Java） – 画面幅でサンドボックス内
 url: /ja/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLタイトル取得 Java – サンドボックスで画面幅を指定してページをレンダリング
 
 Ever needed to **get HTML title java** but weren’t sure how to avoid network surprises or inconsistent rendering? You’re not alone. In many automation projects the page title is the first piece of data you reach for, yet pulling it reliably can be a headache—especially when the page depends on a specific viewport size.  
@@ -165,8 +161,3 @@ Selenium は実際のブラウザを操作するため重く、サンドボッ�
 ぜひ試してみて、画面サイズを調整しながらブレークポイントごとのタイトル変化を確認してください。慣れたらこのパターンを拡張し、メタディスクリプションや Open Graph タグ、さらには DOM フラグメント全体の取得にも挑戦してみましょう。コーディングを楽しんで、常に正確なタイトルを取得できるように！ 
 
 ![HTMLタイトル取得 Java の例出力](https://example.com/images/get-html-title-java.png "HTMLタイトル取得 Java – 抽出されたタイトルを示すコンソール出力")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

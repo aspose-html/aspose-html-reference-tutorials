@@ -50,10 +50,6 @@ title: 如何在 C# 中使用 Aspose.Html 将 HTML 转换为字节
 url: /zh/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Html 将 HTML 转换为字节
 
 如果您需要在 .NET 应用程序中 **将 HTML 转换为字节**，本指南将带您完成完整的流程。您将看到如何 **将 HTML 保存为流**、如何插入 **自定义资源处理器**，以及最终获取可以存储、传输或嵌入其他位置的字节数组。
@@ -238,7 +234,6 @@ Byte array written to output.html (10234 bytes)
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -246,8 +241,3 @@ Byte array written to output.html (10234 bytes)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

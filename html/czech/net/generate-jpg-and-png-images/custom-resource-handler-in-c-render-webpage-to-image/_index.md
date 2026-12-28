@@ -56,10 +56,6 @@ title: Vlastní handler zdrojů v C# – Vykreslení webové stránky do obrázk
 url: /cs/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní manipulátor zdrojů v C# – Vykreslení webové stránky do obrázku
 
 Už jste se někdy zamýšleli, jak pomocí **custom resource handler** získat dokonalý snímek obrazovky libovolného webu? Nejste v tom sami. Zachycení snímku webové stránky programově může připomínat honbu za pohyblivým cílem, zejména když potřebujete, aby obrázky a fonty byly uloženy přesně tam, kde je chcete.
@@ -243,8 +239,3 @@ Neváhejte zanechat komentář, pokud narazíte na problém nebo objevíte chytr
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím Custom Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit HTML ze stringu v C# – Průvodce Custom Resource Handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Opcje zapisu Aspose HTML: Zapisz HTML do strumienia w C#'
 url: /pl/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Zapisz HTML do strumienia w C#
 
 Czy kiedykolwiek potrzebowałeś **Aspose HTML Save Options**, aby przechwycić wygenerowany dokument HTML bez dotykania systemu plików? Nie jesteś jedyny. W wielu aplikacjach skoncentrowanych na sieci chcemy trzymać wszystko w pamięci — niezależnie od tego, czy chodzi o testy jednostkowe, wysyłanie kodu HTML przez sieć, czy po prostu unikanie plików tymczasowych.  
@@ -226,8 +222,3 @@ Przeszliśmy przez kompletny scenariusz **Aspose HTML Save Options**: tworzenie 
 Co dalej? Spróbuj rozbudować handler, aby przechwytywać pliki CSS, lub przekierować otrzymany łańcuch bezpośrednio do odpowiedzi HTTP w API webowym. Możesz także poeksperymentować z `PdfSaveOptions`, aby generować PDF‑y z tego samego dokumentu w pamięci — Aspose sprawia, że przejście jest trywialne.
 
 Masz pytania lub nietypowy przypadek użycia? zostaw komentarz i happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

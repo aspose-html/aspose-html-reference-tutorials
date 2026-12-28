@@ -52,10 +52,6 @@ url: /tr/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF Java'ya Dönüştürme: Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama
 
 Bu öğreticide **HTML'yi PDF Java'ya dönüştürme**‑stili kullanarak Aspose.HTML for Java ile özel sayfa kenar boşlukları ayarlamayı, sayfa numaraları eklemeyi ve belge başlığı eklemeyi öğreneceksiniz. Kendi projenize kopyalayabileceğiniz net, adım‑adım rehber üzerinden ilerleyecek ve sadece birkaç dakika içinde HTML'den doğrudan profesyonel görünümlü PDF'ler üretebileceksiniz.
@@ -202,15 +198,8 @@ Daha ayrıntılı rehberlik için resmi [Aspose.HTML for Java belgelerine](https
 **Test Edilen Sürüm:** Aspose.HTML for Java 23.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.HTML Java ile sayfa numaraları ekleme – İleri Düzey Kullanım](/html/java/advanced-usage/)
 - [Aspose.HTML for Java ile PDF Sayfa Boyutunu Ayarlama](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [HTML'yi PDF Java'ya Dönüştürme – Aspose.HTML for Java Kullanarak](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

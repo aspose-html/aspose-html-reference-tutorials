@@ -58,10 +58,6 @@ title: 使用 Java 固定執行緒池將 HTML 轉換為 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用固定執行緒池的 Java 轉換 HTML 為 PDF
 
 有沒有想過如何在不讓 CPU 超負荷的情況下，以閃電般的速度 **將 HTML 轉換為 PDF**？你並不孤單——許多開發者在一次處理數十個 HTML 報告時會卡關。好消息是，**fixed thread pool java** 能將這個瓶頸變成順暢的平行管線。
@@ -263,7 +259,6 @@ public class ParallelHtmlToPdf {
             System.err.println
 ```
 
-
 ## 接下來你應該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上延伸技巧。每篇資源皆提供完整可執行的程式碼範例，並附步驟說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -271,8 +266,3 @@ public class ParallelHtmlToPdf {
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

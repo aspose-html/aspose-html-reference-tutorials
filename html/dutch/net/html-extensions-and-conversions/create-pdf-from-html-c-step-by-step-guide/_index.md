@@ -23,10 +23,6 @@ title: PDF maken van HTML – C# Stapsgewijze gids
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML – C# Stapsgewijze Gids
 
 Heb je ooit **PDFvanHTML** moeten **maken** maar wist je niet welke bibliotheek je scherpe typografie en volledige controle over paginadimensies geeft? Je bent niet de enige. In veel web-naar-document-pijplijnen is de grootste hoofdpijn die het krijgen van een gerenderde PDF die er precies uitziet als de weergave in de browser-vooral op Linux waar hinting van de nauwkeurigheid van tekst kan maken of breken.
@@ -186,8 +182,3 @@ Vervolgens kun je experimenteren met het toevoegen van headers/footers via CSS `
 Heb je een twist die je wilt proberen? Deel het in de reacties, of maak een pull‑request op de GitHub‑gist die hieronder is gelinkt. Happy coding, en geniet van die scherpe PDF’s!  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

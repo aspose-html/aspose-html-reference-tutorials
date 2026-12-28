@@ -22,10 +22,6 @@ title: Mengevaluasi JavaScript di Java – Panduan Lengkap dengan Aspose.HTML
 url: /id/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evaluasi JavaScript di Java – Panduan Lengkap dengan Aspose.HTML
 
 Pernah perlu **mengevaluasi JavaScript di Java** tetapi tidak yakin API mana yang dapat menjembatani kesenjangan? Anda tidak sendirian; banyak pengembang Java menemui hal ini saat mencoba memanipulasi HTML atau menjalankan logika sisi‑klien di server. Kabar baik? Aspose.HTML menyediakan mesin skrip yang memungkinkan Anda **menjalankan JavaScript dari Java**, mengubah DOM, dan memanggil fungsi—semua tanpa browser.
@@ -209,8 +205,3 @@ Dari sini Anda dapat mengeksplor:
 Silakan bereksperimen—ganti fungsi `add` dengan sesuatu yang lebih kompleks, atau kirim string JSON ke skrip dan parsing kembali di Java. Kemungkinannya seluas konsol browser, namun dengan keamanan dan performa proses Java sisi‑server.
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

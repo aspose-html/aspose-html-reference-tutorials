@@ -22,10 +22,6 @@ title: تعيين وكيل مستخدم مخصص في جافا – تحميل ص
 url: /ar/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين وكيل مستخدم مخصص في Java – تحميل صفحة ويب في صندوق الرمل
 
 هل احتجت يوماً إلى **set custom user agent in Java** لكن لم تكن متأكدًا من كيفية جعل الموقع المستهدف يظن أنك متصفح جوال؟ لست وحدك. العديد من المواقع تقدم HTML مختلف أو حتى تحظر الطلبات ما لم يكن رأس *User‑Agent* مألوفًا. الخبر السار؟ مع Aspose.HTML يمكنك **set custom user agent** داخل صندوق الرمل، تحميل الصفحة، والعمل مع الـ DOM كما لو أن جهازًا حقيقيًا قام بعرضها.
@@ -188,8 +184,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 لا تتردد في تجربة سلاسل أجهزة مختلفة، أحجام شاشات، أو حتى رؤوس مخصصة. كلما جربت أكثر، كلما فهمت كيف يتفاعل الخادم مع وكلاء مختلفة—مهارة أساسية لأتمتة الويب، الاختبار، واستخراج البيانات.
 
 برمجة سعيدة، ولتُرحب خوادمك بطلباتك دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

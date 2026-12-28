@@ -46,10 +46,6 @@ title: 如何在 Python 中從 SVG 產生 PDF – 完整指南
 url: /zh-hant/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中從 SVG 建立 PDF – 完整指南
 
 如果你需要快速 **create PDF from SVG**，本教學會一步步示範。 我們將說明如何使用流行的 SVG 轉 PDF 轉換器，將 SVG 檔案轉換為 PDF，讓你能在報告、發票或電子書中嵌入向量圖形，而無需離開 Python 程式碼。
@@ -265,8 +261,6 @@ if __name__ == "__main__":
 
 ### 預期的主控台輸出
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -274,8 +268,3 @@ if __name__ == "__main__":
 - [在 .NET 使用 Aspose.HTML 將 SVG 轉換為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – 使用 Aspose.HTML for Java 從 SVG 產生 PDF](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [在 .NET 使用 Aspose.HTML 將 SVG 轉換為 PDF](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Μάθημα html σε εικόνα – Απόδοση HTML σε PNG με
 url: /el/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html σε εικόνα tutorial – Render HTML to PNG with Aspose.HTML
 
 Κάποτε χρειάστηκε ένα **html σε εικόνα tutorial** που λειτουργεί από άκρη σε άκρη; Ίσως έχετε δημιουργήσει έναν πίνακα αναφορών και τώρα θέλετε μια στατική λήψη για email, ή δημιουργείτε μικρογραφίες για ένα CMS. Σε κάθε περίπτωση, η μετατροπή HTML σε PNG δεν είναι επιστήμη διαστημική—απλώς απαιτούνται τα σωστά βήματα και λίγος κώδικας.
@@ -240,8 +236,3 @@ class RenderHtmlToPng
 **Επόμενα βήματα:** πειραματιστείτε με διαφορετικές `TextOptions` (π.χ. προσαρμοσμένες web fonts), εξερευνήστε την κλάση `PdfRenderingOptions` αν χρειάζεστε επίσης έξοδο PDF, ή ενσωματώστε αυτή τη λογική σε ένα endpoint ASP.NET Core για στιγμιότυπα σε πραγματικό χρόνο. Κάθε ένα από αυτά τα θέματα επεκτείνει φυσικά τη ροή **render html to png** και ενισχύει την εξειδίκευσή σας στο Aspose.HTML.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι οι εικόνες σας να αποδίδονται πάντα τέλεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

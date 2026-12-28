@@ -29,10 +29,6 @@ title: Gestore di risorse personalizzato in C# – Converti HTML in stream
 url: /it/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestore di Risorse Personalizzato in C# – Convertire HTML in Stream
 
 Ti sei mai chiesto come **gestire risorse personalizzate** durante la conversione HTML mantenendo tutto in memoria? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono *convertire HTML in stream* senza toccare il file system, soprattutto in ambienti cloud‑native o sandbox.
@@ -253,8 +249,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

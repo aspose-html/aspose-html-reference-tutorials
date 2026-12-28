@@ -45,10 +45,6 @@ title: Convertir HTML a EPUB en Python – Guía completa paso a paso
 url: /es/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a EPUB en Python – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **convertir HTML a EPUB** sin volverte loco? No eres el único: los desarrolladores necesitan constantemente convertir páginas web en libros electrónicos para lectura offline, y hacerlo en Python es sorprendentemente sencillo. En este tutorial recorreremos cómo cargar un archivo HTML en Python, convertir ese HTML a EPUB, e incluso transformar la misma fuente en MHTML para archivos compatibles con correo electrónico.
@@ -289,8 +285,6 @@ Ahora tienes tanto `sample.epub` como `sample.mhtml` lado a lado.
 
 A continuación se muestra el script completo, listo para ejecutar, que combina todo. Guárdalo como `convert_html.py` y reemplaza `YOUR_DIRECTORY` con la ruta que contiene tu `sample.html`.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -298,8 +292,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo convertir HTML a MHTML con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Cómo convertir EPUB a PDF con Java – Usando Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Cómo convertir EPUB a imágenes con Aspose.HTML para Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

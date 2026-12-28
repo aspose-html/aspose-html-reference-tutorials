@@ -48,10 +48,6 @@ title: Jak przekonwertować szablon na HTML przy użyciu silnika szablonów Java
 url: /pl/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować szablon na HTML przy użyciu silnika szablonów Java
 
 Jeśli potrzebujesz **how to convert template** do gotowej do serwowania strony HTML, ten przewodnik zapewnia pełne rozwiązanie. Zobaczysz, jak **generate HTML from template** plików, włączysz pętle przy użyciu **how to use foreach**, oraz przejdziesz przez **java template engine example**, które działa z źródłami danych XML lub JSON.
@@ -333,7 +329,6 @@ class Template {
                                        Template
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -341,8 +336,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak przekonwertować HTML na PDF w Javie – przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Konwertuj HTML na String przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

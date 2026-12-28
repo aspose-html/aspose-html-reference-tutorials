@@ -22,10 +22,6 @@ title: Aspose.Html으로 HTML을 PNG로 렌더링하는 방법 – 단계별 가
 url: /ko/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드
 
 비트맵 파일로 **HTML을 렌더링하는 방법**을 궁금해 본 적 있나요? 이 가이드에서는 Aspose.Html for .NET을 사용해 **HTML을 렌더링하는 방법**을 PNG로 변환하는 방법을 보여드립니다. 보고서 서비스 구축, 이메일용 썸네일 생성, 혹은 코드 조각의 빠른 시각화가 필요할 때, HTML을 이미지로 바꾸는 것은 매우 유용한 트릭입니다.
@@ -240,8 +236,3 @@ class Program
 다음 단계는? 파일 크기가 중요하면 PNG 대신 JPEG로 포맷을 바꾸어 보세요. 인쇄 품질 출력을 위해 DPI를 높여 실험하거나, 생성된 PNG를 PDF 생성기로 전달해 전체 문서 워크플로우를 구성할 수도 있습니다. API는 이러한 모든 시나리오를 유연하게 지원합니다.
 
 문제가 발생하면—예를 들어 폰트가 없거나 레이아웃이 예상과 다를 경우—아래에 댓글을 남겨 주세요. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

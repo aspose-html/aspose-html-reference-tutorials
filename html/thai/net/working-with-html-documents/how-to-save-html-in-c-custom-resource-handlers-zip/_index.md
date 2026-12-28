@@ -23,10 +23,6 @@ title: วิธีบันทึก HTML ใน C# – ตัวจัดก�
 url: /th/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ใน C# – ตัวจัดการ Resource แบบกำหนดเอง & ZIP
 
 เคยสงสัย **วิธีบันทึก HTML** ใน C# โดยไม่ต้องสัมผัสระบบไฟล์หรือไม่? บางครั้งคุณอาจต้องการ markup สำหรับเทมเพลตอีเมล, หรืออยากสตรีมโดยตรงไปยังเบราว์เซอร์ ไม่ว่าจะอย่างไรก็ตาม ปัญหาก็เหมือนกัน: คุณมีอ็อบเจกต์ `HTMLDocument` แต่ไม่รู้ว่าจะให้ผลลัพธ์ออกไปที่ไหน
@@ -285,8 +281,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## สรุป
 
 คุณได้เรียนรู้ **วิธีบันทึก HTML** ใน C# ด้วย `MemoryResourceHandler` ที่กำหนดเอง, และได้เห็นการนำไปใช้จริงของ **วิธีสร้าง ZIP** archives ด้วย `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

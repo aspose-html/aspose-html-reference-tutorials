@@ -22,10 +22,6 @@ title: Tạo tệp lưu trữ HTML từ DOCX – Hướng dẫn từng bước
 url: /vi/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo lưu trữ HTML từ DOCX – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo lưu trữ HTML từ DOCX** nhưng không chắc cách gói các tệp kết quả thành một gói duy nhất? Bạn không phải là người duy nhất. Dù bạn đang xây dựng tính năng xem trước trên web hay xuất tài liệu để sử dụng ngoại tuyến, việc chuyển một tệp Word thành một ZIP HTML tự chứa là một yêu cầu phổ biến.  
@@ -196,8 +192,3 @@ Chúng tôi vừa trình bày quy trình hoàn chỉnh để **tạo lưu trữ 
 Bây giờ bạn có thể nhúng đoạn mã này vào các ứng dụng lớn hơn—API web, dịch vụ nền, hoặc thậm chí công cụ desktop. Tiếp theo, hãy thử nghiệm với CSS tùy chỉnh, nhúng phông chữ, hoặc thêm manifest JSON để tích hợp phong phú hơn.  
 
 Nếu gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Kör JavaScript från Java – Ange anpassad User-Agent med Aspose.HTML
 url: /sv/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript från Java – Ange anpassad User-Agent med Aspose.HTML
 
 Har du någonsin behövt **köra JavaScript från Java** medan du låtsas vara en riktig webbläsare? Kanske skrapar du en webbplats som blockerar okända agenter, eller så vill du bara testa ett skript utan att öppna Chrome. I den här handledningen visar vi exakt hur du gör det, och vi går också igenom **hur du anger user-agent** så att fjärrservern tror att den har att göra med en vanlig skrivbordswebbläsare.
@@ -256,8 +252,3 @@ Varje av dessa ämnen bygger på den grund vi lagt här: **köra javascript frå
 ## ## Slutsats
 
 Vi har gått igenom ett komplett, körbart exempel som visar hur du **kör JavaScript från Java**, anger en anpassad user‑agent och fullt **konfigurerar fönsterinställningar** för att **simulera webbläsar‑java**‑beteende. Metoden är lättviktig
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

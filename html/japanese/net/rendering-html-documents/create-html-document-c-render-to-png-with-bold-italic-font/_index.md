@@ -20,10 +20,6 @@ title: HTMLドキュメントをC#で作成 – ボールドイタリックフ�
 url: /ja/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLドキュメントをC#で作成 – 太字イタリックフォントでPNGにレンダリング
 
 **HTMLドキュメントをC#で作成**し、すぐに PNG を取得したいと思ったことはありませんか？ あなただけではありません。メールのサムネイルやレポートダッシュボード、あるいは手軽なプレビューのために **HTMLをPNGにレンダリング** する必要がある開発者は多いです。
@@ -157,8 +153,3 @@ class FontStyleDemo
 次は何をしますか？ `<div>` をフルページの HTML に置き換えてみたり、`DpiX/DpiY` の値を変えて高解像度出力を試したり、ASP.NET エンドポイントに組み込んでオンデマンドで PNG を返すようにしたりしてください。可能性はほぼ無限です。
 
 問題が発生したり、拡張アイデアがあればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ schemas:
     answer: Download a trial version from the [website](https://releases.aspose.com/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to JPEG and Save Memory Stream to File using Aspose.HTML for Java
 
 ## Introduction
@@ -175,8 +171,6 @@ You’ve now learned how to **convert HTML to JPEG** using Aspose.HTML for Java,
 **Tested With:** Aspose.HTML 23.12 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Data Handling and Stream Management in Aspose.HTML for Java](../)
@@ -186,10 +180,3 @@ You’ve now learned how to **convert HTML to JPEG** using Aspose.HTML for Java,
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

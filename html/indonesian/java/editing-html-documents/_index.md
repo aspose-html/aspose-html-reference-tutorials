@@ -7,10 +7,6 @@ weight: 28
 url: /id/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengedit Dokumen HTML di Aspose.HTML untuk Java
 
 ## Perkenalan
@@ -87,10 +83,3 @@ Pelajari cara memanipulasi DOM dengan Java dan cara mengeksekusi JavaScript di J
 
 ### [Cara membuka tautan di tab baru dengan Java](./how-to-open-links-in-a-new-tab-with-java/)
 Pelajari cara membuka tautan di tab baru dengan mem‑parsing HTML di Java, menemukan tautan eksternal, dan menambahkan target='_blank'.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Как включить сглаживание — экспортиров
 url: /ru/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание – экспортировать документ в изображение в C#
 
 Задумывались когда‑нибудь **как включить сглаживание** при преобразовании документа в картинку? Возможно, вы попробовали простой вызов `Save`, и результат получился зубчатым, особенно на диагональных линиях. Хорошая новость: не нужен волшебник графики — достаточно нескольких строк C# и правильных параметров.
@@ -216,8 +212,3 @@ class Program
 Приятного кодинга и наслаждайтесь чёткими, сглаженными изображениями! 
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

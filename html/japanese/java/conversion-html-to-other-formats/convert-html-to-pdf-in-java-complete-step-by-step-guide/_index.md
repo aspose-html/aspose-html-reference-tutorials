@@ -73,10 +73,6 @@ title: JavaでカスタムPDFページサイズを使用してHTMLをPDFに変�
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML をカスタム PDF ページサイズで Java に変換する方法
 
 Ever needed to **convert HTML to PDF with a custom pdf page size** but weren’t sure which library would give you a clean, print‑ready result? You’re not alone. Many Java developers stare at a browser‑rendered page and wonder how to turn that markup into a portable document without losing CSS styling.  
@@ -291,10 +287,3 @@ A: はい、リモート URL をソース `URI` として `Converter.convert` �
 - [HTML を PDF に変換 Java – Aspose.HTML の環境設定](/html/java/configuring-environment/)
 - [HTML を PDF に変換する方法 Java – Aspose.HTML for Java を使用](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML を PDF に変換する方法 Java - Aspose.HTML でページ余白を設定](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

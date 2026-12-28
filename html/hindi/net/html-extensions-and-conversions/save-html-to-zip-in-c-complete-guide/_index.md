@@ -24,10 +24,6 @@ title: C# में HTML को ZIP में सहेजें – पूर�
 url: /hi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP में सहेजें – पूर्ण गाइड
 
 क्या आपको कभी **HTML को ZIP में सहेजने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी क्लासेज़ इस्तेमाल करें? आप अकेले नहीं हैं। कई वेब‑ऑटोमेशन प्रोजेक्ट्स में आपको एक HTML फ़ाइल के साथ‑साथ इमेज़, CSS, और स्क्रिप्ट्स भी मिलते हैं जिन्हें एक साथ पैक करना पड़ता है। अच्छी बात यह है कि कुछ ही लाइनों के C# कोड से आप हर रिसोर्स को सीधे एक ZIP फ़ाइल में स्ट्रीम कर सकते हैं—बिना किसी टेम्पररी फ़ोल्डर के।  
@@ -233,8 +229,3 @@ class ZipResourceHandler : ResourceHandler
 अब आप चाह सकते हैं:
 
 - बड़े स्ट्रीमिंग का अन्वेषण करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

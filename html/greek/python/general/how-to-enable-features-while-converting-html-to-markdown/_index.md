@@ -37,10 +37,6 @@ title: Πώς να ενεργοποιήσετε λειτουργίες κατά 
 url: /el/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε λειτουργίες κατά τη μετατροπή HTML σε Markdown
 
 Αν χρειάζεστε **πώς να ενεργοποιήσετε λειτουργίες** κατά τη διάρκεια μιας μετατροπής, αυτός ο οδηγός σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα δείτε ακριβώς πώς να μετατρέψετε HTML σε Markdown, να ελέγξετε ποιες λειτουργίες του Markdown παράγονται, και να αποθηκεύσετε το HTML ως Markdown σε μία μόνο εκτέλεση.
@@ -213,8 +209,3 @@ Another paragraph follows without any images or tables.
 - [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Πώς να Ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη Κειμένου](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

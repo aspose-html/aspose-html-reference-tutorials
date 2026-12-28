@@ -22,10 +22,6 @@ title: วิธีบีบอัด HTML ด้วย Aspose HTML – คู�
 url: /th/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML ด้วย Aspose HTML – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **บีบอัด HTML** พร้อมกับรูปภาพ, ไฟล์ CSS, และสคริปต์ที่อ้างอิงทั้งหมดหรือไม่? บางทีคุณอาจกำลังสร้างแพ็คเกจดาวน์โหลดสำหรับระบบช่วยเหลือแบบออฟไลน์, หรือคุณแค่ต้องการส่งมอบเว็บไซต์สเตติกเป็นไฟล์เดียว ไม่ว่ากรณีใด การเรียนรู้ **วิธีบีบอัด HTML** เป็นทักษะที่มีประโยชน์ในกล่องเครื่องมือของนักพัฒนา .NET
@@ -228,8 +224,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 ตอนนี้คุณสามารถสร้างแพ็คเกจ zip สำหรับเว็บไซต์สเตติก, ส่งออกชุดเอกสาร, หรือแม้กระทั่งทำการสำรองข้อมูลออฟไลน์โดยอัตโนมัติได้อย่างมั่นใจ—ทั้งหมดด้วยเพียงไม่กี่บรรทัดของ C#
 
 มีไอเดียหรือวิธีพิเศษที่อยากแชร์ไหม? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

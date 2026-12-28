@@ -47,10 +47,6 @@ title: قراءة ملف HTML بلغة Java – دليل كامل باستخدا
 url: /ar/java/creating-managing-html-documents/read-html-file-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ملف HTML Java – دليل كامل باستخدام Aspose.HTML
 
 هل تساءلت يوماً كيف **تقرأ ملف HTML Java** وتستخرج الروابط المحددة دون كتابة محلل مخصص؟ لست وحدك. في العديد من المشاريع الواقعية—مثل زواحف الويب، أدوات تحسين محركات البحث، أو الاختبارات الآلية—تحتاج إلى تحميل مستند HTML والاستعلام عن عناصره بشكل يومي.  
@@ -285,8 +281,3 @@ public class CssSelectorDemo {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

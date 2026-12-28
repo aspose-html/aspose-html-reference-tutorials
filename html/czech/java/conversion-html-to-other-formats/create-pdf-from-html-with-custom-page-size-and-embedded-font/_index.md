@@ -23,10 +23,6 @@ title: Vytvořit PDF z HTML s vlastním rozměrem stránky a vloženými písmy
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML s vlastním rozměrem stránky a vloženými fonty
 
 Už jste někdy potřebovali **create PDF from HTML**, ale uvízli jste ve fázi stylování? Nejste v tom sami. Ať už převádíte marketingovou vstupní stránku na tiskovou brožuru nebo archivujete faktury generované ve webové aplikaci, pravděpodobně chcete PDF, které odpovídá přesným rozměrům vaší značky a zachová každý font ostrý.  
@@ -192,8 +188,3 @@ Want to go further? Try experimenting with:
 Each of those builds on the same foundation we’ve just laid out, so you’ll be ready to tackle them without a hitch.
 
 Šťastné kódování a užívejte si převod vašich webových stránek na perfektně stylovaná PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

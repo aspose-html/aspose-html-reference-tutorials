@@ -16,10 +16,6 @@ url: /id/java/creating-managing-html-documents/create-manage-svg-documents/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Dokumen SVG dengan Aspose.HTML untuk Java
 
 Scalable Vector Graphics (SVG) memberikan Anda grafik yang tajam, tidak bergantung pada resolusi yang dapat diubah skalanya pada perangkat apa pun. Dalam tutorial ini Anda akan belajar **cara membuat SVG** secara programatis menggunakan Aspose.HTML untuk Java, mengatur warna isi SVG, menghasilkan bentuk secara dinamis, dan akhirnya mengekspor dokumen SVG sebagai file. Baik Anda sedang membangun alat pelaporan, perpustakaan charting, atau hanya membutuhkan grafik vektor secara cepat, panduan ini menunjukkan setiap langkah.
@@ -136,10 +132,3 @@ Anda dapat menemukan dukungan di [forum Aspose](https://forum.aspose.com/c/html/
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.HTML for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

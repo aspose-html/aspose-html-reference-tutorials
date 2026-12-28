@@ -25,10 +25,6 @@ title: 'Учебник по преобразованию HTML в PDF: конве
 url: /ru/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по преобразованию HTML в PDF – Как превратить любую веб‑страницу в PDF с помощью Java
 
 Когда‑нибудь вам нужен был **учебник по преобразованию HTML в PDF**, потому что вы хотите предоставить печатную версию отчёта, счета‑фактуры или маркетинговой страницы? Вы не одиноки. Во многих проектах самый быстрый способ поделиться стилизованным документом — преобразовать веб‑страницу сразу в PDF. К счастью, Aspose HTML for Java делает это преобразование однострочной операцией.
@@ -264,8 +260,3 @@ java -cp ".;aspose-html-23.12.jar" HtmlToPdfFullExample https://example.com ./ex
 ---
 
 ![Скриншот учебника HTML в PDF](image.png "Учебник HTML в PDF"){: alt="Скриншот учебника HTML в PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

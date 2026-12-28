@@ -24,10 +24,6 @@ title: Render HTML sang PNG trong Java – Thêm Bearer Token và Header tùy ch
 url: /vi/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML sang PNG trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **render HTML sang PNG** trong Java khi làm việc với một endpoint được bảo mật chưa? Với Aspose.HTML, bạn có thể tải một trang được bảo vệ, **thêm token bearer**, và **lưu HTML dưới dạng PNG**—tất cả chỉ trong vài dòng mã.  
@@ -164,8 +160,3 @@ Chúng tôi đã trình bày toàn bộ quy trình để **render HTML sang PNG*
 Bạn có thể thoải mái tinh chỉnh map header, thay đổi nhà cung cấp token, hoặc tích hợp mã vào một microservice lớn hơn. Các khả năng gần như vô hạn, và mẫu cốt lõi—**sử dụng các header tùy chỉnh, tải tài liệu, chuyển đổi sang PNG**—vẫn không thay đổi.
 
 Chúc lập trình vui vẻ, và mong các ảnh chụp màn hình của bạn luôn sắc nét như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

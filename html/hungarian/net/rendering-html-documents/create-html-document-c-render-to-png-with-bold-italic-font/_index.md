@@ -24,10 +24,6 @@ title: HTML dokumentum létrehozása C#‑ban – Renderelés PNG‑re félköv�
 url: /hu/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása C# – Renderelés PNG-re félkövér dőlt betűtípussal
 
 Gondoltad már, hogyan **create HTML document C#**-t készíthetsz, és azonnal PNG-t kapj belőle? Nem vagy egyedül. Sok fejlesztő akad el, amikor **render HTML to PNG**-t kell készítenie e‑mail bélyegképekhez, jelentés‑dashboardokhoz vagy egyszerű gyors előnézetekhez.  
@@ -161,8 +157,3 @@ Most bemutattuk, hogyan **create HTML document C#**, hogyan konfiguráljuk a ren
 Mi a következő? Próbáld megcserélni a `<div>`-et egy teljes HTML oldalra, kísérletezz különböző `DpiX/DpiY` értékekkel a nagy felbontású kimenethez, vagy integráld a kódot egy ASP.NET végpontra, amely valós időben PNG-t ad vissza. A lehetőségek gyakorlatilag végtelenek.
 
 Ha bármilyen problémába ütközöl vagy ötleteid vannak a bővítésekhez, hagyj egy megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

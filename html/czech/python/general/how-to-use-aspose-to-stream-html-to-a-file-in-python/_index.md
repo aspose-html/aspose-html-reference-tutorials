@@ -49,10 +49,6 @@ title: Jak použít Aspose k streamování HTML do souboru v Pythonu
 url: /cs/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose ke streamování HTML do souboru v Pythonu
 
 Pokud potřebujete **how to use aspose** pro práci s velkými HTML soubory, streamování výstupu je nejefektivnější přístup z hlediska paměti. V tomto tutoriálu uvidíte, jak streamovat HTML do souboru, převést streamování HTML na uložený dokument a vyhnout se načítání celého markupu do RAM.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak povolit streamování v Aspose HTML pro Python – Kompletní průvodce](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Jak použít SaveOptions v Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [Jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krokem průvodce](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

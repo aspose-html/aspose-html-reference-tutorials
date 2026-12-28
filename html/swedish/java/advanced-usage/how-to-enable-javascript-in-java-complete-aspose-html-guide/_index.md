@@ -51,10 +51,6 @@ title: Kör JavaScript i Java med Aspose.HTML – komplett guide
 url: /sv/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript i Java med Aspose.HTML komplett guide
 
 If you need to **run JavaScript in Java** while processing HTML on the server, Aspose.HTML gives you a lightweight engine that executes scripts without launching a full browser. In this tutorial you’ll learn how to load an HTML file, enable the scripting engine, and then read the computed value from an element by its ID. By the end you’ll be able to **run JavaScript in Java**, **read element by ID**, and **retrieve element inner text** in just a few lines of code.
@@ -191,7 +187,6 @@ A: Passa samma `HTMLDocument`‑instans till `new PDFDocument(htmlDoc, pdfOption
 **Tested With:** Aspose.HTML 24.11 for Java  
 **Author:** Aspose  
 
-
 ```java
         var outputElem = htmlDocWithJs.getElementById("output");
         if (outputElem != null) {
@@ -235,11 +230,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Enable Javascript In Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [How To Sandbox Javascript Complete Aspose Html Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

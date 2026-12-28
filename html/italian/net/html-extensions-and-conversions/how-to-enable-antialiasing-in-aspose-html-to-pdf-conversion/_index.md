@@ -74,10 +74,6 @@ title: Come abilitare l'antialiasing nella conversione da HTML a PDF con Aspose 
 url: /it/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare l'anti-aliasing nella conversione Aspose HTML to PDF (C#)
 
 Ti sei mai chiesto **come abilitare l'anti-aliasing** mentre **converti HTML in PDF** su un server Linux o su una workstation ad alta DPI? Non sei l'unico. In molti progetti reali il testo predefinito appare seghettato, soprattutto quando il risultato viene visualizzato su display moderni.  
@@ -273,8 +269,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
 - [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

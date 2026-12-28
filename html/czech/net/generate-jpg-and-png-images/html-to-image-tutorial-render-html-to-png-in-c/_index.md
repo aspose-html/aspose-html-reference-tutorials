@@ -23,10 +23,6 @@ title: Návod HTML na obrázek – Vykreslení HTML do PNG v C#
 url: /cs/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML na obrázek – Renderování HTML do PNG v C#
 
 Už jste se někdy zamýšleli, jak převést úryvek HTML na ostrý PNG soubor bez otevření prohlížeče? Nejste v tom sami. V tomto **html to image tutorial** projdeme přesně kroky k **render html to png**, **save html as image** a dokonce **save bitmap as png** pomocí knihovny Aspose.HTML v C#.  
@@ -246,8 +242,3 @@ Další kroky, které můžete prozkoumat:
 - **Advanced styling** – zahrnout externí CSS, SVG grafiku nebo dokonce JavaScript‑řízené animace (Aspose podporuje omezené skriptování).  
 
 Neváhejte upravit `ImageRenderingOptions` podle potřeb vašeho projektu a neostýchejte se zanechat komentář, pokud narazíte na problémy. Šťastné programování a užívejte si převod HTML na ostré obrázky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

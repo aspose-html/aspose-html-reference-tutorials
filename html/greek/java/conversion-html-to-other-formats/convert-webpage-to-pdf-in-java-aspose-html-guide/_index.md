@@ -73,10 +73,6 @@ title: Μετατροπή ιστοσελίδας σε PDF με Java – Οδηγ
 url: /el/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή ιστοσελίδας σε PDF σε Java – Οδηγός Aspose HTML
 
 Έχετε ποτέ χρειαστεί να **convert webpage to PDF** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει λεπτομερή έλεγχο; Δεν είστε μόνοι. Στο οικοσύστημα της Java, το Aspose.HTML κάνει τη δουλειά χωρίς κόπο, επιτρέποντάς σας να καθορίσετε το μέγεθος της σελίδας, τον προσανατολισμό, τα περιθώρια και ακόμη την ανάλυση raster—όλα με λίγες γραμμές κώδικα.
@@ -260,8 +256,3 @@ public class ConvertWithOptions {
 - [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Μετατροπή HTML σε PDF σε Java – Οδηγός Βήμα‑βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Μετατροπή HTML σε PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 23
 url: /ru/net/working-with-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с HTML-документами
-
 
 Вы веб-разработчик, желающий погрузиться в сферу создания и обработки HTML-документов с помощью .NET? Не ищите дальше! В этой всеобъемлющей серии руководств мы рассмотрим мощь Aspose.HTML и то, как он может упростить ваши задачи. Независимо от того, новичок вы или опытный разработчик, вы найдете ценные идеи и практические советы по повышению своих навыков.
 
@@ -77,10 +72,3 @@ HTML-документы являются основой Интернета, и �
 ### [Как использовать HtmlSaveOptions в C# с Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
 
 ### [Как загрузить HTML-документ из файла с помощью Aspose.HTML в C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

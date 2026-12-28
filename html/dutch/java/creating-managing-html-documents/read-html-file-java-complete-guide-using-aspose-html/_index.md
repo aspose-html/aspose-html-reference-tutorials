@@ -49,10 +49,6 @@ title: HTML‑bestand lezen in Java – Complete gids met Aspose.HTML
 url: /nl/java/creating-managing-html-documents/read-html-file-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-bestand lezen met Java – Complete gids met Aspose.HTML
 
 Heb je je ooit afgevraagd hoe je **read HTML file Java** kunt lezen en specifieke links kunt ophalen zonder een eigen parser te schrijven? Je bent niet de enige. In veel real‑world projecten—denk aan webcrawlers, SEO‑tools of geautomatiseerd testen—is het dagelijks nodig om een HTML‑document te laden en de elementen ervan te bevragen.  
@@ -287,8 +283,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

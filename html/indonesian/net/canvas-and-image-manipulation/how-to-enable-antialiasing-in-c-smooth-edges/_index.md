@@ -24,10 +24,6 @@ title: Cara Mengaktifkan Antialiasing di C# – Tepi Halus
 url: /id/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Antialiasing di C# – Menghaluskan Tepi
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan antialiasing** dalam rutinitas menggambar C#? Anda bukan satu-satunya—para pengembang terus-menerus berjuang melawan garis bergerigi dan teks buram, terutama saat merender grafik yang kaya UI. Kabar baiknya, beberapa penyesuaian properti dapat mengubah tepi kasar itu menjadi visual yang halus‑seperti‑sutra, dan Anda juga akan mendapatkan peningkatan yang terlihat dalam kualitas **meningkatkan rendering teks**.
@@ -220,8 +216,3 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan lebar pena yang ber
 Selamat coding, dan nikmati visual yang sangat halus! 
 
 ![Tangkapan layar antialias_demo.png yang menunjukkan tepi halus dan teks jelas – cara mengaktifkan antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /ko/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정
 
 ## 소개
@@ -151,10 +147,3 @@ A: 예, 적절한 `SaveOptions` 클래스를 사용해 XPS, TIFF, PNG, JPEG 등�
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.HTML for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

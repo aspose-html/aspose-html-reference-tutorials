@@ -23,10 +23,6 @@ title: การวนซ้ำ NodeList ใน Java – คู่มือฉ�
 url: /th/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวนซ้ำ NodeList Java – คู่มือฉบับสมบูรณ์
 
 ต้องการ **iterate over NodeList Java** เพื่อดึง URL ของลิงก์หรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างจริงที่ทำเช่นนั้น ไม่ว่าคุณจะกำลังสร้าง crawler, สคริปต์การย้ายข้อมูล, หรือแค่ต้องการดึงข้อมูลจากแท็ก anchor ไม่กี่ตัว ขั้นตอนต่อไปนี้จะพาคุณจากไฟล์ HTML ดิบไปสู่รายการค่า `href` ในไม่กี่วินาที
@@ -141,8 +137,3 @@ https://example.com/page2
 ต่อไปทำอะไร? ลองเปลี่ยน selector เป็นองค์ประกอบอื่น (`x|div`, `x|span[data-id]`) หรือส่งออก URL ที่เก็บได้เป็นไฟล์ CSV คุณอาจทดลองโหลดแบบอะซิงโครนัสหากต้องประมวลผลหลายสิบไฟล์พร้อมกัน
 
 หากเจอปัญหาใด ๆ อย่าลังเลที่จะคอมเมนต์ และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

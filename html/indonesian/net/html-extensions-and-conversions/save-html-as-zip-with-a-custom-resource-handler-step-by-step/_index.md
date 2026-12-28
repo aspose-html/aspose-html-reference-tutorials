@@ -25,10 +25,6 @@ title: Simpan HTML sebagai ZIP dengan penangan sumber daya khusus – panduan la
 url: /id/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save html as zip – Tutorial Lengkap
 
 Pernah perlu **save html as zip** sehingga Anda dapat mengirim seluruh halaman beserta gambar, CSS, dan skripnya dalam satu paket rapi? Mungkin Anda sedang membuat crawler yang mengarsipkan artikel, atau Anda hanya ingin tombol “download html as zip” cepat untuk pengguna Anda. Bagaimanapun, Anda mungkin bertanya‑tanya bagaimana melakukannya tanpa menulis jutaan baris kode I/O file.
@@ -234,8 +230,3 @@ Silakan bereksperimen—simpan stream ke disk, penyimpanan cloud, atau bahkan da
 *Image alt text:* **save html as zip workflow diagram**
 
 Jika tutorial ini membantu Anda, tinggalkan komentar, bagikan kepada rekan, atau beri bintang pada repo tempat Anda menyimpan skrip utilitas. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

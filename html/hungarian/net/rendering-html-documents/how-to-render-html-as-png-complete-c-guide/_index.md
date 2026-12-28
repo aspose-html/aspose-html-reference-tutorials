@@ -25,10 +25,6 @@ title: HTML PNG-ként renderelése – Teljes C# útmutató
 url: /hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a HTML-t PNG‑ként – Teljes C# útmutató
 
 Gondoltad már valaha, **hogyan rendereljük a HTML-t** közvetlenül egy képfájlba anélkül, hogy magadnak kellene kezelni egy böngészőmotort? Nem vagy egyedül. Sok fejlesztőnek szüksége van **HTML PNG‑ként mentésére** jelentésekhez, bélyegképekhez vagy e‑mail előnézetekhez, és a szokásos képernyőmentés trükkök egyszerűen nem elegendőek az automatizáláshoz.  
@@ -210,8 +206,3 @@ Most már **HTML‑t PNG‑ként menthetsz**, **HTML‑t képpé konvertálhatsz
 Következő lépések? Próbálj ki különböző oldalméreteket, kísérletezz JPEG kimenettel, vagy integráld ezt a logikát egy ASP .NET API‑ba, hogy a webszolgáltatásod valós időben adjon vissza kép‑előnézeteket. A lehetőségek végtelenek, és a most tanult kód könnyen skálázható.  
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

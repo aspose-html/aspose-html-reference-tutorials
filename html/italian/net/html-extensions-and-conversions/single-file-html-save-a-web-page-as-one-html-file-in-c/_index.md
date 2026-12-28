@@ -22,10 +22,6 @@ title: HTML a file unico – Salva una pagina web come un unico file HTML in C#
 url: /it/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Salva una pagina web come un unico file HTML in C#
 
 Ti è mai capitato di aver bisogno di un **single file html** da inserire in un'email o incorporare in un report senza dover inseguire risorse esterne? Non sei l'unico. La maggior parte dei browser suddivide una pagina in HTML, CSS, immagini e font, rendendo la condivisione un vero fastidio. Fortunatamente, con Aspose.Html puoi caricare una pagina da un URL, incorporare tutti i CSS e le immagini, e scrivere il risultato in un unico file—tutto in poche righe di C#.
@@ -220,8 +216,3 @@ Questo copre il flusso di lavoro principale per convertire qualsiasi pagina ragg
 - Esplora le opzioni di rendering PDF o immagine di Aspose.Html se ti serve un formato di archivio non HTML.
 
 Buon coding e goditi la semplicità di un vero **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

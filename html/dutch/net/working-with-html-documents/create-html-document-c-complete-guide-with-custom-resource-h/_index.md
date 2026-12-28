@@ -20,10 +20,6 @@ title: HTML-document maken in C# – Complete gids met aangepaste resourcehandle
 url: /nl/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑document maken met C# – Complete gids met aangepaste resource‑handler
 
 Heb je je ooit afgevraagd hoe je **HTML document C#** kunt **maken** zonder een statisch bestand naar schijf te schrijven? Je bent niet de enige. Veel ontwikkelaars moeten HTML on‑the‑fly genereren — denk aan e‑mail‑bodies, dynamische rapporten of server‑side rendering — maar ze willen het bestandssysteem niet vervuilen.  
@@ -235,8 +231,3 @@ We hebben zojuist laten zien hoe je **HTML document C#** maakt met Aspose.HTML, 
 Volgende stappen? Probeer een CSS‑stylesheet toe te voegen via de handler, of stream de HTML direct naar een ASP.NET Core‑response (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Je kunt de output ook doorgeven aan een PDF‑converter of een HTML‑naar‑afbeelding‑bibliotheek voor uitgebreidere workflows.
 
 Heb je vragen over het verwerken van afbeeldingen, asynchroon opslaan, of integratie met andere libraries? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

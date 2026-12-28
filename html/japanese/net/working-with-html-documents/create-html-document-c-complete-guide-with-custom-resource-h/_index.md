@@ -20,10 +20,6 @@ title: HTMLドキュメント作成（C#） – カスタムリソースハン�
 url: /ja/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML ドキュメント C# の作成 – カスタムリソースハンドラ 完全ガイド
 
 静的ファイルをディスクに書き込まずに **create HTML document C#** を行う方法を考えたことがありますか？ あなただけではありません。多くの開発者が HTML をオンザフライで生成する必要があります—たとえばメール本文、動的レポート、サーバーサイドレンダリングなど—しかしファイルシステムを汚したくありません。  
@@ -235,8 +231,3 @@ Aspose.HTML を利用し、**custom resource handler** で出力先をメモリ�
 次のステップは？ハンドラ経由で CSS スタイルシートを追加したり、ASP.NET Core のレスポンスに直接ストリームを書き込んだり（`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`）してみてください。また、出力を PDF 変換や HTML‑to‑image ライブラリに渡すことで、さらにリッチなワークフローを構築できます。
 
 画像の取り扱い、非同期保存、他ライブラリとの統合について質問があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

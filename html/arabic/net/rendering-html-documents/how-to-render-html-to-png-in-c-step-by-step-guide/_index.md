@@ -24,10 +24,6 @@ title: كيفية تحويل HTML إلى PNG في C# – دليل خطوة بخ�
 url: /ar/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PNG في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف يتم تحويل html** مباشرةً إلى ملف صورة دون العبث بالمتصفح؟ ربما تحتاج إلى صورة مصغرة للبريد الإلكتروني، أو معاينة لنظام إدارة المحتوى، أو نظرة سريعة للوحة تقارير. مهما كان السبب، لست وحدك—المطورون يسألون باستمرار كيف يتم تحويل html إلى صورة bitmap يمكن حفظها كـ PNG.
@@ -201,8 +197,3 @@ class Program
 لقد غطينا كل ما تحتاج معرفته **كيف يتم تحويل html** إلى PNG باستخدام Aspose.HTML لـ .NET. باتباع الخطوات الست—تثبيت المكتبة، تمكين الـ hinting للنص، تحديد أبعاد الصورة، تحميل HTML، العرض إلى bitmap، وحفظ bitmap كـ PNG—يمكنك بثقة **تحويل html إلى صورة**، **تصدير html كـ png**، و **حفظ bitmap كـ png** في أي مشروع C#.
 
 جرّبه، عدّل الأبعاد، جرب CSS، وسترى سريعًا مدى مرونة هذا النهج. هل تحتاج إلى سيناريوهات أكثر تقدمًا؟ اطلع على وثائق Aspose حول عرض PDF، دعم SVG، أو معالجة الصور على الخادم. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

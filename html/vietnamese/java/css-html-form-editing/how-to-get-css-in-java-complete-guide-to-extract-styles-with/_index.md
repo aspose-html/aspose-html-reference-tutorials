@@ -24,10 +24,6 @@ title: Cách lấy CSS trong Java – Hướng dẫn đầy đủ để trích x
 url: /vi/java/css-html-form-editing/how-to-get-css-in-java-complete-guide-to-extract-styles-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lấy CSS trong Java – Hướng Dẫn Toàn Diện để Trích Xuất Kiểu Dáng với Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **how to get CSS** từ một tệp HTML khi đang viết mã Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đọc một thuộc tính CSS trong Java, đặc biệt khi kiểu dáng là kết quả của các quy tắc cascade chứ không phải một giá trị nội tuyến đơn giản.  
@@ -242,8 +238,3 @@ Nếu bạn đã sẵn sàng cho thử thách tiếp theo, hãy thử trích xu�
 - Tìm hiểu sâu hơn các tùy chọn **load HTML document java**, như thiết lập URL cơ sở tùy chỉnh hoặc xử lý thực thi script.
 
 Hãy thoải mái thử nghiệm, phá vỡ và sau đó sửa lại — vì đó là cách bạn thực sự hiểu **how to get CSS** trong môi trường Java. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

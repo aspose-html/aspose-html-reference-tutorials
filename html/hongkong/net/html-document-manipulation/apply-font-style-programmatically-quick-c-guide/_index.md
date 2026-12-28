@@ -21,10 +21,6 @@ title: 以程式方式套用字型樣式 – 快速 C# 指南
 url: /zh-hant/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 程式化套用字型樣式 – 快速 C# 指南
 
 有沒有過想 **套用字型樣式** 到 UI 元件卻不知從何下手？你並不孤單——大多數開發者在首次玩轉動態文字格式時都會卡關。好消息是，只要幾分鐘，你就能精準地改變標籤外觀、移除文字底線，並以程式方式設定粗體，無需在文件中苦苦搜尋。
@@ -230,8 +226,3 @@ namespace FontStyleDemo
 ---
 
 ![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

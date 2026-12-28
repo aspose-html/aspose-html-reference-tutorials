@@ -52,10 +52,6 @@ title: Mengonversi HTML ke Markdown – Panduan Lengkap dengan Pembatasan Aset
 url: /id/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Markdown – Panduan Lengkap dengan Pembatasan Aset
 
 Pernahkah Anda perlu **mengonversi HTML ke Markdown** tetapi merasa terjebak oleh gambar, skrip, atau aset yang bersarang dalam? Anda bukan satu-satunya. Dalam banyak proyek—generator situs statis, pipeline dokumentasi, atau migrasi konten cepat—mendapatkan Markdown bersih dari HTML yang kaya menjadi masalah harian.  
@@ -296,8 +292,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mengonversi HTML ke Markdown dalam Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown ke HTML Java - Mengonversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Mengonversi HTML ke Markdown dalam .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

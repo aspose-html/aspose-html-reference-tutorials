@@ -53,10 +53,6 @@ title: HTML kinyerése MHTML-ből – Teljes Java útmutató
 url: /hu/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML kinyerése MHTML-ből – Teljes Java útmutató
 
 Valaha szükséged volt **HTML kinyerésére MHTML-ből**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Az MHTML archívumok egy weboldalt, annak CSS‑ét, szkriptjeit és képeit egyetlen fájlba csomagolják – praktikus a mentéshez, de fáradságot okoz, ha vissza akarod kapni az egyes részeket. Ebben az útmutatóban megmutatjuk, hogyan nyerheted ki az MHTML‑t, konvertálhatod az MHTML‑t fájlokká, és akár a képeket is kinyerheted az MHTML‑ből az Aspose.HTML for Java segítségével.
@@ -177,8 +173,6 @@ Got a tricky scenario or a cool use‑case? Share your thoughts in the comments 
 **Tesztelve ezzel:** Aspose.HTML for Java 23.10  
 **Szerző:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -228,11 +222,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [Hogyan konvertálj HTML-t MHTML-be az Aspose.HTML for Java segítségével](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Hogyan konvertálj HTML-t PDF-be Java‑ban – Az Aspose.HTML for Java használatával](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML konvertálása XPS-be az Aspose.HTML for Java segítségével](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

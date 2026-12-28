@@ -69,10 +69,6 @@ url: /ar/java/converting-epub-to-pdf/convert-epub-to-tiff/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مكتبة تحويل الصور لجافا – تحويل EPUB إلى TIFF عالي الجودة باستخدام Aspose.HTML لجافا
 
 ## مقدمة
@@ -221,15 +217,8 @@ Converter.convertEPUB(
 );
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل EPUB إلى PDF وصور باستخدام Aspose.HTML لجافا](/html/java/conversion-epub-to-image-and-pdf/)
 - [تحويل EPUB إلى BMP باستخدام Aspose.HTML لجافا](/html/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/)
 - [HTML إلى صورة جافا – تحويل HTML إلى TIFF باستخدام Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

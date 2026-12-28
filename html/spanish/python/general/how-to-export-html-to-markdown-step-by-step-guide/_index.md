@@ -66,10 +66,6 @@ title: Cómo exportar HTML a Markdown – Guía paso a paso
 url: /es/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Exportar HTML a Markdown – Tutorial Completo de Python
 
 ¿Alguna vez te has preguntado **cómo exportar html** a un archivo Markdown limpio y legible? Tal vez tengas un sitio web heredado lleno de etiquetas `<a>` y bloques de párrafo, y necesites mover ese contenido a un generador de sitios estáticos. No estás solo: muchos desarrolladores se topan con este mismo obstáculo al migrar contenido.
@@ -263,8 +259,3 @@ Acabamos de recorrer **cómo exportar html** a un archivo Markdown ordenado usan
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Cómo Convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

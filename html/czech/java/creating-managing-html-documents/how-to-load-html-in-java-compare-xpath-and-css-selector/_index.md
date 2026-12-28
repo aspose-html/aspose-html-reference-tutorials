@@ -24,10 +24,6 @@ title: Jak načíst HTML v Javě – porovnat XPath a CSS selektor
 url: /cs/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Javě – Porovnání XPath a CSS selektoru
 
 Už jste někdy potřebovali **jak načíst html** v Java aplikaci, ale nebyli jste si jisti, kterou metodu dotazu zvolit? Nejste v tom sami — většina vývojářů narazí na tuto překážku, když poprvé řeší scraping HTML nebo manipulaci s DOM. Dobrá zpráva? S Aspose.HTML můžete načíst HTML soubor v jediném řádku a pak se rozhodnout, zda vám XPath nebo CSS selektor poskytne čistší výsledky.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

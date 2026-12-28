@@ -60,10 +60,6 @@ title: HTML konvertálása PDF-re – Teljes útmutató mélységkorlátozással
 url: /hu/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF‑be konvertálása – Teljes útmutató mélységkorlátozással
 
 Valaha szükséged volt **HTML PDF‑be konvertálására**, de aggódtál a végtelenül sok hivatkozott erőforrás miatt, amelyek felrobbantják a fájlméretet? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor **weboldalt PDF‑ként ment** és hirtelen egy hatalmas dokumentumot kap, amely tele van külső CSS‑szel, JavaScript‑tel és képekkel, amelyeknek egyáltalán nem kellett volna ott lenniük.
@@ -285,8 +281,3 @@ Ha elakadsz, hagyj egy megjegyzést lent – szívesen segítek. Boldog kódolá
 - [HTML PDF‑be konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF‑be konvertálása Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF‑be konvertálása .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 'htmlsaveoptions návod: Stream HTML uložení a export'
 url: /cs/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions tutorial – Stream HTML Ukládání a Export
 
 Už jste se někdy zamýšleli, jak **htmlsaveoptions tutorial** projít obrovské HTML soubory, aniž byste přetížili paměť? Nejste v tom sami. Když potřebujete exportovat HTML ve streamovacím stylu, běžné volání `save()` může selhat u stránek o velikosti gigabajtů.  
@@ -241,7 +237,6 @@ Vyzkoušejte to na vašem dalším velkém reportu, dumpu statické stránky neb
 
 Šťastné kódování! 🚀
 
-
 ## What Should You Learn Next?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -249,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Jak zkomprimovat HTML do ZIP v C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním manipulátorem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

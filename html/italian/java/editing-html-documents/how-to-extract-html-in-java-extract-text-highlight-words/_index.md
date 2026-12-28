@@ -21,10 +21,6 @@ title: Come estrarre HTML in Java – Estrarre testo e evidenziare parole
 url: /it/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre HTML in Java – Estrarre testo e evidenziare parole
 
 Ti sei mai chiesto **come estrarre html** da un file enorme senza impazzire? Non sei l'unico. Quando devi estrarre testo semplice da pagine specifiche, segnalare ogni occorrenza di un termine e poi salvare una versione evidenziata, il processo può sembrare come fare il giocoliere con i coltelli.  
@@ -187,8 +183,3 @@ Essere consapevoli di queste sfumature rende il tuo flusso di lavoro **come estr
 Abbiamo appena coperto **come estrarre html** con Aspose.HTML per Java, ti abbiamo mostrato come **estrarre testo da html**, dimostrato un modo pulito per **evidenziare parole in html**, e spiegato **come cercare html** per qualsiasi termine ti interessi. L'esempio completo collega tutto, così puoi copiare, incollare e eseguirlo subito.
 
 Prossimi passi? Prova a sostituire il rosso
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

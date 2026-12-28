@@ -64,10 +64,6 @@ title: كيفية استخدام خيارات الموارد مع Aspose.HTML ل
 url: /ar/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام خيارات الموارد مع Aspose.HTML للغة Python
 
 إذا كنت تتساءل **كيف تستخدم خيارات معالجة الموارد** مع Aspose.HTML للغة Python، فإن هذا الدرس يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم كيفية تكوين `ResourceHandlingOptions`، تحديد أقصى عمق للمعالجة، وتحميل صفحة HTML كبيرة دون استنزاف الذاكرة.
@@ -233,7 +229,6 @@ Document title: Sample Big Page
 
 **
 
-
 ## ما الذي يجب أن تتعلمه لاحقًا؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -241,8 +236,3 @@ Document title: Sample Big Page
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [كيفية إضافة معالج مع Aspose.HTML للغة Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [معالجة البيانات وإدارة التدفقات في Aspose.HTML للغة Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

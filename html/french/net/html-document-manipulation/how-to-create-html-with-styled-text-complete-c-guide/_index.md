@@ -24,10 +24,6 @@ title: Comment créer du HTML avec du texte stylisé – Guide complet C#
 url: /fr/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer du HTML avec du texte stylisé – Guide complet C#
 
 Vous vous êtes déjà demandé **comment créer du HTML** à partir de C# sans vous battre avec la concaténation de chaînes ? Vous n'êtes pas seul. Dans de nombreux projets, il faut générer un petit extrait de balisage — peut‑être le corps d’un e‑mail ou un rapport dynamique — tout en conservant un style propre et maintenable. Bonne nouvelle ? Avec Aspose.HTML, vous pouvez le faire de façon programmatique, et vous verrez exactement **comment appliquer la police**, **styliser le texte en gras italique**, et **ajouter un élément paragraphe** sans quitter votre IDE.
@@ -235,8 +231,3 @@ Essayez, modifiez la famille de police, jouez avec d’autres drapeaux `WebFontS
 ![Capture d’écran du HTML généré affichant du texte gras‑italique – comment créer du HTML](/images/generated-html.png){alt="capture d’écran de comment créer du HTML"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

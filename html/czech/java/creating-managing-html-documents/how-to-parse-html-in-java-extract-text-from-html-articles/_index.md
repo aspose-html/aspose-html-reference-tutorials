@@ -23,10 +23,6 @@ title: Jak parsovat HTML v Javě – Extrahovat text z HTML článků
 url: /cs/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak parsovat HTML v Javě – Extrahovat text z HTML článků
 
 Už jste se někdy zamysleli **jak parsovat HTML**, když potřebujete surový text článku pro datový pipeline nebo rychlý obsahový audit? Nejste jediní—vývojáři neustále narazí na problém při čtení HTML souboru, získávání hlavního článku a převodu na prostý text.  
@@ -245,8 +241,3 @@ S tímto vzorem můžete nyní napájet těla článků do vyhledávacích index
 Máte další otázky ohledně **read html file java** nebo potřebujete pomoc se škálováním řešení? Zanechte komentář níže a šťastné parsování! 
 
 ![Snímek obrazovky výstupu konzole zobrazující extrahovaný text článku – jak parsovat html](/images/parse-html-console.png "Jak parsovat html – příklad výstupu v konzoli")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

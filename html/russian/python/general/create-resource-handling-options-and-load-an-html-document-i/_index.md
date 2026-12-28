@@ -51,10 +51,6 @@ title: Создать параметры обработки ресурсов и 
 url: /ru/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание параметров обработки ресурсов и загрузка HTML‑документа в Python
 
 Если вам нужно **создать параметры обработки ресурсов** для импорта HTML, это руководство покажет, как это сделать. Независимо от того, работаете ли вы с небольшой страницей или *большой HTML‑страницей*, которая загружает множество внешних ресурсов, перечисленные ниже шаги позволят вам контролировать глубину, избегать циклических ссылок и предсказуемо управлять использованием памяти.
@@ -228,8 +224,3 @@ Fetched 8 external resources (max depth = 3).
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

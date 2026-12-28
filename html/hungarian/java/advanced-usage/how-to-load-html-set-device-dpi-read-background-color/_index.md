@@ -82,10 +82,6 @@ title: Hogyan konvertáljunk HTML-t PDF-re Java-ban, és olvassuk ki a háttérs
 url: /hu/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t PDF-re Java-ban és olvassuk ki a háttérszínt
 
 Ha **HTML-t PDF-re szeretne konvertálni Java-ban**, miközben programozottan ellenőrzi a CSS értékeket, jó helyen jár. Ez az útmutató megmutatja, hogyan töltsön be egy HTML fájlt az Aspose.HTML segítségével, hogyan emuláljon egy adott eszköz DPI-jét, hogyan definiáljon egy virtuális képernyőméretet, és végül hogyan olvassa ki egy elem számított háttérszínét – tökéletes PDF-generáláshoz, képernyőkép-automatizáláshoz vagy UI teszteléshez. A végére egy kész‑futtatható Java kódrészletet kap, amely kiírja a pontos háttérszín értékét.
@@ -265,10 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Hogyan konvertáljunk HTML-t PDF-re Java-ban – Oldalmargók beállítása az Aspose.HTML segítségével](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [HTML konvertálása PDF-re Java-ban – PDF oldalméret és felbontás beállítása](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML konvertálása PDF-re Java – Környezet konfigurálása az Aspose.HTML-ben](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

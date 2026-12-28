@@ -72,10 +72,6 @@ title: 在 Python 中讀取嵌入式資源檔案 – 完整指南
 url: /zh-hant/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中讀取嵌入式資源檔案 – 完整指南
 
 是否曾需要在 Python 中 **讀取嵌入式資源檔案**，卻不確定該使用哪個模組？你並不孤單。無論是將授權檔、圖片，或是小型資料檔案打包進你的 wheel，於執行時提取該資源都可能感覺像在解謎。  
@@ -298,8 +294,3 @@ A: Aspose 官方文件指出授權設定是一次性的全域操作。建議在�
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

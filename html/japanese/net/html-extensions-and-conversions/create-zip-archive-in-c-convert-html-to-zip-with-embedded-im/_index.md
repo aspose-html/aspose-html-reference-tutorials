@@ -22,10 +22,6 @@ title: C#でZIPアーカイブを作成 – 埋め込み画像付きHTMLをZIP�
 url: /ja/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でZIPアーカイブを作成 – 埋め込み画像付きHTMLをZIPに変換
 
 HTMLページから **ZIPアーカイブを作成** したいが、HTML本体とスタイル、そしてレンダリングしたスナップショットを 1 つのファイルにまとめる方法が分からないことはありませんか？ あなた一人ではありません。多くの Web‑to‑Desktop シナリオでは、元のマークアップ **と** プレビュー画像の両方を含む自己完結型パッケージを配布したいものです――オフラインドキュメント、メール添付、ポータブルデモなどを想像してください。
@@ -295,8 +291,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 そして `result.zip` には HTML ファイル、注入された CSS、元のアセット、そして太字・下線付き `<h1>` を反映した `preview.png` が含まれます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

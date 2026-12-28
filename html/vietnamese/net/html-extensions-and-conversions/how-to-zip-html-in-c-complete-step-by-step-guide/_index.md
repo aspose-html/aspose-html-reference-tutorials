@@ -25,10 +25,6 @@ title: Cách Nén HTML thành ZIP trong C# – Hướng Dẫn Chi Tiết Từng 
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành ZIP trong C# – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** trực tiếp từ ứng dụng C# mà không cần dùng công cụ nén bên ngoài chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đóng gói một tệp HTML cùng với các tài nguyên của nó (CSS, hình ảnh, script) vào một kho lưu trữ duy nhất để dễ dàng chuyển giao.  
@@ -238,8 +234,3 @@ Chúng ta đã đi qua **cách nén HTML** trong C# từ đầu đến cuối, c
 Bây giờ bạn có thể tích hợp mẫu này vào các API web, tiện ích desktop, hoặc pipeline build tự động đóng gói tài liệu cho việc sử dụng offline. Muốn tiến xa hơn? Hãy thử thêm mã hoá cho ZIP, hoặc kết hợp nhiều trang HTML thành một kho lưu trữ duy nhất để tạo e‑book.
 
 Có thêm câu hỏi về việc nén HTML, xử lý các trường hợp đặc biệt, hoặc tích hợp với các thư viện .NET khác? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

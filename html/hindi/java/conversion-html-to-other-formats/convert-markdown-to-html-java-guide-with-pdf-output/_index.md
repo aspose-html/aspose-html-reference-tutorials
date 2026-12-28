@@ -51,10 +51,6 @@ title: मार्कडाउन से HTML उत्पन्न करे�
 url: /hi/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्कडाउन से HTML उत्पन्न करें – जावा गाइड PDF आउटपुट के साथ
 
 यदि आपको जावा एप्लिकेशन के भीतर **मार्कडाउन से HTML उत्पन्न करना** है और साथ ही एक प्रिंटेबल PDF बनाना है, तो आप सही जगह पर आए हैं। README फ़ाइलों, तकनीकी विनिर्देशों, या ब्लॉग ड्राफ्ट को वेब‑रेडी पेज़ और PDF दस्तावेज़ में बदलना दस्तावेज़ीकरण पाइपलाइन, CI/CD रिपोर्टिंग, और स्वचालित प्रकाशन के लिए सामान्य आवश्यकता है। यह ट्यूटोरियल आपको Aspose.HTML for Java का उपयोग करके एक `.md` फ़ाइल पढ़ने, एक `.html` फ़ाइल उत्पन्न करने, और फिर मिलते‑जुलते `.pdf` बनाने के लिए एक पूर्ण, तैयार‑चलाने‑योग्य समाधान के माध्यम से ले जाता है। कोई बाहरी स्क्रिप्ट नहीं, कोई कमांड‑लाइन हैक नहीं—सिर्फ शुद्ध जावा कोड जिसे आप किसी भी Maven या Gradle प्रोजेक्ट में डाल सकते हैं।
@@ -279,10 +275,3 @@ Aspose.HTML सामग्री को स्ट्रीम करता ह�
 - [जावा में मार्कडाउन से PDF उत्पन्न करने की स्टेप बाय स्टेप गाइड](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [HTML को PDF में जावा – Aspose.HTML for Java का उपयोग करके](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [जावा में HTML से PDF बनाने की पूरी स्टेप बाय स्टेप गाइड](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

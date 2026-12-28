@@ -25,10 +25,6 @@ title: Hogyan lehet lekérni a számított stílust Java-ban – Teljes Aspose.H
 url: /hu/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet lekérni a számított stílust Java‑ban – Teljes Aspose.HTML példa
 
 Gondolkodtál már azon, **hogyan lehet lekérni a számított stílust** egy elemről, amikor a szerver oldalon HTML‑t dolgozol fel? Nem vagy egyedül – sok Java fejlesztő ütközik ebbe a problémába, amikor a végső, böngésző‑számított CSS értékekre van szükségük (például a pontos `color`, ami a képernyőn megjelenik).  
@@ -185,8 +181,3 @@ Nyugodtan kísérletezz: próbálj ki különböző szelektorokat, nyerj ki más
 * Fedezd fel a **DOM traversal** metódusokat (`children`, `parentElement`) összetettebb lekérdezésekhez.  
 
 Van kérdésed vagy egy nehéz stíluslap, amit nem tudsz feltörni? Hagyj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

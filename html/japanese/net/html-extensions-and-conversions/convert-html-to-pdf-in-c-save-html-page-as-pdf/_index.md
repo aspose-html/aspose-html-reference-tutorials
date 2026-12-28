@@ -43,10 +43,6 @@ title: C#でHTMLをPDFに変換 – HTMLページをPDFとして保存
 url: /ja/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-save-html-page-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをPDFに変換 – HTMLページをPDFとして保存
 
 サードパーティのサービスを使わずに **HTMLをPDFに変換** したいと考えたことはありませんか？ あなただけではありません。レポートツールの作成、ウェブコンテンツのアーカイブ、あるいは単にウェブページを印刷可能なドキュメントに変換したい場合など、 この変換をマスターしておくことは非常に有用です。
@@ -271,8 +267,3 @@ class Program
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

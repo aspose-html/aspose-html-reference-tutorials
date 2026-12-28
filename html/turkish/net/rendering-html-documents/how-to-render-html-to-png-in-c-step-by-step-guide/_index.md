@@ -24,10 +24,6 @@ title: C#'ta HTML'yi PNG'ye Dönüştürme – Adım Adım Rehber
 url: /tr/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML'yi PNG'ye Dönüştürme – Adım Adım Kılavuz
 
 Hiç **html'yi nasıl render edeceğinizi** bir tarayıcıyla uğraşmadan doğrudan bir görüntü dosyasına dönüştürmeyi merak ettiniz mi? Belki bir e‑posta için küçük bir önizleme, bir CMS için bir ön izleme ya da raporlama panosu için hızlı bir bakışa ihtiyacınız var. Durum ne olursa olsun, yalnız değilsiniz—geliştiriciler sürekli olarak html'yi PNG olarak kaydedilebilen bir bitmap'e nasıl render edeceğimizi soruyor.
@@ -201,8 +197,3 @@ Artık **html'yi nasıl render edeceğinizi** bildiğinize göre, şunları keş
 Aspose.HTML for .NET kullanarak **html'yi PNG'ye nasıl render edeceğinizi** öğrenmek için gereken her şeyi ele aldık. Kütüphaneyi kurma, metin ipucunu etkinleştirme, görüntü boyutlarını ayarlama, HTML'yi yükleme, bitmap'e render etme ve bitmap'i PNG olarak kaydetme adımlarını izleyerek, herhangi bir C# projesinde güvenilir bir şekilde **html'yi görüntüye dönüştürebilir**, **html'yi png olarak dışa aktarabilir** ve **bitmap'i png olarak kaydedebilirsiniz**.
 
 Deneyin, boyutları ayarlayın, CSS ile oynayın ve bu yaklaşımın ne kadar çok yönlü olduğunu çabucak göreceksiniz. Daha gelişmiş senaryolara mı ihtiyacınız var? Aspose'un PDF renderleme, SVG desteği veya sunucu tarafı görüntü işleme konularındaki belgelerine göz atın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

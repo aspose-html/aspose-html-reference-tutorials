@@ -49,10 +49,6 @@ title: Jak spustit JavaScript v Javě – kompletní průvodce
 url: /cs/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit JavaScript v Javě – kompletní průvodce
 
 Pokud potřebujete **spustit JavaScript v Javě** bez spouštění plnohodnotného prohlížeče, jste na správném místě. Server‑side manipulace s HTML, dynamické generování e‑mailů a automatizované testování často vyžadují vykonání JavaScriptu uvnitř Java procesu. Tento tutoriál vás provede vytvořením HTML dokumentu v Javě, připojením lehké skriptové enginu, vykonáním úryvku, který **modify html java**, a nakonec získáním **get outer html java** výsledku pro další použití.
@@ -355,11 +351,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

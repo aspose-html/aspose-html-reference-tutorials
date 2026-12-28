@@ -31,10 +31,6 @@ title: Используйте все ядра процессора для пар
 url: /ru/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать все ядра CPU для параллельного пакетного преобразования HTML‑в‑PDF
 
 Когда‑нибудь задумывались, как конвертировать HTML в PDF молниеносно, не пиша собственный пул потоков? Хитрость в том, чтобы **использовать все ядра CPU**, доступные вашей машине. В этом руководстве мы пройдем процесс параллельного преобразования нескольких HTML‑файлов в PDF с помощью Aspose.HTML for Java. К концу вы получите готовую к запуску программу, которая пакетно конвертирует HTML‑файлы, полностью используя ваше оборудование.
@@ -188,8 +184,3 @@ Batch conversion finished.
 Если столкнётесь с проблемами, оставляйте комментарий ниже. Приятного конвертирования! 
 
 ![Диаграмма, иллюстрирующая параллельный пакетный конвертер, использующий все ядра CPU](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

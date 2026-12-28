@@ -22,10 +22,6 @@ title: 如何在 C# 中将 HTML 渲染为 PNG – 步骤指南
 url: /zh/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 HTML 渲染为 PNG – 步骤指南
 
 有没有想过 **如何将 HTML** 直接渲染成 PNG 文件而不需要打开浏览器？也许你需要在电子邮件中嵌入网页的微型快照，或者正在为 CMS 构建缩略图服务。无论哪种情况，核心问题都是把标记转换为可以存储或提供的位图。
@@ -215,8 +211,3 @@ class Program
 ---
 
 ![HTML 渲染为 PNG 示例](https://example.com/placeholder.png "HTML 渲染为 PNG – 示例输出")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

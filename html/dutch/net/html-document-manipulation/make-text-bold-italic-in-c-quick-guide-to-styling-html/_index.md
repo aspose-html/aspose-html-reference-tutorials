@@ -24,10 +24,6 @@ title: Maak tekst vet en cursief in C# – Snelle gids voor het stylen van HTML
 url: /nl/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst Vet Cursief Maken in C# – Snelle Gids voor het Stylen van HTML
 
 Heb je ooit **tekst vet cursief** moeten maken in een HTML‑bestand vanuit een C#‑applicatie? Je bent niet de enige; het is een veelvoorkomende vraag bij het genereren van rapporten, e‑mails of dynamische websnelkoppelingen. Het goede nieuws? Je kunt het in slechts een paar regels bereiken met Aspose.HTML.
@@ -226,8 +222,3 @@ Vanaf hier kun je experimenteren met andere styling‑opties, meerdere knooppunt
 Heb je meer vragen over HTML‑manipulatie in C#? Voel je vrij om gerelateerde onderwerpen te verkennen zoals *load html document c#*, *use GetElementsByTagName*, of *set font style programmatically* voor diepere duiken. Veel plezier met coderen!
 
 ![voorbeeld tekst vet cursief maken](image.png "Schermafbeelding die een alinea toont die vet en cursief wordt weergegeven na het toepassen van de stijl")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

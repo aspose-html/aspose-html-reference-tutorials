@@ -24,10 +24,6 @@ title: Πώς να ενεργοποιήσετε τη JavaScript κατά τη μ
 url: /el/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε τη JavaScript κατά τη μετατροπή HTML σε PDF με Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε τη JavaScript** κατά τη μετατροπή HTML‑σε‑PDF; Ίσως προσπαθήσατε να αποδώσετε έναν πίνακα ελέγχου, αλλά τα διαγράμματα έμειναν κενά επειδή τα σενάρια της σελίδας δεν εκτελέστηκαν ποτέ. Αυτό είναι ένα κοινό πρόβλημα—η JavaScript είναι απενεργοποιημένη από προεπιλογή για λόγους ασφαλείας, οπότε το δυναμικό περιεχόμενο χάνεται.
@@ -149,8 +145,3 @@ JS‑enabled PDF created.
 ---
 
 ![how to enable javascript in Aspose HTML to PDF conversion](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

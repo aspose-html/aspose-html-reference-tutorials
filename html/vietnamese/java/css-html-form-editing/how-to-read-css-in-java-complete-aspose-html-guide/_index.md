@@ -68,10 +68,6 @@ title: Cách Đọc CSS trong Java – Hướng Dẫn Toàn Diện Aspose.HTML
 url: /vi/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc CSS trong Java – Hướng Dẫn Toàn Diện Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách đọc CSS** từ một tệp HTML khi đang viết mã Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần kiểm tra các kiểu một cách lập trình, đặc biệt nếu họ đang làm việc với các trang kế thừa hoặc tạo PDF động.  
@@ -233,8 +229,3 @@ Mỗi phần mở rộng này dựa trên cùng các khái niệm cốt lõi mà
 - [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cách Chỉnh Sửa CSS - Chỉnh Sửa CSS Ngoại Tiên Tiến với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

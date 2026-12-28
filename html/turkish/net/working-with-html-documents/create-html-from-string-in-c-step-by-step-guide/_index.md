@@ -24,10 +24,6 @@ title: C#'ta Dizeden HTML Oluşturma – Adım Adım Rehber
 url: /tr/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dizeden HTML Oluşturma C# – Adım Adım Kılavuz
 
 Hiç **dizeden HTML oluşturma** ihtiyacı duydunuz mu bir .NET uygulamasında ve nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, dinamik sayfalar, e‑posta gövdeleri veya anında PDF‑hazır işaretleme üretmek istediklerinde bu engelle karşılaşıyor. İyi haber? Aspose.HTML ile ham bir dizeyi tam özellikli bir HTML belgesine dönüştürebilir, kaydedilme şeklini tam olarak belirleyebilir ve sonucu doğrudan bir bellek akışına (memory stream) yönlendirebilirsiniz. Bu öğreticide tüm süreci adım adım inceleyeceğiz—**HTML nasıl kaydedilir**, **HTML akışa nasıl dönüştürülür** ve `HtmlSaveOptions` kullanarak **özel bir kaynak işleyicisi** nasıl eklenir.
@@ -217,8 +213,3 @@ Bu yürüyüşü beğendiyseniz, `HTMLDocument` yapıcısını bir URL yüklemes
 ### TL;DR
 
 Artık C#'ta **dizeden HTML oluşturma**, **HTML'i nasıl kaydedilir**, **HTML'i akışa dönüştür** ve `Aspose.HtmlSaving.HtmlSaveOptions` aracılığıyla **özel bir kaynak işleyicisi** ekleme konularını biliyorsunuz. Kod tamamen çalıştırılabilir, açıklamalar *ne* ve *neden* üzerine odaklanıyor ve gerçek dünya köşe durumları için ipuçları sunuluyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

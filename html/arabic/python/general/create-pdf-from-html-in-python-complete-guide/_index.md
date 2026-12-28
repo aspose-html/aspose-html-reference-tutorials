@@ -65,10 +65,6 @@ title: إنشاء ملف PDF من HTML في بايثون – دليل شامل
 url: /ar/python/general/create-pdf-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في بايثون – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF من HTML** باستخدام بايثون لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من تطبيقات الويب نقوم بإنشاء إيصالات، تقارير، أو منشورات تسويقية بشكل فوري، وأفضل طريقة للحصول على مستند قابل للطباعة هي **تحويل HTML إلى PDF**.  
@@ -279,8 +275,3 @@ html_doc.base_uri = "file:///YOUR_DIRECTORY/"
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

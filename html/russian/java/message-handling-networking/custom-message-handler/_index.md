@@ -58,10 +58,6 @@ url: /ru/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательский обработчик java с Aspose.HTML
 
 ## Введение
@@ -180,9 +176,3 @@ A: Поддержку можно получить в сообществе Aspose
 - [Загрузить HTML по URL в .NET с Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Конфигурация окружения в .NET с Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Создать Stream Provider в .NET с Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

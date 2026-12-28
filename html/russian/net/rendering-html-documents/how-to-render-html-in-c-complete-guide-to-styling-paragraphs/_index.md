@@ -22,10 +22,6 @@ title: Как рендерить HTML в C# – Полное руководс�
 url: /ru/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рендерить HTML в C# – Полное руководство по стилизации абзацев
 
 Когда‑нибудь задавались вопросом **how to render html** напрямую из C# без запуска браузера? Возможно, вам нужен миниатюрный образ отчёта или вы хотите создать изображение для вложения в электронное письмо. Короче говоря, вам нужен надёжный способ превратить разметку в bitmap. Хорошая новость? Aspose.HTML делает это проще простого, и вы также можете **how to style paragraph** элементы, **set font size**, **set font weight**, и **set font style**, пока вы на этом.
@@ -208,8 +204,3 @@ Next up, you might explore:
 - Добавление фоновых изображений или градиентов для более насыщенной визуализации
 
 Не стесняйтесь экспериментировать — меняйте цвета, заменяйте шрифт или корректируйте размер холста. API достаточно гибок как для быстрых прототипов, так и для решений промышленного уровня. Приятного кодинга, и пусть ваш отрендеренный HTML всегда выглядит пиксельно‑идеально!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

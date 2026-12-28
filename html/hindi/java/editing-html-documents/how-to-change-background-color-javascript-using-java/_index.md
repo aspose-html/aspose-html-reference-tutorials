@@ -37,10 +37,6 @@ title: जावा का उपयोग करके जावास्क्
 url: /hi/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके बैकग्राउंड रंग जावास्क्रिप्ट कैसे बदलें
 
 यदि आपको किसी मौजूदा HTML फ़ाइल में **change background color javascript** बदलने की आवश्यकता है, तो आप इसे पूरी तरह से जावा से ब्राउज़र खोले बिना कर सकते हैं। यह ट्यूटोरियल दिखाता है कि कैसे **load html in java** किया जाए, एक छोटा JavaScript स्निपेट चलाया जाए, और फिर **modify html with java** करके पेज की पृष्ठभूमि को अपडेट किया जाए।  
@@ -239,8 +235,3 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 - [गणना किया गया स्टाइल Java – HTML से बैकग्राउंड रंग निकालें](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [HTML लोड करें, डिवाइस DPI सेट करें और बैकग्राउंड रंग पढ़ें](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [जावा में JavaScript से HTML जेनरेट करें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

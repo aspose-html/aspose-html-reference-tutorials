@@ -40,10 +40,6 @@ title: 如何在 Python 中調整 SVG 大小 – 步驟指南
 url: /zh-hant/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中調整 SVG 大小 – 完整教學
 
 有沒有想過 **如何在不開啟圖形編輯器的情況下調整 SVG 大小**？也許你有一個需要在網頁橫幅上顯示 200 px 寬的標誌，或是正在為手機應用程式準備數十個圖示。好消息是？你可以全部用 Python 完成——不需要 Photoshop、也不需要 Inkscape 的介面，只要幾行程式碼。
@@ -239,8 +235,3 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為圖像](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 文件呈現為 PNG](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

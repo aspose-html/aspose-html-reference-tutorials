@@ -71,10 +71,6 @@ title: Aspose HTML から PDF への変換でアンチエイリアシングを�
 url: /ja/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML から PDF への変換でアンチエイリアシングを有効にする方法 (C#)
 
 Linux サーバーや高 DPI ワークステーションで **HTML を PDF に変換** する際に **アンチエイリアシングを有効にする方法** を考えたことはありませんか？ あなただけではありません。実際のプロジェクトでは、デフォルトのテキストがギザギザに見えることが多く、特に最新のディスプレイで出力を見ると顕著です。
@@ -266,8 +262,3 @@ class MyResourceHandler : ResourceHandler
 - [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
 - [Java で HTML を PDF に変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java の HTML‑to‑PDF 用フォント設定に Aspose.HTML を使用する方法](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

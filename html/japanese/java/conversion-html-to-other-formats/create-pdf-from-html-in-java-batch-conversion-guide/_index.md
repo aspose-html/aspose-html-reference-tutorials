@@ -20,10 +20,6 @@ title: JavaでHTMLからPDFを作成 – バッチ変換ガイド
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLからPDFを作成 – 完全バッチガイド
 
 **JavaでHTMLからPDFを作成**したいですか？ あなたは一人ではありません。多数のHTMLレポートを一晩でPDFに変換しなければならない開発者は多くいます。朗報です。数行のコードでプロセス全体を自動化し、フォルダー内のページをPDFに変換し、CPUの負荷も抑えることができます。
@@ -247,8 +243,3 @@ A: それは別のワークフローです。Aspose.PDF for Java が PDF から 
 ## 結論
 
 これで、Aspose.HTML を使用して **JavaでHTMLからPDFを作成**するための、実践的で本番環境でも使えるパターンが手に入りました。ファイルの列挙、`ConversionTaskManager` の起動、変換ジョブの送信、完了待機というコアステップに加えて、実務上の注意点も網羅しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

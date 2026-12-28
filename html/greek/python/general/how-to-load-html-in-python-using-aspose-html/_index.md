@@ -35,10 +35,6 @@ title: Πώς να φορτώσετε HTML στην Python χρησιμοποι�
 url: /el/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε HTML σε Python χρησιμοποιώντας το Aspose.HTML
 
 Αν χρειάζεστε **πώς να φορτώσετε html** σε μια εφαρμογή Python, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα με το Aspose.HTML. Είτε κάνετε ανάλυση μιας ιστοσελίδας, εξαγωγή δεδομένων, ή απλώς εμφανίζετε περιεχόμενο, θα δείτε πώς να διαβάσετε ένα αρχείο HTML που μπορεί να επεξεργαστεί η Python και πώς να δημιουργήσετε ένα αντικείμενο `HTMLDocument` από αυτό.
@@ -217,8 +213,3 @@ String title: Generated Page
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

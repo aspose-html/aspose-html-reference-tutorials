@@ -50,10 +50,6 @@ title: Πώς να μετατρέψετε SVG σε PNG σε Java με το Aspos
 url: /el/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε SVG σε PNG σε Java με το Aspose HTML
 
 Αν χρειάζεστε να **μετατρέψετε SVG σε PNG** γρήγορα ενώ διατηρείτε τις αιχμηρές άκρες του διανύσματος, βρίσκεστε στο σωστό μέρος. Σε πολλά έργα web‑και‑mobile, τα εικονίδια SVG είναι ιδανικά για κλιμακωσιμότητα, αλλά συστήματα downstream συχνά απαιτούν μορφές bitmap όπως PNG ή JPEG για email, PDF ή παλαιούς browsers. Το Aspose.HTML for Java κάνει αυτή τη μετατροπή παιχνιδάκι, επιτρέποντάς σας να ελέγχετε **ρυθμίσεις ποιότητας JPEG**, να αλλάζετε το μέγεθος επί τόπου και να επεξεργάζεστε παρτίδες ολόκληρων φύλλων sprite.
@@ -320,10 +316,3 @@ java -cp ".:libs/*" SvgToPngAndJpeg
 - [Μετατροπή HTML σε PNG με Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Πώς να μετατρέψετε SVG σε XPS με Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Μετατροπή HTML σε PNG με Aspose.HTML Message Handlers σε Java](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

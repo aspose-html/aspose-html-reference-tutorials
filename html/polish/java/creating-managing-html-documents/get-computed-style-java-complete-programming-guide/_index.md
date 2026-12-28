@@ -44,10 +44,6 @@ title: Pobieranie obliczonego stylu w Javie – Kompletny przewodnik programisty
 url: /pl/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie obliczonego stylu Java – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **get computed style java** uzyskać dla konkretnego elementu podczas parsowania HTML w aplikacji Java? Nie jesteś sam — wielu programistów napotyka dokładnie ten problem, próbując odczytać ostateczne wartości CSS, które przeglądarka zastosowałaby. W tym samouczku przeprowadzimy Cię przez ładowanie dokumentu HTML java, pobieranie elementu po id java oraz w końcu pobranie obliczonego koloru tła (background‑color) przy użyciu Aspose.HTML. Po zakończeniu będziesz mieć gotowy do uruchomienia program i solidne zrozumienie, dlaczego każdy krok ma znaczenie.
@@ -232,8 +228,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Zapis dokumentu HTML w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

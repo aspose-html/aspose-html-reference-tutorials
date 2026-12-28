@@ -20,10 +20,6 @@ title: C#でHTMLからPNGを作成する – ステップバイステップガ�
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML から PNG を作成する – 完全プログラミングチュートリアル
 
 .NET アプリケーションで **HTML から PNG を作成** したいが、どこから始めればいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。ウェブページをメールやレポート、サムネイル用のビットマップに変換したいときに特にです。良いニュースは、Aspose.HTML を使えば数行のコードで HTML を PNG にレンダリングでき、**HTML を画像に変換** する際に高品質なアンチエイリアスとテキストヒンティングが利用できることです。
@@ -185,8 +181,3 @@ class Program
 - **Save HTML as PNG** で透過を保持し、オーバーレイ画像に利用する。
 
 これらのバリエーションはすべて同じコアコードをベースにしているので、すぐに適応できます。外部リソースの読み込み失敗やメモリスパイクといった問題が出たら、上記のエッジケース表を参照してください。レンダリングを楽しみ、PNG が常にピクセルパーフェクトになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

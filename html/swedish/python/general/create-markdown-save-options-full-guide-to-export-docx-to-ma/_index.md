@@ -60,10 +60,6 @@ title: Skapa markdown‑sparalternativ – Fullständig guide för att exportera
 url: /sv/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa markdown‑sparalternativ – Exportera DOCX till Markdown
 
 Har du någonsin undrat hur man **skapar markdown‑sparalternativ** utan att leta igenom ändlösa API‑dokument? Du är inte ensam. När du behöver omvandla en Word‑`.docx`‑fil till ren, Git‑vänlig Markdown, gör rätt sparalternativ hela skillnaden.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ange Aspose HTML‑sparalternativ för EPUB‑till‑XPS‑konvertering](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i Aspose.HTML för .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

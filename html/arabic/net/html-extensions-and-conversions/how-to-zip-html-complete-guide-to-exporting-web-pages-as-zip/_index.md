@@ -55,10 +55,6 @@ title: كيفية ضغط ملفات HTML – دليل كامل لتصدير صف
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML – دليل كامل لتصدير صفحات الويب كملف ZIP
 
 هل تساءلت يومًا **كيفية ضغط ملفات HTML** دون الحاجة إلى تنزيل كل مورد يدويًا؟ لست وحدك. سواء كنت بحاجة إلى أرشفة صفحة ويب للامتثال، أو إنشاء نسخة احتياطية غير متصلة، أو نشر موقع ثابت كحزمة واحدة، فإن إتقان سير عمل “كيفية ضغط HTML” يوفر لك الوقت والصداع.
@@ -273,8 +269,3 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 - [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [حفظ HTML كملف ZIP – درس C# كامل](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [حفظ HTML إلى ZIP في C# – مثال كامل في الذاكرة](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

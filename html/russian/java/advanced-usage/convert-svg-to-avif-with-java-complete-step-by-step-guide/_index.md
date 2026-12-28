@@ -65,10 +65,6 @@ title: Конвертировать SVG в AVIF с помощью Java — По�
 url: /ru/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование SVG в AVIF с помощью Java – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **convert SVG to AVIF**, но вы не знали, какая Java‑библиотека справится с этой задачей? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда пытаются предоставлять чёткие современные изображения в вебе. Хорошая новость? С Aspose.HTML for Java вы можете превратить векторную графику SVG в крошечный файл AVIF всего за несколько строк кода.
@@ -273,8 +269,3 @@ Aspose.HTML попытается разрешить относительные U
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

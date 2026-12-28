@@ -52,10 +52,6 @@ title: Αποθήκευση HTML ως ZIP με το Aspose.HTML – Πλήρης
 url: /el/net/html-extensions-and-conversions/save-html-as-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML ως ZIP με Aspose.HTML – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε HTML ως ZIP** αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να συσσωρεύσουν μια σελίδα HTML μαζί με τις εικόνες, το CSS και τις γραμματοσειρές της. Τα καλά νέα; Το Aspose.HTML κάνει όλη τη διαδικασία παιχνιδάκι, και με έναν μικρό προσαρμοσμένο *resource handler* μπορείτε να αποφασίσετε ακριβώς πού θα τοποθετηθεί κάθε εξωτερικό αρχείο μέσα στο αρχείο.
@@ -342,8 +338,3 @@ class Program
 - [Αποθήκευση HTML ως ZIP – Πλήρης Οδηγός C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα In‑Memory](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

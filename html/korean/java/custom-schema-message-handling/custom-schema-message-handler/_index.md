@@ -34,10 +34,6 @@ url: /ko/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 사용자 정의 스키마 핸들러 만들기
 
 ## 소개
@@ -178,10 +174,3 @@ A: HTML용 Aspose 포럼을 방문하면 지원을 받을 수 있습니다 [here
 - [Aspose.HTML for Java에서 사용자 정의 스키마 필터 및 메시지 처리](/html/java/custom-schema-message-handling/)
 - [사용자 정의 스키마 필터를 사용한 HTML 필터링 방법 (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

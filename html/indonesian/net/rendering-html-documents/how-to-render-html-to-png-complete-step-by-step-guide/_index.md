@@ -23,10 +23,6 @@ title: Cara Merender HTML ke PNG – Panduan Lengkap Langkah demi Langkah
 url: /id/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender HTML ke PNG – Panduan Lengkap Langkah‑per‑Langkah
 
 Jika Anda mencari **how to render html** menjadi gambar, Anda berada di tempat yang tepat. Baik Anda perlu **convert webpage to image** untuk thumbnail, mengarsipkan halaman sebagai PNG, atau menghasilkan pratinjau media sosial secara langsung, prosesnya dapat sangat sederhana dengan pustaka yang tepat.
@@ -223,8 +219,3 @@ Cobalah dengan URL Anda sendiri, bereksperimen dengan dimensi berbeda, dan mungk
 ---
 
 *Ready to level up?* Dapatkan paket NuGet, letakkan kode ke dalam proyek Anda, dan mulailah mengonversi halaman web ke gambar hari ini. Jika Anda menemukan kendala, silakan tinggalkan komentar—selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

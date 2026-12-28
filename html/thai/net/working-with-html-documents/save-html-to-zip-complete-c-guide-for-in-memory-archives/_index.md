@@ -66,8 +66,8 @@ schemas:
       - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
       - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
@@ -79,10 +79,6 @@ tags:
 title: บันทึก HTML เป็น Zip – คู่มือ C# ฉบับสมบูรณ์สำหรับการจัดเก็บในหน่วยความจำ
 url: /th/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # บันทึก HTML เป็น Zip – คู่มือ C# ฉบับสมบูรณ์สำหรับ Archive ในหน่วยความจำ
 
@@ -311,8 +307,3 @@ A: Handler จะพยายามดาวน์โหลดทรัพยา
 
 **Q: ฉันต้องเรียก `Dispose` บน `MemoryStream` หรือไม่?**  
 A: ไม่จำเป็นอย่างเคร่งครัด—เมื่อเมธอดคืนค่าแล้วบล็อก `using`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

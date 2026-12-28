@@ -32,10 +32,6 @@ title: Uložení HTML jako ZIP v C# – průvodce krok za krokem
 url: /cs/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP v C# – krok za krokem průvodce
 
 Pokud potřebujete **uložit HTML jako ZIP** v .NET aplikaci, tento průvodce ukazuje kompletní pracovní postup. Naučíte se, jak **načíst HTML řetězec**, implementovat **vlastní manipulátor zdrojů** a vytvořit ZIP archiv, aniž byste zapisovali mezilehlé soubory na disk.
@@ -312,8 +308,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložení HTML jako ZIP – kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvoření HTML ze řetězce v C# – průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

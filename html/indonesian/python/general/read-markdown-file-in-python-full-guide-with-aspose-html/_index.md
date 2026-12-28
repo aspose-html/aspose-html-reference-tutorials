@@ -51,10 +51,6 @@ title: Baca file markdown di Python – Panduan Lengkap dengan Aspose.HTML
 url: /id/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca file markdown di Python – Panduan Lengkap dengan Aspose.HTML
 
 Pernah perlu **read markdown file** dari sebuah skrip dan mengambil judul secara otomatis? Anda bukan satu-satunya. Baik Anda sedang membangun generator situs statis, linter dokumentasi, atau hanya utilitas cepat, mengekstrak `<h1>` pertama dapat menghemat banyak pekerjaan manual.
@@ -266,8 +262,3 @@ Itulah jawaban lengkap untuk “**how to get h1** dan **print heading text** dar
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Gunakan Aspose.HTML untuk Java untuk Mengonversi HTML ke Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown dengan Aspose.HTML untuk Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

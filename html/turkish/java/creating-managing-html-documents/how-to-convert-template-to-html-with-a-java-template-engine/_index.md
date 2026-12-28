@@ -48,10 +48,6 @@ title: Java şablon motoru ile şablonu HTML'ye nasıl dönüştürürsünüz
 url: /tr/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şablonu Java şablon motoru ile HTML'e nasıl dönüştürürsünüz
 
 Eğer **şablonu nasıl dönüştürürsünüz** hazır‑servis bir HTML sayfasına ihtiyacınız varsa, bu kılavuz eksiksiz bir çözüm sunar. **Şablondan HTML oluşturma** dosyalarını nasıl **foreach kullanılır** ile döngüleyebileceğinizi görecek ve XML ya da JSON veri kaynaklarıyla çalışan bir **java şablon motoru örneği** üzerinden ilerleyeceksiniz.
@@ -221,8 +217,6 @@ Oluşturulan `result.html` şöyle olacaktır:
 
 Aşağıda tüm adımları bir araya getiren bağımsız bir Java sınıfı bulunuyor. `TemplateConverter.java` adıyla kaydedin ve IDE’nizden ya da komut satırından çalıştırın.
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
@@ -230,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili ko
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

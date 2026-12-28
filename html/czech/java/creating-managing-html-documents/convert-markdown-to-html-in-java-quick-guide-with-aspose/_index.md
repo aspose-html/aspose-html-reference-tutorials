@@ -24,10 +24,6 @@ title: Převod Markdownu na HTML v Javě – Rychlý průvodce s Aspose
 url: /cs/java/creating-managing-html-documents/convert-markdown-to-html-in-java-quick-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Markdown na HTML v Javě – Rychlý průvodce s Aspose
 
 Už jste se někdy zamysleli, jak **převést markdown na html** bez toho, že byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když potřebují převést lehké soubory `.md` na stránky připravené pro prohlížeč, zejména v rámci ekosystému Java.  
@@ -229,8 +225,3 @@ my-markdown-converter/
             <groupId>com.aspose</groupId>
             <
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

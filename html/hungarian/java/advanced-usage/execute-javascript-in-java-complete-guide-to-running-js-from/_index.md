@@ -52,10 +52,6 @@ title: Java-ban JavaScript futtatása – Teljes útmutató a JS Java-ból tört
 url: /hu/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása – teljes útmutató a JS futtatásához Java-ból
 
 A kliensoldali JavaScript futtatása egy Java alkalmazásban korábban olyan volt, mint egy sziklafokra járás: egy rosszul viselkedő szkript lefagyaszthatja a JVM-et vagy biztonsági réseket nyithat. Az Aspose.HTML homokozójával egy korlátozott környezetet kap, amely korlátozza a végrehajtási időt, a memóriahasználatot és a fájlrendszer hozzáférést. Ebben az útmutatóban megtanulja, hogyan **töltsön be egy HTML fájlt Java-ban**, biztonságosan **hívjon JavaScript-et Java-ból**, és hogyan szerezze meg az eredményt – mindezt úgy, hogy a szervere stabil és biztonságos marad.
@@ -269,10 +265,3 @@ function add(a, b) { return a + b; }
 - [Aspose HTML Sandbox létrehozása – Teljes Java útmutató](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Hogyan engedélyezzük a JavaScript-et az Aspose HTML Load Html Get Text-ben](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Szkript végrehajtás engedélyezése Java-ban – Teljes Aspose HTML útmutató](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

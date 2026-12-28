@@ -51,10 +51,6 @@ title: Converti docx in zip – Guida completa con rendering delle immagini
 url: /it/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert docx to zip – Tutorial completo con esportazione PNG
 
 Ti sei mai chiesto come **convert docx to zip** ottenendo allo stesso tempo ogni pagina come un'immagine PNG nitida? Non sei l'unico. Molti sviluppatori hanno bisogno di prendere un file Word, impacchettarlo e poi renderizzare ogni pagina per l'anteprima o la generazione di miniature—soprattutto quando si lavora su server Linux dove l'interoperabilità con Office non è un'opzione.
@@ -283,7 +279,6 @@ Got more scenarios in mind? Drop a comment, and let’s keep the conversation go
 
 ![convert docx to zip example showing PNG output](/images/convert-docx-to-zip.png "convert docx to zip – rendered PNG pages")
 
-
 ## Cosa dovresti imparare dopo?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -291,8 +286,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: วิธีบีบอัด HTML ใน C# – คู่มือผ�
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP ใน C# – คู่มือ Custom Resource Handler
 
 เคยสงสัย **how to zip html** โดยตรงจากโค้ด C# ของคุณโดยไม่ต้องดึงไฟล์ลงดิสก์ก่อนหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องบรรจุหน้า HTML พร้อมกับ CSS, รูปภาพ, และฟอนต์สำหรับการแจกจ่ายแบบออฟไลน์ และพวกเขามักเขียนโค้ดจัดการไฟล์แบบ ad‑hoc ที่เร็ว ๆ นี้กลายเป็นความยุ่งยากในการบำรุงรักษา  
@@ -239,8 +235,3 @@ namespace ZipHtmlDemo
 ## ความแปรผันทั่วไปและกรณีขอบ
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

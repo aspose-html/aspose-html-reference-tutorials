@@ -46,10 +46,6 @@ title: Jak načíst CSS a získat barvu pozadí z HTML souboru v Javě
 url: /cs/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst CSS a extrahovat barvu pozadí z HTML souboru v Javě
 
 Pokud potřebujete **jak číst css** ze statického HTML dokumentu, tento průvodce vám poskytne kompletní, spustitelné řešení. Naučíte se **parsovat html soubor**, najít prvek podle jeho ID, získat vypočtený styl a **extrahovat barvu pozadí** bez opuštění vašeho Java kódu.
@@ -255,8 +251,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Krok 4: Sestavte vše dohromady – kompletní spustitelný příklad
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -264,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak získat CSS vlastnost v Javě – Číst barvu pozadí prvku](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [jak použít getcomputedstyle v Javě – Extrahovat barvu pozadí a další CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Jak číst CSS v Javě – Extrahovat vypočtené styly krok za krokem](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

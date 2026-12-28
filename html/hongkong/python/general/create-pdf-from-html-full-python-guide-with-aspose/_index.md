@@ -29,10 +29,6 @@ title: 從 HTML 建立 PDF – 完整的 Python 指南（使用 Aspose）
 url: /zh-hant/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – 完整 Python 指南與 Aspose
 
 從 HTML 建立 PDF 是在需要將網頁樣式內容轉換成可列印文件時的常見需求。無論你是處理本機 HTML 檔案、原始 HTML 字串，或是遠端網頁，**Aspose.HTML for Python** 都能提供可靠的方式，讓你 **save HTML as PDF**，而不必與無頭瀏覽器糾纏。
@@ -227,8 +223,3 @@ verify_pdf("monthly_report.pdf")
 - [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

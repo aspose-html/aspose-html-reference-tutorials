@@ -64,10 +64,6 @@ url: /ko/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML을 BMP로 변환
 
 이 포괄적인 가이드에서는 Aspose.HTML for Java를 사용하여 **html을 bmp로 변환하는 방법**을 배웁니다. 이 라이브러리는 서버 측에서 웹 콘텐츠를 픽셀 단위로 정확하게 렌더링합니다. 보고서용 썸네일을 생성하거나, 웹 페이지를 손실 없는 이미지로 보관하거나, 문서 워크플로를 자동화하려는 경우, 이 튜토리얼은 환경 설정부터 BMP 파일을 생성하는 정확한 Java 구문까지 모든 단계를 안내합니다. 끝까지 진행하면 모든 HTML 소스에 적용 가능한 재사용 가능한 패턴을 얻을 수 있으며, PNG, JPEG, GIF와 같은 다른 이미지 형식으로도 확장할 수 있습니다.
@@ -226,11 +222,3 @@ if (document != null) {
 - [HTML을 다양한 이미지 형식으로 변환](/html/java/converting-html-to-various-image-formats/)
 - [HTML to Image Java – Aspose.HTML를 사용하여 HTML을 TIFF로 변환](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Java에서 Aspose.HTML 메시지 핸들러로 HTML을 PNG로 변환](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

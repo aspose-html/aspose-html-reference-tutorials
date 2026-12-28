@@ -58,10 +58,6 @@ url: /th/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง HTML Document Java ด้วย Aspose.HTML – Mutation Observer ขั้นสูง
 
 ## บทนำ
@@ -209,11 +205,3 @@ System.in.read();
 - [เพิ่ม Element ไปยัง Body ด้วย Aspose.HTML for Java โดยใช้ DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [สร้าง HTML Document จาก String ใน Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [จัดการเหตุการณ์โหลด Document ใน Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

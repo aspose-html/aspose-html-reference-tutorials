@@ -50,10 +50,6 @@ title: 如何在 Java 中嵌入 PDF 字体 – 完整指南
 url: /zh/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中嵌入字体 PDF – 完整指南
 
 是否曾想过 **如何嵌入字体 PDF**，让你的文档在每台机器上都保持一致？如果你在编写 Java 代码并需要将 HTML 报告转换为精美的 PDF，那么你来对地方了。在本教程中，我们还会展示如何 **convert HTML to PDF Java**、选择合适的页面尺寸，以及如何使输出的 PDF/A‑1b 符合归档标准——全部使用 Aspose.HTML。
@@ -184,7 +180,6 @@ public class PdfConversionExample {
 
 如果遇到任何问题，欢迎在下方留言，或查阅 Aspose.HTML Java API 参考文档进行更深入的定制。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步发挥 API 的威力。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多功能并探索替代实现方案。
@@ -192,8 +187,3 @@ public class PdfConversionExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

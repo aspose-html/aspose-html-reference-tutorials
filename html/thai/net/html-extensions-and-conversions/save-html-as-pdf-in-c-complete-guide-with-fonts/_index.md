@@ -22,10 +22,6 @@ title: บันทึก HTML เป็น PDF ใน C# – คู่มือ
 url: /th/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น PDF ด้วย C# – คู่มือฉบับสมบูรณ์พร้อมฟอนต์
 
 เคยต้องการ **บันทึก HTML เป็น PDF** จากแอปพลิเคชัน C# แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องส่งใบแจ้งหนี้ รายงาน หรือใบเสร็จที่พิมพ์ได้โดยตรงจากเนื้อหาเว็บ  
@@ -263,8 +259,3 @@ pdfRenderOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 - ผสานกระบวนการนี้เข้ากับ ASP.NET Core API เพื่อให้บริการเว็บของคุณสามารถคืนค่า PDF ตามความต้องการ  
 
 มีคำถามเกี่ยวกับกรณีขอบหรือจำเป็นต้องการความช่วยเหลือในการปรับแต่ง pipeline การเรนเดอร์หรือไม่? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

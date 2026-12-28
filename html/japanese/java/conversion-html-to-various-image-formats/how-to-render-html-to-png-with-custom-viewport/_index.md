@@ -23,10 +23,6 @@ title: カスタムビューポートでHTMLをPNGにレンダリングする方
 url: /ja/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムビューポートでHTMLをPNGにレンダリングする方法
 
 モバイルファーストデザインのために **HTMLをレンダリングしてピクセルパーフェクトなPNG** を取得したいと思ったことはありませんか？ あなたは一人ではありません。自動化されたビジュアルリグレッションテストを構築する場合でも、CMS 用のサムネイルを生成する場合でも、レスポンシブページの簡単なスナップショットが必要な場合でも、**HTMLをPNGに変換** できることは大きな生産性向上につながります。
@@ -151,8 +147,3 @@ Aspose.HTML for Java を使って **HTML を PNG ファイルにレンダリン�
 次のチャレンジはどうですか？ PNG の代わりに PDF をレンダリングしてみる、または CSS メディアクエリを活用して縦横両方の向きをキャプチャしてみるなど、同じサンドボックスメカニズムが活用できます。これで画像生成タスクのスイート全体に備えることができました。
 
 問題が発生した場合は、最新の Aspose.HTML JAR を使用しているか、Java ランタイムがライブラリの要件と合致しているかを再確認してください。快適なレンダリングをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

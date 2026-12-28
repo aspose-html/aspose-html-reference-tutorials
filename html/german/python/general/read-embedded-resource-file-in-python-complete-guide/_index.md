@@ -74,10 +74,6 @@ title: Eingebettete Ressourcendatei in Python lesen – vollständiger Leitfaden
 url: /de/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebettete Ressourcendatei in Python lesen – Vollständige Anleitung
 
 Haben Sie jemals **read embedded resource file** in Python benötigt, waren sich aber nicht sicher, welches Modul Sie verwenden sollen? Sie sind nicht allein. Ob Sie eine Lizenz, ein Bild oder eine kleine Datendatei in Ihrem Wheel verpacken, das Extrahieren dieser Ressource zur Laufzeit kann sich anfühlen wie das Lösen eines Puzzles.  
@@ -300,8 +296,3 @@ Haben Sie weitere Fragen zu eingebetteten Ressourcen oder Lizenzierung? Hinterla
 - [Lizenz mit Messung in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML‑Dokumente aus Datei in Aspose.HTML für Java laden](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

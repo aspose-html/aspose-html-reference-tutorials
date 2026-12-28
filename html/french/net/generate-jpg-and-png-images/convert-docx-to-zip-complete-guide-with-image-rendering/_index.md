@@ -51,10 +51,6 @@ title: convertir docx en zip – Guide complet avec rendu d'images
 url: /fr/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir docx en zip – Tutoriel complet avec export PNG
 
 Vous vous êtes déjà demandé comment **convertir docx en zip** tout en obtenant chaque page sous forme d'image PNG nette ? Vous n'êtes pas le seul. De nombreux développeurs doivent prendre un fichier Word, le empaqueter, puis rendre chaque page pour un aperçu ou la génération de miniatures — surtout lorsqu'ils travaillent sur des serveurs Linux où l'interopérabilité Office n'est pas une option.
@@ -283,17 +279,10 @@ Vous avez d’autres scénarios en tête ? Laissez un commentaire, et continuo
 
 ![convert docx to zip example showing PNG output](/images/convert-docx-to-zip.png "convert docx to zip – rendered PNG pages")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

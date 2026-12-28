@@ -49,10 +49,6 @@ tags:
 title: "如何在 Java 中使用 CompletableFuture 執行 JavaScript"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 CompletableFuture 執行 JavaScript
 
 在 Java 應用程式內執行 JavaScript 以往意味著會阻塞 UI 執行緒或是啟動外部的 Node 程序。如今只需幾行程式碼，就能安全且非同步地 **run javascript in java**。本教學將示範如何建立一個沙盒化的 `ScriptEngine`、加入非阻塞的延遲，並將 JavaScript 的 Promise 與 Java 的 `CompletableFuture` 串接。完成後，你將擁有一個可直接複製貼上的範本，適用於任何 Java 專案，從桌面工具到微服務皆可。
@@ -230,11 +226,3 @@ A: 可以。於評估前呼叫 `scriptEngine.put("myObject", javaObject)`，該�
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

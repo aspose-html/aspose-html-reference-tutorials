@@ -49,10 +49,6 @@ url: /vi/java/advanced-usage/html5-canvas-manipulation-using-javascript/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi canvas sang PDF với Aspose.HTML cho Java
 
 Các trải nghiệm web tương tác thường dựa vào phần tử **Canvas** của HTML5. Bằng cách vẽ đồ họa bằng JavaScript, bạn có thể tạo biểu đồ, chữ ký hoặc minh họa tùy chỉnh trực tiếp trong trình duyệt. Trong nhiều trường hợp, bạn sẽ cần **convert canvas to PDF** để đồ họa có thể được in, lưu trữ hoặc chia sẻ. Hướng dẫn này sẽ chỉ cho bạn cách thực hiện chuyển đổi đó bằng JavaScript kết hợp với Aspose.HTML cho Java, bao gồm việc tạo canvas, vẽ văn bản, lưu tệp HTML và xuất nó ra tài liệu PDF.
@@ -195,10 +191,3 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc muốn khám phá các tính
 - [Render HTML sang PDF: Thao tác Canvas với Aspose.HTML cho Java](/html/java/advanced-usage/html5-canvas-manipulation-using-code/)
 - [Tạo PDF từ Canvas bằng Aspose.HTML cho Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Cách vẽ Gradient trên Canvas với Aspose.HTML cho Java](/html/java/html5-canvas-rendering/advanced-canvas-rendering-context/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

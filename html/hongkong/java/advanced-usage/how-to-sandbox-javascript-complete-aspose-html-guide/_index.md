@@ -44,10 +44,6 @@ title: 如何將 JavaScript 放入沙盒 – 完整 Aspose.HTML 指南
 url: /zh-hant/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 JavaScript 中建立沙盒 – 完整的 Aspose.HTML 指南
 
 有沒有想過 **如何在 JavaScript 中建立沙盒**，以防止惡意腳本在系統中留下漏洞？你並不孤單。在許多網頁自動化或 HTML 處理流程中，你需要讓頁面執行自己的腳本，但同時必須將這些腳本限制在安全範圍內——不允許網路請求、無限迴圈，亦不會出現螢幕尺寸的意外。這篇教學正是示範這些，同時也回答了相關問題 **如何在沙盒中執行 JavaScript**，使用 Aspose.HTML for Java 函式庫。
@@ -244,9 +240,3 @@ sandbox.setExecutionTimeout(5000); // milliseconds
 - [在 Java 中建立 HTML 沙盒的逐步指南](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [在 Java 中啟用腳本執行的完整 Aspose HTML 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [在 Java 中執行 JavaScript 的完整指南](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

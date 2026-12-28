@@ -53,10 +53,6 @@ title: How to convert HTML to markdown with GitLab flavor
 url: /python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert HTML to markdown with GitLab flavor
 
 If you need to **convert HTML to markdown**, this guide walks you through a complete Python solution using the Aspose.HTML library. We'll also show **how to extract links from HTML** and generate a **GitLab‑flavoured markdown** file in a single pass.
@@ -238,17 +234,10 @@ If the assertion fails, double‑check that `md_options.features` includes `LINK
 
 You now know how to **convert HTML to markdown**, extract links from HTML, and generate a **GitLab‑flavoured markdown** file using a concise Python script. The approach is reliable, works with any valid HTML source, and gives you fine‑grained control over which elements are exported. Feel free to adapt the script for batch conversions, custom formatting, or integration into your documentation workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

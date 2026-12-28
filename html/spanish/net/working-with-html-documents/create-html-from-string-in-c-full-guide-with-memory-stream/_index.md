@@ -24,10 +24,6 @@ title: Crear HTML a partir de una cadena en C# – Guía completa con Memory Str
 url: /es/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear HTML a partir de una cadena en C# – Guía completa con Memory Stream
 
 ¿Alguna vez necesitaste **crear HTML a partir de una cadena** y mantener todo en memoria sin tocar el sistema de archivos? No eres el único. Muchos desarrolladores se encuentran con este obstáculo cuando quieren generar marcado dinámico al vuelo—por ejemplo para una plantilla de correo electrónico o una conversión a PDF—pero no quieren un archivo temporal que ensucie el disco.  
@@ -271,8 +267,3 @@ Hemos demostrado cómo **crear HTML a partir de una cadena** en C#, capturar el 
 Este patrón es lo suficientemente flexible para plantillas de correo electrónico, generación de PDF, o cualquier escenario donde necesites el marcado HTML al instante. A continuación, podrías explorar incrustar imágenes como Base64, ajustar `HtmlSaveOptions` para minificación, o pasar la cadena a Aspose.PDF para conversión a PDF.
 
 ¿Tienes más preguntas sobre el manejo de recursos, codificación o rendimiento? Deja un comentario abajo—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

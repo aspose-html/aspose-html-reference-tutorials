@@ -64,10 +64,6 @@ title: Cách Lưu Tài Liệu HTML Với Giới Hạn Tài Nguyên – Hướng 
 url: /vi/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Tài Liệu HTML – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu tài liệu html** trong khi kiểm soát chặt chẽ kích thước của các tài nguyên được liên kết chưa? Có thể bạn đã thu thập một trang web khổng lồ, nhưng HTML xuất ra lại phình to vì mỗi tệp CSS và JavaScript lại kéo thêm nhiều tệp, và những tệp đó lại kéo thêm nữa. Nói ngắn gọn, bạn cần một cách để nói với trình lưu, “ngừng đào sâu sau một vài cấp độ.”
@@ -265,8 +261,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Lưu HTML trong C# – Hướng Dẫn Đầy Đủ Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cách Nén HTML trong C# – Lưu HTML vào Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Lưu Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Πώς να μετατρέψετε το πρότυπο HTML σε αρχε
 url: /el/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε ένα πρότυπο HTML σε αρχείο αποτελέσματος σε Java
 
 Αν χρειάζεστε να **convert HTML template** σε ένα τελικό αρχείο HTML, αυτός ο οδηγός σας δείχνει πώς. Θα περάσουμε από τη φόρτωση μιας πηγής δεδομένων JSON, την προσάρτηση της στο πρότυπο, και **generating HTML from template** με μερικές γραμμές κώδικα Java.
@@ -277,7 +273,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 ---
 
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -285,8 +280,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [Δημιουργία Εγγράφου HTML με Java – Λήψη JSON και Δημιουργία Περιεχομένου](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Πώς να Μετατρέψετε HTML σε PDF με Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Μετατροπή HTML σε String χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

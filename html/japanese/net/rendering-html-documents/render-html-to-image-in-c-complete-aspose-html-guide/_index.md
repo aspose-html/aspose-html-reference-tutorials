@@ -66,10 +66,6 @@ title: C#でHTMLを画像にレンダリング – 完全なAspose.HTMLガイド
 url: /ja/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を画像にレンダリング – 完全 Aspose.HTML ガイド
 
 **HTML を画像にレンダリング**したいけど、どのライブラリがピクセル単位で完璧な結果を出すか分からない…という経験はありませんか？同じ壁にぶつかる開発者は多いです。ライブのウェブページを PNG に変換してレポートやサムネイル、メールプレビューに使うケースです。
@@ -238,8 +234,3 @@ htmlDoc.RenderTo(imageDevice);
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

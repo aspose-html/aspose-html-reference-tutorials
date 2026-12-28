@@ -24,10 +24,6 @@ title: How to Set DPI When Converting SVG to PNG with Aspose – Java Guide
 url: /java/advanced-usage/how-to-set-dpi-when-converting-svg-to-png-with-aspose-java-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set DPI When Converting SVG to PNG with Aspose – Java Guide
 
 Ever wondered **how to set DPI** for a crystal‑clear PNG that originated from an SVG? Maybe you’re building a branding pipeline and need the logo at 600 dpi for print, or you simply want the raster image to look sharp on high‑resolution screens. The good news is you don’t have to guess‑work it—Aspose HTML for Java makes it a breeze.
@@ -203,8 +199,3 @@ Take the next step and experiment with:
 - Using other Aspose conversion options like `setScaleX/Y` for custom scaling beyond DPI.
 
 Happy coding, and may your PNGs always be as crisp as you need them to be!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

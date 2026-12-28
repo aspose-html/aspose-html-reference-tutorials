@@ -24,10 +24,6 @@ title: Cách làm nổi bật HTML – Tìm kiếm văn bản và thay thế b�
 url: /vi/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đánh Dấu HTML – Tìm Văn Bản & Thay Thế Bằng `<mark>`
 
 Bạn đã bao giờ tự hỏi **cách đánh dấu HTML** khi một từ nào đó xuất hiện nhiều lần chưa? Có thể bạn đang xây dựng một trang tài liệu, một công cụ blog, hoặc chỉ cần nhấn mạnh tên thương hiệu trên một trang tĩnh. Tin tốt là gì? Nó khá đơn giản một khi bạn biết cách tìm văn bản trong HTML và bao bọc kết quả bằng một phần tử `<mark>`.
@@ -195,8 +191,3 @@ Bước tiếp theo? Hãy mở rộng script để:
 Những biến thể này sẽ giúp bạn hiểu sâu hơn về API Aspose.HTML và các mẫu xử lý văn bản chung.
 
 Nếu gặp khó khăn hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Chúc bạn đánh dấu thành công!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

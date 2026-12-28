@@ -56,10 +56,6 @@ title: Aspose के साथ HTML को ZIP में सहेजें – 
 url: /hi/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ HTML को ZIP में सहेजें – पूर्ण गाइड
 
 क्या आप कभी सोचे हैं कि **save HTML to ZIP** कैसे किया जाए बिना बहुत सारा बायलरप्लेट कोड लिखे? आप अकेले नहीं हैं। कई डेवलपर्स को एक HTML पेज को उसके सभी लिंक्ड एसेट्स—इमेजेज, PDFs, CSS—के साथ बंडल करने की जरूरत होती है ताकि वे एक ही आर्काइव भेज सकें या इसे किसी अन्य सर्विस को फीड कर सकें।  
@@ -218,8 +214,6 @@ htmlDoc.RenderToStream(zipHandler, new ImageRenderingOptions());
 
 सब कुछ मिलाकर, यहाँ एक सेल्फ‑कंटेन्ड प्रोग्राम है जिसे आप `Program.cs` में कॉपी करके चला सकते हैं:
 
-
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकटतम संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -227,8 +221,3 @@ htmlDoc.RenderToStream(zipHandler, new ImageRenderingOptions());
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

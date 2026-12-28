@@ -24,10 +24,6 @@ title: Java’da HTML Renderleme – Sayfa Yüklenmesini Bekleme ve Sorgu Seçic
 url: /tr/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Render Etme – Tam Kılavuz
 
 Hiç **Java’da HTML render et** gerekti ve sayfa async betikler yüzünden sonsuza kadar yükleniyormuş gibi mi göründü? Bu sorunu sadece siz yaşamıyorsunuz. Modern siteler `async/await`, fetch çağrıları ve istemci‑tarafı şablonlamaya dayanıyor, bu yüzden basit bir `HttpURLConnection` size sadece iskeleti verir, aslında ilgilendiğiniz son DOM’u vermez.
@@ -163,8 +159,3 @@ Sırada ne var? Şunları yapabilirsiniz:
 Farklı seçicilerle denemeler yapmaktan, ekran görüntüsü almaktan (`htmlDoc.save("page.png")`) ya da `waitForLoad()` çağırmadan önce kendi JavaScript'inizi enjekte etmekten çekinmeyin. Olasılıklar, webin kendisi kadar sonsuz.
 
 Sorularınız mı var ya da tuhaf bir hatayla mı karşılaştınız? Aşağıya bir yorum bırakın, birlikte sorun çözelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

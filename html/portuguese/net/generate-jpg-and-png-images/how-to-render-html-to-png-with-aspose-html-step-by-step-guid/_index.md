@@ -24,10 +24,6 @@ title: como renderizar html para PNG com Aspose.Html – Guia passo a passo
 url: /pt/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como renderizar html para PNG com Aspose.Html – Guia passo a passo
 
 Já se perguntou **como renderizar html** em um arquivo bitmap? Neste guia, mostraremos **como renderizar html** para PNG usando Aspose.Html para .NET. Seja construindo um serviço de relatórios, gerando miniaturas para e‑mails, ou apenas precisando de uma visualização rápida de um trecho, transformar HTML em uma imagem é um truque útil.
@@ -216,8 +212,3 @@ Percorremos **how to render html** em uma imagem PNG usando Aspose.Html, cobrind
 Qual o próximo passo? Experimente trocar o formato PNG por JPEG se o tamanho do arquivo for importante, experimente configurações de DPI mais altas para saída de qualidade de impressão, ou alimente o PNG gerado em um gerador de PDF para um fluxo de trabalho de documento completo. A API é flexível o suficiente para acomodar todos esses cenários.
 
 Se encontrar algum problema—talvez uma fonte ausente ou um layout inesperado—deixe um comentário abaixo. Boa renderização!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

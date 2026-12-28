@@ -24,10 +24,6 @@ title: Wie man Überschriften mit CSS & C# fett macht – Vollständige Schritt�
 url: /de/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Überschriften fett macht – Vollständiger Leitfaden für CSS & C#
 
 Haben Sie sich jemals gefragt, **wie man Überschriften fett macht** auf einer Webseite, ohne endlose Dokumentationen zu durchforsten? Sie sind nicht allein. Die meisten Entwickler stoßen darauf, wenn sie eine schnelle visuelle Anpassung benötigen, besonders wenn sie HTML, CSS und ein wenig C# kombinieren, um die Benutzeroberfläche zu steuern.
@@ -291,8 +287,3 @@ Fett und kursiv sind visuelle Hinweise, keine semantischen. Für Screenreader so
 ## Fazit
 
 Wir haben alles behandelt, was Sie über **how to bold heading** und **how to apply italic** wissen müssen, plus den Trick, **bold und italic zusammen anzuwenden** und **set heading font weight** programmgesteuert aus C# zu setzen. Durch die Verwendung einer kleinen HTML‑Seite, eines WinForms‑WebView2‑Hosts und ein paar `ExecuteScriptAsync`‑Aufrufen,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

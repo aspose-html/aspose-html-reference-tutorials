@@ -64,10 +64,6 @@ title: Gerar PDF a partir de HTML em Python – Guia Completo do Aspose.HTML
 url: /pt/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar PDF a partir de HTML em Python – Guia Completo do Aspose.HTML
 
 Já precisou **gerar PDF a partir de HTML** em um projeto Python, mas não sabia qual biblioteca escolher? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao tentar transformar um modelo de e‑mail, um relatório ou uma página web estática em um PDF imprimível.  
@@ -295,8 +291,3 @@ Sinta-se à vontade para experimentar, e se encontrar algum problema, deixe um c
 - [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
 - [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

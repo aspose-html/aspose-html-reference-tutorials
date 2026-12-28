@@ -45,10 +45,6 @@ title: 在 Java 中將網頁渲染為 PNG 時禁用外部圖片
 url: /zh-hant/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中渲染網頁為 PNG 時停用外部圖片
 
 有沒有需要在 Java 中將網頁渲染成 PNG 時 **停用外部圖片**？也許你正在打造一個必須與公共互聯網隔離的縮圖服務，或是單純想確保在轉換過程中不會洩漏任何第三方圖片。無論哪種情況，你都來對地方了。
@@ -259,8 +255,3 @@ A：Selenium 需要驅動真實瀏覽器，重量級且較難沙盒化。Aspose.
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Carica HTML da URL in Java – Guida completa con CSS e XPath
 url: /it/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricare HTML da URL in Java – Guida completa con CSS e XPath
 
 Ti è mai capitato di **caricare HTML da URL** in un'app Java e di estrarre link specifici senza scrivere un crawler completo? Non sei l'unico. Che tu stia costruendo un gestore di download, un aggregatore di contenuti, o semplicemente sia curioso delle pagine che visiti, essere in grado di recuperare una pagina, **cercare HTML con CSS**, e poi **contare i nodi XPath** è una competenza utile da avere.  
@@ -271,7 +267,6 @@ Abbiamo appena dimostrato come **caricare HTML da URL** in Java, poi **cercare H
 
 Sentiti libero di modificare i selettori
 
-
 ## What Should You Learn Next?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -279,8 +274,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Java에서 HTML을 WebP로 변환하는 방법 – 완전한 단계별 �
 url: /ko/java/conversion-html-to-various-image-formats/how-to-convert-html-to-webp-in-java-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 WebP로 변환하는 방법 – 단계별 완전 가이드
 
 명령줄 도구 없이 **HTML을 WebP로 변환**하는 방법이 궁금하셨나요? 정적 랜딩 페이지가 있고 히어로 배너용으로 작고 무손실 준비된 이미지를 원한다면, 가장 빠른 방법은 라이브러리가 무거운 작업을 대신하도록 하는 것이며, Aspose HTML for Java가 바로 그 역할을 합니다.
@@ -218,8 +214,3 @@ Java에서 Aspose HTML for Java를 활용해 **HTML을 WebP로 변환**하는 
 이 가이드가 도움이 되었다면 공유하고, 저장소에 ⭐️를 달거나, 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![HTML을 WebP로 변환하는 예시](placeholder-image.png "HTML을 WebP로 변환하는 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

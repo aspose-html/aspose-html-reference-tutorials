@@ -58,10 +58,6 @@ title: 在 Python 中從 EPUB 取得文字 – 完整指南
 url: /zh-hant/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 EPUB 取得文字 – 完整指南
 
 有沒有想過 **如何在不開啟笨重閱讀器的情況下讀取 EPUB** 檔案？也許你需要抽取第一章做分析，或只是想 **將 EPUB 轉成文字** 以便快速搜尋。無論是哪種需求，你都來對地方了。在本教學中，我們會示範如何使用幾行 Python **從 EPUB 取得文字**，同時說明每一步的原因，讓你能將此解決方案套用到任何書本上。
@@ -257,8 +253,3 @@ A: 不是。還有 `zipfile` 搭配手動 HTML 解析，或 `pypub` 提供更高
 - [如何使用 Aspose.HTML 於 Java 將 EPUB 轉成 PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [使用 Aspose HTML for Java 將 EPUB 轉成圖片](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [使用 Aspose.HTML for Java 同時將 EPUB 轉成 PDF 與圖片](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

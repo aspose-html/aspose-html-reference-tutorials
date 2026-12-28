@@ -46,10 +46,6 @@ title: Python에서 SVG를 PDF로 만드는 방법 – 완전 가이드
 url: /ko/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 PDF로 만들기 – 완전 가이드
 
 If you need to **SVG에서 PDF 만들기** quickly, this tutorial shows you exactly how. We'll walk through converting an SVG file to a PDF using a popular SVG‑to‑PDF converter, so you can embed vector graphics in reports, invoices, or e‑books without leaving your Python code.
@@ -263,8 +259,6 @@ Running the script produces a **save SVG as PDF** operation that you can embed i
 
 ### 예상 콘솔 출력
 
-
-
 ## 다음에 배울 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -272,8 +266,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Generate PDF from SVG with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Convierte SVG a PDF en .NET con Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

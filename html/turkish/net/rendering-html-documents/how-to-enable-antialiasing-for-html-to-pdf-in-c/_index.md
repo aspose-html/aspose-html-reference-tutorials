@@ -25,10 +25,6 @@ title: C#'ta HTML'den PDF'ye Antialiasing'i Nasıl Etkinleştiririz
 url: /tr/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML‑to‑PDF için Antialiasing Nasıl Etkinleştirilir?
 
 HTML sayfasını PDF’e dönüştürürken **antialiasing’i nasıl etkinleştirirsiniz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, özellikle Linux‑tabanlı CI boru hatlarında çıktının tırtıklı görünmesi sorunuyla karşılaşıyor. İyi haber? Birkaç satır Aspose.Html kodu ile kenarları yumuşatabilir, kalın stil uygulayabilir ve zahmetsiz bir şekilde temiz PDF elde edebilirsiniz.
@@ -187,8 +183,3 @@ Ancak belgeyi anlık olarak, örneğin kullanıcı tercihine göre değiştirmek
 **HTML PDF render ederken antialiasing’i nasıl etkinleştirirsiniz**, **kalın stil nasıl uygulanır** ve **Aspose.Html ile HTML nasıl dönüştürülür** konularını ele aldık. Yukarıdaki tam kod parçacığı, herhangi bir .NET projesine eklenmeye hazır ve isteğe bağlı varyasyonlar, akış veya Docker‑tabanlı derlemeler gibi daha karmaşık senaryolar için sağlam bir temel sunar.
 
 Sonraki adımlar? `PdfSaveOptions` yerine `PngSaveOptions` kullanarak yüksek çözünürlüklü ekran görüntüleri oluşturabilir ya da dinamik marka yönetimi için özel CSS deneyebilirsiniz. Diğer çıktı formatlarıyla ilgili merak ettikleriniz…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

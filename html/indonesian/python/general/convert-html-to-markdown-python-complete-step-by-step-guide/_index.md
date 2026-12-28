@@ -49,10 +49,6 @@ title: Konversi HTML ke Markdown dengan Python – Panduan Lengkap Langkah demi 
 url: /id/python/general/convert-html-to-markdown-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to markdown python – Panduan Lengkap Langkah‑demi‑Langkah
 
 Pernah membutuhkan **convert html to markdown python** tetapi tidak yakin pustaka mana yang dapat melakukannya tanpa tumpukan dependensi? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika mereka mencoba mengalirkan output HTML dari web scraper atau CMS langsung ke generator situs statis.
@@ -250,8 +246,3 @@ Jika Anda mengalami kendala atau memiliki ide untuk memperluas panduan ini (mis.
 - [Mengonversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Mengonversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

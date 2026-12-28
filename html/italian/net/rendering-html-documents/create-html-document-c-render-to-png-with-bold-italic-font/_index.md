@@ -23,10 +23,6 @@ title: Crea documento HTML C# – Renderizza in PNG con font grassetto e corsivo
 url: /it/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare documento HTML C# – Renderizzare in PNG con font grassetto corsivo
 
 Ti sei mai chiesto come **creare documento HTML C#** e ottenere subito un PNG? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono **renderizzare HTML in PNG** per miniature di email, dashboard di report o semplici anteprime rapide.  
@@ -160,8 +156,3 @@ Abbiamo appena mostrato come **creare documento HTML C#**, configurare la pipeli
 Qual è il prossimo passo? Prova a sostituire il `<div>` con una pagina HTML completa, sperimenta valori diversi per `DpiX/DpiY` per output ad alta risoluzione, o integra il codice in un endpoint ASP.NET che restituisce PNG al volo. Le possibilità sono praticamente infinite.
 
 Se incontri problemi o hai idee per estensioni, lascia un commento qui sotto. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

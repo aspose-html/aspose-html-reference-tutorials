@@ -53,10 +53,6 @@ title: HTML naar PDF converteren in Java – Parallelle batchgids
 url: /nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer HTML naar PDF in Java – Parallelle Batchgids
 
 Heb je je ooit afgevraagd hoe je **HTML naar PDF in Java** kunt converteren zonder je CPU te overbelasten? Misschien heb je een map vol rapporten, facturen of marketingpagina's en moet je ze snel naar PDF's omzetten. Het goede nieuws? Je kunt **meerdere HTML‑bestanden naar PDF** converteren in parallel, waardoor je minuten bespaart ten opzichte van een saaie, single‑threaded lus.
@@ -275,8 +271,3 @@ A: Ja. Voeg simpelweg de dependency toe aan je `module-info.java` als je het mod
 
 **V: Wat als ik moet converteren naar andere formaten, zoals PNG?**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

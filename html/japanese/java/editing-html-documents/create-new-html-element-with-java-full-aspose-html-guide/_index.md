@@ -21,10 +21,6 @@ title: Javaで新しいHTML要素を作成する – 完全なAspose.HTMLガイ�
 url: /ja/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで新しいHTML要素を作成 – 完全なAspose.HTMLガイド
 
 低レベルのパーサーと格闘せずに、Javaから**新しいHTML要素を作成する方法**を考えたことはありませんか？ あなただけではありません。多くの開発者が、メールテンプレートや動的レポート生成、シンプルなコンテンツの微調整など、**JavaでHTMLを変更**する必要があります。このチュートリアルでは、HTMLファイルを読み込み、フレッシュな `<p>` タグを挿入し、結果を保存します。すべてAspose.HTML for Javaを使用します。
@@ -207,8 +203,3 @@ paragraph.setAttribute("style", "color:#0066CC;font-weight:bold;");
 質問がありますか？コメントを残し、コードを試してみて、ハッピーコーディング！
 
 ![新しいHTML要素の例](image.png "HTMLページに新しい段落が追加されたスクリーンショット – 新しいHTML要素")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

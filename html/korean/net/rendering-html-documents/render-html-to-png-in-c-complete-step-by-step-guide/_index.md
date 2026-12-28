@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링 – 완전한 단계별 가이드
 url: /ko/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링 – 완전 단계별 가이드
 
 HTML을 **PNG로 렌더링**해야 할 때가 있었지만 .NET 프로젝트에서 어디서 시작해야 할지 몰랐나요? 혼자가 아닙니다. 전체 브라우저를 실행하지 않고 웹 페이지의 픽셀‑완벽 스냅샷을 원할 때 많은 개발자들이 난관에 봉착합니다.  
@@ -266,8 +262,3 @@ class ZipPacker : ResourceHandler
 행복한 코딩 되시고, 스크린샷이 언제나 선명하길 바랍니다!  
 
 ![굵은 이탤릭 헤딩이 표시된 렌더링된 PNG 미리보기](/images/rendered-preview.png "render html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

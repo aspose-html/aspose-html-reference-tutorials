@@ -25,10 +25,6 @@ title: फ़ॉन्ट शैली को प्रोग्रामेट�
 url: /hi/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिकली फ़ॉन्ट स्टाइल लागू करें – त्वरित C# गाइड
 
 क्या आपको कभी **फ़ॉन्ट स्टाइल लागू** करने की ज़रूरत पड़ी लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को पहली बार डायनामिक टेक्स्ट फ़ॉर्मेटिंग करते समय यही समस्या आती है। अच्छी खबर? कुछ ही मिनटों में आप जान जाएंगे कि लेबल की उपस्थिति कैसे बदलें, टेक्स्ट से अंडरलाइन कैसे हटाएँ, और बॉल्ड टेक्स्ट प्रोग्रामेटिकली कैसे सेट करें बिना अनगिनत डॉक्यूमेंट्स के बीच खोजे।
@@ -234,8 +230,3 @@ namespace FontStyleDemo
 ---
 
 ![फ़ॉन्ट स्टाइल को लेबल पर लागू करने का स्क्रीनशॉट C# में](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

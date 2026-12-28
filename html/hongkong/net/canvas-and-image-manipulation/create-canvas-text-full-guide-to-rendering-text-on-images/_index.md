@@ -21,10 +21,6 @@ title: 創建畫布文字 – 圖像文字渲染完整指南
 url: /zh-hant/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Canvas 文字 – 完整渲染指南
 
 是否曾需要 **建立 canvas 文字**，卻不確定如何在各平台上取得清晰的字形？你並不孤單。許多開發者在 Linux 上看到文字模糊，尤其是將 HTML 轉成圖片時，常會卡關。
@@ -225,8 +221,3 @@ class Program
 ---  
 
 *Image illustrating a canvas with crisp text (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak sandboxovat JavaScript – Kompletní průvodce Aspose.HTML
 url: /cs/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sandboxovat JavaScript – kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli **jak sandboxovat JavaScript**, aby nebezpečné skripty nepropíchly díry ve vašem systému? Nejste sami. V mnoha pipelinech pro web‑automatizaci nebo zpracování HTML potřebujete nechat stránku spustit své vlastní skripty, ale zároveň musíte tyto skripty omezit — žádné síťové volání, žádné nekonečné smyčky a žádná překvapení ohledně velikosti obrazovky. Tento tutoriál vám přesně ukáže, jak to provést, a také odpoví na související otázku **jak spustit JavaScript v sandboxu** pomocí knihovny Aspose.HTML pro Javu.
@@ -248,8 +244,3 @@ Další kroky? Zkuste převést sandbox‑zpracované HTML do PDF pomocí Aspose
 - [Vytvoření sandboxu pro HTML v Javě – průvodce krok za krokem](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Povolení vykonávání skriptů v Javě – kompletní průvodce Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Jak spustit JavaScript v Javě – kompletní průvodce](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

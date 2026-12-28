@@ -24,10 +24,6 @@ title: Cách tải HTML trong Java – So sánh XPath và bộ chọn CSS
 url: /vi/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML trong Java – So sánh XPath và CSS Selector
 
 Bạn đã bao giờ cần **how to load html** trong một ứng dụng Java nhưng không chắc nên chọn phương thức truy vấn nào? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn này khi lần đầu tiên thực hiện việc thu thập HTML hoặc thao tác DOM. Tin tốt là gì? Với Aspose.HTML bạn có thể tải một tệp HTML chỉ bằng một dòng lệnh và sau đó quyết định xem XPath hay CSS selector nào cho kết quả sạch nhất.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

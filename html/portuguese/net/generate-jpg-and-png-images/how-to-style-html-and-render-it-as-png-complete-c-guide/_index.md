@@ -24,10 +24,6 @@ title: Como estilizar HTML e renderizá-lo como PNG – Guia Completo de C#
 url: /pt/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como estilizar html – Renderizar HTML para PNG com C#
 
 Já se perguntou **como estilizar html** e depois transformar essa marcação estilizada em uma imagem que você pode inserir em um relatório ou e‑mail? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de um PNG rápido de um parágrafo com fonte personalizada, combinação negrito‑itálico e tamanho preciso—sem abrir um navegador.
@@ -178,8 +174,3 @@ O mesmo código de estilo funciona sem alterações, provando quão flexível a 
 - Explore o processamento em lote: renderize uma coleção de trechos HTML em uma galeria de PNGs.  
 
 Tem perguntas sobre escalar esta solução ou integrá‑la em uma API ASP.NET Core? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

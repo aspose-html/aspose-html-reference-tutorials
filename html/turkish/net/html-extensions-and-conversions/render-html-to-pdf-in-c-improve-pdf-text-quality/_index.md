@@ -69,10 +69,6 @@ title: C# ile HTML'yi PDF'ye Dönüştür – PDF Metin Kalitesini Artır
 url: /tr/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF in C# – PDF Metin Kalitesini İyileştirin
 
 HTML'yi PDF'ye **render** etmeniz gerektiğinde, ortaya çıkan metnin bulanık göründüğünden endişe ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, web sayfalarını yazdırılabilir belgelere dönüştürmeye ilk kez çalıştığında bu sorunu yaşar. İyi haber? Birkaç küçük ayarlama ile alt‑piksel render sayesinde bıçak gibi keskin glifler elde edebilirsiniz ve bütün süreç tek, temiz bir C# çağrısı olarak kalır.
@@ -241,17 +237,10 @@ C: Çok‑sayfalı HTML için kütüphane otomatik sayfalama yapar. Ancak içeri
 
 - **Resim ve Vektör Grafikler Ekleyin:** Daha zengin PDF'ler için `PdfImage` ve `PdfGraphics` keşfedin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: تحويل HTML إلى PDF في C# – تحسين جودة نص PDF
 url: /ar/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في C# – تحسين جودة نص PDF
 
 هل احتجت يوماً إلى **تحويل HTML إلى PDF** لكنك خفت أن النص الناتج يبدو غير واضح؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تحويل صفحات الويب إلى مستندات قابلة للطباعة للمرة الأولى. الخبر السار؟ مع بعض التعديلات البسيطة يمكنك الحصول على حروف حادة بفضل **التصيير تحت‑البكسل**، وتظل العملية مكالمة C# واحدة نظيفة.
@@ -248,8 +244,3 @@ namespace HtmlToPdfDemo
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

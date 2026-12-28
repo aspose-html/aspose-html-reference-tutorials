@@ -7,12 +7,7 @@ weight: 10
 url: /pl/net/generate-jpg-and-png-images/generate-jpg-images-by-imagedevice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj obrazy JPG przez ImageDevice w .NET z Aspose.HTML
-
 
 Czy chcesz tworzyć dynamiczne strony internetowe z płynną kontrolą nad zawartością HTML w aplikacjach .NET? Jeśli tak, to jesteś we właściwym miejscu! W tym samouczku zagłębimy się w używanie Aspose.HTML dla .NET, potężnej biblioteki, która umożliwia programistom łatwe manipulowanie i generowanie zawartości HTML. Omówimy wymagania wstępne, zaimportujemy przestrzenie nazw i przeprowadzimy Cię przez przykłady krok po kroku. Więc zacznijmy tę ekscytującą podróż!
 
@@ -131,9 +126,3 @@ A3: Aspose.HTML dla platformy .NET obsługuje różne formaty wyjściowe, w tym 
 ### P5: Czy mogę zintegrować Aspose.HTML dla .NET z moim projektem .NET Core?
 
 A5: Tak, Aspose.HTML dla .NET jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

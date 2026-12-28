@@ -23,10 +23,6 @@ title: Aspose HTML을 사용하여 PDF에 글꼴 삽입하는 방법 – EPUB을
 url: /ko/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML을 사용하여 PDF에 폰트 포함하기 – 완전 가이드
 
 PDF 레이아웃을 깨뜨리지 않고 **폰트를 포함하는 방법**을 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다—신뢰할 수 있고 보관용 PDF가 필요할 때 개발자들은 계속해서 이 질문을 합니다. 좋은 소식은 Aspose.HTML을 사용하면 놀라울 정도로 쉽게 할 수 있으며, **epub을 pdf로 변환**하면서 동시에 수행할 수 있다는 것입니다.
@@ -190,8 +186,3 @@ public class EpubToPdfA3 {
 - 동일한 패턴을 활용해 다른 **aspose html conversion** 작업도 수행할 수 있습니다.
 
 다음 단계가 준비되셨나요? EPUB을 일괄 변환해 보거나, 맞춤 워터마크를 추가하거나, PDF/A‑2 준수를 실험해 보세요. Aspose.HTML API는 이러한 모든 요구를 유연하게 처리할 수 있으며, 이제 여러분은 그 기반을 갖추었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cara membatasi sumber daya dalam Aspose HTML ke PDF (Python)
 url: /id/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi sumber daya dalam Aspose HTML ke PDF (Python)
 
 Pernah bertanya-tanya **bagaimana cara membatasi sumber daya** saat mengubah halaman web yang luas menjadi PDF yang rapi? Anda tidak sendirian—banyak pengembang mengalami hambatan ketika CSS eksternal, gambar, atau skrip menurun lebih dalam dari yang diharapkan, menyebabkan ukuran file membengkak atau bahkan menyebabkan kegagalan konversi.  
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

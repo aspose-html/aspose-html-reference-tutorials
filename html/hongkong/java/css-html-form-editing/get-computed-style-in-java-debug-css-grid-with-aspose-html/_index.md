@@ -63,10 +63,6 @@ title: 在 Java 中取得計算樣式 – 使用 Aspose.HTML 偵錯 CSS Grid
 url: /zh-hant/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中取得計算樣式 – 使用 Aspose.HTML 偵錯 CSS Grid
 
 是否曾需要在偵錯版面配置時 **get computed style** 於 CSS Grid 元素？這是一個常見的痛點——尤其當瀏覽器的開發者工具不足以進行自動化檢查時。本教學將逐步說明如何載入 HTML 文件、依 ID 取得元素，最後在主控台顯示格線、間距與位置。
@@ -275,8 +271,3 @@ A: 只要檔案系統或網路位置可存取，Aspose.HTML 會自動解析相�
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Python में Aspose.HTML के साथ HTML फ़ाइल को
 url: /hi/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML के साथ HTML फ़ाइल को PDF में कैसे बदलें
 
 यदि आपको **how to convert html file to pdf** जल्दी चाहिए, तो यह ट्यूटोरियल आज ही चलाने योग्य सटीक चरण दिखाता है। आप एक न्यूनतम स्क्रिप्ट देखेंगे जो HTML फ़ाइल को पढ़ती है और PDF बनाती है, साथ ही लाइव वेबपेज को बदलने के वैकल्पिक तकनीकें भी।
@@ -183,8 +179,3 @@ if __name__ == "__main__":
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML को PDF में Java में कैसे बदलें – Aspose.HTML for Java का उपयोग](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

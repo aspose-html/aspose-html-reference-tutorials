@@ -41,10 +41,6 @@ title: วิธีโหลดใบอนุญาตใน Aspose.HTML Python
 url: /th/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดไลเซนส์ใน Aspose.HTML Python – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีโหลดไลเซนส์** ใน Aspose.HTML สำหรับ Python โดยไม่ต้องค้นหาเอกสารยาว ๆ ไหม? คุณไม่ได้เป็นคนเดียวที่รู้สึกแบบนั้น ในหลายโครงการขั้นตอนการให้ไลเซนส์มักดูเหมือนกล่องดำ แต่พอคุณเข้าใจแล้ว โค้ดของคุณก็จะใช้ประโยชน์จากคุณสมบัติการแปลง HTML‑to‑PDF, การแปลงภาพ, และการเรนเดอร์ของ Aspose อย่างเต็มที่
@@ -233,14 +229,8 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 
 ![วิธีโหลดไลเซนส์ใน Aspose.HTML Python illustration](image.png "วิธีโหลดไลเซนส์ใน Aspose.HTML Python example")
 
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [โหลด HTML ด้วย URL ใน .NET กับ Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือเต็ม](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

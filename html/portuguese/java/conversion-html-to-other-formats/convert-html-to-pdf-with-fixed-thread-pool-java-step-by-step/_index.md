@@ -52,10 +52,6 @@ title: Converter HTML para PDF com Fixed Thread Pool Java – Guia passo a passo
 url: /pt/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF com Thread Pool Fixo em Java – Tutorial Completo
 
 Já precisou **converter HTML para PDF** mas sentiu que sua abordagem de thread única era um gargalo? Você não está sozinho. Em muitos cenários de processamento em lote — pense em newsletters, faturas ou builds de sites estáticos — a velocidade importa, e um thread pool fixo pode dar o impulso que você precisa.  
@@ -327,11 +323,3 @@ Sinta‑se à vontade para experimentar, compartilhar suas descobertas ou fazer 
 - [Criar Thread Pool Fixo para Conversão Paralela de Html para Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Salvar Html como Pdf com Java Guia Completo Usando Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Converter Html para Pdf em Java Definir Tamanho da Página PDF Resolução e](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

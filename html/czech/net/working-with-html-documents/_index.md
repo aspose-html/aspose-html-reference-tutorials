@@ -7,12 +7,7 @@ weight: 23
 url: /cs/net/working-with-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s HTML dokumenty
-
 
 Jste webový vývojář a chcete se ponořit do oblasti tvorby a manipulace s HTML dokumenty pomocí .NET? Už nehledejte! V této komplexní sérii výukových programů prozkoumáme sílu Aspose.HTML a jak může zjednodušit vaše úkoly. Ať už jste začátečník nebo zkušený vývojář, najdete zde cenné postřehy a praktické tipy, jak zlepšit své dovednosti.
 
@@ -68,10 +63,3 @@ Nyní posuňte vaše dovednosti na další úroveň. Úpravy HTML dokumentů jso
 Naučte se, jak pomocí Aspose.HTML vytvořit HTML dokument přímo v paměti bez ukládání na disk, krok za krokem.
 ### [Vytvořit vlastní resource handler v C# pro načítání HTML](./create-custom-resource-handler-in-c-for-html-loading/)
 ### [Jak použít HtmlSaveOptions v C# s Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

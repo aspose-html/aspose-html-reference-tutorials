@@ -48,10 +48,6 @@ title: كيفية تحميل HTML في بايثون – دليل خطوة بخط
 url: /ar/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML في بايثون – دليل شامل
 
 هل تساءلت يوماً **كيف تقوم بتحميل HTML** في سكريبت بايثون دون أن تفقد صبرك؟ لست وحدك. سواءً كنت تقوم بجمع بيانات من موقع إخباري، أو معالجة تقرير محلي، أو تحتاج فقط لاستخراج عنوان من قالب بريد إلكتروني، فإن إتقان فن تحميل HTML يُعد مهارة أساسية لأي مطور.
@@ -230,8 +226,3 @@ Welcome to My Site
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

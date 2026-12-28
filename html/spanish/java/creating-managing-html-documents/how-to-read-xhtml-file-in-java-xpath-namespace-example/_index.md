@@ -25,10 +25,6 @@ title: Cómo leer un archivo XHTML en Java – Ejemplo de espacio de nombres XPa
 url: /es/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer un archivo XHTML en Java – Ejemplo de espacio de nombres XPath
 
 ¿Alguna vez necesitaste **leer un archivo XHTML** y extraer cada enlace, pero el espacio de nombres XML te estaba dando problemas? No eres el único. En mi trabajo diario con web‑scraping y procesamiento de documentos, encontrarse con el atributo `xmlns` es un obstáculo común—especialmente cuando solo deseas una lista rápida de valores `href`.  
@@ -258,8 +254,3 @@ A partir de aquí puedes ampliar la solución—almacenar las URLs en una lista,
 ¡Feliz codificación, y no dejes que los espacios de nombres te ralenticen!  
 
 ![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

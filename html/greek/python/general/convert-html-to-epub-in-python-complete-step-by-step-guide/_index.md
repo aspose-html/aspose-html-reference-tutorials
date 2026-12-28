@@ -46,10 +46,6 @@ title: Μετατροπή HTML σε EPUB με Python – Πλήρης Οδηγό
 url: /el/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε EPUB με Python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε HTML σε EPUB** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος—οι προγραμματιστές χρειάζονται συνεχώς να μετατρέπουν ιστοσελίδες σε e‑books για ανάγνωση εκτός σύνδεσης, και η υλοποίηση σε Python είναι εκπληκτικά εύκολη. Σε αυτό το tutorial θα δούμε πώς να φορτώσουμε ένα αρχείο HTML σε Python, να μετατρέψουμε αυτό το HTML σε EPUB, και ακόμη να μετατρέψουμε την ίδια πηγή σε MHTML για αρχεία φιλικά προς το email.
@@ -280,8 +276,6 @@ if __name__ == "__main__":
 
 Παρακάτω βρίσκεται το πλήρες, έτοιμο‑για‑εκτέλεση script που συνδυάζει όλα. Αποθηκεύστε το ως `convert_html.py` και αντικαταστήστε το `YOUR_DIRECTORY` με τη διαδρομή που περιέχει το `sample.html`.
 
-
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -289,8 +283,3 @@ if __name__ == "__main__":
 - [Πώς να Μετατρέψετε HTML σε MHTML με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Πώς να Μετατρέψετε EPUB σε Εικόνες με Aspose.HTML για Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

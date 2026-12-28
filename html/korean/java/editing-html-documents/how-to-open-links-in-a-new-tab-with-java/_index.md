@@ -35,10 +35,6 @@ title: Java로 새 탭에서 링크 열기
 url: /ko/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 새 탭에서 링크 열기
 
 정적 HTML 파일에서 **링크를 새 탭에서 열어야** 할 때, 이 가이드는 정확한 방법을 보여줍니다. **Java에서 HTML 파싱**, **외부 링크 찾기**, **target="_blank" 추가**, **수정된 HTML 저장**을 IDE를 떠나지 않고 배울 수 있습니다.
@@ -219,17 +215,10 @@ public class LinkUpdater {
 
 다양한 선택자나 출력 포맷을 실험해 보고, 결과를 커뮤니티와 공유하세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

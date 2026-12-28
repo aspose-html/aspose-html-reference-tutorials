@@ -50,10 +50,6 @@ title: Create custom resource handler in C# for HTML loading
 url: /net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create custom resource handler in C# for HTML loading
 
 If you need to **create custom resource handler** for HTML files, this guide shows you exactly how. You’ll learn to intercept images, CSS, and other assets while loading an HTML document, using `HTMLLoadOptions` and a memory‑based stream.
@@ -285,17 +281,10 @@ You now know how to **create custom resource handler** in C# for HTML loading, c
 
 Next, explore related topics like **HTMLDocument loading** with different rendering options, or extend the handler to **C# resource handler** implementations that write directly to cloud storage. Experiment with the handler’s `HandleResource` method to fit your project’s specific resource workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

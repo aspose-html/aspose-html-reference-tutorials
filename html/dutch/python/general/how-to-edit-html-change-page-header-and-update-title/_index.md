@@ -44,10 +44,6 @@ title: Hoe HTML te bewerken – Paginakop wijzigen en titel bijwerken
 url: /nl/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML Bewerken – Paginakoptekst Wijzigen en Titel Bijwerken
 
 Heb je je ooit afgevraagd **hoe je HTML bewerkt** zonder een logge editor te openen? Misschien moet je programmatisch de paginakoptekst wijzigen, de HTML‑titel bijwerken, of gewoon een stukje tekst vervangen in tientallen bestanden. Het goede nieuws? Een paar regels Python kunnen het voor je doen, en je ziet precies **hoe je HTML bewerkt** op een manier die zowel betrouwbaar als makkelijk te onderhouden is.
@@ -287,17 +283,10 @@ Probeer het, pas de parameters aan, en laat de automatisering het zware werk doe
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## Wat Moet Je Hierna Leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

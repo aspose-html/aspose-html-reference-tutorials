@@ -22,10 +22,6 @@ title: C# के साथ HTML को इमेज में रेंडर �
 url: /hi/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ HTML को इमेज में रेंडर कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to render html** को बिना भारी ब्राउज़र इंजन को खींचे बिटमैप में बदलने के बारे में? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें स्निपेट, पूरा पेज, या यहाँ तक कि ZIP‑packed HTML दस्तावेज़ की जल्दी से PNG चाहिए होती है। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान पर चलेंगे जो **enables antialiasing**, आपको **load an HTML file** करने देता है, **HTML from string** को सपोर्ट करता है, और दिखाता है कि **bold font style** कैसे लागू करें—सब कुछ साधारण C# में।
@@ -234,8 +230,3 @@ class Program
 HTML रेंडरिंग, एंटीएलियासिंग ट्रिक्स, या ZIP पैकेजिंग के बारे में और प्रश्न हैं? कमेंट छोड़ें, और कोडिंग का आनंद लें!
 
 ![HTML को रेंडर करने का उदाहरण](image-placeholder.png "HTML को रेंडर करने का उदाहरण – एंटीएलियासिंग और बोल्ड टेक्स्ट के साथ रेंडर किया गया PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

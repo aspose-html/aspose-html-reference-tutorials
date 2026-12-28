@@ -23,10 +23,6 @@ title: Make Text Bold Italic in C# – Quick Guide to Styling HTML
 url: /net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Make Text Bold Italic in C# – Quick Guide to Styling HTML
 
 Ever needed to **make text bold italic** in an HTML file from a C# application? You’re not alone; it’s a common ask when generating reports, emails, or dynamic web snippets. The good news? You can achieve it in just a few lines using Aspose.HTML.
@@ -222,8 +218,3 @@ Got more questions about HTML manipulation in C#? Feel free to explore related t
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

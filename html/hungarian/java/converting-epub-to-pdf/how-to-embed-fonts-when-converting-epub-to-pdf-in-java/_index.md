@@ -22,10 +22,6 @@ title: PDF oldalméret beállítása és betűtípusok beágyazása EPUB‑ból 
 url: /hu/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméret beállítása és betűtípusok beágyazása EPUB‑ból PDF‑be Java‑ban
 
 Ha **PDF oldalméretet** kell beállítanod, miközben **EPUB‑ot PDF‑be konvertálsz**, és garantálni szeretnéd, hogy a kapott dokumentum pontosan úgy nézzen ki, mint a forrás, jó helyen vagy. Ebben a bemutatóban egy teljes, termelés‑kész Java példán keresztül mutatjuk be, hogyan **ágyazz be betűtípusokat pdf**, válassz **egyedi pdf oldalméretet**, és futtasd a konverziót az Aspose.HTML‑lel. A végére egy kész‑programod lesz, amely minden alkalommal hű PDF‑et állít elő.
@@ -219,10 +215,3 @@ Boldog kódolást, és legyenek a PDF‑eid mindig úgy, ahogy elképzelted!
 **Utoljára frissítve:** 2026-04-12  
 **Tesztelve a következővel:** Aspose.HTML for Java 23.10  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

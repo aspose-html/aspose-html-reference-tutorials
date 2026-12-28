@@ -24,10 +24,6 @@ title: HTML से कस्टम पेज साइज और एम्बे
 url: /hi/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाएं कस्टम पेज साइज और एम्बेडेड फ़ॉन्ट्स के साथ
 
 क्या आपको कभी **HTML से PDF बनाना** पड़ा लेकिन स्टाइलिंग चरण में अटक गए? आप अकेले नहीं हैं। चाहे आप एक मार्केटिंग लैंडिंग पेज को प्रिंटेबल ब्रोशर में बदल रहे हों या वेब ऐप में जेनरेट किए गए इनवॉइस को आर्काइव कर रहे हों, आप संभवतः एक ऐसा PDF चाहते हैं जो आपके ब्रांड के सटीक आयामों से मेल खाता हो और हर फ़ॉन्ट को स्पष्ट दिखाए।  
@@ -191,8 +187,3 @@ pdfOptions.setPageSize(new SizeF(Unit.inch(11), Unit.inch(8.5)));
 इनमें से प्रत्येक उसी बुनियाद पर बना है जो हमने अभी स्थापित की है, इसलिए आप इन्हें बिना किसी समस्या के संभालने के लिए तैयार होंगे।
 
 कोडिंग का आनंद लें, और अपनी वेब पेज़ को परिपूर्ण‑स्टाइल्ड PDFs में बदलने का मज़ा लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

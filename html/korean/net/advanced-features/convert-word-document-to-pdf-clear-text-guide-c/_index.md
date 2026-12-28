@@ -66,10 +66,6 @@ title: Word 문서를 PDF로 변환 – 명확한 텍스트 가이드 (C#)
 url: /ko/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 PDF로 변환 – 명확한 텍스트 가이드 (C#)
 
 Word 문서를 PDF로 **convert Word document to PDF**해야 할 때, 결과 텍스트가 가끔 흐릿하게 보이는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 PDF는 화면에서는 괜찮지만 고해상도 모니터나 인쇄 시 선명도가 떨어집니다. 좋은 소식은? 렌더링 옵션의 작은 조정만으로 PDF 텍스트 선명도를 크게 개선할 수 있다는 것입니다.
@@ -240,8 +236,3 @@ PDF 여정에서 다음 단계는 무엇인가요? 사용자 정의 폰트를 �
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Cách tạo phần tử HTML trong Java bằng Aspose.HTML
 url: /vi/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo phần tử HTML trong Java bằng Aspose.HTML
 
 Nếu bạn cần **tạo phần tử HTML** trong một ứng dụng Java, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy ngay. Bạn sẽ thấy cách **thêm một đoạn văn**, đặt nội dung văn bản, và **gắn phần tử vào body** của một tệp HTML hiện có bằng Aspose.HTML.  
@@ -178,8 +174,3 @@ Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [append child to body in Java – Full Aspose.HTML Tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

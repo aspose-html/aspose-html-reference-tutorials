@@ -49,10 +49,6 @@ title: 如何在 Python 中載入 HTML 並解析大型 HTML 頁面
 url: /zh-hant/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中載入 HTML 並解析大型 HTML 頁面
 
 如果你需要在處理大量文件的 Python 腳本中 **how to load HTML**，本指南提供完整解決方案。你將學習如何在載入過程中限制資源、避免深層遞迴，並可靠地 **parse large HTML pages** 而不耗盡記憶體。
@@ -243,8 +239,3 @@ H2: Installation
 - [如何在 Python 中設定 HTML 資源處理並載入 HTML 文件](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [載入 HTML 檔案 Python – 設定最大深度與解析大型檔案](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [如何在 Aspose.HTML Python 中限制資源](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

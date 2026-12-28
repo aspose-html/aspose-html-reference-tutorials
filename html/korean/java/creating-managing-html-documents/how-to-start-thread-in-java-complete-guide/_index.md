@@ -30,10 +30,6 @@ title: Java에서 스레드 시작하는 방법 – 완전 가이드
 url: /ko/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스레드 시작하기 – 완전 가이드
 
 보일러플레이트 코드에 빠지지 않고 **how to start thread** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 웹 크롤러를 만들든, UI 업데이트를 하든, 무거운 계산을 오프로드하든, 스레드 생성 마스터는 모든 Java 개발자에게 필수 스킬입니다.
@@ -238,8 +234,3 @@ Java에서 **how to start thread** 하는 방법을 다루고, 재사용 가능�
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

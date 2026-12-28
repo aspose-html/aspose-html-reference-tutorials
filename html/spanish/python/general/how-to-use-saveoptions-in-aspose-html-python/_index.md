@@ -50,10 +50,6 @@ title: Cómo usar SaveOptions en Aspose.HTML (Python)
 url: /es/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar SaveOptions en Aspose.HTML (Python)
 
 Cómo usar SaveOptions en Aspose.HTML para Python es una pregunta que muchos desarrolladores hacen al trabajar con archivos HTML masivos. Si necesitas **convertir una página HTML grande** mientras mantienes un control estricto sobre **apply resource handling**, estás en el lugar correcto.  
@@ -239,8 +235,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cómo convertir HTML a MHTML con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

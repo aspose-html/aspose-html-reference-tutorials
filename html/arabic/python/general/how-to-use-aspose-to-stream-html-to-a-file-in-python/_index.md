@@ -49,10 +49,6 @@ title: كيفية استخدام Aspose لبث HTML إلى ملف في بايث�
 url: /ar/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose لبث HTML إلى ملف في بايثون
 
 إذا كنت تحتاج إلى **how to use aspose** للتعامل مع ملفات HTML الكبيرة، فإن بث الإخراج هو النهج الأكثر كفاءة في استهلاك الذاكرة. في هذا الدرس ستتعرف على كيفية بث HTML إلى ملف، تحويل بث HTML إلى مستند محفوظ، وتجنب تحميل كامل العلامات في الذاكرة.
@@ -192,8 +188,3 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 - [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [How to Use SaveOptions in Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

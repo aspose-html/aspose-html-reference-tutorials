@@ -23,10 +23,6 @@ title: जावा में HTML को पार्स कैसे करे
 url: /hi/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML पार्स कैसे करें – HTML लेखों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **HTML को कैसे पार्स करें** जब आपको डेटा‑पाइपलाइन या त्वरित कंटेंट ऑडिट के लिए कच्चा लेख टेक्स्ट चाहिए? आप अकेले नहीं हैं—डेवलपर्स लगातार इस समस्या से जूझते हैं जब उन्हें HTML फ़ाइल पढ़नी होती है, मुख्य लेख निकालना होता है, और उसे साधारण टेक्स्ट में बदलना होता है।  
@@ -229,8 +225,3 @@ A: `getTextContent()` पहले से ही ब्लॉक‑लेवल 
 क्या आपके पास **read html file java** के बारे में और सवाल हैं या समाधान को स्केल करने में मदद चाहिए? नीचे कमेंट करें, और हैप्पी पार्सिंग! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

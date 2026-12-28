@@ -22,10 +22,6 @@ title: 如何搜索 HTML – Java 文本查找指南
 url: /zh/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何搜索 HTML – Java 查找文本指南
 
 是否曾经想过 **how to search html** 文件在 Java 应用程序中？在本教程中，我们将向您展示如何加载 HTML 文档、在 HTML 中搜索文本以及提取每个匹配项的位置——全部使用 Aspose HTML for Java。无论您是需要查找单个单词还是执行 **search text case insensitive** 查询，下面的步骤都能满足您的需求。
@@ -132,8 +128,3 @@ Found 3 occurrences:
 接下来做什么？尝试将硬编码的词替换为用户提供的字符串，或将结果与高亮例程结合，在 DOM 中注入 `<mark>` 标签。您还可以探索库的 `replaceText` 方法以执行批量更新——这对 SEO 自动化或内容迁移任务非常方便。
 
 如果您喜欢本指南，请查看我们其他关于 **load html document java** 相关主题的教程，例如将 HTML 渲染为 PDF 或从页面中提取图像。祝编码愉快，愿您的搜索始终返回预期的结果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

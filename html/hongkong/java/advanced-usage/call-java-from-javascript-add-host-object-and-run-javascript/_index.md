@@ -50,10 +50,6 @@ title: 從 javascript 呼叫 java – 新增 host object 並在 java 中執行 j
 url: /zh-hant/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 JavaScript 呼叫 Java – 新增主機物件並在 Java 中執行 JavaScript
 
 是否曾需要在 Java 應用程式中 **從 JavaScript 呼叫 Java**？也許你正在構建動態 HTML 報告引擎，或只是想將 Java logger 暴露給你控制的腳本。在本教學中，你將會看到如何新增主機物件、在 Java 中執行 JavaScript，甚至 **從 JavaScript 記錄** 回 JVM——全部使用 Aspose.HTML。
@@ -325,10 +321,3 @@ javaLogger.log('Hello from JavaScript!');
 - [在 Java 中啟用腳本執行完整 Aspose HTML 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [在 Java 中執行 Javascript 完整指南](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [如何在 Aspose HTML 中沙盒化 Javascript 完整指南](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

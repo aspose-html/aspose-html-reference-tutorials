@@ -59,10 +59,6 @@ title: HTML을 PDF로 변환 – 깊이 제한을 포함한 완전 가이드
 url: /ko/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환 – 깊이 제한이 포함된 완전 가이드
 
 Ever needed to **convert HTML to PDF** but worried about endless linked resources blowing up your file size? You're not the only one. Many developers hit that snag when they try to **save webpage as PDF** and suddenly end up with a massive document full of external CSS, JavaScript, and images that weren’t even meant to be there.
@@ -282,8 +278,3 @@ Remember:
 - [Aspose.HTML를 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET에서 Aspose.HTML를 사용한 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

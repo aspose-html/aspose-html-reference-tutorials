@@ -22,10 +22,6 @@ title: 'عرض HTML جافا: تحويل صفحة طويلة إلى PNG'
 url: /ar/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Java – Convert Long Page to PNG
 
 هل احتجت يوماً إلى **render HTML Java** والحصول على ملف PNG واضح، لكن الصفحة التي تتعامل معها تمتد إلى ما لا نهاية؟ هذا عائق شائع عندما يكون لديك تقرير طويل، أو قائمة فواتير، أو تدوينة متسلسلة تريد التقاط صورة لها لإرسالها عبر البريد الإلكتروني أو لأغراض الأرشفة.  
@@ -219,8 +215,3 @@ java -cp ".:path/to/aspose-html.jar" PartialImageRender
 ## Wrap‑Up
 
 لقد **rendered HTML Java** إلى صورة PNG، قطعنا صفحة طويلة إلى جزء يمكن التحكم فيه، وتناولنا أكثر التعديلات شيوعاً التي قد تحتاجها. سواء كنت تولد صورًا مصغرة لنظام إدارة محتوى
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

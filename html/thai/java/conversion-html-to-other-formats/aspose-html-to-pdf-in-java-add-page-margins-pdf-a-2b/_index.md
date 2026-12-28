@@ -24,10 +24,6 @@ title: aspose html to pdf ใน Java – เพิ่มขอบหน้า�
 url: /th/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf in Java – เพิ่มขอบหน้ากระดาษ & PDF/A‑2b
 
 เคยต้องการ **aspose html to pdf** แต่ยังต้องรับประกันการปฏิบัติตามมาตรฐาน PDF/A‑2b ระดับการเก็บรักษาและขอบที่สม่ำเสมอหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อต้องแปลงเนื้อหาเว็บเป็น PDF ที่คงทนในระยะยาว  
@@ -194,8 +190,3 @@ public class ConvertHtmlToPdfA {
 ### สรุป
 
 เราได้อธิบายโซลูชันที่ครบถ้วนและอิสระสำหรับ **aspose html to pdf** ใน Java, ครอบคลุม **add page margins pdf**, **set pdf page margins**, และ **convert html to pdfa**. ตอนนี้คุณมีคลาสที่รันได้, เข้าใจเหตุผลที่แต่ละการตั้งค่ามีความสำคัญ, และมีชุดเคล็ดลับปฏิบัติที่ดีที่สุดเพื่อให้โค้ดของคุณ  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

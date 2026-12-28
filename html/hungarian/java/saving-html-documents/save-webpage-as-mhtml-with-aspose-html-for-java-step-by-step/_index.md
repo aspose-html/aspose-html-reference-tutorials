@@ -52,10 +52,6 @@ title: Weboldal mentése MHTML formátumban az Aspose HTML for Java-val – Lép
 url: /hu/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # weboldal mentése mhtml‑ként – Teljes Java útmutató
 
 Valaha szükséged volt **weboldal mentése mhtml‑ként**, de nem tudtad, melyik könyvtár végezheti a nehéz munkát? Nem vagy egyedül. Sok fejlesztő elakad, amikor egy egyetlen fájlból álló pillanatképet szeretne egy élő oldalról – különösen, ha minden képet, CSS‑t és szkriptet egyben kell csomagolni.
@@ -243,8 +239,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML mentése MHTML‑be az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [Hogyan konvertálj HTML‑t MHTML‑be az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [HTML dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

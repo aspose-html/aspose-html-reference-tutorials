@@ -19,10 +19,6 @@ title: HTML opslaan als ZIP in C# – Complete stapsgewijze handleiding
 url: /nl/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als ZIP – Complete stapsgewijze handleiding
 
 Heb je ooit **HTML als ZIP** moeten opslaan maar wist je niet welke API‑aanroep het zou doen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een HTML‑pagina samen met de CSS, afbeeldingen en andere assets in één archief willen bundelen. Het goede nieuws? Met Aspose.HTML voor .NET kun je **HTML naar ZIP converteren** in slechts een handvol code‑regels—geen handmatig bestandssysteem‑gedoe nodig.
@@ -231,8 +227,3 @@ Probeer het uit—plaats je eigen HTML‑bestanden in de `Resources`‑map, voer
 - Batch‑conversie automatiseren van meerdere HTML‑bestanden in een map.
 
 Heb je vragen of loop je tegen een eigenzinnige randvoorwaarde aan? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Converti HTML in PDF con font grassetto‑corsivo usando Aspose.HTML
 url: /it/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti HTML in PDF con font grassetto‑corsivo usando Aspose.HTML
 
 Se hai bisogno di **convertire HTML in PDF** e desideri che il risultato mantenga il testo in grassetto e corsivo, questa guida ti mostra esattamente come farlo con Aspose.HTML. Imparerai come *salvare HTML come PDF* configurando le opzioni di rendering per immagini fluide e testo nitido.
@@ -237,8 +233,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Converti HTML in PDF in Java – Guida completa con incorporamento dei font](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Converti HTML in PDF in Java – Imposta dimensione pagina PDF, risoluzione e salva HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Come usare Aspose – Conversione batch di HTML in PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

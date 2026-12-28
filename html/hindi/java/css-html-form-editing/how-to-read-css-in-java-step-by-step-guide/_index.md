@@ -23,10 +23,6 @@ title: जावा में CSS पढ़ने का तरीका – च
 url: /hi/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में CSS पढ़ने का तरीका – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी **how to read css** को एक HTML फ़ाइल से पढ़ने के बारे में सोचा है जबकि आप जावा कोड लिख रहे हैं? आप अकेले नहीं हैं—डेवलपर्स अक्सर इस समस्या का सामना करते हैं जब उन्हें लिखी गई कच्ची शैली और कैस्केड चलने के बाद अंतिम गणना किया गया मान दोनों चाहिए होते हैं।  
@@ -221,8 +217,3 @@ Computed color : rgb(255, 102, 0)
 ---
 
 *कोडिंग का आनंद लें! यदि आप **how to read css** को समझते समय किसी अजीब समस्या में फँसे, तो नीचे टिप्पणी छोड़ें और हम मिलकर समस्या का समाधान करेंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

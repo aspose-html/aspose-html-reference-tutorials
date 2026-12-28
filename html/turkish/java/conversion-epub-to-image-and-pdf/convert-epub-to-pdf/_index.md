@@ -60,10 +60,6 @@ url: /tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub'yi pdf'ye nasıl dönüştürülür – Aspose.HTML ile EPUB'yi PDF'ye Dönüştürme
 
 Bu kapsamlı öğreticide, Java ve Aspose.HTML kullanarak **epub'yi pdf'ye nasıl dönüştürülür** öğreneceksiniz. İster toplu işleyici, bir e‑kitap yayınlama hattı oluşturuyor olun, ister EPUB dosyalarını yazdırılabilir PDF'lere dönüştürmek için güvenilir bir yol ihtiyacınız olsun, ortam kurulumundan çıktı ayarlarına ve isteğe bağlı filigran eklemeye kadar her şeyi adım adım göstereceğiz.
@@ -200,15 +196,8 @@ C: Temel `convertEPUB` yöntemi doğrudan filigranları desteklemez, ancak oluş
 **Test Edilen Versiyon:** Aspose.HTML for Java (latest version)  
 **Yazar:** Aspose  
 
-
 ## İlgili Öğreticiler
 
 - [Aspose.HTML for Java ile EPUB Sayfalarını Görsellere Dönüştürme](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose.HTML for Java ile EPUB'yi XPS'ye Toplu Dönüştürme](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [HTML'yi Java PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

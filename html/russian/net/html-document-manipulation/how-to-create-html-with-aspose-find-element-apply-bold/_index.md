@@ -21,10 +21,6 @@ title: как создать HTML с Aspose – найти элемент, пр�
 url: /ru/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как создать html с Aspose – Полное пошаговое руководство
 
 Ever needed **how to create html** with a library that handles the dirty details for you? You’re not alone. In this tutorial we’ll walk through how to find element by id and **how to apply bold** styling using the Aspose.HTML for .NET API, so you can generate clean, styled pages without wrestling with string concatenation.
@@ -174,8 +170,3 @@ We’ve covered **how to create html** with Aspose from scratch, demonstrated **
 Feel free to experiment—swap the text, change the style, or chain multiple `Style` properties. The Aspose.HTML API is designed to be intuitive, and with the patterns in this guide you’re ready to generate sophisticated HTML programmatically.
 
 Got questions about **how to use aspose** for more advanced scenarios? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

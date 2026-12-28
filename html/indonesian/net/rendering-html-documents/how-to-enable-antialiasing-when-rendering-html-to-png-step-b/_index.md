@@ -76,10 +76,6 @@ title: Cara Mengaktifkan Antialiasing Saat Merender HTML ke PNG – Panduan Lang
 url: /id/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Antialiasing Saat Merender HTML ke PNG – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan antialiasing** saat Anda merender HTML ke PNG? Mungkin Anda mencoba mengambil screenshot cepat dan teksnya terlihat bergerigi, atau garis-garisnya agak kasar di tepi. Itu adalah masalah umum, terutama ketika Anda membutuhkan grafik yang tajam untuk laporan atau aset pemasaran. Dalam tutorial ini kami akan membahas cara **merender HTML ke PNG** dengan tepi yang halus, dimensi khusus, dan operasi penyimpanan satu baris yang siap produksi.
@@ -283,17 +279,10 @@ Jika Anda menemukan kendala atau memiliki ide untuk pengembangan lebih lanjut, s
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "Cara mengaktifkan antialiasing saat merender HTML ke PNG")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

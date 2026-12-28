@@ -22,10 +22,6 @@ title: 如何使用 Aspose 執行 JavaScript 並將 HTML 轉換為 PNG
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose 中執行 JavaScript 並將 HTML 轉換為 PNG
 
 有沒有想過 **如何在純 Java 環境中執行 JavaScript** 而不必跑到瀏覽器？也許你需要在伺服器端產生動態圖形，或只是想測試一段會操作 DOM 的程式碼。本教學將完整示範這個流程，並說明如何使用 Aspose HTML for Java **將 HTML 轉換為 PNG**。完成後，你將擁有一個可執行的程式，它會透過 JavaScript 注入 `<div>`，依 ID 取得該元素，最後將最終頁面儲存為 PNG 圖片。
@@ -193,8 +189,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` returns null** | 腳本未執行或元素 ID 拼寫錯誤 | 確認 JavaScript 字串正確為 `<div id=\"msg\">…</div>` |
 | **PNG is empty** | 轉換前文件尚未完整載入 | 呼叫 `htmlDoc.waitForLoad()`（若使用非同步載入），或確保所有腳本在轉換前執行完畢 |
 | **FileNotFoundException for template** | 路徑錯誤或檔案不存在 | 再次核對 `template.html` 的相對或絕對路徑，確保檔案已放置於指定位置 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

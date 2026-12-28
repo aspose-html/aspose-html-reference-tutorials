@@ -24,10 +24,6 @@ title: Создание HTML‑баннера и рендеринг в PNG – 
 url: /ru/java/conversion-html-to-various-image-formats/create-html-banner-and-render-to-png-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑баннера и рендеринг в PNG – Полное руководство на Java
 
 Когда‑нибудь нужно **создать HTML‑баннер**, который будет выглядеть точно так же после преобразования в изображение? Возможно, вы готовите шаблон письма, превью для соцсетей или обложку PDF и хотите получить готовый визуал в виде PNG‑файла. Хорошая новость: всё это можно сделать чисто на Java без браузера, используя Aspose.HTML for Java.
@@ -190,8 +186,3 @@ Converter.convertDocument(document, "YOUR_DIRECTORY/withBanner.jpg", options);
 Готовы к следующему вызову? Попробуйте добавить CSS‑анимацию в баннер или переключить вывод на PDF для печатных материалов. Что бы вы ни выбрали, тот же шаблон — загрузка, скрипт, рендер — сохранит ваш рабочий процесс чистым и эффективным.
 
 Счастливого кодинга и не забывайте экспериментировать с настройками; лучшие решения часто рождаются из небольших проб и ошибок!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

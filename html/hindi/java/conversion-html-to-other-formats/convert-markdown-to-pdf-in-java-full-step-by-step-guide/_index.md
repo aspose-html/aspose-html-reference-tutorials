@@ -32,10 +32,6 @@ title: जावा में मार्कडाउन को पीडीए
 url: /hi/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन को पीडीएफ में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **मार्कडाउन को पीडीएफ में कैसे बदलें** अपने IDE को छोड़े बिना सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को README फ़ाइलें, ब्लॉग ड्राफ्ट, या तकनीकी स्पेसिफिकेशन को सुंदर‑फ़ॉर्मेटेड पीडीएफ में बदलने की ज़रूरत होती है साझा करने के लिए, और इसे प्रोग्रामेटिकली करने से बहुत सारा मैन्युअल कॉपी‑पेस्ट बचता है।
@@ -258,8 +254,6 @@ public class Main {
 
 यदि आपको हर पेज पर पेज नंबर या टाइटल चाहिए, तो थोड़ा CSS और एक HTML `<header>`/`<footer>` ब्लॉक इन्जेक्ट करें।
 
-
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -267,8 +261,3 @@ public class Main {
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

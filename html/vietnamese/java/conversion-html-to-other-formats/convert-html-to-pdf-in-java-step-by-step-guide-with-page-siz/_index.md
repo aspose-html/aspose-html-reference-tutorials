@@ -73,10 +73,6 @@ title: 'Cách hoạt động của html to pdf java conversion: thiết lập k�
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **html to pdf java** nhanh chóng và muốn kiểm soát đầy đủ tài liệu kết quả, bạn đang ở đúng nơi. Trong hướng dẫn này, bạn sẽ thấy cách Aspose.HTML for Java cho phép bạn đặt kích thước trang PDF, nhúng phông chữ tùy chỉnh, tăng DPI lên tới 300 dpi, và thậm chí thêm bảo mật mật khẩu — chỉ với vài dòng mã. Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng, phù hợp với bất kỳ dự án Maven hoặc Gradle nào, và bạn sẽ hiểu “tại sao” đằng sau mỗi cài đặt để có thể áp dụng vào các dự án thực tế.
@@ -298,8 +294,3 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn render ch�
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Đặt kích thước trang PDF với Aspose HTML – Hướng dẫn Java đầy đủ](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Thêm số trang với Aspose.HTML Java – Sử dụng nâng cao](/html/java/advanced-usage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

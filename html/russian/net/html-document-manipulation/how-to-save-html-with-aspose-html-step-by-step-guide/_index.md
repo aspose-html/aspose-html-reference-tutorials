@@ -20,10 +20,6 @@ title: Как сохранить HTML с помощью Aspose.Html – пош�
 url: /ru/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML с помощью Aspose.Html – пошаговое руководство
 
 Когда‑то задумывались **как сохранить html** из C#‑приложения, не теряя волосы? Вы не одиноки. Многие разработчики вынуждены генерировать страницу «на лету» — может быть, счёт‑фактуру, отчёт или динамический шаблон письма — а затем записывать её на диск. Хорошая новость: Aspose.Html делает весь процесс удивительно простым.
@@ -227,8 +223,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 Если руководство оказалось полезным, поставьте лайк, поделитесь им с коллегой или оставьте комментарий со своими вариантами. Приятного кодинга!
 
 ![Диаграмма, показывающая поток от строки HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (как сохранить html)](image-placeholder.png "диаграмма потока как сохранить html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

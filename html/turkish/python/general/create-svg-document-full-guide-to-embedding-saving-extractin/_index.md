@@ -49,10 +49,6 @@ title: SVG Belgesi Oluştur – Gömme, Kaydetme ve SVG Çıkarma İçin Tam Kı
 url: /tr/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG Belgesi Oluşturma – Gömme, Kaydetme ve Çıkarma İçin Tam Kılavuz
 
 Hiç bir grafik editörü açmadan programlı olarak **SVG belgesi oluşturmayı** merak ettiniz mi? Yalnız değilsiniz. Bir web uygulaması için dinamik bir logo ya da bir rapor için hızlı bir grafik ihtiyacınız olsun, anlık SVG üretmek size saatler süren manuel işi tasarruf ettirebilir. Bu öğreticide bir SVG belgesi oluşturmayı, bu SVG'yi bir HTML sayfasına gömeyi, SVG dosyasını kaydetmeyi ve sonunda SVG'yi tekrar dışa çıkarmayı—tümünü Aspose.HTML for Python kullanarak adım adım inceleyeceğiz.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [Aspose.HTML for Java'da SVG Belgesi Kaydetme](/html/english/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Aspose.HTML for Java ile SVG'yi XPS'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

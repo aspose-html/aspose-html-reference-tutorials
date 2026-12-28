@@ -33,10 +33,6 @@ title: วิธีโหลด HTML ใน Python ด้วย Aspose.HTML
 url: /th/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด HTML ใน Python ด้วย Aspose.HTML
 
 หากคุณต้องการ **how to load html** ในแอปพลิเคชัน Python คู่มือนี้จะแสดงขั้นตอนที่แน่นอนด้วย Aspose.HTML ไม่ว่าคุณจะทำการพาร์สหน้าเว็บ, ดึงข้อมูล, หรือแค่แสดงเนื้อหา คุณจะได้เห็นวิธีอ่านไฟล์ HTML ที่ Python สามารถประมวลผลและวิธีสร้างอ็อบเจกต์ `HTMLDocument` จากไฟล์นั้น
@@ -215,8 +211,3 @@ String title: Generated Page
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [วิธีใช้ handler ใน Aspose.HTML – โหลด HTML, บันทึกเป็น ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية الحصول على CSS في جافا – دليل كامل ل
 url: /ar/java/css-html-form-editing/how-to-get-css-in-java-complete-guide-to-extract-styles-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على CSS في Java – دليل كامل لاستخراج الأنماط باستخدام Aspose.HTML
 
 هل تساءلت يومًا **how to get CSS** من ملف HTML أثناء كتابة كود Java؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى قراءة خاصية CSS في Java، خاصةً عندما تكون النتيجة ناتجة عن قواعد التدرج بدلاً من قيمة مضمّنة بسيطة.
@@ -241,8 +237,3 @@ public class CssExtractionTutorial {
 - تعمّق في خيارات **load HTML document java**، مثل تعيين عنوان URL أساسي مخصص أو معالجة تنفيذ السكريبتات.
 
 لا تتردد في التجربة، وكسر الأشياء، ثم إصلاحها — لأن هذا هو الطريق الحقيقي لفهم **how to get CSS** في بيئة Java. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

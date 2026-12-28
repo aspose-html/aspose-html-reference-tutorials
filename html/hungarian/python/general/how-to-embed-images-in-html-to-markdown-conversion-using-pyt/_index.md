@@ -60,10 +60,6 @@ title: Hogyan ágyazzunk be képeket a HTML‑ről Markdown‑ra konvertálás s
 url: /hu/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket HTML‑ről Markdown‑ra konvertálás során Python‑ban
 
 Ha **képek beágyazására** van szükséged HTML fájl Markdown‑ra konvertálása közben, ez a tutorial egy teljes, azonnal futtatható megoldást nyújt. Az Aspose.HTML for Python használatával konvertálhatod a HTML‑t Markdown‑ra, beágyazhatod minden képet Base64 karakterláncként, és egyetlen hívással elmentheted az eredményt.
@@ -241,8 +237,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan mentsük el a HTML‑t GIF‑ként az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [Hogyan konvertáljuk a HTML‑t JPEG‑re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Hogyan konvertáljuk a HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

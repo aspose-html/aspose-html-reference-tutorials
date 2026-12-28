@@ -31,10 +31,6 @@ title: Maak SVG-document in Python – Gids voor het converteren van SVG naar PN
 url: /nl/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-document maken in Python – SVG naar PNG gids
 
 Heb je ooit een **create SVG document** in Python moeten maken maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars vragen voortdurend: “Hoe zet ik een vectortekening om in een PNG zonder te rommelen met externe tools?” Het goede nieuws is dat je met Aspose.HTML for Python een SVG kunt genereren, **save SVG file**, en **export SVG as PNG** in slechts een paar regels code.
@@ -203,7 +199,6 @@ Heb je een eigenzinnige SVG waar je mee worstelt? Laat een reactie achter, en we
 
 ![Diagram dat workflow voor create SVG document toont](https://example.com/images/svg-to-png-workflow.png "Diagram dat workflow voor create SVG document toont")
 
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -211,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [SVG-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – SVG naar afbeelding converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc als PNG in .NET met Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

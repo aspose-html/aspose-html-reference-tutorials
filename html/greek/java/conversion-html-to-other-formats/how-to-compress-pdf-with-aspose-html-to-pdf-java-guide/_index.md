@@ -23,10 +23,6 @@ title: Πώς να συμπιέσετε PDF με το Aspose HTML σε PDF – �
 url: /el/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συμπιέσετε PDF με Aspose HTML σε PDF – Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **how to compress pdf** αρχεία εν κινήσει όταν μετατρέπετε σελίδες HTML σε PDF; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν τα PDF τους αυξάνονται σε μέγεθος μετά τη μετατροπή, ειδικά σε ιστοσελίδες mobile‑first όπου το bandwidth μετράει. Τα καλά νέα; Με το Aspose.HTML for Java μπορείτε να μειώσετε αυτά τα PDF — και μπορείτε επίσης να πείτε στον μετατροπέα να αποδώσει τη σελίδα σαν να εμφανίζεται σε συσκευή προσαρμοσμένου μεγέθους.
@@ -205,8 +201,3 @@ A: Χρησιμοποιήστε `PdfConversionOptions.setPdfACompliance(PdfAComp
 Επόμενα βήματα; Δοκιμάστε διαφορετικά μεγέθη οθόνης, ρυθμίστε το `setImageQuality` για πιο σφιχτή συμπίεση, ή συνδέστε τη μετατροπή με ένα βήμα υπογραφής PDF. Μπορείτε επίσης να εξερευνήσετε άλλες μορφές εξόδου του Aspose (π.χ., DOCX ή PNG) χρησιμοποιώντας την ίδια τεχνική sandbox.
 
 Καλή προγραμματιστική, και απολαύστε τα πιο ελαφριά PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

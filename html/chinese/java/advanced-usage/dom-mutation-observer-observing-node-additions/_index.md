@@ -66,10 +66,6 @@ url: /zh/java/advanced-usage/dom-mutation-observer-observing-node-additions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 突变观察器在 Aspose.HTML for Java 中向 body 添加元素
 
 如果你是一名需要 **向 body 添加元素** 并且想实时监控 DOM 中每一次变化的 Java 开发者，那么你来对地方了。Aspose.HTML for Java 让 **创建 HTML 文档 Java** 对象、附加突变观察器并在节点被添加、移除或修改时立即作出响应变得非常简单。在本分步教程中，我们将完整演示从设置文档到干净地 **断开突变观察器** 的整个过程，帮助你在 Java 应用中自信地监控 DOM 变化。
@@ -235,11 +231,3 @@ observer.disconnect();
 - [Advanced Mutation Observer with Aspose.HTML for Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Python में HTML को PDF में बदलें – पूर�
 url: /hi/python/general/convert-html-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML को PDF में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **HTML को PDF में बदलना** Python में कमांड‑लाइन टूल्स या phantomjs के साथ झंझट किए बिना कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को **HTML दस्तावेज़ को PDF के रूप में सहेजना** (जैसे इनवॉइस, रिपोर्ट या ई‑बुक) पड़ता है, और वे एक ऐसा समाधान चाहते हैं जो तुरंत काम करे।  
@@ -267,7 +263,6 @@ if __name__ == "__main__":
 
 यदि आपके पास प्रश्न हैं, तो नीचे कमेंट करें या स्क्रिप्ट को GitHub पर फ़ोर्क करके अपने बदलाव शेयर करें। हैप्पी कोडिंग, और HTML को शानदार PDFs में बदलने का आनंद लें!
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -275,8 +270,3 @@ if __name__ == "__main__":
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [Aspose.HTML में Java के साथ HTML को PDF में बदलें – एनवायरनमेंट कॉन्फ़िगरेशन](/html/english/java/configuring-environment/)
 - [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

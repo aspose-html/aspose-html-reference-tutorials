@@ -66,10 +66,6 @@ title: HTML को PDF में बदलने के लिए thread pool ja
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में बदलने के लिए जावा थ्रेड पूल कैसे बनाएं
 
 ## त्वरित उत्तर
@@ -289,10 +285,3 @@ All conversions completed.
 - [जावा में समानांतर फिक्स्ड थ्रेड पूल गाइड में HTML को PDF में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [जावा में फिक्स्ड थ्रेड पूल के साथ HTML को PDF में बदलें चरण दर चरण](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [समानांतर HTML से PDF रूपांतरण के लिए फिक्स्ड थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

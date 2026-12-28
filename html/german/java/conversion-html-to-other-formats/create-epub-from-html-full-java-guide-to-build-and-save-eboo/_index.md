@@ -26,10 +26,6 @@ title: EPUB aus HTML erstellen – Vollständiger Java-Leitfaden zum Erstellen u
 url: /de/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von EPUB aus HTML – Komplettes Java‑Tutorial
 
 Haben Sie jemals **EPUB aus HTML erstellen** müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie Web‑Inhalte in E‑Books umwandeln. Die gute Nachricht ist, dass Sie mit Aspose.HTML for Java HTML in EPUB konvertieren, ein Cover‑Bild hinzufügen und schließlich **EPUB‑Datei speichern** können – mit nur wenigen Code‑Zeilen.
@@ -192,8 +188,3 @@ Jetzt können Sie die E‑Book‑Erstellung für Dokumentationen, Tutorials oder
 - Kombinieren Sie diesen Ansatz mit einer CI/CD‑Pipeline, sodass bei jedem Release automatisch ein aktualisiertes EPUB ausgeliefert wird.
 
 Passen Sie den Code gern an, tauschen Sie eigene Assets ein und lassen Sie Ihrer Kreativität freien Lauf. Viel Spaß beim Erstellen von E‑Books!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

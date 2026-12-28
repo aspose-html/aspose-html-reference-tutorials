@@ -24,10 +24,6 @@ title: Render HTML ke PDF di C# – Panduan Lengkap dengan Ukuran Halaman & Anti
 url: /id/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PDF – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **render HTML ke PDF** tetapi tidak yakin pengaturan mana yang memberikan hasil yang tajam dan dapat dicetak? Anda bukan satu-satunya. Dalam banyak proyek web‑to‑document outputnya terlihat buram, halaman berukuran salah, atau teks tidak sejajar. Kabar baik? Dengan Aspose.Html Anda dapat mengontrol setiap detail—dari dimensi halaman hingga anti‑aliasing—sehingga PDF akhir terlihat persis seperti tampilan di browser.
@@ -251,8 +247,3 @@ Kami baru saja **render HTML ke PDF** menggunakan Aspose.Html, **menetapkan ukur
 Selanjutnya, Anda dapat mengeksplorasi **export html as pdf** dengan fitur tambahan seperti watermark, enkripsi, atau tanda tangan digital—semua dibangun di atas pipeline rendering yang sama yang baru saja kami kuasai. Jangan ragu bereksperimen dengan dimensi halaman berbeda, pengaturan DPI, atau hint rendering teks untuk melihat bagaimana mereka memengaruhi dokumen akhir.
 
 Punya trik unik yang ingin dibagikan? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

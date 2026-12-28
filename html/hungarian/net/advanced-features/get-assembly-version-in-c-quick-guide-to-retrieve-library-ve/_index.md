@@ -23,10 +23,6 @@ title: Assembly verzió lekérése C#‑ban – Gyors útmutató a könyvtár ve
 url: /hu/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assembly verzió lekérése C#‑ban – Gyors útmutató
 
 Valaha szükséged volt **assembly verzió lekérésére** egy harmadik féltől származó DLL‑en, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával hibakeresés vagy könyvtár‑részletek naplózása közben. A jó hír, hogy a .NET egy rendezett reflexiós API‑val érkezik, amely lehetővé teszi, hogy **hogyan kell verziót lekérni** anélkül, hogy extra csomagokat kellene behozni.
@@ -223,8 +219,3 @@ Mindezt lefedtük, ami a **get assembly version** lekéréséhez C#‑ban szüks
 Ezekkel a kódrészletekkel most magabiztosan válaszolhatsz a “**how to get version**” kérdésre bármely .NET könyvtár esetén, legyen az Aspose.HTML, Newtonsoft.Json vagy egy saját fejlesztésű plugin. Következő lépések? Próbáld meg naplózni a verziót az alkalmazás indításakor, vagy építs egy kis diagnosztikai oldalt, amely felsorolja az összes betöltött assembly‑t és azok verzióit – ez nagyszerű a támogatási jegyekhez és a megfelelőségi auditokhoz.
 
 Boldog kódolást, és ne feledd: egy gyors reflexiós hívás gyakran elegő a **retrieve library version** lekéréséhez, és a szoftvered átláthatóvá tételéhez. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

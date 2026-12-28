@@ -22,10 +22,6 @@ title: Как отрендерить HTML в изображение с помо�
 url: /ru/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отрисовать html в изображение с помощью C# – Полное руководство
 
 Вы когда‑нибудь задумывались **как отрисовать html** в растровое изображение без использования тяжёлого браузерного движка? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен быстрый PNG‑файл фрагмента, полной страницы или даже HTML‑документа, упакованного в ZIP. В этом руководстве мы пройдём практическое решение, которое **включает сглаживание**, позволяет **загружать HTML‑файл**, поддерживает **HTML из строки** и показывает, как применить **жирный стиль шрифта** — всё на чистом C#.
@@ -230,8 +226,3 @@ class Program
 Есть дополнительные вопросы по рендерингу HTML, приёмам сглаживания или упаковке в ZIP? Оставляйте комментарий, и happy coding!
 
 ![Пример отрисовки html](image-placeholder.png "Пример отрисовки html – отрендеренный PNG с сглаживанием и жирным текстом")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tạo hình ảnh từ HTML với Aspose.HTML – Hướng dẫn chi ti�
 url: /vi/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh từ HTML với Aspose.HTML – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **tạo hình ảnh từ HTML** nhưng không chắc thư viện nào có thể thực hiện mà không cần engine trình duyệt chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi muốn nhúng một bức ảnh nhỏ của một trang web vào báo cáo PDF, email, hoặc widget trên máy tính để bàn.  
@@ -267,8 +263,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một sao trên 
 ---
 
 ![Ảnh chụp màn hình StyledSpan.png được tạo, hiển thị văn bản in đậm‑nghiêng](/images/styled-span.png "ví dụ tạo hình ảnh từ html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

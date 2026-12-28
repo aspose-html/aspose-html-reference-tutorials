@@ -25,10 +25,6 @@ title: Đặt User Agent cho việc Render HTML không giao diện – Hướng 
 url: /vi/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt User Agent cho Headless HTML Rendering – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **đặt user agent** khi thu thập dữ liệu từ một trang web nhưng không chắc nó ảnh hưởng như thế nào tới trang được render không? Bạn không phải là người duy nhất. Trong nhiều kịch bản headless, máy chủ quyết định HTML nào sẽ gửi dựa trên chuỗi UA, vì vậy việc thiết lập đúng có thể là sự khác biệt giữa một trang trắng và nội dung bạn thực sự cần.  
@@ -191,8 +187,3 @@ Bạn đã biết cách **đặt user agent** để thực hiện **headless HTM
 Tiếp theo, hãy thử thay đổi URL bằng một trang có nội dung khác nhau dựa trên chuỗi UA, hoặc thử các giá trị DPI cao hơn để xem cách layout CSS thay đổi. Bạn cũng có thể khám phá các overload của `HTMLDocument.save` để tạo PDF—một cách tiện lợi để lưu trữ các trang đã render.
 
 Chúc lập trình vui vẻ, và hy vọng các scraper của bạn luôn không bị phát hiện!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

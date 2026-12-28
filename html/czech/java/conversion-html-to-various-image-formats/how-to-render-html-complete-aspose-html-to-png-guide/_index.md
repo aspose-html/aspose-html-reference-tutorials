@@ -30,10 +30,6 @@ title: Jak renderovat HTML – Kompletní průvodce Aspose HTML do PNG
 url: /cs/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML – Kompletní průvodce Aspose HTML na PNG
 
 Už jste se někdy zamysleli **jak renderovat HTML** do ostrého obrázku, aniž byste si trhali vlasy? Nejste v tom sami. Ať už potřebujete miniaturu pro webový crawler, offline snímek pro zprávu, nebo jen rychlý způsob, jak převést obrovskou stránku na PNG, knihovna Aspose.HTML pro Java to dělá překvapivě snadno.
@@ -153,8 +149,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na PNG s Aspose.HTML Message Handlers v Javě](/html/english/java/configuring-environment/use-message-handlers/)
 - [Převod HTML na PNG s Aspose.HTML pro Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: जावा में CSS कैसे पढ़ें – मोबा�
 url: /hi/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में CSS पढ़ने का तरीका – मोबाइल स्क्रीन का सिमुलेशन और Media Queries का परीक्षण
 
 क्या आपने कभी **how to read CSS** को एक लाइव HTML दस्तावेज़ से पढ़ने के बारे में सोचा है, जबकि आप खुद को फ़ोन पर मान रहे हों? शायद आप एक रिस्पॉन्सिव हीरो बैनर को ट्यून कर रहे हैं और आपको यह सत्यापित करना है कि एक Media Query कौन सा बैकग्राउंड रंग देता है। इस ट्यूटोरियल में हम आपको एक पूर्ण, चलाने योग्य समाधान दिखाएंगे जो आपको **simulate a mobile screen**, **set the device pixel ratio**, **get element style**, और **test media queries** – सभी Aspose HTML for Java के साथ – करने देता है।
@@ -207,8 +203,3 @@ Computed स्टाइल पहले से ही सभी लागू �
 अगले कदम के लिए तैयार हैं? अन्य computed प्रॉपर्टीज़ (फ़ॉन्ट साइज, मार्जिन, आदि) निकालें, सेलेक्टर्स की सूची पर लूप चलाएँ, या इस लॉजिक को JUnit टेस्ट सूट में एम्बेड करें। यही पैटर्न किसी भी रिस्पॉन्सिव कंपोनेंट को वैलिडेट करने के लिए काम करता है।
 
 कोडिंग का आनंद लें, और आपके Media Queries हमेशा इच्छित रूप से व्यवहार करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

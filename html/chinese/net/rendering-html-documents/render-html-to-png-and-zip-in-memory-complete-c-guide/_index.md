@@ -23,10 +23,6 @@ title: 在内存中将 HTML 渲染为 PNG 和 ZIP – 完整 C# 指南
 url: /zh/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在内存中渲染 HTML 为 PNG 并压缩为 ZIP – 完整 C# 指南
 
 是否曾经需要在运行时 **将 HTML 渲染为 PNG** 并将源文件及其资源打包在一起？也许你正在构建缩略图服务、邮件预览生成器，或是一个发布自包含 HTML 包的报告工具。无论何种场景，痛点通常相同：你拥有一段标记字符串，想要为其添加样式，需要得到栅格图像，并且希望在不触及文件系统的情况下将所有内容压缩。
@@ -224,8 +220,3 @@ class Program
 我们已经完整演示了一个 **render html to png** 工作流，同时实现了 **在内存中创建 zip**、**从字符串加载 html**、**添加粗体样式 html** 和 **将 html 保存为 zip**。代码自包含，仅使用 Aspose.HTML 与 .NET 基础类库，展示了栅格化和归档两种输出。
 
 下一步？尝试将 PNG 换成 JPEG，实验 CSS 变换，或将 ZIP 直接流式传输到 HTTP 响应以实现下载端点。你还可以在同一存档中嵌入多个 HTML 页面——只需创建额外的 `Document` 对象并使用相同的 `resourceHandler` 调用 `doc.Save`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

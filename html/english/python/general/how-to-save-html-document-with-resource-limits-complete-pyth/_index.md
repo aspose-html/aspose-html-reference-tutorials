@@ -64,10 +64,6 @@ title: How to Save HTML Document with Resource Limits – Complete Python Guide
 url: /python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML Document – Complete Python Guide
 
 Ever wondered **how to save html document** while keeping a tight grip on the size of its linked resources? Maybe you’ve crawled a massive website, but the exported HTML balloons because every CSS and JavaScript file pulls in more files, and those pull in even more. In short, you need a way to tell the saver, “stop digging after a few levels.”  
@@ -258,17 +254,10 @@ Give it a try: tweak the depth, experiment with embedding images, or wrap the fu
 
 Got questions or a use‑case you’re stuck on? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

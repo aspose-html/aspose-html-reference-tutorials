@@ -58,10 +58,6 @@ title: Διαμόρφωση της άδειας Aspose HTML σε Python – Πλ
 url: /el/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση της Άδειας Aspose HTML σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **διαμορφώσετε την άδεια Aspose HTML** σε ένα έργο Python που εκτελείται στο .NET runtime; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η πρώτη μετατροπή PDF ή HTML αποδίδει εξαίρεση άδειας, και η λύση είναι εκπληκτικά απλή μόλις ξέρετε πού να κοιτάξετε.
@@ -267,8 +263,3 @@ if __name__ == "__main__":
 - [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hogyan csomagolj HTML-t ZIP-be C#-ban – Weboldal exportálása ZIP-be a
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zip‑eljük a HTML‑t C#‑ban – Weboldal exportálása ZIP‑be az Aspose.HTML segítségével
 
 Gondolkodtál már azon, **hogyan zip‑eljük a HTML‑t** közvetlenül a C# alkalmazásodból? Nem vagy egyedül. Sok projektben **weboldal exportálásra** van szükség, minden képet, CSS‑t és scriptet le kell kérni, majd egyetlen archívumba kell csomagolni offline használatra vagy terjesztésre.  
@@ -241,8 +237,3 @@ Nyisd meg a `output.zip`‑et, és egy teljesen működő offline másolatot lá
 ## Összegzés
 
 Most már tudod, **hogyan zip‑eljük a HTML‑t** C#‑ban az elejétől a végéig, bemutatva, hogyan **exportáljuk a weboldal** erőforrásait, **letöltjük a weboldal erőforrásait**, és **HTML‑t mentünk zip‑ként** egy egyedi `ResourceHandler` segítségével. A megközelítés elég rugalmas ahhoz, hogy nagy fájlokkal, hitelesített oldalakkal és egyéb speciális esetekkel is megbirkózzon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

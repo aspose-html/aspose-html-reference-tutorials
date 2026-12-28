@@ -71,10 +71,6 @@ title: samouczek wiązania danych w tabeli HTML – utwórz dynamiczną tabelę 
 url: /pl/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **html table data binding**, aby zamienić listę JSON w żywą tabelę HTML, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się łączyć dane, iterować po kolekcji i **show first name** obok innych pól, nie pisząc powtarzalnego kodu.
@@ -276,8 +272,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

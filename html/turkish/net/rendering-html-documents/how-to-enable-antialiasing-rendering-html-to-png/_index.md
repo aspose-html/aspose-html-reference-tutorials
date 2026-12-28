@@ -64,10 +64,6 @@ title: HTML'yi PNG'ye Render ederken Antialiasing'i Nasıl Etkinleştirirsiniz
 url: /tr/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Render Ederken Antialiasing'i Nasıl Etkinleştirirsiniz
 
 Hiç merak ettiniz mi **antialiasing'i nasıl etkinleştirirsiniz** bir web sayfasını net bir PNG görüntüsüne dönüştürürken? Yalnız değilsiniz—birçok geliştirici, çıktının tırtıklı veya bulanık görünmesiyle karşılaşıyor. İyi haber şu ki, Aspose.HTML ile sadece birkaç satır kodla bu kenarları yumuşatabilirsiniz. Bu öğreticide, HTML'yi PNG'ye render etme, HTML'yi görüntüye dönüştürme ve sonunda **HTML'yi PNG olarak kaydet** işlemini antialiasing açık şekilde göstereceğiz.
@@ -203,8 +199,6 @@ Artık projenizin herhangi bir yerinden `SaveHtmlAsPng("<html>…</html>", @"C:\
 
 Aşağıda her şeyi bir araya getiren bağımsız bir konsol uygulaması bulunmaktadır. Kopyalayıp yapıştırın, `YOUR_DIRECTORY` yer tutucusunu ayarlayın ve .NET 6 veya daha yeni bir sürümle çalıştırın.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
@@ -212,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [.NET'te Aspose.HTML ile HTML'yi PNG Olarak Render Etme](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

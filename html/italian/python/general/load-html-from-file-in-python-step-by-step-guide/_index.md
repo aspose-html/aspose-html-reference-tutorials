@@ -37,10 +37,6 @@ title: Carica HTML da file in Python – guida passo passo
 url: /it/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica html da file in Python – guida passo‑passo
 
 Se hai bisogno di **load html from file in Python**, questa guida ti mostra esattamente come. Imparerai anche come **read html file using python**, caricare html da url e **create htmldocument from string** così potrai gestire qualsiasi fonte di contenuto HTML.
@@ -205,8 +201,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Carica documenti HTML da URL in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Carica documenti HTML da Stream con Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Salva documento HTML su file in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

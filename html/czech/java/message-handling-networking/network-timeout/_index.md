@@ -10,10 +10,6 @@ url: /cs/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit časový limit – Správa síťového timeoutu v Aspose.HTML pro Java
 
 ## Úvod
@@ -130,10 +126,3 @@ Po provedení výše uvedených kroků nyní víte **jak nastavit timeout** a **
 **Poslední aktualizace:** 2026-02-23  
 **Testováno s:** Aspose.HTML for Java 23.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

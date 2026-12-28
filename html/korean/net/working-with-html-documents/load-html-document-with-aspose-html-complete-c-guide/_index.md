@@ -22,10 +22,6 @@ title: Aspose.HTML로 HTML 문서 로드하기 – 완전 C# 가이드
 url: /ko/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML로 HTML 문서 로드 – 완전 C# 가이드
 
 .NET 애플리케이션에서 **load HTML document**가 필요했지만 CSS, 이미지, 심지어 임베드된 폰트까지 모든 리소스를 정확히 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 HTML 문서를 로드하고, **custom resource handler**를 사용하며, 폰트를 임베드하고, 메모리 스트림을 되감은 뒤, 최종적으로 **aspose html save**를 호출해 출력물을 다운스트림에서 바로 사용할 수 있도록 만드는 과정을 단계별로 살펴보겠습니다.
@@ -219,8 +215,3 @@ Aspose.HTML은 TrueType(`.ttf`)과 OpenType(`.otf`)을 지원합니다. `.woff`�
 - **Implement a caching layer**를 도입해 자주 접근하는 리소스를 캐시함으로써 이후 저장 시 I/O를 감소시키세요.
 
 자유롭게 실험하고, 문제를 일으킨 뒤 이 가이드를 다시 참고해 보세요. 즐거운 코딩 되시고, HTML이 언제나 의도한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

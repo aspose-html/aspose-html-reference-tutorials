@@ -73,10 +73,6 @@ title: HTML'yi PNG'ye Dönüştür – Java için Toplu Dışa Aktarma Kılavuzu
 url: /tr/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html'yi png'ye dönüştür – Tam Java Toplu Dışa Aktarma Öğreticisi
 
 Hiç **html'yi png'ye dönüştürmek** gerekti ama sadece birkaç dosyan vardı ve tek tek çalıştırmaya zamanın yoktu? Tek başına değilsin. Birçok otomasyon hattında—fatura oluşturucular, küçük resim oluşturucular veya statik site anlık görüntüleri gibi—geliştiriciler tek seferde **birden fazla html dosyasını dönüştürmek** zorunda. İyi haber? Aspose.HTML for Java ile *paralel işleme iş parçacığı havuzu* oluşturabilir ve her iş için **görüntü çözünürlüğü dpi** ayarlayabilirsiniz, IDE'nizden çıkmadan.
@@ -297,8 +293,3 @@ C: Evet, Selenium + başsız Chrome veya wkhtmltoimage kullanabilirsiniz, ancak 
 
 **S: İş parçacığı havuzu hyper‑threading'i dikkate alıyor mu?**  
 C: Varsayılan olarak, havuz boyutu `Runtime.getRuntime().availableProcessors()` değerine eşittir. Bu, mantıksal çekirdekleri içerir, bu yüzden hyper‑threading otomatik olarak kullanılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

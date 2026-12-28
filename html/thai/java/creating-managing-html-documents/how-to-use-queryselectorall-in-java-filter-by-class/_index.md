@@ -22,10 +22,6 @@ title: วิธีใช้ querySelectorAll ใน Java – กรองด้
 url: /th/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ querySelectorAll ใน Java – กรองตามคลาส
 
 การใช้ querySelectorAll ใน Java เป็นกุญแจสำคัญเมื่อคุณต้องการดึงองค์ประกอบเฉพาะจากเอกสาร HTML ในบทเรียนนี้เราจะกรององค์ประกอบตามคลาส อ่านค่าแอตทริบิวต์ และวนลูป NodeList เพื่อดึงราคาผลิตภัณฑ์จากหน้ารายการสินค้า  
@@ -211,8 +207,3 @@ public class CssSelectorDemo {
 | *`querySelectorAll` แยกแยะตัวพิมพ์ใหญ่‑เล็กหรือไม่?* | ใช่—CSS selector จะพิจารณาชื่อคลาสและแอตทริบิวต์เป็น case‑sensitive ใน HTML5. |
 | *ฉันจะจัดการไฟล์ HTML ขนาดใหญ่ได้อย่างไร?* | Aspose.HTML สตรีมเอกสาร แต่คุณยังสามารถจำกัด selector ไปยัง subtree (`someElement.querySelectorAll(...)`). |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

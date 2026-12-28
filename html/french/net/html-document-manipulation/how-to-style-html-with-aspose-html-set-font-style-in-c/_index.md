@@ -24,10 +24,6 @@ title: Comment styliser le HTML avec Aspose.Html – Définir le style de police
 url: /fr/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment styliser du HTML avec Aspose.Html – Définir le style de police en C#
 
 Vous êtes-vous déjà demandé **comment styliser du HTML** de façon programmatique sans toucher à un fichier CSS ? Peut‑être que vous construisez un moteur de rapports qui génère du HTML à la volée, ou que vous devez imposer une apparence corporative sur des dizaines de pages générées. Dans tous les cas, vous voudrez une méthode fiable pour **charger un document HTML**, en ajuster l’apparence, puis enregistrer le résultat — le tout depuis C#.
@@ -248,8 +244,3 @@ Nous avons couvert **comment styliser du HTML** avec Aspose.Html en C#. Du charg
 N’hésitez pas à expérimenter — peut‑être ajouter un logo d’entreprise, injecter un filigrane, ou changer de police. Les possibilités sont infinies, et l’API rend tout cela très simple.
 
 Vous avez une question ou un cas d’usage intéressant ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon stylage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية استخدام Aspose لتحويل HTML إلى PNG في C#
 url: /ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose لتحويل HTML إلى PNG في C#
 
 هل تساءلت يومًا **how to use Aspose** لتحويل صفحة ويب إلى ملف PNG واضح؟ لست الوحيد—المطورون يحتاجون باستمرار إلى طريقة موثوقة لـ **render HTML to PNG** للتقارير، البريد الإلكتروني، أو إنشاء الصور المصغرة. الخبر السار؟ باستخدام Aspose.HTML يمكنك القيام بذلك ببضع أسطر، وسأريك بالضبط كيف.
@@ -198,8 +194,3 @@ class AntialiasDemo
 الخطوات التالية؟ جرّب تبديل تنسيق الإخراج إلى JPEG، جرب أبعاد صورة مختلفة، أو دمج العارض في API ASP.NET Core حتى يتمكن خدمتك من إرجاع معاينات PNG مباشرة. الاحتمالات لا نهائية تقريبًا، والآن لديك أساس قوي للبناء عليه.
 
 برمجة سعيدة، ولتظل صور PNG الخاصة بك دائمًا واضحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Jalankan JavaScript di Java Menggunakan Aspose.HTML – Panduan Lengkap
 url: /id/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan JavaScript di Java – Tutorial Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menjalankan JavaScript di Java** tanpa harus membuka browser? Anda tidak sendirian. Banyak pengembang Java menemui kendala ketika mereka perlu menjalankan skrip sisi‑klien—misalnya, untuk mengisi formulir secara dinamis atau membaca nilai yang hanya dapat dihitung oleh JavaScript.  
@@ -255,17 +251,10 @@ Memiliki skenario rumit atau pertanyaan lisensi? Tinggalkan komentar di bawah, d
 
 ![Diagram Menjalankan JavaScript di Java](execute-javascript-in-java.png "Diagram yang menunjukkan alur menjalankan JavaScript di Java dengan Aspose.HTML")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Query HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

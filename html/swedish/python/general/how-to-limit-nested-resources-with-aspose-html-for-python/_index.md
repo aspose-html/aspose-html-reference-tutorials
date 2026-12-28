@@ -36,10 +36,6 @@ title: Hur man begränsar nästlade resurser med Aspose.HTML för Python
 url: /sv/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man begränsar nästlade resurser med Aspose.HTML för Python
 
 Om du behöver **begränsa nästlade resurser** när du laddar en stor HTML‑sida, visar den här guiden ett pålitligt sätt att stoppa djup rekursion med Aspose.HTML för Python. Genom att konfigurera `ResourceHandlingOptions` kan du förhindra att parsern jagar oändliga frames, iframes eller CSS‑importer som annars skulle öka minnesanvändningen.
@@ -197,8 +193,3 @@ Om filen inte kan hittas eller ett annat fel uppstår, skriver skriptet iställe
 Du vet nu hur du **begränsar nästlade resurser** när du laddar HTML med Aspose.HTML för Python. Genom att skapa ett `ResourceHandlingOptions`‑objekt, sätta `max_handling_depth` och skicka det till `HTMLDocument`, skyddar du din applikation från okontrollerad rekursion samtidigt som du hanterar de resurser du behöver. Justera djupet efter dina prestanda‑ och fullständighetskrav, och kombinera denna teknik med andra Aspose.HTML‑funktioner för fullständiga HTML‑bearbetningspipelines.
 
 Redo att bearbeta mer HTML? Prova att experimentera med `ResourceLoadingMode` för att styra hur bilder och skript hämtas, eller kedja det laddade dokumentet till PDF‑konverterings‑API:t för automatiserad rapportgenerering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

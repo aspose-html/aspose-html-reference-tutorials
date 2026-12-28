@@ -60,10 +60,6 @@ title: Μετατροπή HTML σε PDF – Πλήρης Οδηγός με Πε�
 url: /el/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF – Πλήρης Οδηγός με Περιορισμό Βάθους
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε HTML σε PDF** αλλά ανησυχείτε για το ότι άπειροι συνδεδεμένοι πόροι θα αυξήσουν το μέγεθος του αρχείου σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να **αποθηκεύσουν μια ιστοσελίδα ως PDF** και ξαφνικά καταλήγουν με ένα τεράστιο έγγραφο γεμάτο εξωτερικά CSS, JavaScript και εικόνες που δεν έπρεπε καν να είναι εκεί.
@@ -287,8 +283,3 @@ print(f"✅ Conversion complete! PDF saved to: {OUTPUT_FILE}")
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

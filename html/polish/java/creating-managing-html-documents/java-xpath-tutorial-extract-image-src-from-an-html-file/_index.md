@@ -36,10 +36,6 @@ title: 'Samouczek Java XPath: wyodrębnij src obrazu z pliku HTML'
 url: /pl/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Java XPath – wyodrębnianie atrybutu src obrazu z pliku HTML
 
 Jeśli potrzebujesz **java xpath tutorial**, ten przewodnik pokazuje, jak odczytać plik HTML, załadować dokument HTML i wyodrębnić atrybut `src` każdego obrazu przy użyciu XPath. Zobaczysz kompletny, gotowy do kompilacji program i zrozumiesz, dlaczego każdy krok ma znaczenie.
@@ -203,8 +199,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Iterowanie NodeList w Javie – Odczyt HTML i pobieranie src obrazu](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Jak używać XPath w Javie – Odczyt HTML i wyodrębnianie tekstu](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

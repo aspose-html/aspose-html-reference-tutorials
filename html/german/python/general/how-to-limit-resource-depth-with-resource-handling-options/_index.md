@@ -66,10 +66,6 @@ title: Wie man die Ressourcentiefe mit Ressourcenverwaltungsoptionen begrenzt
 url: /de/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Ressourcentiefe mit Optionen zur Ressourcenverwaltung begrenzt
 
 Wenn Sie **die Ressourcentiefe** bei der Verarbeitung einer riesigen HTML‑Datei begrenzen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Am Ende des Tutorials wissen Sie außerdem, wie Sie **die Ressourcenverwaltung anwenden**, sodass der Speicher‑Vorgang die Tiefenbegrenzung respektiert und ein unkontrolliertes Verarbeiten verhindert.
@@ -183,17 +179,10 @@ Diese Erweiterungen ermöglichen Ihnen den Aufbau einer kompletten HTML‑Optimi
 
 Sie haben gelernt, wie man **die Ressourcentiefe begrenzt** und **die Ressourcenverwaltung anwendet**, wenn man ein großes HTML‑Dokument mit Python speichert. Durch das Konfigurieren von `ResourceHandlingOptions` und deren Anbindung an `SaveOptions` erhalten Sie feinkörnige Kontrolle darüber, wie viele verschachtelte Ressourcen verarbeitet werden, was zu schnelleren Speicher‑Vorgängen und kleineren Ausgabedateien führt. Experimentieren Sie mit verschiedenen Tiefenwerten und zusätzlichen `SaveOptions`, um das Verhalten an die Bedürfnisse Ihres Projekts anzupassen.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

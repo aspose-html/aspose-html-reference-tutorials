@@ -40,8 +40,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -52,10 +52,6 @@ tags:
 title: HTML konvertálása Markdown-re Python‑nal – html to markdown könyvtár
 url: /hu/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # html konvertálása markdownra – Teljes Python útmutató
 
@@ -255,8 +251,3 @@ Adj egy `keep_tables` flag‑et a függvény aláírásához, és állítsd `Tru
 `markdownify` automatikusan lefordítja a `<strong>` → `**bold**` és a `<em>` → `*italic*` formára. Ha csak linkeket és bekezdéseket szeretnél, ezeket a sorokat a szűrő eltávolítja, de a szűrőt lazíthatod, hogy megtartsa őket.
 
 ### 3. Unicode‑biztonságú a konverzió?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

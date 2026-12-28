@@ -39,10 +39,6 @@ url: /hu/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szűrjünk üzeneteket az Aspose.HTML for Java
 
 ## Bevezetés
@@ -122,15 +118,8 @@ A: A kereskedelmi Aspose.HTML for Java licenc szükséges a kiértékelésen tú
 **Tesztelve a következővel:** Aspose.HTML for Java 23.12 (latest)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre egy egyedi séma kezelőt az Aspose.HTML for Java-val](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java-ban](/html/java/data-handling-stream-management/)
 - [Üzenetkezelés és hálózatépítés az Aspose.HTML for Java-ban](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Tạo Pool Luồng Cố Định cho Chuyển Đổi HTML sang PDF Hàng L
 url: /vi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Fixed Thread Pool cho Chuyển Đổi Hàng Loạt HTML sang PDF
 
 Bạn đã bao giờ tự hỏi làm thế nào **create fixed thread pool** có thể chuyển một đống file HTML thành PDF mà không làm nghẹt CPU? Bạn không phải là người duy nhất. Khi bạn có hàng chục—hoặc thậm chí hàng trăm—trang để xử lý, chạy chúng từng cái một thật chán, nhưng khởi động một thread pool không giới hạn có thể nhanh chóng tiêu tốn bộ nhớ.  
@@ -155,8 +151,3 @@ try {
 - `shutdownNow()` cố gắng hủy các task đang chạy—hữu ích cho việc dừng ép buộc.
 
 Nếu bất kỳ chuyển đổi nào thất bại, `RuntimeException` chúng tôi ném sẽ lên tới executor, mặc định nó sẽ ghi log ra console. Trong môi trường production, bạn có thể gắn một `ThreadPoolExecutor` tùy chỉnh với phương thức `afterExecute` được ghi đè để ghi log vào file hoặc hệ thống giám sát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

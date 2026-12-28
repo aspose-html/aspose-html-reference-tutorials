@@ -75,10 +75,6 @@ title: Obtener el valor de la propiedad CSS en Java – Guía completa con Aspos
 url: /es/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el valor de una propiedad CSS en Java – Guía completa con Aspose.HTML
 
 ¿Alguna vez necesitaste **obtener el valor de una propiedad CSS** en Java pero no estabas seguro de qué API usar? No eres el único. Ya sea que estés construyendo un web‑scraper, un renderizador de PDF o un harness de pruebas UI, extraer un estilo calculado como el ancho del elemento puede ahorrarte mucho conjeturas. En este tutorial recorreremos un ejemplo práctico que muestra exactamente cómo **obtener el ancho del elemento en java**, leer propiedades CSS y trabajar con el objeto de estilo calculado usando Aspose.HTML.
@@ -290,8 +286,3 @@ Pruébalo, modifica el CSS y observa cómo cambian los números. Si encuentras a
 - [Cómo añadir CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Crear documento HTML java con CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

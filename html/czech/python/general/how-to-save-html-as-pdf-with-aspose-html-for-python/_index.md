@@ -57,10 +57,6 @@ title: Jak uložit HTML jako PDF pomocí Aspose.HTML pro Python
 url: /cs/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML jako PDF pomocí Aspose.HTML pro Python
 
 Pokud potřebujete **uložit HTML jako PDF** bez instalace těžkopádného prohlížeče, Aspose.HTML pro Python poskytuje lehké řešení na straně serveru. Ať už je zdrojový soubor skromná webová stránka nebo obrovský, vícemegabajtový dokument, můžete jej převést do PDF během několika řádků kódu a zároveň kontrolovat využití paměti.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

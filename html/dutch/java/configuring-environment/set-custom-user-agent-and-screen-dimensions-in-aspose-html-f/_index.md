@@ -36,10 +36,6 @@ title: Stel aangepaste user‑agent en schermafmetingen in Aspose.HTML voor Java
 url: /nl/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel een aangepaste user‑agent en schermafmetingen in Aspose.HTML voor Java in
 
 Als je een **aangepaste user‑agent** wilt instellen tijdens het renderen van HTML met Aspose.HTML voor Java, laat deze gids je precies zien hoe dat moet. Door een sandbox te configureren krijg je ook de mogelijkheid om een **virtuele schermgrootte** in te stellen, zodat de lay‑out overeenkomt met een echt browser‑viewport.
@@ -184,8 +180,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [High DPI Rendering in Java – Capture Webpage Screenshots with Custom User Agent](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

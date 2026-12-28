@@ -24,10 +24,6 @@ title: Cách bật JavaScript khi chuyển đổi HTML sang PDF trong Java
 url: /vi/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật javascript khi chuyển đổi HTML sang PDF trong Java
 
 Bạn đã bao giờ tự hỏi **cách bật javascript** trong quá trình chuyển đổi HTML‑to‑PDF chưa? Có thể bạn đã cố gắng hiển thị một bảng điều khiển, nhưng các biểu đồ vẫn trống vì các script của trang không bao giờ chạy. Đó là một vấn đề phổ biến—JavaScript bị tắt mặc định vì lý do bảo mật, vì vậy nội dung động bị mất.  
@@ -153,8 +149,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử chuyển đổi sang các địn
 ---
 
 ![how to enable javascript in Aspose HTML to PDF conversion](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

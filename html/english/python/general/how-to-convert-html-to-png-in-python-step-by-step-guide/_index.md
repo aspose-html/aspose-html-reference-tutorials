@@ -52,10 +52,6 @@ title: How to convert HTML to PNG in Python – step‑by‑step guide
 url: /python/general/how-to-convert-html-to-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PNG in Python – complete programming guide
 
 If you need to **convert HTML to PNG**, this guide shows you a reliable way to do it with plain Python. Whether you’re exporting a static report, generating thumbnails for a gallery, or automating screenshots for testing, you’ll get a full, runnable solution in minutes.
@@ -292,17 +288,10 @@ Feel free to experiment with additional `imgkit` options—such as `zoom`, `crop
 
 Happy coding, and enjoy the pixel‑perfect screenshots!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PNG – Complete Python Guide](/html/english/python/general/convert-html-to-png-complete-python-guide/)
 - [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Comment limiter les ressources dans Aspose.HTML Python
 url: /fr/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources dans Aspose.HTML Python
 
 Vous vous êtes déjà demandé **comment limiter les ressources** lors du chargement d’un fichier HTML gigantesque ? Vous n’êtes pas le seul. Lorsqu’une page imbrique des dizaines d’images, de scripts et de feuilles de style, le chargeur par défaut peut consommer de la mémoire plus rapidement qu’un enfant en pleine frénésie de bonbons. Bonne nouvelle ? Aspose.HTML vous offre un contrôle fin, et ce guide montre **comment limiter les ressources** étape par étape.
@@ -208,8 +204,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir le délai d’attente – Gérer le délai d’attente réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/network-timeout/)
 - [Comment définir le délai d’attente dans le service d’exécution Aspose.HTML pour Java](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Comment définir le jeu de caractères dans Aspose.HTML pour Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

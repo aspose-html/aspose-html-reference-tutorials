@@ -63,10 +63,6 @@ title: リソース制限付きでHTMLドキュメントを保存する方法 �
 url: /ja/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Document の保存方法 – 完全な Python ガイド
 
 HTML ドキュメントのサイズをリンクされたリソースのサイズでしっかり管理しながら、**how to save html document** ができるか気になったことはありませんか？大規模なサイトをクローリングしたものの、エクスポートされた HTML が膨らんでしまうことがあります。これは、すべての CSS と JavaScript ファイルがさらにファイルを呼び出し、それがさらに呼び出すためです。要するに、セーバーに「数レベルで掘り下げを止めて」と指示する方法が必要です。
@@ -264,8 +260,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# で HTML を Zip にする方法 – HTML を Zip に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Aspose.HTML for Java で HTML ドキュメントを保存する](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

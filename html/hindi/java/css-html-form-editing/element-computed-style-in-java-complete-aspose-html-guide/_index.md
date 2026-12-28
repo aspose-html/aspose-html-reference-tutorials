@@ -33,10 +33,6 @@ title: जावा में एलिमेंट का कम्प्यू
 url: /hi/java/css-html-form-editing/element-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में एलिमेंट कंप्यूटेड स्टाइल – पूर्ण Aspose.HTML गाइड
 
 क्या आपने कभी **how to query element** स्टाइल्स को HTML फ़ाइल से जावा का उपयोग करके प्राप्त करने के बारे में सोचा है?  
@@ -189,8 +185,3 @@ for (String name : computedStyle) {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

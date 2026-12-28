@@ -64,10 +64,6 @@ title: Jak uložit HTML dokument s omezeními zdrojů – Kompletní průvodce v
 url: /cs/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML dokument – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli nad **how to save html document** a zároveň chtěli mít pevnou kontrolu nad velikostí odkazovaných zdrojů? Možná jste prohledali obrovský web, ale exportované HTML se nafouklo, protože každý CSS a JavaScript soubor načítá další soubory, a ty zase další. Jinými slovy, potřebujete způsob, jak řadičovi říct: „přestaň kopat po několika úrovních.“
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: HTML elem kiválasztása osztály szerint Java‑ban – Teljes útmutat�
 url: /hu/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elem kiválasztása osztály alapján Java‑ban – Teljes útmutató
 
 Valaha is szükséged volt **HTML elem kiválasztására osztály alapján Java‑ban**, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor scraper‑eket épít, UI komponenseket tesztel, vagy statikus oldalakról jelentéseket generál. Ebben a bemutatóban betöltünk egy HTML fájlt, elemezzük a dokumentumot, és **kivesszük a célzott elem CSS szín tulajdonságát**, mindezt tisztán Java kóddal.
@@ -306,8 +302,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

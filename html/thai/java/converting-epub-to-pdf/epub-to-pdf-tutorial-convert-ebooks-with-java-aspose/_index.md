@@ -23,10 +23,6 @@ title: 'คู่มือแปลง epub เป็น pdf: แปลง eBook
 url: /th/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการแปลง epub เป็น pdf – แปลงไฟล์ EPUB เป็น PDF พร้อมฝังฟอนต์
 
 กำลังมองหา **บทแนะนำการแปลง epub เป็น pdf** ที่ใช้งานได้จริงหรือไม่? ในคู่มือนี้เราจะอธิบาย **วิธีแปลง epub** เป็น PDF พร้อมฝังฟอนต์ทั้งหมดโดยใช้ Aspose HTML for Java.  
@@ -184,8 +180,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - ศึกษารูปแบบอื่นของ Aspose เช่น การแปลง HTML หรือ SVG เป็น PDF เพื่อขยายเครื่องมืออัตโนมัติเอกสารของคุณ.
 
 ขอให้สนุกกับการเขียนโค้ด และเพลิดเพลินกับอิสระในการแปลง e‑book ใด ๆ ให้เป็น PDF ที่สมบูรณ์แบบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

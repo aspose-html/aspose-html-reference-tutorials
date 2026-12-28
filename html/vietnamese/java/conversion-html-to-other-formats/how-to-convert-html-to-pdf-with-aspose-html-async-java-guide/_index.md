@@ -24,10 +24,6 @@ title: Cách chuyển đổi HTML sang PDF với Aspose HTML – Hướng dẫn 
 url: /vi/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi HTML sang PDF với Aspose HTML – Hướng Dẫn Java Bất Đồng Bộ
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi HTML** sang PDF mà không làm nghẽn ứng dụng của mình chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên Java gặp khó khăn khi cần tạo PDF ngay lập tức, đặc biệt khi quá trình chuyển đổi có thể mất vài giây và bạn không muốn UI hoặc yêu cầu web bị treo.  
@@ -286,8 +282,3 @@ Hãy thử ngay—thay thế bằng mẫu hoá đơn phức tạp, tinh chỉnh 
 - **Tích hợp với Spring Boot**: trả về `ResponseEntity<Resource>` khi `conversionFuture` hoàn thành.
 
 Có thêm câu hỏi về “cách chuyển đổi HTML” trong các môi trường khác? Hãy để lại bình luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

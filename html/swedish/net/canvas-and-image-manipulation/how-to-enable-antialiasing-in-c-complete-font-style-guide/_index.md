@@ -23,10 +23,6 @@ title: hur man aktiverar kantutjämning i C# – Komplett guide för teckensnitt
 url: /sv/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man aktiverar kantutjämning i C# – Komplett guide för teckensnittsstil
 
 Har du någonsin undrat **hur man aktiverar kantutjämning** när du ritar text i en .NET‑app? Du är inte ensam. De flesta utvecklare fastnar när deras UI ser hackig ut på hög‑DPI‑skärmar, och lösningen göms ofta bakom några egenskapsinställningar. I den här handledningen går vi igenom exakt vilka steg som krävs för att slå på kantutjämning, **hur man använder fetstil**, och till och med **hur man använder hintning** för att hålla lågupplösta skärmar skarpa. När du är klar kan du **sätta teckensnittsstil programatiskt** och kombinera **flera teckensnittsstilar** utan att svettas.
@@ -252,8 +248,3 @@ Vad blir nästa steg? Du kan vilja:
 - Lägga till **användarstyrd UI** (kryssrutor för kantutjämning/hintning) för att se påverkan i realtid.
 
 Känn dig fri att justera `TextOptions`‑klassen, byta teckensnitt, eller integrera logiken i en WPF‑ eller WinUI‑app. Principerna är desamma: sätt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

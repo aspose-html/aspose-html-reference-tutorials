@@ -24,10 +24,6 @@ title: HTML kinyerése MHTML‑ből – Teljes Java útmutató
 url: /hu/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML kinyerése MHTML‑ből – Teljes Java útmutató
 
 Szükséged volt már **HTML kinyerésére MHTML‑ből**, de nem tudtad, hol kezdjed? Lehet, hogy egy archivált e‑mailt (`.mht`) kaptál, és a tiszta törzset szeretnéd webes előnézethez, vagy egy migrációs szkriptet írsz, ami a régi archívumokat modern HTML oldalakká alakítja. Mindkét esetben ugyanaz a feladat: egy egyetlen fájlból álló webarchívumod van, és ki kell nyerned belőle a nyers HTML‑kódot.
@@ -232,8 +228,3 @@ Nyugodtan módosítsd a kódrészletet: cseréld le a `FileInputStream`‑t `Byt
 - Kombináld ezt az **Apache POI**‑val, hogy a megtisztított HTML‑t Word vagy PDF dokumentumokba ágyazd.
 
 Van kérdésed egy konkrét edge case‑ről, vagy szeretnéd megosztani, hogyan bővítetted a szkriptet? Írj egy kommentet alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

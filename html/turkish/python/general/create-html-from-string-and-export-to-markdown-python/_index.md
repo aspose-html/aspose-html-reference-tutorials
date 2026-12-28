@@ -55,10 +55,6 @@ title: Dizeden HTML oluştur ve Markdown'a dışa aktar (Python)
 url: /tr/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dizeden HTML Oluşturma ve Markdown'a Dışa Aktarma (Python)
 
 Eğer **dizeden HTML oluşturmanız** ve ardından **HTML'yi Markdown'a dönüştürmeniz** gerekiyorsa, bu rehber sizi tam süreç boyunca yönlendirecek. HTML'yi Markdown'a dışa aktarırken, bağlantılar ve paragraflar gibi hangi özelliklerin dahil edileceğini kontrol etmeyi öğreneceksiniz.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Rehberi](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET'te Aspose.HTML ile HTML'yi Markdown'a Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

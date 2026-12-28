@@ -57,10 +57,6 @@ title: Převod HTML do PDF v Pythonu – Kompletní průvodce krok za krokem
 url: /cs/python/general/convert-html-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **převést HTML do PDF** v Pythonu, aniž byste se museli potýkat s nástroji příkazového řádku nebo se hrabat s phantomjs? Nejste v tom sami. Mnoho vývojářů potřebuje **uložit HTML dokument jako PDF** pro faktury, zprávy nebo e‑knihy a chtějí řešení, které funguje hned po vybalení.  
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

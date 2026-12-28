@@ -21,10 +21,6 @@ title: Wie man HTML mit Aspose.Html speichert – Schritt‑für‑Schritt-Anlei
 url: /de/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML mit Aspose.Html speichert – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man HTML** aus einer C#‑Anwendung speichert, ohne sich die Haare zu raufen? Sie sind nicht der Einzige. Viele Entwickler müssen eine Seite on the fly erzeugen – vielleicht eine Rechnung, einen Bericht oder eine dynamische E‑Mail‑Vorlage – und diese dann auf die Festplatte schreiben. Die gute Nachricht ist, dass Aspose.Html den gesamten Prozess überraschend unkompliziert macht.
@@ -228,8 +224,3 @@ Bereit zum Experimentieren? Versuchen Sie, das Markup zu ändern, um einen CSS�
 Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Daumen‑hoch, teilen Sie ihn mit einem Kollegen oder hinterlassen Sie einen Kommentar mit Ihren eigenen Varianten. Viel Spaß beim Coden!
 
 ![Diagramm, das den Fluss von HTML‑String → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (wie man HTML speichert) zeigt](image-placeholder.png "Ablaufdiagramm zum Speichern von HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

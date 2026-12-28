@@ -14,10 +14,6 @@ url: /ko/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑PDF Java용 Aspose.HTML에서 글꼴 구성
 
 ## 소개
@@ -187,10 +183,3 @@ A: 임시 라이선스는 평가 모드에서 나타나는 10페이지 제한 �
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

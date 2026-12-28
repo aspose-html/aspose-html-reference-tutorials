@@ -7,12 +7,7 @@ weight: 18
 url: /pl/net/html-extensions-and-conversions/convert-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja HTML do Markdown w .NET za pomocą Aspose.HTML
-
 
 ## Wstęp
 
@@ -115,10 +110,3 @@ Tak, Aspose.HTML dla .NET obsługuje różne formaty wyjściowe, w tym PDF, XPS,
 ### 5. Czy mogę wypróbować Aspose.HTML dla .NET przed zakupem?
 
  Oczywiście! Możesz pobrać bezpłatną wersję próbną Aspose.HTML dla .NET z[Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

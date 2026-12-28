@@ -24,10 +24,6 @@ title: Jak stworzyć GIF z SVG – Przewodnik Java krok po kroku
 url: /pl/java/conversion-html-to-various-image-formats/how-to-create-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć GIF z SVG – Kompletny samouczek Java
 
 Zastanawiałeś się kiedyś **jak stworzyć GIF** bezpośrednio z pliku SVG, nie używając narzędzi firm trzecich? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują lekkiego animowanego GIF‑a do banerów internetowych, podpisów e‑mailowych lub zasobów UI, a ich grafiki źródłowe są w formacie wektorowym skalowalnym. Dobra wiadomość? Dzięki Aspose.HTML for Java możesz konwertować SVG do animowanego GIF‑a, generować animowany GIF i nawet precyzyjnie dostroić liczbę klatek na sekundę w zaledwie kilku linijkach.
@@ -181,8 +177,3 @@ Oto masz — zwięzły, kompleksowy przewodnik o **jak stworzyć GIF** z SVG prz
 Gotowy na kolejne wyzwanie? Spróbuj przekonwertować partię ikon SVG do jednego GIF‑a sprite‑sheet lub eksperymentuj z różnymi liczbami klatek, aby zobaczyć, jak zmienia się percepcja ruchu. Jeśli napotkasz problemy — np. nieobsługiwany atrybut SMIL — zostaw komentarz poniżej; społeczność (i wsparcie Aspose) szybko pomoże.
 
 Miłego kodowania i ciesz się przekształcaniem tych ostrych wektorów w żywe GIF‑y!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

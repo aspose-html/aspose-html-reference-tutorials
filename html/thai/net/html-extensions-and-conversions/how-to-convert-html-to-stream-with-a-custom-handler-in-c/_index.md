@@ -58,10 +58,6 @@ title: วิธีแปลง HTML เป็นสตรีมด้วยต�
 url: /th/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็นสตรีมด้วยตัวจัดการแบบกำหนดเองใน C#
 
 หากคุณต้องการ **แปลง HTML เป็นสตรีม** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะเห็นว่าทำไม *custom resource handler* จึงเป็นวิธีที่แนะนำเพื่อดักจับผลลัพธ์ HTML ที่สร้างขึ้นโดยตรงเข้าสู่ `MemoryStream` และคุณจะได้โค้ดที่สามารถคัดลอกไปวางในโปรเจกต์ของคุณได้ทันที
@@ -291,8 +287,3 @@ Response.ContentType = "text/html";
 - [ตัวจัดการทรัพยากรแบบกำหนดเองใน Aspose HTML – คู่มือบันทึกเป็นสตรีม](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: บันทึก HTML เป็นสตรีมใน C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [วิธีบันทึก HTML ใน C# ด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

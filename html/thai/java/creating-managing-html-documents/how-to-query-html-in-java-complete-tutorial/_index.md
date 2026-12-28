@@ -21,10 +21,6 @@ title: สกัดองค์ประกอบ HTML ใน Java – คู่
 url: /th/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดส่วนประกอบ HTML ใน Java – คำแนะนำฉบับสมบูรณ์
 
 เคยสงสัย **how to extract html elements** จากโปรแกรม Java โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น. นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องดึงข้อมูลจากแคตาล็อกแบบคงที่หรือสแครปหน้าเว็บง่าย ๆ และเทคนิค DOM ที่เคยใช้ดูเหมือนจะล้าสมัย.  
@@ -241,8 +237,3 @@ Got a tricky selector or an edge case you can’t crack? Drop a comment below, a
 **อัปเดตล่าสุด:** 2026-04-23  
 **ทดสอบด้วย:** Aspose.HTML for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

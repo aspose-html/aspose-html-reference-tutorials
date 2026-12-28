@@ -60,10 +60,6 @@ title: Python으로 EPUB에서 텍스트 가져오기 – 완전 가이드
 url: /ko/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 EPUB에서 텍스트 가져오기 – 완전 가이드
 
 부피가 큰 리더를 열지 않고 **EPUB 파일을 읽는 방법**이 궁금하셨나요? 첫 번째 챕터를 분석용으로 추출하거나, **EPUB을 텍스트로 변환**해서 빠르게 검색하고 싶을 수도 있습니다. 어떤 경우든, 여기서 정답을 찾으실 수 있습니다. 이번 튜토리얼에서는 몇 줄의 Python 코드만으로 **EPUB에서 텍스트를 가져오는** 방법을 보여드리고, 각 단계의 이유를 설명해 어떤 책에도 적용할 수 있도록 하겠습니다.
@@ -259,8 +255,3 @@ A: 아닙니다. `zipfile` + 수동 HTML 파싱, 혹은 고수준 API를 제공�
 - [Java로 Aspose.HTML을 사용해 EPUB을 PDF로 변환하는 방법](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Java용 Aspose HTML로 EPUB을 이미지로 변환하기](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java용 Aspose.HTML으로 EPUB을 PDF와 이미지로 변환하기](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

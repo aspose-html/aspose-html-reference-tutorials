@@ -22,10 +22,6 @@ title: Vytvořte PNG z HTML v C# – Kompletní programovací průvodce
 url: /cs/net/generate-jpg-and-png-images/create-png-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z HTML v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit PNG z HTML**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Ve světě .NET je dnes nejspolehlivější způsob použít Aspose.HTML, který vám umožní **renderovat HTML do PNG** pomocí několika řádků kódu.  
@@ -203,8 +199,3 @@ class Program
 ```
 
 Spusťte program a uvidíte zprávu v konzoli potvrzující vytvoření souboru. Otevřete `output.png` a ověřte tučný text — voilà, právě jste **uložili HTML jako PNG**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

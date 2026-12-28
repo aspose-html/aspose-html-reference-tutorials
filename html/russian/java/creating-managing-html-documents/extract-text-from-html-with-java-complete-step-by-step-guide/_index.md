@@ -22,13 +22,6 @@ title: Извлечение текста из HTML с помощью Java – �
 url: /ru/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из HTML – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **извлечь текст из HTML**, но вы не знали, какой API выбрать? Вы не одиноки. Многие разработчики на Java смотрят на огромный `<div>` и задаются вопросом, как получить только читаемые слова, особенно когда документ разбит на страницы.  
@@ -207,8 +200,3 @@ A: Не особо, но чрезвычайно большие страницы 
 Попробуйте его, настройте параметры и позвольте отрендеренному тексту попасть в ваш следующий крупный проект.  
 
 Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

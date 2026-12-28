@@ -25,10 +25,6 @@ title: Criar texto em canvas – Guia completo para renderizar texto em imagens
 url: /pt/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar texto em canvas – Guia Completo de Renderização
 
 Já precisou **criar texto em canvas** mas não sabia como obter glifos nítidos em todas as plataformas? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando o texto fica borrado no Linux, especialmente ao converter HTML em imagem.  
@@ -229,8 +225,3 @@ Se você encontrou alguma peculiaridade ou tem ideias para extensões, deixe um 
 ---  
 
 *Imagem ilustrando um canvas com texto nítido (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

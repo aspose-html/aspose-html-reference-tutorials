@@ -22,10 +22,6 @@ title: Vytvořte PDF z HTML pomocí Aspose – průvodce krok za krokem
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML pomocí Aspose – Kompletní průvodce
 
 Potřebujete **vytvořit PDF z HTML**, ale nejste si jisti, jak na‑letě stylovat obsah? V tomto tutoriálu vám ukážeme, jak **načíst HTML ze řetězce**, **přidat atribut style** a poté **převést HTML do PDF** pomocí Aspose.HTML pro .NET. Ať už vytváříte generátor faktur nebo dynamický engine pro reporty, přístup funguje stejným způsobem — žádné externí služby, jen čistý kód.
@@ -197,8 +193,3 @@ Každé z těchto témat staví na základních konceptech, které jsme probrali
 ---
 
 *Šťastné programování! Pokud narazíte na potíže, zanechte komentář níže nebo si prostudujte dokumentaci Aspose.HTML pro podrobnější informace o API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

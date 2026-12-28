@@ -24,10 +24,6 @@ title: Cara Mengaktifkan Antialiasing Saat Merender HTML ke PNG dalam C#
 url: /id/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Antialiasing Saat Merender HTML ke PNG dalam C#
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan antialiasing** saat Anda mengubah halaman web menjadi bitmap? Ini sering menjadi kendala bagi siapa pun yang mencoba menghasilkan tangkapan layar yang tajam dari HTML di Linux atau Windows. Dalam panduan ini kami akan membahas contoh lengkap yang siap dijalankan yang merender HTML ke PNG dengan tepi halus dan hinting teks menggunakan pustaka Aspose.HTML.
@@ -168,8 +164,3 @@ Setelah menjalankan program Anda harus melihat berkas bernama `hinted.png` di fo
 Kami telah membahas **how to enable antialiasing** saat merender HTML ke PNG dalam C#, mendemonstrasikan **render html to png**, menunjukkan cara **add paragraph to html**, dan menelusuri **create html document c#** menggunakan Aspose.HTML. Contoh lengkap yang dapat dijalankan membuktikan bahwa Anda dapat menghasilkan gambar berkualitas tinggi dengan hanya beberapa baris kode, dan tip tambahan menangani jebakan umum yang mungkin Anda temui di berbagai platform.
 
 Siap untuk langkah berikutnya? Coba ganti paragraf dengan tabel kompleks, bereksperimen dengan grafik SVG, atau tingkatkan DPI untuk output siap cetak. Pola yang sama berlaku—buat dokumen, konfigurasikan rendering
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

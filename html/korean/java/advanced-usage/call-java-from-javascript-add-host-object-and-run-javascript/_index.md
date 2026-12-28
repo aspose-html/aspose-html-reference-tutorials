@@ -50,10 +50,6 @@ title: javascript에서 java 호출 – host object 추가 및 java에서 javasc
 url: /ko/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 호출 – 호스트 객체 추가 및 Java에서 JavaScript 실행
 
 Java 애플리케이션 내부에서 **call java from javascript**가 필요했던 적이 있나요? 동적 HTML 보고서 엔진을 구축하고 있거나, 제어하는 스크립트에 Java 로거를 노출하고 싶을 수도 있습니다. 이 튜토리얼에서는 호스트 객체를 추가하고, Java에서 JavaScript를 실행하며, **log from JavaScript**를 통해 JVM에 로그를 남기는 방법을 Aspose.HTML와 함께 정확히 보여드립니다.
@@ -314,9 +310,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Java에서 스크립트 실행 활성화 – 완전 Aspose HTML 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java에서 JavaScript 실행 – Js 실행 전체 가이드](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [JavaScript 샌드박스 구현 – 완전 Aspose HTML 가이드](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

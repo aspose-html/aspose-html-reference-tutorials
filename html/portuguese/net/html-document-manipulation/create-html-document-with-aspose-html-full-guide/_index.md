@@ -47,10 +47,6 @@ title: Criar documento HTML com Aspose.HTML – Guia completo
 url: /pt/net/html-document-manipulation/create-html-document-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento HTML com Aspose.HTML – Guia Completo
 
 Já precisou **criar um documento HTML** a partir de código C# e se perguntou por que os exemplos sempre parecem meio incompletos? Você não está sozinho. Neste guia vamos percorrer uma solução limpa, de ponta a ponta, que mostra exatamente **como estilizar texto**, como **anexar elemento ao body**, e como **definir a fonte do parágrafo** usando Aspose.HTML. Ao final, você terá um trecho pronto‑para‑executar que pode ser inserido em qualquer projeto .NET.
@@ -237,14 +233,8 @@ Experimente, e você perceberá rapidamente quão flexível o Aspose.HTML é par
 
 Bom código! 🚀
 
-
 ## O que você deve aprender a seguir?
 
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

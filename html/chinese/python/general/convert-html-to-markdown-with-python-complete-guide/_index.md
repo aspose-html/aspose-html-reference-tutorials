@@ -67,10 +67,6 @@ title: 使用 Python 将 HTML 转换为 Markdown – 完整指南
 url: /zh/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 将 HTML 转换为 Markdown – 完整指南
 
 是否曾需要**将 HTML 转换为 markdown**，但不确定哪个 Python 库能提供干净、兼容 GitLab 的输出？你并不孤单。在许多项目中——文档生成器、静态站点流水线或自动化报告——从现有 HTML 获取可靠的 markdown 是日常工作。
@@ -309,8 +305,3 @@ python convert_html_to_md.py YOUR_DIRECTORY/input.html YOUR_DIRECTORY/output.md
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan szerkeszd az SVG-t – Teljes Python útmutató kezdőknek
 url: /hu/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszünk SVG‑t – Teljes Python útmutató kezdőknek
 
 Gondolkodtál már azon, **hogyan szerkesszünk SVG‑t** grafikus szerkesztő megnyitása nélkül? Lehet, hogy egy ikont kell gyorsan átszínezni, vagy egy marketingkampányhoz testreszabott logók egy csomagját kell előállítani. A jó hír, hogy mindezt – s még sok mást – közvetlenül Pythonból megteheted. Ebben az útmutatóban végigvezetünk egy SVG betöltésén, a kitöltő színének megváltoztatásán, és bemutatunk néhány extra trükköt a robusztus python SVG manipulációhoz.
@@ -280,8 +276,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Generování HTML výstupu pomocí Aspose.HTML – Kompletní průvodce C
 url: /cs/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování HTML výstupu pomocí Aspose.HTML – Kompletní průvodce v C#  
 
 Už jste se někdy zamysleli, jak **generovat HTML výstup** ze šablony, aniž byste se dotkli souborového systému? Nejste v tom sami. V mnoha server‑side scénářích potřebujete HTML jako stream — možná pro jeho zabalení do zipu, odeslání přes HTTP nebo vložení do jiného dokumentu.  
@@ -236,8 +232,3 @@ Další kroky mohou zahrnovat:
 * **Streamování výsledku do ASP.NET Core endpointu** pro on‑the‑fly konverzi do PDF.  
 
 Vyzkoušejte je a rychle uvidíte, jak flexibilní je renderovací engine Aspose.HTML. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

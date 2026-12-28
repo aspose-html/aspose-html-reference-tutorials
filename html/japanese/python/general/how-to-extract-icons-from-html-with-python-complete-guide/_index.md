@@ -44,10 +44,6 @@ title: PythonでHTMLからアイコンを抽出する方法 – 完全ガイド
 url: /ja/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLからアイコンを抽出する方法 – 完全ガイド
 
 ブラウザを開かずにウェブページから **アイコンを抽出する方法** を考えたことはありませんか？サイトカタログやSEO監査ツールを作っているか、タブに表示される小さなファビコンが気になるだけかもしれません。良いニュースは、Python数行で実現できることです—SeleniumもヘッドレスChromeも不要で、プレーンテキストのHTMLファイルだけで済みます。
@@ -243,8 +239,3 @@ Pythonを使って任意の静的HTMLから **アイコンを抽出する方法*
 - [JavaでHTMLをクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する方法](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

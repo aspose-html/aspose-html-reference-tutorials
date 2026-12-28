@@ -23,10 +23,6 @@ title: Aspose HTML ile HTML Nasıl Sıkıştırılır – Tam Kılavuz
 url: /tr/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML ile HTML Nasıl Ziplenir – Tam Kılavuz
 
 Her zaman **HTML'i** tüm resimleri, CSS dosyaları ve referans verdiği script'lerle birlikte **zip**lemek zorunda kaldınız mı? Belki çevrim dışı bir yardım sistemi için bir indirme paketi oluşturuyorsunuzdur ya da statik bir siteyi tek bir dosya olarak dağıtmak istiyorsunuzdur. Her iki durumda da **HTML'i zipleme** becerisi .NET geliştiricisinin araç kutusunda kullanışlı bir yetenektir.
@@ -245,8 +241,3 @@ Aspose.HTML, **özel bir kaynak işleyici** ve .NET `ZipArchive` sınıfını ku
 Artık statik siteler için zip paketleri oluşturabilir, dokümantasyon paketleri dışa aktarabilir ya da çevrim dışı yedeklemeleri otomatikleştirebilirsiniz—hepsi sadece birkaç C# satırıyla.
 
 Paylaşmak istediğiniz bir yaklaşım var mı? Yorum bırakın ve kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: CSS tulajdonság értékének lekérése Java-ban – Teljes útmutató a
 url: /hu/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS tulajdonság érték lekérése Java-ban – Teljes útmutató az Aspose.HTML segítségével
 
 Valaha szükséged volt **get CSS property value** Java-ban, de nem tudtad, melyik API-t használd? Nem vagy egyedül. Akár web‑scrapert, PDF renderelőt vagy UI teszt keretrendszert építesz, egy számított stílus, például az elem szélességének lekérése sok találgatást spórolhat meg. Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **get element width java**, hogyan olvassuk a CSS tulajdonságokat, és hogyan dolgozzunk a számított stílus objektummal az Aspose.HTML segítségével.
@@ -286,8 +282,3 @@ Próbáld ki, módosítsd a CSS-t, és nézd meg, hogyan változnak a számok. H
 - [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszünk CSS – Haladó külső CSS szerkesztés az Aspose.HTML for Java-val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [HTML dokumentum létrehozása Java-val belső CSS-sel az Aspose.HTML használatával](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: HTML を Markdown に変換し、Python で Markdown ファイルを保�
 url: /ja/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換し、Python で Markdown ファイルを保存する
 
 HTML を **convert HTML to markdown** する必要がある場合、このガイドでは完全に実行可能なソリューションを示します。外部リソースの処理を有効にする方法と、Python 環境から離れることなく **save markdown file** を行う方法が正確に分かります。ブログの移行、ドキュメントの生成、または静的サイトパイプラインの構築など、以下の手順は **html to markdown python** ワークフロー全体をカバーしています。
@@ -207,8 +203,3 @@ print(html_from_md[:200])
 - [HTML を Markdown に変換 – ステップバイステップ Python ガイド](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Python で HTML を Markdown に変換 – 完全ガイド](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Python で HTML を Markdown に変換 – Aspose.HTML で HTML を Markdown として保存](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

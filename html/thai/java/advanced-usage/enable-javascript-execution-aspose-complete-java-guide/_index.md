@@ -52,10 +52,6 @@ title: เปิดใช้งานการทำงานของ JavaScrip
 url: /th/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานการทำงานของ JavaScript Aspose – คู่มือ Java ฉบับสมบูรณ์
 
 การเปิดใช้งานการทำงานของ JavaScript ใน Aspose มักเป็นส่วนที่ขาดหายไปเมื่อคุณต้องการเรนเดอร์ HTML แบบไดนามิกในสภาพแวดล้อม Java คุณกำลังประสบปัญหาให้สคริปต์ฝั่งไคลเอนต์ทำงานภายใน **Aspose HTML for Java** หรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องย้ายเวิร์กโฟลว์ที่เน้นเว็บไปยังบริการแบ็กเอนด์ ในบทแนะนำนี้เราจะตั้งค่า **sandbox สำหรับ JavaScript**, โหลดหน้าแบบไดนามิก, และดึง markup สุดท้ายออกจาก `HTMLDocument` เมื่อเสร็จสิ้นคุณจะได้ตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสามารถนำไปวางในโปรเจกต์ Maven หรือ Gradle ใดก็ได้
@@ -223,8 +219,3 @@ Happy coding!
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

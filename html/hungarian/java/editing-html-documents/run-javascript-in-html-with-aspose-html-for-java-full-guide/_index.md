@@ -57,10 +57,6 @@ title: JavaScript futtatása HTML-ben az Aspose.HTML for Java segítségével �
 url: /hu/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript futtatása HTML-ben az Aspose.HTML for Java segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **run JavaScript in HTML**-t futtathatsz egy tiszta Java alkalmazásból? Lehet, hogy szerver‑oldali HTML renderert építesz, vagy adatot kell kinyerned egy script által módosított oldal után. Ebben az útmutatóban pontosan ezt mutatjuk be – az Aspose.HTML for Java használatával egy szkript végrehajtásához, query selector Java-hoz és get element text content-hez – mindezt böngésző nélkül.  
@@ -233,8 +229,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML lekérdezése Java-ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [CSS hozzáadása – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

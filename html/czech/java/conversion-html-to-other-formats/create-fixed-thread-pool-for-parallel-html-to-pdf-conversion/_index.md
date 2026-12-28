@@ -23,10 +23,6 @@ title: Vytvořit pevný pool vláken pro paralelní převod HTML na PDF
 url: /cs/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření pevného thread poolu pro paralelní konverzi HTML na PDF
 
 Už jste se někdy zamýšleli, jak **vytvořit pevný thread pool**, který dokáže *převádět HTML na PDF* bez zatížení CPU? Nejste sami – mnoho vývojářů narazí na problém, když potřebují rychle **zpracovat více souborů**. Dobrou zprávou je, že `ExecutorService` v Javě to usnadňuje, zejména ve spojení s Aspose.HTML. V tomto tutoriálu si projdeme nastavením pevného thread poolu, načtením každého HTML souboru, **přidáním odstavce HTML** pro označení zpracování a nakonec **uložením HTML jako PDF**. Na konci budete mít kompletní, připravený příklad, který můžete vložit do libovolného Java projektu.
@@ -206,8 +202,3 @@ Ukázali jsme, jak **vytvořit pevný thread pool** v Javě, a poté jej použí
 Jste připraveni na další krok? Zkuste před konverzí přidat CSS stylopis, nebo experimentujte s různými strategiemi thread‑poolu, jako je `ForkJoinPool`. Základ, který jste zde vytvořili, vám dobře poslouží pro jakoukoli dávkovou úlohu, která potřebuje rychle zpracovat HTML dokumenty.
 
 Pokud vám tento návod přišel užitečný, dejte mu hvězdičku, sdílejte ho s kolegy nebo zanechte komentář s vašimi úpravami. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

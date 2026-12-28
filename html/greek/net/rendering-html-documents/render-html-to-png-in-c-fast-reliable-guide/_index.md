@@ -24,10 +24,6 @@ title: Απόδοση HTML σε PNG σε C# – Γρήγορος, Αξιόπισ
 url: /el/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG – Πλήρης Εγχειρίδιο C#
 
 Ποτέ χρειάστηκε να **αποδώσετε HTML σε PNG** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αποτελέσματα pixel‑perfect; Δεν είστε μόνοι. Πολλοί προγραμματιστές παλεύουν με τη μετατροπή μιας ιστοσελίδας σε στατική εικόνα—ιδιαίτερα όταν χρειάζονται το αποτέλεσμα για αναφορές, μικρογραφίες ή προεπισκοπήσεις email.  
@@ -257,8 +253,3 @@ namespace HtmlToPngDemo
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε εξαγωγή σε JPEG με προσαρμοσμένη συμπίεση, ή πειραματιστείτε με δυναμικές ρυθμίσεις DPI για γραφικά έτοιμα για εκτύπωση. Το ίδιο API κλιμακώνεται σε αυτά τα σενάρια, οπότε είστε έτοιμοι να ενισχύσετε το εργαλείο απόδοσης εικόνας σας.
 
 Καλή προγραμματιστική δουλειά, και οι PNG σας να είναι πάντα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

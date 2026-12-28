@@ -24,10 +24,6 @@ title: HTML képpé renderelése C#‑ban – Teljes lépésről‑lépésre út
 url: /hu/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML megjelenítése képként – Teljes C# útmutató
 
 Valaha is szükséged volt **HTML képpé renderelésére**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok web‑automatizálási vagy jelentéskészítési szituációban egy élő oldalt szeretnél PNG‑ként, JPEG‑ként vagy akár BMP‑ként archiválni. A jó hír, hogy az Aspose.HTML ezt gyerekjátékká teszi, lehetővé téve a **weboldal PNG‑re konvertálását** néhány sor kóddal.
@@ -280,8 +276,3 @@ Van kérdésed a szélhelyzetekkel, licenceléssel vagy teljesítményoptimaliz�
 ---
 
 ![Screenshot of a rendered page showing the result of render html to image](/images/render-html-to-image-example.png "render html to image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

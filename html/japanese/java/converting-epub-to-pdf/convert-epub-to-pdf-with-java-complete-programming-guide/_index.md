@@ -50,10 +50,6 @@ title: JavaでEPUBをPDFに変換 – 完全プログラミングガイド
 url: /ja/java/converting-epub-to-pdf/convert-epub-to-pdf-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で EPUB を PDF に変換する – 完全プログラミングガイド
 
 EPUB を **PDF に変換**したいけど、レイアウトが崩れないライブラリが分からない…という経験はありませんか？一人ではありません。e‑ラーニングプラットフォームを構築する場合でも、デジタル書籍をアーカイブしたいだけの場合でも、EPUB ファイルを印刷可能な PDF に変換するのは一般的なハードルです。このガイドでは、Aspose.HTML を使用して **EPUB から PDF を生成**するハンズオンソリューションを解説し、コマンドラインから同じ変換を実行する方法も紹介します。
@@ -309,14 +305,8 @@ Maven Shade プラグインを使って単一の実行可能 JAR（ターゲッ�
                         <mainClass>com.example.EpubToPdf</
 ```
 
-
 ## 関連チュートリアル
 
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
 - [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

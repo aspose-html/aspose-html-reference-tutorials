@@ -20,10 +20,6 @@ title: احصل على عنوان HTML Java – عرض الصفحة في صند�
 url: /ar/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على عنوان HTML Java – عرض الصفحة في Sandbox مع عرض الشاشة
 
 هل احتجت يوماً إلى **get HTML title java** لكنك لم تكن متأكدًا من كيفية تجنب مفاجآت الشبكة أو العرض غير المتسق؟ لست وحدك. في العديد من مشاريع الأتمتة يكون عنوان الصفحة هو أول قطعة من البيانات تبحث عنها، لكن استخراجها بشكل موثوق قد يكون صداعًا—خاصة عندما تعتمد الصفحة على حجم عرض معين.
@@ -169,8 +165,3 @@ Selenium يتحكم بمتصفح حقيقي، وهو ثقيل وصعب عزل Sa
 جرّبه، عدّل أبعاد الشاشة، وشاهد كيف تتغير العناوين عبر نقاط التوقف. عندما تشعر بالراحة، وسّع النمط لاستخراج أوصاف ميتا، وسوم Open Graph، أو حتى شظايا DOM كاملة. برمجة سعيدة، ولتكن عناوينك دائمًا دقيقة! 
 
 ![مثال ناتج Get HTML title Java](https://example.com/images/get-html-title-java.png "Get HTML title Java – مخرجات الكونسول التي تُظهر العنوان المستخرج")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

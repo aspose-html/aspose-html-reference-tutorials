@@ -67,10 +67,6 @@ title: 在 C# 中将 HTML 渲染为 PDF – 提升 PDF 文本质量
 url: /zh/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PDF – 提升 PDF 文本质量
 
 是否曾经需要**将 HTML 渲染为 PDF**但担心生成的文本模糊？你并不孤单——许多开发者在首次尝试将网页转换为可打印文档时都会遇到这个问题。好消息是，只需进行少量微调，就能通过子像素渲染获得刀锋般锐利的字形，而且整个过程仍然只需一次简洁的 C# 调用。
@@ -246,8 +242,3 @@ namespace HtmlToPdfDemo
 - [创建带样式文本的 HTML 文档并导出为 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

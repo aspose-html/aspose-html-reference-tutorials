@@ -22,10 +22,6 @@ title: Aspose HTML 转 PDF（Java）– 添加页面边距和 PDF/A‑2b
 url: /zh/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML 转 PDF（Java） – 添加页面边距 & PDF/A‑2b
 
 是否曾经需要 **aspose html to pdf**，但又必须保证档案级别的 PDF/A‑2b 合规性以及统一的边距？你并不孤单。许多开发者在将网页内容转换为长期稳定的 PDF 时，都遇到过同样的难题。
@@ -198,8 +194,3 @@ public class ConvertHtmlToPdfA {
 ### 总结
 
 我们已经完整演示了在 Java 中使用 **aspose html to pdf** 实现 **add page margins pdf**、**set pdf page margins** 与 **convert html to pdfa** 的全过程。现在，你拥有可直接运行的代码、对每个设置背后原因的清晰认识，以及一套最佳实践，帮助你的代码保持高质量、符合规范。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

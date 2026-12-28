@@ -76,10 +76,6 @@ url: /hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk EPUB-ot képpé az Aspose.HTML for Java segítségével
 
 Ebben az átfogó útmutatóban megtanulja, hogyan **konvertálja az EPUB-ot képpé** gyorsan és megbízhatóan az Aspose.HTML for Java segítségével. Akár bélyegkép előnézetekre, borítóképre vagy teljes oldalas pillanatképekre van szüksége egy webportálhoz, az alábbi lépések teljes irányítást adnak a kimeneti formátum, a DPI és a kötegelt feldolgozás felett – mindezt tisztán Java kódból.
@@ -194,11 +190,3 @@ Most már egy világos, termelésre kész módszerrel rendelkezik a **convert ep
 - [Hogyan konvertáljunk EPUB-ot PDF-re Java-val – Aspose.HTML használatával](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [EPUB konvertálása magas minőségű TIFF-re az Aspose.HTML for Java segítségével](/html/java/converting-epub-to-pdf/convert-epub-to-tiff/)
 - [Hogyan konvertáljunk EPUB-ot XPS-re kötegelt módon az Aspose.HTML for Java segítségével](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

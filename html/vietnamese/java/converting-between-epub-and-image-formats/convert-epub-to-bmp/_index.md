@@ -68,10 +68,6 @@ url: /vi/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt DPI khi chuyển EPUB sang BMP một cách hiệu quả bằng Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -213,11 +209,3 @@ Việc đặt DPI khi chuyển **epub sang bmp** rất đơn giản với Aspose
 - [Chuyển EPUB sang Hình ảnh bằng Aspose.HTML cho Java – Đặt Kích thước Trang Tùy chỉnh](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose HTML Chuyển EPUB sang PNG trong Java – Hướng dẫn Từng bước](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [Cách Chuyển EPUB sang Hình ảnh TIFF với Aspose.HTML cho Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

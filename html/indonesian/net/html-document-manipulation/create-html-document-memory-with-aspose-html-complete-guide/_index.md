@@ -30,10 +30,6 @@ title: Buat Memori Dokumen HTML dengan Aspose.HTML – Panduan Lengkap
 url: /id/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Memori Dokumen HTML dengan Aspose.HTML – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana **membuat memori dokumen HTML** di C# tanpa menyentuh sistem file? Anda tidak sendirian. Banyak pengembang perlu menghasilkan HTML secara langsung, menyesuaikan sumber daya, dan kemudian mengirim semuanya sebagai stream—sempurna untuk API web, badan email, atau pipeline pemrosesan in‑memory.  
@@ -198,8 +194,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Stream Provider di .NET dengan Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider di .NET dengan Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

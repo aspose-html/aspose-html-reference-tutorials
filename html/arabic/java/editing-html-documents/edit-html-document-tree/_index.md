@@ -9,10 +9,6 @@ url: /ar/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java
 
 ## المقدمة
@@ -171,10 +167,3 @@ Aspose.HTML للـ Java هي مكتبة تتيح للمطورين إنشاء، �
 **آخر تحديث:** 2026-02-12  
 **تم الاختبار مع:** Aspose.HTML للـ Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

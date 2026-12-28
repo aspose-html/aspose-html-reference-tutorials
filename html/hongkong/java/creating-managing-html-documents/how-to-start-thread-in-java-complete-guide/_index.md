@@ -29,10 +29,6 @@ title: 如何在 Java 中啟動執行緒 – 完整指南
 url: /zh-hant/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中啟動執行緒 – 完整指南
 
 有沒有想過 **how to start thread** 在 Java 中該怎麼做，卻不想被大量樣板程式碼淹沒？你並不是唯一有此困惑的人。無論你是在打造網路爬蟲、UI 更新器，或只是需要將繁重的計算交給背景執行，掌握執行緒的建立都是每位 Java 開發者必備的技能。
@@ -237,8 +233,3 @@ Worker-2: 2567
 - [固定執行緒池 Java – 使用 ExecutorService 並行 HTML 清理](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [如何將 HTML 轉換為 PDF Java – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

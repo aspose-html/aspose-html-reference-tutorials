@@ -30,10 +30,6 @@ title: تشغيل جافا سكريبت في جافا باستخدام Aspose.HT
 url: /ar/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ JavaScript في Java – دليل شامل
 
 هل تساءلت يومًا كيف **execute JavaScript in Java** دون الانتقال إلى المتصفح؟ لست وحدك. يواجه العديد من مطوري Java عقبة عندما يحتاجون إلى تشغيل سكريبتات الجانب العميل—مثل ملء نموذج ديناميكياً أو قراءة قيم لا يمكن حسابها إلا بواسطة JavaScript.  
@@ -259,8 +255,3 @@ Result after JS: Hello from JavaScript!
 - [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [كيفية تحرير شجرة مستند HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [كيفية تحرير HTML باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

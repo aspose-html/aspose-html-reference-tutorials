@@ -64,10 +64,6 @@ title: 如何將 HTML 匯出為 Markdown – 步驟指南
 url: /zh-hant/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 HTML 匯出為 Markdown – 完整 Python 教學
 
 有沒有想過 **how to export html** 成為乾淨、易讀的 Markdown 檔案？也許你有一個遺留的網站，裡面充斥著 `<a>` 標籤和段落區塊，而你需要將這些內容搬移到 static‑site generator。你並不孤單——許多開發者在遷移內容時都會碰到這個問題。
@@ -261,8 +257,3 @@ A: 不會。內嵌樣式會被移除，因為 Markdown 本身沒有原生樣式�
 - [使用 Aspose.HTML 在 .NET 中將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

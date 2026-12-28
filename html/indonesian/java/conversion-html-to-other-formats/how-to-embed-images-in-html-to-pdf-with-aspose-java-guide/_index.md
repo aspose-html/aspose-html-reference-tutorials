@@ -24,10 +24,6 @@ title: Cara menyisipkan gambar dalam HTML ke PDF dengan Aspose – Panduan Java
 url: /id/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyisipkan gambar dalam HTML ke PDF dengan panduan Aspose – Java
 
 Pernah bertanya-tanya **bagaimana cara menyisipkan gambar** saat Anda mengonversi HTML ke PDF di Java? Anda bukan satu-satunya. Banyak pengembang mengalami masalah ketika HTML mereka merujuk ke gambar yang berada di dalam JAR atau di server pribadi, dan konversinya berakhir dengan placeholder kosong. Kabar baiknya? Aspose HTML untuk Java memungkinkan Anda memasang **custom resource handler** sehingga setiap gambar, CSS, atau skrip dapat diselesaikan tepat seperti yang Anda butuhkan.
@@ -273,8 +269,3 @@ Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda rancang!
 ---  
 
 ![contoh cara menyisipkan gambar](placeholder.png "cara menyisipkan gambar dalam konversi PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

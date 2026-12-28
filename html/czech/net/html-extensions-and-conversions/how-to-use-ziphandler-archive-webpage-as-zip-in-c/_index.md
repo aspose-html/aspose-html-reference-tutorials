@@ -55,10 +55,6 @@ title: Jak používat ZipHandler – archivovat webovou stránku jako ZIP v C#
 url: /cs/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat ZipHandler – archivovat webovou stránku jako ZIP v C#
 
 Už jste se někdy zamysleli **jak používat ZipHandler** k uložení celé webové stránky do úhledného ZIP souboru? Nejste v tom sami. Ať už vytváříte nástroj pro zálohování, službu pro cachování obsahu, nebo jen potřebujete rychlý způsob, jak stáhnout stránku pro offline čtení, zvládnutí tohoto vzoru vám může ušetřit hodiny ruční práce.
@@ -243,8 +239,3 @@ Chcete jít dál? Zkuste přidat konverzi do PDF, kompresi obrázků před archi
 - [Jak zipovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

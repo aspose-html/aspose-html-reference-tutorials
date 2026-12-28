@@ -25,10 +25,6 @@ title: Convertir EPUB en PDF avec des polices intégrées en Java
 url: /fr/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir EPUB en PDF avec polices intégrées en Java
 
 Vous avez déjà eu besoin de **convertir EPUB en PDF** mais vous craigniez que le fichier résultant perde sa belle typographie ? Vous n'êtes pas seul. De nombreux développeurs rencontrent ce problème lorsque le PDF revient à des polices génériques, gâchant l'expérience de lecture.  
@@ -203,8 +199,3 @@ Expérimentez avec les options ci‑dessus, et vous deviendrez rapidement à l�
 Nous avons parcouru un exemple complet et exécutable qui **convertit EPUB en PDF** tout en **intégrant les polices dans le PDF**, **comment intégrer des polices PDF**, **sous‑ensemble de polices dans le PDF**, et **activer l’intégration des polices PDF**—le tout avec seulement quelques lignes de code Java. La leçon principale ? Activez `setEmbedFonts` et `setSubsetFonts` pour préserver la typographie et garder des tailles de fichier raisonnables.  
 
 Testez-le avec vos propres EPUB, ajustez les options de conversion, et vous disposerez d’un pipeline robuste pour livrer des PDF magnifiquement rendus à chaque fois. Des questions ou un EPUB récalcitrant ? Laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

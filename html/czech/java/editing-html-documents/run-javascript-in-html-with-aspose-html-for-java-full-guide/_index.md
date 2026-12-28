@@ -55,10 +55,6 @@ title: Spusťte JavaScript v HTML pomocí Aspose.HTML pro Javu – Kompletní pr
 url: /cs/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte JavaScript v HTML s Aspose.HTML pro Java – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **spustit JavaScript v HTML** z čisté Java aplikace? Možná vytváříte server‑side HTML renderer, nebo potřebujete získat data po tom, co skript upraví stránku. V tomto tutoriálu vám přesně ukážeme—jak pomocí Aspose.HTML pro Java spustit skript, query selector Java a získat textový obsah elementu—bez jakéhokoli prohlížeče.  
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dotazovat HTML v Java – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak upravit HTML pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

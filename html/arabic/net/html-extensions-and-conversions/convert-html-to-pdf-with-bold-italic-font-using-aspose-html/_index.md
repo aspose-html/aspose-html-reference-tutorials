@@ -58,10 +58,6 @@ title: تحويل HTML إلى PDF بخط عريض ومائل باستخدام As
 url: /ar/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF مع خط عريض‑مائل باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PDF** وتريد أن يحافظ الناتج على النص العريض والمائل، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.HTML. ستتعلم كيفية *حفظ HTML كـ PDF* مع تكوين خيارات العرض للحصول على صور ناعمة ونص واضح.
@@ -235,8 +231,3 @@ class Program
 - [تحويل HTML إلى PDF في Java – دليل كامل مع تضمين الخطوط](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [تحويل HTML إلى PDF في Java – تعيين حجم صفحة PDF، الدقة، وحفظ HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [كيفية استخدام Aspose – تحويل HTML إلى PDF دفعةً في Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

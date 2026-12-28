@@ -37,10 +37,6 @@ title: Créer des options de gestion des ressources pour charger de grandes page
 url: /fr/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des options de gestion des ressources pour charger de grandes pages HTML
 
 Si vous devez **créer des options de gestion des ressources** pour un fichier HTML massif, ce guide vous montre exactement comment les configurer puis **charger le contenu d’une grande page HTML** en toute sécurité. Les grandes pages contiennent souvent des scripts, images ou ressources externes profondément imbriqués qui peuvent amener un analyseur à récursiver indéfiniment. En limitant la profondeur de chargement automatique, vous maintenez une utilisation de la mémoire prévisible et évitez les dépassements de temps.
@@ -188,8 +184,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment rendre du HTML – Guide complet avec gestionnaire de ressources personnalisé](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Gestionnaire de ressources personnalisé dans Aspose HTML – Guide d’enregistrement vers un flux](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

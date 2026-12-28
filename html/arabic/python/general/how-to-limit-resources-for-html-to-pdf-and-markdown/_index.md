@@ -35,10 +35,6 @@ title: كيفية تقييد الموارد لتحويل HTML إلى PDF وMarkd
 url: /ar/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حدود الموارد لتحويل HTML إلى PDF وMarkdown
 
 إذا كنت بحاجة إلى **how to limit resources** أثناء تحويل HTML على نطاق واسع، يوضح لك هذا الدليل الحل الكامل. من خلال تكوين خيارات معالجة الموارد، يمكنك منع جلب الموارد الخارجية بعمق، الحفاظ على استهلاك الذاكرة منخفضًا، ولا يزال بإمكانك الحصول على مخرجات PDF وMarkdown دقيقة.
@@ -186,8 +182,3 @@ else:
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [كيفية تحويل HTML إلى MHTML باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

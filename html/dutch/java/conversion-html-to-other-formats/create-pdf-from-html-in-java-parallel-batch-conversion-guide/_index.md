@@ -23,10 +23,6 @@ title: PDF maken van HTML in Java – Gids voor parallelle batchconversie
 url: /nl/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PDF van HTML – Parallelle Batchconversie met Java
 
 Heb je ooit **PDF maken van HTML** nodig gehad, maar zat je vast met het handmatig behandelen van tientallen bestanden één voor één? Je bent niet de enige. In veel projecten—factuurgeneratoren, statische site-archiveringsprogramma's of geautomatiseerde rapportpijplijnen—het omzetten van een stapel HTML‑pagina's naar PDF's is een dagelijkse klus.  
@@ -231,8 +227,3 @@ Onthoud dat de kernideeën—**html naar pdf converteren**, **hoe je een threadp
 Klaar voor de volgende stap? Probeer aangepaste `PdfSaveOptions` toe te voegen, experimenteer met dynamisch map‑scannen, of integreer deze code in een Spring Boot‑microservice die HTML‑uploads via REST accepteert. De mogelijkheden zijn eindeloos, en nu heb je een solide basis om op voort te bouwen.
 
 Veel plezier met coderen, en moge je PDF's altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

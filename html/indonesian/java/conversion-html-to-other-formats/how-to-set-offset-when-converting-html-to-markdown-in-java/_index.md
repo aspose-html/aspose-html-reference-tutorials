@@ -22,10 +22,6 @@ title: Cara Mengatur Offset Saat Mengonversi HTML ke Markdown di Java
 url: /id/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Offset Saat Mengonversi HTML ke Markdown di Java
 
 Pernah bertanya-tanya **bagaimana cara mengatur offset** sehingga judul Anda sejajar dengan tepat setelah Anda *mengonversi HTML ke markdown*? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika Markdown yang dihasilkan dimulai dengan `#` alih-alih `##`, terutama ketika HTML sumber sudah menggunakan judul tingkat atas. Dalam tutorial ini kami akan membahas seluruh proses—memuat file HTML, menyesuaikan offset level judul, mengonversinya, dan akhirnya **menyimpan file markdown**.
@@ -178,8 +174,3 @@ Setiap topik ini secara alami memperluas alur kerja *html to markdown java* dan 
 ### TL;DR
 
 Kami membahas **bagaimana cara mengatur offset** menggunakan `MarkdownSaveOptions`, mendemonstrasikan contoh lengkap *convert html to markdown*, dan menunjukkan cara **menyimpan file markdown** dengan aman. Dengan langkah‑langkah ini Anda dapat dengan andal mengubah konten HTML menjadi Markdown yang bersih dan sadar hierarki langsung dari Java. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

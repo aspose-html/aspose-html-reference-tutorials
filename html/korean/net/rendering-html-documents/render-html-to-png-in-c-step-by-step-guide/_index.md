@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링하기 – 단계별 가이드
 url: /ko/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링하기 – 완전 프로그래밍 워크스루
 
 HTML을 PNG로 **렌더링**해야 하는데 어떤 라이브러리가 픽셀 단위까지 정확한 결과를 제공할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 웹‑투‑이미지 파이프라인에서 개발자들은 폰트 누락, 흐릿한 텍스트, 혹은 “HTML을 먼저 디스크에 쓰지 않고 어떻게 캡처할까?” 같은 문제에 부딪히곤 합니다.  
@@ -257,8 +253,3 @@ Rendered image saved.
 - **PDF 변환:** PNG 대신 `PdfRenderer`를 사용하면 **HTML을 PDF로 변환**할 수 있습니다.  
 
 다양한 렌더링 옵션을 실험해보고, 출력 포맷을 바꾸거나 코드를 웹 API에 연결해 실시간 이미지 반환 서비스를 만들어 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요 – 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

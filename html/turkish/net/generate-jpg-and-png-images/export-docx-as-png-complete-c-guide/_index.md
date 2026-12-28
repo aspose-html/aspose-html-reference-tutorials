@@ -24,10 +24,6 @@ title: docx'i png olarak dışa aktar – Tam C# Rehberi
 url: /tr/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export docx as png – Tam C# Kılavuzu
 
 Hiç **export docx as png** yapmak zorunda kaldınız mı ama hangi API çağrısını kullanacağınızdan emin değildiniz? Yalnız değilsiniz—birçok geliştirici, bir Word dosyasının küçük resim, e-posta önizlemesi veya arşivleme için hızlı bir anlık görüntüsüne ihtiyaç duyduğunda bu engelle karşılaşıyor.  
@@ -233,8 +229,3 @@ Deneyin, boyutları veya DPI'yi ayarlayın ve herhangi bir senaryo için **conve
 
 *Görsel örnek (sadece gösterim amaçlı):*  
 ![Export docx as png örneği](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

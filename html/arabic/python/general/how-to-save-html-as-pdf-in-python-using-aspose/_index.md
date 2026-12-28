@@ -55,10 +55,6 @@ title: كيفية حفظ HTML كملف PDF في بايثون باستخدام As
 url: /ar/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML كملف PDF في بايثون باستخدام Aspose
 
 إذا كنت بحاجة إلى **حفظ HTML كملف PDF** بسرعة، فإن Aspose.HTML للبايثون يوفر واجهة برمجة تطبيقات بسيطة بسطر واحد. سواء كنت تبني خدمة تقارير أو تحتاج إلى أرشفة صفحات الويب، يوضح لك هذا الدليل بالضبط كيفية تحويل HTML إلى PDF بأسلوب بايثون وكيفية التعامل مع المستندات الكبيرة دون نفاد الذاكرة.
@@ -262,8 +258,3 @@ print(f"Conversion complete: '{OUTPUT_PATH}' has been created.")
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

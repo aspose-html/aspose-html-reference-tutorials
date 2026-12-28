@@ -22,10 +22,6 @@ title: 在 C# 中將 HTML 轉存為 PDF – 完整字體指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 另存為 PDF – 完整指南與字體支援
 
 是否曾需要在 C# 應用程式中 **將 HTML 另存為 PDF**，卻不確定該選哪個函式庫？你並不孤單。許多開發者在想要直接從網頁內容產生發票、報表或可列印收據時，都會碰到這個問題。  
@@ -267,8 +263,3 @@ pdfRenderOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 - 將此工作流程整合至 ASP.NET Core API，讓你的 Web 服務即時回傳 PDF。  
 
 對於特殊情況有疑問或需要協助微調渲染流程？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

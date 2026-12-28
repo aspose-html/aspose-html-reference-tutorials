@@ -52,10 +52,6 @@ title: Gọi java từ javascript – thêm host object và chạy javascript tr
 url: /vi/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gọi java từ javascript – thêm đối tượng host và chạy javascript trong java
 
 Bạn đã bao giờ cần **gọi java từ javascript** trong một ứng dụng Java chưa? Có thể bạn đang xây dựng một công cụ báo cáo HTML động hoặc bạn chỉ muốn cung cấp một logger Java cho một script mà bạn kiểm soát. Trong hướng dẫn này, bạn sẽ thấy cách thêm một đối tượng host, chạy JavaScript trong Java, và thậm chí **ghi log từ JavaScript** trở lại JVM — tất cả với Aspose.HTML.
@@ -314,11 +310,6 @@ Hãy thử, tùy chỉnh các lớp `Logger` hoặc `Utils`, và xem bạn có t
 **Tested With:** Aspose.HTML for Java 23.10  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -332,11 +323,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Kích hoạt thực thi script trong Java – Hướng dẫn đầy đủ Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Thực thi Javascript trong Java – Hướng dẫn đầy đủ để chạy Js từ](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Cách tạo sandbox cho Javascript – Hướng dẫn đầy đủ Aspose HTML](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hoe JavaScript in Java uit te voeren – volledige gids
 url: /nl/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JavaScript in Java uit te voeren – volledige gids
 
 Als je **JavaScript in Java** wilt uitvoeren zonder een volledige browser te starten, ben je hier op het juiste adres. Server‑side HTML‑manipulatie, dynamische e‑mailgeneratie en geautomatiseerd testen vereisen vaak JavaScript‑executie binnen een Java‑proces. Deze tutorial leidt je door het maken van een HTML‑document in Java‑stijl, het koppelen van een lichtgewicht script‑engine, het uitvoeren van een fragment dat **modify html java**, en uiteindelijk het ophalen van het **get outer html java**‑resultaat voor verder gebruik.
@@ -356,11 +352,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

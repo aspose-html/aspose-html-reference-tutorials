@@ -46,10 +46,6 @@ title: Come esportare HTML con Aspose.HTML in Python
 url: /it/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare html – Guida completa Python
 
 Ti sei mai chiesto **come esportare html** da una pagina web in un PDF ordinato, un PNG nitido o persino in Markdown di testo semplice? Non sei l'unico. In molti progetti la necessità di trasformare un report HTML dinamico in un documento condivisibile compare più velocemente di quanto tu possa dire “render”. Fortunatamente, la libreria Aspose.HTML per Python rende tutto questo un gioco da ragazzi.
@@ -263,8 +259,3 @@ Provalo, modifica le opzioni per adattarle alle esigenze del tuo progetto, e sco
 - [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

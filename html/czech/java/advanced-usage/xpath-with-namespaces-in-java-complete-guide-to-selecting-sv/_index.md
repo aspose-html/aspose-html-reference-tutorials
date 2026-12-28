@@ -32,10 +32,6 @@ title: XPath s jmennými prostory v Javě – Kompletní průvodce výběrem SVG
 url: /cs/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath s jmennými prostory v Javě – Kompletní průvodce výběrem SVG prvků
 
 Už jste se někdy zamýšleli, jak použít **xpath with namespaces**, když váš HTML obsahuje vložené SVG? Nejste v tom jediní. V mnoha reálných projektech—například dashboardy, které vkládají grafy, nebo web‑scrapery, které potřebují vektorová data—není stačí jen dotazovat DOM, protože SVG prvky žijí v samostatném XML jmenném prostoru. Dobrá zpráva? S několika řádky Javy můžete zaregistrovat SVG jmenný prostor, spustit XPath výraz a získat každý `<svg:path>`, který potřebujete.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Zpracovat události načtení dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

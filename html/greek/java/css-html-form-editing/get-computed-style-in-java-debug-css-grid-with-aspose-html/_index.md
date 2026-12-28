@@ -65,10 +65,6 @@ title: Απόκτηση Υπολογισμένου Στυλ σε Java – Εντ
 url: /el/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση Υπολογισμένου Στυλ σε Java – Εντοπισμός σφαλμάτων CSS Grid με Aspose.HTML
 
 Έχετε χρειαστεί ποτέ να **get computed style** ενός στοιχείου CSS Grid ενώ εντοπίζετε σφάλματα σε μια διάταξη; Είναι ένα κοινό πρόβλημα—ιδιαίτερα όταν τα εργαλεία προγραμματιστών του προγράμματος περιήγησης δεν αρκούν για αυτοματοποιημένους ελέγχους. Σε αυτό το tutorial θα δείξουμε πώς να φορτώσετε ένα έγγραφο HTML, να ανακτήσετε ένα στοιχείο με το ID του, και τελικά να εμφανίσετε τις γραμμές του πλέγματος, τα κενά και τις θέσεις στην κονσόλα σας.
@@ -275,8 +271,3 @@ A: Η Aspose.HTML αυτόματα επιλύει σχετικές URL όσο ε
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

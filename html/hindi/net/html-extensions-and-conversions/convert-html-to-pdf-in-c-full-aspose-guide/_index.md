@@ -24,10 +24,6 @@ title: C# में HTML को PDF में बदलें – पूर्�
 url: /hi/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-full-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PDF में बदलें – पूर्ण Aspose गाइड
 
 क्या आप कभी सोचते थे कि **HTML को PDF में कैसे बदलें** बिना गड़बड़ लाइब्रेरीज़ या बाहरी सेवाओं से जूझे? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें एक डायनामिक HTML फ़ाइल को साफ़, प्रिंट करने योग्य PDF में बदलना होता है—विशेषकर जब डिज़ाइन कस्टम फ़ॉन्ट्स या बोल्ड + इटैलिक जैसी संयुक्त शैलियों पर निर्भर करता है।
@@ -180,8 +176,3 @@ using (var pdfDevice = new PdfDevice(outputPath))
 - संसाधनों को हल करने में मदद के लिए `htmlDoc.BaseUrl = new Uri(Path.GetDirectoryName(htmlPath));` सेट करें।  
 - DPI या पेज मार्जिन समायोजित करने के लिए `PdfRenderingOptions` का उपयोग करें।  
 - यदि आपका HTML स्क्रिप्ट‑जनित सामग्री पर निर्भर करता है तो `htmlDoc.IsJavaScriptEnabled = true` सक्षम करें (सावधानी से उपयोग करें)।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

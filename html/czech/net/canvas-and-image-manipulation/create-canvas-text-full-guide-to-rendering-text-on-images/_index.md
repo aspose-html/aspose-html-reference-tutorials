@@ -24,10 +24,6 @@ title: Vytvoření textu na plátně – Kompletní průvodce renderováním tex
 url: /cs/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření textu na plátně – Kompletní průvodce renderováním
 
 Vždy jste potřebovali **vytvořit text na plátně**, ale nebyli jste si jisti, jak získat ostré glyfy na každé platformě? Nejste v tom sami. Mnoho vývojářů narazilo na problém, když jejich text vypadá rozmazaně na Linuxu, zejména při převodu HTML na obrázek.  
@@ -224,8 +220,3 @@ Pokud jste narazili na nějaké problémy nebo máte nápady na rozšíření, z
 ---  
 
 *Obrázek ilustrující plátno s ostrým textem (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

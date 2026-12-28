@@ -50,10 +50,6 @@ title: Como Compactar HTML em ZIP e Renderizá-lo como PNG – Guia Completo de 
 url: /pt/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML em ZIP e Renderizá‑lo como PNG – Guia Completo em C#  
 
 Já se perguntou **como compactar HTML** em arquivos enquanto ainda pode visualizá‑los como imagens? Talvez você esteja construindo um mecanismo de relatórios que precise empacotar HTML estilizado junto com uma miniatura PNG de visualização rápida. Neste tutorial vamos percorrer exatamente isso — criar um trecho de HTML estilizado, aplicar formatação **negrito sublinhado**, salvar tudo como um arquivo ZIP e, finalmente, renderizar o HTML para um PNG para que você possa verificar antialiasing e hinting.  
@@ -240,8 +236,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)  
 - [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)  
 - [Como Renderizar HTML como PNG – Guia Completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

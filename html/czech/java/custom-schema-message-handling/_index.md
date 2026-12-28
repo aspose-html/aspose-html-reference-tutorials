@@ -38,10 +38,6 @@ url: /cs/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak filtrovat zprávy pomocí Aspose.HTML pro Java
 
 ## Úvod
@@ -123,15 +119,8 @@ A: Pro nasazení nad rámec zkušební verze je vyžadována komerční licence 
 **Testováno s:** Aspose.HTML for Java 23.12 (latest)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit vlastní schema handler s Aspose.HTML pro Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/java/data-handling-stream-management/)
 - [Zpracování zpráv a networking v Aspose.HTML pro Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

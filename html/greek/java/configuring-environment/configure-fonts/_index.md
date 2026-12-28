@@ -15,10 +15,6 @@ url: /el/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java με Aspose.HTML
 
 ## Εισαγωγή
@@ -190,10 +186,3 @@ A: Η προσωρινή άδεια αφαιρεί το όριο των 10 σε�
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

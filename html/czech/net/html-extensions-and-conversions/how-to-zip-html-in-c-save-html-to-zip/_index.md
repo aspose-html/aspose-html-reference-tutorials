@@ -24,10 +24,6 @@ title: Jak zkomprimovat HTML v C# – Uložit HTML do ZIP
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zabalit HTML do ZIP v C# – Uložit HTML do ZIP
 
 Zabalení HTML do ZIP v C# je častá potřeba, když chcete balit webové stránky pro offline použití. Ať už balíte jedinou stránku s jejími obrázky nebo exportujete celý web, **ukládání HTML do zipu** udržuje vše přehledné a přenositelné. V tomto tutoriálu vás provedeme kompletním, připraveným řešením, které nejen zabalí HTML markup, ale také streamuje všechny odkazované zdroje přímo do archivu.
@@ -222,8 +218,3 @@ image.png
 Pokud rozbalíte soubor a otevřete `index.html` v prohlížeči, obrázek se zobrazí správně, protože relativní cesta je zachována.
 
 ## Často kladené otázky
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

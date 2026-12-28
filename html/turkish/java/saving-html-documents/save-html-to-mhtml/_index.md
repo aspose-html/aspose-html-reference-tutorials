@@ -7,10 +7,6 @@ weight: 13
 url: /tr/java/saving-html-documents/save-html-to-mhtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.HTML'de HTML'yi MHTML'ye Kaydetme
 
 ## giriiş
@@ -115,9 +111,3 @@ Evet, Aspose.HTML çeşitli dosya biçimlerini destekler ve belgeleri, görünt�
 
 ### Java için Aspose.HTML hakkında daha fazla dokümanı nerede bulabilirim?
  Kapsamlı dokümantasyon ve örnekleri şu adreste bulabilirsiniz:[Aspose HTML dokümantasyon sayfası](https://reference.aspose.com/html/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

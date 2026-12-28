@@ -22,10 +22,6 @@ title: วิธีจับภาพหน้าจอของเว็บเ�
 url: /th/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับภาพหน้าจอของหน้าเว็บด้วย Aspose HTML – คำแนะนำสำหรับ Java
 
 เคยสงสัย **วิธีจับภาพหน้าจอ** ของหน้าเว็บแบบไดนามิกโดยไม่ต้องเปิดเบราว์เซอร์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—การทดสอบ, การเฝ้าติดตาม, หรือการเก็บบันทึกเนื้อหา—คุณต้องการวิธีที่เชื่อถือได้ในการแปลง HTML เป็นไฟล์บิตแมพ ข่าวดีคือ Aspose.HTML for Java ทำให้เรื่องนี้ง่ายดาย
@@ -158,8 +154,3 @@ for (String url : urls) {
 มีคำถามเกี่ยวกับ **การแปลง html** ในสภาพแวดล้อมอื่นๆ หรืออยากได้ความช่วยเหลือเรื่องเทคนิคการยืนยันตัวตน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!  
 
 ![วิธีจับภาพหน้าจอของหน้าเว็บโดยใช้ Aspose HTML Java](https://example.com/assets/screenshot-demo.png "วิธีจับภาพหน้าจอของหน้าเว็บโดยใช้ Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

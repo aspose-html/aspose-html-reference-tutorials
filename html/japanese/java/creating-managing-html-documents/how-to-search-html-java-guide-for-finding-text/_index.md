@@ -23,10 +23,6 @@ title: HTMLの検索方法 – テキスト検索のためのJavaガイド
 url: /ja/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML検索方法 – Javaでテキストを見つけるガイド
 
 Javaアプリケーションから **HTMLを検索する** 方法が気になったことはありませんか？このチュートリアルでは、HTMLドキュメントの読み込み、HTML内のテキスト検索、各一致位置の取得を Aspose HTML for Java を使って順を追って解説します。単語1つを探す場合でも、**検索テキスト 大文字小文字を無視** のクエリを実行する場合でも、以下の手順で対応できます。
@@ -133,8 +129,3 @@ Found 3 occurrences:
 次のステップは？ハードコードされた検索語をユーザー入力に置き換える、または結果を利用して `<mark>` タグを DOM に挿入しハイライト表示するなどです。さらに `replaceText` メソッドを使って一括置換を行えば、SEO 自動化やコンテンツ移行タスクにも便利です。
 
 このガイドが役立ったら、**HTMLドキュメントをJavaで読み込む** に関連する他のチュートリアル（HTML を PDF にレンダリング、ページから画像を抽出 など）もぜひチェックしてください。コーディングを楽しみながら、検索結果が常に期待通りになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

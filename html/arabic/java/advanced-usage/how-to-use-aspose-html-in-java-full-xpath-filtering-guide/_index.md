@@ -67,10 +67,6 @@ title: كيفية التكرار على NodeList في Java باستخدام Aspo
 url: /ar/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التكرار على NodeList في Java باستخدام Aspose HTML
 
 هل تساءلت يومًا **كيفية استخدام Aspose** لاستخراج البيانات من كتالوج HTML دون كتابة محلل مخصص؟ لست وحدك. يواجه معظم مطوري Java عقبة عندما يحتاجون إلى استعلام ملف HTML باستخدام XPath 3.1، خاصةً عندما يكون الهدف هو **get element text java** لعناصر محددة.  
@@ -300,11 +296,3 @@ NodeList priceNodes = htmlDoc.evaluateXPath(
 - [تكرار Nodelist Java قراءة Html الحصول على مصدر الصورة](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [كيفية استخدام Xpath في Java قراءة Html واستخراج النص](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [كيفية استخدام Aspose Html في Java دليل تصفية Xpath كامل](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

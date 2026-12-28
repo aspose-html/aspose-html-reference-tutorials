@@ -49,10 +49,6 @@ title: Μετατροπή HTML σε Markdown – Αποθήκευση HTML ως 
 url: /el/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Markdown – Αποθήκευση HTML ως Markdown με Φιλτράρισμα Χαρακτηριστικών
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε HTML σε Markdown** χωρίς να εισάγετε κάθε τυχαία ετικέτα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται μια καθαρή, ελαφριά έκδοση Markdown μιας ιστοσελίδας — ίσως για στατικούς δημιουργούς ιστοτόπων, pipelines τεκμηρίωσης ή γρήγορη λήψη σημειώσεων. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να **αποθηκεύσετε HTML ως markdown**, επιλέγοντας ακριβώς τα στοιχεία που σας ενδιαφέρουν.
@@ -233,8 +229,3 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

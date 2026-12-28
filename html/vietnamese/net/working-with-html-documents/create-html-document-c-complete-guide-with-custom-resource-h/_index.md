@@ -20,10 +20,6 @@ title: Tạo tài liệu HTML C# – Hướng dẫn đầy đủ với Trình x�
 url: /vi/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML bằng C# – Hướng dẫn toàn diện với Trình xử lý tài nguyên tùy chỉnh
 
 Bạn đã bao giờ tự hỏi làm sao **tạo tài liệu HTML C#** mà không cần ghi một tệp tĩnh ra đĩa chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo HTML một cách động — ví dụ như nội dung email, báo cáo động, hoặc render phía máy chủ — nhưng không muốn làm bẩn hệ thống tệp.
@@ -235,8 +231,3 @@ Chúng ta vừa minh họa cách **tạo tài liệu HTML C#** bằng Aspose.HTM
 Bước tiếp theo? Hãy thử thêm một stylesheet CSS qua trình xử lý, hoặc truyền HTML trực tiếp vào phản hồi ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Bạn cũng có thể đưa đầu ra này vào bộ chuyển đổi PDF hoặc thư viện chuyển HTML‑to‑image để tạo quy trình làm việc phong phú hơn.
 
 Có câu hỏi về việc xử lý hình ảnh, lưu bất đồng bộ, hoặc tích hợp với thư viện khác? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Java’da birden fazla iş parçacığı çalıştır – Java’da try�
 url: /tr/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java’da birden fazla iş parçacığı çalıştırma – try‑with‑resources kullanımı
 
 Birden fazla iş parçacığını **run multiple threads java** sorunsuz bir şekilde çalıştırmayı hiç merak ettiniz mi? Tek başınıza değilsiniz—çoğu geliştirici, iş parçacıkları arasında değiştirilebilir bir nesneyi paylaşmaya çalıştığında aynı sorunla karşılaşıyor. İyi haber şu ki, bunu yapmanın temiz ve modern bir yolu var ve bu yol `try‑with‑resources` ifadesiyle başlıyor.
@@ -249,8 +245,3 @@ Buradan aşağıdakileri keşfedebilirsiniz:
 - Daha karmaşık hata yönetimi veya hatalı I/O için yeniden deneme mantığı ekleme.
 
 Deneyin, çalışan sayısını ayarlayın ve konsol çıktısının düzenli kalmasını izleyin—hiç
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

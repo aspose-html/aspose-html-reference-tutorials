@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML في جافا – دليل التحويل الج
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في Java – دليل الدفعة الكامل
 
 هل تحتاج إلى **إنشاء PDF من HTML في Java**؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكون لديهم العشرات من تقارير HTML التي يجب تحويلها إلى PDF بين ليلة وضحاها. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك أتمتة العملية بأكملها، تحويل مجلد من الصفحات إلى ملفات PDF، وإبقاء وحدة المعالجة المركزية سعيدة.
@@ -247,8 +243,3 @@ task.setSaveOptions(pdfOpts);
 ## الخلاصة
 
 أصبح لديك الآن نمط قوي وجاهز للإنتاج حول كيفية **إنشاء PDF من HTML في Java** باستخدام Aspose.HTML. يوضح المقتطف الخطوات الأساسية—قائمة الملفات، إنشاء `ConversionTaskManager`، إرسال وظائف التحويل، والانتظار حتى الانتهاء—مع تغطية القضايا العملية مثل 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

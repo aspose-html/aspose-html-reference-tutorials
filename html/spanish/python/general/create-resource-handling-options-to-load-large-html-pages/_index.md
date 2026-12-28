@@ -36,10 +36,6 @@ title: Crear opciones de manejo de recursos para cargar páginas HTML grandes
 url: /es/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear opciones de manejo de recursos para cargar páginas HTML grandes
 
 Si necesitas **crear opciones de manejo de recursos** para un archivo HTML masivo, esta guía te muestra exactamente cómo configurarlas y luego **cargar contenido de página HTML grande** de forma segura. Las páginas grandes a menudo contienen scripts, imágenes o recursos externos muy anidados que pueden hacer que un analizador recursione indefinidamente. Al limitar la profundidad de carga automática mantienes el uso de memoria predecible y evitas tiempos de espera.
@@ -187,8 +183,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

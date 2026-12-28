@@ -22,10 +22,6 @@ title: Aspose.HTML에서 핸들러 사용 방법 – HTML 로드, ZIP으로 저�
 url: /ko/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML에서 핸들러 사용 방법 – HTML 로드, ZIP으로 저장
 
 웹 페이지를 .NET 앱으로 가져올 때 **핸들러 사용 방법**이 궁금했나요? `HtmlDocument.Open`을 사용해 HTML을 얻었지만 이미지, CSS, 폰트가 사라진 적이 있나요? 이는 흔한 문제로, Aspose.HTML에 리소스를 어떻게 처리할지 알려주지 않으면 리소스가 손실됩니다.  
@@ -179,8 +175,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **다른 Aspose.HTML 기능 탐색:** PDF 변환, DOM 조작, 헤드리스 렌더링 등.
 
 특정 사용 사례에 대한 질문이 있나요? 예를 들어 JavaScript를 보존하거나 인증이 필요한 페이지를 처리해야 한다면 아래에 댓글을 남겨 주세요. 더 자세히 설명해 드리겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

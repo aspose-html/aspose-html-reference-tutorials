@@ -35,10 +35,6 @@ title: Java를 사용하여 JavaScript 배경색을 변경하는 방법
 url: /ko/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 배경색을 변경하는 방법
 
 기존 HTML 파일에서 **배경색을 변경하는 JavaScript**를 브라우저를 열지 않고도 Java만으로 변경하고 싶다면, 이 튜토리얼을 따라 하세요. **Java에서 HTML 로드**, 작은 JavaScript 스니펫 실행, 그리고 **Java로 HTML 수정**을 통해 페이지 배경을 업데이트하는 방법을 보여드립니다.  
@@ -230,17 +226,10 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Get Computed Style Java – HTML에서 배경색 추출](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [HTML 로드, 디바이스 DPI 설정 및 배경색 읽기](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Java에서 JavaScript로 HTML 생성 – 완전한 단계별 가이드](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvoření zip souboru v C# – krok za krokem průvodce zipováním HTM
 url: /cs/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření zip souboru v C# – Kompletní průvodce zipováním HTML
 
 Už jste se někdy zamysleli, **jak zipovat HTML** přímo z vaší C# aplikace, aniž byste se dotýkali souborového systému? Nejste v tom sami. Mnoho vývojářů potřebuje **vytvořit zip soubor v C#**‑styl pro webové reporty, e‑mailové přílohy nebo dočasné úložiště a obvyklý „uložit na disk → zip“ postup působí nešikovně.  
@@ -326,8 +322,3 @@ To je vše – žádné dočasné složky, žádné externí zip nástroje a pln
 - **Rozšířit handler** tak, aby zahrnoval další soubory (např. JSON manifesty) vedle HTML.  
 
 Feel free to experiment: change the HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

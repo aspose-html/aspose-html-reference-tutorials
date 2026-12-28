@@ -26,10 +26,6 @@ title: HTML renderelése PNG-re egyedi nézetablakkal
 url: /hu/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-be egyedi nézetablakkal
 
 Valaha is elgondolkodtál **hogyan renderelj html**‑t, és kapj pixel‑tökéletes PNG‑t egy mobil‑első tervezéshez? Nem vagy egyedül. Akár automatizált vizuális regressziós teszteket építesz, akár bélyegképeket generálsz egy CMS‑hez, vagy csak gyors pillanatképre van szükséged egy reszponzív oldalról, a **html konvertálása png**‑re futás közben valóban növeli a produktivitást.
@@ -154,8 +150,3 @@ Természetesen. Hozz létre egy új `HTMLDocument`‑et minden URL‑hez, újrah
 Készen állsz a következő kihívásra? Próbáld meg PDF‑et renderelni PNG helyett, vagy kísérletezz CSS media query‑kkel, hogy mind portré, mind tájkép orientációt rögzítsd. Ugyanazok a sandbox‑mechanizmusok érvényesek, így már fel vagy készülve egy egész sor kép‑generálási feladatra.
 
 Ha elakadsz, ellenőrizd, hogy a legújabb Aspose.HTML JAR‑okat használod, és hogy a Java‑runtime megfelel a könyvtár követelményeinek. Boldog renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

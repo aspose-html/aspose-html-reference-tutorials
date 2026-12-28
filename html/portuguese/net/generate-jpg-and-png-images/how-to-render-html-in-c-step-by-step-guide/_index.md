@@ -75,10 +75,6 @@ title: como renderizar HTML em C# – guia passo a passo
 url: /pt/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como renderizar html em C# – guia passo a passo
 
 Já se perguntou **como renderizar html** em uma aplicação .NET sem precisar de um motor de navegador completo? Você não está sozinho. Seja construindo um gerador de miniaturas, uma pré‑visualização de e‑mail, ou apenas precisando de uma captura rápida de tela de uma página web, dominar essa técnica pode economizar horas de trabalho.
@@ -280,8 +276,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

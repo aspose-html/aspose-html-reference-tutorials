@@ -24,10 +24,6 @@ title: HTML maken vanuit string in C# – Gids voor aangepaste resourcehandler
 url: /nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML maken vanuit string in C# – Gids voor aangepaste resourcehandler
 
 Heb je ooit moeten **create html from string** in een .NET-app, maar wist je niet hoe je de output kunt vastleggen zonder een tijdelijk bestand te schrijven? Je bent niet de enige. In veel automatiseringsscenario's wil je **convert html to string**, direct naar een geheugenbuffer sturen, en misschien **output html console** voor debugging.  
@@ -236,8 +232,3 @@ We hebben de volledige levenscyclus behandeld van het omzetten van een ruwe HTML
 Probeer het in je volgende microservice, unit‑test, of snelle script. Het patroon schaalt, blijft performant, en houdt je codebase netjes.  
 
 Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een reactie achter. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

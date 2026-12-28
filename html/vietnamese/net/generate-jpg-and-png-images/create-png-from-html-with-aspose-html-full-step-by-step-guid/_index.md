@@ -47,10 +47,6 @@ title: Tạo PNG từ HTML bằng Aspose.HTML – Hướng dẫn chi tiết từ
 url: /vi/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML với Aspose.HTML – Hướng Dẫn Chi Tiết Từng Bước
 
 Cần **tạo PNG từ HTML** nhanh chóng? Với Aspose.HTML, bạn có thể **render HTML thành PNG** chỉ trong vài dòng code C#. Dù bạn đang xây dựng dịch vụ tạo thumbnail, tạo preview email, hay lưu trữ các trang web, việc chuyển markup thành một hình ảnh PNG sắc nét là một thủ thuật hữu ích mà mọi nhà phát triển .NET nên có trong bộ công cụ của mình.
@@ -291,17 +287,10 @@ Hãy thử nghiệm với cài đặt DPI, render một phần, hoặc stream PN
 
 Happy coding, and may
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

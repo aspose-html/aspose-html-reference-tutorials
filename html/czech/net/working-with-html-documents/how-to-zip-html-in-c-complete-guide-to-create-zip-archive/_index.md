@@ -25,10 +25,6 @@ title: Jak zkomprimovat HTML v C# – Kompletní průvodce tvorbou ZIP archivu
 url: /cs/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML v C# – Kompletní průvodce tvorbou ZIP archivu
 
 Už jste se někdy zamysleli nad tím, **jak zkomprimovat HTML** soubory přímo z vaší C# aplikace, aniž byste je nejprve museli vytahovat? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují doručit HTML stránku spolu s jejími obrázky, CSS a skripty jako jeden přenosný balíček. Dobrá zpráva? Několika řádky kódu můžete dosáhnout přesně toho – **jak zkomprimovat HTML** se stane hračkou.
@@ -243,8 +239,3 @@ A: Vestavěný `ZipArchive` šifrování nepodporuje. Pro to budete potřebovat 
 Nyní máte kompletní, produkčně připravenou odpověď na **jak zkomprimovat HTML** v C#. Využitím vlastního `ResourceHandler` můžete **c# create zip archive**, **save html as zip**, a dosáhnout **optimální zip komprese** bez nutnosti vícekrát zapisovat na souborový systém. Vzor je dostatečně flexibilní pro vícestránkové weby, selektivní vylučování a vlastní pojmenování — stačí jen upravit logiku handleru.
 
 Připraven na další krok
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

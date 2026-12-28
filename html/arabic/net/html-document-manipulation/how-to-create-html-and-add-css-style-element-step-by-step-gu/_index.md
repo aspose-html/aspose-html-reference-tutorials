@@ -23,10 +23,6 @@ title: كيفية إنشاء HTML وإضافة عنصر نمط CSS – دليل 
 url: /ar/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء HTML وإضافة عنصر نمط CSS – دليل C# الكامل
 
 إنشاء HTML في C# باستخدام Aspose.Html هو مهمة شائعة عندما تحتاج إلى توليد صفحات ويب في الوقت الفعلي. في هذا الدرس ستتعرف على **كيفية إضافة عنصر نمط CSS**، **كيفية تعديل CSS**، و**تطبيق نمط الخط** برمجياً—كل ذلك دون لمس أي ملف فعلي.
@@ -220,8 +216,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال `WebFontStyle.BoldItalic` بـ `WebFontStyle.Normal` ولاحظ كيف تتغير الصفحة، أو جرب selectors إضافية مثل `.subtitle`. يمكنك أيضًا توليد ورقة أنماط كاملة ديناميكيًا بناءً على تفضيلات المستخدم، ثم إرفاقها باستخدام نمط `CreateElement("style")` نفسه.
 
 إذا وجدت هذا الدليل مفيدًا، شاركه مع زملائك، اترك تعليقًا بتعديلاتك الخاصة، أو استكشف مواضيع ذات صلة مثل **كيفية تعديل css في وقت التشغيل** و**كيفية إضافة عنصر نمط css** لسيناريوهات التثيم المعقدة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Jak spustit vlákno v Javě – kompletní průvodce
 url: /cs/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit vlákno v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak spustit vlákno** v Javě, aniž byste se topili v boilerplate kódu? Nejste v tom sami. Ať už stavíte webový crawler, aktualizátor UI, nebo jen potřebujete odlehčit těžký výpočet, ovládnutí vytváření vláken je nezbytná dovednost pro každého Java vývojáře.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Fixed thread pool java – Paralelní čištění HTML pomocí ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Jak upravit HTML pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

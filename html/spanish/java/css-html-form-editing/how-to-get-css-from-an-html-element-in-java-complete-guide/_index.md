@@ -48,10 +48,6 @@ title: Cómo obtener CSS de un elemento HTML en Java – Guía completa
 url: /es/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo obtener CSS de un elemento HTML en Java – Guía completa
 
 Obtener CSS de un elemento HTML es una pregunta que muchos desarrolladores Java se plantean cuando necesitan inspeccionar estilos de forma programática. En este tutorial recorreremos un ejemplo concreto que muestra **cómo obtener CSS** sin abrir un navegador, y verás el resultado impreso directamente en la consola.
@@ -188,8 +184,6 @@ Un resumen rápido de **retrieve computed style**:
 
 Juntando todo, aquí tienes el programa completo, listo para ejecutar. Pégalo en un archivo llamado `CssInspector.java`, agrega la dependencia `jsoup` y asegúrate de que JavaFX esté en tu ruta de módulos (o usa un JDK que lo incluya).
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -197,8 +191,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [seleccionar elemento por clase en Java – Guía completa How‑To](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Cómo agregar CSS – CSS inline a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

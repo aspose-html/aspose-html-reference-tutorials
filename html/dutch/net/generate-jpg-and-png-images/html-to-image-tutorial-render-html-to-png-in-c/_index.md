@@ -24,10 +24,6 @@ title: HTML naar afbeelding‑tutorial – Render HTML naar PNG in C#
 url: /nl/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Afbeelding Tutorial – Render HTML naar PNG in C#
 
 Heb je je ooit afgevraagd hoe je een stukje HTML kunt omzetten naar een scherp PNG‑bestand zonder een browser te openen? Je bent niet de enige. In deze **html to image tutorial** lopen we de exacte stappen door om **render html to png**, **save html as image**, en zelfs **save bitmap as png** te gebruiken met de Aspose.HTML‑bibliotheek in C#.  
@@ -247,8 +243,3 @@ Volgende stappen die je kunt verkennen:
 - **Geavanceerde styling** – integreer externe CSS, SVG‑graphics, of zelfs door JavaScript aangestuurde animaties (Aspose ondersteunt beperkte scripting).  
 
 Voel je vrij om de `ImageRenderingOptions` aan te passen aan de behoeften van je project, en aarzel niet om een reactie achter te laten als je ergens tegenaan loopt. Veel plezier met coderen, en geniet van het omzetten van HTML naar scherpe afbeeldingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

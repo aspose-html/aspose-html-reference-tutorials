@@ -24,10 +24,6 @@ title: Hoe antialiasing uit te schakelen bij het converteren van HTML naar PNG
 url: /nl/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing uitschakelen bij het converteren van HTML naar PNG
 
 Heb je je ooit afgevraagd **hoe je antialiasing kunt uitschakelen** zodat je HTML‑naar‑PNG-conversie er precies uitziet als de bron‑markup? Misschien bouw je een thumbnail‑generator voor UI‑componenten en zijn de vage randen een nachtmerrie voor de visuele nauwkeurigheid. Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze **HTML naar PNG** proberen te **converteren** voor pixel‑perfecte screenshots.
@@ -233,8 +229,3 @@ We hebben behandeld **hoe je antialiasing uitschakelt** wanneer je **HTML naar P
 Wil je verder gaan? Experimenteer met verschillende afbeeldingsformaten (JPEG, BMP), verken vector‑naar‑raster‑schalingstrucs, of integreer dit fragment in een webservice die thumbnails on‑the‑fly genereert. Dezelfde principes gelden of je nu een documentatie‑generator, een visuele regressietest‑tool, of een dynamische grafiek‑exporteur bouwt.
 
 Heb je meer vragen over render‑eigenaardigheden of Aspose.HTML‑features? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

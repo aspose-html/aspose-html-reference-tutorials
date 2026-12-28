@@ -7,12 +7,7 @@ weight: 20
 url: /vi/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phần mở rộng và chuyển đổi HTML
-
 
 Bạn có muốn nâng cao kỹ năng phát triển web và mở khóa sức mạnh của tiện ích mở rộng và chuyển đổi HTML không? Không cần tìm đâu xa! Trong hướng dẫn toàn diện này, chúng ta sẽ đi sâu vào thế giới của các hướng dẫn về tiện ích mở rộng và chuyển đổi HTML bằng Aspose.HTML cho .NET.
 
@@ -37,7 +32,6 @@ Bạn đã sẵn sàng để bắt đầu chưa? Hướng dẫn Aspose.HTML cho 
 Aspose.HTML for .NET không chỉ là một thư viện; mà còn là một công cụ thay đổi cuộc chơi trong thế giới phát triển web. Nó cung cấp một loạt các tính năng và công cụ giúp đơn giản hóa các tác vụ liên quan đến HTML của bạn. Đến cuối các hướng dẫn này, bạn sẽ được trang bị kiến thức và kỹ năng để tối đa hóa tiềm năng của Aspose.HTML for .NET.
 
 ## Hướng dẫn về phần mở rộng và chuyển đổi HTML
-
 
 ### [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](./convert-html-to-pdf/)
 Chuyển đổi HTML sang PDF dễ dàng với Aspose.HTML cho .NET. Làm theo hướng dẫn từng bước của chúng tôi và giải phóng sức mạnh của việc chuyển đổi HTML sang PDF.
@@ -288,10 +282,3 @@ Tạo tệp zip C# nhanh chóng và học cách chuyển đổi HTML sang zip, l
 
 ### [Cách lưu HTML dưới dạng zip bằng Aspose.HTML trong C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
 Lưu HTML dưới dạng zip với Aspose.HTML trong C#. Học cách tạo zip từ HTML và xuất HTML ra tệp zip trong vài bước rõ ràng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Μετατροπή docx σε png – δημιουργία αρχείου 
 url: /el/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή docx σε png – δημιουργία αρχείου zip c# οδηγός
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε docx σε png** και ταυτόχρονα να συσκευάσετε το αρχικό αρχείο σε αρχείο ZIP; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτήν την ακριβή κατάσταση όταν δημιουργούν υπηρεσίες επεξεργασίας εγγράφων για web εφαρμογές, CI pipelines ή μικρο‑υπηρεσίες βασισμένες σε Linux.  
@@ -195,8 +191,3 @@ Console.WriteLine($"PNG size: {pngInfo.Length / 1024} KB");
 - **Πολλές σελίδες:** Κάντε βρόχο `for (int i = 0; i < doc.PageCount; i++)` και ονομάστε κάθε PNG `output_page_{i}.png`.  
 - **Διάφορες μορφές εικόνας:** Αντικαταστήστε `ImageFormat.Jpeg` ή `ImageFormat.Bmp` στο `RenderToStream`.  
 - **ZIP με κωδικό πρόσβασης:** Χρησιμοποιήστε `System.IO.Compression.ZipArchive` με  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

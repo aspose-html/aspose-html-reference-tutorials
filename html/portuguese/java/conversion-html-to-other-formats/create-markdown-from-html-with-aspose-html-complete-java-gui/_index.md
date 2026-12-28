@@ -25,10 +25,6 @@ title: Crie Markdown a partir de HTML com Aspose.HTML – Guia Completo de Java
 url: /pt/java/conversion-html-to-other-formats/create-markdown-from-html-with-aspose-html-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Markdown a partir de HTML – Guia Completo em Java
 
 Já precisou **criar markdown a partir de html** mas não tinha certeza de qual biblioteca faria o trabalho pesado? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo ao tentar automatizar pipelines de documentação ou migrar conteúdo web legado para plataformas amigáveis ao markdown.  
@@ -189,8 +185,3 @@ Acabamos de mostrar como **criar markdown a partir de html** usando Aspose.HTML 
 Pronto para o próximo passo? Experimente encadear este conversor com um gerador de site estático, ou experimente o processamento em lote para migrar um site de documentação inteiro. Você também pode explorar as flags de `MarkdownSaveOptions` para ajustar finamente tabelas, blocos de código e notas de rodapé.
 
 Se você achou este guia útil, sinta‑se à vontade para compartilhá‑lo, dar uma estrela ao repositório Aspose.HTML ou deixar um comentário com suas próprias dicas. Feliz codificação e aproveite a simplicidade de transformar HTML em markdown limpo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

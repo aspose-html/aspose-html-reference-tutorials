@@ -22,10 +22,6 @@ title: Java에서 스크립트 실행 방법 – JavaScript 실행 및 데이터
 url: /ko/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스크립트 실행 방법 – JavaScript 실행 및 데이터 추출 완전 가이드
 
 일반 Java 프로그램에서 HTML 파일 내부에 있는 **스크립트 실행 방법**을 궁금해 본 적 있나요? 페이지를 스크래핑했지만 필요한 데이터가 페이지의 JavaScript가 실행된 후에만 나타날 수도 있습니다. 이는 동적 사이트를 다룰 때 흔히 겪는 문제입니다.  
@@ -248,8 +244,3 @@ Result after JS: Hello from JavaScript!
 - Selenium과 결합해 시각적 검증을 수행.
 
 솔루션을 직접 실행해 보고, HTML을 수정해 보면서 얼마나 유연한지 확인해 보세요. 문제가 발생하면 아래에 댓글을 남겨 주세요 – 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

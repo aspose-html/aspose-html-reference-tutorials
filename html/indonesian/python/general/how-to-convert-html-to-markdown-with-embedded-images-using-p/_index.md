@@ -37,10 +37,6 @@ title: Cara mengonversi HTML ke markdown dengan gambar tersemat menggunakan Pyth
 url: /id/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi HTML ke markdown dengan gambar tersemat menggunakan Python
 
 Jika Anda perlu **mengonversi HTML ke markdown** sambil mempertahankan setiap gambar, panduan ini menunjukkan cara melakukannya secara tepat. Dengan mengonfigurasi mesin konversi untuk menyematkan gambar sebagai Base64, Anda akan mendapatkan satu file `.md` yang mandiri dan dapat digunakan di mana saja—dari README GitHub hingga generator situs statis.
@@ -199,17 +195,10 @@ Dengan menguasai **html to markdown conversion python**, Anda kini memiliki alur
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Create PDF from Markdown using Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ตั้งค่า User Agent แบบกำหนดเองใน 
 url: /th/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า User Agent แบบกำหนดเองใน Java – โหลดหน้าเว็บใน sandbox
 
 เคยต้องการ **set custom user agent in Java** แต่ไม่แน่ใจว่าจะทำให้เว็บไซต์เป้าหมายคิดว่าคุณเป็นเบราว์เซอร์มือถือได้อย่างไร? คุณไม่ได้เป็นคนเดียว เว็บไซต์หลายแห่งให้บริการ HTML ที่แตกต่างหรือแม้กระทั่งบล็อกคำขอหากหัวข้อ *User‑Agent* ไม่คุ้นเคย ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถ **set custom user agent** ภายใน sandbox, โหลดหน้าเว็บ, และทำงานกับ DOM เหมือนกับอุปกรณ์จริงที่เรนเดอร์มัน.
@@ -188,8 +184,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 อย่าลังเลที่จะทดลองกับสตริงอุปกรณ์ต่าง ๆ, ขนาดหน้าจอ, หรือแม้แต่หัวข้อที่กำหนดเอง ยิ่งคุณทดลองมากเท่าไหร่ คุณจะเข้าใจวิธีที่เซิร์ฟเวอร์ตอบสนองต่อเอเจนต์ต่าง ๆ มากเท่าไหร่—เป็นทักษะสำคัญสำหรับการอัตโนมัติเว็บ, การทดสอบ, และการสกัดข้อมูล.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้คำขอของคุณได้รับการต้อนรับเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Estrai il titolo della pagina con Java – Guida completa all'uso di Aspo
 url: /it/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai il titolo della pagina con Java – Guida completa usando Aspose.HTML
 
 Hai mai avuto bisogno di **estrarre il titolo della pagina** da un sito remoto ma non volevi che la tua app scaricasse ogni file CSS, script o immagine superfluo? Non sei solo. In molti scenari di automazione—pensa a audit SEO o monitoraggio dei contenuti—ci interessa solo i metadati di una pagina, non il suo rendering visivo completo.  
@@ -242,8 +238,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Carica Documenti HTML da URL in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Gestisci Eventi di Caricamento del Documento in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Crea sandbox per HTML in Java – Guida passo‑per‑passo](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

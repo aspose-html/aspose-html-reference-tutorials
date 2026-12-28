@@ -52,10 +52,6 @@ title: C# のカスタムリソースハンドラ – ウェブページを画�
 url: /ja/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のカスタムリソースハンドラ – Webページを画像にレンダリング
 
 任意のサイトの完璧なスクリーンショットを取得するために **カスタムリソースハンドラ** を作りたくありませんか？ あなただけではありません。プログラムで Web ページのスクリーンショットを取得するのは、特に画像やフォントを正確な場所に保存したいときは、的を外すのが難しい作業に感じられます。
@@ -239,8 +235,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

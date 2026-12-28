@@ -54,10 +54,6 @@ title: Создание SVG‑документа — пошаговое руко
 url: /ru/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание SVG‑документа – пошаговое руководство для начинающих
 
 Вы когда‑нибудь задумывались, как **create SVG document** без открытия графического редактора? Вы не одиноки. Независимо от того, нужен ли вам крошечный значок для веб‑страницы или динамический график, генерируемый на лету, возможность программно **create SVG document** экономит время и позволяет держать всё под контролем версий.
@@ -280,8 +276,3 @@ def pretty_save(svg_doc, path):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

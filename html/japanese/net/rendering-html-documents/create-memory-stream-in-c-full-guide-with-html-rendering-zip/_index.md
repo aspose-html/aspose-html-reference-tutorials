@@ -22,10 +22,6 @@ title: C#でメモリストリームを作成する – HTMLレンダリング�
 url: /ja/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Memory Stream を作成 – HTML レンダリングと ZIP エクスポートの完全ガイド
 
 HTML ドキュメントを PNG 画像や ZIP ファイルに変換したり、実行時にフォントスタイルを変更したりしたいと考えたことはありませんか？ あなただけではありません。多くの開発者が、ドキュメントのインメモリ表現が必要なのにファイルシステムに触れたくないという壁にぶつかります。
@@ -271,8 +267,3 @@ C# で **Memory Stream を作成**し、HTML のレンダリング、ZIP 圧縮�
 - **複数 HTML ページをまとめて ZIP**：大量エクスポート用に複数ページを一つの ZIP に統合。
 
 ぜひ試してみて、問題があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách mã hóa PDF trong Java – Bảo vệ PDF bằng mật khẩu từ
 url: /vi/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Mã Hoá PDF trong Java – Bảo Vệ PDF Bằng Mật Khẩu Từ HTML
 
 Bạn đã bao giờ tự hỏi **cách mã hoá PDF** trực tiếp từ mã Java của mình chưa? Có thể bạn đang xây dựng một cổng web cho phép người dùng tải xuống báo cáo, nhưng bạn cần giữ các tài liệu này an toàn khỏi ánh mắt tò mò. Tin tốt? Với Aspose.HTML cho Java, bạn có thể **bảo vệ PDF bằng mật khẩu** trong khi chuyển đổi các trang HTML sang PDF—không cần công cụ bổ sung, không cần bước thủ công.
@@ -214,8 +210,3 @@ Chúng ta bắt đầu với câu hỏi **cách mã hoá PDF** trong khi chuyể
 - **Khám phá các combo quyền khác**: thử tắt in cho tài liệu cực kỳ bí mật.  
 - **Xử lý hàng loạt nhiều file HTML**: bao bọc quá trình chuyển đổi trong một vòng lặp và tạo zip các PDF đã mã hoá.  
 - **Kết hợp với chữ ký số**: sau khi mã hoá, sử dụng Aspose.PDF để thêm chữ ký mật mã nhằm không thể chối bỏ  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

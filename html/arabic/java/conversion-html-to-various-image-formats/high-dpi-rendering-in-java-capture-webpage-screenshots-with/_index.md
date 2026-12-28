@@ -25,10 +25,6 @@ title: العرض بدقة DPI عالية في جافا – التقاط لقط�
 url: /ar/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض بدقة DPI عالية – التقاط لقطات صفحات الويب في Java
 
 هل احتجت يوماً إلى **high dpi rendering** لالتقاط لقطة شاشة لصفحة ويب ولكنك لم تكن متأكدًا من كيفية محاكاة شاشة Retina في Java؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكون الناتج غير واضح على الشاشات عالية الدقة، خاصةً عند تحويل HTML إلى صورة باستخدام Java.  
@@ -234,8 +230,3 @@ public class RenderWithSandbox {
 هل لديك أسئلة أخرى؟ اترك تعليقًا، ونتمنى لك برمجة سعيدة!
 
 ![مثال على high dpi rendering](https://example.com/high-dpi-rendering.png "مثال على high dpi rendering")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

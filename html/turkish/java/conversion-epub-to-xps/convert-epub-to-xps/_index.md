@@ -73,10 +73,6 @@ url: /tr/java/conversion-epub-to-xps/convert-epub-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB'i XPS'e Toplu Dönüştürme Aspose.HTML for Java ile
 
 ## Hızlı Cevaplar
@@ -210,11 +206,3 @@ Converter.convertEPUB(fileInputStream, options, outputFile);
 - [Java ile EPUB'i PDF'e Dönüştürme – Aspose.HTML Kullanarak](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose.HTML for Java ile EPUB Sayfalarını Görsellere Dönüştürme](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [HTML'i XPS'e Dönüştürme ve XPS Sayfa Boyutunu Ayarlama – Aspose.HTML for Java ile](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

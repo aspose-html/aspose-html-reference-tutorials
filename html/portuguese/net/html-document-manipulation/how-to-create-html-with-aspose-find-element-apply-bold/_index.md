@@ -21,10 +21,6 @@ title: como criar HTML com Aspose – Encontrar elemento, aplicar negrito
 url: /pt/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como criar html com Aspose – Guia Completo Passo a Passo
 
 Já precisou **como criar html** com uma biblioteca que cuida dos detalhes complicados para você? Você não está sozinho. Neste tutorial vamos percorrer como encontrar elemento por id e **como aplicar negrito** usando a API Aspose.HTML para .NET, para que você possa gerar páginas limpas e estilizadas sem lutar com concatenação de strings.
@@ -174,8 +170,3 @@ Cobremos **como criar html** com Aspose do zero, demonstramos **como encontrar e
 Sinta-se à vontade para experimentar — troque o texto, altere o estilo ou encadeie múltiplas propriedades `Style`. A API Aspose.HTML foi projetada para ser intuitiva, e com os padrões deste guia você está pronto para gerar HTML sofisticado programaticamente.
 
 Tem dúvidas sobre **como usar aspose** em cenários mais avançados? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Criar HTML a partir de string em C# – Guia completo com Memory Stream
 url: /pt/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar HTML a partir de string em C# – Guia Completo com Memory Stream
 
 Já precisou **criar HTML a partir de string** e manter tudo na memória sem tocar no sistema de arquivos? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo quando querem gerar marcação dinâmica em tempo real — por exemplo, para um modelo de e‑mail ou uma conversão para PDF — mas não desejam um arquivo temporário ocupando o disco.  
@@ -271,8 +267,3 @@ Mostramos como **create HTML from string** em C#, capturar o resultado com um **
 Esse padrão é flexível o suficiente para modelagem de e‑mail, geração de PDF ou qualquer cenário onde você precise da marcação HTML instantaneamente. Em seguida, você pode explorar incorporar imagens como Base64, ajustar `HtmlSaveOptions` para minificação, ou passar a string para o Aspose.PDF para conversão em PDF.
 
 Tem mais perguntas sobre manipulação de recursos, codificação ou desempenho? Deixe um comentário abaixo — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

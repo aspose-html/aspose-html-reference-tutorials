@@ -48,10 +48,6 @@ title: Jak utworzyć sandbox Aspose java – kompletny przewodnik
 url: /pl/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć Aspose sandbox java – kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **create Aspose HTML sandbox**, ale nie byłeś pewien, jak utrzymać załadowaną stronę odizolowaną od głównej JVM? Być może tworzysz web‑scraper, środowisko testowe lub po prostu chcesz eksperymentować ze zdalnymi stronami bez ryzyka skutków ubocznych. W tym samouczku przeprowadzimy Cię krok po kroku przez to, a także pokażemy, jak **retrieve page title java** wewnątrz piaskownicy.  
@@ -252,11 +248,3 @@ A: Tak. Po załadowaniu dokumentu wywołaj `document.save("snapshot.png", SaveFo
 - [Jak używać sandboxu dla HTML do PDF w Java – przewodnik krok po kroku](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Utwórz PDF z HTML przy użyciu Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Włącz wykonywanie skryptów w Java – kompletny przewodnik Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

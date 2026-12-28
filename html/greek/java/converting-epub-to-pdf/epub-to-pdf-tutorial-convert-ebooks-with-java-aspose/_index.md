@@ -25,10 +25,6 @@ title: 'Οδηγός epub σε pdf: Μετατροπή ηλεκτρονικών 
 url: /el/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub to pdf tutorial – Μετατροπή ενός EPUB σε PDF με ενσωματωμένες γραμματοσειρές
 
 Ψάχνετε έναν **epub to pdf tutorial** που λειτουργεί πραγματικά; Σε αυτόν τον οδηγό θα σας δείξουμε **πώς να μετατρέψετε epub** αρχεία σε PDF με όλες τις γραμματοσειρές ενσωματωμένες χρησιμοποιώντας το Aspose HTML for Java.  
@@ -188,8 +184,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - Εμβαθύνετε σε άλλες μορφές Aspose, όπως η μετατροπή HTML ή SVG σε PDF, για να επεκτείνετε το εργαλείο αυτοματοποίησης εγγράφων.
 
 Καλό προγραμματισμό, και απολαύστε την ελευθερία να μετατρέπετε οποιοδήποτε e‑book σε ένα άψογο PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

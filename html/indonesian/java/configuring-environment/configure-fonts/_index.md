@@ -15,10 +15,6 @@ url: /id/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Font untuk HTML‑to‑PDF Java dengan Aspose.HTML
 
 ## Pendahuluan
@@ -194,10 +190,3 @@ A: Lisensi sementara mengangkat batas 10 halaman dan watermark yang muncul dalam
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment combiner des polices de caractères programmaticalement en C# –
 url: /fr/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment combiner des polices de caractères programmatiquement en C#
 
 Vous vous êtes déjà demandé **comment combiner des polices** en une seule ligne de code C# ? Peut‑être que vous créez un éditeur web, un générateur de PDF ou une interface de jeu, et vous avez besoin d’un texte à la fois **gras** *et* *italique*. La bonne nouvelle, c’est que vous n’avez pas besoin d’écrire une douzaine d’appels séparés—juste un petit truc bitwise et le tour est joué.
@@ -229,8 +225,3 @@ Nous avons couvert **comment combiner des polices** en C# depuis le départ : 
 Maintenant que vous connaissez le truc, lancez‑vous à l’expérimentation — ajoutez du soulignement, du barré, ou même des drapeaux personnalisés pour des effets d’ombre ou de gaufrage. Le modèle s’adapte parfaitement, vous permettant de garder votre code UI propre et expressif.
 
 Si vous avez trouvé ce guide utile, pensez à le partager avec vos collègues ou à étoiler le dépôt où vous conservez vos utilitaires graphiques. Bon codage, et que votre texte ressemble toujours exactement à ce que vous imaginez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

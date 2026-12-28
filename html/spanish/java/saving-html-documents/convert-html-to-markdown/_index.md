@@ -7,10 +7,6 @@ weight: 12
 url: /es/java/saving-html-documents/convert-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a Markdown en Aspose.HTML para Java
 
 ## Introducción
@@ -71,9 +67,3 @@ Aspose.HTML para Java viene con varias opciones de licencia. Puede probarlo grat
  Puedes buscar ayuda en el[Foro de soporte de Aspose](https://forum.aspose.com/c/html/29) donde podrás hacer preguntas y obtener ayuda de la comunidad.
 ### ¿Puedo utilizar Aspose.HTML para Java en aplicaciones web?
 ¡Por supuesto! Aspose.HTML se puede integrar sin problemas en aplicaciones web Java, lo que lo hace versátil para diversas necesidades de desarrollo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 使用 Java NIO 批量处理在 Java 中将 HTML 转换为 PDF
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java NIO 批量处理将 HTML 转换为 PDF（Java）
 
 如果您需要 **在 Java 中将 HTML 转换为 PDF**，且文件数量达到数十甚至数百个，逐个处理会很快成为性能瓶颈。大多数实际项目会将 HTML 页面存放在一个文件夹中，并需要为每个页面生成 PDF 以用于归档、报告或离线分发。通过将 **Java NIO** 用于快速文件枚举，再结合 Aspose.HTML 的 **并行处理** 能力，您可以将缓慢的批处理任务转变为高吞吐量的流水线，在极短的时间内完成。
@@ -335,11 +331,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [在 Aspose.HTML 中配置环境的 Java HTML 转 PDF](/html/java/configuring-environment/)
 - [Java 并行固定线程池转换 HTML 为 PDF 指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [为并行 HTML 转 PDF 创建固定线程池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

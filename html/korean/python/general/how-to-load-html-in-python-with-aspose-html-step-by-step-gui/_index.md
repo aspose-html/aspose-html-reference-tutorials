@@ -50,10 +50,6 @@ title: Aspose.HTML를 사용하여 Python에서 HTML 로드하는 방법 – 단
 url: /ko/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.HTML로 HTML 로드하기 – 단계별 가이드
 
 If you’re looking for **how to load html** in a Python project, you’ve come to the right place. This tutorial shows you how to read an HTML file python, create an HTML document, and convert an HTML string into a usable object with Aspose.HTML. By the end you’ll have a fully functional script that can handle local files and raw markup without extra dependencies.
@@ -270,8 +266,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java에서 HTML 로드하기 – 단계별 가이드](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [Aspose HTML에서 JavaScript 활성화하기 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Aspose.HTML을 사용해 내부 CSS가 포함된 Java HTML 문서 만들기](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

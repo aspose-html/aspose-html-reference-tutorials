@@ -24,10 +24,6 @@ title: Comment extraire du HTML en Java – Extraire le texte et mettre en évid
 url: /fr/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire du HTML en Java – Extraire du texte & mettre en évidence des mots
 
 Vous êtes-vous déjà demandé **comment extraire du html** d’un fichier volumineux sans perdre la tête ? Vous n’êtes pas le seul. Quand il faut extraire du texte brut de pages spécifiques, signaler chaque occurrence d’un terme, puis enregistrer une version mise en évidence, le processus peut ressembler à jongler avec des couteaux.  
@@ -204,8 +200,3 @@ public class TextDemo {
 Nous venons de couvrir **comment extraire du html** avec Aspose.HTML for Java, de vous montrer comment **extraire du texte depuis le html**, de démontrer une méthode propre pour **mettre en évidence un mot dans le html**, et d’expliquer **comment rechercher du html** pour n’importe quel terme qui vous intéresse. L’exemple complet rassemble tout, afin que vous puissiez le copier, le coller et l’exécuter dès maintenant.
 
 Et après ? Essayez de remplacer la bordure rouge
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

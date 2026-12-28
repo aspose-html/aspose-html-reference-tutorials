@@ -47,10 +47,6 @@ title: Hoe HTML te parseren met dieptebeperking met Python
 url: /nl/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te parseren met dieptebeperking met Python
 
 Als je **hoe HTML te parseren** moet doen van een groot rapport, is de eerste stap om het HTML‑document te laden met een veiligheidsnet dat diepe nesting stopt. Deze tutorial laat je zien hoe je een HTML‑document laadt, een maximale verwerkingsdiepte instelt, en **oneindige recursie voorkomt** wanneer bronnen naar elkaar verwijzen.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML te parseren Java – Laden, Queryen & Elementen tellen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [hoe html te queryen in Java – html laden, CSS‑selector, en koppen extraheren](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [Hoe HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hur man begränsar nästlade resurser när man bearbetar HTML med Aspose.
 url: /sv/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man begränsar nästlade resurser när man bearbetar HTML med Aspose.HTML för Python
 
 Om du behöver **begränsa nästlade resurser** vid rendering eller konvertering av HTML, visar den här guiden de exakta stegen för att konfigurera Aspose.HTML för Python. Att kontrollera djupet för resurshantering förhindrar okontrollerad rekursion när en sida innehåller många lager av CSS, JavaScript eller bildreferenser.
@@ -238,8 +234,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

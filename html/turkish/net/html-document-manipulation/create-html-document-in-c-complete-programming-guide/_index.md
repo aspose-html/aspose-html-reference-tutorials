@@ -32,10 +32,6 @@ title: C#'ta HTML Belgesi Oluşturma – Tam Programlama Rehberi
 url: /tr/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML Belgesi Oluşturma – Tam Programlama Rehberi
 
 Ever needed to **create html document** in C# but weren’t sure where to start? You’re not alone; many developers hit that wall when they first try to manipulate HTML on the server side. In this guide we’ll walk through how to **load html string**, locate a node with **get element by id**, and then **set font style** or **modify paragraph style** without pulling in a heavyweight browser engine.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#’ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Rehberi](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Stil Verilmiş Metinle HTML Belgesi Oluşturma ve PDF’ye Dışa Aktarma – Tam Rehber](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTML’den PDF Oluşturma – C# Adım Adım Rehberi](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

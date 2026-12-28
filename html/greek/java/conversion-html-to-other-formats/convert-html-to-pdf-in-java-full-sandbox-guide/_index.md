@@ -25,10 +25,6 @@ title: Μετατροπή HTML σε PDF σε Java – Πλήρης Οδηγός 
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF σε Java – Πλήρης Οδηγός Sandbox
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε HTML σε PDF** σε Java αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει τη σωστή ισορροπία μεταξύ ταχύτητας και πιστότητας; Δεν είστε μόνοι. Πολλοί προγραμματιστές παλεύουν με ιδιαιτερότητες απόδοσης, ρυθμίσεις DPI και το πάντα μυστηριώδες string του user‑agent όταν προσπαθούν να **δημιουργήσουν PDF από HTML**.  
@@ -171,8 +167,3 @@ sandboxOptions.setUserAgent("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www
 Πάρτε τον κώδικα, προσαρμόστε τις διαδρομές και ξεκινήστε να μετατρέπετε τις δικές σας ιστοσελίδες σήμερα. Χρειάζεστε να επεξεργαστείτε δεκάδες αρχεία; Τυλίξτε το snippet σε βρόχο, προσαρμόστε το `PdfSaveOptions` και έχετε μια κλιμακώσιμη γραμμή παραγωγής.  
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα, ή να μοιραστείτε πώς προσαρμόσατε το user‑agent για δημιουργία PDF με έμφαση στο SEO. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

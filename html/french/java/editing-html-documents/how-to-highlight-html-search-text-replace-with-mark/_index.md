@@ -24,10 +24,6 @@ title: Comment surligner du HTML – Rechercher du texte et le remplacer par <ma
 url: /fr/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment mettre en évidence le HTML – Rechercher du texte et remplacer par `<mark>`
 
 Vous vous êtes déjà demandé **comment mettre en évidence le HTML** lorsqu’un certain mot apparaît plusieurs fois ? Peut‑être que vous créez un site de documentation, un moteur de blog, ou que vous avez simplement besoin de mettre en avant le nom d’une marque sur une page statique. Bonne nouvelle ? C’est assez simple une fois que vous savez comment rechercher du texte dans le HTML et envelopper les résultats avec un élément `<mark>`.
@@ -195,8 +191,3 @@ Prochaines étapes ? Essayez d’étendre le script pour :
 Ces variantes approfondiront votre compréhension à la fois de l’API Aspose.HTML et des modèles généraux de traitement de texte.
 
 Si vous rencontrez des problèmes ou avez des idées d’améliorations, laissez un commentaire ci‑dessous. Bon surlignage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

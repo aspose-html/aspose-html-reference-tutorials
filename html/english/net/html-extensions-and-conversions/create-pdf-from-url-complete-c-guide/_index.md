@@ -23,10 +23,6 @@ title: Create PDF from URL – Complete C# Guide
 url: /net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from URL – Complete C# Guide
 
 Ever needed to **create PDF from URL** but weren't sure which library to pick? You're not alone. Many developers hit that wall when they want to archive a web page, generate invoices from an online template, or simply offer a “download as PDF” button on their site.
@@ -192,8 +188,3 @@ Feel free to experiment: change the page size to `Letter`, switch orientation to
 - Using **Aspose.PDF** to merge multiple PDFs generated from different URLs into a single report.
 
 Got questions? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

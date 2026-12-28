@@ -98,10 +98,6 @@ url: /pl/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przesyłanie formularza HTML w Javie – Edycja, wysyłanie i sprawdzanie wyniku przesłania formularza przy użyciu Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -281,11 +277,3 @@ A: `result.isSuccess()` zwróci `false`; możesz pobrać kod statusu HTTP za pom
 - [Sprawdź przesyłanie formularza – Edycja i przesyłanie formularzy HTML z Aspose.HTML dla Javy](/html/java/css-html-form-editing/html-form-editing/)
 - [Automatyzuj wypełnianie formularzy HTML Aspose przy użyciu Aspose.HTML dla Javy](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Edycja formularzy CSS i HTML z Aspose.HTML dla Javy](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

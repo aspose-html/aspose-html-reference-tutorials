@@ -51,10 +51,6 @@ title: Criar opções de manipulação de recursos e carregar um documento HTML 
 url: /pt/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie opções de tratamento de recursos e carregue um documento HTML em Python
 
 Se você precisa **criar opções de tratamento de recursos** para uma importação de HTML, este guia mostra exatamente como fazer. Seja lidando com uma página modesta ou uma *página HTML grande* que carrega muitos recursos externos, as etapas abaixo permitem controlar a profundidade, evitar referências circulares e manter o uso de memória previsível.
@@ -228,8 +224,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Renderizar HTML – Guia Completo com Manipulador de Recursos Personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Carregar HTML Usando URL em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Carregar HTML Usando um Servidor Remoto em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

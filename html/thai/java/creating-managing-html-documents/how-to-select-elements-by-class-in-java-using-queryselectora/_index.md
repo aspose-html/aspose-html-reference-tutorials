@@ -48,10 +48,6 @@ title: วิธีเลือกองค์ประกอบตามคล�
 url: /th/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเลือกองค์ประกอบโดยคลาสใน Java ด้วย querySelectorAll
 
 หากคุณต้องการ **เลือกองค์ประกอบโดยคลาส** ขณะประมวลผลไฟล์ HTML ด้วย Java คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไร คุณจะได้เรียนรู้การอ่าน HTML จากไฟล์, ใช้ `querySelectorAll` เพื่อค้นหาลิงก์ภายนอก, และวนซ้ำ `NodeList` ที่ได้อย่างปลอดภัย
@@ -246,8 +242,3 @@ A: หลังจากได้ `Element` แต่ละอันแล้ว
 - [วิธี query HTML ใน Java – เลือกองค์ประกอบ, กรองตามแอตทริบิวต์, และดึงข้อความ](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [วนซ้ำ NodeList Java – อ่าน HTML & ดึง src ของรูปภาพ](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

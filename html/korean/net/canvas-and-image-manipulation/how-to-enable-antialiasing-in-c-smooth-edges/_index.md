@@ -22,10 +22,6 @@ title: C#에서 안티앨리어싱을 활성화하는 방법 – 부드러운 �
 url: /ko/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 안티앨리어싱 활성화 방법 – 부드러운 가장자리
 
 C# 그리기 루틴에서 **안티앨리어싱을 어떻게 활성화하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 UI가 풍부한 그래픽을 렌더링할 때마다 거친 선과 흐릿한 텍스트와 싸우고 있습니다. 좋은 소식은 몇 가지 속성만 조정하면 거친 가장자리를 부드러운 시각 효과로 바꿀 수 있고, **텍스트 렌더링 품질 향상**도 눈에 띄게 개선된다는 점입니다.
@@ -218,8 +214,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 행복한 코딩 되시고, 부드러운 시각 효과를 즐기세요! 
 
 ![Screenshot of antialias_demo.png showing smooth edges and clear text – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

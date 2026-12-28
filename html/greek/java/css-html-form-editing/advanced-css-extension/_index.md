@@ -61,10 +61,6 @@ url: /el/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε το aspose: Προηγμένες Τεχνικές Επέκτασης CSS με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -218,11 +214,3 @@ A: Όχι, μια μόνο άδεια Aspose.HTML καλύπτει όλες τι
 - [Πώς να Επεξεργαστείτε CSS - Προηγμένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Δημιουργία εγγράφου html java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Δημιουργία PDF από HTML – Ορισμός User Style Sheet στο Aspose.HTML για Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Vytvoření HTML dokumentu v C# – Kompletní průvodce s vlastním spr�
 url: /cs/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu C# – Kompletní průvodce s vlastním správcem zdrojů
 
 Už jste se někdy zamysleli, jak **vytvořit HTML dokument C#** bez zápisu statického souboru na disk? Nejste v tom jediní. Mnoho vývojářů potřebuje generovat HTML za běhu – například těla e‑mailů, dynamické reporty nebo server‑side rendering – a přitom nechtějí zaplétat souborový systém.  
@@ -235,8 +231,3 @@ Právě jsme ukázali, jak **create HTML document C#** pomocí Aspose.HTML, zach
 Další kroky? Zkuste přidat CSS stylopis přes handler, nebo streamovat HTML přímo do odpovědi ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Můžete také výstup připojit k PDF konvertoru nebo knihovně HTML‑to‑image pro komplexnější workflow.
 
 Máte otázky ohledně zpracování obrázků, asynchronního ukládání nebo integrace s dalšími knihovnami? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

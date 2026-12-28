@@ -35,10 +35,6 @@ title: Convertir HTML a Markdown con GitLab Markdown
 url: /es/python/general/convert-html-to-markdown-with-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown – Complete Tutorial
 
 ¿Alguna vez necesitaste **convertir HTML a markdown** pero no estabas seguro de qué biblioteca maneja la sintaxis al estilo GitLab? No estás solo. En muchos proyectos la salida markdown debe coincidir con las particularidades de GitLab: tablas, listas de tareas y bloques de código con fences se comportan de forma un poco diferente a CommonMark estándar.  
@@ -199,8 +195,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

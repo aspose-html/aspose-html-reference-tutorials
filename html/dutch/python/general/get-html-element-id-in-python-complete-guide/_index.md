@@ -58,10 +58,6 @@ title: HTML-element-ID verkrijgen in Python – Complete gids
 url: /nl/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haal HTML-element-ID op in Python – Complete Gids
 
 Heb je ooit **HTML-element-ID opvragen in Python** nodig gehad, maar wist je niet hoe je ruwe bytes als een document moet laden? In deze tutorial laten we je zien hoe je **bytes naar HTML converteert**, **een element op ID opvraagt**, en **HTML-element weergeeft** met de Aspose.HTML bibliotheek.  
@@ -252,8 +248,3 @@ Heb je een lastig HTML‑fragment dat je niet kunt parseren? Laat een reactie ac
 - [Element toevoegen aan body met Aspose.HTML voor Java met een DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hoe HTML naar JPEG converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

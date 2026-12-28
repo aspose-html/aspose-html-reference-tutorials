@@ -21,10 +21,6 @@ title: 在 C# 中设置 PDF 页面大小 – 将 HTML 转换为 PDF
 url: /zh/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中设置 PDF 页面大小 – 将 HTML 转换为 PDF
 
 是否曾经需要在 *convert HTML to PDF* 时 **set PDF page size**，并且想知道为什么输出总是偏离中心？你并不孤单。在本教程中，我们将准确展示如何使用 Aspose.HTML **set PDF page size**，将 HTML 保存为 PDF，甚至生成带有清晰文字提示的 A4 PDF。
@@ -187,8 +183,3 @@ ConvertHtmlToPdf(
 接下来做什么？尝试将 A4 尺寸替换为自定义收据尺寸，实验不同的 `TextOptions`（如 `FontEmbeddingMode`），或将多个 HTML 片段串联成多页 PDF。该库非常灵活——尽情发挥吧。
 
 如果你觉得本指南有帮助，请在 GitHub 上给它加星，分享给团队成员，或留下你的技巧评论。祝编码愉快，享受这些完美尺寸的 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

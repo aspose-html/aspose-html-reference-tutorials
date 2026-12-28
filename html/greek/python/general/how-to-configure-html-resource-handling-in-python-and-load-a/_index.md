@@ -34,10 +34,6 @@ title: Πώς να ρυθμίσετε τη διαχείριση πόρων HTML 
 url: /el/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαμορφώσετε τη διαχείριση πόρων HTML σε Python και να φορτώσετε ένα έγγραφο HTML
 
 Αν χρειάζεστε **configure HTML resource handling** ενώ εργάζεστε με αρχεία HTML σε Python, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε επίσης τον καλύτερο τρόπο για **load HTML document python** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML for Python, ώστε να μπορείτε να επεξεργάζεστε ένθετους πόρους με ασφάλεια και αποδοτικότητα.
@@ -192,8 +188,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

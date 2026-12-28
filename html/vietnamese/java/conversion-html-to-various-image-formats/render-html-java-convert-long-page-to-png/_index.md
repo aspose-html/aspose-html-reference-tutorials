@@ -22,10 +22,6 @@ title: 'Kết xuất HTML bằng Java: Chuyển Trang Dài Sang PNG'
 url: /vi/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Java – Chuyển Trang Dài Sang PNG
 
 Bạn đã bao giờ cần **render HTML Java** và muốn có một file PNG sắc nét, nhưng trang bạn đang làm việc lại kéo dài vô hạn? Đó là một vấn đề phổ biến khi bạn có một báo cáo dài, danh sách hoá đơn, hoặc một bài blog cuộn dài mà bạn muốn chụp lại để gửi email hoặc lưu trữ.  
@@ -219,8 +215,3 @@ A: The renderer scales the content to fit the specified width, preserving aspect
 ## Wrap‑Up
 
 Chúng ta vừa **rendered HTML Java** thành một ảnh PNG, cắt một trang dài thành một khối dễ quản lý, và đã đề cập tới các tùy chỉnh phổ biến nhất bạn có thể cần. Dù bạn đang tạo thumbnail cho một CMS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

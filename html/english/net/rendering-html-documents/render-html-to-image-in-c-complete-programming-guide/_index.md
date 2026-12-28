@@ -43,10 +43,6 @@ title: Render HTML to Image in C# – Complete Programming Guide
 url: /net/rendering-html-documents/render-html-to-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image in C# – Complete Programming Guide
 
 Ever wondered how to **render HTML to image** directly from a C# application? You're not the only one. Whether you need a thumbnail for an email preview, a snapshot of a dynamic report, or just a quick PNG of a styled paragraph, turning HTML into a PNG is surprisingly easy with Aspose.HTML. In this guide we’ll walk through creating an HTML document in C#, applying a bold‑italic font style programmatically, and finally **save HTML as PNG**—all in just a few lines of code.
@@ -229,17 +225,10 @@ From here you can explore higher‑resolution rendering, add complex CSS, or eve
 
 Got questions about performance, licensing, or advanced styling? Drop a comment or check out the Aspose.HTML documentation for deeper dives. Happy coding, and enjoy turning HTML into crisp images!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

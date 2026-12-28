@@ -23,10 +23,6 @@ title: Buat PDF dari HTML di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari HTML di Java – Panduan Lengkap Langkah‑demi‑Langkah
 
 Pernah perlu **membuat PDF dari HTML** tetapi tidak yakin library mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang Java mengalami kendala ini ketika ingin mengubah halaman landing page pemasaran, template faktur, atau laporan yang dihasilkan secara dinamis menjadi PDF yang dapat dicetak.  
@@ -251,8 +247,3 @@ Cobalah, eksperimen dengan pengaturan halaman yang berbeda, dan biarkan library 
 ![Diagram Membuat PDF dari HTML](https://example.com/images/create-pdf-from-html.png "Diagram yang menggambarkan alur konversi HTML → PDF – buat pdf dari html")
 
 *Teks alt gambar: buat pdf dari html*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo PNG từ HTML – Hướng dẫn C# đầy đủ
 url: /vi/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo PNG từ HTML** nhưng không chắc nên dùng thư viện nào? Bạn không phải là người duy nhất. Trong nhiều kịch bản web‑to‑desktop—như ảnh thu nhỏ email, ảnh chụp nhanh báo cáo, hoặc bản xem trước PDF—việc chuyển một trang HTML thành ảnh PNG là một nhiệm vụ phổ biến, nhưng lại khá khó khăn.  
@@ -192,8 +188,3 @@ Hãy thử nghiệm—thay đổi độ rộng, chơi với DPI, hoặc thử n�
 * Sử dụng cách tiếp cận `ImageDevice` để tạo ảnh thu nhỏ cho một gallery.
 
 Nếu có bất kỳ thắc mắc nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc biến HTML thành những PNG đẹp mắt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

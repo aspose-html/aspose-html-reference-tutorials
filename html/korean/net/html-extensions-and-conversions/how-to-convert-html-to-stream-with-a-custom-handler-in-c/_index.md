@@ -58,10 +58,6 @@ title: C#에서 사용자 정의 핸들러를 사용하여 HTML을 스트림으�
 url: /ko/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 핸들러로 HTML을 스트림으로 변환하는 방법
 
 .NET 애플리케이션에서 **HTML을 스트림으로 변환**해야 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. *커스텀 리소스 핸들러*가 생성된 HTML 출력을 `MemoryStream`에 직접 캡처하는 권장 방법인 이유를 확인하고, 오늘 바로 프로젝트에 붙여넣을 수 있는 정확한 코드를 얻을 수 있습니다.
@@ -289,8 +285,3 @@ Response.ContentType = "text/html";
 - [Aspose HTML에서 커스텀 리소스 핸들러 – 스트림 저장 가이드](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML 저장 옵션: C#에서 HTML을 스트림으로 저장](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [C#에서 커스텀 리소스 핸들러로 HTML 저장하는 방법](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

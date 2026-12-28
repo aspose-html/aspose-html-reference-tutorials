@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 .NET 中操作 Canvas
 
 # 關於使用 Aspose.HTML for .NET 的深入教學課程
@@ -137,10 +133,3 @@ A2：是的，Aspose.HTML for .NET可以在各種環境中使用，包括Windows
 ### 問題 5：我可以使用 Aspose.HTML for .NET 將 HTML 文件匯出為哪些文件格式？
 
 A5：Aspose.HTML for .NET 支援匯出為各種格式，包括 XPS、PDF 等。瀏覽文件以取得詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

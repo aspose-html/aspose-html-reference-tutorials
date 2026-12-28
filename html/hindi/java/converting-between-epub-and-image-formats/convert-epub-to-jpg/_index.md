@@ -37,10 +37,6 @@ url: /hi/java/converting-between-epub-and-image-formats/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB को JPG में बदलें Aspose.HTML for Java के साथ
 
 इस चरण‑दर‑चरण ट्यूटोरियल में, हम आपको Aspose.HTML for Java का उपयोग करके **EPUB को कैसे बदलें** फ़ाइलों को JPG इमेज में बदलने की प्रक्रिया दिखाएंगे। चाहे आपको थंबनेल जनरेट करने हों, प्रीव्यू इमेज बनानी हों, या वेब पेज में ईबुक पेज एम्बेड करने हों, EPUB को JPG में बदलना तेज़, विश्वसनीय और Aspose.HTML के साथ पूरी तरह प्रोग्रामेबल है।
@@ -132,15 +128,6 @@ A: Java 8 और उसके बाद के संस्करण समर
 
 - [Aspose.HTML for Java के साथ EPUB को PNG में बदलें](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [Aspose.HTML for Java का उपयोग करके EPUB को इमेज में बदलें – कस्टम पेज साइज सेट करें](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import java.io.FileInputStream;

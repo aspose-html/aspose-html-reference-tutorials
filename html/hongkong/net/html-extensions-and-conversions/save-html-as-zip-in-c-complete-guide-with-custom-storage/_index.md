@@ -23,10 +23,6 @@ title: 在 C# 中將 HTML 儲存為 ZIP – 完整指南（含自訂儲存）
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-with-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 儲存為 ZIP – 完整指南與自訂儲存
 
 有沒有需要 **將 HTML 儲存為 ZIP**，同時把所有圖片、腳本和樣式表一起打包的時候？依我的經驗，在 .NET 上最簡單的方式是依賴 Aspose.HTML 內建的 ZIP 支援。  
@@ -260,8 +256,3 @@ class Program
 準備好進一步了嗎？試著輸入包含圖片與樣式的完整網頁，或將儲存連接至 Azure Blob Storage，徹底避免本機檔案系統。結合 Aspose.HTML 的 ZIP 功能與自訂儲存邏輯，無所不能。  
 
 祝程式開發順利，願你的壓縮檔永遠整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

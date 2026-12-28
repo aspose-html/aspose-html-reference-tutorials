@@ -24,10 +24,6 @@ title: Criar PNG a partir de HTML – Guia completo em C# com Aspose.HTML
 url: /pt/net/generate-jpg-and-png-images/create-png-from-html-full-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PNG a partir de HTML – Tutorial Completo em C#
 
 Já precisou **criar PNG a partir de HTML** mas não tinha certeza de qual biblioteca forneceria resultados pixel‑perfeitos? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo ao tentar transformar uma página web dinâmica em uma imagem estática para relatórios, miniaturas ou pré‑visualizações de e‑mail.  
@@ -254,8 +250,3 @@ Mostramos uma maneira direta e pronta para produção de **criar PNG a partir de
 ---
 
 ![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "Create PNG from HTML flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

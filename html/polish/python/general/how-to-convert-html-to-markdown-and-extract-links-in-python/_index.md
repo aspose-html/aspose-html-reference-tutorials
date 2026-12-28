@@ -50,10 +50,6 @@ title: Jak przekonwertować HTML na Markdown i wyodrębnić linki w Pythonie
 url: /pl/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować HTML na Markdown i wyodrębniać linki w Pythonie
 
 Jeśli potrzebujesz **konwertować HTML na Markdown**, ten samouczek dostarcza kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak wyodrębnić linki z HTML, wybrać formatowanie Markdown w stylu GitLab oraz zapisać wynik w kilku linijkach kodu.
@@ -231,17 +227,10 @@ Teraz wiesz, jak **konwertować HTML na Markdown** w Pythonie, wyodrębniać lin
 
 Miłego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Convert HTML to Markdown Python – extract links & paragraphs](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

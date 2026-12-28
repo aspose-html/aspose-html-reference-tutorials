@@ -22,10 +22,6 @@ title: Assembly‑versie ophalen in C# – Snelle gids om de bibliotheekversie t
 url: /nl/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assembly‑versie ophalen in C# – Snelle gids
 
 Heb je ooit **assembly‑versie** van een third‑party DLL moeten **halen**, maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dat obstakel aan bij het debuggen of loggen van bibliotheekdetails. Het goede nieuws is dat .NET een nette reflection‑API biedt waarmee je **hoe je versie krijgt** zonder extra pakketten te installeren.
@@ -238,8 +234,3 @@ We hebben alles behandeld wat je nodig hebt om **assembly‑versie** in C# op te
 Met deze snippets kun je nu vol vertrouwen de vraag “**hoe je versie krijgt**” beantwoorden voor elke .NET‑bibliotheek, of het nu Aspose.HTML, Newtonsoft.Json, of een eigen plugin is. Volgende stap? Log de versie bij het opstarten van de applicatie, of bouw een kleine diagnostische pagina die alle geladen assemblies en hun versies weergeeft—handig voor support‑tickets en compliance‑audits.
 
 Happy coding, en onthoud: één snelle reflection‑aanroep is vaak alles wat je nodig hebt om **bibliotheekversie op te halen** en je software transparant te houden. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

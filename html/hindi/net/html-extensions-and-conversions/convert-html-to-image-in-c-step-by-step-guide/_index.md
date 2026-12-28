@@ -50,10 +50,6 @@ title: C# में HTML को इमेज में बदलें – च�
 url: /hi/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को इमेज में बदलें – पूर्ण गाइड
 
 क्या आपको कभी **HTML को इमेज में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी आपको पिक्सेल‑परफेक्ट परिणाम देगी? आप अकेले नहीं हैं। चाहे आप थंबनेल सेवा बना रहे हों, वेब पेज को आर्काइव कर रहे हों, या सोशल‑मीडिया प्रीव्यू जनरेट कर रहे हों, लाइव साइट को PNG में बदलना आपके टूलबॉक्स में एक उपयोगी ट्रिक है।
@@ -290,14 +286,8 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 
 ![HTML को इमेज में बदलने का उदाहरण आउटपुट](https://example.com/placeholder-output.png "HTML को इमेज में बदलने का उदाहरण आउटपुट")
 
-
 ## संबंधित ट्यूटोरियल
 
 - [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

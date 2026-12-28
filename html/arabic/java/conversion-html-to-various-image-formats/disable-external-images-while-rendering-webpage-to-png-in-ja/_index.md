@@ -47,10 +47,6 @@ title: تعطيل الصور الخارجية أثناء تحويل صفحة ا�
 url: /ar/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعطيل الصور الخارجية أثناء تحويل صفحة الويب إلى PNG في Java
 
 هل احتجت يومًا إلى **تعطيل الصور الخارجية** عند تحويل صفحة ويب إلى PNG في Java؟ ربما تقوم بإنشاء خدمة مصغرات يجب أن تظل معزولة عن الإنترنت العام، أو ترغب ببساطة في ضمان عدم تسرب أي صورة من طرف ثالث أثناء التحويل. في كلتا الحالتين، لقد وصلت إلى المكان الصحيح.
@@ -261,8 +257,3 @@ PNG image saved to: output/sandboxed.png
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [كيفية تعديل CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

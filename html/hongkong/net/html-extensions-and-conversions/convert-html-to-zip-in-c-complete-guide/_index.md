@@ -23,10 +23,6 @@ title: 在 C# 中將 HTML 轉換為 ZIP – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 ZIP – 完整指南
 
 是否曾經需要 **convert HTML to ZIP** 卻不知從何下手？你並不孤單；許多開發者在想要將網頁及其資源打包以供離線使用或輕鬆分發時，都會碰到這個問題。  
@@ -251,8 +247,3 @@ dotnet run
 接下來的步驟是什麼？可以將 `MyHandler` 中的 `MemoryStream` 換成 `FileStream`，以處理 GB 級別的圖片；或將此邏輯整合到 ASP.NET Core 端點，讓使用者即時下載 ZIP。您也可以探索不同的壓縮等級、密碼保護，或使用 `System.IO.Compression` 進行後續處理。
 
 歡迎自行實驗，並在留言告訴我們哪種變化最適合您的專案。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

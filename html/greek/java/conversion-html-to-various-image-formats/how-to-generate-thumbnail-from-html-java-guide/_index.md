@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε μικρογραφία από HTML
 url: /el/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε Μικρογραφία από HTML – Οδηγός Java
 
 Κάποτε χρειάστηκε να **δημιουργήσετε μικρογραφία** από μια σελίδα HTML σε Java αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Είτε χτίζετε μια υπηρεσία προεπισκόπησης για ένα CMS είτε χρειάζεστε γρήγορα στιγμιότυπα για αυτοματοποιημένες δοκιμές, η μετατροπή HTML σε PNG μικρογραφία είναι ένα κοινό πρόβλημα.
@@ -208,8 +204,3 @@ response.getOutputStream().write(imgBytes);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε διαφορετικές ρυθμίσεις `ImageSaveOptions` (όπως χρώμα φόντου ή επίπεδο συμπίεσης), ή ενσωματώστε την πισίνα σε ένα REST endpoint που δέχεται ακατέργαστο HTML και επιστρέφει μια μικρογραφία άμεσα. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τα βασικά.
 
 Καλό coding, και οι μικρογραφίες σας να είναι πάντα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

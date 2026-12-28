@@ -55,10 +55,6 @@ title: Comment rendre le HTML en PNG avec Aspose.HTML
 url: /fr/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML en PNG avec Aspose.HTML
 
 Vous vous êtes déjà demandé **comment rendre du HTML** directement dans un fichier image sans passer par une capture d'écran de navigateur ? Vous n'êtes pas seul. Que vous construisiez un générateur de vignettes pour des newsletters ou que vous ayez besoin d'un aperçu rapide de balisage généré par l'utilisateur, convertir du HTML en image est une astuce pratique. Dans ce tutoriel, nous parcourrons l'ensemble du processus — **convertir HTML en image**, **configurer la taille de l'image**, et **définir les options de texte** — afin que vous puissiez **enregistrer le HTML en PNG** en quelques lignes de C#.
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

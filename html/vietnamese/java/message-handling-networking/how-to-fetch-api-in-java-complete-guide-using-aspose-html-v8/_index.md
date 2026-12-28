@@ -24,10 +24,6 @@ title: Cách sử dụng Fetch API trong Java – Hướng dẫn chi tiết vớ
 url: /vi/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách fetch API trong Java – Hướng Dẫn Toàn Diện Sử Dụng Aspose HTML V8 Engine
 
 Bạn đã bao giờ tự hỏi **cách fetch API** từ Java mà không phải kéo vào một client HTTP nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển thường dùng Apache HttpClient hoặc OkHttp, rồi nhìn vào đoạn mã mẫu và nghĩ, “Phải có cách nào sạch hơn.”
@@ -192,8 +188,3 @@ Giải pháp hoàn chỉnh chỉ gồm vài dòng mã, nhưng nó loại bỏ nh
 Hãy tự do thử nghiệm—thay thế API placeholder bằng API của bạn, điều chỉnh việc trích xuất JSON, hoặc thậm chí render dữ liệu đã fetch vào một mẫu HTML bằng các tính năng thao tác DOM của Aspose HTML. Không gì là không thể khi bạn kết hợp độ vững chắc của Java với tính linh hoạt của JavaScript.
 
 Chúc lập trình vui vẻ, và tận hưởng sự đơn giản của việc fetch API theo cách **cách fetch api**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

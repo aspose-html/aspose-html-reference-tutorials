@@ -22,10 +22,6 @@ title: Jak použít querySelectorAll v Javě – filtrování podle třídy
 url: /cs/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít querySelectorAll v Javě – filtrování podle třídy
 
 Použití querySelectorAll v Javě je klíčové, když potřebujete získat konkrétní elementy z HTML dokumentu. V tomto tutoriálu budeme filtrovat elementy podle třídy, číst hodnoty atributů a iterovat přes NodeList, abychom získali ceny produktů z katalogové stránky.  
@@ -211,8 +207,3 @@ Uložte soubor, zkompilujte a spusťte — sledujte, jak se ceny vypisují. �
 | *Je `querySelectorAll` citlivý na velikost písmen?* | Ano — CSS selektory považují názvy tříd a atributů za citlivé na velikost písmen v HTML5. |
 | *Jak zacházet s obrovským HTML souborem?* | Aspose.HTML streamuje dokument, ale můžete také omezit selektor na podstrom (`someElement.querySelectorAll(...)`). |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

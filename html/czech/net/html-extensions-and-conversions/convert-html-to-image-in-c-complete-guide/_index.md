@@ -24,10 +24,6 @@ title: Převod HTML na obrázek v C# – Kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na obrázek v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **convert HTML to image** pro miniaturu dashboardu, náhled e‑mailu nebo PDF report? Je to situace, která se objevuje častěji, než byste čekali, zejména když pracujete s dynamickým webovým obsahem, který musí být vložen někde jinde.  
@@ -182,8 +178,3 @@ Nyní máte robustní end‑to‑end řešení pro **convert HTML to image** v C
 Od jednoduchých snímků po automatizovanou generaci reportů tato technika dobře škáluje. Dále zkuste experimentovat s dalšími výstupními formáty, jako JPEG nebo BMP, nebo integrujte kód do ASP.NET Core API, které vrací PNG přímo volajícím. Možnosti jsou prakticky neomezené.
 
 Šťastné kódování a ať vaše vykreslené obrázky vždy vypadají pixel‑perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

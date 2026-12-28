@@ -51,10 +51,6 @@ title: เรียกใช้ JavaScript ใน Java ด้วย Aspose.HTML
 url: /th/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # execute javascript in java – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **execute javascript in java** แต่ไม่แน่ใจว่าจะเรียกสคริปต์ที่อยู่ในสตริง HTML อย่างไร? คุณไม่ได้อยู่คนเดียว. นักพัฒนา Java จำนวนมากเจอปัญหานี้เมื่อพยายามทำอัตโนมัติหน้าเว็บ, ดึงข้อมูลแบบไดนามิก, หรือทดสอบตรรกะฝั่งไคลเอนต์โดยไม่ใช้เบราว์เซอร์  
@@ -216,8 +212,3 @@ public class JsExecutionExample {
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /zh-hant/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML 轉圖像：使用 Aspose.HTML 將 HTML 轉換為 PNG
 
 在現代 Java 網路服務中，**java html to image** 轉換是常見需求——無論是建立縮圖產生器、網頁存檔，或是製作可直接用於電子郵件的圖形。Aspose.HTML for Java 提供純 Java、高保真度的引擎，讓您能渲染任何 HTML 文件並直接匯出為 PNG 圖片，無需瀏覽器。在本教學中，您將看到如何執行轉換、可以調整哪些選項，以及如何避免常見陷阱。
@@ -162,15 +158,8 @@ A: 可以──遍歷檔案清單，對每個檔案重複使用相同的 `ImageS
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert Html To Webp Complete Java Guide With Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Converting HTML to Various Image Formats](/html/java/converting-html-to-various-image-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

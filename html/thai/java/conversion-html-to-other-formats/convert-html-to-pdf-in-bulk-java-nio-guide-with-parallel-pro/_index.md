@@ -48,10 +48,6 @@ title: แปลง HTML เป็น PDF ใน Java ด้วย Java NIO bulk
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ด้วย Java โดยใช้การประมวลผลเป็นกลุ่มของ Java NIO
 
 หากคุณต้อง **แปลง HTML เป็น PDF ด้วย Java** สำหรับหลายสิบหรือแม้แต่หลายร้อยไฟล์ การทำแบบไฟล์ต่อไฟล์จะกลายเป็นคอขวดด้านประสิทธิภาพอย่างรวดเร็ว โครงการส่วนใหญ่ในโลกจริงจะเก็บหน้า HTML ไว้ในโฟลเดอร์และต้องการเวอร์ชัน PDF ของแต่ละหน้าเพื่อการเก็บถาวร รายงาน หรือการแจกจ่ายแบบออฟไลน์ โดยการผสาน **Java NIO** เพื่อการนับไฟล์อย่างรวดเร็วกับความสามารถ **parallel processing** ของ Aspose.HTML คุณสามารถเปลี่ยนงานแบตช์ที่ช้าให้กลายเป็นไพป์ไลน์ความเร็วสูงที่เสร็จสิ้นในส่วนหนึ่งของเวลา
@@ -337,10 +333,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

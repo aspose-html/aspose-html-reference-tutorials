@@ -51,10 +51,6 @@ url: /ar/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF Java: تعيين هوامش الصفحة باستخدام Aspose.HTML
 
 في هذا الدرس ستكتشف **كيفية تحويل HTML إلى PDF Java**‑style باستخدام Aspose.HTML لـ Java بينما تتعلم أيضًا كيفية تعيين هوامش صفحة مخصصة، وإدراج أرقام الصفحات، وإضافة عنوان للوثيقة. سنستعرض إرشادات واضحة خطوة بخطوة يمكنك نسخها إلى مشروعك الخاص، حتى تتمكن من إنتاج ملفات PDF ذات مظهر احترافي مباشرةً من HTML في بضع دقائق فقط.
@@ -201,15 +197,8 @@ try {
 **تم الاختبار مع:** Aspose.HTML for Java 23.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة أرقام الصفحات باستخدام Aspose.HTML Java – الاستخدام المتقدم](/html/java/advanced-usage/)
 - [ضبط حجم صفحة PDF باستخدام Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

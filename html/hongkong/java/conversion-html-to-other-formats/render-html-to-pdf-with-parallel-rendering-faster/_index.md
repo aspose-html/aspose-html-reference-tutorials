@@ -21,10 +21,6 @@ title: 使用平行渲染將 HTML 轉為 PDF – 更快
 url: /zh-hant/java/conversion-html-to-other-formats/render-html-to-pdf-with-parallel-rendering-faster/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用平行渲染將 HTML 轉換為 PDF – 更快
 
 有沒有曾經需要 **render html to pdf**，卻感覺轉換速度緩慢？你並不是唯一的——許多開發者在處理大型或複雜的 HTML 頁面時都會碰到同樣的問題。好消息是？Aspose HTML for Java 現在提供了 **parallel rendering engine**，可以 **improve rendering performance**，而且只需要一行程式碼即可啟用。
@@ -262,8 +258,3 @@ Parallel rendering enabled: true
 如果您已準備好進一步探索，可參考以下相關主題：
 
 - **Convert HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

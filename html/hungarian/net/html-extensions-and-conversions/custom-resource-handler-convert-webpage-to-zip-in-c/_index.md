@@ -25,10 +25,6 @@ title: egyedi erőforráskezelő – Weboldal ZIP-be konvertálása C#-ban
 url: /hu/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # egyéni erőforráskezelő – Weboldal konvertálása ZIP-be C#-ban
 
 Valaha szükséged volt már **custom resource handler**-re, hogy egy élő oldalt lekérj és minden eszközt egyetlen ZIP fájlba helyezz? Igen, ez egy olyan helyzet, amellyel sokan szembesülünk, amikor egy marketing landing oldalt szeretnénk archiválni vagy egy súgó cikk offline másolatát szállítani. A jó hír? Az Aspose.HTML‑vel **convert URL to zip**-t néhány C# sorral megvalósíthatsz – nincs szükség külső eszközökre, nincs kézi zip‑elés.
@@ -271,8 +267,3 @@ Futtasd a `dotnet run` paranccsal. Néhány másodperc után a projekt mappájá
 ## Összegzés
 
 Most bemutattuk, hogyan alakíthat egy **custom resource handler** bármely élő URL-t egy rendezett ZIP csomaggá – lényegében egy **download webpage zip** segédeszközt, amely néhány C# sorból áll. A megközelítés
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

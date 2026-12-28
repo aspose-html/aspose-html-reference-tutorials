@@ -93,10 +93,6 @@ url: /hi/java/message-handling-networking/message-handler-pipeline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP से PDF उत्पन्न करने के लिए Aspose.HTML for Java का उपयोग कैसे करें
 
 ## परिचय
@@ -247,10 +243,3 @@ A: `IMessageHandler` इंटरफ़ेस को लागू करें, 
 - [Aspose.HTML के साथ .NET में PdfDevice द्वारा एन्क्रिप्टेड PDF उत्पन्न करें](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [.NET में Aspose.HTML के साथ SVG को PDF में बदलें](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

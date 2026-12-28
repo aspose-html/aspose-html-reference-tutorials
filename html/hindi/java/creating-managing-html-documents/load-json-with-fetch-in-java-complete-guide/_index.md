@@ -52,10 +52,6 @@ title: जावा में फ़ेच के साथ JSON लोड क�
 url: /hi/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load JSON with Fetch – Complete Java Tutorial
 
 क्या आपने कभी सोचा है कि **fetch के साथ JSON लोड** कैसे किया जाए जबकि आप एक शुद्ध Java एप्लिकेशन के भीतर ही रहें? आप अकेले नहीं हैं। कई डेवलपर्स को एक आधुनिक REST एन्डपॉइंट को कॉल करने की ज़रूरत पड़ती है लेकिन वे भारी‑वजन वाले HTTP क्लाइंट लाइब्रेरी को शामिल नहीं करना चाहते। अच्छी खबर? आप ब्राउज़र‑जैसे `HTMLDocument` क्लास की शक्ति का उपयोग कर सकते हैं, एक JavaScript इंजन को स्पिन अप कर सकते हैं, और `fetch` को सभी काम करने दे सकते हैं—सभी Java से।
@@ -284,8 +280,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

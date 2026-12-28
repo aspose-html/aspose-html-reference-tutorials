@@ -22,10 +22,6 @@ title: Výběr divu podle třídy v Javě – Kompletní průvodce XPath
 url: /cs/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výběr div podle třídy v Javě – Kompletní průvodce XPath
 
 Už jste někdy potřebovali **select div by class** v Java projektu, ale nebyli jste si jisti, které API vám poskytne spolehlivý výsledek? Nejste v tom sami. Většina vývojářů narazí na stejnou překážku, když se snaží parsovat HTML soubor, počkat, až se načte, a pak spustit XPath výraz, který vrací `NodeSet`.  
@@ -203,8 +199,3 @@ Právě jsme ukázali, jak **select div by class** v Javě pomocí Aspose.HTML, 
 Další kroky? Zkuste vyměnit predikát za jiné atributy, experimentovat s funkcemi XPath `map` nebo `for-each`, nebo integrovat tento úryvek do většího pipeline pro web‑scraping. Nyní máte stavební bloky pro **load HTML Java**, **wait for HTML load** a **evaluate XPath Java** jako profesionál.
 
 Šťastné kódování a neváhejte položit své otázky v komentářích – žádný problém není příliš malý, když jde o zvládnutí XPath v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

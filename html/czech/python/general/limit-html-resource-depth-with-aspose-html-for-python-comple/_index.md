@@ -56,10 +56,6 @@ title: Omezte hloubku zdrojů HTML pomocí Aspose.HTML pro Python – kompletní
 url: /cs/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omezte hloubku zdrojů HTML pomocí Aspose.HTML pro Python – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **omezit hloubku zdrojů HTML** při převodu nebo zpracování webových stránek v Pythonu? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy externí aktiva jako obrázky, skripty nebo styly se rozvětvují mnohem dál, než je potřeba, což způsobuje pomalejší sestavení a nafouknutý výstup.  
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cómo seleccionar elementos por clase en Java usando querySelectorAll
 url: /es/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo seleccionar elementos por clase en Java usando querySelectorAll
 
 Si necesitas **seleccionar elementos por clase** mientras procesas un archivo HTML en Java, esta guía te muestra exactamente cómo hacerlo. Aprenderás a leer HTML desde un archivo, usar `querySelectorAll` para encontrar enlaces externos y recorrer de forma segura el `NodeList` resultante.
@@ -241,17 +237,10 @@ Ahora sabes cómo **seleccionar elementos por clase**, **leer HTML desde un arch
 
 A continuación, explora temas relacionados como **parsear contenido dinámico con HTMLUnit**, **escribir HTML modificado de vuelta al disco**, o **usar streams de Java para recopilar URLs de enlaces en una lista**. Cada uno de estos se basa en la técnica central de selección basada en clases demostrada aquí. ¡Feliz codificación!
 
-
 ## What Should You Learn Next?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

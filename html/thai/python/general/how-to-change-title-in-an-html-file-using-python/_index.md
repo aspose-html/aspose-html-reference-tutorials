@@ -33,10 +33,6 @@ title: วิธีเปลี่ยนหัวเรื่องในไฟ�
 url: /th/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยน title ในไฟล์ HTML ด้วย Python
 
 หากคุณต้องการ **how to change title** ในเอกสาร HTML อย่างอัตโนมัติ Python ทำให้การทำงานนี้ง่ายดาย ในบทแนะนำนี้คุณจะอ่านไฟล์ HTML, ปรับปรุงองค์ประกอบ `<title>`, และบันทึก HTML ที่แก้ไขแล้วกลับไปยังดิสก์—ทั้งหมดด้วยโค้ดที่ชัดเจนและสามารถรันได้
@@ -253,8 +249,3 @@ python change_title.py
 - [วิธีบันทึก HTML ด้วย Aspose.Html – คู่มือ C# ฉบับสมบูรณ์](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [วิธีแปลง HTML เป็น PNG – คู่มือขั้นตอนเต็ม](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

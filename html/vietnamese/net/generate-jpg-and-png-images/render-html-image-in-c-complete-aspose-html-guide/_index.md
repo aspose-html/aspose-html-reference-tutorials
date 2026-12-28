@@ -24,10 +24,6 @@ title: Hiển thị hình ảnh HTML trong C# – Hướng dẫn đầy đủ As
 url: /vi/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất hình ảnh HTML trong C# – Hướng dẫn đầy đủ Aspose.Html
 
 Bạn đã bao giờ cần **render HTML image** từ một đoạn mã HTML nhưng không chắc nên chọn API nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển đổi HTML động thành PNG hoặc JPEG ngay lập tức. Tin tốt là gì? Aspose.Html làm cho việc này trở nên dễ dàng, và bạn thậm chí có thể gắn một handler tùy chỉnh để kiểm soát nơi các tài nguyên được lưu.
@@ -259,8 +255,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thay đổi `ImageSaveOptio
 Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy thoải mái để lại bình luận. Chúc bạn lập trình vui vẻ và tận hưởng việc biến HTML thành các pixel!
 
 ![Sơ đồ quy trình render html image](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ tags:
 title: "Hogyan hívjunk Java-t JavaScript-ből async fetch és JS motor segítségével"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hívjunk Java-t JavaScript aszinkron fetch és JS motorból
 
 Ebben az útmutatóban megtudja, **hogyan hívhat Java-t JavaScript‑ből** az Aspose.HTML használatával, aszinkron JavaScript‑et futtathat a modern **fetch API**‑val, és JSON adatot szerezhet vissza Java‑ba. A példa teljesen egy Java‑alapú HTML dokumentumban fut—nem szükséges külső webszerver vagy extra könyvtár. A végére egy kész, futtatható kódrészletet kap, amely bemutatja a tiszta hidat a Java és a JavaScript között, tökéletes szerveroldali rendereléshez vagy egyedi szkriptelési forgatókönyvekhez.
@@ -308,8 +304,3 @@ Boldog kódolást!
 - [Java hívása JavaScript‑ből Host Objektum hozzáadásával és JavaScript futtatása](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Hogyan futtassunk JavaScript‑et Java‑ban – Teljes útmutató](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Script végrehajtás engedélyezése Java‑ban – Teljes Aspose HTML útmutató](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

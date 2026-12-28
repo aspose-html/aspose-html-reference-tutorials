@@ -57,10 +57,6 @@ title: 將 HTML 轉換為 PDF – 完整指南（含深度限制）
 url: /zh-hant/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PDF – 完整指南與深度限制
 
 是否曾需要 **convert HTML to PDF**，卻擔心無止盡的連結資源會讓檔案體積暴增？你並不孤單。許多開發者在嘗試 **save webpage as PDF** 時，常會意外得到一份充斥外部 CSS、JavaScript 與圖片的龐大文件，而這些資源本不該出現在 PDF 中。
@@ -284,8 +280,3 @@ print(f"✅ Conversion complete! PDF saved to: {OUTPUT_FILE}")
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

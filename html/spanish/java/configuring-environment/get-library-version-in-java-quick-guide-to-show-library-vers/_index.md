@@ -51,10 +51,6 @@ title: Cómo obtener la versión de un jar en java – guía rápida
 url: /es/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la versión de la biblioteca en Java – guía rápida para mostrar la versión de la biblioteca
 
 ¿Alguna vez necesitaste **obtener la versión de la biblioteca** mientras depurabas una aplicación Java y no sabías dónde buscar? No estás solo; muchos desarrolladores se topan con esa pared cuando la compilación se siente “caja‑de‑misterios”. La buena noticia es que recuperar la versión es pan comido—solo una llamada, y puedes **mostrar la versión de la biblioteca** directamente en tu consola. En esta guía también cubriremos cómo **imprimir la versión de la biblioteca java** para Aspose.HTML, para que nunca te preguntes qué jar estás ejecutando realmente.
@@ -255,11 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Obtener la versión de la biblioteca en Java Guía rápida para mostrar la versión de la biblioteca](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Leer archivo ZIP Java – Tutorial del manejador de mensajes Aspose.HTML](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Leer entrada ZIP Java – Manejador ZIP en Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak vytvořit sandbox java – úplný průvodce
 url: /cs/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sandbox v Javě – kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vytvořit sandbox v Javě** pro vykreslování nedůvěryhodného webového obsahu v Javě? Nejste v tom sami. Mnoho vývojářů potřebuje bezpečný prostor, kde může být HTML vykresleno, aniž by ohrozilo hostitelský systém, a Aspose.HTML Sandbox to dělá hračkou. V tomto tutoriálu projdeme nastavením velikosti obrazovky, zakázáním přístupu k síti, načtením HTML dokumentu a nakonec jeho vykreslením – vše uvnitř sandboxovaného prostředí.
@@ -245,10 +241,3 @@ A: Ano – Aspose.HTML vyžaduje platnou licenci pro produkční nasazení; pro 
 - [Jak použít sandbox pro HTML do PDF v Javě – krok za krokem](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Vytvoření kompletního Aspose HTML sandboxu – Java průvodce](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Jak vytvořit sandbox v Javě – kompletní průvodce](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

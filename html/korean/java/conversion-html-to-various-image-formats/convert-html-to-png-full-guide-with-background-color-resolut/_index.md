@@ -23,10 +23,6 @@ title: HTML을 PNG로 변환 – 배경 색상 및 해상도 포함 전체 가�
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환 – 완전 프로그래밍 튜토리얼
 
 HTML을 **PNG로 변환**해야 하는데 출력이 선명하고 올바른 배경을 유지하고 싶으신가요? Aspose.HTML for Java를 사용한 HTML을 PNG로 변환은 간단하며, 몇 줄의 코드만으로 **이미지 배경 색상 변경**, **투명 배경 교체**, **출력 해상도 설정**도 할 수 있습니다.  
@@ -229,8 +225,3 @@ Aspose.HTML for Java를 사용해 **HTML을 PNG로 변환**하는 데 필요한 
 ![Convert HTML to PNG example output](/images/convert-html-to-png.png "Screenshot showing a PNG generated from HTML – convert html to png")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

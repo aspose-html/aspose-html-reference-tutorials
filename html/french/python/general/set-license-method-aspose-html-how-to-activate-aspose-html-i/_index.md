@@ -48,10 +48,6 @@ title: Méthode set_license d’Aspose HTML – comment activer Aspose.HTML 
 url: /fr/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # méthode set_license aspose html – activer Aspose.HTML en Python
 
 Si vous devez utiliser **set_license method aspose html** pour déverrouiller l’ensemble complet des fonctionnalités d’Aspose.HTML dans un projet Python, ce guide vous accompagne pas à pas. Vous verrez pourquoi la méthode est importante, comment localiser votre fichier de licence, et quoi faire lorsque des problèmes courants apparaissent.
@@ -250,8 +246,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Appliquer une licence mesurée en .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tutoriel et exemple complet Aspose.HTML pour .NET](/html/indonesian/net/)
 - [Tutoriel complet et exemples d’Aspose.HTML pour .NET](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

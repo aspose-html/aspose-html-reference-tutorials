@@ -60,10 +60,6 @@ title: Crear Markdown a partir de HTML en Python – Guía completa paso a paso
 url: /es/python/general/create-markdown-from-html-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Markdown a partir de HTML en Python – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **create markdown from html** pero no estabas seguro de qué biblioteca elegir? No estás solo—muchos desarrolladores se topan con el mismo obstáculo al intentar automatizar pipelines de documentación. La buena noticia es que con solo unas pocas líneas de Python puedes **convert html to markdown** de forma fiable, y tendrás control total sobre casos extremos como tablas, fragmentos de código y caracteres Unicode.
@@ -323,8 +319,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

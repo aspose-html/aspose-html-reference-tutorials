@@ -34,10 +34,6 @@ url: /hi/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java के साथ कस्टम स्कीमा हैंडलर कैसे बनाएं
 
 ## परिचय
@@ -174,10 +170,3 @@ public class CustomHandlerTest {
 - [Aspose.HTML for Java में कस्टम स्कीमा फ़िल्टर और मेसेज हैंडलिंग](/html/java/custom-schema-message-handling/)
 - [कस्टम स्कीमा फ़िल्टर (Java) का उपयोग करके HTML को कैसे फ़िल्टर करें](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Aspose.HTML for Java में मेसेज हैंडलिंग और नेटवर्किंग](/html/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

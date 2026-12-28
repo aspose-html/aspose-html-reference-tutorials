@@ -24,10 +24,6 @@ title: Jak odczytywać CSS w Javie – symuluj ekran mobilny i testuj zapytania 
 url: /pl/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać CSS w Javie – symulacja ekranu mobilnego i testowanie zapytań medialnych
 
 Zastanawiałeś się kiedyś **jak odczytać CSS** z żywego dokumentu HTML, udając że jesteś na telefonie? Być może dopasowujesz responsywny baner hero i musisz zweryfikować kolor tła, który generuje zapytanie medialne. W tym tutorialu pokażemy Ci kompletną, uruchamialną rozwiązanie, które pozwala **symulować ekran mobilny**, **ustawiać współczynnik pikseli urządzenia**, **pobierać styl elementu** oraz **testować zapytania medialne** — wszystko przy użyciu Aspose HTML for Java.
@@ -190,8 +186,3 @@ Masz teraz solidny, kompleksowy przepis na **jak odczytać CSS** z dokumentu HTM
 Gotowy na kolejny krok? Spróbuj wyodrębnić inne wyliczone właściwości (rozmiar czcionki, margines itp.), przeiterować listę selektorów lub osadzić tę logikę w zestawie testów JUnit. Ten sam wzorzec działa dla każdego responsywnego komponentu, który musisz zweryfikować.
 
 Miłego kodowania i niech Twoje zapytania medialne zawsze zachowują się zgodnie z zamierzeniami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

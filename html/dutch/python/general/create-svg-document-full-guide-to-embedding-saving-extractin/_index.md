@@ -49,10 +49,6 @@ title: SVG-document maken – Volledige gids voor het insluiten, opslaan en extr
 url: /nl/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-document maken – Volledige gids voor insluiten, opslaan & extraheren van SVG
 
 Heb je je ooit afgevraagd hoe je **create SVG document** programmatisch kunt maken zonder een grafische editor te openen? Je bent niet de enige. Of je nu een dynamisch logo voor een webapp nodig hebt of snel een diagram voor een rapport, het genereren van SVG on‑the‑fly kan je uren handmatig werk besparen. In deze tutorial lopen we stap voor stap door het maken van een SVG‑document, het insluiten van die SVG in een HTML‑pagina, het opslaan van het SVG‑bestand en uiteindelijk het weer extraheren van de SVG – alles met Aspose.HTML voor Python.
@@ -276,17 +272,10 @@ Voel je vrij om te experimenteren – SVG is XML, dus de mogelijkheden zijn onbe
 
 Happy vector coding!
 
-
 ## What Should You Learn Next?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

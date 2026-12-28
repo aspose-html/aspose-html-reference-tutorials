@@ -29,10 +29,6 @@ title: Maak een vet en cursief lettertype in C# – Complete gids
 url: /nl/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype vet en cursief maken in C# – Complete gids
 
 Heb je ooit moeten **create font bold italic** in een C# web‑rendering project, maar wist je niet welke API je moest aanroepen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst met Aspose.Html werken. Het goede nieuws is dat je **create font bold italic** kunt doen in slechts twee regels code, en je leert ook hoe je **apply multiple font styles** en **set font size family** kunt toepassen terwijl je bezig bent.
@@ -184,8 +180,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe combineer je lettertypen programmatisch in C# – Stapsgewijze handleiding](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [PDF maken vanuit HTML – Stel gebruikers‑style‑sheet in Aspose.HTML voor Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Hoe lettertype insluiten bij het converteren van EPUB naar PDF in Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

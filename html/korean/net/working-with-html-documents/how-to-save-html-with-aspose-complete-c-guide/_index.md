@@ -22,10 +22,6 @@ title: Aspose로 HTML 저장하기 – 완전 C# 가이드
 url: /ko/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 HTML 저장하기 – 완전한 C# 가이드
 
 **How to save HTML**는 웹 페이지를 보관하거나 다른 서비스에 전달하거나, 오프라인에서 리소스를 검사해야 할 때 흔히 수행하는 작업입니다. URL에서 HTML을 로드하고, Aspose를 사용하며, 임시 파일 없이 스트림에 HTML을 쓰는 방법이 궁금하셨나요? 이 튜토리얼에서는 정확히 그 작업을 수행하는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다.
@@ -228,8 +224,3 @@ class Program
 ## 마무리
 
 우리는 Aspose의 강력한 API를 사용하여 **how to save HTML**을 시연했으며, **loading html from url**의 미묘한 차이를 다루고, 리소스 처리를 위해 **how to use Aspose**를 설명했으며, **write HTML to stream**을 깔끔하게 구현하는 방법을 보여주었습니다. 이 접근 방식은 가볍고 임시 파일이 필요 없으며, 클라우드 함수나 백그라운드 작업 등에 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

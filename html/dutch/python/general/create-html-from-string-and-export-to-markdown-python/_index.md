@@ -56,10 +56,6 @@ title: HTML genereren uit string en exporteren naar Markdown (Python)
 url: /nl/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML maken vanuit string en exporteren naar Markdown (Python)
 
 Als je **HTML vanuit een string moet maken** en vervolgens **HTML naar Markdown moet converteren**, leidt deze gids je door het volledige proces. Je leert hoe je HTML naar Markdown kunt exporteren terwijl je controle houdt over welke functies—zoals links en alinea's—worden opgenomen.
@@ -269,8 +265,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML maken vanuit string in C# – Gids voor aangepaste resourcehandler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -98,10 +98,6 @@ url: /nl/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑formulier indienen Java – Bewerken, verzenden en controle van formulierindiening met Aspose.HTML voor Java
 
 ## Inleiding
@@ -270,10 +266,3 @@ A: `result.isSuccess()` geeft `false` terug; u kunt de HTTP‑statuscode ophalen
 - [Controleer formulierindiening - HTML‑formulier bewerken en verzenden met Aspose.HTML voor Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automatiseer Aspose HTML‑formulier invullen met Aspose.HTML voor Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS en HTML‑formulier bewerken met Aspose.HTML voor Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

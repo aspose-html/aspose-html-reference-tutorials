@@ -22,10 +22,6 @@ title: كيفية جعل العنوان غامقًا باستخدام CSS و C# 
 url: /ar/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية جعل العنوان عريض – دليل كامل لـ CSS & C#
 
 هل تساءلت يومًا **كيف تجعل العنوان عريضًا** في صفحة ويب دون الغوص في وثائق لا تنتهي؟ لست وحدك. يواجه معظم المطورين هذه المشكلة عندما يحتاجون إلى تعديل بصري سريع، خاصةً عندما يخلطون HTML و CSS وقليلًا من C# لتشغيل الواجهة.  
@@ -285,8 +281,3 @@ h1 {
 ## الخلاصة
 
 غطّينا كل ما تحتاج معرفته حول **كيفية جعل العنوان عريضًا** و**كيفية تطبيق المائل**، بالإضافة إلى الحيلة لتطبيق **العريض والمائل** معًا و**تعيين وزن خط العنوان** برمجيًا من C#. باستخدام صفحة HTML صغيرة، مضيف WinForms WebView2، وعدد قليل من استدعاءات `ExecuteScriptAsync`، يمكنك التحكم في مظهر العناوين بسهولة وفعالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

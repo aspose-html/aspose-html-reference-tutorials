@@ -52,10 +52,6 @@ title: HTML को प्रतिक्रिया के रूप में 
 url: /hi/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को रिस्पॉन्स के रूप में रिटर्न करना – Aspose.HTML के साथ HTML को कैप्चर और भेजने की पूरी गाइड
 
 क्या आपने कभी सोचा है कि .NET एंडपॉइंट से **HTML को रिस्पॉन्स के रूप में रिटर्न** कैसे किया जाए बिना डिस्क पर अस्थायी फाइलें लिखे? आप अकेले नहीं हैं। कई माइक्रो‑सर्विसेज़ या सर्वरलेस फ़ंक्शन्स में आपको HTML मार्कअप तुरंत चाहिए, शायद ईमेल में एम्बेड करने के लिए या ब्राउज़र को स्ट्रीम करने के लिए।  
@@ -247,8 +243,3 @@ A: बिल्कुल। वही क्लासेज़ फुल फ़�
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

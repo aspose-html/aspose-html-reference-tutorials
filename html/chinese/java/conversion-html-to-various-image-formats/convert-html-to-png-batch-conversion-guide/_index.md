@@ -64,11 +64,6 @@ title: 将 html 转换为 png – 批量转换指南
 url: /zh/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 html 转换为 png – 批量转换指南
 
 是否曾需要**convert html to png**但手头只有少量文件？你并非唯一——开发者在构建缩略图、电子邮件预览或自动化报告时常会遇到同样的困境。好消息是，只需几行 Java 代码和 Aspose.HTML 库，你就可以批量**save html as png**，无需手动点击。
@@ -298,11 +293,3 @@ A: 官方 Aspose.HTML for Java API 文档可在 Aspose 网站的 “Documentatio
 - [Convert Html To Png 批量转换指南](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Convert Html To Webp 完整 Java 指南（使用 Aspose Html）](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Convert Html To Pdf 在 Java 中的并行固定线程池指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

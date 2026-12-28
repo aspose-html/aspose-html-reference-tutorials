@@ -24,10 +24,6 @@ title: PDF maken vanuit HTML in C# – Lettertypen insluiten & converteren naar 
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML in C# – Lettertypen insluiten & converteren naar PDF
 
 Heb je ooit **PDF maken van HTML** moeten doen, maar wist je niet hoe je je aangepaste lettertypen scherp kon houden? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan bij het omzetten van webinhoud naar een afdrukbaar formaat. Het goede nieuws is dat Aspose.HTML het moeiteloos maakt: je kunt een web‑font insluiten, HTML naar PDF converteren, en zelfs **HTML opslaan als PDF** met slechts een paar regels C#.
@@ -239,8 +235,3 @@ Als je ergens tegenaan loopt, controleer dan het lettertypepad en zorg ervoor da
 <img src="assets/create-pdf-from-html-diagram.png" alt="Create PDF from HTML example with embedded font">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

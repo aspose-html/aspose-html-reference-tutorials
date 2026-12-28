@@ -47,10 +47,6 @@ title: Créer un PNG à partir de HTML – Guide complet Java avec résolution p
 url: /fr/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG à partir de HTML – Guide Java complet avec résolution personnalisée
 
 Vous avez déjà eu besoin de **create PNG from HTML** mais vous n'étiez pas sûr de la bibliothèque qui vous donnerait des résultats pixel‑parfait ? Vous n'êtes pas seul. Que vous génériez des miniatures de produits, des aperçus d'e‑mail ou des graphiques imprimables, transformer une page web en PNG haute résolution est une demande fréquente.  
@@ -246,7 +242,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 ![Diagramme montrant l’entrée HTML → moteur de rendu Aspose → sortie PNG (300 DPI)](image-placeholder.png "Flux de création PNG à partir de HTML – conversion haute résolution")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -254,8 +249,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

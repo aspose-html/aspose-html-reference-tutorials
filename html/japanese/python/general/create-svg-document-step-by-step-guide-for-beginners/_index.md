@@ -50,10 +50,6 @@ title: SVGドキュメント作成 – 初心者のためのステップバイ�
 url: /ja/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG ドキュメントの作成 – 初心者向けステップバイステップガイド
 
 グラフィックエディタを開かずに **SVG ドキュメントを作成** したいと思ったことはありませんか？ あなただけではありません。ウェブページ用の小さなアイコンが必要なときや、動的に生成されるチャートが必要なとき、プログラムで **SVG ドキュメントを作成** できれば時間を節約でき、すべてをバージョン管理下に置くことができます。
@@ -278,8 +274,3 @@ def pretty_save(svg_doc, path):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

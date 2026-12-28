@@ -24,10 +24,6 @@ title: Cara Merender HTML – Panduan Lengkap dengan Penangan Sumber Daya Kustom
 url: /id/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender HTML – Panduan Lengkap dengan Penangan Sumber Daya Kustom
 
 Pernah bertanya-tanya **bagaimana cara merender HTML** menjadi bitmap tanpa harus mengatur mesin peramban sendiri? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan screenshot cepat dari halaman dinamis untuk email, laporan, atau thumbnail. Kabar baiknya? Dengan Aspose.HTML Anda dapat mengubah string HTML apa pun menjadi gambar—tanpa UI, tanpa headless Chrome, hanya kode C# murni.
@@ -213,8 +209,3 @@ Kami telah membahas **how to render HTML** menjadi bitmap sepenuhnya di memori, 
 Siap untuk langkah selanjutnya? Coba ganti output PNG dengan JPEG, bereksperimen dengan ukuran halaman yang berbeda, atau hubungkan handler ke lapisan caching sehingga render berulang menjadi instan. Tidak ada batasnya ketika Anda mengontrol setiap sumber daya sendiri.
 
 Ada pertanyaan atau kasus penggunaan menarik yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

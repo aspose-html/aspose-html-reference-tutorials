@@ -25,10 +25,6 @@ title: Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci
 url: /pl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci
 
 Czy kiedykolwiek potrzebowałeś **zapisz HTML do ZIP**, ale nie wiedziałeś, jak zachować wszystko w pamięci? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy chcą spakować wygenerowaną stronę HTML wraz z jej zasobami, nie dotykając dysku aż do ostatniej chwili.
@@ -254,8 +250,3 @@ Miłego kodowania i niech Twoje archiwa zawsze będą zip‑tastyczne!
 ![Diagram przedstawiający przepływ zapisywania HTML do ZIP w pamięci](placeholder-image.png){alt="diagram zapisywania html do zip"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

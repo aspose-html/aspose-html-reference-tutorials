@@ -30,10 +30,6 @@ title: Создание HTML‑документа в C# — Полное рук�
 url: /ru/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML-документа в C# – Полное руководство по программированию
 
 Когда‑то вам нужно было **create html document** в C#, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этим, когда впервые пытаются работать с HTML на стороне сервера. В этом руководстве мы пройдемся по тому, как **load html string**, найти узел с помощью **get element by id**, а затем **set font style** или **modify paragraph style** без подключения тяжёлого браузерного движка.
@@ -266,8 +262,3 @@ What’s next? Try swapping the inline CSS for a
 - [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Создание HTML‑документа со стилизованным текстом и экспорт в PDF – Полное руководство](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Создание PDF из HTML – Пошаговое руководство C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

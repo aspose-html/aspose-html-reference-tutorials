@@ -21,10 +21,6 @@ title: تحويل HTML إلى سلسلة في C# باستخدام Aspose.HTML �
 url: /ar/net/html-extensions-and-conversions/convert-html-to-string-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى سلسلة في C# – دليل Aspose.HTML الكامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى سلسلة** في الوقت الفعلي، لكنك لم تكن متأكدًا أي API سيعطيك نتائج نظيفة وفعّالة من حيث الذاكرة؟ لست وحدك. في العديد من التطبيقات المرتكزة على الويب—قوالب البريد الإلكتروني، إنشاء ملفات PDF، أو استجابات API—ستجد نفسك بحاجة إلى أخذ DOM، تحويله إلى سلسلة، وإرسالها إلى مكان آخر.  
@@ -270,8 +266,3 @@ Console.WriteLine(generatedHtml);
 ---
 
 *برمجة سعيدة! إذا صادفت أي عقبات أثناء محاولة **write html to stream** أو **generate html programmatically**، اترك تعليقًا أدناه. سأساعدك بسرور في حل المشكلة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

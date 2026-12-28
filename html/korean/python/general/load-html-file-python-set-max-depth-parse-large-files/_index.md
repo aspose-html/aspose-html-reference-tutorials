@@ -46,10 +46,6 @@ title: Python으로 HTML 파일 로드 – 최대 깊이 설정 및 대용량 �
 url: /ko/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML File Python – Set Max Depth & Parse Large Files
 
 혹시 **load html file python** 하면서 메모리 사용량을 관리하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—거대한 HTML 페이지가 파서를 폭발시키거나 스크립트를 중단시키는 경우를 겪는 개발자들이 많습니다. 좋은 소식은 *max handling depth* 를 설정하면 파서가 너무 깊게 파고들지 않도록 할 수 있어, **parse large html file** 하면서도 시스템이 과부하되지 않게 할 수 있다는 점입니다.
@@ -231,7 +227,6 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## What Should You Learn Next?
 
 ## 다음에 배워야 할 내용은?
@@ -241,8 +236,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

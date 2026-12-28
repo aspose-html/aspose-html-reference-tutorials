@@ -63,10 +63,6 @@ title: ดึงสไตล์ที่คำนวณแล้วใน Java �
 url: /th/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับสไตล์ที่คำนวณแล้วใน Java – ดีบัก CSS Grid ด้วย Aspose.HTML
 
 เคยต้องการ **get computed style** ขององค์ประกอบ CSS Grid ขณะคุณกำลังดีบักเลย์เอาต์หรือไม่? นี่เป็นจุดที่หลายคนเจอปัญหา—โดยเฉพาะเมื่อเครื่องมือพัฒนาในเบราว์เซอร์ไม่เพียงพอสำหรับการตรวจสอบอัตโนมัติ ในบทแนะนำนี้เราจะอธิบายขั้นตอนการโหลดเอกสาร HTML, ดึงองค์ประกอบโดยใช้ ID, และสุดท้ายแสดงเส้นกริด, ช่องว่าง, และตำแหน่งต่าง ๆ ลงในคอนโซลของคุณ
@@ -275,8 +271,3 @@ Row gap     : 10px
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีแก้ไข CSS - การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

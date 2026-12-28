@@ -50,10 +50,6 @@ title: HTML konvertálása Markdownra Pythonban – hivatkozások és bekezdése
 url: /hu/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdownra Pythonban – hivatkozások és bekezdések kinyerése
 
 Ha szükséged van **HTML Markdownra konvertálására**, ez a tutorial gyakorlati módot mutat be, hogyan csináld Pythonban, miközben szelektíven **kivonod a hivatkozásokat a HTML-ből** és **kivonod a bekezdéseket a HTML-ből**. Egy teljes, futtatható példát látsz, amely a szűrt tartalmat tiszta Markdown fájlba menti.
@@ -164,15 +160,8 @@ md_options.features = link_only_features
 
 A konverzió futtatása ezzel a konfigurációval egy olyan Markdown fájlt eredményez, ahol minden hivatkozás saját sorban jelenik meg, például:
 
-
-
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [HTML konvertálása Markdownra Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdownra .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Kiểu tính toán của phần tử trong Java – Hướng dẫn đầy
 url: /vi/java/css-html-form-editing/element-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu Được Tính Toán Của Phần Tử trong Java – Hướng Dẫn Đầy Đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách truy vấn phần tử** kiểu từ một tệp HTML bằng Java chưa?  
@@ -189,8 +185,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách Truy Vấn HTML trong Java – Hướng Dẫn Đầy Đủ](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [chọn phần tử theo lớp trong Java – Hướng Dẫn Toàn Diện](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

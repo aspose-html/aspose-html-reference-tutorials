@@ -73,10 +73,6 @@ url: /hu/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása képre egyedi oldalméretek megadásával
 
 A modern digitális kiadókban az EPUB fájl magas minőségű képpé alakítása rugalmasságot biztosít bélyegképek, előnézetek és marketing anyagok készítéséhez. **Aspose.HTML for Java** egyszerűvé teszi ezt a konverziót, és pontosan szabályozhatja a kimenetet egyedi oldalméretek megadásával. Ez az útmutató végigvezeti a teljes folyamaton – a környezet beállításától a végső JPEG vagy PNG megjelenítéséig – miközben elmagyarázza, miért fontos minden beállítás.
@@ -215,11 +211,3 @@ Ezzel az útmutatóval most már tudja, hogyan **konvertáljon EPUB‑ot képre*
 - [Hogyan konvertáljunk EPUB oldalakat képekké az Aspose.HTML for Java segítségével](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [EPUB konvertálása BMP‑re és más képekre – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
 - [Kép háttérszín beállítása EPUB‑kép konverzióhoz](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

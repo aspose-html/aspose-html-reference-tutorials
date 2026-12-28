@@ -53,10 +53,6 @@ title: JavaでXPathを使用してHTML要素を数える方法
 url: /ja/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでXPathを使用してHTML要素をカウントする方法
 
 If you need to **HTML要素のカウント方法** in a web page from a Java application, this guide gives you a complete, ready‑to‑run solution. By the end of the first two sentences you’ll know exactly how to load an HTML document, select nodes with XPath, and retrieve a node list that you can count.
@@ -207,8 +203,3 @@ Found 0 logo images.
 - [JavaでHTMLを解析する方法 – ロード、クエリ、要素のカウント](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [JavaでHTMLをクエリする方法 – 要素の選択、属性でフィルタ、テキスト取得](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [JavaでHTMLドキュメントをロード – XPath と CSS を使用した完全ガイド](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

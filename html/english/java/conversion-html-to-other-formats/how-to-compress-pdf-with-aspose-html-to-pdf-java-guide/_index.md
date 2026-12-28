@@ -22,10 +22,6 @@ title: How to compress PDF with Aspose HTML to PDF – Java guide
 url: /java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to compress PDF with Aspose HTML to PDF – Java guide
 
 Ever wondered **how to compress pdf** files on the fly when turning HTML pages into PDFs? You're not the only one. Many developers hit a wall when their PDFs balloon in size after conversion, especially on mobile‑first sites where bandwidth matters. The good news? With Aspose.HTML for Java you can shrink those PDFs — and you can also tell the converter to render the page as if it were displayed on a custom‑sized device.
@@ -204,8 +200,3 @@ We’ve covered **how to compress pdf** files while converting HTML to PDF in Ja
 Next steps? Try experimenting with different screen sizes, tweak `setImageQuality` for tighter compression, or chain the conversion with a PDF signing step. You might also explore Aspose’s other output formats (e.g., DOCX or PNG) using the same sandbox technique.
 
 Happy coding, and enjoy those leaner PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

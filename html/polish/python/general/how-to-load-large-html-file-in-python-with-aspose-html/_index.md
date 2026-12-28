@@ -58,10 +58,6 @@ title: Jak wczytać duży plik HTML w Pythonie przy użyciu Aspose.HTML
 url: /pl/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać duży plik HTML w Pythonie przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **wczytać duży plik HTML** w Pythonie, Aspose.HTML zapewnia szybki, pamięcio‑oszczędny sposób parsowania i przetwarzania dokumentu. Ten samouczek pokazuje kompletny przepływ pracy, od instalacji SDK po konfigurowanie obsługi zasobów, abyś wiedział **jak ustawić maksymalną głębokość** dla bezpiecznego parsowania.
@@ -265,8 +261,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wczytywanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Jak ustawić limit czasu – Zarządzanie timeoutem sieci w Aspose.HTML dla Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

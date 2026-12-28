@@ -22,10 +22,6 @@ title: HTMLのレンダリング方法 – カスタムリソースハンドラ�
 url: /ja/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML をレンダリングする方法 – カスタムリソースハンドラ完全ガイド
 
 自分でブラウザエンジンを操作せずに **HTML をビットマップにレンダリング** したいと思ったことはありませんか？ 同じ悩みを抱える開発者は多いです。動的ページのスクリーンショットをメールやレポート、サムネイル用にすぐ取得したいときに壁にぶつかります。朗報です！ Aspose.HTML を使えば、任意の HTML 文字列を画像に変換できます – UI もヘッドレス Chrome も不要、純粋な C# コードだけです。
@@ -221,8 +217,3 @@ pdf.Save("output.pdf");
 次のステップに進みませんか？ PNG 出力を JPEG に置き換えてみたり、異なるページサイズで実験したり、ハンドラをキャッシュ層に接続して再レンダリングを瞬時に行えるようにしたり。リソースをすべて自分で管理すれば、可能性は無限です。
 
 質問や面白いユースケースがあれば、ぜひコメントで共有してください。Happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

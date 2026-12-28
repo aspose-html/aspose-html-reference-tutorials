@@ -22,10 +22,6 @@ title: 如何在 Java 中載入 HTML – 比較 XPath 與 CSS 選擇器
 url: /zh-hant/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入 HTML – 比較 XPath 與 CSS Selector
 
 有沒有曾經需要在 Java 應用程式中 **how to load html**，卻不確定該選擇哪種查詢方法？你並不是唯一遇到這個問題的人——大多數開發者在首次處理 HTML 抓取或 DOM 操作時都會碰到這道牆。好消息是？使用 Aspose.HTML，你只需一行程式碼即可載入 HTML 檔案，之後再決定是使用 XPath 還是 CSS selector 能取得最乾淨的結果。
@@ -173,8 +169,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

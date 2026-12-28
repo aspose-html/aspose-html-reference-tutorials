@@ -48,10 +48,6 @@ title: Tải mẫu HTML Java – Hướng dẫn đầy đủ Aspose.HTML
 url: /vi/java/editing-html-documents/load-html-template-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Mẫu HTML Java – Hướng Dẫn Đầy Đủ Aspose.HTML
 
 Bạn có bao giờ tự hỏi cách **load HTML template java** và bắt đầu chỉnh sửa nó ngay lập tức không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chỉnh sửa một tệp HTML hiện có một cách lập trình—đặc biệt khi tệp nằm trong thư mục resources và bạn muốn giữ các thay đổi trong bộ nhớ trước khi lưu chúng.  
@@ -310,8 +306,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Thêm phần tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Create Font Bold Italic in C# – Complete Guide
 url: /net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Font Bold Italic in C# – Complete Guide
 
 Ever needed to **create font bold italic** in a C# web‑rendering project but weren’t sure which API to call? You’re not the only one—many developers hit that snag when they first play with Aspose.Html. The good news is that you can **create font bold italic** in just two lines of code, and you’ll also learn how to **apply multiple font styles** and **set font size family** while you’re at it.
@@ -175,17 +171,10 @@ Feel free to tweak the example, drop it into a larger web‑generation pipeline,
 
 ![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF di Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

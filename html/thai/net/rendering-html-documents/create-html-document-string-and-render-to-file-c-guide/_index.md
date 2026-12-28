@@ -21,10 +21,6 @@ title: สร้างสตริงเอกสาร HTML และเรน�
 url: /th/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสตริงเอกสาร HTML และเรนเดอร์เป็นไฟล์ – คู่มือ C#
 
 เคยต้องการ **create html document string** อย่างรวดเร็วและสงสัยว่าจะได้ไฟล์จริงออกมาจากมันอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ของการทำเว็บ‑ออโตเมชันหรือการสร้างรายงาน คุณจะเริ่มจากส่วนย่อยของ HTML เล็ก ๆ แล้วคุณต้อง **render html to file** เพื่อให้เบราว์เซอร์, ไคลเอนต์อีเมล, หรือบริการต่อไปสามารถใช้งานได้  
@@ -273,8 +269,3 @@ Verification passed – heading is present.
 ## สรุป
 
 ตอนนี้คุณรู้แล้วว่า **how to create html document string**, ป้อนให้กับ Aspose.HTML, และ **render html to file** พร้อมคงไว้ซึ่ง CSS และรูปภาพ บทแนะนำได้ครอบคลุมทุกอย่างตั้งแต่ the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

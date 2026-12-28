@@ -23,10 +23,6 @@ title: 'Параметры сохранения Aspose HTML: Сохранить 
 url: /ru/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры сохранения Aspose HTML: Сохранить HTML в поток в C#
 
 Когда‑нибудь вам требовались **Aspose HTML Save Options**, чтобы получить сгенерированный HTML‑документ, не касаясь файловой системы? Вы не одиноки. Во многих веб‑ориентированных приложениях мы хотим держать всё в памяти — будь то для модульного тестирования, отправки разметки по сети или просто чтобы избежать временных файлов.  
@@ -226,8 +222,3 @@ class Program
 Что дальше? Попробуйте расширить обработчик, чтобы захватывать CSS‑файлы, или передать полученную строку напрямую в HTTP‑ответ веб‑API. Вы также можете поэкспериментировать с `PdfSaveOptions`, чтобы генерировать PDF из того же документа в памяти — Aspose делает эту смену тривиальной.
 
 Есть вопросы или необычный сценарий использования? Оставляйте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

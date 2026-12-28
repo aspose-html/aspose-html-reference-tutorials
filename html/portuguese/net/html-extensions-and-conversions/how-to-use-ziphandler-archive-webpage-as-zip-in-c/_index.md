@@ -55,10 +55,6 @@ title: Como usar o ZipHandler – Arquivar página da web como ZIP em C#
 url: /pt/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar o ZipHandler – Arquivar Página Web como ZIP em C#
 
 Já se perguntou **como usar o ZipHandler** para guardar uma página web inteira em um arquivo ZIP organizado? Você não está sozinho. Seja construindo uma ferramenta de backup, um serviço de cache de conteúdo, ou apenas precisando de uma maneira rápida de baixar uma página para leitura offline, dominar esse padrão pode economizar horas de trabalho manual.
@@ -243,8 +239,3 @@ Feliz codificação, e que seus arquivos ZIP estejam sempre limpos e completos!
 - [Como Compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Como Renderizar HTML como PNG – Guia Completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

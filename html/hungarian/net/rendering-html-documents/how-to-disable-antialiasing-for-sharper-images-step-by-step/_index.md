@@ -51,10 +51,6 @@ title: Hogyan tiltsuk le az antialiasingot a élesebb képekért – Lépésről
 url: /hu/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tiltsuk le az antialiasingot a tisztább képekért – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan tiltsuk le az antialiasingot**, amikor HTML-t képpé renderelünk? Nem vagy egyedül. Sok fejlesztő akad el, amikor az ikonok vagy diagramok elmosódnak, mert a renderelő alapértelmezés szerint minden élét simítja. A jó hír? Az antialiasing kikapcsolása egy egyetlen sor, és azonnal **javítja a kép élességét** azokban a pixel‑tökéletes esetekben.
@@ -216,14 +212,8 @@ Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg egy koll
 
 ![antialiasing letiltásának példája](/images/disable-antialiasing.png "antialiasing letiltásának példája")
 
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan renderelj HTML-t PNG-be Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/english/java/html5-canvas-rendering/)
 - [Hogyan használjuk az Aspose.HTML for Java‑t – HTML5 Canvas renderelés mestersége](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe antialiasing in te schakelen voor HTML‑naar‑PDF in C#
 url: /nl/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing in te schakelen voor HTML‑naar‑PDF in C#
 
 Heb je je ooit afgevraagd **hoe je antialiasing** kunt inschakelen wanneer je een HTML‑pagina naar een PDF omzet? Je bent niet de enige—veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer de output er gekarteld uitziet, vooral in Linux‑gebaseerde CI‑pipelines. Het goede nieuws? Met een paar regels Aspose.Html‑code kun je die randen verzachten, vette opmaak toepassen en een nette PDF krijgen zonder moeite.
@@ -187,8 +183,3 @@ Maar wanneer je een document on‑the‑fly moet aanpassen—bijvoorbeeld op bas
 We hebben behandeld **hoe je antialiasing** inschakelt wanneer je **HTML PDF rendert** in C#, laten zien **hoe je vetgedrukte** opmaak toepast, en lopen door **hoe je HTML** converteert met Aspose.Html. Het volledige code‑fragment hierboven kun je direct in elk .NET‑project plaatsen, en de optionele variaties bieden een solide basis voor complexere scenario’s zoals streaming of Docker‑gebaseerde builds.
 
 Volgende stappen? Probeer `PdfSaveOptions` te vervangen door `PngSaveOptions` om high‑resolution screenshots te genereren, of experimenteer met aangepaste CSS om dynamische branding te sturen. Als je nieuwsgierig bent naar andere output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

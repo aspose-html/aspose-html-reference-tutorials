@@ -51,10 +51,6 @@ tags:
 title: "كيفية تشغيل JavaScript في Java باستخدام CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل جافاسكريبت في جافا باستخدام CompletableFuture
 
 تشغيل جافاسكريبت داخل تطبيق جافا كان يعني في السابق حجز خيط واجهة المستخدم أو إنشاء عملية Node خارجية. اليوم يمكنك **run javascript in java** بأمان وبشكل غير متزامن باستخدام بضع أسطر من الشيفرة فقط. في هذا الدرس ستتعرف على كيفية إنشاء `ScriptEngine` معزول، إضافة تأخير غير حاوي للكتلة، وربط وعد JavaScript بـ `CompletableFuture` في جافا. في النهاية ستحصل على قالب نسخ‑ولصق يعمل في أي مشروع جافا، من الأدوات المكتبية إلى الخدمات الصغيرة.
@@ -230,10 +226,3 @@ JS result: Hello from async JS!
 - [كيفية تشغيل جافاسكريبت بشكل غير متزامن باستخدام Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [تمكين تنفيذ السكريبت في جافا دليل Aspose HTML الكامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [تنفيذ جافاسكريبت في جافا دليل كامل لتشغيل JS من](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

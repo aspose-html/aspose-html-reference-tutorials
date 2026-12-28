@@ -58,10 +58,6 @@ title: PythonでGitLabフレーバーを使用してHTMLをMarkdownに変換す�
 url: /ja/python/general/convert-html-to-markdown-using-gitlab-flavor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で GitLab フレーバーを使用して HTML を Markdown に変換する
 
 HTML を **Markdown に変換**したい場合、このチュートリアルでは、すぐに実行できる完全なソリューションを示します。ガイドの最後までに、**HTML を Markdown として保存**し、**GitLab の Markdown フレーバーで HTML を Markdown にエクスポート**できるようになります。すべては短い Python スクリプトだけで完結します。
@@ -193,8 +189,3 @@ Python で GitLab Markdown フレーバーを使用して **HTML を Markdown �
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

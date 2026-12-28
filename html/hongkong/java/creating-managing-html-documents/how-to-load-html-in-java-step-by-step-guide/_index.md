@@ -21,10 +21,6 @@ title: 如何在 Java 中載入 HTML – 步驟指南
 url: /zh-hant/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中載入 HTML – 完整程式指南
 
 有沒有想過 **如何在 Java 應用程式中載入 HTML** 卻不至於抓狂？你並不是唯一的困擾者。大多數開發者在需要讀取靜態頁面、抽取幾個連結或統計圖片數量時，都會卡住。好消息是？只要使用 Aspose.HTML，你就能在幾行程式碼內完成這些甚至更多的工作。
@@ -197,8 +193,3 @@ Serialized HTML size: 45231
 準備好進一步了嗎？試著加入程式碼，將每個 `src` 屬性改寫為指向 CDN，或打造一個深度優先的站點地圖產生器。掌握基礎後，無限可能等你開發。
 
 如果你覺得本指南對你有幫助，請分享、留下評論，或探索 Aspose 其他 HTML 操作功能，如 PDF 轉換或螢幕截圖產生。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

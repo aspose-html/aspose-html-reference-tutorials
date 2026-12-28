@@ -7,10 +7,6 @@ weight: 21
 url: /el/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία φόρμας CSS και HTML με το Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -46,12 +42,6 @@ url: /el/java/css-html-form-editing/
 
 ### [Λήψη Υπολογιζόμενου Στυλ Java – Εξαγωγή Χρώματος Φόντου από HTML](./get-computed-style-java-extract-background-color-from-html/)
 Μάθετε πώς να χρησιμοποιείτε το Aspose.HTML για Java για να εξάγετε το υπολογιζόμενο χρώμα φόντου ενός στοιχείου HTML.
-
-
-
-
-
-
 
 ### [Λήψη Υπολογιζόμενου Στυλ Στοιχείου σε Java – Πλήρης Οδηγός Βήμα‑βήμα](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Μάθετε πώς να αποκτήσετε το υπολογιζόμενο στυλ ενός στοιχείου HTML χρησιμοποιώντας το Aspose.HTML για Java σε αναλυτικό βήμα‑βήμα οδηγό.
@@ -135,9 +125,3 @@ url: /el/java/css-html-form-editing/
 
 ### [Πώς να διαβάσετε CSS και να εξάγετε το χρώμα φόντου από ένα αρχείο HTML σε Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Πώς να διαβάσετε CSS σε Java και να εξάγετε το χρώμα φόντου από ένα στοιχείο. Μάθετε να αναλύετε αρχείο HTML, να λαμβάνετε το στυλ του στοιχείου και να διαβάζετε το χρώμα φόντου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /ko/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java에서 자격 증명 처리 방법
 
 ## 소개
@@ -197,11 +193,3 @@ A: 인증에 영향을 주지 않으면서 요청/응답 세부 정보를 캡처
 - [Load HTML Documents with Credentials in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

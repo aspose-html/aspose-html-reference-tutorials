@@ -23,10 +23,6 @@ title: Come analizzare HTML in Java – Carica, interroga e conta gli elementi
 url: /it/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Analizzare HTML Java – Caricare, Interrogare e Contare gli Elementi
 
 Ti sei mai chiesto **come analizzare HTML Java** quando devi estrarre dati di prodotto o analizzare una pagina web? Non sei l'unico—gli sviluppatori si scontrano continuamente con il problema di leggere un file HTML statico e estrarre solo le parti di cui hanno bisogno.  
@@ -173,8 +169,3 @@ Pronto per il passo successivo? Prova a modificare l'espressione XPath per estra
 Se hai trovato utile questa guida, metti un like, condividila con un collega, o lascia un commento qui sotto con il tuo caso d'uso. Buon parsing!  
 
 ![Esempio di come analizzare HTML Java](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Hur du aktiverar kantutjämning vid rendering av HTML till PNG – Komple
 url: /sv/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning vid rendering av HTML till PNG – Komplett guide
 
 Har du någonsin undrat **hur man aktiverar kantutjämning** i din HTML‑till‑PNG-pipeline? Du är inte ensam. När du renderar en HTML‑sida som en bild kan hackiga kanter och suddig text förstöra ett annars polerat utseende. De goda nyheterna? Med några rader Aspose.HTML‑kod kan du jämna ut dessa linjer, förbättra läsbarheten och till och med applicera fet‑kursiv teckensnittsstilar på en gång.
@@ -241,8 +237,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

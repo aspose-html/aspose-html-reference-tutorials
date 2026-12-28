@@ -23,10 +23,6 @@ title: Fix szálkészlet létrehozása párhuzamos HTML‑PDF konverzióhoz
 url: /hu/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixed Thread Pool létrehozása párhuzamos HTML‑PDF konverzióhoz
 
 Gondolkodtál már azon, hogyan **hozz létre fix szálkészletet**, amely *HTML‑t PDF‑vé* alakít át anélkül, hogy leterhelné a CPU‑t? Nem vagy egyedül – sok fejlesztő akad el, amikor **több fájlt** kell gyorsan feldolgozni. A jó hír, hogy a Java `ExecutorService`‑e ezt egyszerűvé teszi, különösen az Aspose.HTML‑lel kombinálva. Ebben az útmutatóban lépésről lépésre beállítjuk a fix szálkészletet, betöltünk egy HTML‑fájlt, **add paragraph HTML**‑t a feldolgozás jelzésére, majd **save HTML as PDF**‑t hajtunk végre. A végére egy komplett, éles környezetben is használható példát kapsz, amelyet bármely Java‑projektbe beilleszthetsz.
@@ -208,8 +204,3 @@ Megmutattuk, hogyan **create fixed thread pool** Java‑ban, majd ezt felhaszná
 Készen állsz a következő lépésre? Próbálj meg egy CSS‑stíluslapot hozzáadni a konverzió előtt, vagy kísérletezz különböző szálkészlet‑stratégiákkal, például a `ForkJoinPool`‑dal. Az itt felépített alap jól szolgál majd minden olyan batch‑feldolgozó feladathoz, amely gyorsan kell, hogy átfutassa a HTML dokumentumokat.
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést a saját trükkjeiddel. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

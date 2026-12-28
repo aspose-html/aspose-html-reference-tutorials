@@ -27,10 +27,6 @@ title: C#에서 굵은 이탤릭 폰트 만들기 – 완전 가이드
 url: /ko/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 글꼴 굵게 기울임 만들기 – 완전 가이드
 
 C# 웹 렌더링 프로젝트에서 **글꼴 굵게 기울임**을 만들어야 하는데 어떤 API를 호출해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Aspose.Html을 처음 다룰 때 이 문제에 부딪힙니다. 좋은 소식은 **두 줄의 코드**만으로 **글꼴 굵게 기울임**을 만들 수 있으며, 동시에 **여러 글꼴 스타일 적용**과 **글꼴 크기 및 패밀리 설정** 방법도 배울 수 있다는 것입니다.
@@ -175,17 +171,10 @@ class Program
 
 ![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [C#에서 프로그래밍 방식으로 글꼴 결합하기 – 단계별 가이드](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Java에서 EPUB을 PDF로 변환할 때 글꼴 삽입하기](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

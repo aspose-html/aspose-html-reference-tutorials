@@ -23,10 +23,6 @@ title: Jak uzyskać styl w Javie – pobierz obliczony CSS przy użyciu Aspose.H
 url: /pl/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać styl w Javie – pobieranie obliczonych CSS przy użyciu Aspose.HTML
 
 Zastanawiałeś się kiedyś **jak uzyskać styl** konkretnego elementu podczas przetwarzania HTML w Javie? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują dokładnego renderowanego CSS — np. koloru tła podświetlonego diva — bez uruchamiania przeglądarki.  
@@ -209,8 +205,3 @@ Co dalej? Spróbuj wyciągnąć inne właściwości, takie jak `color`, `border-
 Miłego kodowania i niech Twoje wyciąganie CSS będzie zawsze precyzyjne! 
 
 ![Zrzut ekranu jak uzyskać styl w Javie](/images/how-to-get-style-java.png "przykład jak uzyskać styl w Javie")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

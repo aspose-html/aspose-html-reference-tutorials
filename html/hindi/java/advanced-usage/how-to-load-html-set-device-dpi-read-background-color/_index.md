@@ -82,10 +82,6 @@ title: Java में HTML को PDF में कैसे बदलें औ
 url: /hi/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को PDF में बदलना और बैकग्राउंड रंग पढ़ना
 
 ## त्वरित उत्तर
@@ -252,11 +248,6 @@ public class SandboxDemo {
 **परीक्षित संस्करण:** Aspose.HTML for Java 23.9  
 **लेखक:** Aspose
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -266,11 +257,3 @@ Computed background color: rgba(255,255,255,1)
 - [HTML को PDF Java में बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java में HTML को PDF में बदलें - PDF पेज साइज रेज़ोल्यूशन सेट करें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Java में HTML को PDF में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

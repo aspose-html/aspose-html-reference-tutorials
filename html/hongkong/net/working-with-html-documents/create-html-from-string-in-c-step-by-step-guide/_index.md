@@ -22,10 +22,6 @@ title: 在 C# 中從字串產生 HTML – 逐步指南
 url: /zh-hant/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從字串建立 HTML – 步驟指南
 
 是否曾經需要在 .NET 應用程式中 **從字串建立 HTML**，卻不知從何開始？你並不孤單。許多開發者在想要即時產生動態頁面、電子郵件內容或可直接轉成 PDF 的標記時，都會碰到這個障礙。好消息是？使用 Aspose.HTML，你可以將原始字串轉換成完整的 HTML 文件，精確決定儲存方式，甚至直接將結果輸出至記憶體串流。在本教學中，我們將完整示範——**如何儲存 HTML**、**將 HTML 轉成串流**，以及使用 `HtmlSaveOptions` 連接 **自訂資源處理程式**。
@@ -213,8 +209,3 @@ A: 有。將 `saveOptions.EmbeddedResources = true;` 設為 true，即可將 CSS
 ### TL;DR
 
 你現在已掌握如何在 C# 中 **從字串建立 HTML**、控制 **如何儲存 HTML**、**將 HTML 轉成串流**，以及透過 `Aspose.HtmlSaving.HtmlSaveOptions` 插入 **自訂資源處理程式**。程式碼可直接執行，說明同時涵蓋 *做什麼* 與 *為何這樣做*，並提供實務邊緣案例的技巧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

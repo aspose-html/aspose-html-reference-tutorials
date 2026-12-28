@@ -28,10 +28,6 @@ title: Converti HTML in Markdown – Guida completa con inserimento di immagini
 url: /it/python/general/convert-html-to-markdown-complete-guide-with-image-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown – Guida Completa con Inserimento Immagini
 
 Ti sei mai chiesto **come convertire HTML in markdown** senza perdere quelle preziose immagini inline? Non sei l'unico. Che tu stia estraendo contenuti da un CMS legacy o facendo scraping di un blog per leggerlo offline, trasformare HTML in markdown pulito è un compito comune che può risultare un po' delicato—soprattutto quando sono coinvolte le immagini.
@@ -201,8 +197,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

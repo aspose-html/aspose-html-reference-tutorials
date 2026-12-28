@@ -49,10 +49,6 @@ title: Загрузка HTML‑шаблона в Java – Полное руко
 url: /ru/java/editing-html-documents/load-html-template-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML шаблона Java – Полное руководство по Aspose.HTML
 
 Ever wondered how to **load HTML template java** and start tweaking it on the fly? You're not alone. Many developers hit a wall when they need to programmatically edit an existing HTML file—especially when the file lives in a resources folder and you want to keep the changes in‑memory before persisting them.  
@@ -311,8 +307,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как редактировать дерево HTML‑документов в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Добавление элемента в body с Aspose.HTML для Java с использованием DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

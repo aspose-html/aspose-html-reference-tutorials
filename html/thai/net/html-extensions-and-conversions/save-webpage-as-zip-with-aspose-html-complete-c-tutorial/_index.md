@@ -24,10 +24,6 @@ title: บันทึกหน้าเว็บเป็นไฟล์ ZIP �
 url: /th/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกหน้าเว็บเป็น ZIP ด้วย Aspose.HTML – คำแนะนำ C# ฉบับสมบูรณ์
 
 ต้องการ **บันทึกหน้าเว็บเป็น zip** เพื่อการเก็บสำรองออฟไลน์, การทดสอบอัตโนมัติ, หรือเพียงแค่ส่งมอบสแนปช็อตของเว็บไซต์? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะอธิบายวิธี **แปลง URL เป็น zip**, **ส่งออก HTML เป็น zip**, และแม้กระทั่ง **ดาวน์โหลดหน้าเว็บเป็น zip** ด้วยไม่กี่บรรทัด C# ที่เรียบง่าย  
@@ -210,8 +206,3 @@ Console.WriteLine("✅ Webpage saved as ZIP! Check 'result.zip' in your project 
 
 - **Reuse the `ZipHandler`** เมื่อประมวลผลหลายหน้าในชุด; เพียงรีเซ็ต `MemoryStream` ที่อยู่ด้านล่างระหว่างรัน  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

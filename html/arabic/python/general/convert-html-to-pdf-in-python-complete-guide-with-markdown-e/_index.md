@@ -35,10 +35,6 @@ title: تحويل HTML إلى PDF في بايثون – دليل كامل مع �
 url: /ar/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في بايثون – دليل كامل مع تصدير إلى Markdown
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PDF في بايثون**، فإن هذا الدليل يوضح لك حلًا جاهزًا للتنفيذ. ستكتشف أيضًا كيفية **حفظ HTML كملف PDF** و**تصدير HTML إلى Markdown** باستخدام مكتبة Aspose.HTML، بحيث يمكنك إنشاء تقارير PDF ووثائق مُتحكم فيها بالإصدار من ملف مصدر واحد.
@@ -238,8 +234,3 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

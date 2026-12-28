@@ -73,10 +73,6 @@ title: Jak povolit antialiasing při konverzi Aspose HTML do PDF (C#)
 url: /cs/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing při konverzi Aspose HTML do PDF (C#)
 
 Už jste se někdy zamýšleli **jak povolit antialiasing**, když **převádíte HTML do PDF** na Linuxovém serveru nebo pracovním stanovišti s vysokým DPI? Nejste v tom sami. V mnoha reálných projektech vypadá výchozí text zubatě, zejména když je výstup zobrazován na moderních displejích.  
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

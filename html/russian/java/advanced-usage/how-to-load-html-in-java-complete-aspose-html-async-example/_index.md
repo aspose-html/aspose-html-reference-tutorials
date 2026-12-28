@@ -25,10 +25,6 @@ title: Как загрузить HTML в Java – Полный асинхрон
 url: /ru/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML в Java – Полный пример асинхронного Aspose.HTML
 
 Когда‑нибудь задавались вопросом **как загрузить HTML** в Java‑программу без запуска полноценного браузера? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно выполнить небольшой скрипт — например, асинхронную функцию, получающую данные — в безголовом окружении. Хорошая новость? С Aspose.HTML вы можете создать `HTMLDocument`, передать ему строку и позволить встроенному JavaScript выполниться до конца.  
@@ -249,8 +245,3 @@ document.getWindow().setConsole(new Console() {
 Попробуйте эти идеи, и вы быстро увидите, насколько гибок такой подход. Есть свой вариант? Оставьте комментарий ниже — нам нравится слышать, как разработчики расширяют возможности.
 
 Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: How to convert HTML to PDF with custom pdf page size in Java
 url: /java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert HTML to PDF with custom pdf page size in Java
 
 Ever needed to **convert HTML to PDF with a custom pdf page size** but weren’t sure which library would give you a clean, print‑ready result? You’re not alone. Many Java developers stare at a browser‑rendered page and wonder how to turn that markup into a portable document without losing CSS styling.  
@@ -298,11 +294,3 @@ A: Yes, pass the remote URL as the source `URI` to `Converter.convert`; the libr
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

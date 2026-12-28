@@ -35,10 +35,6 @@ title: Python을 사용하여 HTML에서 마크다운을 만드는 방법
 url: /ko/python/general/how-to-create-markdown-from-html-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Python으로 마크다운 만들기
 
 HTML에서 **마크다운을 생성**해야 한다면, 이 짧은 가이드는 Python으로 정확히 수행하는 방법을 보여줍니다. HTML 파일을 로드하고, Git‑flavored Markdown 출력을 구성하고, 결과를 디스크에 쓰는 명확한 3단계 스크립트를 확인할 수 있습니다.  
@@ -179,8 +175,3 @@ for html_file in source_dir.glob("*.html"):
 - [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown를 HTML로 변환 – PDF 출력이 포함된 Java 가이드](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

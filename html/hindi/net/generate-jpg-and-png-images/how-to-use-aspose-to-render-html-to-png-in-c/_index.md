@@ -52,10 +52,6 @@ title: C# में Aspose का उपयोग करके HTML को PNG �
 url: /hi/net/generate-jpg-and-png-images/how-to-use-aspose-to-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग करके C# में HTML को PNG में रेंडर कैसे करें
 
 यदि आपको वेब पेजों को इमेज में बदलने के लिए **how to use Aspose** की आवश्यकता है, तो यह गाइड आपको बिल्कुल सही तरीका दिखाएगा। आप सीखेंगे कि HTML को इमेज में रेंडर करना, HTML को PNG में बदलना, और कुछ ही C# कोड लाइनों से HTML को PNG के रूप में सहेजना।
@@ -193,8 +189,3 @@ renderingOptions.FullPage = true;
 
 - [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML को PNG में रेंडर करने की पूरी चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

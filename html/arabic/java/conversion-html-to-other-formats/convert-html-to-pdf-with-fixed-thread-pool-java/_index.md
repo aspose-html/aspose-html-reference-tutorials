@@ -60,10 +60,6 @@ title: تحويل HTML إلى PDF باستخدام مجموعة الخيوط ا�
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF باستخدام Fixed Thread Pool Java
 
 هل تساءلت يومًا كيف يمكنك **تحويل HTML إلى PDF** بسرعة فائقة دون إبطاء وحدة المعالجة المركزية؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحاولون معالجة عشرات تقارير HTML دفعة واحدة. الخبر السار؟ **fixed thread pool java** يمكنه تحويل تلك العقبة إلى خط أنابيب سلس ومتوازي.
@@ -213,8 +209,6 @@ Generated PDF files:
 
 ## الكود الكامل (جاهز للنسخ واللصق)
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -222,8 +216,3 @@ Generated PDF files:
 - [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – تنظيف HTML المتوازي باستخدام ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

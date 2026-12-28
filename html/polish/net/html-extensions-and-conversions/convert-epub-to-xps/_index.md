@@ -7,12 +7,7 @@ weight: 13
 url: /pl/net/html-extensions-and-conversions/convert-epub-to-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj EPUB do XPS w .NET za pomocą Aspose.HTML
-
 
 Szukasz bezproblemowego sposobu na konwersję plików EPUB do formatu XPS w aplikacjach .NET? Aspose.HTML dla .NET zapewnia potężne rozwiązanie, aby osiągnąć to bez wysiłku. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces konwersji EPUB do XPS przy użyciu Aspose.HTML. Zaczynajmy!
 
@@ -198,9 +193,3 @@ Aspose.HTML for .NET to zaawansowana biblioteka umożliwiająca programistom pra
 
 ### Gdzie mogę znaleźć więcej samouczków i dokumentacji dotyczącej Aspose.HTML dla .NET?
  Zapoznaj się z szeroką gamą samouczków i szczegółowej dokumentacji na temat[Dokumentacja Aspose.HTML](https://reference.aspose.com/html/net/) strona.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

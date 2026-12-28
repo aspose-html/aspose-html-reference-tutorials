@@ -46,10 +46,6 @@ title: 在 C# 中将 HTML 渲染为 PDF – 完整 Aspose.HTML 指南
 url: /zh/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PDF – 完整 Aspose.HTML 指南
 
 是否曾经需要在 .NET 应用程序中 **将 HTML 渲染为 PDF**，却不确定使用哪种库或方法能够得到最干净的输出？你并不孤单。在许多企业场景——比如发票、营销手册或自动化报表——你最终都会需要 **在 C# 中从 HTML 生成 PDF**，并且希望能够即时完成。
@@ -270,7 +266,6 @@ namespace HtmlToPdfDemo
 
 打开 `output.pdf`，使用任意阅读器即可看到 `https://example.com` 的实时渲染效果。所有 CSS、图像和布局均得到保留——
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方案。
@@ -278,8 +273,3 @@ namespace HtmlToPdfDemo
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Generate Encrypted PDF by PdfDevice in .NET with Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

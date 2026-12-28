@@ -20,10 +20,6 @@ title: 如何在 C# 中啟用抗鋸齒 – 平滑邊緣
 url: /zh-hant/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中啟用抗鋸齒 – 平滑邊緣
 
 有沒有想過 **how to enable antialiasing** 在 C# 繪圖例程中？你並不是唯一的——開發者經常與鋸齒狀線條和模糊文字作鬥爭，特別是在渲染 UI 豐富的圖形時。好消息是，只要調整幾個屬性，就能把粗糙的邊緣變成絲般光滑的視覺效果，同時還能明顯提升 **improve text rendering** 的品質。
@@ -216,8 +212,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 祝程式開發順利，盡情享受那如奶油般平滑的視覺效果！
 
 ![antialias_demo.png 的螢幕截圖，顯示平滑的邊緣與清晰的文字 – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

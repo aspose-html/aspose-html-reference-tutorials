@@ -23,10 +23,6 @@ title: 创建 zip 文件 C# – 内存中压缩 HTML 的逐步指南
 url: /zh/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 zip 文件 C# – HTML 压缩完整指南
 
 是否曾想过 **如何直接在 C# 应用程序中压缩 HTML** 而不触及文件系统？你并不孤单。许多开发者需要 **create zip file C#**‑style 来生成网页报告、电子邮件附件或临时存储，而传统的 “保存到磁盘 → 压缩” 方式显得笨拙。  
@@ -326,8 +322,3 @@ class MemoryZipHandler : ResourceHandler
 - **扩展处理程序**，在 HTML 旁边加入额外文件（例如 JSON 清单）。  
 
 随意尝试：更改 HTML，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

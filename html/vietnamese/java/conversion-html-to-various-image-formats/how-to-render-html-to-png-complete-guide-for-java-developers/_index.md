@@ -24,10 +24,6 @@ title: Cách chuyển đổi HTML sang PNG – Hướng dẫn đầy đủ cho c
 url: /vi/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML thành PNG – Hướng Dẫn Toàn Diện cho Lập Trình Viên Java
 
 Bạn đã bao giờ tự hỏi **cách render HTML** và có được một ảnh PNG hoàn hảo mà không cần mở trình duyệt chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên cần **chụp ảnh màn hình trang web** cho báo cáo, email, hoặc kiểm thử tự động, nhưng việc khởi chạy một stack trình duyệt đầy đủ là quá mức. Trong tutorial này, chúng ta sẽ đi qua một giải pháp ngắn gọn, từ đầu đến cuối để **chuyển đổi HTML sang PNG**, **lưu HTML dưới dạng PNG**, và cuối cùng **tạo hình ảnh từ HTML** bằng thư viện Aspose.HTML.
@@ -223,8 +219,3 @@ Chúng ta vừa đi qua **cách render HTML** thành ảnh PNG bằng Aspose.HTM
 Hãy thử nghiệm, thay đổi markup, và để thư viện làm phần việc nặng. Nếu gặp khó khăn, xem FAQ ở trên hoặc khám phá tài liệu chính thức của Aspose—có rất nhiều tùy chọn render đang chờ bạn.
 
 Chúc lập trình vui vẻ và tận hưởng những screenshot sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

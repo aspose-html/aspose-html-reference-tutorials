@@ -59,10 +59,6 @@ title: 使用 Aspose.HTML 将 HTML 转换为 PDF – 完整分步指南
 url: /zh/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 PDF（使用 Aspose.HTML）——完整分步指南
 
 是否曾想过 **将 HTML 转换为 PDF** 而不必与脆弱的命令行工具搏斗？你并不孤单。无论是需要归档网页、生成发票，还是在邮件中嵌入报告，掌握 HTML 到 PDF 的转换都是每个 .NET 开发者必备的技能。
@@ -303,7 +299,6 @@ Aspose.HTML 会根据文档的基路径自动解析相对 URL。只需确保引�
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -311,8 +306,3 @@ Aspose.HTML 会根据文档的基路径自动解析相对 URL。只需确保引�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

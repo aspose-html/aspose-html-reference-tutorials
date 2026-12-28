@@ -29,10 +29,6 @@ title: Aspose.HTML के साथ HTML दस्तावेज़ मेम�
 url: /hi/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML दस्तावेज़ मेमोरी बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि C# में फ़ाइल सिस्टम को छुए बिना **HTML दस्तावेज़ मेमोरी बनाना** कैसे संभव है? आप अकेले नहीं हैं। कई डेवलपर्स को HTML को तुरंत जनरेट करने, संसाधनों को समायोजित करने, और फिर सब कुछ एक स्ट्रीम के रूप में भेजने की आवश्यकता होती है—वेब API, ईमेल बॉडीज़, या इन‑मेमोरी प्रोसेसिंग पाइपलाइनों के लिए एकदम उपयुक्त।  
@@ -183,8 +179,3 @@ Generated HTML:
 - [Aspose.HTML के साथ .NET में स्ट्रीम प्रोवाइडर बनाएं](/html/english/net/advanced-features/create-stream-provider/)
 - [.NET में Aspose.HTML के साथ मेमोरी स्ट्रीम प्रोवाइडर](/html/english/net/advanced-features/memory-stream-provider/)
 - [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: تحويل HTML إلى صورة باستخدام Aspose.HTML – دليل
 url: /ar/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة باستخدام Aspose.HTML – دليل شامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى صورة** لكنك لم تكن متأكدًا من الإعدادات التي تمنحك نصًا واضحًا على جميع المنصات؟ لست وحدك. في هذا الدليل سنستعرض إنشاء خيارات الصورة، ضبط إعدادات عرض النص، وحتى **كيفية تعطيل الـ hinting** بحيث يتطابق الناتج مع تصميمك بدقة البكسل.
@@ -280,8 +276,3 @@ HtmlRenderer.Render(url, device);
 - [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل شامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

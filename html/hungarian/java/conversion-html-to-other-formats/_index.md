@@ -10,10 +10,6 @@ url: /hu/java/conversion-html-to-other-formats/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Java - Átalakítás - HTML más formátumokra oktatóanyagok
 
 ## Quick Answers
@@ -79,7 +75,6 @@ Készítsen PDF fájlokat, amelyek vektorgrafikát tartalmaznak, és pixelálás
 Alakítsa át az SVG grafikákat XPS formátumba a készülékek közötti konzisztens nyomtatás érdekében.
 
 ## Átalakítás - HTML más formátumokra oktatóanyagok
-
 
 ### [HTML átalakítása PDF-re](./convert-html-to-pdf/)
 ### [HTML konvertálása PDF-re Java‑ban – Gyors Aspose.HTML útmutató](./convert-html-to-pdf-in-java-quick-aspose-html-guide/)
@@ -367,10 +362,3 @@ A: Igen. A `PdfSaveOptions` objektumon keresztül beállíthatja a címet, szerz
 **Last Updated:** 2025-12-18  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

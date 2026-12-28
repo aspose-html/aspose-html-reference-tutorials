@@ -22,10 +22,6 @@ title: 'ตัวเลือกการบันทึก Aspose HTML: บั�
 url: /th/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: บันทึก HTML ไปยัง Stream ใน C#
 
 เคยต้องการ **Aspose HTML Save Options** เพื่อดึงเอกสาร HTML ที่สร้างขึ้นโดยไม่ต้องสัมผัสระบบไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปที่เน้นเว็บ เราต้องการเก็บทุกอย่างในหน่วยความจำ—ไม่ว่าจะเป็นเพื่อการทดสอบหน่วย, ส่ง markup ผ่านเครือข่าย, หรือเพียงแค่หลีกเลี่ยงไฟล์ชั่วคราว  
@@ -225,8 +221,3 @@ We’ve walked through a complete **Aspose HTML Save Options** scenario: creatin
 What’s next? Try extending the handler to capture CSS files, or pipe the resulting string straight into an HTTP response for a web API. You could also experiment with `PdfSaveOptions` to generate PDFs from the same in‑memory document—Aspose makes that switch trivial.
 
 Got questions or a quirky use‑case? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

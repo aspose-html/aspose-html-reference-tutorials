@@ -77,10 +77,6 @@ url: /nl/java/conversion-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG van HTML met Aspose.HTML voor Java
 
 In deze uitgebreide tutorial leer je **hoe je PNG van HTML kunt maken** met de krachtige Aspose.HTML bibliotheek voor Java. Of je nu een thumbnail moet genereren, een rapportsnapshot wilt vastleggen, of afbeeldingsassets van webinhoud wilt automatiseren, deze gids leidt je door alles—van vereisten tot de uiteindelijke conversiecode—zodat je vol vertrouwen **HTML naar afbeelding conversie** kunt uitvoeren in je Java-projecten.
@@ -219,10 +215,3 @@ Converter.convertHTML(htmlDocument, options, outputFile);
 - [HTML naar afbeelding Java – Converteer HTML naar TIFF met Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [HTML naar WebP converteren – Complete Java‑gids met Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [HTML converteren naar verschillende afbeeldingsformaten](/html/java/conversion-html-to-various-image-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

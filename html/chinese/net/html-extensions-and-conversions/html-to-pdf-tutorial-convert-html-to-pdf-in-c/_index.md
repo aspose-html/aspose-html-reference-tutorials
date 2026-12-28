@@ -22,10 +22,6 @@ title: HTML转PDF教程 – 在C#中将HTML转换为PDF
 url: /zh/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf 教程 – 在 C# 中将 HTML 转换为 PDF  
 
 是否曾经需要一个 **html to pdf 教程**，但又不想让人摸不着头脑？你并不孤单——许多开发者都会问，*“如何在不抓狂的情况下从 html 生成 pdf？”* 好消息：使用 Aspose.Html，你只需几行代码就能 **create pdf from html**。在本指南中，我们将从安装库到处理边缘情况，逐步讲解你需要的所有内容，让你能够可靠地 **convert web page pdf** 文件，直接在 C# 项目中使用。
@@ -261,8 +257,3 @@ class Program
 从这里你可以进一步探索 **create pdf from html** 的额外功能，如元数据、异步处理或自定义渲染选项。如果需要在 Web 服务中即时 **convert web page pdf**，只需将同步调用换成其异步对应即可，轻松搞定。
 
 还有关于 **c# pdf generation** 的其他问题吗？也许你对合并多个 PDF 或添加水印感兴趣——这些都是自然的下一步。深入阅读 Aspose 文档，动手实验代码，让库帮你完成繁重工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

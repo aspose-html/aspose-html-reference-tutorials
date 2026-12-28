@@ -65,10 +65,6 @@ url: /id/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Gambar dari EPUB – Menentukan Penyedia Stream Kustom untuk Konversi EPUB ke Gambar
 
 Dalam tutorial ini Anda akan belajar **cara mengekstrak gambar dari EPUB** menggunakan **Aspose.HTML for Java** dengan penyedia stream kustom. Baik Anda sedang membangun layanan pratinjau ebook berbasis cloud atau perlu menghasilkan thumbnail untuk perpustakaan digital, pendekatan yang ditunjukkan di sini memberi Anda kontrol penuh atas output gambar tanpa menyentuh sistem file.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Konversi EPUB ke Gambar Menggunakan Aspose.HTML for Java – Atur Ukuran Halaman Kustom](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Cara Mengonversi EPUB ke Gambar dengan Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB ke PDF – Menentukan Penyedia Stream Kustom](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

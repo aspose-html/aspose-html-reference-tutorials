@@ -20,10 +20,6 @@ title: 如何使用 Aspose HTML 捕获网页截图 – Java 指南
 url: /zh/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML – Java 捕获网页截图 – 教程
 
 是否曾想过 **如何在不打开浏览器的情况下捕获动态网页的截图**？你并不是唯一有此需求的人。在许多项目——测试、监控或内容归档——中，你需要一种可靠的方式将 HTML 转换为位图文件。好消息是，Aspose.HTML for Java 让这变得轻而易举。
@@ -158,8 +154,3 @@ for (String url : urls) {
 如果你在其他环境下 **how to convert html** 时遇到问题，或需要身份验证的技巧，欢迎在下方留言。祝编码愉快！
 
 ![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

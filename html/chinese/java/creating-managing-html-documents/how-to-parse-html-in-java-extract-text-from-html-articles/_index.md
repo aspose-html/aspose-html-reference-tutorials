@@ -20,10 +20,6 @@ title: 如何在 Java 中解析 HTML – 从 HTML 文章中提取文本
 url: /zh/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中解析 HTML – 从 HTML 文章中提取文本
 
 是否曾经想过 **如何解析 HTML**，当你需要原始文章文本用于数据管道或快速内容审计时？你并不是唯一的——开发者经常在读取 HTML 文件、提取主要文章并将其转换为纯文本时卡住。
@@ -242,8 +238,3 @@ java -cp ".:path/to/aspose-html.jar" TextExtractionTutorial
 对 **read html file java** 有更多疑问或需要帮助扩展方案？在下方留言，祝你解析愉快！
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

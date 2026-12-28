@@ -34,10 +34,6 @@ title: Εκτέλεση JavaScript σε Java – Πλήρης Οδηγός Aspos
 url: /el/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση JavaScript σε Java – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **execute JavaScript in Java** χωρίς να μεταβείτε σε πρόγραμμα περιήγησης; Σε πολλές περιπτώσεις αυτοματοποίησης χρειάζεται να αξιολογήσετε ένα script, να διαβάσετε μια τιμή ή απλώς να καταγράψετε κάτι από την πλευρά της Java. Τα καλά νέα είναι ότι το Aspose.HTML το κάνει αυτό πανεύκολα.
@@ -210,8 +206,3 @@ java -cp "out:libs/*" JsEngineDemo
 - [Πώς να Εκτελέσετε JavaScript σε Java – Πλήρης Οδηγός](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να Προσθέσετε Handler με Aspose.HTML για Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

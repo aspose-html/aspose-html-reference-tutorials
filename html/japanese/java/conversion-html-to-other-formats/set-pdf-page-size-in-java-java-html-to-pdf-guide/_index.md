@@ -21,10 +21,6 @@ title: JavaでPDFページサイズを設定 – Java HTMLからPDFへのガイ�
 url: /ja/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDFページサイズを設定 – Java HTML to PDF ガイド
 
 Javaから**PDFページサイズを設定**したいと思ったことはありませんか？どの API 呼び出しを使えば良いか分からないことも多いでしょう。多くのプロジェクトで、デフォルトのページ寸法が元の HTML レイアウトと合わないため、最終的な PDF がつぶれたり伸びたりしています。
@@ -217,8 +213,3 @@ public class AdvancedConvert {
 問題があれば下のコメント欄に書き込んでください。コーディングを楽しみながら、完璧なサイズの PDF を手に入れましょう！
 
 ![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

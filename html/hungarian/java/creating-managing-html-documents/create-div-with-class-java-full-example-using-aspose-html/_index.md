@@ -47,10 +47,6 @@ title: Div létrehozása java osztállyal – Teljes példa az Aspose.HTML haszn
 url: /hu/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Div létrehozása class java – Teljes Aspose.HTML útmutató
 
 Ever wondered how to **create div with class java** without wrestling with string concatenation? You're not the only one. Whether you’re building a dashboard card, a reusable widget, or just tinkering with HTML generation, the Fluent API from Aspose.HTML makes the job feel like a walk in the park.
@@ -268,8 +264,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Üres HTML dokumentumok létrehozása Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Elem hozzáfűzése a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

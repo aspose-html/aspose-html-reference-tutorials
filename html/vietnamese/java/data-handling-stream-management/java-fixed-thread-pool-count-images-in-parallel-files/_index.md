@@ -23,10 +23,6 @@ title: 'java fixed thread pool: Đếm hình ảnh trong các tệp song song'
 url: /vi/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Hướng Dẫn Đếm Ảnh Song Song
 
 Bạn đã bao giờ tự hỏi làm sao **java fixed thread pool** để xử lý hàng chục tệp HTML và nhanh chóng đếm số ảnh? Có thể bạn đã nhìn vào một thư mục các trang, nghĩ “Tôi cần biết mỗi tệp có bao nhiêu thẻ `<img>`”, và rồi nhận ra một vòng lặp đơn luồng sẽ mất rất lâu.  
@@ -248,8 +244,3 @@ Chúng tôi vừa đi qua một ví dụ hoàn chỉnh, tự chứa, cho thấy 
 Hãy thử chạy, điều chỉnh số lượng luồng, và có thể thêm xuất CSV cho kết quả. Không gì là không thể khi bạn kết hợp nền tảng đồng thời vững chắc với một thư viện tiện lợi như Aspose.HTML. Chúc lập trình vui!  
 
 ![java fixed thread pool diagram](image.png){alt="sơ đồ java fixed thread pool"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'java fixed thread pool: Hitung Gambar dalam File Paralel'
 url: /id/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Tutorial Penghitungan Gambar Paralel
 
 Pernah bertanya-tanya bagaimana cara **java fixed thread pool** melalui puluhan file HTML dan mendapatkan hitungan gambar dengan cepat? Mungkin Anda telah menatap sebuah direktori halaman, berpikir “Saya perlu tahu berapa banyak tag `<img>` yang dimiliki setiap file”, dan kemudian menyadari bahwa loop satu‑thread akan memakan waktu lama.  
@@ -246,8 +242,3 @@ Kami baru saja melewati contoh lengkap dan mandiri yang menunjukkan bagaimana **
 Cobalah, ubah jumlah thread, dan mungkin tambahkan ekspor CSV dari hasilnya. Langit adalah batasnya ketika Anda menggabungkan fondasi konkruensi yang solid dengan pustaka praktis seperti Aspose.HTML. Selamat coding!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

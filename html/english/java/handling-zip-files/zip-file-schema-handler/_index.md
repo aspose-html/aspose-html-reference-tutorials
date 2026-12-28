@@ -57,10 +57,6 @@ schemas:
       Avoid sharing mutable state between threads.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read ZIP Entry Java – ZIP Handler in Aspose.HTML
 
 ## Introduction
@@ -194,24 +190,10 @@ A: Implement HTTP range requests by checking the `Range` header and sending part
 **Q: Can this handler be used safely in a multi‑threaded environment?**  
 A: Yes, provided each request creates its own `ZipFile` instance (as shown). Avoid sharing mutable state between threads.
 
-
-
 ## Related Tutorials
 
 - [ZIP Archive Message Handler in Aspose.HTML for Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/java/custom-schema-message-handling/)
 
-
-
-
-
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

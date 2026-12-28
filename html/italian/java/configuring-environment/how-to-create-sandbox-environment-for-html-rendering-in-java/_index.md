@@ -36,10 +36,6 @@ title: Come creare un ambiente sandbox per il rendering HTML in Java
 url: /it/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un ambiente sandbox per il rendering HTML in Java
 
 Se hai bisogno di **creare un ambiente sandbox** per il rendering di pagine web, questa guida ti mostra esattamente come fare. Alla fine sarai in grado di **impostare la dimensione del viewport**, caricare qualsiasi file HTML locale e mantenere il processo di rendering isolato dal resto della tua applicazione.
@@ -198,8 +194,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come usare Sandbox – Impostare User Agent e Ottenere la Dimensione del Viewport](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Come creare sandbox Aspose java – guida completa](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Come usare Sandbox per HTML to PDF Java – Guida passo‑passo](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

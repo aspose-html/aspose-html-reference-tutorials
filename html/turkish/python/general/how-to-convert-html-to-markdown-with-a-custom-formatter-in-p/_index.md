@@ -37,10 +37,6 @@ title: Python'da özel bir biçimlendiriciyle HTML'yi Markdown'a nasıl dönüş
 url: /tr/python/general/how-to-convert-html-to-markdown-with-a-custom-formatter-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Python'da Özel Bir Biçimlendirici ile Markdown'a Dönüştürme
 
 HTML'yi **Markdown'a dönüştürmeniz** gerektiğinde, bu öğretici programlı olarak bunu nasıl yapacağınızı adım adım gösterir. **HTML'yi Markdown olarak dışa aktarmayı**, istenen biçimlendiriciyi yapılandırmayı ve tek bir Python çağrısıyla dönüşümü çalıştırmayı öğreneceksiniz.
@@ -157,14 +153,8 @@ Diğer biçimlendirici seçeneklerini (`GFM`, `DEFAULT`) denemekten veya bu beti
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

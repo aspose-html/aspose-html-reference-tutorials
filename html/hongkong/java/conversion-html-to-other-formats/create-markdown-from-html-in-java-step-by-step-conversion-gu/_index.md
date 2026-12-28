@@ -20,10 +20,6 @@ title: 在 Java 中將 HTML 轉換為 Markdown – 步驟式轉換指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 HTML 建立 Markdown – 完整步驟指南
 
 曾經需要 **從 html 建立 markdown** 但不確定在 Java 中從何開始嗎？你並非唯一遇到這個問題的人——許多開發者在嘗試將網頁內容輸入靜態網站產生器或文件流程時，都會卡在這裡。好消息是？只要幾行程式碼加上合適的函式庫，就能快速將 html 轉換為 markdown。
@@ -203,8 +199,3 @@ markdownOptions.setImageUrlResolver(url -> url.replace("images/", "assets/"));
 - **Read more about Aspose.HTML**：官方文件 (https://docs.aspose.com/html/java/) 提供進階選項，如自訂標籤處理器與支援 CSS 的渲染。
 
 對於 **java html to markdown** 有任何問題，或遇到奇怪的 HTML 片段嗎？在下方留言，我們會盡力協助。祝 coding 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

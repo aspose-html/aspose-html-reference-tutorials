@@ -24,10 +24,6 @@ title: Δημιουργία PDF από HTML – Οδηγός βήμα‑προς
 url: /el/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML – Πλήρες Tutorial C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε PDF από HTML** αλλά δεν ήξερατε ποια κλήση API να χρησιμοποιήσετε; Δεν είστε μόνοι. Είτε χτίζετε έναν πίνακα ελέγχου αναφορών, έναν δημιουργό τιμολογίων ή έναν εξαγωγέα στατικών ιστοσελίδων, η μετατροπή HTML σε PDF είναι συχνή απαίτηση για σύγχρονες web‑κεντρικές εφαρμογές.
@@ -199,8 +195,3 @@ using (var pdfReader = new PdfReader(outputPath))
 ---
 
 *Καλή προγραμματιστική! Αν συναντήσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τη σελίδα ζητημάτων του GitHub της βιβλιοθήκης. Η κοινότητα είναι εξαιρετική στο να μοιράζεται βελτιώσεις που κάνουν τη **μετατροπή html σε pdf** ακόμα πιο ομαλή.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

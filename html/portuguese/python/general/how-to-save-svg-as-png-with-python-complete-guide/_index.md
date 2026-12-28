@@ -58,10 +58,6 @@ title: Como salvar SVG como PNG com Python – guia completo
 url: /pt/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar SVG como PNG com Python – guia completo
 
 Se você precisa **como salvar SVG** como uma imagem raster, este tutorial mostra uma solução pronta‑para‑executar. Você aprenderá como carregar um arquivo SVG vetorial, opcionalmente ajustar as configurações de salvamento de imagem e exportar o resultado para PNG em apenas três linhas de código.
@@ -251,8 +247,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [svg para png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Renderizar documento SVG como PNG no .NET com Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Como definir DPI ao converter SVG para PNG com Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

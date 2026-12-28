@@ -23,10 +23,6 @@ title: Jak zipovat HTML v C# – Tutoriál o vlastním handleru zdrojů
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zipovat HTML v C# – Návod na vlastní Resource Handler
 
 Už jste se někdy zamysleli, **jak zipovat HTML** přímo z vaší .NET aplikace, aniž byste se dotýkali souborového systému? Nejste v tom sami. Mnoho vývojářů potřebuje zabalit HTML dokument spolu s jeho zdroji — obrázky, CSS, skripty — do jediného ZIP souboru pro snadný přenos nebo ukládání.  
@@ -233,8 +229,3 @@ Nyní máte solidní **jak zipovat HTML** recept, který využívá **custom res
 Jste připraveni na další krok? Zkuste rozšířit handler o další kompresi pomocí `System.IO.Compression.GZipStream`, nebo jej integrovat do ASP.NET Core controlleru, který vrací ZIP přímo prohlížeči. Možnosti jsou neomezené a nyní máte pevný základ, na kterém můžete stavět.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

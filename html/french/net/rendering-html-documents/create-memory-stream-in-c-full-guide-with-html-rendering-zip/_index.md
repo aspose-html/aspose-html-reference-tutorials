@@ -27,10 +27,6 @@ title: Créer un flux mémoire en C# – Guide complet avec rendu HTML et export
 url: /fr/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un Memory Stream en C# – Guide complet avec rendu HTML et export ZIP
 
 Vous vous êtes déjà demandé comment **créer un memory stream** en C# puis transformer un document HTML en image PNG, en fichier ZIP, ou même modifier son style de police à la volée ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une représentation en mémoire d'un document sans toucher au système de fichiers.  
@@ -276,8 +272,3 @@ Si vous êtes prêt à aller plus loin, essayez :
 - **Combiner plusieurs pages HTML** dans un seul ZIP pour une exportation massive.
 
 N’hésitez pas à expérimenter, et n’hésitez pas à laisser un commentaire si vous rencontrez un problème. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

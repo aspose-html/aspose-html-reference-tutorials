@@ -25,10 +25,6 @@ title: Wie man Skripte in Java ausführt – Vollständiger Leitfaden zum Ausfü
 url: /de/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Skripte in Java ausführt – Vollständiger Leitfaden zum Ausführen von JavaScript & Extrahieren von Daten
 
 Haben Sie sich jemals gefragt, **wie man Skripte** ausführt, die in einer HTML‑Datei eingebettet sind, aus einem einfachen Java‑Programm? Vielleicht haben Sie eine Seite gescraped, aber die benötigten Daten erscheinen erst, nachdem das JavaScript der Seite ausgeführt wurde. Das ist ein häufiges Problem, besonders bei dynamischen Websites.  
@@ -249,8 +245,3 @@ Möchten Sie weitergehen? Versuchen Sie:
 - Diese Vorgehensweise mit Selenium für visuelle Validierung kombinieren.
 
 Probieren Sie es aus, passen Sie das HTML an und sehen Sie, wie flexibel die Lösung wirklich ist. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

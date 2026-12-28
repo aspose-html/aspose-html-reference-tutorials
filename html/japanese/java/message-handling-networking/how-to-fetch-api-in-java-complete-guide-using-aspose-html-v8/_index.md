@@ -21,10 +21,6 @@ title: JavaでFetch APIを使用する方法 – Aspose HTML V8エンジンを�
 url: /ja/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでFetch APIを取得する方法 – Aspose HTML V8エンジンを使用した完全ガイド
 
 JavaでヘビーウェイトなHTTPクライアントを導入せずに **APIを取得する方法** を考えたことはありませんか？ あなただけではありません。多くの開発者がApache HttpClientやOkHttpに手を伸ばし、定型コードを見て「もっとすっきりした方法があるはずだ」と考えます。  
@@ -189,8 +185,3 @@ Aspose HTML の V8 エンジンを活用して **how to fetch api** を Java �
 ぜひ実験してみてください—プレースホルダー API を自分の API に差し替え、JSON 抽出ロジックを調整したり、Aspose HTML の DOM 操作機能で取得データを HTML テンプレートにレンダリングしたり。Java の堅牢さと JavaScript の柔軟性を組み合わせれば、可能性は無限大です。
 
 Happy coding, and enjoy the simplicity of fetching APIs the **how to fetch api** way!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: HTML sablon konvertálása Aspose-szal – lépésről lépésre útmutat
 url: /hu/java/conversion-html-to-other-formats/convert-html-template-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sablon konvertálása Aspose – lépésről‑lépésre útmutató
 
 Ha **HTML sablont** kell egy kitöltött HTML fájlra konvertálni, ez az útmutató pontosan megmutatja, hogyan. XML adatok betöltésével és az Aspose HTML Converter for Java használatával automatizálhatja a HTML generálását XML‑ből anélkül, hogy saját karakterlánc‑manipulációs kódot kellene írnia.
@@ -278,8 +274,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

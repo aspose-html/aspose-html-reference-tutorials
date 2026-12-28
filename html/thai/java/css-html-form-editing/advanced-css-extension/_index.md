@@ -60,10 +60,6 @@ url: /th/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ aspose: เทคนิคการขยาย CSS ขั้นสูงด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -217,11 +213,3 @@ A: ไม่, ใบอนุญาต Aspose.HTML หนึ่งใบคร�
 - [วิธีแก้ไข CSS - การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML สำหรับ Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [สร้างเอกสาร html ด้วย Java พร้อม CSS ภายในโดยใช้ Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML สำหรับ Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

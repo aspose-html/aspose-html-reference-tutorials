@@ -22,10 +22,6 @@ title: Jak povolit antialiasing – renderovat HTML do PNG v C#
 url: /cs/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing – renderování HTML do PNG v C#
 
 Už jste se někdy zamýšleli **jak povolit antialiasing**, když převádíte webovou stránku na obrázek? Nejste jediní – vývojáři často požadují ostřejší snímky, zejména když je výstupem PNG, který bude zobrazován na obrazovkách s vysokým DPI. Dobrou zprávou je, že s Aspose.Html můžete přepnout jediný příznak a získat hladké hrany bez dalších triků na zpracování obrazu.
@@ -189,8 +185,3 @@ Probrali jsme vše, co potřebujete vědět, abyste **jak povolit antialiasing**
 Jestliže jste připraveni na další výzvu, zkuste **convert html to image** hromadně, experimentujte s různými výstupními formáty nebo integrujte tento kód do webového API, které poskytuje screenshoty na vyžádání. Principy zůstávají stejné a přepínač antialiasingu zajistí profesionální vzhled vašich vizuálů pokaždé.
 
 Šťastné kódování a ať jsou vaše pixely vždy hladké!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

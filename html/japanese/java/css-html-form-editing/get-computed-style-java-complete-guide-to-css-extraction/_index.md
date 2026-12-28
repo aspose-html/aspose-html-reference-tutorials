@@ -29,10 +29,6 @@ title: Javaで計算済みスタイルを取得する – CSS抽出完全ガイ�
 url: /ja/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 計算済みスタイル Java の取得 – CSS 抽出 完全ガイド
 
 要素の **get computed style java** を取得したいと思ったことはありませんか？ でもどこから始めればいいか分からない…という方は多いです。開発者は、Java でライブ HTML ページから最終的なピクセル値を取得しようとすると壁にぶつかりがちです。  
@@ -215,7 +211,6 @@ public class CssComputedExample {
 
 ![Screenshot of console output showing get computed style java results](images/computed-style-output.png "get computed style java output")
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API のさらなる機能習得や代替実装アプローチの探索に役立ちます。
@@ -223,8 +218,3 @@ public class CssComputedExample {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

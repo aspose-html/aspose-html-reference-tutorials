@@ -22,10 +22,6 @@ title: إنشاء ملف PDF من HTML بحجم صفحة مخصص وخطوط م�
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML بحجم صفحة مخصص وخطوط مدمجة
 
 هل احتجت يوماً إلى **create PDF from HTML** لكن شعرت بأنك عالق في مرحلة التنسيق؟ لست وحدك. سواء كنت تحول صفحة هبوط تسويقية إلى كتيب قابل للطباعة أو تقوم بأرشفة الفواتير التي تُولد في تطبيق ويب، فمن المحتمل أنك تريد ملف PDF يطابق أبعاد علامتك التجارية بدقة ويحافظ على وضوح كل خط.  
@@ -191,8 +187,3 @@ pdfOptions.setPageSize(new SizeF(Unit.inch(11), Unit.inch(8.5)));
 كل هذه تبني على الأساس نفسه الذي وضعناه الآن، لذا ستكون جاهزًا للتعامل معها بسهولة.
 
 برمجة سعيدة، واستمتع بتحويل صفحات الويب إلى ملفات PDF مصممة بدقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

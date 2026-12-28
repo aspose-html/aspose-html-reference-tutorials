@@ -24,10 +24,6 @@ title: Wie man HTML hervorhebt – Text suchen & durch <mark> ersetzen
 url: /de/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML hervorhebt – Text suchen & mit `<mark>` ersetzen
 
 Haben Sie sich jemals gefragt, **wie man HTML hervorhebt**, wenn ein bestimmtes Wort mehrfach vorkommt? Vielleicht bauen Sie eine Dokumentationsseite, eine Blog-Engine oder müssen einfach einen Markennamen auf einer statischen Seite betonen. Die gute Nachricht? Es ist ziemlich einfach, sobald Sie wissen, wie man Text in HTML sucht und die Ergebnisse mit einem `<mark>`‑Element umschließt.
@@ -195,8 +191,3 @@ Nächste Schritte? Versuchen Sie, das Skript zu erweitern, um:
 Diese Varianten vertiefen Ihr Verständnis sowohl der Aspose.HTML‑API als auch allgemeiner Textverarbeitungsmuster.
 
 Wenn Sie auf Probleme stoßen oder Ideen für weitere Verbesserungen haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Hervorheben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

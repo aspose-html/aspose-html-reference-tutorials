@@ -24,10 +24,6 @@ title: Penangani Sumber Daya Kustom di C# – Muat HTML dan Simpan sebagai ZIP
 url: /id/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Load HTML from URL and Save HTML as ZIP
 
 Pernah membutuhkan **custom resource handler** untuk mengambil halaman live, menyimpan setiap gambar, skrip, dan stylesheet, lalu mengirim semuanya sebagai file ZIP yang rapi? Anda bukan satu-satunya. Dalam banyak proyek otomasi—seperti pembaca offline, alat arsip, atau suite pengujian—Anda ingin **load HTML from URL**, menangkap setiap aset eksternal, dan kemudian **save HTML as ZIP** tanpa menulis ke disk.  
@@ -212,8 +208,3 @@ Kami baru saja menunjukkan bagaimana **custom resource handler** dapat menjadi k
 Langkah selanjutnya? Coba ganti `MemoryStream` dengan stream berbasis file untuk menangani situs besar, atau bereksperimen dengan `HtmlSaveOptions` untuk menyesuaikan tata letak output. Anda juga dapat menjelajahi kemampuan konversi PDF Aspose.HTML jika pernah perlu **download HTML with resources** sebagai PDF alih‑alih ZIP.
 
 Selamat coding, semoga arsip Anda selalu rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

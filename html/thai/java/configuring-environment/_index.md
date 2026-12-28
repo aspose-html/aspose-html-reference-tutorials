@@ -9,10 +9,6 @@ url: /th/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF Java – การกำหนดค่าสภาพแวดล้อมใน Aspose.HTML
 
 ## บทนำ
@@ -143,10 +139,3 @@ A: การแซนด์บ็อกซ์จำกัด API บางอย
 
 ### [วิธีสร้างสภาพแวดล้อมแซนด์บ็อกซ์สำหรับการเรนเดอร์ HTML ใน Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 สร้างสภาพแวดล้อม sandbox ใน Java และตั้งค่าขนาด viewport เพื่อเรนเดอร์ HTML เรียนรู้วิธีโหลดไฟล์ HTML อย่างปลอดภัยด้วยโค้ดขั้นตอนต่อขั้นตอน.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

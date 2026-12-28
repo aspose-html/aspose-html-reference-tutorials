@@ -23,10 +23,6 @@ title: Cách nén HTML thành zip với Aspose.HTML – Hướng dẫn từng b�
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành ZIP với Aspose.HTML – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** mà không cần dùng công cụ dòng lệnh hay viết một loạt mã lặp lại không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần gói một trang HTML cùng với các hình ảnh, CSS và script để có thể gửi nó dưới dạng một tệp lưu trữ duy nhất — giống như một gói trang web di động mà bạn có thể gửi email hoặc lưu trữ trên đám mây.
@@ -201,8 +197,3 @@ Nếu bất kỳ tài nguyên nào bị thiếu, hãy chắc chắn rằng HTML 
 | **Tên tệp Unicode bị lỗi** | Các ký tự không phải ASCII không được mã hoá đúng. | Đảm bảo dự án sử dụng UTF-8 và đặt `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: 'java çoklu iş parçacığı öğreticisi: Sabit İş Parçacığı Hav
 url: /tr/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – Paralel Çalıştırma Basitleştirildi
 
 Java'da düşük seviyeli iş parçacığı yönetimine boğulmadan **run tasks parallel** nasıl yapılır hiç merak ettiniz mi? Bu **java multithreading tutorial**'da tam olarak bunu göstereceğiz: **fixed thread pool java** kullanarak, her iş parçacığının adını yazdırarak ve iş bittiğinde **shutdown executorservice**'i temiz bir şekilde kapatarak.  
@@ -142,8 +138,3 @@ Artık **java multithreading tutorial**'ı, **run tasks parallel**'ı **fixed th
 Sırada ne var? `HTMLDocument`'i kendi HTTP istemcinizle değiştirin, farklı havuz boyutlarıyla deney yapın veya sonuçları tamamlandıkça toplamak için bir `CompletionService` entegre edin. Basit bir kuyruğun ötesinde geri basınç yönetimi gerekiyorsa `java.util.concurrent.Flow` ile reaktif akışları da keşfedebilirsiniz.
 
 Kodlamaktan keyif alın ve unutmayın: doğru iş parçacığı havuzu stratejisiyle eşzamanlılık bir *çocuk oyuncağı* olur, hata kaynağı değil. Sorularınız varsa yorum bırakın—Java eşzamanlılığı hakkında sohbet etmeye her zaman hazırım!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

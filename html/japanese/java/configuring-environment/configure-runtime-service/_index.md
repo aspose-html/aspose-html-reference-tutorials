@@ -54,10 +54,6 @@ url: /ja/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java Runtime Serviceでhtmlからpngへの変換のタイムアウト設定方法
 
 ## はじめに
@@ -188,15 +184,8 @@ A: もちろんです。シナリオに合わせて `TimeSpan.fromSeconds()` の
 **Q: 問題が発生した場合、どこでサポートを受けられますか？**  
 A: コミュニティやスタッフの支援は [Aspose.HTML forum](https://forum.aspose.com/c/html/29) で確認してください。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [HTML ファイルの作成（Java）とネットワークサービスの設定（Aspose.HTML）](/html/java/configuring-environment/setup-network-service/)
 - [タイムアウトの設定方法 – Aspose.HTML for Java のネットワークタイムアウト管理](/html/java/message-handling-networking/network-timeout/)
 - [Aspose.HTML for Java を使用した HTML の PNG への変換](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

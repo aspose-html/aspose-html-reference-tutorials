@@ -25,10 +25,6 @@ title: Thực thi JavaScript trong Java – Chạy JS từ HTML
 url: /vi/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực thi JavaScript trong Java – Chạy JS từ HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thực thi JavaScript trong Java** mà không cần mở trình duyệt chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chạy một đoạn script nhỏ nằm trong tệp HTML — có thể để tính toán một giá trị, xác thực dữ liệu, hoặc chỉ đơn giản là lấy một biến vào logic Java của mình.  
@@ -254,8 +250,3 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy thử:
 - Kết hợp kỹ thuật này với Selenium để thực hiện kiểm thử UI không giao diện, nơi bạn cần kiểm tra các giá trị đã tính.
 
 Hãy thử, tùy chỉnh các đoạn mã, và để engine JavaScript thực hiện phần nặng trong khi mã Java của bạn vẫn sạch sẽ và an toàn kiểu. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: JavaでEPUBをPNGに変換 – 画像の寸法を設定
 url: /ja/java/conversion-epub-to-image-and-pdf/convert-epub-to-png-in-java-set-image-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでEPUBをPNGに変換 – 画像サイズを設定する
 
 重いグラフィックライブラリを導入せずに **EPUBをPNGに変換** したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、電子書籍から表紙画像やサムネイルを手早く生成したいと考えていますが、API がページ選択やサイズ指定のために余計な手順を要求することで躓いています。
@@ -174,8 +170,3 @@ public class EpubToPng {
 自由に実験してください——サイズを変えてみたり、別のページ番号を指定したり、より大規模な電子書籍管理ツールに組み込んだり。問題が発生したら Aspose.HTML for Java のドキュメントが有用です。上記コードはほとんどのシナリオでそのまま動作します。
 
 コーディングを楽しみ、鮮明な PNG カバーを手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

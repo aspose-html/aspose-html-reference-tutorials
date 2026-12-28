@@ -47,10 +47,6 @@ title: Hur man laddar HTML med Aspose.HTML i Python
 url: /sv/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar HTML med Aspose.HTML i Python
 
 Om du snabbt och säkert behöver **how to load html** i ett Python‑projekt, visar den här guiden de exakta stegen. Efter de två första meningarna kommer du att veta hur du konfigurerar resurshantering, laddar filen och håller processen redo för vidare **HTML conversion** eller redigering.
@@ -273,8 +269,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på de teknike
 - [Hur man parsar HTML Java – Ladda, fråga & räkna element](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hantera dokumentladdningshändelser i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

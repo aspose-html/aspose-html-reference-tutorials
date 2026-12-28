@@ -58,10 +58,6 @@ title: PythonでEPUBからテキストを取得する – 完全ガイド
 url: /ja/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでEPUBからテキストを取得する – 完全ガイド
 
 大きなリーダーを開かずに **EPUBを読む** 方法を考えたことはありませんか？最初の章だけを分析したい場合や、**EPUBをテキストに変換** してすばやく検索したい場合など、どんなケースでもここが正解です。このチュートリアルでは、数行のPythonで **EPUBからテキストを取得** する方法を示し、各ステップの理由も解説しますので、任意の書籍に応用できます。
@@ -257,8 +253,3 @@ Python を使って **EPUBからテキストを取得** する方法が分かり
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

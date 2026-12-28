@@ -23,10 +23,6 @@ title: Aspose.HTMLでHTMLをZIPする方法 – 完全ガイド
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用した HTML の ZIP 圧縮 – 完全ガイド
 
 画像、CSS、JavaScript などの外部リソースを含む **HTML を ZIP 圧縮** する方法を考えたことはありますか？ あなただけではありません。多くのプロジェクトでは、ページレイアウトを保持した単一のパッケージを配布する必要があり、HTML とそのアセットを一緒に ZIP にするのが最もスマートな解決策です。
@@ -254,8 +250,3 @@ class Program
 ---
 
 ![how to zip html example](/images/how-to-zip-html.png "Illustration showing how to zip html with Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

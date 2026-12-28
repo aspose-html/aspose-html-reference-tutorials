@@ -25,10 +25,6 @@ title: Hogyan rendereljük a HTML-t PNG-re az Aspose.Html segítségével – L�
 url: /hu/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a HTML-t PNG-re az Aspose.Html segítségével – Lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan rendereljük a HTML-t** egy bitmap fájlba? Ebben az útmutatóban megmutatjuk, **hogyan rendereljük a HTML-t** PNG-re az Aspose.Html for .NET használatával. Akár jelentéskészítő szolgáltatást építesz, akár e‑mailhez generálsz bélyegképeket, vagy csak gyors vizuális előnézetre van szükséged egy kódrészletből, a HTML képpé alakítása egy hasznos trükk.
@@ -215,8 +211,3 @@ Futtasd a projektet, nyisd meg a `C:\Temp\output.png`‑t, és látni fogod a re
 Mi a következő? Próbáld ki a PNG helyett a JPEG formátumot, ha a fájlméret számít, kísérletezz magasabb DPI beállításokkal nyomtatási minőségű kimenethez, vagy add a generált PNG‑t egy PDF generátornak egy teljes dokumentum munkafolyamathoz. Az API elég rugalmas ahhoz, hogy mindezeket a forgatókönyveket támogassa.
 
 Ha bármilyen akadályba ütközöl – például hiányzó betűtípus vagy váratlan elrendezés – hagyj egy megjegyzést alább. Boldog renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

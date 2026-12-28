@@ -50,10 +50,6 @@ title: Comment convertir du HTML en Markdown avec des liens en Python
 url: /fr/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir du HTML en Markdown avec des liens en Python
 
 Si vous avez besoin de **convertir du HTML en Markdown** rapidement, ce guide vous montre les étapes exactes pour le faire tout en préservant les hyperliens et la structure des paragraphes. Vous découvrirez également **comment inclure des liens** afin que le markdown résultant soit lisible naturellement.  
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment utiliser Aspose – Convertir du HTML en Markdown et extraire les liens](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [Comment exporter les liens : Convertir du HTML en Markdown avec Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Convertir du HTML en Markdown avec Aspose – Guide complet Python](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

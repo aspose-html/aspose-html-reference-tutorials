@@ -33,10 +33,6 @@ title: 이름과 성 열이 있는 동적 HTML 테이블에 데이터를 바인�
 url: /ko/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 HTML 테이블에 이름(이름 및 성) 열을 바인딩하는 방법
 
 레코드가 추가될 때마다 커지는 테이블에 **데이터를 바인딩하는 방법**이 필요하다면, 이 가이드는 완전한 솔루션을 제공합니다. 동적 HTML 테이블을 생성하고, 테이블 행을 채우며, 각 사람의 이름과 성을 반복적인 마크업 없이 표시하는 방법을 확인할 수 있습니다.
@@ -310,14 +306,8 @@ if (items.length === 0) {
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Aspose.HTML for Java에서 CSS 추가 – HTML 문서에 인라인 CSS 적용 방법](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

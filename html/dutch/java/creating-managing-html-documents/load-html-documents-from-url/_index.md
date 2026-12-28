@@ -66,10 +66,6 @@ url: /nl/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webpagina laden Java – HTML-documenten laden van URL met Aspose.HTML
 
 ## Inleiding
@@ -204,15 +200,8 @@ A: Het Aspose‑community‑forum biedt snelle hulp; bezoek het [hier](https://f
 **Getest met:** Aspose.HTML for Java 24.10  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [HTML‑documenten laden vanuit bestand in Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML‑documenten laden vanuit stream met Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

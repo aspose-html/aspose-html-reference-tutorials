@@ -33,10 +33,6 @@ title: 使用 GitLab Markdown 将 HTML 转换为 Markdown
 url: /zh/python/general/convert-html-to-markdown-with-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown – 完整教程
 
 是否曾经需要 **将 HTML 转换为 markdown**，却不确定哪个库能够处理 GitLab 风格的语法？你并不孤单。在许多项目中，markdown 输出必须匹配 GitLab 的特殊表现——表格、任务列表和围栏代码块的行为与标准 CommonMark 略有不同。  
@@ -197,8 +193,3 @@ open preview.html   # macOS; use your OS’s default browser command
 - [将 HTML 转换为 Markdown（适用于 Aspose.HTML for Java）](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [将 HTML 转换为 Markdown（适用于 .NET Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

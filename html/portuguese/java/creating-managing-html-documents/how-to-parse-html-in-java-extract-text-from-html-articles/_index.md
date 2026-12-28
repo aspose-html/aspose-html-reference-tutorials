@@ -23,10 +23,6 @@ title: Como analisar HTML em Java – Extrair texto de artigos HTML
 url: /pt/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como analisar HTML em Java – Extrair texto de artigos HTML
 
 Já se perguntou **como analisar HTML** quando você precisa do texto bruto do artigo para um pipeline de dados ou uma auditoria rápida de conteúdo? Você não está sozinho—desenvolvedores constantemente esbarram ao tentar ler um arquivo HTML, extrair o artigo principal e transformá‑lo em texto simples.  
@@ -245,8 +241,3 @@ Com esse padrão, você pode agora alimentar corpos de artigos em índices de bu
 Tem mais perguntas sobre **read html file java** ou precisa de ajuda para escalar a solução? Deixe um comentário abaixo, e boa análise!
 
 ![Captura de tela da saída do console mostrando o texto do artigo extraído – como analisar html](/images/parse-html-console.png "Como analisar html – exemplo de saída do console")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

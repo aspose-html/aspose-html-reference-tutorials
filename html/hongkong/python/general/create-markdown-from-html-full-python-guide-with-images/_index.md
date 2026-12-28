@@ -49,10 +49,6 @@ title: 將 HTML 轉換為 Markdown – 含圖片的完整 Python 指南
 url: /zh-hant/python/general/create-markdown-from-html-full-python-guide-with-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 Markdown – 完整 Python 指南（含圖片）
 
 有沒有曾經需要 **從 html 建立 markdown**，卻不確定如何保留圖片？你並不是唯一遇到這個問題的人。無論是遷移部落格、建立靜態網站產生器，或只是需要乾淨的複製貼上文件，將 HTML 轉換為 Markdown 同時保留資源，常常感覺像在玩火把雜耍。
@@ -312,8 +308,3 @@ if __name__ == "__main__":
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 轉 HTML（Java）- 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

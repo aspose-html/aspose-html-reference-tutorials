@@ -48,10 +48,6 @@ title: 使用固定线程池将 HTML 转换为 PDF（Java）
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用固定线程池将 html 转换为 pdf java
 
 如果您需要 **convert html to pdf java** 并且您当前的单线程脚本在处理数十个文件时卡住了，您来对地方了。在许多以 Web 为中心的应用中，我们会生成一批必须归档、通过电子邮件发送或以 PDF 形式存储以满足合规要求的 HTML 报告。通过利用 **fixed thread pool java**，您可以 **process files in parallel**，显著缩短转换时间，同时保持内存使用可预测。
@@ -271,10 +267,3 @@ A: 您可以在每个任务内部递增一个 `AtomicInteger`，并在每次成�
 - [为并行 Html 到 Pdf 转换创建固定线程池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java 线程池教程：将多个 Html 文件转换为 Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html 到 Pdf 的 Java 快速分步指南](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Java에서 querySelectorAll을 사용하여 클래스별 요소 선택하
 url: /ko/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 querySelectorAll을 사용하여 클래스별 요소 선택하기
 
 Java에서 HTML 파일을 처리하면서 **클래스별 요소를 선택**해야 한다면, 이 가이드는 정확한 방법을 보여줍니다. 파일에서 HTML을 읽고, `querySelectorAll`을 사용해 외부 링크를 찾으며, 결과 `NodeList`를 안전하게 반복하는 방법을 배울 수 있습니다.
@@ -244,8 +240,3 @@ A: 각 `Element`를 얻은 후 `link.attr("href", "newUrl")`를 호출하고, `F
 - [Java에서 HTML 쿼리하기 – 요소 선택, 속성으로 필터링 및 텍스트 가져오기](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [NodeList Java 반복 – HTML 읽기 및 이미지 src 가져오기](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

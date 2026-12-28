@@ -47,10 +47,6 @@ title: Gömülü JavaScript ile HTML Belgesi Oluştur – Java Örneği
 url: /tr/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü JavaScript ile HTML Belgesi Oluşturma – Java Örneği
 
 Java kodundan **HTML belgesi** oluşturmanız gerektiğinde ve içine JavaScript nasıl gömeceğinizi merak ettiğinizde? Bu rehberde size adım adım bunu göstereceğiz ve sonunda çalışan bir script engine örneği elde edeceksiniz; bu örnek son sayaç değerini yazdırır.  
@@ -217,8 +213,6 @@ Bu, **increment counter javascript** mantığının çalıştığını ve script
 
 Her şeyi bir araya getirdiğimizde, işte eksiksiz, çalıştırmaya hazır Java sınıfı:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -226,8 +220,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML for Java'da Boş HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java'da Dizeden HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

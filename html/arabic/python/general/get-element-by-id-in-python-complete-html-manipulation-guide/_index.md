@@ -52,10 +52,6 @@ title: الحصول على العنصر حسب المعرف في بايثون �
 url: /ar/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على العنصر بواسطة المعرف (id) في بايثون – دليل شامل لتعديل HTML
 
 هل احتجت يوماً إلى **get element by id** من صفحة HTML أثناء كتابة سكربت بايثون سريع؟ لست وحدك—معظم المطورين يواجهون هذه العقبة عندما يبدأون في زحف المواقع أو تعديل التقارير المحلية. الخبر السار؟ ببضع أسطر من الكود يمكنك قراءة نص العنصر، تغيير لون الخلفية، وحتى تعيين سمات جديدة، كل ذلك دون مغادرة محررك.
@@ -277,8 +273,3 @@ if __name__ == "__main__":
 - [كيفية تحرير HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

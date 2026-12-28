@@ -42,10 +42,6 @@ title: 'htmlsaveoptions 튜토리얼: 스트림 HTML 저장 및 내보내기'
 url: /ko/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions 튜토리얼 – 스트림 HTML 저장 및 내보내기
 
 대용량 HTML 파일을 메모리 초과 없이 **htmlsaveoptions tutorial** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. HTML을 스트리밍 방식으로 내보내야 할 때, 일반적인 `save()` 호출은 기가바이트 규모의 페이지에서 버틸 수 없습니다.  
@@ -238,7 +234,6 @@ python stream_save_example.py
 
 코딩 즐겁게! 🚀
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -246,8 +241,3 @@ python stream_save_example.py
 - [HTML을 ZIP으로 저장 – 완전한 C# 튜토리얼](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP으로 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [C#에서 HTML 저장하기 – 맞춤형 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

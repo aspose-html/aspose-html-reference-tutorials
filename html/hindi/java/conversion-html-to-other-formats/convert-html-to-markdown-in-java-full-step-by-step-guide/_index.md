@@ -23,10 +23,6 @@ title: जावा में HTML को मार्कडाउन में 
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML को Markdown में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **जावा में HTML को Markdown में कैसे बदलें** बिना सिर दर्द के? आप अकेले नहीं हैं। कई डेवलपर्स को वेब पेजों को एक साफ़, टेक्स्ट‑आधारित फॉर्मेट में बदलने की ज़रूरत होती है जो Git और स्थैतिक साइट जेनरेटर के साथ सहजता से काम करता है।  
@@ -231,8 +227,3 @@ MarkdownSaveOptions options = new MarkdownSaveOptions().setPreserveFrontMatter(f
 इसे आज़माएँ, विकल्पों को समायोजित करें, और Markdown को अपने दस्तावेज़ों, ब्लॉगों, या README फ़ाइलों में बहने दें। कोडिंग का आनंद लें!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

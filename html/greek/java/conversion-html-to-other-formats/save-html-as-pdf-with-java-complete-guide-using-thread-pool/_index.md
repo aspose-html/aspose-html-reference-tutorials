@@ -63,10 +63,6 @@ title: Πώς να δημιουργήσετε PDF από πρότυπο στη J
 url: /el/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF από πρότυπο σε Java με Aspose.HTML
 
 Αν χρειάζεστε **δημιουργία PDF από πρότυπο** γρήγορα και αξιόπιστα, βρίσκεστε στο σωστό μέρος. Σε πολλές επιχειρηματικές περιπτώσεις οι προγραμματιστές πρέπει να μετατρέπουν δυναμικές σελίδες HTML σε έγγραφα PDF σε μεγάλη κλίμακα, και η έλλειψη ενός καλά σχεδιασμένου pipeline μπορεί να γίνει σημείο συμφόρησης στην απόδοση. Αυτό το tutorial σας δείχνει πώς να δημιουργήσετε PDF από HTML χρησιμοποιώντας Aspose.HTML for Java, να αξιοποιήσετε ένα επαναχρησιμοποιήσιμο document pool και να εκτελείτε μετατροπές μέσω σταθερού thread pool για μέγιστη απόδοση. Στο τέλος του οδηγού θα έχετε ένα πλήρες, έτοιμο για παραγωγή δείγμα κώδικα που μπορείτε να ενσωματώσετε σε οποιαδήποτε υπηρεσία Java.
@@ -286,10 +282,3 @@ This PDF was generated automatically.
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

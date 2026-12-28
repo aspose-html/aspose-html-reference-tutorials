@@ -7,12 +7,6 @@ weight: 27
 url: /ru/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и управление HTML-документами в Aspose.HTML для Java
 
 ## Введение
@@ -123,12 +117,6 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 ### [Генерация HTML из JavaScript в Java — Полное пошаговое руководство](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Узнайте, как генерировать HTML из JavaScript в Java с помощью Aspose.HTML, следуя полному пошаговому руководству.
 
-
-
-
-
-
-
 ### [Как преобразовать шаблон в HTML с помощью Java‑шаблонизатора](./how-to-convert-template-to-html-with-a-java-template-engine/)
 ### [Как привязать данные к динамической HTML-таблице с колонками имени и фамилии](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 
@@ -184,10 +172,3 @@ Aspose.HTML для Java предлагает мощный набор инстр�
 
 ### [Java XPath tutorial: извлечение src изображения из HTML‑файла](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Учебник по Java XPath показывает, как читать HTML‑файл в Java, загружать HTML‑документ в Java и извлекать src изображения в Java с помощью XPath. Включён полный, готовый к запуску пример.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

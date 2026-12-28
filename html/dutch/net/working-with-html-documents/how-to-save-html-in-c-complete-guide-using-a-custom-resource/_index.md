@@ -24,10 +24,6 @@ title: Hoe HTML in C# op te slaan – Complete gids met een aangepaste resourceh
 url: /nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan in C# – Complete gids met een Custom Resource Handler
 
 Heb je je ooit afgevraagd **hoe je HTML kunt opslaan** zonder het bestandssysteem aan te raken? Misschien bouw je een cloud‑native service die een HTML‑pagina on‑the‑fly moet genereren, zippen, of direct terug naar een client moet sturen. In dat geval is een uitsluitend geheugen‑benadering precies wat je nodig hebt.  
@@ -257,8 +253,3 @@ De aanpak is lichtgewicht, test‑vriendelijk, en perfect voor cloud‑first arc
 - Het streamen van het resultaat direct naar een HTTP‑response in ASP.NET Core.
 
 Probeer het, pas de handler aan naar jouw behoeften, en laat de in‑memory‑magie je HTML‑verwerkings‑pipeline vereenvoudigen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

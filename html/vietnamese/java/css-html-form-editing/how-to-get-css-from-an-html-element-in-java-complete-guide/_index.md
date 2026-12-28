@@ -48,10 +48,6 @@ title: Cách lấy CSS từ một phần tử HTML trong Java – Hướng dẫn
 url: /vi/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lấy CSS Từ Một Phần Tử HTML Trong Java – Hướng Dẫn Toàn Diện
 
 Cách lấy CSS từ một phần tử HTML là câu hỏi mà nhiều nhà phát triển Java gặp phải khi họ cần kiểm tra kiểu dáng một cách lập trình. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ cụ thể cho thấy **cách lấy CSS** mà không cần mở trình duyệt, và bạn sẽ thấy kết quả được in trực tiếp lên console.
@@ -200,8 +196,6 @@ Tóm tắt nhanh về **retrieve computed style**:
 
 Kết hợp mọi thứ lại, đây là chương trình hoàn chỉnh, sẵn sàng chạy. Dán nó vào một tệp có tên `CssInspector.java`, thêm dependency `jsoup`, và đảm bảo JavaFX nằm trên module path (hoặc dùng JDK đã bundle JavaFX).
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -209,8 +203,3 @@ Các hướng dẫn sau đây đề cập tới các chủ đề liên quan ch�
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: วิธีดึงไอคอนจาก HTML ด้วย Python �
 url: /th/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงไอคอนจาก HTML ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีดึงไอคอน** จากเว็บเพจโดยไม่ต้องเปิดเบราว์เซอร์หรือไม่? บางทีคุณอาจกำลังสร้างแคตาล็อกไซต์, เครื่องมือการตรวจสอบ SEO, หรือแค่อยากรู้เกี่ยวกับ favicon เล็ก ๆ ที่ปรากฏในแท็บ ข่าวดีคือคุณสามารถทำได้ด้วยไม่กี่บรรทัดของ Python—ไม่ต้องใช้ Selenium, ไม่ต้องใช้ Chrome แบบ headless, เพียงไฟล์ HTML แบบข้อความธรรมดา.
@@ -247,8 +243,3 @@ A: แน่นอน. แทนขั้นตอนการอ่านไฟ
 - [วิธี Query HTML ใน Java – คู่มือฉบับสมบูรณ์](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

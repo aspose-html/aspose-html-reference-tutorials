@@ -49,10 +49,6 @@ title: Get page title java – Java 샌드박스에서 device pixel ratio 설정
 url: /ko/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 제목 가져오기 java – Java 샌드박스 튜토리얼에서 디바이스 픽셀 비율 설정
 
 Java에서 반응형 사이트를 테스트하면서 **디바이스 픽셀 비율 설정**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 데스크톱에서는 페이지가 완벽해 보이지만 고 DPI 전화기에서는 깨지는 상황에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML의 샌드박스를 사용하면 Java 코드만으로 iPhone X(또는 어떤 장치든) 를 에뮬레이트할 수 있습니다—브라우저가 필요 없습니다.
@@ -243,10 +239,3 @@ A: 각 `Sandbox` 인스턴스는 격리되어 있지만, 동기화 없이 여러
 - [스크린 너비와 함께 샌드박스에서 페이지 렌더링하는 Java HTML 제목 가져오기](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Aspose HTML 샌드박스 완전 Java 가이드 만들기](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Java에서 디바이스 픽셀 비율 설정 완전 가이드](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

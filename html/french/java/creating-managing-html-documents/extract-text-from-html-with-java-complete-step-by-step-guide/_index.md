@@ -23,10 +23,6 @@ title: Extraire du texte d'HTML avec Java – Guide complet étape par étape
 url: /fr/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir de HTML – Guide complet étape par étape
 
 Vous avez déjà eu besoin d'**extraire du texte depuis du HTML** sans savoir quelle API choisir ? Vous n'êtes pas seul. De nombreux développeurs Java se retrouvent face à un énorme `<div>` et se demandent comment récupérer uniquement les mots lisibles, surtout lorsque le document est paginé.  
@@ -231,8 +227,3 @@ Vous disposez maintenant d'une méthode solide et prête pour la production afin
 Essayez-le, ajustez les paramètres, et laissez le texte rendu alimenter votre prochain grand projet.  
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 Java 中运行脚本 – 完整指南：执行 JavaScript 并�
 url: /zh/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中运行脚本 – 完整指南：执行 JavaScript 并提取数据
 
 有没有想过 **how to run scripts** 在 HTML 文件中从普通的 Java 程序中执行？也许你已经抓取了页面，但所需的数据只有在页面的 JavaScript 运行后才出现。这是一个常见的难点，尤其是在处理动态站点时。
@@ -248,8 +244,3 @@ Result after JS: Hello from JavaScript!
 - 将此方法与 Selenium 结合，实现视觉验证。
 
 动手试一试，修改 HTML，感受方案的灵活性。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

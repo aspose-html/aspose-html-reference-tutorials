@@ -66,10 +66,6 @@ title: Vytvořte HTML dokument v paměti pomocí Aspose.HTML – Kompletní prů
 url: /cs/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu v paměti pomocí Aspose.HTML – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit HTML dokument v paměti**, ale nechtěli zaplnit disk dočasnými soubory? Nejste v tom sami. Ať už budujete e‑mailový šablonovací engine, PDF konvertor nebo headless prohlížeč, práce s HTML výhradně v paměti udržuje věci rychlé a úhledné. V tomto průvodci projdeme přesně kroky, jak **vytvořit HTML dokument v paměti** pomocí Aspose.HTML pro .NET a poté **převést HTML do proudu**, abyste jej mohli předat přímo jiné API – bez nutnosti souborového I/O.
@@ -202,8 +198,6 @@ Kontrolou `resource.Type` můžete rozhodnout, zda vrátit `MemoryStream` pro HT
 
 Níže je samostatný program, který můžete zkopírovat a vložit do konzolové aplikace. Vytvoří HTML dokument v paměti, převede jej do streamu a vypíše výsledek do konzole.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
@@ -211,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Poskytovatel paměťového streamu v .NET s Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Vytvoření poskytovatele streamu v .NET s Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

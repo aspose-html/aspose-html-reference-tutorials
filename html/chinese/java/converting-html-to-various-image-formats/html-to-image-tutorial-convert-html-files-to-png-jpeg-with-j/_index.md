@@ -29,10 +29,6 @@ title: HTML转图片教程 – 使用Java将HTML文件转换为PNG和JPEG
 url: /zh/java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image 教程 – 在 Java 中将 HTML 页面转换为 PNG 或 JPEG 图像
 
 是否曾经盯着一篇 *html to image tutorial*，却觉得示例总是半吊子？也许你需要在报告中嵌入网站快照，或为画廊生成缩略图，却找不到完整、端到端的指南。**好消息：**本文将手把手带你完成一个完整、可直接运行的解决方案，**将 HTML 转换为 PNG**，并可 **以自定义压缩方式保存 HTML 为 PNG**，甚至展示如何 **将 HTML 转换为 JPEG**，并 **设置 JPEG 质量**，在文件大小与清晰度之间取得完美平衡。
@@ -238,8 +234,3 @@ JPEG saved: YOUR_DIRECTORY/sample.jpg (37,105 bytes)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

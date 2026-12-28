@@ -33,10 +33,6 @@ title: Crea PNG da HTML con Aspose.HTML – Guida completa C#
 url: /it/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PNG da HTML con Aspose.HTML – Guida Completa C#
 
 Devi **creare PNG da HTML** in un progetto .NET? Non sei solo: molti sviluppatori incontrano lo stesso ostacolo quando hanno bisogno di uno snapshot rapido di una pagina web per report, miniature o anteprime email.  
@@ -237,8 +233,3 @@ Esegui il programma (`dotnet run`) e vedrai il PNG apparire nella cartella del p
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

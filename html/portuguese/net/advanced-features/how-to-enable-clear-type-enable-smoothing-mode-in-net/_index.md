@@ -48,10 +48,6 @@ title: Como habilitar o ClearType – Ativar o modo de suavização no .NET
 url: /pt/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar Clear Type – Habilitar o modo de suavização no .NET
 
 Já se perguntou **como habilitar Clear Type** para a sua UI .NET e fazer o texto ficar extremamente nítido? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando os rótulos do aplicativo ficam borrados em telas de alta DPI, e a solução é surpreendentemente simples. Neste tutorial, vamos percorrer os passos exatos para habilitar Clear Type **e** habilitar o modo de suavização para que seus gráficos tenham aquele acabamento polido.  
@@ -205,8 +201,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Abaixo está um trecho de projeto WinForms autônomo que você pode colar em uma nova classe de formulário. Ele inclui todas as partes que discutimos, desde as diretivas using até o método `OnPaint`.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -214,8 +208,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como habilitar Antialiasing em C# – Bordas suaves](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Como habilitar Antialiasing ao converter DOCX para PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Como renderizar HTML como PNG – Guia completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

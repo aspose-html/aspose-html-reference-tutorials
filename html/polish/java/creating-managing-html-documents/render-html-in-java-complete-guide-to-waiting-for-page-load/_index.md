@@ -23,10 +23,6 @@ title: Renderowanie HTML w Javie – Kompletny przewodnik po oczekiwaniu na zał
 url: /pl/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie HTML w Javie – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **renderować HTML w Javie**, ale strona ładowała się w nieskończoność z powodu asynchronicznych skryptów? Nie jesteś jedynym, który napotkał ten problem. Współczesne witryny opierają się na `async/await`, wywołaniach fetch i szablonowaniu po stronie klienta, więc zwykłe `HttpURLConnection` daje Ci jedynie szkielet, a nie ostateczny DOM, na którym naprawdę Ci zależy.
@@ -162,8 +158,3 @@ Co dalej? Możesz:
 Śmiało eksperymentuj z różnymi selektorami, przechwytuj zrzuty ekranu (`htmlDoc.save("page.png")`), a nawet wstrzykuj własny JavaScript przed wywołaniem `waitForLoad()`. Możliwości są tak nieograniczone, jak sam internet.
 
 Masz pytania lub natrafiłeś na dziwny błąd? zostaw komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

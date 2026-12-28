@@ -62,10 +62,6 @@ tags:
 title: "Как вызвать Java из JavaScript, async fetch и движок JS"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вызвать Java из JavaScript async fetch и JS‑движка
 
 В этом руководстве вы узнаете **как вызвать Java из JavaScript** с помощью Aspose.HTML, запустите асинхронный JavaScript с современным **fetch API**, и получите JSON‑данные обратно в Java. Пример работает полностью внутри HTML‑документа, поддерживаемого Java — внешний веб‑сервер или дополнительные библиотеки не требуются. К концу у вас будет готовый фрагмент кода, демонстрирующий чистый мост между Java и JavaScript, идеально подходящий для серверного рендеринга или пользовательских сценариев скриптов.
@@ -312,8 +308,3 @@ Happy coding!
 - [Вызов Java из Javascript, добавление объекта‑хоста и запуск Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Как запустить Javascript в Java: полное руководство](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Включение выполнения скриптов в Java: полное руководство Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

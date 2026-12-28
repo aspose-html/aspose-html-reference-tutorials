@@ -53,10 +53,6 @@ title: Tworzenie pogrubionej i kursywnej czcionki w C# – przewodnik krok po kr
 url: /pl/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie pogrubionej kursywnej czcionki w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć pogrubioną kursywną czcionkę** w C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, uruchamialny przykład, który dodatkowo demonstruje, jak **utworzyć czcionkę w C#** przy użyciu standardowej klasy .NET `Font`.
@@ -253,8 +249,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak łączyć czcionki programowo w C# – przewodnik krok po kroku](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Tworzenie dokumentu HTML ze stylowanym tekstem i eksport do PDF – pełny przewodnik](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [konwertowanie docx na png – tworzenie archiwum zip – samouczek C#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

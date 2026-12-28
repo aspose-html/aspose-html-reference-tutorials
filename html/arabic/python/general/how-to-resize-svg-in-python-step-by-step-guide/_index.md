@@ -41,10 +41,6 @@ title: كيفية تغيير حجم SVG في بايثون – دليل خطوة 
 url: /ar/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير حجم SVG في بايثون – دليل شامل
 
 هل تساءلت يومًا **كيف تغير حجم SVG** دون فتح محرر رسومات؟ ربما لديك شعار يحتاج إلى أن يكون عرضه 200 بكسل لافتة ويب، أو أنك تُعد عشرات الأيقونات لتطبيق جوال. الخبر السار؟ يمكنك القيام بذلك كله في بايثون—بدون فوتوشوب، بدون واجهة إنكسكيب، فقط بضع أسطر من الشيفرة.
@@ -242,8 +238,3 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 - [تحويل SVG إلى صورة باستخدام Aspose.HTML في .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [تحويل SVG إلى PDF باستخدام Aspose.HTML في .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [عرض مستند SVG كـ PNG باستخدام Aspose.HTML في .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

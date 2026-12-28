@@ -30,10 +30,6 @@ title: 取得計算樣式 Java – CSS 抽取完整指南
 url: /zh-hant/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得計算樣式 Java – 完整的 CSS 抽取指南
 
 是否曾經需要為某個元素 **get computed style java**，卻不知從何下手？你並非唯一遇到此問題的人——開發者在嘗試使用 Java 從即時 HTML 頁面取得最終像素值時，常常卡住。  
@@ -205,8 +201,3 @@ public class CssComputedExample {
 - [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [如何在 Aspose.HTML for Java 中為 HTML 文件新增 CSS – Inline CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

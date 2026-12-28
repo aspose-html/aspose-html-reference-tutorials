@@ -22,17 +22,6 @@ title: HTML से थंबनेल कैसे बनाएं – जाव
 url: /hi/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से थंबनेल कैसे जनरेट करें – जावा गाइड
 
 क्या आपको कभी जावा में HTML पेज से **थंबनेल जनरेट** करने की ज़रूरत पड़ी लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। चाहे आप CMS के लिए प्रीव्यू सर्विस बना रहे हों या ऑटोमेटेड टेस्टिंग के लिए तेज़ स्नैपशॉट चाहिए हों, HTML को PNG थंबनेल में बदलना एक आम समस्या है।  
@@ -213,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 अगला कदम तैयार है? विभिन्न `ImageSaveOptions` (जैसे बैकग्राउंड कलर या कॉम्प्रेशन लेवल) के साथ प्रयोग करें, या पूल को एक REST एन्डपॉइंट में इंटीग्रेट करें जो रॉ HTML ले और ऑन‑द‑फ्लाई थंबनेल रिटर्न करे। एक बार बुनियादें समझ में आ जाएँ तो संभावनाएँ असीमित हैं।
 
 कोडिंग का आनंद लें, और आपके थंबनेल हमेशा स्पष्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

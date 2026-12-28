@@ -58,10 +58,6 @@ title: 使用 Python 从 EPUB 获取文本 – 完整指南
 url: /zh/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 从 EPUB 获取文本 – 完整指南
 
 是否曾想过 **如何在不打开笨重阅读器的情况下读取 EPUB** 文件？也许你需要提取第一章进行分析，或者只是想 **将 EPUB 转换为文本** 以便快速搜索。无论何种需求，这里都有答案。在本教程中，我们将展示如何使用几行 Python **从 EPUB 获取文本**，并解释每一步背后的原因，以便你能够将该方案适配到任何书籍。
@@ -257,8 +253,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.HTML 将 EPUB 转换为 PDF – Java 版](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [使用 Aspose HTML for Java 将 EPUB 转换为图片](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [使用 Aspose.HTML for Java 将 EPUB 转换为 PDF 与图片](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: SVG fájl betöltése Pythonban – Teljes útmutató az exportáláshoz,
 url: /hu/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG fájl betöltése Pythonban – Teljes útmutató az exportáláshoz, beágyazáshoz és konvertáláshoz
 
 Gondolkodtál már azon, hogyan **load SVG file python**, és aztán valami hasznosat csinálni vele? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van arra, hogy egy SVG-t beolvassanak egy szkriptbe, módosítsák, vagy raszteres képpé alakítsák. Ebben az útmutatóban pontosan ezt mutatjuk be, valamint azt, hogyan **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG**, és akár **convert SVG to PNG** az Aspose .HTML könyvtár segítségével.
@@ -243,8 +239,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

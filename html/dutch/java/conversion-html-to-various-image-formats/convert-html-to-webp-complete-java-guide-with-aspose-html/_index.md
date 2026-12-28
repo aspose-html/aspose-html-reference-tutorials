@@ -51,10 +51,6 @@ title: Hoe gebruik je Aspose HTML Maven om HTML naar WebP te converteren – vol
 url: /nl/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose HTML Maven te gebruiken om HTML naar WebP te converteren – volledige Java‑gids
 
 Als je **HTML naar WebP** moet **converteren** in een Java‑applicatie, is de meest betrouwbare manier om **Aspose HTML Maven** te gebruiken. Deze bibliotheek behandelt headless HTML‑rendering, lettertype‑inbedding en WebP‑codering met slechts een paar regels code. In de volgende secties zie je hoe je het Maven‑artifact toevoegt, de beeldkwaliteit configureert en zelfs AVIF genereert als een moderne fallback — allemaal zonder externe tools.
@@ -310,10 +306,3 @@ A: Alle moderne browsers (Chrome, Edge, Firefox, Safari 14+) ondersteunen WebP
 - [HTML naar afbeelding Java – HTML naar TIFF converteren met Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [HTML naar PNG converteren met Aspose.HTML‑message‑handlers in Java](/html/java/configuring-environment/use-message-handlers/)
 - [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML voor Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /zh-hant/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 將 HTML 轉換為 PDF（Java）：設定頁面邊距
 
 在本教學中，您將了解如何使用 Aspose.HTML for Java 以 **how to convert HTML to PDF Java**‑style 方式將 HTML 轉換為 PDF，同時學習如何設定自訂頁面邊距、插入頁碼以及加入文件標題。我們將逐步說明清晰的操作步驟，您可以直接複製到自己的專案中，僅需幾分鐘即可從 HTML 產生專業外觀的 PDF。
@@ -207,15 +203,8 @@ try {
 **測試環境**: Aspose.HTML for Java 23.12  
 **作者**: Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.HTML Java 添加頁碼 – 進階用法](/html/java/advanced-usage/)
 - [使用 Aspose.HTML for Java 調整 PDF 頁面大小](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές PDF σ�
 url: /el/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές pdf σε Java – Ολοκληρωμένος Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές pdf** ώστε τα έγγραφά σας να φαίνονται ταυτόσημα σε κάθε μηχάνημα; Αν γράφετε κώδικα Java και χρειάζεστε να μετατρέψετε HTML αναφορές σε επαγγελματικά PDF, βρίσκεστε στο σωστό σημείο. Σε αυτό το tutorial θα δείξουμε επίσης πώς να **μετατρέψετε HTML σε PDF Java**, να επιλέξετε τις σωστές διαστάσεις σελίδας και να κάνετε το παραγόμενο PDF/A‑1b σύμφωνο – όλα με το Aspose.HTML.
@@ -193,8 +189,3 @@ public class PdfConversionExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

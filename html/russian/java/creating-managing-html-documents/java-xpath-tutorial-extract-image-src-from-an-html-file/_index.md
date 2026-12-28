@@ -36,10 +36,6 @@ title: 'Java XPath tutorial: извлечение src изображения и�
 url: /ru/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath tutorial – извлечение src изображения из HTML‑файла
 
 Если вам нужен **java xpath tutorial**, это руководство покажет, как прочитать HTML‑файл, загрузить HTML‑документ и извлечь атрибут `src` каждого изображения с помощью XPath. Вы увидите полностью готовую к компиляции программу и поймёте, почему важен каждый шаг.
@@ -198,17 +194,10 @@ public class XPathQuery {
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

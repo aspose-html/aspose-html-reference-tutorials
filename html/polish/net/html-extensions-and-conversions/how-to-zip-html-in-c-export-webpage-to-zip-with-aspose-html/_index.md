@@ -24,10 +24,6 @@ title: Jak spakować HTML w C# – Eksportuj stronę internetową do ZIP przy u�
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML w C# – Eksportowanie strony internetowej do ZIP przy użyciu Aspose.HTML
 
 Zastanawiałeś się kiedyś **jak spakować HTML** bezpośrednio w swojej aplikacji C#? Nie jesteś sam. W wielu projektach musimy **eksportować stronę internetową**, pobrać każdy obraz, CSS i skrypt, a następnie spakować je w jedną archiwum do użytku offline lub dystrybucji.  
@@ -239,8 +235,3 @@ Otwórz `output.zip`, a zobaczysz w pełni funkcjonalną offline kopię `https:/
 ## Podsumowanie
 
 Właśnie omówiliśmy **jak spakować HTML** w C# od początku do końca, pokazując, jak **eksportować zasoby strony internetowej**, **pobrać zasoby strony internetowej** i **zapisać HTML jako zip** przy użyciu własnego `ResourceHandler`. Podejście jest wystarczająco elastyczne, aby obsłużyć duże pliki, uwierzytelnione
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

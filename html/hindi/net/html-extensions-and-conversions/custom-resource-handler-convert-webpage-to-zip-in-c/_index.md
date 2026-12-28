@@ -24,10 +24,6 @@ title: कस्टम रिसोर्स हैंडलर – C# में
 url: /hi/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम रिसोर्स हैंडलर – C# में वेबपेज को ZIP में बदलें
 
 क्या आपको कभी **custom resource handler** की ज़रूरत पड़ी है ताकि आप एक लाइव पेज को खींच कर सभी एसेट्स को एक ही ZIP फ़ाइल में रख सकें? हाँ, यह वह स्थिति है जिसका सामना हम में से कई लोग करते हैं जब हम एक मार्केटिंग लैंडिंग पेज को आर्काइव करना चाहते हैं या हेल्प आर्टिकल की ऑफ़लाइन कॉपी भेजना चाहते हैं। अच्छी खबर? Aspose.HTML के साथ आप **convert URL to zip** को सिर्फ कुछ ही C# लाइनों में कर सकते हैं—कोई बाहरी टूल नहीं, कोई मैन्युअल ज़िप‑अप नहीं।
@@ -270,8 +266,3 @@ class Program
 ## निष्कर्ष
 
 हमने अभी दिखाया कि कैसे एक **custom resource handler** किसी भी लाइव URL को एक साफ़ ZIP पैकेज में बदल सकता है—अर्थात एक **download webpage zip** यूटिलिटी जो कुछ ही C# लाइनों से बनी है। यह तरीका है
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

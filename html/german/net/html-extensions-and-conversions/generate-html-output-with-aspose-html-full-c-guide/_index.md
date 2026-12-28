@@ -25,10 +25,6 @@ title: HTML-Ausgabe mit Aspose.HTML generieren – Vollständiger C#‑Leitfaden
 url: /de/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Ausgabe mit Aspose.HTML generieren – Vollständige C#-Anleitung
 
 Haben Sie sich jemals gefragt, wie man **HTML-Ausgabe** aus einer Vorlage erzeugt, ohne das Dateisystem zu berühren? Sie sind nicht der Einzige. In vielen serverseitigen Szenarien benötigen Sie das HTML als Stream – vielleicht zum Zippen, zum Senden über HTTP oder zum Einbetten in ein anderes Dokument.  
@@ -240,8 +236,3 @@ Nächste Schritte könnten beinhalten:
 * **Streamen des Ergebnisses zu einem ASP.NET Core‑Endpunkt** für die sofortige PDF‑Konvertierung.
 
 Probieren Sie das aus, und Sie werden schnell sehen, wie flexibel die Aspose.HTML‑Rendering‑Engine wirklich ist. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

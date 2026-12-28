@@ -29,10 +29,6 @@ title: Λήψη JSON με JavaScript σε Java – Πλήρης Οδηγός
 url: /el/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # λήψη json με javascript σε Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **fetch json with javascript** ενώ εκτελείτε μέσα σε μια εφαρμογή Java; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις ενσωμάτωσης θα θέλετε να αντλήσετε απομακρυσμένα δεδομένα, να αφήσετε ένα script να τα επεξεργαστεί, και στη συνέχεια να καταγράψετε το αποδοθέν HTML—όλα χωρίς να ανοίξετε έναν φυλλομετρητή.  
@@ -220,8 +216,3 @@ public class JsAsyncExample {
 - [Δημιουργία HTML Εγγράφων Ασύγχρονα στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Δημιουργία sandbox για HTML σε Java – Οδηγός Βήμα‑βήμα](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

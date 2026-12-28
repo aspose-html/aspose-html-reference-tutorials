@@ -31,10 +31,6 @@ title: บันทึก HTML เป็น ZIP ใน C# – คู่มือ
 url: /th/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **บันทึก HTML เป็น ZIP** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงขั้นตอนการทำงานทั้งหมด คุณจะได้เรียนรู้วิธี **โหลดสตริง HTML**, สร้าง **custom resource handler**, และสร้างไฟล์ ZIP โดยไม่ต้องเขียนไฟล์ชั่วคราวลงดิสก์
@@ -313,8 +309,3 @@ class Program
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

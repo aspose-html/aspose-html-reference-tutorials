@@ -25,10 +25,6 @@ title: Как добавить дочерний элемент в Java DOM – �
 url: /ru/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить дочерний элемент в Java DOM – Полное руководство Aspose.HTML
 
 Когда‑нибудь задавались вопросом **как добавить дочерний элемент** в HTML‑документ с помощью Java? Возможно, вы смотрели на статическую страницу и думали: «Мне нужно вставить новый `<div>`, не переписывая весь файл». Вы не одиноки. В этом руководстве мы пройдем реальный сценарий, где **добавляем элемент div**, изменяем его содержимое с помощью **set inner html**, задаём **set element class**, а также **удаляем элемент по id**, когда он больше не нужен.
@@ -210,8 +206,3 @@ public class DomManipulationTutorial {
 ---
 
 Счастливого кодинга! Оставляйте комментарии, если столкнётесь с проблемами, или делитесь тем, как адаптировали пример под свои проекты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

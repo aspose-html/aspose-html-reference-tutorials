@@ -24,10 +24,6 @@ title: Cara Memuat HTML di Java – Panduan Lengkap dengan Ekstraksi Warna CSS
 url: /id/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat HTML di Java – Panduan Lengkap dengan Ekstraksi Warna CSS
 
 Pernah bertanya-tanya **how to load html** dalam aplikasi Java dan kemudian mengambil sebuah gaya seperti warna teks? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka perlu membaca file HTML, menelusuri DOM, dan bertanya “warna apa yang sebenarnya saya lihat?” tanpa membuka browser.  
@@ -186,8 +182,3 @@ Sekarang Anda telah menguasai memuat HTML dan membaca nilai CSS, pertimbangkan u
 Silakan bereksperimen – API cukup fleksibel untuk hampir semua tugas analisis statis yang dapat Anda bayangkan.
 
 **Ada pertanyaan atau kasus penggunaan menarik?** Tinggalkan komentar di bawah atau buka issue di repositori GitHub tempat Anda menyimpan potongan kode. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

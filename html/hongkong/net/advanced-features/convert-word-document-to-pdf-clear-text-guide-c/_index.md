@@ -64,10 +64,6 @@ title: 將 Word 文件轉換為 PDF – 清晰文字指南 (C#)
 url: /zh-hant/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 文件轉換為 PDF – 清晰文字指南（C#）
 
 是否曾需要 **將 Word 文件轉換為 PDF**，卻發現轉換後的文字有時看起來有點模糊？您並不孤單。在許多專案中，PDF 在螢幕上看起來不錯，但在高 DPI 螢幕或列印時會失去銳利度。好消息是？只要在渲染選項上做一個小調整，就能顯著提升 PDF 文字的清晰度。
@@ -238,8 +234,3 @@ namespace WordToPdfClearText
 - [將 HTML 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [將 EPUB 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [將 SVG 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

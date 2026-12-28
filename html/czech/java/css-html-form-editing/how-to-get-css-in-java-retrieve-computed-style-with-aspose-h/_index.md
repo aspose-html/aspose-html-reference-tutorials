@@ -25,10 +25,6 @@ title: Jak získat CSS v Javě – Získání vypočteného stylu pomocí Aspose
 url: /cs/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat CSS v Javě – načíst vypočtený styl pomocí Aspose.HTML
 
 Už jste se někdy zamýšleli **jak získat CSS** z HTML dokumentu při psaní Java kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují přečíst atribut stylu, který byl vypočítán prohlížečovým enginem, zejména pokud původní CSS žije v externím souboru stylů.  
@@ -284,8 +280,3 @@ Další kroky, které můžete prozkoumat:
 * **Integrace** tohoto přístupu do většího pipeline pro web‑scraping.
 
 Vyzkoušejte to, rozbijte to a pak znovu postavte—učení praxí je nejrychlejší cesta k mistrovství. Pokud narazíte na problémy, zanechte komentář níže; šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

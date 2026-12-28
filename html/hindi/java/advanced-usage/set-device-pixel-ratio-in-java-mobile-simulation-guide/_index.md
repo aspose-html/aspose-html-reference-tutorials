@@ -24,10 +24,6 @@ title: जावा में डिवाइस पिक्सेल अनु
 url: /hi/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में डिवाइस पिक्सेल रेशियो सेट करें – मोबाइल सिमुलेशन गाइड
 
 क्या आपको कभी Java में **set device pixel ratio** करने की जरूरत पड़ी है ताकि आप देख सकें कि कोई पेज रेटिना‑रेडी फोन पर कैसे दिखता है? आप अकेले नहीं हैं। Aspose.HTML के साथ आप एक सैंडबॉक्स बना सकते हैं, **set custom user agent** कर सकते हैं, और यहाँ तक कि **retrieve element background** रंग भी प्राप्त कर सकते हैं—बिना अपने IDE को छोड़े।
@@ -160,8 +156,3 @@ Header background: rgb(255, 255, 255)
 व्यूपोर्ट डाइमेंशन को बदलने, अलग URL आज़माने, या `font-size` या `margin` जैसे अन्य CSS प्रॉपर्टीज़ के साथ प्रयोग करने में संकोच न करें। वही पैटर्न किसी भी एलिमेंट के निरीक्षण के लिए काम करता है, जिससे यह दृष्टिकोण आपके वेब‑टेस्टिंग टूलबॉक्स में एक बहुमुखी टूल बन जाता है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे टीम के साथ साझा करने या GitHub पर Aspose.HTML रिपॉज़िटरी को स्टार देने पर विचार करें। कोडिंग का आनंद लें, और आपके पिक्सेल‑परफेक्ट टेस्ट हमेशा पास हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

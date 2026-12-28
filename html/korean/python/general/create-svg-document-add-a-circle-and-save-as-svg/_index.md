@@ -60,10 +60,6 @@ title: SVG 문서 만들기 – 원 추가하고 SVG로 저장
 url: /ko/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG 문서 만들기 – 원 추가 및 SVG로 저장
 
 코드에서 **create SVG document** 를 만들어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 벡터 그래픽을 처음 다룰 때 이 장벽에 부딪히곤 합니다. 이 튜토리얼에서는 **add circle to SVG** 를 수행하고 **save SVG file** 하여 **export graphic as SVG** 를 웹이나 디자인 툴에서 사용할 수 있도록 하는 작고 독립적인 예제를 단계별로 살펴보겠습니다.
@@ -203,8 +199,3 @@ Happy coding, and may your vectors always stay crisp!
 - [Java용 Aspose.HTML에서 SVG 문서 저장](/html/english/java/saving-html-documents/save-svg-document/)
 - [Java용 Aspose.HTML에서 SVG 문서 만들기 및 관리](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Aspose.HTML for Java로 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

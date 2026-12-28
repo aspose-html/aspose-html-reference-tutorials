@@ -22,10 +22,6 @@ title: 在 C# 中將 HTML 轉換為 PDF – 完整指南（含頁面尺寸與抗
 url: /zh-hant/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PDF – 完整 C# 教程
 
 是否曾經需要 **render HTML to PDF**，卻不確定哪些設定能產生清晰、可列印的結果？你並非唯一遇到這種情況的人。在許多 web‑to‑document 專案中，輸出常常模糊、頁面尺寸不正確，或文字對不齊。好消息是？使用 Aspose.Html，你可以掌控每一個細節——從頁面尺寸到抗鋸齒——讓最終的 PDF 完全如同瀏覽器畫面。
@@ -231,8 +227,3 @@ class Program
 接下來，你可以探索 **export html as pdf** 的進階功能，例如浮水印、加密或數位簽章——這些皆基於我們剛掌握的渲染管線。歡迎嘗試不同的頁面尺寸、 DPI 設定或文字渲染提示，觀察其對最終文件的影響。
 
 有任何想法想分享嗎？歡迎留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

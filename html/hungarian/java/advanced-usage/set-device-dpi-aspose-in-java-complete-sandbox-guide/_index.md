@@ -42,10 +42,6 @@ title: Az aspose eszköz DPI beállítása Java-ban – Teljes Sandbox útmutat�
 url: /hu/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Java Sandbox oktató
 
 Gondolkodtál már azon, hogyan **set device dpi aspose** lehet Java-ban egy weboldal renderelése közben? Nem vagy egyedül. Sok fejlesztő akad el, amikor a renderelt oldalnak pontosan úgy kell kinéznie, mint egy valódi képernyőn — különösen, ha a DPI fontos a layout számításokhoz.  
@@ -200,17 +196,10 @@ Ha elakadsz, írj kommentet alább, vagy nézd meg az Aspose.HTML for Java dokum
 
 ![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
 
-
 ## What Should You Learn Next?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

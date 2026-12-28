@@ -23,10 +23,6 @@ title: C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP에 저장
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 Zip으로 압축하는 방법 – HTML을 Zip으로 저장
 
 C#에서 HTML을 Zip으로 압축하는 것은 오프라인 사용을 위해 웹 페이지를 패키징해야 할 때 흔히 필요한 작업입니다. 단일 페이지와 그 이미지들을 묶거나 전체 사이트를 내보낼 때, **HTML을 Zip으로 저장**하면 모든 파일을 깔끔하고 휴대 가능하게 유지할 수 있습니다. 이 튜토리얼에서는 HTML 마크업을 Zip으로 압축할 뿐만 아니라, 참조된 모든 리소스를 바로 아카이브에 스트리밍하는 완전한 실행 가능한 솔루션을 단계별로 살펴보겠습니다.
@@ -221,8 +217,3 @@ image.png
 압축을 풀고 브라우저에서 `index.html`을 열면 상대 경로가 유지돼 이미지가 정상적으로 표시됩니다.
 
 ## 자주 묻는 질문
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

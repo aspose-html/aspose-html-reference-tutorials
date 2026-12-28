@@ -15,10 +15,6 @@ url: /hu/java/converting-html-to-various-image-formats/convert-html-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása JPG-re az Aspose.HTML for Java segítségével
 
 Ebben az oktatóanyagban megtanulja, **hogyan konvertálja a HTML-t JPG-re** a hatékony Aspose.HTML könyvtár Java-hoz használatával. Akár bélyegképeket kell generálnia, képes jelentéseket készítenie, vagy weboldalakat képként archiválnia, a HTML JPG-re konvertálása gyakori követelmény a modern alkalmazásokban. Áttekintjük az előfeltételeket, importáljuk a szükséges csomagokat, és a konverziós folyamatot világos, kezelhető lépésekre bontjuk, hogy gyorsan elsajátíthassa a munkafolyamatot.
@@ -151,10 +147,3 @@ Ha további kérdései vannak vagy támogatásra van szüksége, látogasson el 
 **Utolsó frissítés:** 2026-03-31  
 **Tesztelve ezzel:** Aspose.HTML for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

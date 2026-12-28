@@ -50,10 +50,6 @@ title: Как запускать JavaScript в Java – полное руков�
 url: /ru/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как запускать JavaScript в Java – полное руководство
 
 Если вам нужно **run JavaScript in Java** без запуска полного браузера, вы попали в нужное место. Сервер‑сторонняя манипуляция HTML, динамическое создание электронных писем и автоматическое тестирование часто требуют выполнения JavaScript внутри процесса Java. В этом руководстве мы пройдёмся по созданию HTML‑документа в стиле Java, подключению лёгкого скриптового движка, выполнению фрагмента, который **modify html java**, и, наконец, получению результата **get outer html java** для дальнейшего использования.
@@ -357,10 +353,3 @@ jsEngine.put("data", data);
 - [Включение выполнения скриптов в Java Полное руководство Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Выполнение асинхронного Javascript в Java Полное пошаговое руководство](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Создание песочницы для HTML в Java Пошаговое руководство](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

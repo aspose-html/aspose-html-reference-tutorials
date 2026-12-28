@@ -55,10 +55,6 @@ title: Αποθήκευση HTML ως ZIP με προσαρμοσμένο δια
 url: /el/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML ως ZIP με προσαρμοσμένο διαχειριστή πόρων σε C#
 
 Εάν χρειάζεται να **αποθηκεύσετε HTML ως ZIP** ελέγχοντας πώς αποθηκεύονται οι συνδεδεμένοι πόροι, αυτός ο οδηγός παρέχει μια πλήρη λύση. Θα μάθετε πώς να δημιουργήσετε έναν προσαρμοσμένο διαχειριστή πόρων, να ρυθμίσετε τις επιλογές αποθήκευσης Aspose.HTML και να δημιουργήσετε ένα φορητό αρχείο ZIP που περιέχει το αρχείο HTML και τα περιουσιακά του στοιχεία.
@@ -313,8 +309,3 @@ HTML saved as ZIP at: C:\path\to\YOUR_DIRECTORY\output.zip
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: dpi の設定方法 – AsposeHTML で HTML を PNG にレンダリング
 url: /ja/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DPI の設定方法 – Aspose.HTML を使用した HTML の PNG へのレンダリング
 
 Web ページから生成されたスクリーンショットのような画像の **DPI の設定方法** を考えたことはありますか？印刷用に 300 DPI の PNG が必要な場合や、モバイルアプリ用の低解像度サムネイルが必要な場合があります。どちらの場合でも、レンダリングエンジンに論理 DPI を指定し、残りの処理を任せるのがコツです。
@@ -217,8 +213,3 @@ public class RenderHtmlToPng {
 ここからは、さまざまな DPI 値や大きなビューポート、さらには URL のリストをバッチ処理することも試せます。ウェブサイト全体を PNG サムネイルに変換したい場合は、URL 配列をループし、同じサンドボックス設定を再利用すれば完了です。
 
 レンダリングを楽しんで、スクリーンショットが常にピクセルパーフェクトでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

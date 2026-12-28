@@ -22,12 +22,6 @@ title: Aspose.HtmlでHTMLを保存する方法 – 完全なC#ガイド
 url: /ja/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HtmlでHTMLを保存する方法 – 完全なC#ガイド
 
 ウェブから取得したHTMLを一時的なファイルを書き込まずに **HTMLの保存方法** を考えたことがありますか？ あなたは一人ではありません。多くの開発者がページを取得し、調整し、クライアントにストリームで返すかメモリに保存する必要があります。このチュートリアルでは、Aspose.Htmlを使用して **URLからHTMLをロード**し、URLをHTMLに変換し、結果を **文字列として** 取得し、さらに重要なこととして **ハンドラの作成方法** をカスタムリソース管理のために示します。
@@ -200,8 +194,3 @@ Aspose.Htmlはページで宣言された文字セットを尊重します。特
 このガイドが役立ったと思ったら、スターを付けたり、チームメンバーと共有したり、独自のバリエーションをコメントで教えてください。コーディングを楽しみ、HTMLを完全にメモリ内で扱う自由を満喫してください！  
 
 ![HTMLの保存方法](/images/how-to-save-html.png "HTMLの保存方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: asynchrón JavaScript futtatása Java-ban – Teljes lépésről‑lépé
 url: /hu/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aszimkrón JavaScript végrehajtása Java-ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **execute async javascript** futtatására egy Java alkalmazásból, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor a szerver‑oldali Java‑t a kliens‑oldali szkriptekkel akarja összekapcsolni. A jó hír, hogy az Aspose.HTML segítségével teljes `fetch` hívást futtathatsz, beolvashatsz egy helyi JSON fájlt, és az eredményt visszakapod a Java kódodba – böngésző nélkül.
@@ -235,8 +231,3 @@ A következőket érdemes felfedezni:
 Mindezek a kiterjesztések továbbra is az HTML betöltésén, a JSON beolvasásán és a JavaScript fetch futtatásán alapulnak – így már készen állsz a mélyebb kísérletekre.
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és jó kódolást!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

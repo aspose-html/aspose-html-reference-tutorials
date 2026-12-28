@@ -71,10 +71,6 @@ title: 使用 Aspose.Words 將 docx 轉換為 Markdown – 完整 Python 教程
 url: /zh-hant/python/general/convert-docx-to-markdown-with-aspose-words-complete-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 markdown 使用 Aspose.Words – 完整 Python 指南
 
 有沒有想過如何在不抓狂的情況下 **將 docx 轉換為 markdown**？你並不孤單。許多開發者需要 **將 Word 儲存為 markdown** 以供靜態網站生成器、文件流程或快速預覽使用，而一般的複製貼上技巧根本無法勝任。
@@ -268,8 +264,3 @@ A: GFM 渲染器會自動將 Word 文字樣式轉換為 `**bold**` 與 `_italic_
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [在 Java 中將 Markdown 轉換為 HTML – 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

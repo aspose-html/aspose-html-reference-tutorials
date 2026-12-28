@@ -24,10 +24,6 @@ title: Rendera HTML till PNG i C# – Snabb, pålitlig guide
 url: /sv/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera HTML till PNG – Komplett C#-handledning
 
 Har du någonsin behövt **rendera HTML till PNG** men varit osäker på vilket bibliotek som ger dig pixelperfekta resultat? Du är inte ensam. Många utvecklare kämpar med att konvertera en webbsida till en statisk bild—särskilt när de behöver resultatet för rapporter, miniatyrer eller e‑post‑förhandsgranskningar.  
@@ -257,8 +253,3 @@ Nu kan du tryggt **spara HTML som PNG**, utföra **html‑till‑bild‑konverte
 Redo för nästa utmaning? Prova att exportera till JPEG med anpassad kompression, eller experimentera med dynamiska DPI‑inställningar för utskriftsklara grafik. Samma API skalar till dessa scenarier, så du är redo att ta ditt bildrenderingsverktyg till nästa nivå.
 
 Happy coding, and may your PNGs always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

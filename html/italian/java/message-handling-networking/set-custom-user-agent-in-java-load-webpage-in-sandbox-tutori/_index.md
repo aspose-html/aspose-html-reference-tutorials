@@ -25,10 +25,6 @@ title: Imposta un agente utente personalizzato in Java – Tutorial per caricare
 url: /it/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta un user agent personalizzato in Java – Carica pagina web in sandbox
 
 Ti è mai capitato di dover **set custom user agent in Java** ma non eri sicuro di come far credere al sito di destinazione che tu sia un browser mobile? Non sei il solo. Molti siti servono HTML diverso o addirittura bloccano le richieste a meno che l'intestazione *User‑Agent* non sia riconoscibile. La buona notizia? Con Aspose.HTML puoi **set custom user agent** all'interno di una sandbox, caricare la pagina e lavorare con il DOM esattamente come se un dispositivo reale l'avesse renderizzata.
@@ -191,8 +187,3 @@ Successivamente, considera di estendere l'esempio per estrarre elementi specific
 Sentiti libero di sperimentare con diverse stringhe di dispositivi, dimensioni dello schermo o anche intestazioni personalizzate. Più giocherai, più comprenderai come i server reagiscono a vari agenti—una competenza cruciale per l'automazione web, i test e l'estrazione dati.
 
 Buon coding, e che le tue richieste siano sempre ben accolte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

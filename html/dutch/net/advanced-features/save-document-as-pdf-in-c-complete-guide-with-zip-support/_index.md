@@ -23,10 +23,6 @@ title: document opslaan als pdf in C# – Complete gids met ZIP-ondersteuning
 url: /nl/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # document opslaan als pdf in C# – Complete gids met ZIP-ondersteuning
 
 Heb je ooit **document opslaan als pdf** moeten doen vanuit een C#‑app, maar wist je niet welke klassen je moet combineren? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze in‑memory data omzetten naar een proper PDF‑bestand en soms dat bestand direct in een ZIP‑archief opslaan.
@@ -297,8 +293,3 @@ namespace PdfZipDemo
 **Verwacht resultaat:**  
 - `output.pdf` bevat één pagina met de begroetingstekst.  
 - `output.zip` bevat `Report.pdf`, die dezelfde begroeting toont maar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

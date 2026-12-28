@@ -53,10 +53,6 @@ title: 如何在 Java 中获取计算样式——完整编程指南
 url: /zh/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何获取计算样式 Java – 完整编程指南
 
 是否曾想过 **如何获取计算样式 java** 用于 HTML 文件中的某个元素？你并不是唯一有此疑问的人。无论你是在构建网页爬虫、测试工具，还是仅仅需要在运行时验证 CSS，从 Java 中读取计算样式都可能像大海捞针一样困难。
@@ -291,8 +287,3 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 - [如何在 Aspose.HTML for Java 中向 HTML 文档添加内联 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何编辑 CSS - 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

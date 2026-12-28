@@ -25,10 +25,6 @@ title: Utwórz PNG z HTML – Eksport SVG w wysokim DPI w Javie
 url: /pl/java/conversion-html-to-various-image-formats/create-png-from-html-high-dpi-svg-export-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PNG z HTML – Eksport SVG w wysokiej rozdzielczości DPI w Javie
 
 Kiedykolwiek potrzebowałeś **create PNG from HTML**, ale nie byłeś pewien, jak zachować ostrość wektora? Nie jesteś sam. Wielu programistów Javy napotyka trudności, gdy próbują wyrenderować SVG osadzony w HTML i oczekują gotowego do druku PNG.  
@@ -233,8 +229,3 @@ Kolejne kroki
 3. **Further optimization:** Zbadaj `renderOpts.setPageSize()`, aby kontrolować wymiary wyjścia niezależnie od DPI.  
 
 Masz więcej pytań dotyczących **render svg to png**, **how to export png** lub innych wyzwań związanych z przetwarzaniem obrazów? Dodaj komentarz poniżej, a będziemy kontynuować dyskusję. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

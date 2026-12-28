@@ -29,10 +29,6 @@ title: How to Enable Antialiasing When Rendering HTML to PNG – Complete Guide
 url: /net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable Antialiasing When Rendering HTML to PNG – Complete Guide
 
 Ever wondered **how to enable antialiasing** in your HTML‑to‑PNG pipeline? You're not the only one. When you render an HTML page as an image, jagged edges and fuzzy text can ruin an otherwise polished look. The good news? With a few lines of Aspose.HTML code you can smooth those lines, boost readability, and even apply bold‑italic font styles in one go.
@@ -233,17 +229,10 @@ If you hit any snags or have ideas for extensions, drop a comment below. Happy r
 
 ![Rendered PNG showing antialiased heading and clear paragraph – how to enable antialiasing when rendering HTML to PNG](rendered-output.png "how to enable antialiasing when rendering HTML to PNG")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

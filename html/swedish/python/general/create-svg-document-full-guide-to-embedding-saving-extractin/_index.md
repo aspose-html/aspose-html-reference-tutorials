@@ -49,10 +49,6 @@ title: Skapa SVG-dokument – Fullständig guide för att bädda in, spara och e
 url: /sv/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa SVG-dokument – Fullständig guide för inbäddning, sparande och extrahering av SVG
 
 Har du någonsin undrat hur man **skapa SVG-dokument** programatiskt utan att öppna ett grafikprogram? Du är inte ensam. Oavsett om du behöver en dynamisk logotyp för en webbapp eller ett snabbt diagram för en rapport, kan generering av SVG i farten spara dig timmar av manuellt arbete. I den här handledningen går vi igenom hur man skapar ett SVG-dokument, bäddar in den SVG:n i en HTML‑sida, sparar SVG‑filen och slutligen extraherar SVG:n igen—allt med Aspose.HTML för Python.
@@ -283,8 +279,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara SVG-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Skapa och hantera SVG-dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Hur man konverterar SVG till XPS med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

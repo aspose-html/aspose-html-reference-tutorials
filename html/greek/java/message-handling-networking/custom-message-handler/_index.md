@@ -58,10 +58,6 @@ url: /el/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε προσαρμοσμένο χειριστή java με το Aspose.HTML
 
 ## Εισαγωγή
@@ -180,9 +176,3 @@ HTMLDocument document = new HTMLDocument(documentPath, configuration);
 - [Φόρτωση HTML μέσω URL σε .NET με το Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Διαμόρφωση Περιβάλλοντος σε .NET με το Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Δημιουργία Stream Provider σε .NET με το Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

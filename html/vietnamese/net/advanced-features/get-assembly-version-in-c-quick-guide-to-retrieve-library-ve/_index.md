@@ -23,10 +23,6 @@ title: Lấy Phiên bản Assembly trong C# – Hướng dẫn nhanh để truy 
 url: /vi/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Phiên Bản Assembly trong C# – Hướng Dẫn Nhanh
 
 Bạn đã bao giờ cần **lấy phiên bản assembly** của một DLL bên thứ ba nhưng không biết bắt đầu từ đâu? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn này khi gỡ lỗi hoặc ghi lại thông tin thư viện. Tin tốt là .NET đã cung cấp một API reflection gọn gàng cho phép bạn **cách lấy phiên bản** mà không cần thêm bất kỳ gói nào.
@@ -239,8 +235,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **lấy phiên bản asse
 Với những đoạn mã này, bạn có thể tự tin trả lời “**cách lấy phiên bản**” cho bất kỳ thư viện .NET nào, dù là Aspose.HTML, Newtonsoft.Json, hay một plugin tùy chỉnh do bạn tự xây dựng. Bước tiếp theo? Hãy ghi log phiên bản khi ứng dụng khởi động, hoặc xây dựng một trang chẩn đoán nhỏ liệt kê tất cả các assembly đã tải và phiên bản của chúng—rất hữu ích cho các ticket hỗ trợ và kiểm toán tuân thủ.
 
 Chúc bạn lập trình vui vẻ, và nhớ: một lời gọi reflection nhanh chóng thường là tất cả những gì bạn cần để **truy xuất phiên bản thư viện** và giữ phần mềm của bạn minh bạch. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

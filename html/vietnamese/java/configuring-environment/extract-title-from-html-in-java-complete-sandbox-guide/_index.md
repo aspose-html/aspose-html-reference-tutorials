@@ -23,10 +23,6 @@ title: Trích xuất tiêu đề từ HTML trong Java – Hướng dẫn Sandbox
 url: /vi/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tiêu đề từ HTML trong Java – Hướng dẫn Sandbox đầy đủ
 
 Bạn đã bao giờ cần **trích xuất tiêu đề từ HTML** nhưng không chắc cách chạy trang một cách an toàn?  
@@ -198,8 +194,3 @@ Hãy thoải mái thử nghiệm—đổi kích thước màn hình, tăng thờ
 Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận hoặc xem tài liệu Aspose HTML for Java—có rất nhiều ví dụ về xử lý frames, SVG, và hơn thế nữa.
 
 Chúc lập trình vui vẻ, và mong tiêu đề của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

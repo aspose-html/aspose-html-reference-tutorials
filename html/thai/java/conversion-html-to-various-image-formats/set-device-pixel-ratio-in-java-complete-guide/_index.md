@@ -23,10 +23,6 @@ title: ตั้งค่าอัตราพิกเซลของอุป�
 url: /th/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าอัตราส่วนพิกเซลของอุปกรณ์ใน Java – คู่มือฉบับเต็ม
 
 เคยสงสัยไหมว่า **ตั้งค่าอัตราส่วนพิกเซลของอุปกรณ์** อย่างไรเมื่อเราดึงหน้าเว็บจาก Java? คุณไม่ได้เป็นคนเดียวที่สงสัย นักพัฒนาหลายคนต้องการจำลองหน้าจอมือถือแบบ High‑DPI เพื่อให้ภาพหน้าจอคมชัด โดยเฉพาะเมื่อพวกเขาต้อง **save html as image** สำหรับรายงานหรือสื่อการตลาด ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่ทำสิ่งนั้นได้อย่างแม่นยำ—พร้อมแสดงวิธี **set custom user agent**, **get page title java**, และ **convert html to png** ด้วย Aspose.HTML
@@ -209,8 +205,3 @@ public class SandboxDemo {
 หากคุณพบว่าคู่มือนี้มีประโยชน์ อย่าลืมสำรวจหัวข้อที่เกี่ยวข้องเช่น **PDF generation with Aspose.HTML**, **headless Chrome alternatives**, หรือ **batch rendering of multiple URLs** ขอให้เขียนโค้ดสนุกและสกรีนช็อตของคุณคมชัดเสมอ!
 
 ![ตั้งค่าอัตราส่วนพิกเซลของอุปกรณ์ใน Java sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

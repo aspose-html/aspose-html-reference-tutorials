@@ -47,10 +47,6 @@ title: java क्लास के साथ div बनाएं – Aspose.HTML
 url: /hi/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create div with class java – Complete Aspose.HTML Guide
 
 क्या आपने कभी सोचा है कि **create div with class java** को स्ट्रिंग कंकैटनेशन से बचते हुए कैसे बनाया जाए? आप अकेले नहीं हैं। चाहे आप डैशबोर्ड कार्ड बना रहे हों, एक पुन: प्रयोज्य विजेट, या सिर्फ HTML जेनरेशन के साथ प्रयोग कर रहे हों, Aspose.HTML का Fluent API इस काम को आसान बना देता है।
@@ -288,8 +284,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

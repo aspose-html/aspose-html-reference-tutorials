@@ -24,10 +24,6 @@ title: Cách lấy Computed Style trong Java – Ví dụ đầy đủ Aspose.HT
 url: /vi/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy Computed Style trong Java – Ví dụ đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách lấy computed style** của một phần tử khi bạn đang phân tích HTML phía máy chủ chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển Java gặp khó khăn này khi họ cần các giá trị CSS cuối cùng, được tính toán bởi trình duyệt (như màu `color` chính xác hiển thị trên màn hình).  
@@ -190,8 +186,3 @@ Bạn có thể thử nghiệm: thử các selector khác nhau, trích xuất c�
 * Khám phá các phương thức **DOM traversal** (`children`, `parentElement`) cho các truy vấn phức tạp hơn.  
 
 Có câu hỏi hoặc stylesheet khó khăn mà bạn không thể giải quyết? Để lại bình luận bên dưới—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

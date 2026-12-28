@@ -52,10 +52,6 @@ title: วิธีแยกวิเคราะห์ HTML ด้วย Python
 url: /th/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแยกวิเคราะห์ HTML ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีการแยกวิเคราะห์ HTML** ในสคริปต์ Python โดยไม่ต้องดึงเบราว์เซอร์ที่หนักหน่วง? คุณไม่ได้เป็นคนเดียว ส่วนใหญ่ของเราต้องการเพียง **โหลดไฟล์ HTML**, ดึงหัวข้อข่าวบางส่วน, และอาจดึงลิงก์ดาวน์โหลดหนึ่งสองลิงก์ ในบทแนะนำนี้ฉันจะแสดงให้คุณเห็นโดยใช้ไลบรารีขนาดเล็ก, ตัวเลือก CSS, และตัวอย่าง XPath contains เพื่อ **รับค่าแอตทริบิวต์ href** 
@@ -252,8 +248,3 @@ if __name__ == "__main__":
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

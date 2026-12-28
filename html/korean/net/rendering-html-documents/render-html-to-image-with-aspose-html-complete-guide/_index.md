@@ -48,10 +48,6 @@ title: Aspose.HTML로 HTML을 이미지로 렌더링 – 완전 가이드
 url: /ko/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML로 HTML을 이미지로 렌더링 – 완전 가이드
 
 HTML을 이미지로 **렌더링**해야 했지만 모든 플랫폼에서 선명한 텍스트를 제공하는 설정을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 이 가이드에서는 이미지 옵션을 생성하고, 텍스트 렌더링을 설정하며, **hinting을 비활성화하는 방법**까지 살펴보며 출력이 디자인과 픽셀 단위로 정확히 일치하도록 합니다.
@@ -292,8 +288,3 @@ HTML 문자열이 상대 경로 자산을 참조한다면 `ImageRenderingOptions
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

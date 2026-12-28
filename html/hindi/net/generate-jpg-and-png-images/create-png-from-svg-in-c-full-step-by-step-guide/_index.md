@@ -23,10 +23,6 @@ title: C# में SVG से PNG बनाएं – पूर्ण चरण
 url: /hi/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में SVG से PNG बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **SVG से PNG बनाना** पड़ा है लेकिन सही लाइब्रेरी चुनने में संकोच हुआ? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब किसी डिज़ाइन एसेट को केवल रास्टर प्लेटफ़ॉर्म पर दिखाना होता है। अच्छी खबर यह है कि कुछ ही C# लाइनों और Aspose.HTML लाइब्रेरी के साथ, आप **SVG को PNG में बदल सकते** हैं, **SVG को PNG के रूप में सहेज सकते** हैं, और पूरी **वेक्टर से रास्टर रूपांतरण** प्रक्रिया को मिनटों में महारत हासिल कर सकते हैं।
@@ -196,8 +192,3 @@ foreach (var file in Directory.GetFiles(inputFolder, "*.svg"))
 बिना झिझक प्रयोग करें: `Width`/`Height` बदलें, `UseAntialiasing` को टॉगल करें, या इस रूपांतरण को ASP.NET Core API में एकीकृत करें जो मांग पर PNG सर्व करता है। अगला, आप अन्य फ़ॉर्मेट (JPEG, BMP) के लिए **वेक्टर से रास्टर रूपांतरण** का पता लगा सकते हैं या वेब प्रदर्शन के लिए कई PNG को एक स्प्राइट शीट में जोड़ सकते हैं।
 
 एज केस के बारे में प्रश्न हैं या देखना चाहते हैं कि यह बड़े इमेज‑प्रोसेसिंग पाइपलाइन में कैसे फिट होता है? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

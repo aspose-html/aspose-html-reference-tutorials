@@ -42,10 +42,6 @@ title: Hämta beräknad stil i Java – Komplett programmeringsguide
 url: /sv/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta beräknad stil Java – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **get computed style java** för ett specifikt element när du parsar HTML i en Java-applikation? Du är inte ensam—många utvecklare stöter på detta exakta hinder när de försöker läsa de slutgiltiga CSS‑värdena som webbläsaren skulle tillämpa. I den här handledningen går vi igenom att ladda ett HTML‑dokument java, hämta ett element med id java, och slutligen hämta den beräknade bakgrundsfärgen med Aspose.HTML. I slutet har du ett färdigt program och en solid förståelse för varför varje steg är viktigt.
@@ -228,8 +224,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

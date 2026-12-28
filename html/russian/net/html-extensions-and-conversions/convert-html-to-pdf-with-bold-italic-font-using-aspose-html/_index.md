@@ -59,10 +59,6 @@ title: Конвертировать HTML в PDF с полужирным‑кур
 url: /ru/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF с полужирным‑курсивным шрифтом с помощью Aspose.HTML
 
 Если вам необходимо **преобразовать HTML в PDF** и вы хотите, чтобы результат сохранял полужирный и курсивный текст, это руководство покажет, как сделать это с помощью Aspose.HTML. Вы узнаете, как *сохранить HTML как PDF*, одновременно настраивая параметры рендеринга для плавных изображений и четкого текста.
@@ -236,8 +232,3 @@ class Program
 - [Преобразование HTML в PDF на Java – Полное руководство с внедрением шрифтов](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Преобразование HTML в PDF на Java – Установка размера страницы PDF, разрешения и сохранение HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Как использовать Aspose – Пакетное преобразование HTML в PDF на Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

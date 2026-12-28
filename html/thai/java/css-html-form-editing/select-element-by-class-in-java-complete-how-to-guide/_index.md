@@ -47,10 +47,6 @@ title: java load html file – select element by class – คู่มือฉ
 url: /th/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java โหลดไฟล์ html – เลือกองค์ประกอบโดยคลาส – คู่มือฉบับสมบูรณ์
 
 หากคุณเคยต้องการ **java load html file** และจากนั้นเลือกองค์ประกอบเฉพาะโดยคลาส CSS คุณอยู่ในที่ถูกต้อง ไม่ว่าคุณจะสร้างเว็บสคริปเปอร์, การทดสอบ UI อัตโนมัติ, หรือเครื่องมือวิเคราะห์เนื้อหา Aspose.HTML จะช่วยให้คุณทำงานเหล่านี้ด้วยเพียงไม่กี่บรรทัดของ Java ในคู่มือนี้เราจะอธิบายการโหลดเอกสาร HTML, การสอบถาม DOM, การดึงสไตล์ที่คำนวณแล้ว, และการอ่านคุณสมบัติ CSS ใด ๆ ที่คุณสนใจ—เช่น `font-size` หรือ `color` ในตอนท้ายคุณจะได้ตัวอย่างที่พร้อมคัดลอกและวางที่ทำงานบน Java 17+
@@ -275,8 +271,6 @@ A: ใช่. Aspose.HTML ไม่มีการพึ่งพา UI แบ�
 
 ![แผนภาพแสดงกระบวนการ: โหลด HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "แผนภาพการไหลของ select element by class")
 
-{{< blocks/products/products-backtop-button >}}
-
 **อัปเดตล่าสุด:** 2026-06-09  
 **ทดสอบกับ:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **ผู้เขียน:** Aspose
@@ -286,7 +280,3 @@ A: ใช่. Aspose.HTML ไม่มีการพึ่งพา UI แบ�
 - [เลือกองค์ประกอบโดยคลาสใน Java คู่มือฉบับสมบูรณ์](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [โหลดเอกสาร HTML จากสตรีมด้วย Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [บันทึกเอกสาร HTML เป็นไฟล์ใน Aspose.HTML สำหรับ Java](/html/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

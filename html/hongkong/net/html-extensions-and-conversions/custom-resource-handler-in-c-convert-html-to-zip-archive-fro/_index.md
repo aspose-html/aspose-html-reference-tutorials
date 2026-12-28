@@ -22,10 +22,6 @@ title: C# 自訂資源處理程式 – 從記憶體將 HTML 轉換為 ZIP 壓縮
 url: /zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂資源處理程式 – 從記憶體將 HTML 轉換為 ZIP 壓縮檔
 
 是否曾需要一個 **custom resource handler** 來抓取 HTML 頁面所載入的每張圖片、CSS 檔案或腳本，然後在不寫入磁碟的情況下將所有內容壓縮？您並非唯一有此需求的人。在許多網頁自動化或電子郵件範本的情境中，您希望將整個頁面打包成單一、可攜帶的檔案，且為了效能與安全性，更願意將所有資料保留在 RAM 中。
@@ -262,8 +258,3 @@ class Program
 ---
 
 *想更上一層樓嗎？* 接下來，可探索如何使用 Aspose.HTML **convert HTML to PDF**，或嘗試加密 ZIP 以提升安全性。掌握 C# 記憶體串流後，無所不能。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

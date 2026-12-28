@@ -73,10 +73,6 @@ url: /java/conversion-epub-to-xps/convert-epub-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Batch Convert EPUB to XPS Using Aspose.HTML for Java
 
 In this comprehensive tutorial you’ll learn how to **batch convert EPUB to XPS** using Aspose.HTML for Java. We’ll walk through every step—from loading an EPUB file in Java to customizing the XPS output—so you not only get the code working but also understand why each piece matters. By the end you’ll be able to integrate this conversion into any Java‑based pipeline, whether you’re processing a handful of books or thousands.
@@ -212,11 +208,3 @@ Converter.convertEPUB(fileInputStream, options, outputFile);
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB Pages to Images with Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Convert HTML to XPS and Adjust XPS Page Size with Aspose.HTML for Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

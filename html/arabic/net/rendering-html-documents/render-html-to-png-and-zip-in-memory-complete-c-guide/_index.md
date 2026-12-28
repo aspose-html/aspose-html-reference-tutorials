@@ -23,10 +23,6 @@ title: تحويل HTML إلى PNG وZIP في الذاكرة – دليل C# ال
 url: /ar/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG وضغطه في ZIP في الذاكرة – دليل C# كامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى PNG** في الوقت الفعلي وتعبئة المصدر مع موارده؟ ربما تبني خدمة إنشاء صور مصغرة، أو مولد معاينة بريد إلكتروني، أو أداة تقارير تُرسل حزمة HTML مكتملة. مهما كان السيناريو، فإن نقطة الألم عادةً هي نفسها: لديك سلسلة من العلامات، تريد تنسيقها، تحتاج إلى صورة نقطية، وتود ضغط كل شيء دون لمس نظام الملفات.
@@ -228,8 +224,3 @@ class Program
 استعرضنا سير عمل كامل **لتحويل HTML إلى PNG** مع **إنشاء ZIP في الذاكرة**، **تحميل HTML من سلسلة نصية**، **إضافة تنسيق غامق إلى HTML**، و**حفظ HTML كـ ZIP**. الكود مستقل، يستخدم فقط Aspose.HTML ومكتبة .NET الأساسية، ويظهر كلًا من المخرجات النقطية والأرشيفية.
 
 ما الخطوة التالية؟ جرّب استبدال PNG بـ JPEG، أو تجربة تحولات CSS، أو بث الـ ZIP مباشرةً إلى استجابة HTTP لتنزيله. يمكنك أيضًا تضمين صفحات HTML متعددة في نفس الأرشيف—فقط أنشئ كائنات `Document` إضافية واستدعِ `doc.Save` مع نفس `resourceHandler`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

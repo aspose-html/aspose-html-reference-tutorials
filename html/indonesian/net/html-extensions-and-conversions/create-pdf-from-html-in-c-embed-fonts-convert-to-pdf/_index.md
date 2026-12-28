@@ -23,10 +23,6 @@ title: Buat PDF dari HTML di C# – Sematkan Font & Konversi ke PDF
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML di C# – Sematkan Font & Konversi ke PDF
 
 Pernahkah Anda perlu **create PDF from HTML** tetapi tidak yakin bagaimana menjaga font khusus Anda tetap tajam? Anda bukan satu-satunya—banyak pengembang mengalami masalah itu saat memindahkan konten web ke format yang dapat dicetak. Kabar baiknya, Aspose.HTML membuatnya mudah: Anda dapat menyematkan web‑font, mengonversi HTML ke PDF, dan bahkan **save HTML as PDF** dengan hanya beberapa baris C#.
@@ -236,8 +232,3 @@ Apa selanjutnya? Coba ganti font, tambahkan gambar, atau hasilkan laporan multi�
 Jika Anda mengalami kendala, periksa kembali jalur font dan pastikan versi paket NuGet Anda cocok dengan runtime .NET yang Anda targetkan. Selamat coding, dan nikmati mengubah HTML menjadi PDF yang indah!
 
 <img src="assets/create-pdf-from-html-diagram.png" alt="Contoh Membuat PDF dari HTML dengan font yang disematkan">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

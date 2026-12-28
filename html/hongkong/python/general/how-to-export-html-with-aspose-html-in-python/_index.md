@@ -45,10 +45,6 @@ title: 如何在 Python 中使用 Aspose.HTML 匯出 HTML
 url: /zh-hant/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 html – 完整 Python 指南
 
 有沒有想過 **how to export html** 從網頁匯出成整齊的 PDF、清晰的 PNG，甚至純文字的 Markdown？你並非唯一有此需求的人。在許多專案中，將動態 HTML 報告轉換為可分享文件的需求，往往比你說出「render」還快。幸好，Aspose.HTML 的 Python 函式庫讓這件事變得輕而易舉。
@@ -262,8 +258,3 @@ python export_html.py
 - [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

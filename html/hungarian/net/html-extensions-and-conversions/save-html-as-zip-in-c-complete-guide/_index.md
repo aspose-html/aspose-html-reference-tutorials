@@ -24,10 +24,6 @@ title: HTML mentése ZIP-ként C#-ban – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP‑ként C#‑ban – Teljes útmutató
 
 Valaha szükséged volt **HTML mentése ZIP‑ként**, de nem tudtad, mely .NET osztályokat kellene használnod? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor egy weboldalt szeretne a kapcsolódó erőforrásaival együtt offline használatra vagy terjesztésre csomagolni. A jó hír? A beépített `System.IO.Compression.ZipArchive` segítségével néhány sorban megoldható, és tiszta módot is biztosít az egyes erőforrások írásának vezérlésére.
@@ -225,8 +221,3 @@ class Program
 2. **Nagy erőforrások párhuzamosítása** – Ha több tucat megabájt képed van, fontold meg a `HandleResource` hívások sorba állítását egy `Task` poolban, és írd az archívumba párhuzamosan (még mindig tiszteletben tartva a `ZipArchive` egyetlen író jellegét).  
 3. **Ésszerű tömörítés** – A `ZipArchive` alapértelmezés szerint Deflate‑et használ. Már tömörített fájloknál (JPEG, PNG) beállíthatod a `entry.CompressionLevel = CompressionLevel.NoCompression`‑t a művelet felgyorsításához.  
 4. **Security** – If the ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

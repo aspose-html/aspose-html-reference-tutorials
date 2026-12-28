@@ -97,10 +97,6 @@ url: /ru/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отправка HTML‑формы Java – редактирование, отправка и проверка отправки формы с Aspose.HTML для Java
 
 ## Введение
@@ -280,11 +276,3 @@ A: `result.isSuccess()` вернёт `false`; вы можете получить
 - [Проверка отправки формы — редактирование и отправка HTML‑формы с Aspose.HTML для Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Автоматизация заполнения HTML‑форм с Aspose.HTML для Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS и редактирование HTML‑форм с Aspose.HTML для Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Java NIO のバルク処理を使用して Java で HTML を PDF に変�
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java NIO バルク処理を使用した Java での HTML から PDF への変換
 
 数十、あるいは数百のファイルを対象に **Java で HTML を PDF に変換** する必要がある場合、1 ファイルずつ処理するとすぐにパフォーマンスのボトルネックになります。実際のプロジェクトの多くは HTML ページをフォルダーに保存し、アーカイブ、レポート、オフライン配布のために各ページの PDF バージョンが必要です。**Java NIO** を高速なファイル列挙に、Aspose.HTML の **parallel processing** 機能と組み合わせることで、遅いバッチジョブを高スループットのパイプラインに変換し、所要時間を大幅に短縮できます。
@@ -333,10 +329,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [Convert HTML to PDF Java – Aspose.HTML の環境設定](/html/java/configuring-environment/)
 - [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C# 自訂資源處理程式 – 載入 HTML 並儲存為 ZIP
 url: /zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂資源處理程式 – 從 URL 載入 HTML 並將 HTML 儲存為 ZIP
 
 有沒有需要 **custom resource handler** 來抓取即時網頁、把每張圖片、腳本與樣式表全部存起來，然後以整齊的 ZIP 檔案形式打包的時候？你並不是唯一有此需求的人。在許多自動化專案——例如離線閱讀器、歸檔工具或測試套件——你都會想要 **load HTML from URL**、捕獲所有外部資源，然後 **save HTML as ZIP** 而不必寫入磁碟。
@@ -209,8 +205,3 @@ class Program
 接下來可以嘗試把 `MemoryStream` 換成檔案支援的串流，以處理超大型網站，或利用 `HtmlSaveOptions` 客製化輸出版面。如果需要將 **download HTML with resources** 轉成 PDF，也可以探索 Aspose.HTML 的 PDF 轉換功能。
 
 祝程式開發順利，願你的歸檔永遠整潔有序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

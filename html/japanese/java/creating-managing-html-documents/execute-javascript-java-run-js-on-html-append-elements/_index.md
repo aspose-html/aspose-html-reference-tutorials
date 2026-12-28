@@ -21,10 +21,6 @@ title: JavaScript を実行する Java – HTMLでJSを実行し要素を追加
 url: /ja/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでJavaScriptを実行 – HTML上でJSを実行し要素を追加
 
 ブラウザを起動せずに **JavaでJavaScriptを実行** したいと思ったことはありませんか？たとえば、HTMLレポートをその場で微調整したい、あるいは Java バックエンドから `<p>` タグをプログラム的に追加したい、というケースです。Node.js のような重厚なエンジンは不要です—Aspose.HTML が提供する軽量な `ScriptEngine` を使えば、`HTMLDocument` に対して直接 JavaScript を実行できます。
@@ -208,8 +204,3 @@ CSS のレイアウト計算や実際の描画が必要な場合は、やはり�
 さらに踏み込んで、リモート URL を読み込んだり CSS クラスを操作したり、外部スクリプトファイル全体を評価したりしてみてください。ロード → バインド → 評価 → 検証というパターンは、あらゆる DOM 中心の自動化タスクで有効です。
 
 **run js from java** に関して追加の質問がある方や、スケールアウトの支援が必要な方はコメントでお知らせください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

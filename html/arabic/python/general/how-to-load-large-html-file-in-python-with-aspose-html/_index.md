@@ -58,10 +58,6 @@ title: كيفية تحميل ملف HTML كبير في بايثون باستخد
 url: /ar/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف HTML كبير في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **load large HTML file** في بايثون، فإن Aspose.HTML يوفر لك طريقة سريعة وفعّالة من حيث الذاكرة لتحليل ومعالجة المستند. يوضح هذا البرنامج التعليمي سير العمل الكامل، بدءًا من تثبيت SDK وحتى تكوين معالجة الموارد حتى تعرف **how to set max depth** للتحليل الآمن.
@@ -267,8 +263,3 @@ python load_large_html_file.py
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

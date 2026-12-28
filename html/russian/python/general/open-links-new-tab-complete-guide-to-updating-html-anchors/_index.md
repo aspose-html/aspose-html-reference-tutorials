@@ -47,10 +47,6 @@ title: Открывать ссылки в новой вкладке — Полн
 url: /ru/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие ссылок в новой вкладке – Полное руководство по обновлению HTML‑якорей
 
 Когда‑нибудь вам нужно было **open links new tab** на статической HTML‑странице, но вы не знали, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой при очистке устаревших сайтов или добавлении улучшений доступности. В этом руководстве мы пройдем практическое решение, которое **adds target blank**, **changes link target**, и безопасно **saves modified html** — всё с помощью нескольких строк Python.
@@ -268,8 +264,3 @@ anchors = soup.select(selector)
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

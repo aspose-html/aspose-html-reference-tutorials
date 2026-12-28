@@ -22,10 +22,6 @@ title: Cách phân tích HTML trong Java – Tải, Truy vấn và Đếm các p
 url: /vi/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Phân Tích HTML Java – Tải, Truy Vấn & Đếm Phần Tử
 
 Bạn đã bao giờ tự hỏi **cách phân tích HTML Java** khi cần thu thập dữ liệu sản phẩm hoặc phân tích một trang web chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi đọc một tệp HTML tĩnh và chỉ lấy những phần họ quan tâm.  
@@ -172,8 +168,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi biểu thức XPath 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với trường hợp sử dụng của bạn. Chúc bạn parsing vui vẻ!  
 
 ![Cách phân tích HTML Java ví dụ](/images/how-to-parse-html-java.png)<!-- alt: cách phân tích html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

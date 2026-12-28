@@ -20,10 +20,6 @@ title: Java에서 HTML 차단 방법 – 샌드박스 생성 및 제목 가져�
 url: /ko/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 차단하기 – 전체 튜토리얼
 
 If you’ve ever needed **HTML 차단 방법** while processing third‑party pages in a Java application, you know the pain of unexpected network calls and script execution. In this tutorial we’ll show you exactly how to create a sandbox, **HTML 파일 샌드박스 열기** safely, and **Java에서 HTML 제목 가져오기** without letting any external resources slip through. The steps are concise, the code is ready‑to‑run, and you’ll understand why each setting matters.
@@ -178,8 +174,3 @@ A: Wrap the `sandbox.open()` call in a try‑catch block as shown; the exception
 **마지막 업데이트:** 2026-04-12  
 **테스트 환경:** Aspose.HTML for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

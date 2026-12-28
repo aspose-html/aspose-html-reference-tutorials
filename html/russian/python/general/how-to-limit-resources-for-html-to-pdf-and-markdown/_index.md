@@ -35,10 +35,6 @@ title: Как ограничить ресурсы при конвертации 
 url: /ru/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить ресурсы при конвертации HTML в PDF и Markdown
 
 Если вам нужно **how to limit resources** во время масштабной конвертации HTML, это руководство покажет полное решение. Настраивая параметры обработки ресурсов, вы предотвращаете глубокие внешние запросы, снижаете использование памяти и всё равно получаете точный вывод в PDF и Markdown.
@@ -174,8 +170,3 @@ else:
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Как конвертировать HTML в MHTML с помощью Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

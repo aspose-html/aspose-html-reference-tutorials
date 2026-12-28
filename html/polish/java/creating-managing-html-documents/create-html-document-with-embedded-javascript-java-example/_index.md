@@ -47,10 +47,6 @@ title: Utwórz dokument HTML z osadzonym JavaScript – przykład w Javie
 url: /pl/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument HTML z osadzonym JavaScript – przykład w Javie
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dokument HTML** z kodu Java i zastanawiałeś się, jak osadzić w nim JavaScript? W tym przewodniku pokażemy Ci dokładnie to, krok po kroku, i otrzymasz działający przykład silnika skryptowego, który wypisze ostateczną wartość licznika.  
@@ -294,7 +290,6 @@ public class HtmlJsDemo {
           + "  document.getElementById('counter').innerHTML = i
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -302,8 +297,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz puste dokumenty HTML w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Utwórz dokumenty HTML z ciągu znaków w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Zapisz dokument HTML w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

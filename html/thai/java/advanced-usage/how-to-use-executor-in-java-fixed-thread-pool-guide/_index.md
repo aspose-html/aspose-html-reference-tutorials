@@ -29,10 +29,6 @@ title: วิธีใช้ Executor ใน Java – คู่มือพู�
 url: /th/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Executor ใน Java – คู่มือ Fixed Thread Pool
 
 เคยสงสัย **วิธีใช้ executor** เพื่อรันงานหลาย ๆ งานพร้อมกันโดยไม่ทำให้หน่วยความจำพุ่งไหม? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันจริง ๆ คุณอาจต้องสแกนโฟลเดอร์ของไฟล์ HTML ดึงข้อความในส่วน body ออกมาและทำให้เร็วที่สุด — นี่คือสถานการณ์ที่บทเรียนนี้แก้ไข
@@ -261,8 +257,3 @@ YOUR_DIRECTORY/d.html → 1120 chars
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

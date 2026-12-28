@@ -58,10 +58,6 @@ url: /th/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขนาดหน้ PDF แบบกำหนดเอง: การระบุตัวเลือกการบันทึก PDF สำหรับการแปลง EPUB เป็น PDF
 
 ## คำนำ
@@ -205,10 +201,3 @@ A: คุณสามารถค้นหาคำตอบและขอค�
 - [ปรับขนาดหน้ PDF ด้วย Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [วิธีแปลง EPUB เป็น PDF ด้วย Java – ใช้ Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [แปลง EPUB เป็น PDF และรูปภาพด้วย Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

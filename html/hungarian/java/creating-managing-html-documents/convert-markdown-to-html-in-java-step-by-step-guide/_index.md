@@ -25,10 +25,6 @@ title: Markdown konvertálása HTML-re Java-ban – Lépésről‑lépésre útm
 url: /hu/java/creating-managing-html-documents/convert-markdown-to-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása HTML-re Java‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **convert markdown to html** anélkül, hogy harmadik fél parancssori eszközeivel küzdenél? Lehet, hogy van egy statikus weboldalgenerátorod, amely Markdown fájlokat állít elő, de a downstream rendszered csak HTML‑t fogyaszt. Tapasztalatom szerint a konverzió közvetlenül Java‑ban történő kezelése sok kontextus‑váltást takarít meg, és rendezetté teszi a folyamatot.  
@@ -230,8 +226,3 @@ Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt a ko
 --- 
 
 ![Diagram, amely a Markdown fájlból az Aspose.HTML-en keresztül egy HTML fájlba történő folyamatot mutatja – convert markdown to html folyamat](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

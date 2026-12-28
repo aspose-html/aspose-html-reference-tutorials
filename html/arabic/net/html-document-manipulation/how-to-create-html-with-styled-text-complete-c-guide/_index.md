@@ -22,10 +22,6 @@ title: كيفية إنشاء HTML بنص منسق – دليل C# الكامل
 url: /ar/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء HTML بنص منسق – دليل C# الكامل
 
 هل تساءلت يومًا **كيف تنشئ HTML** من C# دون الخوض في دمج السلاسل؟ لست وحدك. في العديد من المشاريع تحتاج إلى توليد مقطع صغير من العلامات — ربما جسم بريد إلكتروني أو تقرير ديناميكي — مع الحفاظ على التنسيق نظيفًا وقابلًا للصيانة. الخبر السار؟ باستخدام Aspose.HTML يمكنك القيام بذلك برمجيًا، وسترى بالضبط **كيف تطبق إعدادات الخط**، **تنسيق النص بالخط العريض والمائل**، و**إضافة عنصر فقرة** دون مغادرة بيئة التطوير المتكاملة.
@@ -233,8 +229,3 @@ class Program
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="how to create html screenshot"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

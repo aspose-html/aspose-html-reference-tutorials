@@ -7,12 +7,7 @@ weight: 18
 url: /ja/net/html-extensions-and-conversions/convert-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用して .NET で HTML を Markdown に変換する
-
 
 ## 導入
 
@@ -115,10 +110,3 @@ using (var document = new Aspose.Html.HTMLDocument("<p>my first paragraph</p>", 
 ### 5. 購入前に Aspose.HTML for .NET を試すことはできますか?
 
 もちろんです！Aspose.HTML for .NETの無料試用版は以下からダウンロードできます。[ここ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

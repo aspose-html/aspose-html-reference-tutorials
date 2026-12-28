@@ -45,10 +45,6 @@ title: 링크를 새 탭에서 열기 – HTML 앵커 업데이트 완전 가이
 url: /ko/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 링크를 새 탭에서 열기 – HTML 앵커 업데이트 완전 가이드
 
 정적 HTML 페이지에서 **open links new tab**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 레거시 사이트를 정리하거나 접근성 개선을 할 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 몇 줄의 Python으로 **adds target blank**, **changes link target**, 그리고 안전하게 **saves modified html**을 수행하는 실용적인 솔루션을 단계별로 안내합니다.
@@ -264,8 +260,3 @@ anchors = soup.select(selector)
 
 - [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java에서 HTML 문서에 CSS 추가하기 – 인라인 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

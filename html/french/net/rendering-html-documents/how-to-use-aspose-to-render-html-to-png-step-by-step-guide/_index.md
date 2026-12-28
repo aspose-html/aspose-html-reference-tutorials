@@ -24,10 +24,6 @@ title: Comment utiliser Aspose pour rendre le HTML en PNG – Guide étape par �
 url: /fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose – Rendre du HTML en PNG en C#
 
 Vous êtes-vous déjà demandé **comment utiliser Aspose** pour transformer un petit extrait HTML en un fichier PNG net ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent *rendre du HTML en PNG* sur un serveur Linux ou dans un pipeline CI, et ils finissent par réinventer la roue.
@@ -195,8 +191,3 @@ Vous venez d’apprendre **comment utiliser Aspose** pour **render HTML to PNG**
 - Rendre sur un `Bitmap` et enregistrer en PNG (ou tout autre format dont vous avez besoin).  
 
 À partir d’ici, vous pouvez expérimenter avec des réglages DPI plus élevés, le rendu multi‑pages, ou même acheminer le PNG vers un générateur de PDF pour des flux de travail documentaires complets. La flexibilité d’Aspose.HTML ouvre toutes les possibilités—que vous construisiez un service de miniatures, un générateur de rapports, ou un outil de capture d’écran sans tête.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

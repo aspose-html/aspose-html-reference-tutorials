@@ -94,10 +94,6 @@ url: /zh-hant/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提交 HTML Form Java – 編輯、提交與檢查表單提交（使用 Aspose.HTML for Java）
 
 ## 介紹
@@ -275,11 +271,3 @@ A: `result.isSuccess()` 會回傳 `false`；您可以透過 `result.getStatusCod
 - [檢查表單提交 - 使用 Aspose.HTML for Java 進行 HTML 表單編輯與提交](/html/java/css-html-form-editing/html-form-editing/)
 - [使用 Aspose.HTML for Java 自動化表單填寫](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS 與 HTML 表單編輯（使用 Aspose.HTML for Java）](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

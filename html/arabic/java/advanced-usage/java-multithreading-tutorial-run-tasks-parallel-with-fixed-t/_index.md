@@ -23,10 +23,6 @@ title: 'دروس تعدد الخيوط في جافا: تشغيل المهام ب
 url: /ar/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – Parallel Execution Made Simple
 
 هل تساءلت يومًا كيف **تشغيل المهام بشكل متوازي** في Java دون الغرق في إدارة الخيوط منخفضة المستوى؟ في هذا **java multithreading tutorial** سنرشدك خطوة بخطوة إلى ذلك: استخدام **fixed thread pool java**، طباعة اسم كل خيط، وإغلاق **shutdown executorservice** بشكل نظيف عندما ينتهي العمل.  
@@ -139,8 +135,3 @@ pool-1-thread-4 – Example D
 ما الخطوة التالية؟ جرّب استبدال `HTMLDocument` بعميل HTTP الخاص بك، جرب أحجام مجموعات مختلفة، أو دمج `CompletionService` لجمع النتائج عند انتهائها. يمكنك أيضًا استكشاف `java.util.concurrent.Flow` لتدفقات رد فعل إذا احتجت إلى معالجة الضغط العكسي (back‑pressure) بما يتجاوز قائمة الانتظار البسيطة.
 
 برمجة سعيدة، وتذكر: مع استراتيجية مجموعة الخيوط المناسبة، يصبح التزامن *قطعة من الكعك*، لا مصدرًا للأخطاء. إذا كان لديك أسئلة، لا تتردد في ترك تعليق—أنا دائمًا مستعد للدردشة حول تزامن Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

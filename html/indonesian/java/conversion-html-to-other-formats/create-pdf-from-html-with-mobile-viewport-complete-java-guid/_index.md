@@ -25,10 +25,6 @@ title: Buat PDF dari HTML dengan Mobile Viewport – Panduan Java Lengkap
 url: /id/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML dengan Mobile Viewport – Panduan Java Lengkap
 
 Pernah perlu **create PDF from HTML** tetapi outputnya terlihat seperti halaman desktop pada layar ponsel yang kecil? Anda bukan satu-satunya. Saat Anda mengonversi situs web responsif ke PDF, viewport default sering mengabaikan breakpoint mobile, meninggalkan hasil yang sempit.  
@@ -226,8 +222,3 @@ Siap untuk tantangan berikutnya? Cobalah menggabungkan pendekatan ini dengan Asp
 Selamat coding, semoga PDF Anda selalu tampak tajam di kertas seperti di layar ponsel!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

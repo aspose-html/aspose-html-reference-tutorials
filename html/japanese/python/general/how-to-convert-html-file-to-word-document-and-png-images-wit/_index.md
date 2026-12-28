@@ -46,10 +46,6 @@ title: PythonでHTMLファイルをWord文書とPNG画像に変換する方法
 url: /ja/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLファイルをWord文書とPNG画像に変換する方法（Python）
 
 HTMLファイルを**Word文書に迅速に変換**したい場合、このガイドで具体的な手順を示します。また、同じHTMLソースからPNGスナップショットを作成する方法も、数行のPythonコードで学べます。
@@ -270,8 +266,3 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 - [Aspose.HTML を使用した .NET での HTML から PNG への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Aspose.HTML for Java を使用した Java での HTML から PDF への変換](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java を使用した Java での HTML から JPEG への変換](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

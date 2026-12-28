@@ -26,10 +26,6 @@ title: HTML mentése ZIP-be C#‑al – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save html to zip with C# – Teljes útmutató
 
 Valaha is szükséged volt **save html to zip**-re, de nem tudtad, mely API hívásokat kell összefűzni? Nem vagy egyedül. Sok szerver‑oldali projektben HTML‑t generálunk menet közben, majd vagy streameljük a kliensnek, vagy egy archívumba csomagoljuk későbbi letöltéshez. Ez a tutorial pontosan megmutatja, hogyan **save html to zip**-t használva az Aspose.HTML‑t, miközben lefedi a **render html to image**-t Linuxon, a **save html as zip**-et, és a **save document to memory**-t a maximális rugalmasságért.
@@ -275,7 +271,3 @@ Adjust the `Graphics` constructor:
 ```csharp
 using var graphics = new Graphics(new Size(1024, 768), ImageFormat.J
 ```
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

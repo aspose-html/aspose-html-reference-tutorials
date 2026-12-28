@@ -60,10 +60,6 @@ title: Získání textu z EPUB v Pythonu – kompletní průvodce
 url: /cs/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání textu z EPUB v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak číst EPUB** soubory bez otevírání těžkopádného čtečky? Možná potřebujete vytáhnout první kapitolu pro analýzu, nebo jen chcete **převést EPUB na text** pro rychlé vyhledávání. Ať už je to jakkoli, jste na správném místě. V tomto tutoriálu vám ukážeme, jak **získat text z EPUB** pomocí několika řádků Pythonu, a také vysvětlíme, proč je každý krok proveden tak, aby šlo řešení přizpůsobit libovolné knize.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést EPUB na PDF pomocí Javy – pomocí Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Převod EPUB na obrázky pomocí Aspose HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

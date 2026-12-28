@@ -23,10 +23,6 @@ title: Java'da SVG'den Çok Sayfalı TIFF Oluşturma – Adım Adım Rehber
 url: /tr/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG'den Java ile Çok Sayfalı TIFF Oluşturma – Adım‑Adım Kılavuz
 
 SVG'den **çok sayfalı tiff** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici, birkaç sayfaya yayılan yazdırılabilir, kayıpsız bir belgeye ihtiyaç duyduklarında tam olarak bu engelle karşılaşıyor. Bu kılavuzda, **SVG'yi TIFF'e nasıl dönüştüreceğinizi**, SVG belgesini Java'da nasıl yükleyeceğinizi ve çıktıyı **LZW sıkıştırmasıyla çok sayfalı tiff** dosyaları oluşturacak şekilde nasıl yapılandıracağınızı gösteren eksiksiz, çalıştırmaya hazır bir çözümü adım adım inceleyeceğiz.
@@ -161,8 +157,3 @@ SVG'den Java ve Aspose.HTML kullanarak **çok sayfalı tiff** oluşturmayı size
 Bir sonraki meydan okumaya hazır mısınız? Bir klasördeki tüm SVG'leri tek bir çok sayfalı TIFF'e dönüştürmeyi deneyin, farklı sıkıştırma şemalarını test edin ya da `TiffConversionOptions` yerine `PdfConversionOptions` kullanarak PDF çıktısına geçin. Aynı prensipler geçerli, böylece bu deseni diğer formatlara da rahatlıkla genişletebilirsiniz.
 
 Sorularınız mı var ya da garip bir SVG kenar durumu mu yaşadınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

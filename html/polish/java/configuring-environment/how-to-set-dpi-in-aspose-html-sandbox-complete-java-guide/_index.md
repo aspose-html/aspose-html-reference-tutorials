@@ -23,10 +23,6 @@ title: Jak ustawić DPI w piaskownicy Aspose.HTML – Kompletny przewodnik Java
 url: /pl/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić DPI w piaskownicy Aspose.HTML – Kompletny przewodnik Java
 
 Zastanawiałeś się kiedyś **jak ustawić DPI** podczas renderowania strony internetowej przy użyciu Aspose.HTML? Nie jesteś jedyny. W wielu scenariuszach testowych potrzebny jest układ dopasowany do określonej gęstości ekranu — pomyśl o PDF‑ach gotowych do druku lub zrzutach ekranu w wysokiej rozdzielczości. Dobrą wiadomością jest to, że piaskownica Aspose.HTML pozwala kontrolować DPI, rozmiar viewportu i nawet ciąg user‑agent w jednym poręcznym pakiecie.
@@ -235,8 +231,3 @@ Eksperymentuj z różnymi wartościami DPI, kombinacjami viewportu i user‑agen
 - **Spoofing User‑Agent** – odkryj, jak niektóre witryny dostarczają alternatywny markup w zależności od ciągu agenta.
 
 Masz pytania lub trudny przypadek? Napisz komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

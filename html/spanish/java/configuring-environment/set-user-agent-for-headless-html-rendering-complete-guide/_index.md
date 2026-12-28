@@ -26,10 +26,6 @@ title: Establece el agente de usuario para la renderización HTML sin cabeza –
 url: /es/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el agente de usuario para la renderización HTML sin cabeza – Guía completa
 
 ¿Alguna vez necesitaste **establecer el agente de usuario** al raspar un sitio pero no estabas seguro de cómo afecta la página renderizada? No estás solo. En muchos escenarios sin cabeza el servidor decide qué HTML enviar en función de la cadena UA, por lo que hacerlo correctamente puede ser la diferencia entre una página en blanco y el contenido que realmente necesitas.  
@@ -196,8 +192,3 @@ Ahora sabes cómo **establecer el agente de usuario** para una **renderización 
 A continuación, prueba cambiar la URL por un sitio que sirva contenido diferente según la cadena UA, o experimenta con valores de DPI más altos para ver cómo cambian los diseños CSS. También podrías explorar las sobrecargas de `HTMLDocument.save` de la biblioteca para generar PDFs—una forma práctica de archivar páginas renderizadas.
 
 ¡Feliz codificación, y que tus scrapers permanezcan indetectables!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

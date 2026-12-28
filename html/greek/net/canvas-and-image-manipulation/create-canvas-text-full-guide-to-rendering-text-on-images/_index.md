@@ -25,10 +25,6 @@ title: Δημιουργία κειμένου καμβά – Πλήρης οδη�
 url: /el/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κειμένου σε καμβά – Οδηγός Πλήρους Απόδοσης
 
 Κάποτε χρειάστηκε να **δημιουργήσετε κείμενο σε καμβά** αλλά δεν ήσασταν σίγουροι πώς να έχετε καθαρά γλύφους σε κάθε πλατφόρμα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το κείμενό τους φαίνεται θολό σε Linux, ειδικά κατά τη μετατροπή HTML σε εικόνα.  
@@ -229,8 +225,3 @@ class Program
 ---  
 
 *Εικόνα που απεικονίζει έναν καμβά με καθαρό κείμενο (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

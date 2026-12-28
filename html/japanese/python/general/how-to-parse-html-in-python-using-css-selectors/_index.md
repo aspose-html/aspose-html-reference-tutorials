@@ -30,10 +30,6 @@ title: PythonでCSSセレクタを使用してHTMLを解析する方法
 url: /ja/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでCSSセレクタを使用してHTMLを解析する方法
 
 Pythonスクリプトで **how to parse html** が必要な場合、このガイドがまさにその方法を示します。HTMLドキュメントの読み込み方法、セレクタ構文を使って要素を見つける方法、そしてカスタムパーサを書かずにHTMLからハイパーリンクを抽出する方法を学びます。
@@ -214,8 +210,3 @@ if __name__ == "__main__":
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

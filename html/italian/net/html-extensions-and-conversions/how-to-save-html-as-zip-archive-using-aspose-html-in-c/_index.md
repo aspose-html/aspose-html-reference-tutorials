@@ -61,10 +61,6 @@ title: Come salvare HTML come archivio ZIP usando Aspose.HTML in C#
 url: /it/net/html-extensions-and-conversions/how-to-save-html-as-zip-archive-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare HTML come archivio ZIP usando Aspose.HTML in C#
 
 Se hai bisogno di **salvare HTML come ZIP** per una facile distribuzione, questa guida ti mostra una soluzione completa, pronta per la produzione. Imparerai come **convertire HTML in ZIP** con Aspose.HTML, creare un gestore di risorse personalizzato che mantiene ogni asset in memoria e produrre un unico file portatile che puoi distribuire o archiviare.
@@ -320,8 +316,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Gestore di risorse personalizzato in C# – Tutorial per convertire HTML in ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Come salvare HTML in C# – Gestori di risorse personalizzati & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Come comprimere HTML in C# – Salva HTML in ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

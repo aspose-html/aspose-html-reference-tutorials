@@ -44,10 +44,6 @@ title: Convertir HTML a PDF con Java – Guía de procesamiento por lotes parale
 url: /es/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF con Java – Guía de procesamiento por lotes en paralelo
 
 ¿Alguna vez necesitaste **convertir HTML a PDF** pero te sentiste atascado manejando docenas de archivos? No eres el único—muchos desarrolladores se topan con ese obstáculo al crear generadores de informes o exportadores de facturas. ¿La buena noticia? Con unas pocas líneas de Java y un pool de hilos inteligente, puedes **convertir HTML a PDF por lotes** en un instante, **guardar documento HTML como PDF**, e incluso **cerrar ExecutorService de forma ordenada** cuando el trabajo termina.
@@ -199,8 +195,6 @@ Si esperas PDFs muy grandes o un motor de renderizado lento, aumenta el tiempo d
 
 A continuación tienes el programa completo que puedes copiar y pegar en un solo archivo `HtmlToPdfBatch.java`. Solo agrega la dependencia de OpenHTMLtoPDF (o la biblioteca que prefieras) a tu `pom.xml` o al build de Gradle, y estarás listo para usar.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -208,8 +202,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertir HTML a PDF Java – Configurando el entorno en Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convertir HTML a PDF en Java – Guía paso a paso con configuración de tamaño de página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

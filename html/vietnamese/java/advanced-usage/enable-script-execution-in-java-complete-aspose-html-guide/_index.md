@@ -24,10 +24,6 @@ title: Kích hoạt thực thi script trong Java – Hướng dẫn đầy đủ
 url: /vi/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt thực thi script trong Java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào để **kích hoạt thực thi script** khi xử lý một tệp HTML trong Java chưa? Có thể bạn đang xây dựng một trình render phía máy chủ, hoặc bạn chỉ cần trích xuất các giá trị được tạo bởi JavaScript tại thời gian chạy. Trong hướng dẫn này, bạn sẽ thấy chính xác cách bật thực thi script, **đặt thời gian chờ cho script**, và lấy màu nền đã tính toán từ một phần tử động — tất cả đều với Aspose.HTML.
@@ -209,8 +205,3 @@ Chúc lập trình vui vẻ, và đừng quên thử nghiệm với các biến 
 ---
 
 ![Screenshot showing enable script execution in Aspose.HTML](/images/enable-script-execution.png "Enable script execution in Aspose.HTML example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

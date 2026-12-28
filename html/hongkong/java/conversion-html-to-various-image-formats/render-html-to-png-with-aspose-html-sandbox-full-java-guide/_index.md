@@ -22,10 +22,6 @@ title: 使用 Aspose.HTML Sandbox 將 HTML 渲染為 PNG – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML Sandbox 渲染 HTML 為 PNG – 完整 Java 指南
 
 有沒有曾經需要 **render html to png** 但不確定哪個函式庫能提供像素完美的結果？你並不孤單——許多開發者在嘗試將即時網頁轉成縮圖、電郵預覽或 PDF 產生的靜態圖像時，都會碰到這個問題。  
@@ -192,8 +188,3 @@ renderingOptions.setOutputFile("output/example.jpeg");
 接下來的步驟？試著將 URL 換成動態儀表板，實驗不同的視口尺寸以取得行動裝置截圖，或將此程式碼串接至 PDF 產生流程中。可能性無窮，而 sandbox 的隔離機制讓你無需擔心對主應用程式產生副作用。  
 
 還有其他問題嗎？留下評論、盡情實驗，祝你渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

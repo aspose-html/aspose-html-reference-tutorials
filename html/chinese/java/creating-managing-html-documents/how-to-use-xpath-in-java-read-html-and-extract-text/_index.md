@@ -20,10 +20,6 @@ title: 如何在 Java 中使用 XPath – 读取 HTML 并提取文本
 url: /zh/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 XPath – 读取 HTML 并提取文本
 
 是否曾经想过 **how to use xpath** 在需要用 Java 读取 HTML 文件时？你并不是唯一遇到这种情况的人——许多开发者在尝试从网页生成的页面中提取标题、标题标签或任何其他节点时都会遇到同样的障碍。好消息是？只需几行代码，你就可以像在浏览器中一样查询 DOM，然后获取所需的文本。
@@ -193,8 +189,3 @@ Aspose.HTML 会自动忽略 HTML 命名空间，但如果你解析的是带有�
 接下来，你可以探索 **xpath select element java** 以进行更复杂的查询，或将此方法与 **java extract element text** 结合，从多个节点构建一个小型爬虫。可能性无穷，而你刚写的代码将作为可靠的构建块。
 
 对处理属性、命名空间或性能调优有疑问吗？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

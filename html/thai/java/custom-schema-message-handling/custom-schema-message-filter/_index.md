@@ -57,10 +57,6 @@ url: /th/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกรอง HTML ด้วยตัวกรองสคีมาที่กำหนดเอง (Java)
 
 ## บทนำ
@@ -200,11 +196,3 @@ A: ติดต่อผ่าน [Aspose support forum](https://forum.aspose.co
 - [ตัวกรองสคีมาที่กำหนดเองและการจัดการข้อความใน Aspose.HTML for Java](/html/java/custom-schema-message-handling/)
 - [วิธีสร้างตัวจัดการสคีมาที่กำหนดเองด้วย Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [การจัดการข้อความและเครือข่ายใน Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

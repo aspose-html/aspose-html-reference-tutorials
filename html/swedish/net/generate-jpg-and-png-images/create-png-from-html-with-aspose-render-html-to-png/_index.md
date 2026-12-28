@@ -57,10 +57,6 @@ title: skapa png från html med Aspose – rendera html till png
 url: /sv/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG från HTML – Komplett C#-guide med Aspose.HTML
 
 Har du någonsin undrat hur man **skapar png från html** utan att jonglera med en massa kommandoradsverktyg? Du är inte ensam. Många utvecklare stöter på problem när de behöver en snabb bild av en del HTML—kanske för en e‑post‑miniature, en rapportförhandsgranskning eller ett sociala‑medier‑kort. De goda nyheterna? Med Aspose.HTML kan du **rendera html till png** på några rader kod, och du förblir helt inom .NET‑ekosystemet.
@@ -223,14 +219,8 @@ class Program
         var renderingOptions =
 ```
 
-
 ## Relaterade handledningar
 
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Rendera HTML som PNG i .NET med Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

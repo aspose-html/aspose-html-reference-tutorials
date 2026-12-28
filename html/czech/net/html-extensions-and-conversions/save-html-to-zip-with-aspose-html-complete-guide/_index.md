@@ -37,10 +37,6 @@ title: Uložení HTML do ZIP pomocí Aspose.HTML – kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML do ZIP pomocí Aspose.HTML – kompletní průvodce
 
 Pokud potřebujete **rychle uložit HTML do ZIP**, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.HTML pro .NET. Po přečtení prvních dvou vět pochopíte, jak **vlastní manipulátor zdrojů** umožňuje řídit, kam se každý zdroj uloží, a tím **převést HTML do ZIP**, **uložit HTML jako ZIP** nebo **vytvořit ZIP z HTML** pomocí několika řádků kódu.
@@ -251,8 +247,6 @@ Nyní archiv také obsahuje `README.txt`, což demonstruje, jak **create zip fro
 
 Níže je jednosouborový konzolový program, který můžete zkopírovat, vložit a spustit. Obsahuje všechny části probírané výše.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
@@ -260,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

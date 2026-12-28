@@ -18,10 +18,6 @@ title: 使用 C# 创建 HTML 文档 – 包含自定义资源处理程序的完�
 url: /zh/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 C# – 完整指南与自定义资源处理程序
 
 有没有想过 **创建 HTML 文档 C#** 而不把静态文件写入磁盘？你并不是唯一的开发者。许多开发者需要即时生成 HTML——比如电子邮件正文、动态报告或服务器端渲染——但又不想污染文件系统。
@@ -233,8 +229,3 @@ namespace HtmlGenerationDemo
 下一步可以尝试通过处理程序添加 CSS 样式表，或直接将 HTML 流写入 ASP.NET Core 响应（`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`）。你也可以将输出接入 PDF 转换器或 HTML‑to‑image 库，以实现更丰富的工作流。
 
 对图片处理、异步保存或与其他库集成有疑问？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

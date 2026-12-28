@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 生成 HTML 输出 – 完整 C# 指南
 url: /zh/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 生成 HTML 输出 – 完整 C# 指南
 
 有没有想过如何在不触碰文件系统的情况下从模板**生成 HTML 输出**？你并不是唯一有此需求的人。在许多服务器端场景中，你需要将 HTML 作为流获取——可能是为了压缩、通过 HTTP 发送，或嵌入到其他文档中。  
@@ -236,8 +232,3 @@ class Program
 * 将结果**流式传输到 ASP.NET Core 端点**，实现即时 PDF 转换。
 
 尝试一下，你会快速体会到 Aspose.HTML 渲染引擎的灵活性。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

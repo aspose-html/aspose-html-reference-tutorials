@@ -20,10 +20,6 @@ title: iPhoneをエミュレートする方法 – Aspose.HTMLを使った完全
 url: /ja/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # iPhoneのエミュレーション方法 – Aspose.HTMLによる完全ガイド
 
 ローカルでウェブページをテストするときに **iPhoneをエミュレートする方法** を考えたことはありませんか？レスポンシブレイアウトのデバッグをしていて、デスクトップブラウザだけでは足りないことがあるかもしれません。良いニュースは、実機は不要です—Aspose.HTML の `DocumentSandbox` を使えば、数行の Java で iPhone の画面、ユーザーエージェント、デバイスピクセル比 (DPR) を模倣できます。  
@@ -159,8 +155,3 @@ Aspose.HTML の `DocumentSandbox` を使った **iPhoneのエミュレーショ�
 ぜひ試してみてください—画面寸法を入れ替え、さまざまなユーザーエージェントで実験し、ページの挙動を確認しましょう。これらの設定をマスターすれば、レスポンシブデザインのデバッグは楽々になり、実機でバグを追いかける時間を大幅に削減できます。
 
 質問や独自のバリエーションを共有したい方は、下のコメント欄に投稿してください。エミュレーションを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

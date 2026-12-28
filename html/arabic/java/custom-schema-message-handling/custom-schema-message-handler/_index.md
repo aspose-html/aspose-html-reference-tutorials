@@ -34,10 +34,6 @@ url: /ar/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء معالج مخطط مخصص باستخدام Aspose.HTML للـ Java
 
 ## مقدمة
@@ -180,11 +176,3 @@ public class CustomHandlerTest {
 - [مرشح مخطط مخصص ومعالجة الرسائل في Aspose.HTML للـ Java](/html/java/custom-schema-message-handling/)
 - [كيفية تصفية HTML باستخدام مرشح مخطط مخصص (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [معالجة الرسائل والشبكات في Aspose.HTML للـ Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

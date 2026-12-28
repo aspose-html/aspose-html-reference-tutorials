@@ -61,10 +61,6 @@ title: 在 Python 中將 EPUB 轉換為 PDF – 完整逐步指南
 url: /zh-hant/python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 轉換 EPUB 為 PDF – 完整步驟指南
 
 有沒有想過在不搜尋無盡外掛的情況下 **convert EPUB to PDF**？你並不是唯一有此疑問的人。無論你是要打造個人圖書館工具，或是自動化報告產出，將電子書轉成可列印的 PDF 都是常見需求。好消息是，只要幾行 Python 程式碼就能完成——不需要手動複製貼上。
@@ -268,8 +264,3 @@ The following tutorials cover closely related topics that build on the technique
 - [自訂 PDF 頁面大小 - 為 EPUB 轉 PDF 指定 PDF Save Options](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
 - [在 Java 中將 EPUB 轉 PDF 時如何嵌入字型](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [使用 Aspose.HTML for Java 將 EPUB 轉 PDF 與影像](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

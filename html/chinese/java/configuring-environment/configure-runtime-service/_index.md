@@ -53,10 +53,6 @@ url: /zh/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Java Runtime Service 中为 html 转 png 转换设置超时
 
 ## 介绍
@@ -185,15 +181,8 @@ try {
 **Q: 如果遇到问题，我可以在哪里寻求帮助？**  
 **A:** 访问 [Aspose.HTML forum](https://forum.aspose.com/c/html/29) 获取社区和工作人员的帮助。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [创建 HTML 文件 Java 并设置网络服务 (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/java/message-handling-networking/network-timeout/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 PNG](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

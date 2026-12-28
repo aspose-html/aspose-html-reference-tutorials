@@ -29,10 +29,6 @@ title: สร้างเอกสาร SVG ด้วย Python – คู่�
 url: /th/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร SVG ใน Python – คู่มือแปลง SVG เป็น PNG
 
 เคยต้องการ **create SVG document** ใน Python แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะเปลี่ยนภาพเวกเตอร์ให้เป็น PNG ได้อย่างไรโดยไม่ต้องใช้เครื่องมือภายนอก?” ข่าวดีคือด้วย Aspose.HTML for Python คุณสามารถสร้าง SVG, **save SVG file**, และ **export SVG as PNG** ได้ทั้งหมดในไม่กี่บรรทัดของโค้ด
@@ -208,8 +204,3 @@ print("Custom rectangle PNG created.")
 - [บันทึกเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [เรนเดอร์เอกสาร SVG เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

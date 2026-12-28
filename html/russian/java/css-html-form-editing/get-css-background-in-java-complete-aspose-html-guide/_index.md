@@ -33,10 +33,6 @@ title: Получить CSS Background в Java — Полное руководс
 url: /ru/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить CSS‑фон в Java – Полное руководство по Aspose.HTML
 
 Когда‑нибудь нужно **получить CSS‑фон** элемента при обработке HTML на стороне сервера? Возможно, вы создаёте генератор PDF, веб‑скрейпер или просто хотите проверить стили. В Java библиотека Aspose.HTML делает это проще простого. В этом руководстве мы **загрузим HTML‑документ Java**, извлечём вычисленный стиль и **получим цвет фона**, а также **получим размер шрифта** — всё в нескольких строках кода.
@@ -266,17 +262,10 @@ Font size (computed): 18px
 
 ---
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

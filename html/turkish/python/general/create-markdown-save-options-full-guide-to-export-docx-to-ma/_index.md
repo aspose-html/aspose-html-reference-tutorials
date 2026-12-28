@@ -61,10 +61,6 @@ title: Markdown kaydetme seçenekleri oluşturma – DOCX'i Markdown'a Dönüşt
 url: /tr/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown kaydetme seçenekleri oluşturma – DOCX'i Markdown'a Dışa Aktarma
 
 Hiç **markdown kaydetme seçenekleri oluşturmayı** sonsuz API belgeleri arasında aramadan merak ettiniz mi? Tek başınıza değilsiniz. Bir Word `.docx` dosyasını temiz, Git‑dostu Markdown'a dönüştürmeniz gerektiğinde, doğru kaydetme seçenekleri tüm farkı yaratır.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

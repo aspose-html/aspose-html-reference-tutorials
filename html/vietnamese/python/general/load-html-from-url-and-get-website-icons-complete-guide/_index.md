@@ -31,10 +31,6 @@ title: Tải HTML từ URL và Lấy biểu tượng trang web – Hướng dẫ
 url: /vi/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải HTML từ URL và Lấy Biểu Tượng Trang Web – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **tải HTML từ URL** chỉ để lấy logo nhỏ của một trang web chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một trình quản lý bookmark, một bảng điều khiển SEO, hay chỉ là một dự án sở thích cá nhân, việc lấy biểu tượng trang web là một phần nhỏ nhưng quan trọng của bức tranh tổng thể.
@@ -204,8 +200,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

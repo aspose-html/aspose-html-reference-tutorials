@@ -22,10 +22,6 @@ title: Aspose HTML to PDF ile PDF Nasıl Sıkıştırılır – Java Rehberi
 url: /tr/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF ile PDF Nasıl Sıkıştırılır – Java Rehberi
 
 HTML sayfalarını PDF'ye dönüştürürken **pdf nasıl sıkıştırılır** dosyalarını anında sıkıştırmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, dönüşümden sonra PDF'leri boyutu patladığında, özellikle bant genişliğinin önemli olduğu mobil‑öncelikli sitelerde bir duvara çarpar. İyi haber? Aspose.HTML for Java ile bu PDF'leri küçültebilir ve dönüştürücüye sayfayı özel boyutlu bir cihazda görüntüleniyormuş gibi render etmesini söyleyebilirsiniz.
@@ -204,8 +200,3 @@ Java'da HTML'yi PDF'ye dönüştürürken **pdf nasıl sıkıştırılır** dosy
 Sonraki adımlar? Farklı ekran boyutlarıyla denemeler yapın, daha sıkı sıkıştırma için `setImageQuality`'yi ayarlayın veya dönüşümü bir PDF imzalama adımıyla zincirleyin. Aynı sandbox tekniğini kullanarak Aspose'un diğer çıktı formatlarını (ör. DOCX veya PNG) da keşfedebilirsiniz.
 
 İyi kodlamalar ve daha ince PDF'lerin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

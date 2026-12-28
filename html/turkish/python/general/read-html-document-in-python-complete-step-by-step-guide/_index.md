@@ -37,10 +37,6 @@ title: Python’da HTML belgesini okuyun – tam adım adım rehber
 url: /tr/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da HTML belgesi okuma – adım adım tam rehber
 
 Python’da **HTML belgesi okuma** ihtiyacınız varsa, bu öğretici tam olarak nasıl yapılacağını gösterir. İster bir HTML dosyasını Python’da ayrıştırmak, bir web sitesinden Python’da HTML çekmek, ya da veri çıkarımı için Python’da HTML yüklemek isteyin, aşağıdaki çözüm her yaygın senaryoyu kapsar.
@@ -267,8 +263,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java'da HTML Belgesini Dosyaya Kaydetme](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cách chọn các phần tử theo lớp trong Java bằng querySelectorA
 url: /vi/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chọn phần tử theo lớp trong Java bằng querySelectorAll
 
 Nếu bạn cần **chọn phần tử theo lớp** khi xử lý một tệp HTML trong Java, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ học cách đọc HTML từ tệp, sử dụng `querySelectorAll` để tìm các liên kết ngoài, và duyệt `NodeList` kết quả một cách an toàn.
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách truy vấn HTML trong Java – Chọn phần tử, lọc theo thuộc tính và lấy văn bản](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Duyệt NodeList Java – Đọc HTML & Lấy src ảnh](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

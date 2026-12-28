@@ -25,10 +25,6 @@ title: Spouštění JavaScriptu v Javě – Spusťte JS z HTML
 url: /cs/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spuštění JavaScriptu v Javě – Spusťte JS z HTML
 
 Už jste se někdy zamysleli, jak **spustit JavaScript v Javě** bez spouštění prohlížeče? Nejste v tom sami. Mnoho vývojářů potřebuje spustit malý skript, který je uvnitř souboru HTML – možná pro výpočet hodnoty, validaci dat nebo jen pro získání proměnné do jejich Java logiky.  
@@ -254,8 +250,3 @@ Pokud vás zajímají další kroky, zkuste:
 - Kombinovat tuto techniku se Selenium pro headless UI testování, kde potřebujete zkontrolovat vypočtené hodnoty.
 
 Vyzkoušejte to, upravte úryvky a nechte JavaScriptový engine udělat těžkou práci, zatímco váš Java kód zůstane čistý a typově bezpečný. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

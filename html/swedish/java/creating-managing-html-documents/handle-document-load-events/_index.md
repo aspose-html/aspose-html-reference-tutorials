@@ -15,10 +15,6 @@ url: /sv/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta yttre HTML och hantera laddningshändelser i Aspose.HTML för Java
 
 ## Introduktion
@@ -126,10 +122,3 @@ A: Du kan begära en tillfällig licens genom att besöka [Aspose temporary lice
 **Senast uppdaterad:** 2026-04-23  
 **Testat med:** Aspose.HTML för Java 24.11  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

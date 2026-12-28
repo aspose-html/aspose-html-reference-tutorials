@@ -61,10 +61,6 @@ url: /pt/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leitura de Entrada ZIP Java – Manipulador ZIP no Aspose.HTML
 
 ## Introdução
@@ -198,15 +194,8 @@ A: Implemente solicitações de intervalo HTTP verificando o cabeçalho `Range` 
 **Q: Este manipulador pode ser usado com segurança em um ambiente multi‑thread?**  
 A: Sim, desde que cada requisição crie sua própria instância `ZipFile` (conforme mostrado). Evite compartilhar estado mutável entre threads.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Manipulador de Mensagens de Arquivo ZIP no Aspose.HTML para Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Como criar manipulador de esquema personalizado com Aspose.HTML para Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Filtro de Esquema Personalizado e Manipulação de Mensagens no Aspose.HTML para Java](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

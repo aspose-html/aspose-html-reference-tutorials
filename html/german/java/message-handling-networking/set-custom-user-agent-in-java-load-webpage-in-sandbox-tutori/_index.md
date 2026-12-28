@@ -25,10 +25,6 @@ title: Eigenen User‑Agent in Java festlegen – Tutorial zum Laden einer Webse
 url: /de/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten User‑Agent in Java festlegen – Webseite im Sandbox laden
 
 Haben Sie schon einmal **einen benutzerdefinierten User‑Agent in Java setzen** müssen, waren sich aber nicht sicher, wie Sie die Zielseite dazu bringen, zu denken, Sie seien ein mobiler Browser? Sie sind nicht allein. Viele Seiten liefern unterschiedliches HTML oder blockieren Anfragen, wenn der *User‑Agent*-Header nicht vertraut wirkt. Die gute Nachricht? Mit Aspose.HTML können Sie **einen benutzerdefinierten User‑Agent** innerhalb eines Sandboxes festlegen, die Seite laden und mit dem DOM arbeiten, genau so, als ob ein echtes Gerät sie gerendert hätte.
@@ -191,8 +187,3 @@ Als Nächstes könnten Sie das Beispiel erweitern, um bestimmte Elemente zu extr
 Experimentieren Sie gern mit verschiedenen Geräte‑Strings, Bildschirmgrößen oder sogar eigenen Headern. Je mehr Sie herumprobieren, desto besser verstehen Sie, wie Server auf unterschiedliche Agents reagieren – eine entscheidende Fähigkeit für Web‑Automatisierung, Testing und Datenerfassung.
 
 Viel Spaß beim Coden und mögen Ihre Anfragen immer willkommen sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Aspose.HTML for Python을 사용한 HTML 리소스 깊이 제한 – 완�
 url: /ko/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python으로 HTML 리소스 깊이 제한하기 – 완전 가이드
 
 Python에서 웹 페이지를 변환하거나 처리할 때 **HTML 리소스 깊이 제한**에 대해 궁금해 본 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이미지, 스크립트, 스타일과 같은 외부 자산이 실제 필요 이상으로 깊게 연쇄되어 빌드 속도가 느려지고 출력이 부풀어 오르는 문제에 부딪히곤 합니다.  
@@ -229,8 +225,3 @@ Aspose.HTML for Python을 사용하여 **HTML 리소스 깊이 제한**에 필�
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

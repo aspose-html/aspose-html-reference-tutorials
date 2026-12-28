@@ -25,10 +25,6 @@ title: Hoe lettertypen insluiten bij het converteren van EPUB naar PDF – Java-
 url: /nl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het converteren van EPUB naar PDF – Java‑gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen moet inbedden** wanneer je een EPUB‑bestand moet omzetten naar een nette PDF? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de resulterende PDF eruitziet als een rommel van standaard systeemlettertypen in plaats van de mooie typografie van het oorspronkelijke e‑book.  
@@ -194,8 +190,3 @@ Vervolgens kun je overwegen om:
 - Te experimenteren met verschillende marge‑waarden om specifieke paginagroottes te passen (`set pdf margins` per doel‑printer).  
 
 Voel je vrij om de code aan te passen, verschillende lettertypen te proberen, of dit te combineren met andere Aspose‑functies zoals PDF‑versleuteling. Veel programmeerplezier, en moge je PDF‑bestanden altijd de perfecte typografie behouden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

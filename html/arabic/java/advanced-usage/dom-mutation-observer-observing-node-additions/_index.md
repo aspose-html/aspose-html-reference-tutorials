@@ -67,10 +67,6 @@ url: /ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلحاق عنصر إلى الجسم باستخدام Aspose.HTML for Java ومراقب طفرات DOM
 
 إذا كنت مطور Java يحتاج إلى **إلحاق عنصر إلى الجسم** مع مراقبة كل تغيير يحدث في DOM، فقد وجدت المكان المناسب. تجعل Aspose.HTML for Java من السهل **إنشاء كائنات HTML document Java**، وإرفاق Mutation Observer، والتفاعل فورًا عندما تُضاف أو تُحذف أو تُعدل العقد. في هذا الدرس خطوة بخطوة سنستعرض العملية بالكامل — من إعداد المستند إلى **فصل Mutation Observer** بشكل نظيف — حتى تتمكن من مراقبة تغييرات DOM بثقة في تطبيقات Java الخاصة بك.
@@ -226,11 +222,3 @@ observer.disconnect();
 - [مراقب الطفرات المتقدم مع Aspose.HTML for Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
 - [إنشاء مستندات HTML من سلسلة في Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

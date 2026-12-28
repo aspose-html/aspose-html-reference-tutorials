@@ -32,10 +32,6 @@ title: 如何在 Python 中从 HTML 创建 Markdown – 完整指南
 url: /zh/python/general/how-to-create-markdown-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 将 HTML 转换为 Markdown – 完整指南
 
 如果您需要了解 **如何创建 Markdown** 来自现有网页内容，只需几行 Python 代码即可将 HTML 文件转换为 Markdown。本教程将指导您使用专用的 **html to markdown library** 将 **convert html to markdown**，该库可在 Windows、macOS 和 Linux 上运行。
@@ -220,8 +216,3 @@ python markdown_from_html.py
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [将 Markdown 转换为 HTML – Java 指南（含 PDF 输出）](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

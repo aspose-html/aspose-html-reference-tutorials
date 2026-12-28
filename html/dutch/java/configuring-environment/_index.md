@@ -10,10 +10,6 @@ url: /nl/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF Java converteren – Omgeving configureren in Aspose.HTML
 
 ## Introductie
@@ -137,10 +133,3 @@ Leer hoe je een aangepaste user‑agent en schermgrootte configureert in Aspose.
 
 ### [Hoe een sandbox‑omgeving te creëren voor HTML‑rendering in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Maak een sandbox‑omgeving in Java en stel de viewportgrootte in om HTML te renderen. Leer hoe je HTML‑bestanden veilig kunt laden met stap‑voor‑stap code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: HTMLをPNGにレンダリング – カスタムハンドラとオプシ�
 url: /ja/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリング – カスタムハンドラとオプションの完全ガイド
 
 HTML を **PNG にレンダリング** したいと思ったことはありませんか？どの API を呼び出せば良いか分からずに悩んだことはありませんか？ニュースレターやサムネイル、PDF のようなプレビューを作成する際、多くの開発者が同じ壁にぶつかります。良いニュースは、数行の C# で **HTML を画像に変換** でき、*画像レンダリングオプション* を調整してシャープな結果を得られることです。
@@ -281,8 +277,3 @@ C# で **HTML を PNG にレンダリング** するために必要なすべて�
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java에서 HTML을 PDF로 변환 – 병렬 배치 가이드
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환 – 병렬 배치 가이드
 
 CPU를 과부하 시키지 않고 **Java에서 HTML을 PDF로 변환**하는 방법이 궁금하셨나요? 보고서, 청구서, 마케팅 페이지 등으로 가득 찬 폴더가 있고 이를 빠르게 PDF로 바꿔야 한다면, 좋은 소식이 있습니다. **여러 HTML 파일을 병렬로 PDF로 변환**하면, 지루하고 단일 스레드 루프에서 소요되는 시간을 몇 분 단축할 수 있습니다.
@@ -276,8 +272,3 @@ A: 지원합니다. 모듈 시스템을 사용한다면 `module-info.java` 에 �
 
 **Q: PNG 같은 다른 포맷으로 변환하려면 어떻게 해야 하나요?**  
 A: 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: C#에서 HTML을 PDF로 렌더링 – PDF 텍스트 품질 향상
 url: /ko/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PDF로 렌더링 – PDF 텍스트 품질 향상
 
 Ever needed to **render HTML to PDF** but worried the resulting text looks fuzzy? You're not alone—many developers hit that snag when they first try to convert web pages into printable documents. The good news? With a few tiny tweaks you can get razor‑sharp glyphs, thanks to subpixel rendering, and the whole process stays a single, clean C# call.
@@ -247,8 +243,3 @@ A: 다중 페이지 HTML의 경우, 라이브러리가 자동으로 페이지를
 - [스타일이 적용된 텍스트로 HTML 문서 만들기 및 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Aspose.HTML로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

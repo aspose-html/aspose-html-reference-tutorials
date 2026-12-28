@@ -22,10 +22,6 @@ title: Vytvořte HTML archiv z DOCX – krok za krokem
 url: /cs/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML archivu z DOCX – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit HTML archiv z DOCX**, ale nebyli jste si jisti, jak sloučit vzniklé soubory do jednoho balíčku? Nejste v tom sami. Ať už vytváříte funkci webového náhledu nebo exportujete dokumenty pro offline použití, převod souboru Word na samostatný HTML ZIP je běžná potřeba.  
@@ -194,8 +190,3 @@ Právě jsme prošli kompletním procesem **vytvoření HTML archivu z DOCX** a 
 Nyní můžete tento úryvek vložit do větších aplikací – webových API, background služeb nebo dokonce desktopových nástrojů. Dále můžete experimentovat s vlastním CSS, vkládáním fontů nebo přidáním JSON manifestu pro bohatší integrace.  
 
 Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

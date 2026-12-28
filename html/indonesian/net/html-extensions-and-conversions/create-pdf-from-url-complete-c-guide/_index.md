@@ -25,10 +25,6 @@ title: Buat PDF dari URL – Panduan Lengkap C#
 url: /id/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari URL – Panduan Lengkap C#
 
 Pernah perlu **membuat PDF dari URL** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami kebingungan ketika ingin mengarsipkan halaman web, menghasilkan faktur dari templat daring, atau sekadar menawarkan tombol “unduh sebagai PDF” di situs mereka.
@@ -194,8 +190,3 @@ Silakan bereksperimen: ubah ukuran halaman menjadi `Letter`, ubah orientasi menj
 - Menggunakan **Aspose.PDF** untuk menggabungkan beberapa PDF yang dihasilkan dari URL berbeda menjadi satu laporan.
 
 Ada pertanyaan? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

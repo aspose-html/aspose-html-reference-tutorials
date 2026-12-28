@@ -64,10 +64,6 @@ title: 如何在 Java 中使用 Aspose HTML 遍历 NodeList
 url: /zh/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose HTML 迭代 NodeList
 
 你是否曾想过 **how to use Aspose** 从 HTML 目录中提取数据，而无需编写自定义解析器？你并非唯一。大多数 Java 开发者在需要使用 XPath 3.1 查询 HTML 文件时会遇到障碍，尤其是当目标是为特定节点 **get element text java** 时。
@@ -291,10 +287,3 @@ A: 可以。遍历 `NodeList` 后，你可以将每个价格写入 `StringBuilde
 - [遍历 Nodelist Java 读取 Html 获取图像 Src](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [如何在 Java 中使用 Xpath 读取 Html 并提取文本](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [如何在 Java 中使用 Aspose Html 完整 Xpath 过滤指南](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

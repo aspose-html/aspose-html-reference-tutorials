@@ -23,10 +23,6 @@ title: Vytvořte PDF z HTML pomocí Java vláken – Kompletní průvodce
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML pomocí Java vláken – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale cítili jste se uvězněni při sledování, jak se jednovláknová konverze táhne? Nejste v tom sami. V mnoha scénářích webových aplikací máte desítky HTML reportů, které musí být během okamžiku převedeny na PDF, a jeden konverzní vlákno prostě nestačí.
@@ -285,8 +281,3 @@ public class ParallelPdfConverter {
 > **Tip:** Nahraďte `YOUR_DIRECTORY` absolutní nebo relativní cestou, kde se nacházejí vaše HTML soubory. Pokud se rozhodnete použít skutečnou knihovnu, stačí upravit `Converter.convertHtmlToPdf` podle toho.
 
 ## Závěr
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

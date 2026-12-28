@@ -61,10 +61,6 @@ title: PythonでAspose.HTMLを使用してネストされたリソースの深�
 url: /ja/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Aspose.HTML を使用してネストされたリソースの深さを制限する方法
 
 HTML を Aspose.HTML で変換する際に **ネストされたリソースの深さを制限** したい場合、このガイドでは Python での具体的な手順を示します。`max_handling_depth` プロパティを制御することで、フレームやリンクされたスタイルシートなど、深くネストされたリソースが原因で発生する無限再帰を防げます。
@@ -206,8 +202,3 @@ Python で Aspose.HTML を使用する際に、`ResourceHandlingOptions` の `ma
 - [Aspose HTML のカスタムリソースハンドラ – ストリームへ保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Java 用 Aspose.HTML のメッセージハンドリングとネットワーキング](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

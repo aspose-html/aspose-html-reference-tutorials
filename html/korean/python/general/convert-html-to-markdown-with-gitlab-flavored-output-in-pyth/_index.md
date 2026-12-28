@@ -56,10 +56,6 @@ title: Python에서 GitLab‑flavored 출력으로 HTML을 Markdown으로 변환
 url: /ko/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 GitLab‑flavored 출력으로 HTML을 Markdown으로 변환하기
 
 HTML을 **markdown으로 변환**해야 할 경우, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 대규모 정적 사이트를 문서화하든 단일 기사만 내보내든, 아래 예시는 방대한 페이지를 처리하고 GitLab‑flavored markdown 구문을 적용하며 한 번의 호출로 결과를 저장합니다.
@@ -237,8 +233,3 @@ if __name__ == "__main__":
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

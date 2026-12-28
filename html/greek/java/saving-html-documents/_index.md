@@ -7,10 +7,6 @@ weight: 30
 url: /el/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφων HTML στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -58,10 +54,3 @@ url: /el/java/saving-html-documents/
 Μάθετε πώς να αποθηκεύετε μια ιστοσελίδα ως αρχείο MHTML χρησιμοποιώντας το Aspose.HTML για Java με λεπτομερείς οδηγίες και παραδείγματα.
 ### [Αποθήκευση παραγόμενου αποτελέσματος HTML – Οδηγός πλήρους επεξεργασίας προτύπου](./save-generated-html-result-full-template-processing-guide/)
 Μάθετε πώς να αποθηκεύετε το παραγόμενο HTML αποτέλεσμα χρησιμοποιώντας πλήρη επεξεργασία προτύπου με το Aspose.HTML για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

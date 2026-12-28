@@ -62,10 +62,6 @@ title: Wie man Bilder beim Konvertieren von HTML zu Markdown in Python einbettet
 url: /de/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder einbettet, wenn man HTML zu Markdown in Python konvertiert
 
 Wenn Sie **wie man Bilder einbettet** während einer HTML‑zu‑Markdown‑Konvertierung benötigen, bietet Ihnen dieser Leitfaden eine komplette, sofort ausführbare Lösung. Mit Aspose.HTML für Python können Sie Bilder als Base‑64‑Strings einbetten, sodass die resultierende Markdown‑Datei die Bilder inline enthält. Das eliminiert defekte Links und macht das Dokument portabel.
@@ -218,8 +214,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man beim Konvertieren von HTML zu Markdown in Java einen Offset festlegt](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown zu HTML – Java‑Leitfaden mit PDF‑Ausgabe](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

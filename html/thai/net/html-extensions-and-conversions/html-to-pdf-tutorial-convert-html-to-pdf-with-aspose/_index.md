@@ -22,10 +22,6 @@ title: บทเรียน HTML ไปเป็น PDF – แปลง HTML �
 url: /th/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Tutorial – แปลง HTML เป็น PDF ด้วย Aspose
 
 เคยสงสัยไหมว่าจะแปลงหน้าเว็บที่รกให้เป็นไฟล์ PDF ที่คมชัดโดยไม่ต้องบิดหัวของคุณ? คุณไม่ได้เป็นคนเดียว ใน **html to pdf tutorial** นี้เราจะแสดงให้คุณเห็นอย่างชัดเจนว่า **render html as pdf** อย่างไรโดยใช้ Aspose HTML for .NET พร้อมการทำงานของ JavaScript และการทำ antialiasing เพื่อให้ผลลัพธ์ดูเป็นมืออาชีพ.
@@ -185,8 +181,3 @@ class Program
 ต่อไปทำอะไร? ลองให้ตัวแปลงรับ URL แทนไฟล์ในเครื่อง, ทดลองใช้ CSS media queries สำหรับการพิมพ์, หรือรวมโค้ดเข้าไปใน endpoint ของ ASP.NET Core เพื่อให้ผู้ใช้ดาวน์โหลด PDF ได้ทันที. ไม่มีขีดจำกัดเมื่อคุณผสานความยืดหยุ่นของ Aspose กับความเข้าใจที่มั่นคงของ pipeline การเรนเดอร์.
 
 มีคำถามเกี่ยวกับกรณีขอบ, การให้ลิขสิทธิ์, หรือประสิทธิภาพ? แสดงความคิดเห็นด้านล่าง, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

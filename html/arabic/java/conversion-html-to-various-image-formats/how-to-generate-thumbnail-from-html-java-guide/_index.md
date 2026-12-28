@@ -22,10 +22,6 @@ title: كيفية إنشاء صورة مصغرة من HTML – دليل جافا
 url: /ar/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة مصغرة من HTML – دليل Java
 
 هل احتجت يومًا إلى **generate thumbnail** من صفحة HTML في Java لكن لم تكن متأكدًا من أين تبدأ؟ أنت لست الوحيد. سواء كنت تبني خدمة معاينة لنظام إدارة محتوى أو تحتاج إلى لقطات سريعة للاختبار الآلي، فإن تحويل HTML إلى صورة PNG مصغرة هو مشكلة شائعة.  
@@ -206,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 هل أنت مستعد للخطوة التالية؟ جرّب تجربة `ImageSaveOptions` مختلفة (مثل لون الخلفية أو مستوى الضغط)، أو دمج المجموعة في نقطة نهاية REST تقبل HTML خام وتعيد صورة مصغرة فورًا. السماء هي الحد عندما تتقن الأساسيات.
 
 برمجة سعيدة، ولتكون صورك المصغرة دائمًا واضحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

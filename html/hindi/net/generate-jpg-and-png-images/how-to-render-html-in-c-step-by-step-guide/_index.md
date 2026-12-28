@@ -75,10 +75,6 @@ title: C# में HTML को कैसे रेंडर करें – �
 url: /hi/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML कैसे रेंडर करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **HTML कैसे रेंडर करें** एक .NET एप्लिकेशन में बिना पूरी ब्राउज़र इंजन को लाए? आप अकेले नहीं हैं। चाहे आप थंबनेल जेनरेटर, ईमेल प्रीव्यू बना रहे हों, या सिर्फ वेब पेज की त्वरित स्क्रीनशॉट चाहिए, इस तकनीक में महारत हासिल करने से आपके कई घंटे बच सकते हैं।
@@ -276,8 +272,3 @@ class Program
 - [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML को PNG के रूप में रेंडर करें – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करें – पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

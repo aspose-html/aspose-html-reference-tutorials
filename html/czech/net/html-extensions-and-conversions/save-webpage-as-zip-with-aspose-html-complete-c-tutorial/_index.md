@@ -25,10 +25,6 @@ title: Uložte webovou stránku jako ZIP pomocí Aspose.HTML – Kompletní C# t
 url: /cs/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení webové stránky jako ZIP pomocí Aspose.HTML – Kompletní tutoriál v C#
 
 Potřebujete **uložit webovou stránku jako zip** pro offline archivaci, automatizované testování nebo jen pro odeslání snímku webu? Nejste sami. V tomto tutoriálu si projdeme, jak **převést URL na zip**, **exportovat HTML do zipu** a dokonce **stáhnout webovou stránku jako zip** pomocí několika čistých řádků C#.  
@@ -209,8 +205,3 @@ A: Vestavěný `ZipArchive` nepodporuje šifrování. V takovém případě pře
 
 - **Znovupoužijte `ZipHandler`** při zpracování více stránek najednou; stačí mezi běhy resetovat podkladový `MemoryStream`.  
 - **Logovat**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

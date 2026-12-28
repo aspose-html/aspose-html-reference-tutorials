@@ -24,10 +24,6 @@ title: Как запускать скрипты в Java – Полное рук�
 url: /ru/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как запускать скрипты в Java – Полное руководство по выполнению JavaScript и извлечению данных
 
 Задумывались ли вы когда‑нибудь **как запускать скрипты**, находящиеся внутри HTML‑файла, из обычной Java‑программы? Возможно, вы парсили страницу, но нужные данные появляются только после выполнения JavaScript на странице. Это распространённая проблема, особенно при работе с динамическими сайтами.  
@@ -248,8 +244,3 @@ Result after JS: Hello from JavaScript!
 - Сочетать этот подход с Selenium для визуальной валидации.
 
 Попробуйте, подправьте HTML и посмотрите, насколько гибко решение на самом деле. Если столкнётесь с проблемами, оставьте комментарий ниже — счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

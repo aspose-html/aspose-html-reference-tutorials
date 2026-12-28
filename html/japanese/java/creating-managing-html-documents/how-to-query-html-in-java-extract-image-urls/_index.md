@@ -22,10 +22,6 @@ title: JavaでHTMLをクエリする方法 – 画像URLを抽出する
 url: /ja/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをクエリする方法 – 画像URLを抽出
 
 ページ上のすべての画像を取得するために、Javaで **HTMLをクエリする方法** を考えたことはありませんか？ あなただけではありません—開発者は常にHTMLファイルを読み取り、画像をスクレイプし、URLを有用に活用する必要があります。このチュートリアルでは、実践的な例を通じて **HTMLをクエリする方法**、JavaスタイルでHTMLファイルを読み込む方法、そしてJavaで画像URLを取得する方法を詳しく解説します。
@@ -183,8 +179,3 @@ Image src: images/pic2.png
 コードは自由にカスタマイズして、他の属性を取得したり、`<a>` タグを処理したり、URL をダウンローダに渡したりと、あなたのスクレイピングニーズに合わせてください。パターンは変わりません：ロード → クエリ → イテレート → アクション。
 
 質問や面白いユースケースがあれば、下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

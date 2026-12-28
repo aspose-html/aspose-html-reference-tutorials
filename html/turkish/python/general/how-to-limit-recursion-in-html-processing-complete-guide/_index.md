@@ -56,10 +56,6 @@ title: HTML İşlemede Rekürsiyonu Nasıl Sınırlarsınız – Tam Rehber
 url: /tr/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML İşleme'de Rekürsiyonu Sınırlama – Tam Kılavuz
 
 Büyük bir HTML dosyasını ayrıştırırken **rekürsiyonu nasıl sınırlayacağınızı** hiç merak ettiniz mi? Muhtemelen bir yığın taşması hatasıyla karşılaştınız ya da bir kaynak sürekli daha fazla kaynak çektiği için betiğiniz sonsuza kadar takıldı. Kısacası, kontrolsüz bir rekürsiyon derinliği basit bir dönüşümü kabusa dönüştürebilir.  
@@ -248,16 +244,9 @@ Farklı derinlik değerleriyle denemeler yapın, boyut sınırlamalarıyla birle
 
 Rekürsiyon sınırları, kaynak işleme veya alternatif kütüphaneler hakkında daha fazla sorunuz mu var? Yorum bırakın, sohbeti sürdürelim. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

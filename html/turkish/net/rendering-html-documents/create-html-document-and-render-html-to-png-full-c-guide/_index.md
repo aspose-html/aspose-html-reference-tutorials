@@ -24,10 +24,6 @@ title: HTML Belgesi Oluşturma ve HTML'yi PNG'ye Render Etme – Tam C# Rehberi
 url: /tr/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesi Oluşturma ve HTML'yi PNG'ye Dönüştürme – Tam C# Kılavuzu
 
 Programlı olarak **create html document** ve ardından rapora ekleyebileceğiniz bir resme dönüştürme ihtiyacı hiç duydunuz mu? Tek başınıza değilsiniz. Birçok gösterge paneli, e-posta bülteni veya otomatik test boru hattında, geliştiricilerin **render html to png** işlemini anlık olarak yapması gerekir.  
@@ -226,8 +222,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 Deneyin, boyutları ayarlayın, işaretlemeyi değiştirin ve herhangi bir HTML snippet'ini net bir PNG görüntüsüne dönüştürmenin ne kadar kolay olduğunu görün. Sorun yaşarsanız, “Yaygın Sorular” tablosuna tekrar bakın veya bir yorum bırakın—iyi kodlamalar!  
 
 ![HTML belgesi PNG olarak oluşturuldu](images/create-html-doc.png "HTML belgesi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

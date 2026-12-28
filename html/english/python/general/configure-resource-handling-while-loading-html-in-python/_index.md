@@ -33,10 +33,6 @@ title: Configure resource handling while loading HTML in Python
 url: /python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure resource handling while loading HTML in Python
 
 If you need to **configure resource handling** for an HTML conversion pipeline, this guide shows you exactly how to do it in Python using Aspose.HTML. You’ll also learn the most reliable way to **load an HTML document in Python**, so your code runs safely even when the source contains many external resources.
@@ -174,17 +170,10 @@ From here you might explore:
 
 Feel free to experiment with different depth values and resource limits to find the sweet spot for your specific use case. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to use resource options with Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [How to Save HTML Document with Resource Limits – Complete Python Guide](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

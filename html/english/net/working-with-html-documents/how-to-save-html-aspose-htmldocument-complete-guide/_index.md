@@ -22,10 +22,6 @@ title: How to Save HTML – Aspose HTMLDocument Complete Guide
 url: /net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML – Aspose HTMLDocument Complete Guide
 
 Ever wondered **how to save html** from a live site without pulling the source manually? You’re not the only one—developers often need to archive a page, embed it in an email, or feed it to another service. In this tutorial we’ll walk through a clean, end‑to‑end solution that **loads html from url**, uses a **custom resource handler**, and finally **captures webpage assets** into a memory stream.
@@ -304,8 +300,3 @@ Run the program, and you’ll see the beginning of the captured HTML printed to 
 ## Conclusion
 
 You now have a solid, production‑ready pattern for **how to save
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

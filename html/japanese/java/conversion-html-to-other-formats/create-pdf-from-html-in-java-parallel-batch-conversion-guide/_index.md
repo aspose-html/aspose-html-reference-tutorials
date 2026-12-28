@@ -21,10 +21,6 @@ title: JavaでHTMLからPDFを作成する – 並列バッチ変換ガイド
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからPDFを作成 – Javaによる並列バッチ変換
 
 HTMLからPDFを**作成**したくて、何十ものファイルを1つずつ処理するのに苦労したことはありませんか？ あなただけではありません。請求書ジェネレータ、静的サイトアーカイバ、または自動レポートパイプラインなど、多くのプロジェクトでHTMLページの山をPDFに変換するのは日常的な作業です。  
@@ -247,8 +243,3 @@ Conversion.convert(htmlPath, pdfPath, options);
 次のステップに進む準備はできましたか？ カスタム `PdfSaveOptions` を追加したり、ディレクトリ走査を動的にしたり、REST で HTML アップロードを受け付ける Spring Boot マイクロサービスにこのコードを組み込んでみてください。可能性は無限大です。しっかりとした土台ができたので、自由に構築していきましょう。
 
 Happy coding, and may your PDFs always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

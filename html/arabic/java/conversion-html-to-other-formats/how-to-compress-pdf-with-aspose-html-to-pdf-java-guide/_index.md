@@ -22,10 +22,6 @@ title: كيفية ضغط PDF باستخدام Aspose HTML إلى PDF – دلي�
 url: /ar/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط ملفات PDF باستخدام Aspose HTML إلى PDF – دليل Java
 
 هل تساءلت يومًا **كيفية ضغط pdf** عند تحويل صفحات HTML إلى ملفات PDF في الوقت الحقيقي؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يصبح حجم ملفات PDF كبيرًا جدًا بعد التحويل، خاصةً في المواقع التي تركز على الجوال حيث يكون عرض النطاق مهمًا. الخبر السار؟ باستخدام Aspose.HTML for Java يمكنك تقليل حجم تلك الـ PDF — ويمكنك أيضًا إخبار المحول بأن يعرض الصفحة كما لو كانت على جهاز بحجم مخصص.
@@ -204,8 +200,3 @@ for (String file : files) {
 ما الخطوات التالية؟ جرّب تعديل أحجام الشاشات المختلفة، واضبط `setImageQuality` للحصول على ضغط أقوى، أو ربط التحويل بمرحلة توقيع PDF. يمكنك أيضًا استكشاف صيغ الإخراج الأخرى من Aspose (مثل DOCX أو PNG) باستخدام نفس تقنية بيئة العزل.
 
 برمجة سعيدة، واستمتع بملفات PDF الأخف!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

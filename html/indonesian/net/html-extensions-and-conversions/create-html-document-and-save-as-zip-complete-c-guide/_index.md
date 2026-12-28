@@ -24,10 +24,6 @@ title: Buat dokumen HTML dan simpan sebagai ZIP – Panduan Lengkap C#
 url: /id/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen html dan simpan sebagai zip – Panduan Lengkap C#
 
 Pernah perlu **create html document** secara langsung dan menggabungkannya ke dalam file ZIP untuk transportasi? Mungkin Anda sedang membangun layanan pelaporan yang menghasilkan paket HTML yang berdiri sendiri, atau Anda hanya ingin mengarsipkan halaman yang dihasilkan bersama dengan gambar, CSS, dan font-nya. Bagaimanapun, Anda berada di tempat yang tepat.
@@ -216,8 +212,3 @@ Anda sekarang tahu cara **create html document**, **convert html to zip**, dan *
 Siap untuk langkah selanjutnya? Coba ganti `MemoryStream` kosong dengan gambar nyata, ambil CSS dari CDN, atau bahkan sematkan font. Pola yang sama berlaku untuk laporan yang lebih besar, templat email, atau skenario apa pun di mana bundel HTML yang berdiri sendiri bernilai.
 
 Selamat coding, semoga ZIP Anda selalu rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

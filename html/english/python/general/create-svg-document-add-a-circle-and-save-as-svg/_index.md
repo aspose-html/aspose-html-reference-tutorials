@@ -60,10 +60,6 @@ title: Create SVG Document – Add a Circle and Save as SVG
 url: /python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create SVG Document – Add a Circle and Save as SVG
 
 Ever needed to **create SVG document** from code but weren’t sure where to start? You’re not alone; many developers hit that wall when they first dabble with vector graphics. In this tutorial we’ll walk through a tiny, self‑contained example that shows you how to **add circle to SVG**, then **save SVG file** so you can **export graphic as SVG** for use on the web or in design tools.
@@ -196,17 +192,10 @@ Next steps? Try adding text labels, experimenting with gradients, or generating 
 
 Happy coding, and may your vectors always stay crisp!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

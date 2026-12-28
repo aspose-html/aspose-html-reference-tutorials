@@ -23,10 +23,6 @@ title: ตั้งค่าขนาดหน้ากระดาษ PDF ด�
 url: /th/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งขนาดหน้า PDF ด้วย Aspose HTML – คู่มือเต็ม Java
 
 เคยต้องการ **ตั้งขนาดหน้า PDF** เมื่อต้องแปลงหน้าเว็บสดเป็นเอกสารที่พิมพ์ได้หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องต่อสู้กับขอบเขต, DPI, และขนาดหน้าตลอดเวลาเมื่อพวกเขา **แปลงเว็บเพจเป็น PDF** สำหรับรายงาน, ใบแจ้งหนี้, หรือการเก็บรักษา  
@@ -203,8 +199,3 @@ public class ConvertWithOptions {
 มีคำถามเพิ่มเติมเกี่ยวกับ **aspose html to pdf** หรือเจอกรณีขอบที่ซับซ้อน? แสดงความคิดเห็นด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose เพื่อศึกษาเชิงลึก ขอให้สนุกกับการเขียนโค้ดและขอให้ PDF ของคุณแสดงผลตรงตามที่คุณคาดหวังเสมอ!  
 
 ![Set PDF page size illustration](set-pdf-page-size.png "Set PDF page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

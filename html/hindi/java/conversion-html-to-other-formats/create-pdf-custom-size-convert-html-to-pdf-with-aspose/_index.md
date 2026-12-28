@@ -24,10 +24,6 @@ title: PDF कस्टम आकार बनाएं – Aspose के सा
 url: /hi/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF कस्टम साइज बनाएं – Aspose के साथ HTML को PDF में बदलें
 
 क्या आपको कभी HTML फ़ाइल से **PDF कस्टम साइज** बनाने की ज़रूरत पड़ी है? इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे **HTML को PDF** में बदलें और Aspose.HTML for Java का उपयोग करके PDF पेज साइज सेट करें।  
@@ -188,8 +184,3 @@ pdfOptions.setUseMemoryCache(true);
 बिना झिझक प्रयोग करें—`PageSize.LETTER` को लीगल साइज से बदलें, मार्जिन को समायोजित करें, या अपने फ़ॉन्ट एम्बेड करें। आगे आप **वॉटरमार्क जोड़ना**, **PDF एन्क्रिप्ट करना**, या **एकाधिक HTML फ़ाइलों को बैच‑प्रोसेस करना** का अन्वेषण कर सकते हैं। ये सभी विषय वही मूल अवधारणाओं पर आधारित हैं जो हमने अभी कवर किए।  
 
 क्या आपके पास किसी विशेष किनारे के केस के बारे में प्रश्न है? नीचे टिप्पणी छोड़ें, मैं आपकी समस्या हल करने में मदद करूंगा। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

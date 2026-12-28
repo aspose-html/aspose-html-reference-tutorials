@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML C# – Hướng dẫn từng bước
 url: /vi/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu HTML C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo tài liệu HTML C#** từ đầu và sau đó chỉnh sửa giao diện của một đoạn văn duy nhất? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá web, bạn sẽ tạo một tệp HTML, tìm một thẻ theo ID của nó, và sau đó áp dụng một số kiểu—thường là in đậm + in nghiêng—mà không cần mở trình duyệt.  
@@ -183,8 +179,3 @@ Chúng ta vừa **tạo một tài liệu HTML C#**, **lấy phần tử theo id
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế `WebFontStyle` bằng các enum khác như `Underline` hoặc kết hợp nhiều kiểu thủ công. Hoặc thử tải một tệp HTML bên ngoài và áp dụng cùng một kỹ thuật cho hàng trăm phần tử. Không có giới hạn, và giờ bạn đã có nền tảng vững chắc để xây dựng.
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

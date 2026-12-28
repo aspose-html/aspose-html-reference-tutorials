@@ -24,10 +24,6 @@ title: HTML'den PNG Oluşturma – Tam C# Rehberi
 url: /tr/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PNG Oluşturma – Tam C# Rehberi
 
 HTML'den **PNG oluşturmanız** gerektiğinde ama hangi kütüphaneyi seçeceğinizden emin olmadığınız oldu mu? Tek başınıza değilsiniz. Birçok web‑to‑desktop senaryosunda—e‑posta küçük resimleri, rapor anlık görüntüleri veya PDF ön izlemeleri gibi—bir HTML sayfasını PNG görüntüsüne dönüştürmek yaygın, ancak şaşırtıcı derecede zor bir görevdir.  
@@ -188,8 +184,3 @@ Deneyin—genişliği değiştirin, DPI ile oynayın ya da karanlık bir arka pl
 * `ImageDevice` yaklaşımını kullanarak bir galeri görünümü için küçük resimler oluşturun.
 
 Herhangi bir belirsizlik varsa, aşağıya yorum bırakın. Kodlamanın tadını çıkarın ve HTML'yi güzel PNG'lere dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

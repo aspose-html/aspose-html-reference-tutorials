@@ -24,10 +24,6 @@ title: Рендеринг HTML в PNG на C# – пошаговое руков
 url: /ru/net/generate-jpg-and-png-images/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PNG на C# – Полный учебник
 
 Когда‑нибудь вам нужно было **render HTML to PNG**, но вы не были уверены, какая библиотека даст вам пиксель‑идеальные результаты? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются **save HTML as PNG** для электронных писем, отчетов или миниатюр, и получают размытые или неправильно масштабированные изображения.  
@@ -174,8 +170,3 @@ A: Aspose.HTML не исполняет JavaScript. Для динамическо
 Не стесняйтесь экспериментировать: пробуйте разные размеры, переключайтесь на JPEG для веб‑дружелюбных размеров или обрабатывайте пакетно папку с HTML‑отчётами. Та же схема работает для преобразования HTML‑писем в превью‑изображения, создания галерей миниатюр или создания ресурсов для социальных сетей.
 
 Если вам понравилось это руководство, посмотрите связанные темы, такие как *how to convert HTML to PDF with Aspose.HTML* или *optimizing image rendering performance in .NET*. Приятного кодинга, и пусть ваши PNG всегда будут пиксель‑идеальными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

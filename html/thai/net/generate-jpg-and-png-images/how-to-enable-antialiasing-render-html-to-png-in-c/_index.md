@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน Antialiasing – แปลง 
 url: /th/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing – แปลง HTML เป็น PNG ด้วย C#
 
 เคยสงสัย **วิธีเปิดใช้งาน antialiasing** เมื่อคุณแปลงหน้าเว็บเป็นรูปภาพหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องการภาพหน้าจอที่คมชัดโดยเฉพาะเมื่อผลลัพธ์เป็น PNG ที่จะแสดงบนหน้าจอ DPI สูง ข่าวดีคือด้วย Aspose.Html คุณสามารถสลับสวิตช์เดียวและได้ขอบที่เรียบเนียนโดยไม่ต้องใช้เทคนิคการประมวลผลภาพเพิ่มเติม
@@ -189,8 +185,3 @@ class AntialiasDemo
 หากคุณพร้อมรับความท้าทายต่อไป ลอง **convert html to image** เป็นชุดใหญ่, ทดลองฟอร์แมตผลลัพธ์ต่าง ๆ, หรือผสานโค้ดนี้เข้าไปใน Web API ที่ให้บริการสกรีนช็อตตามคำขอ หลักการเดียวกันจะทำให้ภาพของคุณดูเป็นมืออาชีพทุกครั้ง
 
 ขอให้เขียนโค้ดสนุกและพิกเซลของคุณเรียบเนียนเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

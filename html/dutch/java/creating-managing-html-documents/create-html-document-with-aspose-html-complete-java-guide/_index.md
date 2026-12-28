@@ -31,10 +31,6 @@ title: HTML-document maken met Aspose.HTML - Complete Java-gids
 url: /nl/java/creating-managing-html-documents/create-html-document-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken met Aspose.HTML – Complete Java-gids
 
 Heb je je ooit afgevraagd hoe je **HTML-document kunt maken met Aspose.HTML** zonder een volledige browserengine te gebruiken? Je bent niet de enige. Veel Java‑ontwikkelaars hebben een lichtgewicht manier nodig om HTML op de serverkant te genereren of te wijzigen, en Aspose.HTML maakt dat verrassend eenvoudig.
@@ -208,17 +204,10 @@ Heb je vragen of een cool use‑case die je wilt delen? Laat een reactie achter 
 
 ![Resultaat van het maken van een HTML-document met Aspose.HTML in Java](images/result.png "Resultaat van het maken van een HTML-document met Aspose.HTML in Java")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [HTML-document maken in Java met interne CSS met Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Hoe HTML‑documentboom bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [HTML‑document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

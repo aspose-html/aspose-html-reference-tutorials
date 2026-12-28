@@ -23,10 +23,6 @@ title: تحويل HTML إلى PNG وحفظه في ZIP باستخدام C# – د
 url: /ar/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG وحفظه في ZIP باستخدام C# – دليل شامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى PNG** لكن لم تعرف كيف تحتفظ بالصورة والـ markup الأصلي معاً؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء أدوات التقارير، أو صور مصغرة للبريد الإلكتروني، أو حزم الوثائق غير المتصلة.  
@@ -272,8 +268,3 @@ class Program
 ## الخلاصة
 
 أنت الآن
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

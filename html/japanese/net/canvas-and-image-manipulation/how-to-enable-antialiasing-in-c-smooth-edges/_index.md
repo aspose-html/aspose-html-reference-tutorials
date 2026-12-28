@@ -20,10 +20,6 @@ title: C#でアンチエイリアシングを有効にする方法 – スムー
 url: /ja/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でアンチエイリアシングを有効にする – スムーズなエッジ
 
 Ever wondered **how to enable antialiasing** in a C# drawing routine? You’re not the only one—developers constantly battle jagged lines and blurry text, especially when rendering UI‑rich graphics. The good news is that a few property tweaks can turn those rough edges into silky‑smooth visuals, and you’ll also get a noticeable boost in **improve text rendering** quality.
@@ -284,8 +280,3 @@ Happy coding, and enjoy those buttery‑smooth visuals!
 コーディングを楽しんで、バターのように滑らかなビジュアルを体感してください！ 
 
 ![antialias_demo.png のスクリーンショット：滑らかなエッジとクリアなテキスト – アンチエイリアシングの有効化方法]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

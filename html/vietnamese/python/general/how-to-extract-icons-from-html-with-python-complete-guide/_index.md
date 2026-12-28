@@ -45,10 +45,6 @@ title: Cách trích xuất biểu tượng từ HTML bằng Python – Hướng 
 url: /vi/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Icon từ HTML bằng Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách trích xuất icon** từ một trang web mà không cần mở trình duyệt chưa? Có thể bạn đang xây dựng một danh mục site, một công cụ kiểm tra SEO, hoặc chỉ đơn giản tò mò về những favicon nhỏ xuất hiện trên các tab. Tin tốt là bạn có thể thực hiện điều này chỉ trong vài dòng Python—không cần Selenium, không cần Chrome headless, chỉ một tệp HTML dạng văn bản thuần.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Lưu Tài Liệu HTML vào Tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

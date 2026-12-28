@@ -66,8 +66,8 @@ schemas:
       - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
       - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Can I convert multiple HTML files into a single PDF?
   type: FAQPage
@@ -79,10 +79,6 @@ tags:
 title: HTML naar PDF converteren met Aspose HTML Converter in Java – Complete gids
 url: /nl/java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-converter-in-java-compl/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML naar PDF converteren met Aspose HTML Converter in Java – Complete gids
 
@@ -305,8 +301,3 @@ A: Het voert een beperkte subset van JavaScript uit die nodig is voor DOM‑mani
 
 **Q: Kan ik meerdere HTML‑bestanden naar één PDF converteren?**  
 A: Ja. Maak een `Document`‑object, laad elke HTML als een `Page`, en sla vervolgens één keer op. De
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

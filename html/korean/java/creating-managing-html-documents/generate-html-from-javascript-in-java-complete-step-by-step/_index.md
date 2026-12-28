@@ -24,10 +24,6 @@ title: Java에서 JavaScript로 HTML 생성 – 완전 단계별 가이드
 url: /ko/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript에서 HTML 생성 – 완전 단계별 가이드
 
 순수 Java 환경에서 **JavaScript로 HTML을 생성**해야 했던 적이 있나요? 헤드리스 스크래퍼, PDF 생성기 등을 만들고 있거나 브라우저를 열지 않고 스니펫을 테스트하고 싶을 수도 있습니다. 이 튜토리얼에서는 Aspose.HTML for Java를 사용해 비동기 스크립트를 실행하고 JSON을 가져와 **save HTML document Java** 스타일로 저장하는 과정을 자세히 살펴봅니다.  
@@ -244,8 +240,3 @@ Error: <error message>
 - 사전 렌더링된 HTML 스냅샷을 반환하는 웹 서비스에 통합
 
 타임아웃을 조정하고, API 엔드포인트를 교체하거나 CSS를 추가하는 등 자유롭게 확장해 보세요. 여러분의 상상력이 한계입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

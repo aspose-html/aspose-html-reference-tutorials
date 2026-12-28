@@ -60,10 +60,6 @@ title: Hogyan használjuk az Aspose-t HTML‑PDF konvertáláshoz – Teljes út
 url: /hu/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t HTML‑PDF konverzióhoz – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose-t**, amikor egy nehéz HTML jelentést szeretnél elegáns PDF‑vé alakítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor **HTML‑t PDF‑re konvertál** anélkül, hogy a memória felrobbanna, különösen ha a forrásfájl több megabájt méretű.
@@ -281,8 +277,3 @@ Nyugodtan módosítsd a kódot, adj hozzá naplózást, vagy integráld egy olya
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

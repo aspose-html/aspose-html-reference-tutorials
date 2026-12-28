@@ -41,10 +41,6 @@ title: HTMLからMarkdownへの変換で画像を埋め込む方法
 url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑Markdown 変換で画像を埋め込む方法
 
 ウェブページをクリーンな Markdown に変換する際に、**画像を埋め込む方法**を疑問に思ったことはありませんか？ あなただけではありません。生成された Markdown に画像そのものではなく壊れた画像リンクが含まれることで壁にぶつかる開発者は多いです。  
@@ -192,7 +188,6 @@ from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHa
 def convert_html_to_markdown_with_images(html
 ```
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -200,8 +195,3 @@ def convert_html_to_markdown_with_images(html
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /es/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir números de página con Aspose.HTML Java – Uso avanzado
 
 En el desarrollo web moderno, afinar la apariencia de la salida HTML puede marcar una gran diferencia en la legibilidad y el profesionalismo. **Con Aspose.HTML para Java puedes añadir fácilmente números de página, establecer márgenes y controlar el diseño del documento**—todo sin salir de Java. En esta guía recorreremos varios escenarios avanzados, desde personalizar los márgenes de página hasta monitorizar cambios en el DOM, manipular HTML5 Canvas, automatizar el llenado de formularios y ajustar los tamaños de página PDF/XPS.
@@ -113,7 +109,6 @@ R: No. Una única licencia de Aspose.HTML para Java cubre todos los formatos de 
 
 ## Uso avanzado de tutoriales de Aspose.HTML Java
 
-
 ### [Personalizar márgenes de página HTML con Aspose.HTML](./css-extensions-adding-title-page-number/)
 ### [Observador de mutación DOM con Aspose.HTML para Java](./dom-mutation-observer-observing-node-additions/)
 Aprende a usar un Observador de Mutación DOM en esta guía paso a paso. Monitorea y reacciona a los cambios del DOM de manera eficaz.
@@ -183,12 +178,6 @@ Aprende a crear un entorno sandbox para HTML en Java, paso a paso, y ejecuta con
 **Probado con:** Aspose.HTML para Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ### [Extraer HTML de MHTML – Guía completa de Java](./extract-html-from-mhtml-complete-java-guide/)
 Aprende a extraer contenido HTML a partir de archivos MHTML usando Aspose.HTML para Java, con ejemplos paso a paso.
 
@@ -198,12 +187,6 @@ Aprende a extraer contenido HTML a partir de archivos MHTML usando Aspose.HTML p
 **Probado con:** Aspose.HTML para Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ### [Ejecutar JavaScript en Java – Guía completa para ejecutar JS desde Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 
 ---
@@ -211,12 +194,6 @@ Aprende a extraer contenido HTML a partir de archivos MHTML usando Aspose.HTML p
 **Última actualización:** 2025-11-29  
 **Probado con:** Aspose.HTML para Java 24.11  
 **Autor:** Aspose  
-
-
-
-
-
-
 
 ### [Cómo usar Sandbox para HTML a PDF Java – Guía paso a paso](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Aprende a utilizar el entorno Sandbox de Aspose.HTML para convertir HTML a PDF en Java con una guía paso a paso.
@@ -231,10 +208,3 @@ Aprende a ejecutar código JavaScript dentro de aplicaciones Java mediante Aspos
 **Última actualización:** 2025-11-29  
 **Probado con:** Aspose.HTML para Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

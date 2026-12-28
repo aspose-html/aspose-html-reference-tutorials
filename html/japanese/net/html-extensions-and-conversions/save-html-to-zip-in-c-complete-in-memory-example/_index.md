@@ -22,10 +22,6 @@ title: C#でHTMLをZIPに保存 – 完全インメモリ例
 url: /ja/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP に保存する C# – 完全インメモリ例
 
 Ever needed to **save HTML to ZIP** but weren’t sure how to keep everything in memory? You’re not alone. Many developers hit this roadblock when they want to bundle a generated HTML page together with its assets without touching the disk until the very last moment.  
@@ -251,8 +247,3 @@ Happy coding, and may your archives always be zip‑tastic!
 ![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="save html to zip diagram"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

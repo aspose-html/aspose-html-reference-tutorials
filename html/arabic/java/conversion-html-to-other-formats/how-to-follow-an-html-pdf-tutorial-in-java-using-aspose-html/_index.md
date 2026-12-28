@@ -36,10 +36,6 @@ title: كيفية متابعة درس HTML PDF في جافا باستخدام 
 url: /ar/java/conversion-html-to-other-formats/how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل HTML PDF: تحويل HTML إلى PDF في Java باستخدام Aspose.HTML
 
 هل تبحث عن **html pdf tutorial** يعمل في Java؟ يوضح لك هذا الدليل كيفية **convert html to pdf** باستخدام مكتبة Aspose.HTML باستدعاء API واحد. في نهاية الدرس ستتمكن من **generate pdf from html** ملفات برمجياً، دون الحاجة إلى أداة تحويل منفصلة.
@@ -245,8 +241,3 @@ if (pdfFile.exists() && pdfFile.length() > 0) {
 
 - [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

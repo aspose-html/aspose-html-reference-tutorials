@@ -44,10 +44,6 @@ title: Aspose.HTML로 HTML을 AVIF로 변환 – 완전한 Java 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-avif-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용한 HTML을 AVIF로 변환 – 완전한 Java 가이드
 
 명령줄 도구나 생소한 라이브러리와 씨름하지 않고 **HTML을 AVIF로 변환**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 이 가이드에서는 강력한 Aspose.HTML for Java API를 사용해 **HTML을 AVIF로 변환**하는 정확한 단계를 살펴보고, **aspose html convert image** 작업에 대해서도 다룹니다.
@@ -218,8 +214,3 @@ for (File html : htmlFiles) {
 - [Convert HTML to WebP – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

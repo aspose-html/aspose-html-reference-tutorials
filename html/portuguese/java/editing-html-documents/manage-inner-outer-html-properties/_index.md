@@ -57,10 +57,6 @@ url: /pt/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para String usando Aspose.HTML para Java
 
 ## Introdução
@@ -189,18 +185,11 @@ A: Use `document.save("output.pdf")` ou `document.save("output.png")` para conve
 ## Conclusão
 Você aprendeu como **converter HTML para string**, gerenciar HTML interno com `setInnerHTML` e recuperar HTML externo usando `getOuterHTML` no Aspose.HTML para Java. Essas capacidades permitem criar conteúdo web dinâmico, gerar e‑mails ou pré‑processar HTML antes do armazenamento — tudo programaticamente e de forma eficiente. Em seguida, explore os recursos de conversão da biblioteca para transformar seu HTML em PDFs, imagens ou até documentos Word com uma única chamada de API.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Documentos HTML a partir de String em Aspose.HTML para Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Editando Documentos HTML em Aspose.HTML para Java](/html/java/editing-html-documents/)
 - [Converter HTML para PDF em Java Guia Passo a Passo com Tamanho de Página](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

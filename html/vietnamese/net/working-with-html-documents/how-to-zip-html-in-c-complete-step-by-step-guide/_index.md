@@ -24,10 +24,6 @@ title: Cách nén HTML trong C# – Hướng dẫn chi tiết từng bước
 url: /vi/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách zip html trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **cách zip html** các tệp để có thể đóng gói một trang cùng với CSS, hình ảnh và script thành một gói duy nhất chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản triển khai web, bạn muốn một bundle di động mà đồng nghiệp có thể sao chép vào một thư mục và mở ngay lập tức. Tin tốt là chỉ với vài dòng C# và thư viện Aspose.HTML, bạn có thể **save html with css**, nhúng hình ảnh, và **create zip archive c#** mà không cần thư mục tạm.
@@ -263,8 +259,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đóng gói nhiều trang H
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận với các tùy chỉnh của bạn, hoặc khám phá tài liệu Aspose.HTML để biết các kịch bản nâng cao như chuyển đổi PDF hoặc render HTML thành hình ảnh. Chúc lập trình vui vẻ!
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="minh hoạ cách zip html"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

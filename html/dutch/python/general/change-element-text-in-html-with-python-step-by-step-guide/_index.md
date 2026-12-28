@@ -51,10 +51,6 @@ title: Elementtekst wijzigen in HTML met Python – stapsgewijze handleiding
 url: /nl/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementtekst wijzigen in HTML met Python – stapsgewijze gids
 
 Als je **elementtekst wilt wijzigen** in een HTML‑document, laat deze gids je precies zien hoe je dat doet met Python. Of je nu een verouderde `<title>`‑tag repareert of een ander element bijwerkt, je leert om **HTML‑bestand te laden**, de tekst te wijzigen, en **HTML‑titel bij te werken** (of elk ander element) op een veilige manier.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

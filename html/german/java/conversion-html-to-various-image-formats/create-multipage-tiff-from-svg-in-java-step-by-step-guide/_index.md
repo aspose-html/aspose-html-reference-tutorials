@@ -23,10 +23,6 @@ title: Mehrseitiges TIFF aus SVG in Java erstellen – Schritt‑für‑Schritt�
 url: /de/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von mehrseitigem TIFF aus SVG in Java – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal **mehrseitiges TIFF** aus einem SVG erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen genau auf dieses Problem, wenn sie ein druckfähiges, verlustfreies Dokument benötigen, das sich über mehrere Seiten erstreckt. In diesem Leitfaden gehen wir eine komplette, sofort ausführbare Lösung durch, die zeigt, **wie man SVG in TIFF konvertiert**, das SVG‑Dokument in Java lädt und die Ausgabe konfiguriert, sodass Sie **mehrseitige TIFF**‑Dateien mit LZW‑Kompression erzeugen können.
@@ -161,8 +157,3 @@ Wir haben Ihnen gezeigt, wie Sie **mehrseitiges TIFF** aus einem SVG mit Java un
 Bereit für die nächste Herausforderung? Versuchen Sie, einen Ordner voller SVGs in ein einziges mehrseitiges TIFF zu konvertieren, experimentieren Sie mit verschiedenen Kompressionsschemata oder erkunden Sie die PDF‑Ausgabe, indem Sie `TiffConversionOptions` durch `PdfConversionOptions` ersetzen. Die gleichen Prinzipien gelten, sodass Sie dieses Muster leicht auf andere Formate ausweiten können.
 
 Haben Sie Fragen oder sind Sie auf einen ungewöhnlichen SVG‑Edge‑Case gestoßen? Hinterlassen Sie einen Kommentar unten – und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

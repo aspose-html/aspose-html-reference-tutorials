@@ -21,10 +21,6 @@ title: รวมการทำตัวหนาและตัวเอีย�
 url: /th/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมตัวหนาและตัวเอียงใน HTML ด้วย C# – คู่มือฉบับเต็ม
 
 เคยต้องการ **combine bold and italic** ในส่วนของ HTML แต่ไม่แน่ใจว่าจะทำอย่างไรในเชิงโปรแกรม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องสร้างอีเมลหรือรายงานแบบไดนามิก ข่าวดีคือด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.HTML คุณสามารถใช้สไตล์ฟอนต์ที่เป็นตัวหนาและตัวเอียงรวมกันกับเอกสารใดก็ได้และจากนั้น **save modified HTML** เพื่อใช้ในภายหลัง.
@@ -190,8 +186,3 @@ class Program
 ต่อไปคุณจะทำอะไร? ลองทดลองกับค่า `WebFontStyle` อื่น ๆ เช่น `Underline`, `StrikeThrough` หรือแม้แต่คลาส CSS ที่กำหนดเอง เพื่อขยายเครื่องมือสไตล์ของคุณ คุณอาจสำรวจการจัดการรูปภาพหรือฟีเจอร์การแปลง PDF ของ Aspose.HTML เพื่อแปลงเอกสารที่มีสไตล์เดียวกันเป็น PDF ได้ทันที
 
 มีคำถามหรือกรณีขอบที่ซับซ้อน? ฝากคอมเมนต์ด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

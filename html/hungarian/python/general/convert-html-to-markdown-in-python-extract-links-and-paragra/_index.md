@@ -64,10 +64,6 @@ title: HTML konvertálása Markdown-re Pythonban – linkek és bekezdések egys
 url: /hu/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown formátumba Pythonban – linkek és bekezdések egyszerű kinyerése
 
 Ha **HTML-t Markdown formátumba** kell konvertálnod, miközben csak a hasznos részeket tartod meg, ez az útmutató megmutatja, hogyan teheted ezt néhány Python sorral. Akár blogbejegyzéseket gyűjtesz, dokumentációt archiválsz, vagy e‑mail tartalmakat tisztítasz, megtanulod, hogyan lehet megbízhatóan linkeket kinyerni a HTML‑ből és a HTML‑t Markdown‑ként menteni.
@@ -260,8 +256,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

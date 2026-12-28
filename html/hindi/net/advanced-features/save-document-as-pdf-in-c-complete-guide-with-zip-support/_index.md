@@ -23,10 +23,6 @@ title: C# में दस्तावेज़ को PDF के रूप म�
 url: /hi/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में दस्तावेज़ को PDF के रूप में सहेजें – ज़िप समर्थन के साथ पूर्ण गाइड
 
 क्या आपको कभी **save document as pdf** C# एप्लिकेशन से करना पड़ा है लेकिन आप नहीं जानते थे कि कौन‑सी क्लासेज़ को जोड़ना है? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं कि इन‑मेमोरी डेटा को एक उचित PDF फ़ाइल में कैसे बदला जाए और कभी‑कभी उस फ़ाइल को सीधे एक ZIP आर्काइव में कैसे रखा जाए।
@@ -285,8 +281,3 @@ namespace PdfZipDemo
 **अपेक्षित परिणाम:**  
 - `output.pdf` में अभिवादन टेक्स्ट वाला एक पेज होता है।  
 - `output.zip` में `Report.pdf` होता है, जो वही अभिवादन दिखाता है लेकिन
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

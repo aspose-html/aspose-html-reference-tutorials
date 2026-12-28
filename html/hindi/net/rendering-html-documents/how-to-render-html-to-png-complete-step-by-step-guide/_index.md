@@ -23,10 +23,6 @@ title: HTML को PNG में रेंडर कैसे करें – �
 url: /hi/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 यदि आप **how to render html** को किसी इमेज में बदलने की तलाश में हैं, तो आप सही जगह पर आए हैं। चाहे आपको थंबनेल के लिए **convert webpage to image** की आवश्यकता हो, पेज को PNG के रूप में आर्काइव करना हो, या तुरंत सोशल‑मीडिया प्रीव्यू जनरेट करना हो, सही लाइब्रेरी के साथ यह प्रक्रिया आश्चर्यजनक रूप से सरल हो सकती है।
@@ -219,8 +215,3 @@ public IActionResult RenderHtml(string url)
 अपने स्वयं के URL के साथ इसे आज़माएँ, विभिन्न डाइमेंशन के साथ प्रयोग करें, और शायद अपने प्रोडक्ट कैटलॉग के लिए थंबनेल जेनरेशन को ऑटोमेट करें। एक बार जब आप **render html to png** की बुनियादें समझ लेते हैं, तो संभावनाएँ असीमित हैं।
 
 *Ready to level up?* NuGet पैकेज प्राप्त करें, कोड को अपने प्रोजेक्ट में डालें, और आज ही वेबपेज को इमेज में बदलना शुरू करें। यदि कोई समस्या आती है, तो टिप्पणी छोड़ने में संकोच न करें—हैप्पी रेंडरिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 27
 url: /th/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างและการจัดการเอกสาร HTML ใน Aspose.HTML สำหรับ Java
 
 ## การแนะนำ
@@ -108,11 +102,6 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 ### [วนซ้ำ NodeList ใน Java – อ่าน HTML และดึงค่า src ของรูปภาพ](./iterate-nodelist-java-read-html-get-image-src/)
 เรียนรู้วิธีวนซ้ำ NodeList ใน Java เพื่ออ่าน HTML และดึงค่า src ของรูปภาพด้วย Aspose.HTML
 
-
-
-
-
-
 ### [วิธีแปลงเทมเพลตเป็น HTML ด้วยเครื่องมือเทมเพลต Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
 เรียนรู้วิธีใช้เครื่องมือเทมเพลต Java เพื่อแปลงเทมเพลตเป็นไฟล์ HTML อย่างง่าย
 ### [วิธีผูกข้อมูลกับตาราง HTML แบบไดนามิกที่มีคอลัมน์ชื่อและนามสกุล](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
@@ -202,9 +191,3 @@ Aspose.HTML สำหรับ Java นำเสนอชุดเครื่�
 
 ### [บทเรียน Java XPath: ดึงค่า src ของรูปภาพจากไฟล์ HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 บทเรียน Java XPath แสดงวิธีอ่านไฟล์ HTML ด้วย Java, โหลดเอกสาร HTML ด้วย Java, และดึงค่า src ของรูปภาพด้วย Java โดยใช้ XPath. ตัวอย่างที่สมบูรณ์และสามารถรันได้รวมอยู่ด้วย.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

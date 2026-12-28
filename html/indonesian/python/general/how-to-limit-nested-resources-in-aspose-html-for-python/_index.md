@@ -51,10 +51,6 @@ title: Cara membatasi sumber daya bersarang di Aspose.HTML untuk Python
 url: /id/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi sumber daya bersarang di Aspose.HTML untuk Python
 
 Jika Anda perlu **membatasi sumber daya bersarang** saat memuat dokumen HTML dengan Aspose.HTML, panduan ini menunjukkan secara tepat cara melakukannya. Mengontrol kedalaman penanganan sumber daya juga **mencegah rekursi tak terbatas** ketika sebuah halaman merujuk dirinya sendiri melalui CSS, skrip, atau gambar.
@@ -227,17 +223,10 @@ Silakan bereksperimen dengan nilai kedalaman yang berbeda dan bagikan temuan And
 
 ![Diagram yang menggambarkan pengaturan limit nested resources di Aspose.HTML](limit_nested_resources.png "diagram limit nested resources")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

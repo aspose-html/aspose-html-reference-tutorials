@@ -46,10 +46,6 @@ title: Öppna länkar i ny flik – Komplett guide till att uppdatera HTML-ankar
 url: /sv/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna länkar i ny flik – Komplett guide för att uppdatera HTML-ankare
 
 Har du någonsin behövt **öppna länkar i ny flik** på en statisk HTML‑sida men var osäker på var du ska börja? Du är inte ensam. Många utvecklare stöter på detta problem när de rensar upp äldre webbplatser eller lägger till tillgänglighetstillägg. I den här tutorialen går vi igenom en praktisk lösning som **lägger till target blank**, **ändrar länkmål**, och säkert **sparar modifierad html**—allt med några rader Python.
@@ -265,8 +261,3 @@ Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

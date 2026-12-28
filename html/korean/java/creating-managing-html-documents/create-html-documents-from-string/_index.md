@@ -13,10 +13,6 @@ url: /ko/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 코드에서 HTML 생성 및 저장
 
 ## 소개
@@ -125,10 +121,3 @@ A: `HTMLDocument`는 `AutoCloseable`을 구현하므로 try‑with‑resources �
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

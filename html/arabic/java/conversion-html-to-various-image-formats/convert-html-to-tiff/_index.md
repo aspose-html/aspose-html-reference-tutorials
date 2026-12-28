@@ -52,10 +52,6 @@ title: HTML إلى صورة Java – تحويل HTML إلى TIFF باستخدا�
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML إلى صورة Java – تحويل HTML إلى TIFF باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **html to image java**، فأنت في المكان الصحيح. في هذا الدرس سنستعرض تحويل ملف HTML إلى صورة TIFF عالية الجودة باستخدام Aspose.HTML for Java. نفس النهج يعمل مع PNG و JPEG و BMP وغيرها من صيغ الرسوم النقطية، مما يمنحك حلاً مرنًا يمكنك إعادة استخدامه عبر محركات التقارير، أنظمة الأرشفة، أو مولدات الصور المصغرة. سترى لماذا هذه المكتبة تقدم نتائج دقيقة على مستوى البكسل وكيفية دمجها في أي مشروع Java.
@@ -174,14 +170,8 @@ A5: يدعم Aspose.HTML for Java بالكامل HTML5، بالإضافة إلى
 **تم الاختبار مع:** Aspose.HTML for Java (latest)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل HTML إلى PNG باستخدام Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [تحويل Html إلى Webp دليل Java كامل مع Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [تحويل HTML إلى PNG باستخدام معالجات رسائل Aspose.HTML في Java](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

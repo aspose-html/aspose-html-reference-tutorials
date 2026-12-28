@@ -47,10 +47,6 @@ title: JavaScript'i sandbox'a alma – Tam Aspose.HTML rehberi
 url: /tr/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript'i sandbox'lamak – tam Aspose.HTML rehberi
 
 Sisteminizde kötü niyetli betiklerin delik açmasını önlemek için **JavaScript'i nasıl sandbox'layacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok web‑otomasyon veya HTML‑işleme hattında bir sayfanın kendi betiklerini çalıştırmasına izin vermeniz gerekir, ancak bu betiklerin sınırlı kalmasını da sağlamalısınız—ağ çağrıları olmamalı, sonsuz döngüler olmamalı ve ekran boyutu sürprizleri olmamalı. Bu öğretici tam da bunu gösteriyor ve ayrıca **sandbox içinde JavaScript'i nasıl çalıştıracağınız** sorusuna da Aspose.HTML kütüphanesini Java için kullanarak yanıt veriyor.
@@ -248,8 +244,3 @@ Sonraki adımlar? Sandbox‑işlenmiş HTML'i Aspose.PDF ile PDF'e dönüştürm
 - [Java'da HTML için Sandbox Oluşturma Adım Adım Kılavuzu](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Java'da Script Çalıştırmayı Etkinleştirme – Tam Aspose HTML Rehberi](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java'da JavaScript Çalıştırma – Tam Kılavuz](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

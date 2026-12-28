@@ -55,10 +55,6 @@ title: C#에서 HTML 파일을 PDF로 변환하는 방법 – 단계별 가이�
 url: /ko/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 파일을 PDF로 변환하는 방법 – 완전한 프로그래밍 워크스루
 
 C#를 사용하여 **HTML 파일을 PDF로 변환하는 방법**을 고민해 본 적 있나요? 혼자만 그런 것이 아닙니다. 보고서 생성기, 청구서 엔진, 혹은 정적 사이트 내보내기를 만들고 있든, HTML을 깔끔한 PDF로 변환하는 것은 자주 요구되는 작업입니다.
@@ -301,7 +297,6 @@ class Program
                 BaseUri = new Uri(sourceFolder + Path.DirectorySeparatorChar),
 ```
 
-
 ## 다음에 배워야 할 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -309,8 +304,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.HTML를 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML를 사용한 .NET에서 EPUB을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Aspose.HTML를 사용한 .NET에서 SVG를 PDF로 변환](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

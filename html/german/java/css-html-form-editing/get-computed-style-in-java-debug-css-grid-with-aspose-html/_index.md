@@ -65,10 +65,6 @@ title: Berechneten Stil in Java abrufen – CSS‑Grid mit Aspose.HTML debuggen
 url: /de/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ermitteln des berechneten Stils in Java – CSS‑Grid debuggen mit Aspose.HTML
 
 Haben Sie jemals die **get computed style** eines CSS‑Grid‑Elements ermitteln müssen, während Sie ein Layout debuggen? Das ist ein häufiges Problem — besonders wenn die Entwickler‑Tools des Browsers für automatisierte Prüfungen nicht ausreichen. In diesem Tutorial führen wir Sie durch das Laden eines HTML‑Dokuments, das Abrufen eines Elements anhand seiner ID und schließlich das Anzeigen der Grid‑Linien, Lücken und Positionen direkt in Ihrer Konsole.
@@ -275,8 +271,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man CSS hinzufügt – Inline‑CSS zu HTML‑Dokumenten in Aspose.HTML für Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Wie man CSS bearbeitet – Fortgeschrittene externe CSS‑Bearbeitung mit Aspose.HTML für Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

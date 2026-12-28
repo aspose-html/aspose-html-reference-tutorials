@@ -32,10 +32,6 @@ title: How to parse HTML in Python using CSS selectors
 url: /python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to parse HTML in Python using CSS selectors
 
 If you need to **how to parse html** in a Python script, this guide shows you exactly that. You’ll learn how to load an HTML document, how to use selector syntax to find elements, and how to extract hyperlinks from html without writing a custom parser.
@@ -209,17 +205,10 @@ Next steps you might explore include:
 
 Happy parsing, and feel free to experiment with different selectors to unlock the full power of CSS‑based HTML queries in Python!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

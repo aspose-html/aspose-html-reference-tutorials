@@ -62,10 +62,6 @@ tags:
 title: "Jak volat Java z JavaScriptu, asynchronní fetch a JS engine"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak volat Java z JavaScriptu pomocí async fetch a JS engine
 
 V tomto tutoriálu objevíte **jak volat Java z JavaScriptu** pomocí Aspose.HTML, spustíte asynchronní JavaScript s moderním **fetch API** a získáte JSON data zpět do Javy. Příklad běží kompletně uvnitř HTML dokumentu podporovaného Javou – není potřeba žádný externí webový server ani další knihovny. Na konci budete mít připravený úryvek k okamžitému spuštění, který ukazuje čistý most mezi Javou a JavaScriptem, ideální pro server‑side rendering nebo vlastní skriptovací scénáře.
@@ -310,9 +306,3 @@ Klidně změňte URL endpointu, přidejte další callbacky nebo spusťte někol
 - [Volání Java z JavaScriptu – přidání host objektu a spuštění JavaScriptu](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Jak spustit JavaScript v Javě – kompletní průvodce](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Povolení spouštění skriptů v Javě – kompletní průvodce Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

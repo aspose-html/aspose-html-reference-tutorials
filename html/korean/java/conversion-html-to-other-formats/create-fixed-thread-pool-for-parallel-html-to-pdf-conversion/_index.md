@@ -23,10 +23,6 @@ title: HTML을 PDF로 병렬 변환하기 위한 고정 스레드 풀 생성
 url: /ko/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 병렬 HTML to PDF 변환을 위한 고정 스레드 풀 생성
 
 CPU를 과부하 시키지 않고 **create fixed thread pool**을 사용해 *convert HTML to PDF* 할 수 있는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 **process multiple files**를 빠르게 해야 할 때 벽에 부딪히곤 합니다. 좋은 소식은 Java의 `ExecutorService`가 특히 Aspose.HTML과 함께 사용할 때 매우 간편하게 만들어 준다는 것입니다. 이 튜토리얼에서는 고정 스레드 풀을 설정하고, 각 HTML 파일을 로드하며, **add paragraph HTML**을 추가해 처리 과정을 표시하고, 마지막으로 **save HTML as PDF**하는 과정을 단계별로 살펴보겠습니다. 끝까지 읽으면 어느 Java 프로젝트에든 바로 넣어 사용할 수 있는 완전한 프로덕션‑레디 예제를 얻게 될 것입니다.
@@ -206,8 +202,3 @@ Java에서 **create fixed thread pool**을 만드는 방법을 보여준 뒤, �
 다음 단계가 준비되셨나요? 변환 전에 CSS 스타일시트를 추가해 보거나 `ForkJoinPool`과 같은 다른 스레드 풀 전략을 실험해 보세요. 여기서 만든 기반은 HTML 문서를 빠르게 처리해야 하는 모든 배치 작업에 유용하게 활용될 것입니다.
 
 이 가이드가 도움이 되었다면 별점을 주시고, 팀원과 공유하거나 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

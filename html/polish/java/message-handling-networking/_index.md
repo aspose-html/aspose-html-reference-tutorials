@@ -7,10 +7,6 @@ weight: 25
 url: /pl/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa wiadomości i sieciowanie w Aspose.HTML dla Java
 
 ## Wstęp
@@ -61,10 +57,3 @@ Dowiedz się, jak ustawić nagłówek autoryzacji w Javie, aby pobierać i wyśw
 Dowiedz się, jak ustawić własny user‑agent przy ładowaniu stron w trybie piaskownicy przy użyciu Aspose.HTML dla Java.
 ### [Pobieranie danych API w Javie przy użyciu Aspose.HTML – Kompletny przewodnik](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Dowiedz się, jak pobierać dane z API w Javie przy użyciu Aspose.HTML, krok po kroku, aby wzbogacić aplikacje o dynamiczne treści.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

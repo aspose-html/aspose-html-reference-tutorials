@@ -65,10 +65,6 @@ title: Obtener estilo computado en Java – Depurar CSS Grid con Aspose.HTML
 url: /es/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener estilo computado en Java – Depurar CSS Grid con Aspose.HTML
 
 ¿Alguna vez necesitaste **obtener estilo computado** de un elemento CSS Grid mientras depuras un diseño? Es un punto doloroso común, especialmente cuando las herramientas de desarrollo del navegador no son suficientes para verificaciones automatizadas. En este tutorial recorreremos la carga de un documento HTML, la obtención de un elemento por su ID y, finalmente, la visualización de las líneas de la cuadrícula, los espacios y las posiciones directamente en tu consola.
@@ -275,8 +271,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo editar el árbol del documento HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

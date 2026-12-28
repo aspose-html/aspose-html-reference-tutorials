@@ -47,10 +47,6 @@ title: java load html file – select element by class – دليل شامل
 url: /ar/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java تحميل ملف html – اختيار عنصر حسب الفئة – دليل شامل
 
 إذا احتجت يومًا إلى **java load html file** ثم اختيار عنصر محدد حسب فئته في CSS، فأنت في المكان الصحيح. سواء كنت تبني أداة استخراج ويب، أو اختبار UI تلقائي، أو أداة تحليل محتوى، فإن Aspose.HTML يتيح لك تنفيذ هذه المهام ببضع أسطر من Java فقط. في هذا الدليل سنستعرض تحميل مستند HTML، استعلام DOM، استرجاع النمط المحسوب، وقراءة أي خاصية CSS تهمك—مثل `font-size` أو `color`. في النهاية ستحصل على مثال مستقل جاهز للنسخ واللصق يعمل على Java 17+.
@@ -277,8 +273,6 @@ A: نعم. لا تعتمد Aspose.HTML على أي مكونات واجهة مس�
 
 ![مخطط يوضح التدفق: تحميل HTML → استعلام محدد → الحصول على النمط المحسوب → قراءة خاصية CSS (اختيار عنصر حسب الفئة)](image-placeholder.png "مخطط تدفق اختيار عنصر حسب الفئة")
 
-{{< blocks/products/products-backtop-button >}}
-
 **آخر تحديث:** 2026-06-09  
 **تم الاختبار مع:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **المؤلف:** Aspose
@@ -288,8 +282,3 @@ A: نعم. لا تعتمد Aspose.HTML على أي مكونات واجهة مس�
 - [اختيار عنصر حسب الفئة في Java دليل شامل](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [تحميل مستندات HTML من تدفق باستخدام Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

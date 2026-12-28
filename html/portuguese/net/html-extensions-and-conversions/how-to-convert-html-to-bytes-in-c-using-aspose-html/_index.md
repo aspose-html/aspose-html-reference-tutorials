@@ -54,10 +54,6 @@ title: Como converter HTML em bytes em C# usando Aspose.Html
 url: /pt/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter HTML em bytes em C# usando Aspose.Html
 
 Se você precisa **converter HTML em bytes** em uma aplicação .NET, este guia o conduz por todo o processo. Você verá como **salvar HTML como stream**, inserir um **custom resource handler**, e finalmente recuperar um array de bytes que pode armazenar, transmitir ou incorporar em outro lugar.
@@ -249,8 +245,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Manipulador de Recursos Personalizado em C# – Tutorial de Conversão de HTML para ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Como Salvar HTML em C# – Guia Completo Usando um Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Como Renderizar HTML – Guia Completo com Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

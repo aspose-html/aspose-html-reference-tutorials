@@ -52,10 +52,6 @@ title: 로컬 HTML 파일을 PDF로 변환 – 완전한 Java 가이드
 url: /ko/java/conversion-html-to-other-formats/convert-local-html-file-to-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로컬 HTML 파일을 PDF로 변환 – 완전한 Java 가이드
 
 Java 애플리케이션에서 **convert local HTML file to PDF**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 보고서 도구, 청구서 생성기 등을 만들거나 웹 페이지를 보관해야 할 때, 정적 HTML을 깔끔한 PDF로 변환하는 것은 흔한 요구사항입니다.  
@@ -222,8 +218,3 @@ Conversion completed: output.pdf
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML 환경 설정](/html/english/java/configuring-environment/)
 - [PDF 페이지 크기 설정 - Java에서 HTML을 PDF로 변환](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

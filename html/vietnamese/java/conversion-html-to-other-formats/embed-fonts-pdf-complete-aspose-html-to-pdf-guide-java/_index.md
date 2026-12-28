@@ -25,10 +25,6 @@ title: Nhúng phông chữ PDF – Hướng dẫn đầy đủ Aspose HTML sang 
 url: /vi/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – Hướng dẫn đầy đủ Aspose HTML sang PDF (Java)
 
 Bạn đã bao giờ cần **embed fonts pdf** để tài liệu của mình hiển thị giống hệt trên mọi thiết bị chưa? Bạn không phải là người duy nhất. Dù bạn đang gửi hợp đồng pháp lý, bảo tồn bản tin thiết kế nặng, hay lưu trữ báo cáo lâu dài, việc thiếu phông chữ là một cơn ác mộng.  
@@ -252,8 +248,3 @@ Chúng ta đã bao quát mọi thứ cần thiết để **embed fonts pdf** b�
 Hãy thử nghiệm, điều chỉnh mức tuân thủ, hoặc tích hợp đoạn mã vào dịch vụ tạo tài liệu lớn hơn. Khi đã thành thạo việc nhúng phông chữ và kiểm soát đầu ra PDF, khả năng của bạn sẽ không còn giới hạn.  
 
 Có câu hỏi hoặc trường hợp sử dụng thú vị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

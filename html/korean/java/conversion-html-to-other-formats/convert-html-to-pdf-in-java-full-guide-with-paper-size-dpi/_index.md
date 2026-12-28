@@ -72,10 +72,6 @@ title: Java에서 HTML‑to‑PDF 변환 시 PDF 용지 크기와 DPI 설정
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML‑to‑PDF 변환을 위한 PDF 용지 크기 및 DPI 설정
 
 Java 애플리케이션에서 **HTML을 PDF로 변환**하고 페이지 크기와 이미지 선명도를 정확히 제어하고 싶다면 이 문서가 바로 당신을 위한 것입니다. 청구 엔진, 보고서 마이크로서비스, 혹은 웹 대시보드의 인쇄 버전을 만들고 있든, PDF 용지 크기와 DPI를 설정하면 생성된 문서가 어떤 프린터에서도 의도한 대로 표시됩니다.
@@ -251,9 +247,3 @@ Java에서 **HTML을 PDF로 변환**하는 전체 흐름을 살펴보았으며, 
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML 환경 구성](/html/java/configuring-environment/)
 - [Java에서 HTML을 PDF로 변환 - 페이지 여백 설정](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML 사용](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

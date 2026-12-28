@@ -27,10 +27,6 @@ title: Lưu HTML dưới dạng PDF – Chuyển đổi hàng loạt song song b
 url: /vi/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu html thành pdf – Chuyển đổi hàng loạt song song bằng Fixed Thread Pool Java
 
 Bạn đã bao giờ cần **lưu html thành pdf** nhưng thấy cách tiếp cận single‑threaded chậm đến mức đau đầu chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi chuyển đổi hàng chục trang liên tiếp. Tin tốt là bạn có thể **chuyển đổi html sang pdf** song song, để CPU của bạn thực hiện công việc nặng trong khi bạn thưởng thức cà phê.
@@ -223,8 +219,3 @@ Bạn vừa học được cách **lưu html thành pdf** một cách hiệu qu�
 Bước tiếp theo? Hãy thử đưa chương trình một quét thư mục (`Files.list(Paths.get("YOUR_DIRECTORY"))`) để tự động phát hiện, hoặc thử nghiệm với `PdfSaveOptions` để điều chỉnh nén và siêu dữ liệu. Bạn cũng có thể tích hợp logic này vào một endpoint REST Spring Boot, biến dịch vụ của bạn thành một API HTML‑to‑PDF theo yêu cầu.
 
 Bạn có thể tự do chỉnh sửa mã, thêm logging, hoặc thay thế Aspose.HTML bằng thư viện khác—ý tưởng cốt lõi vẫn giống: lấy một tài liệu có thể tái sử dụng, chạy các chuyển đổi song song, và luôn dọn dẹp executor của bạn. Chúc lập trình vui vẻ, và tận hưởng tốc độ tăng lên!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

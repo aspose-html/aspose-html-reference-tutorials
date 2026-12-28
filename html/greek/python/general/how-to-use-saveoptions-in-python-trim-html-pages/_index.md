@@ -31,10 +31,6 @@ title: Πώς να χρησιμοποιήσετε το SaveOptions στην Pyth
 url: /el/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το SaveOptions σε Python – Κοπή Σελίδων HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το SaveOptions** για να μειώσετε ένα τεράστιο αρχείο HTML χωρίς να σπάσει κάτι; Δεν είστε μόνοι. Όταν φορτώνετε μια σελίδα που περιλαμβάνει δεκάδες ένθετους πόρους—σκεφτείτε CSS, JS ή ακόμη και άλλα αποσπάσματα HTML—το αποτέλεσμα μπορεί να εκτοξευθεί ανεξέλεγκτα.  
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

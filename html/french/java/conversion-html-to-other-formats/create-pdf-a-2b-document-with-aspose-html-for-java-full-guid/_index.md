@@ -46,10 +46,6 @@ title: Créer un document PDF/A‑2b avec Aspose HTML for Java – Guide complet
 url: /fr/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document PDF/A-2b avec Aspose HTML for Java – Guide complet
 
 Vous avez déjà eu besoin de **créer un document PDF/A-2b** à partir d’une facture HTML mais vous n’étiez pas sûr de la bibliothèque qui vous garantirait la conformité aux normes d’archivage ? Vous n’êtes pas seul. Dans de nombreuses industries réglementées—pensez à la finance, la santé ou le juridique—la conformité PDF/A‑2b n’est pas optionnelle ; c’est une exigence stricte.  
@@ -222,8 +218,6 @@ Si la sortie indique `PASS`, vous avez réussi à **créer un document pdf/a-2b*
 
 Voici le *unique* fichier Java que vous pouvez compiler et exécuter. Remplacez `YOUR_DIRECTORY` par un chemin absolu sur votre machine.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -231,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Créer un PDF à partir de HTML avec Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

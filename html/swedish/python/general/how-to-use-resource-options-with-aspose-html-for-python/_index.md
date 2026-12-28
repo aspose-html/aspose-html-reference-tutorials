@@ -66,10 +66,6 @@ title: Hur man använder resursalternativ med Aspose.HTML för Python
 url: /sv/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder resursalternativ med Aspose.HTML för Python
 
 Om du undrar **hur man använder resurs**‑hanteringsalternativ med Aspose.HTML för Python, ger den här handledningen dig en komplett, färdig‑att‑köra lösning. Du kommer att lära dig hur du konfigurerar `ResourceHandlingOptions`, begränsar det maximala hanteringsdjupet och laddar en stor HTML‑sida utan att tömma minnet.
@@ -242,8 +238,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

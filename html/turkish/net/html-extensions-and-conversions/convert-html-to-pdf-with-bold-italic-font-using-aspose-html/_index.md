@@ -58,10 +58,6 @@ title: Aspose.HTML kullanarak kalın‑italik yazı tipiyle HTML'yi PDF'ye dön�
 url: /tr/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Kullanarak Bold‑Italic Yazı Tipiyle HTML'yi PDF'ye Dönüştürme
 
 HTML'yi **PDF'ye dönüştürmeniz** ve çıktının kalın ve italik metni korumasını istiyorsanız, bu kılavuz Aspose.HTML ile bunu nasıl yapacağınızı tam olarak gösterir. *HTML'yi PDF olarak kaydetmeyi* öğrenecek ve görüntüler için yumuşak, metin için net bir render ayarları yapılandıracaksınız.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java'da HTML'yi PDF'ye Dönüştürme – Yazı Tipi Gömme ile Tam Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Java'da HTML'yi PDF'ye Dönüştürme – PDF Sayfa Boyutu, Çözünürlük Ayarlama ve HTML'yi Kaydet](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Aspose Kullanımı – Java'da HTML'yi Toplu Olarak PDF'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

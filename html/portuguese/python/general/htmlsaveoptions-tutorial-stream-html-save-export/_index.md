@@ -44,10 +44,6 @@ title: 'tutorial htmlsaveoptions: salvar e exportar HTML em fluxo'
 url: /pt/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial htmlsaveoptions – Salvar e Exportar HTML em Stream
 
 Já se perguntou como **htmlsaveoptions tutorial** pode lidar com arquivos HTML massivos sem estourar a memória? Você não está sozinho. Quando você precisa exportar HTML em modo streaming, a chamada usual `save()` pode falhar em páginas de gigabytes.  
@@ -242,17 +238,10 @@ Teste em seu próximo relatório grande, dump de site estático ou pipeline de w
 
 Feliz codificação! 🚀
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

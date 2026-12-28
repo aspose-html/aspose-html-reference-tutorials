@@ -23,10 +23,6 @@ title: Как использовать XPath в Java — читать HTML и и
 url: /ru/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать XPath в Java – чтение HTML и извлечение текста
 
 Когда‑то задавались вопросом **как использовать xpath**, когда нужно прочитать HTML‑файл в Java? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, пытаясь получить заголовки, подзаголовки или любой другой узел со страницы, сгенерированной в браузере. Хорошая новость: несколько строк кода позволяют выполнить запрос к DOM точно так же, как в браузере, и затем получить нужный текст.
@@ -200,8 +196,3 @@ Aspose.HTML автоматически игнорирует пространст
 Дальше вы можете изучить **xpath select element java** для более сложных запросов или комбинировать этот подход с **java extract element text** из нескольких узлов, чтобы построить мини‑краулер. Возможности безграничны, а написанный код станет надёжным строительным блоком.
 
 Есть вопросы по работе с атрибутами, пространствами имён или оптимизации производительности? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

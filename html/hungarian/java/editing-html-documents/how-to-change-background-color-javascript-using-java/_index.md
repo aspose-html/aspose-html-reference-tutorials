@@ -38,10 +38,6 @@ title: Hogyan változtassuk meg a háttérszínt JavaScript-ben Java használat�
 url: /hu/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a háttérszínt JavaScript‑ben Java használatával
 
 Ha egy meglévő HTML fájlban **change background color javascript**‑t szeretnél módosítani, teljesen Java‑ból megteheted böngésző megnyitása nélkül. Ez a tutorial bemutatja, hogyan **load html in java**, egy kis JavaScript kódrészletet hajts végre, majd **modify html with java**, hogy az oldal háttérszíne frissüljön.  
@@ -240,8 +236,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: รับ Computed Style ด้วย Java – ดึงสีพื้�
 url: /th/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับสไตล์ที่คำนวณแล้วใน Java – ดึงสีพื้นหลังจาก HTML
 
 เคยต้องการ **get computed style java** สำหรับองค์ประกอบเฉพาะแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อพยายามอ่านค่าของ CSS สุดท้ายที่เบราว์เซอร์จะนำไปใช้ ในบทแนะนำนี้เราจะอธิบายขั้นตอนการโหลดเอกสาร HTML ด้วย Java, ค้นหาองค์ประกอบเป้าหมาย, และใช้ Aspose.HTML เพื่อดึงสไตล์ที่คำนวณแล้วรวมถึงสีพื้นหลังที่หายาก
@@ -199,8 +195,3 @@ public class GetComputedStyleDemo {
 - ผสานกับ Selenium สำหรับการทดสอบ UI แบบ end‑to‑end ที่ตรวจสอบคุณสมบัติดูภาพ
 
 ขอบเขตไม่มีขีดจำกัด และรูปแบบยังคงเหมือนเดิม: โหลด, ค้นหา, คำนวณ, ดึงค่า ขอให้เขียนโค้ดสนุกและ CSS ของคุณทำงานตามที่คาดหวังเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

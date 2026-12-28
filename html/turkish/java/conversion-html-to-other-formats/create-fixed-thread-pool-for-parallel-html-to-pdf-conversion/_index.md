@@ -25,10 +25,6 @@ title: Paralel HTML'den PDF'ye Dönüştürme İçin Sabit İş Parçacığı Ha
 url: /tr/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paralel HTML'den PDF'ye Dönüşüm İçin Sabit İş Parçacığı Havuzu Oluşturma
 
 CPU'nuzu zorlamadan **sabit iş parçacığı havuzu** oluşturup *HTML'yi PDF'ye dönüştürmeyi* hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, **birden fazla dosyayı** hızlı bir şekilde işlemek zorunda kaldıklarında bir duvara çarpıyor. İyi haber şu ki, Java’nın `ExecutorService` bu işi çocuk oyuncağı haline getiriyor, özellikle Aspose.HTML ile birleştirildiğinde. Bu öğreticide sabit bir iş parçacığı havuzu kurmayı, her HTML dosyasını yüklemeyi, **add paragraph HTML** ile işleme işareti eklemeyi ve sonunda **save HTML as PDF** işlemini adım adım göstereceğiz. Sonunda, herhangi bir Java projesine ekleyebileceğiniz tam, üretim‑hazır bir örnek elde edeceksiniz.
@@ -208,8 +204,3 @@ Java’da **create fixed thread pool** oluşturmayı, ardından **convert HTML t
 Bir sonraki adıma hazır mısınız? Dönüşümden önce bir CSS stil sayfası eklemeyi deneyin ya da `ForkJoinPool` gibi farklı iş parçacığı‑havuzu stratejileriyle oynayın. Burada inşa ettiğiniz temel, HTML belgelerini hızlıca işleyen herhangi bir toplu‑işleme görevi için size hizmet edecektir.
 
 Bu rehberi faydalı bulduysanız, bir yıldız verin, ekip arkadaşlarınızla paylaşın ya da kendi ayarlamalarınızı yorum olarak bırakın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Konwertuj SVG na PNG w Pythonie – Przewodnik po eksporcie w wysokiej ro
 url: /pl/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie SVG do PNG w Pythonie – Przewodnik po Eksportowaniu w Wysokiej Rozdzielczości
 
 Zastanawiałeś się kiedyś, jak **przekonwertować SVG na PNG** bez utraty ostrej jakości wektorów? Nie jesteś jedyny — projektanci, analitycy danych i programiści webowi często napotykają ten problem, gdy potrzebują idealnie dopasowanego obrazu rastrowego do raportów, pulpitów nawigacyjnych lub druku.  
@@ -243,14 +239,8 @@ Gotowy na kolejny wyzwanie? Spróbuj zintegrować ten skrypt z endpointem Flask,
 
 Szczęśliwego rasteryzowania i śmiało zostaw komentarz, jeśli napotkasz problemy! 🚀
 
-
 ## Powiązane tutoriale
 
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

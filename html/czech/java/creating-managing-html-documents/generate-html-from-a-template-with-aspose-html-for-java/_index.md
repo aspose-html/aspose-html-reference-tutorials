@@ -36,10 +36,6 @@ title: Generovat HTML ze šablony pomocí Aspose.HTML pro Javu
 url: /cs/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generovat HTML ze šablony pomocí Aspose.HTML pro Java
 
 Pokud potřebujete **generovat HTML ze šablony** v Java aplikaci, tento návod vám přesně ukáže, jak na to. Uvidíte, jak **převést šablonu na HTML** načtením XML nebo JSON dat, vyplněním zástupných znaků a uložením finálního souboru — vše pomocí Aspose.HTML pro Java.
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nové HTML dokumenty pomocí Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

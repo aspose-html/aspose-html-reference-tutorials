@@ -21,10 +21,6 @@ title: 在 Java 中提取 HTML – 提取文字並標示關鍵字
 url: /zh-hant/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中提取 HTML – 提取文字與標示關鍵字
 
 有沒有想過 **如何提取 html** 從龐大的檔案而不讓自己抓狂？你並非唯一有此困擾的人。當你需要從特定頁面抽取純文字、標記每一次出現的詞彙，然後儲存帶有標示的版本時，整個流程可能會像在玩刀子般危險。  
@@ -187,8 +183,3 @@ public class TextDemo {
 我們剛剛介紹了使用 Aspose.HTML for Java **如何提取 html**，示範了 **從 html 提取文字**，展示了 **在 html 中標示關鍵字** 的乾淨做法，並說明了 **如何搜尋 html** 以找出任何你關心的詞彙。完整範例將所有步驟結合，讓你可以立即複製、貼上並執行。
 
 下一步？嘗試更換紅色的…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

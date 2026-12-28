@@ -67,10 +67,6 @@ title: 如何設定 Aspose 授權 – 完整 Python 指南
 url: /zh-hant/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 Aspose 授權 – 完整 Python 指南
 
 有沒有想過 **如何為你的 Python 專案設定 Aspose 授權**，而不會受到評估限制？你並不是唯一遇到這個問題的人。許多開發者在看到第一條評估訊息時卡住，而解決方法其實相當簡單，只要掌握正確步驟即可。
@@ -194,8 +190,3 @@ A: 每個產品都有各自的環境變數（`ASPOSE_PDF_LICENSE_PATH`、`ASPOSE
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

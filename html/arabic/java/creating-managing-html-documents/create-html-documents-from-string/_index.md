@@ -13,10 +13,6 @@ url: /ar/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من الكود باستخدام Aspose.HTML للـ Java وحفظه
 
 ## مقدمة
@@ -123,10 +119,3 @@ A: تُنفّذ `HTMLDocument` الواجهة `AutoCloseable`، لذا يمكن�
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.HTML for Java 23.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

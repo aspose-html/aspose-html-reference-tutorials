@@ -54,10 +54,6 @@ title: HTML konvertálása ZIP-re az Aspose.HTML segítségével – Teljes C# �
 url: /hu/net/html-extensions-and-conversions/convert-html-to-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása ZIP-be az Aspose.HTML segítségével – Teljes C# útmutató
 
 Valaha szükséged volt **HTML konvertálására ZIP-be**, de nem tudtad, hogyan tartsd együtt a hivatkozott képeket? Nem vagy egyedül. Sok web‑dokumentum átalakítási esetben van egy HTML részlet, amely képekre, szkriptekre vagy stílusokra hivatkozik, és egyetlen archívumra van szükséged, amelyet szállíthatsz vagy tárolhatsz.  
@@ -339,8 +335,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan menthetünk HTML-t C#‑ben – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML létrehozása karakterláncból C#‑ben – Egyedi erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [ZIP fájl olvasása Java‑ban – Aspose.HTML üzenetkezelő oktatóanyag](/html/english/java/handling-zip-files/zip-archive-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

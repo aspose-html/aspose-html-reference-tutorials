@@ -32,10 +32,6 @@ title: Buat Dokumen HTML di C# – Panduan Pemrograman Lengkap
 url: /id/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen HTML di C# – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **create html document** di C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebuntuan itu ketika pertama kali mencoba memanipulasi HTML di sisi server. Dalam panduan ini kami akan menjelaskan cara **load html string**, menemukan sebuah node dengan **get element by id**, dan kemudian **set font style** atau **modify paragraph style** tanpa harus menggunakan mesin peramban yang berat.
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengkap](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีอ่าน CSS ใน Java – คู่มือฉบั�
 url: /th/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน css ใน Java – คู่มือฉบับสมบูรณ์กับ Aspose.HTML
 
 เคยสงสัย **how to read css** จากเอกสาร HTML ขณะเขียนโค้ด Java หรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องได้ค่าที่แสดงผลจริงของสไตล์—เช่นสีที่แน่นอนของย่อหน้า—แทนที่จะเป็นข้อความดิบของไฟล์สไตล์ชีต  
@@ -195,8 +191,3 @@ Computed color: rgb(255, 102, 0)
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองสกัดคุณสมบัติอื่น ๆ เช่น `font-size`, หรือทดลองใช้ตัวเลือกหลายตัวเพื่อสร้างเครื่องมือ audit สไตล์แบบเต็ม. คุณยังสามารถผสานวิธีนี้กับการสร้าง PDF, การจับภาพหน้าจอ, หรือการทดสอบ UI อัตโนมัติ — ทุกสถานการณ์ที่ค่า CSS ที่ *จริง* แสดงผลมีความสำคัญ  
 
 มีคำถามหรือกรณีการใช้งานอื่น? แสดงความคิดเห็นด้านล่าง, แล้วขอให้สนุกกับการเขียนโค้ด!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

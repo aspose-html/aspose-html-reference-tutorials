@@ -54,10 +54,6 @@ title: Konwersja HTML do PDF w Javie – Przewodnik równoległego przetwarzania
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do PDF w Javie – Przewodnik wsadowy równoległy
 
 Zastanawiałeś się kiedyś, jak **convert HTML to PDF in Java** bez obciążania procesora? Może masz folder pełen raportów, faktur lub stron marketingowych i potrzebujesz szybko przekształcić je w PDFy. Dobre wieści? Możesz **convert multiple HTML files to PDF** równolegle, oszczędzając minuty, które inaczej zajęłoby żmudne, jednowątkowe przetwarzanie.
@@ -278,8 +274,3 @@ A: Tak. Wystarczy dodać zależność do `module-info.java`, jeśli używasz sys
 
 **Q: Co zrobić, jeśli potrzebuję konwertować do innych formatów, np. PNG?**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

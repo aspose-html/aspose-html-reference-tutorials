@@ -23,10 +23,6 @@ title: HTML शीर्षक प्राप्त करें जावा �
 url: /hi/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML शीर्षक जावा प्राप्त करें – स्क्रीन चौड़ाई के साथ सैंडबॉक्स में पेज रेंडर करें
 
 क्या आपको कभी **get HTML title java** चाहिए था लेकिन नेटवर्क की अनपेक्षित समस्याओं या असंगत रेंडरिंग से बचने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स में पेज टाइटल वह पहला डेटा होता है जिसे आप एक्सेस करते हैं, फिर भी इसे भरोसेमंद तरीके से निकालना अक्सर सिरदर्द बन जाता है—विशेषकर जब पेज एक विशिष्ट व्यूपोर्ट साइज पर निर्भर करता हो।  
@@ -172,8 +168,3 @@ We’ve shown you how to **get HTML title java** reliably by creating a sandbox 
 Give it a spin, tweak the screen dimensions, and see how titles change across breakpoints. When you’re comfortable, extend the pattern to scrape meta descriptions, Open Graph tags, or even full DOM fragments. Happy coding, and may your titles always be accurate! 
 
 ![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Como consultar HTML em Java – Selecionar elementos, filtrar por atribut
 url: /pt/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como consultar HTML em Java – Guia Completo
 
 Já se perguntou **como consultar HTML** quando precisa extrair dados de uma página estática? Talvez você esteja criando uma ferramenta de monitoramento de preços ou raspando listagens de produtos para um catálogo. Em qualquer dos casos, você logo descobrirá que selecionar os nós corretos e extrair seu texto é o cerne do trabalho.  
@@ -203,8 +199,3 @@ Teste o código, ajuste o seletor para corresponder ao seu markup e veja os dado
 ![exemplo de como consultar html](/images/query-html-example.png "exemplo de como consultar html")
 
 *Imagem mostra a saída do console do programa, ilustrando os títulos de produtos e preços extraídos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

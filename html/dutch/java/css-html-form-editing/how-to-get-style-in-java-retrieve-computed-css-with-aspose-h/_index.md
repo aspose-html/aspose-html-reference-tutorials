@@ -23,10 +23,6 @@ title: Hoe je stijl krijgt in Java – Berekende CSS ophalen met Aspose.HTML
 url: /nl/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe stijl ophalen in Java – Opgehaalde berekende CSS met Aspose.HTML
 
 Heb je je ooit afgevraagd **hoe je stijl kunt ophalen** van een specifiek element tijdens het verwerken van HTML in Java? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze de exacte gerenderde CSS nodig hebben — bijvoorbeeld de achtergrondkleur van een gemarkeerde div — zonder een browser te starten.  
@@ -209,8 +205,3 @@ Volgende stappen? Probeer andere eigenschappen op te halen zoals `color`, `borde
 Veel plezier met coderen, en moge je CSS‑extractie altijd nauwkeurig zijn! 
 
 ![How to get style in Java screenshot](/images/how-to-get-style-java.png "how to get style in Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

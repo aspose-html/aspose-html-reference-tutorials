@@ -7,12 +7,7 @@ weight: 20
 url: /nl/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-extensies en conversies
-
 
 Wilt u uw webontwikkelingsvaardigheden verbeteren en de kracht van HTML-extensies en conversies ontsluiten? Zoek niet verder! In deze uitgebreide gids duiken we in de wereld van HTML-extensies en conversietutorials met Aspose.HTML voor .NET.
 
@@ -37,7 +32,6 @@ Bent u klaar om te beginnen? Aspose.HTML voor .NET tutorials zijn geschikt voor 
 Aspose.HTML voor .NET is niet zomaar een bibliotheek; het is een game-changer in de wereld van webontwikkeling. Het biedt een uitgebreid scala aan functies en tools die uw HTML-gerelateerde taken stroomlijnen. Aan het einde van deze tutorials bent u uitgerust met de kennis en vaardigheden om het potentieel van Aspose.HTML voor .NET te maximaliseren.
 
 ## HTML-extensies en conversiehandleidingen
-
 
 ### [PDF maken van URL – Complete C#-gids](./create-pdf-from-url-complete-c-guide/)
 Leer hoe u met Aspose.HTML voor .NET een PDF genereert vanuit een URL met een volledige C#-stapsgewijze handleiding.
@@ -278,10 +272,3 @@ Maak snel een zip‑bestand in C# en leer hoe je HTML naar zip converteert, HTML
 
 ### [Hoe HTML opslaan als zip met Aspose.HTML in C#](./how-to-save-html-as-zip-using-aspose-html-in-c/)
 HTML opslaan als zip met Aspose.HTML in C#. Leer hoe je een zip van HTML genereert en HTML exporteert naar een zip‑archief in een paar duidelijke stappen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

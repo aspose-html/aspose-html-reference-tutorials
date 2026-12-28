@@ -24,10 +24,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση κα
 url: /el/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το antialiasing όταν αποδίδετε HTML σε PNG σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** όταν μετατρέπετε μια ιστοσελίδα σε bitmap; Είναι ένα συχνό εμπόδιο για όποιον έχει προσπαθήσει να δημιουργήσει καθαρά screenshots από HTML σε Linux ή Windows. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που αποδίδει HTML σε PNG με απαλοποιημένες άκρες και hinting κειμένου χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML.
@@ -193,8 +189,3 @@ htmlDoc.Body.AppendChild(p);
 Καλύψαμε **πώς να ενεργοποιήσετε το antialiasing** όταν αποδίδουμε HTML σε PNG σε C#, παρουσιάσαμε **render html to png**, σας δείξαμε πώς να **add paragraph to html**, και περάσαμε από **create html document c#** χρησιμοποιώντας το Aspose.HTML. Το πλήρες, εκτελέσιμο παράδειγμα αποδεικνύει ότι μπορείτε να δημιουργήσετε εικόνες υψηλής ποιότητας με λίγες μόνο γραμμές κώδικα, ενώ οι επιπλέον συμβουλές αντιμετωπίζουν τα τυπικά προβλήματα που μπορεί να συναντήσετε σε διαφορετικές πλατφόρμες.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε την παράγραφο με έναν πολύπλοκο πίνακα, πειραματιστείτε με γραφικά SVG ή αυξήστε το DPI για έξοδο έτοιμο για εκτύπωση. Το ίδιο pattern ισχύει — δημιουργήστε το έγγραφο, διαμορφώστε την απόδοση
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

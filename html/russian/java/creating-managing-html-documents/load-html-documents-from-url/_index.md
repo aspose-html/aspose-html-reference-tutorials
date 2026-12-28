@@ -66,10 +66,6 @@ url: /ru/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка веб‑страницы Java – Загрузка HTML‑документов из URL с помощью Aspose.HTML
 
 ## Введение
@@ -204,15 +200,8 @@ A: Форум сообщества Aspose предоставляет быстр�
 **Тестировано с:** Aspose.HTML for Java 24.10  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Загрузка HTML‑документов из потока с Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Обработка событий загрузки документа в Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -30,10 +30,6 @@ title: Penangan Sumber Daya Kustom di C# – Mengonversi HTML ke Stream
 url: /id/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penangan Sumber Daya Kustom di C# – Mengonversi HTML ke Stream
 
 Pernah bertanya-tanya bagaimana cara **penangan sumber daya kustom** saat mengonversi HTML sambil tetap berada di memori? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus *mengonversi HTML ke stream* tanpa menyentuh sistem file, terutama di lingkungan cloud‑native atau sandbox.
@@ -254,8 +250,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

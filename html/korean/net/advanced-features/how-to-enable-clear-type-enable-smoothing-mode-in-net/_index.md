@@ -47,10 +47,6 @@ title: Clear Type 활성화 방법 – .NET에서 스무딩 모드 켜기
 url: /ko/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Clear Type 활성화 – Smoothing Mode 켜기
 
 .NET UI에서 **Clear Type을 어떻게 활성화**하고 텍스트를 날카롭게 만들 수 있는지 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 고 DPI 화면에서 라벨이 흐릿하게 보이는 문제에 부딪히곤 하는데, 해결 방법은 생각보다 간단합니다. 이 튜토리얼에서는 Clear Type **및** Smoothing Mode를 활성화하여 그래픽에 깔끔한 마무리를 주는 정확한 단계를 차근차근 살펴보겠습니다.
@@ -206,8 +202,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 아래는 새 폼 클래스에 그대로 붙여넣을 수 있는 독립형 WinForms 프로젝트 스니펫입니다. 사용 지시문부터 `OnPaint` 메서드까지 이번 가이드에서 다룬 모든 요소가 포함되어 있습니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 대체 구현 방법을 탐구할 수 있도록 설계되었습니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하는 데 도움이 됩니다.
@@ -215,8 +209,3 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 - [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

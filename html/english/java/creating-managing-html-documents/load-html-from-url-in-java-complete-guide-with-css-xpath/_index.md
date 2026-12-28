@@ -46,10 +46,6 @@ title: Load HTML from URL in Java – Complete Guide with CSS & XPath
 url: /java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML from URL in Java – Complete Guide with CSS & XPath
 
 Ever needed to **load HTML from URL** in a Java app and pull out specific links without writing a full‑blown web‑crawler? You're not alone. Whether you're building a download manager, a content aggregator, or just curious about the pages you visit, being able to fetch a page, **search HTML with CSS**, and then **count XPath nodes** is a handy skill to have.  
@@ -289,17 +285,10 @@ We’ve just demonstrated how to **load HTML from URL** in Java, then **search H
 
 Feel free to tweak the selectors
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

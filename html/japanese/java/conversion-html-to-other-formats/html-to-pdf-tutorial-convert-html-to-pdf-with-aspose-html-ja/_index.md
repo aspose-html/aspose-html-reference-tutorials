@@ -22,10 +22,6 @@ title: HTMLからPDFへのチュートリアル – Aspose.HTML JavaでHTMLをPD
 url: /ja/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換するチュートリアル – Aspose.HTML Java を使用して HTML を PDF に変換
 
 クライアントからダウンロード可能な請求書が欲しいと言われたり、ウェブページを PDF として保存したいと思ったことはありませんか？そんな時は **html to pdf tutorial** が必要になります。実は多くの実務プロジェクトで、**generate pdf from html** をリアルタイムで行う必要があり、正しく行うことで後々の時間と手間を大幅に削減できます。  
@@ -226,8 +222,3 @@ pdfOptions.getFontSettings().setFontFolder("path/to/custom/fonts");
 ---
 
 ![Diagram of the html to pdf conversion flow](/images/html-to-pdf-conversion.png "html to pdf tutorial diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

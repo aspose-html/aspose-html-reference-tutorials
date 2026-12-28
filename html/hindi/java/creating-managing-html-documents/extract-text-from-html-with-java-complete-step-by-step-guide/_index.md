@@ -23,10 +23,6 @@ title: जावा के साथ HTML से टेक्स्ट निक
 url: /hi/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से टेक्स्ट निकालें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML से टेक्स्ट निकालना** पड़ा है लेकिन आपको नहीं पता था कि कौन सा API चुनें? आप अकेले नहीं हैं। कई Java डेवलपर्स एक बड़े `<div>` को देखते हैं और सोचते हैं कि केवल पढ़ने योग्य शब्द कैसे निकालें, विशेष रूप से जब दस्तावेज़ पेजिनेटेड हो।  
@@ -229,8 +225,3 @@ A: वास्तव में नहीं, लेकिन अत्यधि
 इसे आज़माएँ, सेटिंग्स को ट्यून करें, और रेंडर किया हुआ टेक्स्ट आपके अगले बड़े प्रोजेक्ट में प्रवाहित होने दें।  
 
 कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

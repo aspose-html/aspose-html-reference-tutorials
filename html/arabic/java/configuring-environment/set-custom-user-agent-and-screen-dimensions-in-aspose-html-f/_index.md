@@ -36,10 +36,6 @@ title: تعيين وكيل مستخدم مخصص وأبعاد الشاشة في 
 url: /ar/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين وكيل مستخدم مخصص وأبعاد الشاشة في Aspose.HTML للـ Java
 
 إذا كنت بحاجة إلى **تعيين وكيل مستخدم مخصص** أثناء عرض HTML باستخدام Aspose.HTML للـ Java، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. من خلال تكوين sandbox ستحصل أيضًا على القدرة على **تعيين حجم الشاشة الافتراضي**، مما يضمن أن التخطيط يتطابق مع مساحة عرض المتصفح الحقيقية.
@@ -184,8 +180,3 @@ public class SandboxDemo {
 - [العرض بدقة DPI عالية في Java – التقاط لقطات شاشة للويب مع وكيل مستخدم مخصص](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [كيفية تحميل HTML، تعيين DPI للجهاز وقراءة لون الخلفية](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [إنشاء ملف HTML في Java وإعداد خدمة الشبكة (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

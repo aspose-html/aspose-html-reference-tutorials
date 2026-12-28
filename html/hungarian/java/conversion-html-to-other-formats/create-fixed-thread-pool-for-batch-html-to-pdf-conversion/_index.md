@@ -24,10 +24,6 @@ title: Fix szálkészlet létrehozása kötegelt HTML‑PDF konverzióhoz
 url: /hu/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fix szálkészlet létrehozása kötegelt HTML‑PDF konverzióhoz
 
 Gondolkodtál már azon, hogyan **hozz létre fix szálkészletet**, amely egy halom HTML‑fájlt PDF‑vé alakít anélkül, hogy leterhelné a CPU‑t? Nem vagy egyedül. Ha tucatnyi—vagy akár több száz—oldalt kell feldolgozni, egyesével futtatni őket lassú, de egy korlátlan szálkészlet indítása gyorsan kimerítheti a memóriát.  
@@ -155,8 +151,3 @@ try {
 - `shutdownNow()` megpróbálja megszakítani a futó feladatokat — hasznos kényszerített leállításkor.
 
 Ha bármely konverzió hibát okoz, a `RuntimeException` feljebb kerül az executor‑ba, amely alapértelmezés szerint a konzolra logolja. Éles környezetben érdemes egy saját `ThreadPoolExecutor`‑t csatolni, amely felülírja az `afterExecute` metódust, és a naplózást fájlba vagy monitorozó rendszerbe irányítja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

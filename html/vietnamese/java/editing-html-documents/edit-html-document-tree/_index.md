@@ -9,16 +9,6 @@ url: /vi/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -179,10 +169,3 @@ Bạn có thể nhận hỗ trợ từ diễn đàn Aspose [tại đây](https:/
 **Cập nhật lần cuối:** 2026-02-12  
 **Đã kiểm tra với:** Aspose.HTML cho Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

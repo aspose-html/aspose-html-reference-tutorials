@@ -55,10 +55,6 @@ title: Aspose.HTML Python'da Kaynakları Nasıl Sınırlarsınız
 url: /tr/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Python'da Kaynakları Nasıl Sınırlarsınız
 
 Hiç **kaynakları nasıl sınırlayacağınızı** merak ettiniz mi? Devasa bir HTML dosyasını çekerken? Tek başınıza değilsiniz. Bir sayfa onlarca resim, betik ve stil sayfası içerdiğinde, varsayılan yükleyici belleği bir şeker bağımlısı çocuğu kadar hızlı tüketebilir. İyi haber? Aspose.HTML size ince ayarlı kontrol sunar ve bu rehber **kaynakları nasıl sınırlayacağınızı** adım adım gösterir.
@@ -202,17 +198,10 @@ Bu öğreticide, Aspose.HTML for Python kullanırken **kaynakları nasıl sını
 
 Daha fazla sorunuz veya hâlâ belleğinizi tüketen zor bir sayfanız varsa, yorum bırakın; birlikte sorun giderelim. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

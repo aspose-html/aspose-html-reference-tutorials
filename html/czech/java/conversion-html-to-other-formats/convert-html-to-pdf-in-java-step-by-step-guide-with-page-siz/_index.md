@@ -71,10 +71,6 @@ title: 'Jak funguje konverze html na pdf v Javě: nastavení velikosti stránky 
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Javě – kompletní průvodce
 
 Pokud potřebujete **html to pdf java** rychle a chcete mít plnou kontrolu nad výsledným dokumentem, jste na správném místě. V tomto tutoriálu uvidíte, jak Aspose.HTML pro Javu umožňuje nastavit velikost stránky PDF, vložit vlastní fonty, zvýšit DPI až na 300 dpi a dokonce přidat ochranu heslem — vše pomocí několika řádků kódu. Na konci budete mít znovupoužitelný úryvek, který se vejde do jakéhokoli Maven nebo Gradle buildu, a pochopíte „proč“ za každým nastavením, abyste jej mohli přizpůsobit reálným projektům.
@@ -296,8 +292,3 @@ Nyní máte kompletní, produkčně připravený návod pro **html to pdf java**
 - [Převod HTML do PDF Java – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Nastavení velikosti PDF stránky s Aspose HTML – Kompletní Java průvodce](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Přidání číslování stránek s Aspose.HTML Java – Pokročilé použití](/html/java/advanced-usage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách bật khử răng cưa khi chuyển đổi DOCX sang PNG/JPG
 url: /vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Bật Antialiasing Khi Chuyển DOCX Sang PNG/JPG
 
 Bạn đã bao giờ tự hỏi **cách bật antialiasing** để hình ảnh DOCX đã chuyển đổi trông sắc nét thay vì răng cưa chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển một tài liệu Word sang PNG hoặc JPG và kết quả lại có các cạnh mờ nhạt trên đường nét và văn bản. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể biến đầu ra thô thành đồ họa pixel‑perfect—không cần phần mềm chỉnh sửa ảnh bên thứ ba.
@@ -252,8 +248,3 @@ class Program
 ## Kết Luận
 
 Chúng ta đã tìm hiểu **cách bật antialiasing** khi **chuyển DOCX sang PNG hoặc JPG**, đi qua các bước cụ thể để **convert docx to png**, **convert docx to jpg**, và thậm chí đề cập tới **how to render docx** cho các nhu cầu tùy chỉnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

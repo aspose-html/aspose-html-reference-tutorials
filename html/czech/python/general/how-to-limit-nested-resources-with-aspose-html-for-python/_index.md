@@ -36,10 +36,6 @@ title: Jak omezit vnořené zdroje pomocí Aspose.HTML pro Python
 url: /cs/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit vnořené zdroje pomocí Aspose.HTML pro Python
 
 Pokud potřebujete **omezit vnořené zdroje** při načítání velké HTML stránky, tento návod vám ukáže spolehlivý způsob, jak zastavit hlubokou rekurzi pomocí Aspose.HTML pro Python. Nastavením `ResourceHandlingOptions` můžete zabránit parseru v nekonečném sledování rámců, iframe nebo CSS importů, které by jinak vyčerpaly paměť.
@@ -199,8 +195,3 @@ Pokud soubor nelze najít nebo nastane jiná chyba, skript místo toho vypíše 
 Nyní víte, jak **omezit vnořené zdroje** při načítání HTML pomocí Aspose.HTML pro Python. Vytvořením objektu `ResourceHandlingOptions`, nastavením `max_handling_depth` a předáním tohoto objektu do `HTMLDocument` chráníte svou aplikaci před nekontrolovanou rekurzí a zároveň zacházíte se zdroji, které potřebujete. Přizpůsobte hloubku podle požadavků na výkon a úplnost a kombinujte tuto techniku s dalšími funkcemi Aspose.HTML pro plnohodnotné HTML zpracování.
 
 Chcete zpracovávat více HTML? Vyzkoušejte experimentovat s `ResourceLoadingMode` pro řízení, jak jsou stahovány obrázky a skripty, nebo propojte načtený dokument s API pro konverzi do PDF pro automatizovanou tvorbu reportů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

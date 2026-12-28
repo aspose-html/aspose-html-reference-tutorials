@@ -22,10 +22,6 @@ title: 如何使用沙盒捕捉網頁截圖
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Sandbox 捕捉網頁截圖
 
 當你需要對響應式頁面進行像素級完美預覽時，使用 sandbox 捕捉網頁截圖是一個常見需求。在本指南中，我們還會示範如何使用 Aspose.HTML for Java **將 HTML 儲存為 PNG**，涵蓋從 *html to image conversion* 到 *html to png conversion* 的完整可重現範例。
@@ -187,8 +183,3 @@ A: 在轉換前將 `DeviceInfo` 的高度設定為頁面的捲動高度（`docum
 接下來可以做什麼？試著將 PNG 輸出改為 PDF，實驗不同的 device pixel ratio 以模擬 Retina 顯示器，或自動化批次處理數十個 URL。同樣的 sandbox 技術亦可重新利用於 CI 流程中的 **html to png conversion**、視覺回歸測試，或為內容管理系統產生縮圖。
 
 如果遇到任何問題，歡迎留言討論，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

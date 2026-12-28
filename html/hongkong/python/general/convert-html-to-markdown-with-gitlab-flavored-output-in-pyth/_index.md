@@ -54,10 +54,6 @@ title: 使用 Python 將 HTML 轉換為 GitLab 風格的 Markdown
 url: /zh-hant/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 HTML 轉換為 GitLab 風格的 Markdown
 
 如果您需要快速 **將 HTML 轉換為 markdown**，本指南提供一個完整、可直接執行的解決方案。無論您是要為大型靜態網站編寫文件，或是匯出單篇文章，以下範例都能處理龐大的頁面、套用 GitLab 風格的 markdown 語法，並以一次呼叫儲存結果。
@@ -236,8 +232,3 @@ if __name__ == "__main__":
 - [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 Java 中將 HTML 轉換為 Markdown 時設定偏移量的方法](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

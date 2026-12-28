@@ -24,10 +24,6 @@ title: Lưu HTML thành PDF trong C# – Hướng dẫn đầy đủ kèm phông
 url: /vi/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML thành PDF trong C# – Hướng dẫn đầy đủ với phông chữ
 
 Bạn đã bao giờ cần **lưu HTML thành PDF** từ một ứng dụng C# nhưng không chắc nên dùng thư viện nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi muốn xuất hoá đơn, báo cáo, hoặc biên lai có thể in trực tiếp từ nội dung web.  
@@ -269,8 +265,3 @@ Bằng cách làm theo hướng dẫn này, bạn cũng có thể **chuyển đ�
 - Tích hợp quy trình này vào một API ASP.NET Core để dịch vụ web của bạn có thể trả về PDF theo yêu cầu.  
 
 Có câu hỏi về các trường hợp đặc biệt hoặc cần trợ giúp tinh chỉnh pipeline render? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

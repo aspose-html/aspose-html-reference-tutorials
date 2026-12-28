@@ -66,10 +66,6 @@ title: HTML dokumentum mentése erőforráskorlátokkal – Teljes Python útmut
 url: /hu/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentsünk HTML dokumentumot – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan mentsünk html dokumentumot**, miközben szoros kontrollt tartasz a hivatkozott erőforrások mérete felett? Lehet, hogy egy hatalmas weboldalt indexeltél, de az exportált HTML felrobban, mert minden CSS és JavaScript fájl további fájlokat húz be, és azok megint újabbakat. Röviden, szükséged van egy módra, hogy a mentőnek azt mondd: „ne áss tovább néhány szint után”.
@@ -260,7 +256,6 @@ Próbáld ki: kísérletezz a mélységgel, teszteld a képek beágyazását, va
 
 Van kérdésed vagy elakadtál egy konkrét felhasználási esetben? Írj egy megjegyzést alább, és segítünk a hibaelhárításban. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd, illetve alternatív megvalósítási megközelítéseket is felfedezhess.
@@ -268,8 +263,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

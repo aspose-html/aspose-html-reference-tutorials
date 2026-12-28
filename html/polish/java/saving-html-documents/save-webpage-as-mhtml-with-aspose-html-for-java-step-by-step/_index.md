@@ -52,10 +52,6 @@ title: Zapisz stronę internetową jako MHTML przy użyciu Aspose HTML for Java 
 url: /pl/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz stronę internetową jako mhtml – Kompletny samouczek Java
 
 Kiedykolwiek potrzebowałeś **zapisania strony internetowej jako mhtml**, ale nie wiedziałeś, która biblioteka wykona ciężką pracę? Nie jesteś sam. Wielu programistów napotyka problem, gdy chcą uzyskać jednoplikowy zrzut działającej witryny — zwłaszcza gdy potrzebują wszystkich obrazów, CSS i skryptów w jednym pliku.
@@ -240,17 +236,10 @@ Wypróbuj, dostosuj opcje i daj nam znać, jak to działa w Twoim przypadku. Pow
 
 ![save webpage as mhtml example](images/save-webpage-as-mhtml.png "Illustration of a saved MHTML file opened in a browser")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

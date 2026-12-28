@@ -33,10 +33,6 @@ title: Hur man skapar markdown från HTML med ett enkelt skript
 url: /sv/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar markdown från html med ett enkelt skript
 
 Om du behöver **skapa markdown från html**, så ger den här guiden en komplett, färdig‑att‑köra lösning. Oavsett om du dokumenterar en statisk webbplats, migrerar blogginlägg eller automatiserar innehållspipelines, får du se exakt hur du konverterar html till markdown på bara tre rader kod.
@@ -185,17 +181,10 @@ Du vet nu hur du **skapar markdown från html** med ett koncist, pålitligt skri
 
 Känn dig fri att experimentera med de valfria inställningarna, integrera skriptet i CI‑pipelines eller byta ut det underliggande biblioteket mot ett som bättre passar din stack. Lycka till med konverteringen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

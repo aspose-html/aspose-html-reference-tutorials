@@ -24,10 +24,6 @@ title: HTML renderelése PNG-be C#-ban – Lépésről lépésre útmutató
 url: /hu/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a HTML-t PNG-re C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan rendereljük a html‑t** közvetlenül egy képfájlba anélkül, hogy böngészővel babrálnál? Lehet, hogy egy e‑mailhez szükséged van egy bélyegképre, egy CMS‑hez előnézetre, vagy egy gyors nézetre egy jelentéstábla dashboardon. Bármi is legyen az ok, nem vagy egyedül – a fejlesztők folyamatosan azt kérdezik, hogyan rendereljük a html‑t bitmapre, amely PNG‑ként menthető.
@@ -201,8 +197,3 @@ Most, hogy tudod, **hogyan rendereljük a html‑t**, felfedezheted:
 Mindezt áttekintettük, ami ahhoz szükséges, hogy **hogyan rendereljük a html‑t** PNG‑re az Aspose.HTML for .NET használatával. A hat lépés – a könyvtár telepítése, a szövegtippek engedélyezése, a kép méretének beállítása, a HTML betöltése, a bitmapre renderelés, és a bitmap PNG‑ként mentése – segítségével megbízhatóan **konvertálhatod a html‑t képpé**, **exportálhatod a html‑t png‑ként**, és **mentheted a bitmapet png‑ként** bármely C# projektben.
 
 Próbáld ki, finomítsd a méreteket, kísérletezz a CSS‑szel, és hamar rájössz, mennyire sokoldalú ez a megközelítés. További fejlett forgatókönyvekre van szükséged? Nézd meg az Aspose dokumentációját a PDF renderelésről, az SVG támogatásról vagy a szerver‑oldali képfeldolgozásról. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

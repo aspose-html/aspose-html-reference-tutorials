@@ -25,10 +25,6 @@ title: Java'da getComputedStyle nasıl kullanılır – Arka plan rengini ve di�
 url: /tr/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # getcomputedstyle'i Java'da nasıl kullanılır – Arka plan rengini ve diğer CSS özelliklerini çıkarma
 
 Hiç **getcomputedstyle**'ı kullanarak bir tarayıcının bir elemana uyguladığı kesin renkleri okumayı düşündünüz mü? Belki görsel regresyon test seti oluşturuyorsunuzdur, ya da sadece bir PDF dışa aktarımı için son font boyutunu almanız gerekiyor. Durum ne olursa olsun, zorluk aynı: bir HTML dosyanız var, ham stil sayfası kurallarını değil *hesaplanmış* CSS'i ihtiyacınız var.
@@ -279,8 +275,3 @@ Sonraki adımlar? Yardımcıyı şu yönlerde genişletin:
 - Tam medya‑sorgu ve pseudo‑sınıf işleme için başsız bir tarayıcıyla bütünleştirme.
 
 Deneyler yapın, sonuçları bizimle paylaşın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

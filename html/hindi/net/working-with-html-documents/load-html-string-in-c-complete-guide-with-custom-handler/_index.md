@@ -65,10 +65,6 @@ title: C# में HTML स्ट्रिंग लोड करें – क
 url: /hi/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML स्ट्रिंग लोड करें – कस्टम हैंडलर के साथ पूर्ण गाइड
 
 यदि आपको C# एप्लिकेशन में **HTML स्ट्रिंग लोड** करनी है, तो यह ट्यूटोरियल आपको ठीक-ठीक दिखाता है कि इसे कैसे करें और संसाधन प्रबंधन के लिए **कस्टम हैंडलर बनाएं** कैसे है। आप यह भी सीखेंगे कि **HTMLDocument को कैसे सहेजें** **कस्टम रिसोर्स हैंडलिंग** का उपयोग करके ताकि हर इमेज, CSS फ़ाइल, या स्क्रिप्ट ठीक उसी जगह लिखी जाए जहाँ आप चाहते हैं।
@@ -326,8 +322,3 @@ Console.WriteLine(resultHtml);
 - [C# में HTML सहेजने का तरीका – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में स्ट्रिंग से HTML बनाना – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C# में HTML को ज़िप करना – HTML को ज़िप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

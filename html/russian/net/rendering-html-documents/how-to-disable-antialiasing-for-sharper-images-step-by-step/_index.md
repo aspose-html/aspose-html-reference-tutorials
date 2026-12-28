@@ -51,10 +51,6 @@ title: Как отключить сглаживание для более чёт
 url: /ru/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отключить сглаживание для более чётких изображений – Пошаговое руководство
 
 Когда‑то задавались вопросом **как отключить сглаживание** при рендеринге HTML в изображение? Вы не одиноки. Многие разработчики сталкиваются с тем, что их иконки или схемы становятся размытыми, потому что рендерер по умолчанию сглаживает каждый край. Хорошая новость? Отключить сглаживание — это однострочник, и он мгновенно **повышает чёткость изображения** в пиксельно‑точных сценариях.
@@ -218,14 +214,8 @@ class SharpImageDemo
 
 ![пример отключения сглаживания](/images/disable-antialiasing.png "пример отключения сглаживания")
 
-
 ## Связанные руководства
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

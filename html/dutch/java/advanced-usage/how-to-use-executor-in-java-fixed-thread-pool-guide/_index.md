@@ -29,10 +29,6 @@ title: Hoe Executor in Java te gebruiken – Gids voor een vaste threadpool
 url: /nl/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Executor te gebruiken in Java – Gids voor vaste threadpool
 
 Heb je je ooit afgevraagd **how to use executor** om veel taken tegelijk uit te voeren zonder je geheugen te overbelasten? Je bent niet de enige. In veel real‑world apps moet je een map met HTML‑bestanden doorzoeken, de body‑tekst eruit halen, en dat snel doen — precies het scenario dat deze tutorial oplost.
@@ -261,8 +257,3 @@ Veel programmeerplezier, en moge je threads altijd blijven draaien (totdat je ze
 - [Fixed thread pool java – Parallel HTML Cleaning met ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hoe Aspose.HTML voor Java te gebruiken - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

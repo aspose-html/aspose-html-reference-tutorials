@@ -47,10 +47,6 @@ title: How to Enable Clear Type – Enable Smoothing Mode in .NET
 url: /net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable Clear Type – Enable Smoothing Mode in .NET
 
 Ever wondered **how to enable clear type** for your .NET UI and make text look razor‑sharp? You're not alone. Many developers hit a wall when their app’s labels look fuzzy on high‑DPI screens, and the fix is surprisingly simple. In this tutorial we’ll walk through the exact steps to enable clear type **and** enable smoothing mode so your graphics get that polished finish.
@@ -215,17 +211,10 @@ using System.Runtime.InteropServices;
 using System.Windows.Forms;
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

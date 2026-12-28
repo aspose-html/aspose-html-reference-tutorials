@@ -33,10 +33,6 @@ title: Python के साथ संसाधन प्रबंधन वि�
 url: /hi/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ रिसोर्स हैंडलिंग ऑप्शन कैसे बनाएं
 
 यदि आपको **रिसोर्स हैंडलिंग ऑप्शन** Markdown एक्सपोर्ट के लिए बनाना है, तो यह गाइड आपको पूर्ण समाधान देता है। आप देखेंगे **कैसे अधिकतम हैंडलिंग डेप्थ सेट करें** ताकि नेस्टेड रिसोर्सेज़ इच्छित स्तर के बाद प्रोसेसिंग बंद कर दें।
@@ -184,8 +180,3 @@ viewer.set_logging(True)  # Enable detailed logs
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

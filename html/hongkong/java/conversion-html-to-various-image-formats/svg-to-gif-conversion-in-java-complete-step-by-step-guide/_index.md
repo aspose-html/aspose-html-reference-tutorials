@@ -21,10 +21,6 @@ title: 在 Java 中將 SVG 轉換為 GIF – 完整逐步指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/svg-to-gif-conversion-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的 SVG 轉 GIF 轉換 – 完整逐步指南
 
 曾經需要 **svg to gif conversion** 卻不知從何下手嗎？你並不孤單——許多開發者在嘗試把清晰的向量圖轉成活潑的動畫 GIF 時，都會卡在同一個問題上。好消息是，只要寫幾行 Java 程式並使用 Aspose.HTML 函式庫，就能在數秒內得到完美的動畫 GIF。
@@ -244,8 +240,3 @@ public class BatchSvgToGif {
 * 將幀率調整為 24 fps，體驗超平滑的動畫。  
 * 使用 `setLoopCount` 讓 GIF 在播放三次後停止。  
 * 結合此工作流程與
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

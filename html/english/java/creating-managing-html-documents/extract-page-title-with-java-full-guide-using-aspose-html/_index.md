@@ -54,10 +54,6 @@ title: Extract Page Title with Java – Full Guide Using Aspose.HTML
 url: /java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Page Title with Java – Full Guide Using Aspose.HTML
 
 Ever needed to **extract page title** from a remote site but didn't want your app to download every stray CSS file, script, or image? You're not alone. In many automation scenarios—think SEO audits or content monitoring—we only care about a page's metadata, not its full visual rendering.  
@@ -234,17 +230,10 @@ Ready to put this into a larger crawler? Add a thread pool, feed it a list of UR
 
 ![Screenshot showing console output of extracting page title using Aspose.HTML sandbox](extract-page-title.png "extract page title using Aspose.HTML sandbox")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

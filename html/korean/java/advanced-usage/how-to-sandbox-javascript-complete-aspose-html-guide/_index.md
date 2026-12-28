@@ -46,10 +46,6 @@ title: JavaScript를 샌드박스하는 방법 – 완전한 Aspose.HTML 가이�
 url: /ko/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript 샌드박스 방법 – Aspose.HTML 완전 가이드
 
 Ever wondered **how to sandbox JavaScript** so that rogue scripts can’t poke holes in your system? You’re not alone. In many web‑automation or HTML‑processing pipelines you need to let a page run its own scripts, yet you must keep those scripts confined—no network calls, no endless loops, and no screen‑size surprises. This tutorial shows you exactly that, and it also answers the related question **how to run JavaScript in sandbox** using the Aspose.HTML library for Java.
@@ -249,9 +245,3 @@ Happy coding, and remember—sandboxing isn’t just a safety net; it’s a powe
 - [Java에서 HTML을 위한 샌드박스 만들기 단계별 가이드](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Java에서 스크립트 실행 활성화 완전 Aspose HTML 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java에서 JavaScript 실행 완전 가이드](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 'Bağlantıları Dışa Aktarma: Aspose.Words ile HTML''yi Markdown''a D�
 url: /tr/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantıları Dışa Aktarma: HTML'yi Aspose.Words ile Markdown'a Dönüştürme
 
 Özel bir ayrıştırıcı yazmadan bir HTML sayfasından **bağlantıların nasıl dışa aktarılacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici web içeriğini temiz Markdown'a dönüştürmek istiyor, ancak sadece hiperlinkleri ve paragraf metnini istiyor—başka bir şey istemiyor. Bu öğreticide, Aspose.Words for Python kullanarak tam olarak bunu göstereceğiz. Sonunda **html to markdown** dönüşümünü, **extract links from html** nasıl yapılacağını ve tam **convert document to markdown** iş akışını öğreneceksiniz.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java - Markdown'tan HTML'e Dönüştürme - Aspose.HTML ile](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách sử dụng getComputedStyle trong Java – Trích xuất màu nề
 url: /vi/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng getcomputedstyle trong Java – Trích xuất màu nền và các thuộc tính CSS khác
 
 Bạn đã bao giờ tự hỏi **how to use getcomputedstyle** để đọc chính xác các màu mà trình duyệt áp dụng cho một phần tử chưa? Có thể bạn đang xây dựng một bộ kiểm thử hồi quy hình ảnh, hoặc bạn chỉ cần lấy kích thước phông chữ cuối cùng cho việc xuất PDF. Dù sao, thách thức vẫn giống nhau: bạn có một tệp HTML, bạn cần CSS *computed*, không chỉ các quy tắc stylesheet thô.
@@ -278,8 +274,3 @@ Bước tiếp theo? Hãy thử mở rộng trợ giúp để:
 - Tích hợp với trình duyệt headless để xử lý đầy đủ media‑query.
 
 Hãy thoải mái thử nghiệm, và cho chúng tôi biết
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

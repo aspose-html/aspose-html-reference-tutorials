@@ -24,10 +24,6 @@ title: aspose html to pdf Java-ban – Oldalmargók hozzáadása & PDF/A‑2b
 url: /hu/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf Java‑ban – Oldalmargók hozzáadása & PDF/A‑2b
 
 Valaha szükséged volt **aspose html to pdf**-ra, de emellett garantálnod kellett az archiválási szintű PDF/A‑2b megfelelőséget és az egységes margókat? Nem vagy egyedül. Sok fejlesztő találkozott ezzel a problémával, amikor webtartalmat hosszú távon stabil PDF‑vé alakított.
@@ -196,8 +192,3 @@ Ezek mind a most felépített alapokra épülnek, lehetővé téve, hogy bármel
 ### Összegzés
 
 Végigvezettünk egy teljes, önálló megoldáson a **aspose html to pdf** Java‑ban, lefedve a **add page margins pdf**, **set pdf page margins**, és **convert html to pdfa** lépéseket. Most már van egy futtatható osztályod, világos megértésed arról, miért fontos minden beállítás, és egy sor bevált gyakorlat tipp, amely segít a kódod...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

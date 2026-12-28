@@ -50,10 +50,6 @@ title: Vytvořte možnosti zpracování zdrojů a načtěte HTML dokument v Pyth
 url: /cs/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte možnosti zpracování zdrojů a načtěte HTML dokument v Pythonu
 
 Pokud potřebujete **vytvořit možnosti zpracování zdrojů** pro import HTML, tento návod vám přesně ukáže, jak na to. Ať už pracujete s menší stránkou nebo s *velkou HTML stránkou*, která načítá mnoho externích zdrojů, níže uvedené kroky vám umožní řídit hloubku, vyhnout se kruhovým odkazům a udržet předvídatelnou spotřebu paměti.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak renderovat HTML – Kompletní průvodce s vlastním handlerem zdrojů](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Načíst HTML pomocí vzdáleného serveru v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

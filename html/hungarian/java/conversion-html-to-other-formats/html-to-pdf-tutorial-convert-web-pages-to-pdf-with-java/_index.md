@@ -24,10 +24,6 @@ title: 'HTML PDF útmutató: Weboldalak PDF-be konvertálása Java-val'
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑PDF oktató – Bármely weboldal PDF‑vé alakítása Java‑val
 
 Szükséged volt már egy **HTML to PDF tutorial**-ra, mert nyomtatható verziót akartál egy jelentésről, számláról vagy marketing oldalról? Nem vagy egyedül. Sok projektben a leggyorsabb módja egy stílusos dokumentum megosztásának, ha egy weboldalt közvetlenül PDF‑be konvertálunk. Szerencsére az Aspose HTML for Java ezt a konverziót egyetlen soros műveletté teszi.
@@ -243,8 +239,3 @@ Mi a következő? Próbáld meg a dinamikusan generált HTML‑t (például Thym
 Van kérdésed, vagy furcsa szélsőséges esetbe ütköztél? Hagyj egy megjegyzést alább, és közösen megoldjuk. Boldog kódolást!
 
 ![HTML to PDF tutorial screenshot](image.png "HTML to PDF oktató"){: alt="HTML to PDF oktató"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

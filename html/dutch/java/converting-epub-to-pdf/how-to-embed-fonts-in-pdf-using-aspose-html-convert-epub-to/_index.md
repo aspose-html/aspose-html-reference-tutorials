@@ -25,11 +25,6 @@ title: Hoe lettertypen in PDF inbedden met Aspose HTML – gids voor het convert
 url: /nl/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe lettertypen in PDF inbedden met Aspose HTML – Complete gids
 
 Heb je je ooit afgevraagd **hoe lettertypen in te bedden** in een PDF zonder de lay-out te breken? Je bent niet de enige—ontwikkelaars vragen dit constant wanneer ze een betrouwbaar, archief‑klaar PDF nodig hebben. Het goede nieuws is dat Aspose.HTML het verrassend eenvoudig maakt, en je kunt het doen terwijl je **epub naar pdf converteren** in één stap.
@@ -193,8 +188,3 @@ We hebben **hoe lettertypen in te bedden** in een PDF/A‑3‑document met Aspos
 - Gebruik hetzelfde patroon voor andere **aspose html conversion**‑taken.
 
 Klaar voor de volgende stap? Probeer een batch EPUB‑bestanden te converteren, voeg een aangepaste watermark toe, of experimenteer met PDF/A‑2‑conformiteit. De Aspose.HTML‑API is flexibel genoeg om dit allemaal aan te kunnen, en je hebt nu een
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

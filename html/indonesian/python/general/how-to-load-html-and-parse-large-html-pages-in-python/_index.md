@@ -51,10 +51,6 @@ title: Cara memuat HTML dan mengurai halaman HTML besar di Python
 url: /id/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat HTML dan mengurai halaman HTML besar di Python
 
 Jika Anda perlu **how to load HTML** dalam skrip Python yang memproses dokumen masif, panduan ini menunjukkan solusi lengkap. Anda akan belajar cara membatasi sumber daya selama pemuatan, menghindari rekursi yang dalam‑bersarang, dan secara andal **parse large HTML pages** tanpa menghabiskan memori.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang erat yang membangun di atas teknik 
 - [Cara mengkonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Muat File HTML Python – Atur Kedalaman Maksimum & Parse File Besar](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [Cara Membatasi Sumber Daya di Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

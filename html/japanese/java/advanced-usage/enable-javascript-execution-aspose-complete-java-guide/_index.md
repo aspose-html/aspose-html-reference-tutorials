@@ -52,10 +52,6 @@ title: AsposeでJavaScript実行を有効にする – 完全Javaガイド
 url: /ja/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript 実行を有効化する Aspose – 完全ガイド
 
 Java 環境で動的 HTML をレンダリングする際に、**Aspose HTML for Java** でクライアント側スクリプトが実行されないことがしばしば問題になります。多くの開発者が、Web 中心のワークフローをバックエンドサービスに移行する際にこの壁にぶつかります。このチュートリアルでは、**JavaScript サンドボックス** を設定し、動的ページを読み込み、`HTMLDocument` から最終的なマークアップを取得する方法を解説します。最後まで読めば、Maven または Gradle プロジェクトにそのまま組み込める実行可能なサンプルが手に入ります。
@@ -223,8 +219,3 @@ Happy coding!
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

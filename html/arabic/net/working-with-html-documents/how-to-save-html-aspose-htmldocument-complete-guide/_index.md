@@ -22,10 +22,6 @@ title: كيفية حفظ HTML – دليل Aspose HTMLDocument الكامل
 url: /ar/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تحفظ HTML – دليل Aspose HTMLDocument الكامل
 
 هل تساءلت يومًا **كيف تحفظ html** من موقع مباشر دون سحب المصدر يدويًا؟ لست الوحيد—المطورون غالبًا ما يحتاجون إلى أرشفة صفحة، تضمينها في بريد إلكتروني، أو تمريرها إلى خدمة أخرى. في هذا الدرس سنستعرض حلًا نظيفًا من البداية إلى النهاية ي **يحمّل html من url**، يستخدم **معالج موارد مخصص**، وأخيرًا **يُلتقط أصول صفحة الويب** إلى تدفق ذاكرة.
@@ -304,8 +300,3 @@ class Program
 ## الخلاصة
 
 الآن لديك نمط قوي وجاهز للإنتاج **كيف تحفظ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

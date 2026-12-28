@@ -33,10 +33,6 @@ title: كيفية إنشاء ماركداون من HTML باستخدام سكر�
 url: /ar/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء markdown من html باستخدام سكريبت بسيط
 
 إذا كنت بحاجة إلى **إنشاء markdown من html**، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. سواءً كنت توثق موقعًا ثابتًا، أو تنقل مشاركات مدونة، أو تُؤتمت خطوط محتوى، ستشاهد بالضبط كيف تُحوِّل html إلى markdown في ثلاث أسطر من الشيفرة فقط.
@@ -192,8 +188,3 @@ for filename in os.listdir(input_dir):
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET مع Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل markdown إلى html – دليل Java مع إخراج PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

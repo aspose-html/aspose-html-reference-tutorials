@@ -51,10 +51,6 @@ title: Markdown-Datei in Python lesen – Vollständiger Leitfaden mit Aspose.HT
 url: /de/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown-Datei in Python lesen – Vollständige Anleitung mit Aspose.HTML
 
 Haben Sie jemals **Markdown-Datei lesen** aus einem Skript und den Titel automatisch extrahieren müssen? Sie sind nicht allein. Egal, ob Sie einen Static‑Site‑Generator, einen Dokumentations‑Linter oder einfach nur ein kleines Hilfsprogramm bauen, das Extrahieren des ersten `<h1>` kann Ihnen viel manuelle Arbeit ersparen.
@@ -268,8 +264,3 @@ Das ist die vollständige Antwort auf “**how to get h1** und **print heading t
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

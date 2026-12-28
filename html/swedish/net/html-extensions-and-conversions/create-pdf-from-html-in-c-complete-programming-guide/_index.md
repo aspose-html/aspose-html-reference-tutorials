@@ -53,10 +53,6 @@ title: Skapa PDF från HTML i C# – Komplett programmeringsguide
 url: /sv/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML i C# – Komplett programmeringsguide
 
 Har du någonsin funderat på hur man **skapar PDF från HTML** utan att kämpa med en dussin kommandoradsverktyg? Du är inte ensam. De flesta utvecklare stöter på detta problem när de behöver omvandla en dynamisk webbsida till en utskrivbar rapport, en faktura eller en nedladdningsbar broschyr.
@@ -242,8 +238,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa PDF från HTML – C# steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Skapa HTML‑dokument med formaterad text och exportera till PDF – Fullständig guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /sv/net/working-with-html-documents/creating-a-simple-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett enkelt dokument i .NET med Aspose.HTML
-
 
 ## Introduktion
 
@@ -158,10 +153,3 @@ Aspose.HTML for .NET är ett .NET-bibliotek som tillhandahåller omfattande funk
 ### 5. Var kan jag få support för Aspose.HTML för .NET?
 
  Du kan få support och ställa frågor om Aspose.HTML för .NET på[Aspose Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

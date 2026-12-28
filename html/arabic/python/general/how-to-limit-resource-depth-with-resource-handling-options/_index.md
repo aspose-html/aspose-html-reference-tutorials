@@ -64,10 +64,6 @@ title: كيفية تحديد عمق المورد باستخدام خيارات �
 url: /ar/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حد عمق الموارد باستخدام خيارات معالجة الموارد
 
 إذا كنت بحاجة إلى **تحديد حد عمق الموارد** أثناء معالجة ملف HTML ضخم، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. بحلول نهاية الشرح، ستعرف أيضًا كيفية **تطبيق معالجة الموارد** بحيث تحترم عملية الحفظ حد العمق وتتفادى المعالجة غير المتوقعة.
@@ -188,8 +184,3 @@ else:
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

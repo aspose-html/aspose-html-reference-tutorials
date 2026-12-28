@@ -22,10 +22,6 @@ title: Ställ in PDF-sidstorlek och bädda in teckensnitt för EPUB till PDF i J
 url: /sv/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in PDF-sidstorlek och bädda in teckensnitt för EPUB till PDF i Java
 
 Om du behöver **ställa in PDF-sidstorlek** medan du **konverterar EPUB till PDF** och garantera att det resulterande dokumentet ser exakt ut som källan, är du på rätt plats. I den här handledningen går vi igenom ett komplett, produktionsklart Java‑exempel som visar hur du **bäddar in teckensnitt i PDF**, väljer en **anpassad PDF‑sidstorlek** och kör konverteringen med Aspose.HTML. I slutet har du ett färdigt program som producerar en trogen PDF varje gång.
@@ -219,10 +215,3 @@ Lycka till med kodningen, och må dina PDF‑filer alltid se exakt ut som du tä
 **Senast uppdaterad:** 2026-04-12  
 **Testad med:** Aspose.HTML för Java 23.10  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

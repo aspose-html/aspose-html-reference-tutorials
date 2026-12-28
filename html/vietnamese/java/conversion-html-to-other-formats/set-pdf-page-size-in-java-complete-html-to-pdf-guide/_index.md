@@ -24,10 +24,6 @@ title: Đặt kích thước trang PDF trong Java – Hướng dẫn đầy đ�
 url: /vi/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kích Thước Trang PDF trong Java – Hướng Dẫn Đầy Đủ Chuyển Đổi HTML sang PDF
 
 Bạn đã bao giờ cần **đặt kích thước trang PDF** khi chuyển một tệp HTML thành PDF bằng Java chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp phải vấn đề tương tự: kích thước trang mặc định không khớp với bố cục họ thiết kế trong trình duyệt, và kết quả trông bị nén hoặc tràn.
@@ -228,8 +224,3 @@ Bước tiếp theo? Hãy thử đổi kích thước trang sang `Letter`, thử
 Có thêm câu hỏi về **html file to pdf** conversion, hoặc muốn xem cách nhúng phông chữ? Hãy để lại bình luận, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ!
 
 ![Sơ đồ mô tả luồng chuyển đổi với việc đặt kích thước trang PDF](/images/set-pdf-page-size.png "ví dụ đặt kích thước trang pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

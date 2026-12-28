@@ -63,10 +63,6 @@ title: 在 Java 中获取计算样式——使用 Aspose.HTML 调试 CSS Grid
 url: /zh/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中获取计算样式 – 使用 Aspose.HTML 调试 CSS Grid
 
 是否曾在调试布局时需要 **获取计算样式**（computed style）来查看 CSS Grid 元素的实际表现？这是一大痛点——尤其是浏览器的开发者工具不足以进行自动化检查时。本文将演示如何加载 HTML 文档、通过 ID 获取元素，并在控制台中显示网格线、间隙和位置。
@@ -275,8 +271,3 @@ Row gap     : 10px
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

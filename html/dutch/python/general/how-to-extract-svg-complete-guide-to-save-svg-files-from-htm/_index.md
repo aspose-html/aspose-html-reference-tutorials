@@ -35,10 +35,6 @@ title: Hoe SVG te extraheren – Complete gids om SVG‑bestanden uit HTML op te
 url: /nl/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG te Extracten – Complete Gids om SVG‑bestanden uit HTML op te slaan
 
 Heb je je ooit afgevraagd **hoe je SVG kunt extracten** van een webpagina zonder de markup handmatig te kopiëren? Je bent niet de enige. Ontwikkelaars moeten vaak vectorafbeeldingen uit HTML‑pagina's halen — of het nu gaat om het opbouwen van een design‑assetbibliotheek of om batch‑verwerking van iconen. In deze tutorial zie je een snelle, betrouwbare manier om **SVG uit HTML te extracten**, elke afbeelding op te slaan als een eigen bestand, en zelfs HTML‑SVG‑fragmenten om te zetten naar zelfstandige assets.
@@ -266,17 +262,10 @@ Elk bestand bevat een goed gevormde SVG die je kunt openen in elke vector‑edit
 
 We hebben behandeld **hoe je SVG kunt extracten** uit HTML, **SVG‑bestanden kunt opslaan**, en zelfs **HTML SVG** kunt omzetten naar schone, zelfstandige graphics. Door de bovenstaande stappen te volgen kun je automatiseren
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

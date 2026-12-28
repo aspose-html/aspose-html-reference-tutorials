@@ -34,10 +34,6 @@ title: JavaScript futtatása Java-ban – Teljes Aspose.HTML útmutató
 url: /hu/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása – Teljes Aspose.HTML útmutató
 
 Gondolkodtál már azon, hogyan **execute JavaScript in Java** anélkül, hogy böngészőbe kellene lépned? Sok automatizálási helyzetben egy szkriptet kell kiértékelni, egy értéket olvasni, vagy egyszerűen csak valamit naplózni a Java oldalról. A jó hír, hogy az Aspose.HTML ezt gyerekjátékra könnyíti.
@@ -208,8 +204,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 27
 url: /zh/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中创建和管理 HTML 文档
 
 ## 介绍
@@ -198,9 +192,3 @@ Aspose.HTML for Java 为开发人员提供了功能强大的工具包，旨在�
 
 ### [Java XPath 教程：从 HTML 文件中提取图片 src](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath 教程展示了如何使用 Java 读取 HTML 文件、加载 HTML 文档，以及使用 XPath 提取图像 src。包含完整可运行的示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

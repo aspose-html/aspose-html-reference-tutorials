@@ -49,10 +49,6 @@ title: Java में HTML से PDF जनरेट करें – एक‑
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF उत्पन्न करें Java में – एक‑लाइन कोड उदाहरण
 
 क्या आपको कभी **HTML को PDF में बदलने** की ज़रूरत पड़ी लेकिन API बहुत भारी लगा? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस, रिपोर्ट, या स्थिर साइट स्नैपशॉट—PDF प्राप्त करने का सबसे तेज़ तरीका है HTML को किसी लाइब्रेरी को देना और उसे भारी काम करने देना।  
@@ -198,8 +194,6 @@ A: Use `PdfConversionOptions.setDpi(300)` before calling `convertHTML`.
 **परीक्षण किया गया:** Aspose HTML for Java 24.10  
 **लेखक:** Aspose  
 
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -271,11 +265,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [HTML को PDF Java में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/java/configuring-environment/)
 - [Aspose Html पूर्ण Java गाइड के साथ PDF पेज आकार सेट करें](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Aspose Html Async Java गाइड के साथ HTML को PDF में कैसे बदलें](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose.Html ile HTML Nasıl Kaydedilir – Tam C# Rehberi
 url: /tr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html ile HTML Nasıl Kaydedilir – Tam C# Rehberi
 
 Web'den aldığınız HTML'i geçici bir dosya oluşturmadan kaydetmenin **nasıl yapılacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici bir sayfayı çekip, üzerinde değişiklik yapıp, ardından ya bir istemciye akış olarak göndermek ya da bellekte saklamak istiyor. Bu öğreticide tam olarak bunu adım adım göstereceğiz—Aspose.Html kullanarak **URL'den HTML yükleme**, URL'yi HTML'e dönüştürme, sonucu **dize olarak** elde etme ve özellikle **özel kaynak yönetimi için handler nasıl oluşturulur** konusunu ele alacağız.
@@ -200,8 +196,3 @@ Bir sonraki adıma hazır mısınız? `MemoryStream`i `FileStream` ile değişti
 Bu rehberi faydalı bulduysanız, bir yıldız verin, ekip arkadaşlarınızla paylaşın ya da kendi varyasyonlarınızı yorum olarak bırakın. İyi kodlamalar ve HTML'i tamamen bellek içinde işleme özgürlüğünün tadını çıkarın!  
 
 ![HTML Nasıl Kaydedilir](/images/how-to-save-html.png "html nasıl kaydedilir")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

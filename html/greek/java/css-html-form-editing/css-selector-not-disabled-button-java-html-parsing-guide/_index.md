@@ -33,10 +33,6 @@ title: CSS selector για μη απενεργοποιημένο κουμπί �
 url: /el/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – Πλήρης Οδηγός Ανάλυσης HTML σε Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **css selector not disabled button** ενώ αναλύετε ένα αρχείο HTML σε Java; Δεν είστε ο μόνος που σκεπάζει το κεφάλι του για αυτό. Είτε δημιουργείτε έναν web‑scraper, δοκιμάζετε UI components, είτε απλώς χρειάζεστε να εξάγετε δεδομένα από μια στατική σελίδα, η εξοικείωση τόσο με XPath όσο και με CSS selectors σε Java είναι μια πραγματική ενίσχυση παραγωγικότητας.
@@ -186,8 +182,3 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 - [Πώς να Προσθέσετε CSS – Ενσωματωμένο CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να Επεξεργαστείτε CSS - Προηγμένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Δημιουργία εγγράφου html java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

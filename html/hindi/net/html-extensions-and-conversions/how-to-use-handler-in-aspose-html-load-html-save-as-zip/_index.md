@@ -23,10 +23,6 @@ title: Aspose.HTML में हैंडलर का उपयोग कैस
 url: /hi/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML में हैंडलर का उपयोग कैसे करें – HTML लोड करें, ZIP के रूप में सहेजें
 
 क्या आपने कभी सोचा है **how to use handler** जब आप अपनी .NET एप्लिकेशन में वेब पेज खींचते हैं? शायद आपने `HtmlDocument.Open` आज़माया और HTML प्राप्त किया, लेकिन इमेज़, CSS, और फ़ॉन्ट्स हवा में गायब हो गए। यह एक आम समस्या है—संसाधन खो जाते हैं जब तक आप Aspose.HTML को नहीं बताते कि उनके साथ क्या करना है।  
@@ -176,8 +172,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **अन्य Aspose.HTML फीचर्स का अन्वेषण:** PDF कन्वर्ज़न, DOM मैनिपुलेशन, या हेडलेस रेंडरिंग।
 
 यदि आपके पास किसी विशिष्ट उपयोग केस के बारे में प्रश्न हैं—शायद आपको JavaScript को संरक्षित करना है या ऑथेंटिकेशन‑प्रोटेक्टेड पेज़ को हैंडल करना है? नीचे कमेंट करें; मैं गहराई से मदद करने में खुशी महसूस करूंगा। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

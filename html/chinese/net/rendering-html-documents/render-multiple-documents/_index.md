@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/rendering-html-documents/render-multiple-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 .NET 中渲染多个文档
 
 在快节奏的 Web 开发和文档处理领域，拥有合适的工具至关重要。Aspose.HTML for .NET 是一个功能强大的库，使开发人员能够轻松操作和呈现 HTML 文档。在本教程中，我们将深入研究如何使用 Aspose.HTML for .NET 呈现多个文档。
@@ -97,10 +93,3 @@ Aspose.HTML for .NET 是一个 .NET 库，使开发人员能够以编程方式�
 
 ### 5. 在哪里可以获得 Aspose.HTML for .NET 的支持？
 您可以在以下位置找到支持和社区讨论[Aspose.HTML 论坛](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

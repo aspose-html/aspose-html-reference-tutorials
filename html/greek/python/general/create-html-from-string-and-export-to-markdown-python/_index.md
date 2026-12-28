@@ -56,10 +56,6 @@ title: Δημιουργία HTML από συμβολοσειρά και εξαγ
 url: /el/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από συμβολοσειρά και εξαγωγή σε Markdown (Python)
 
 Αν χρειάζεστε **create HTML from string** και στη συνέχεια **convert HTML to Markdown**, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία. Θα μάθετε πώς να εξάγετε HTML σε Markdown ελέγχοντας ποιες λειτουργίες—όπως σύνδεσμοι και παράγραφοι—συμπεριλαμβάνονται.
@@ -269,8 +265,3 @@ test_markdown_file(output_path)
 - [Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

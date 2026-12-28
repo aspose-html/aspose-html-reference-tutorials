@@ -24,10 +24,6 @@ title: تمكين تنفيذ النص البرمجي في جافا – دليل 
 url: /ar/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تنفيذ السكريبت في جافا – دليل Aspose.HTML الكامل
 
 هل تساءلت يوماً كيف **enable script execution** عند معالجة ملف HTML في جافا؟ ربما تقوم بإنشاء مُعالج من جانب الخادم، أو تحتاج ببساطة لاستخراج القيم التي يولدها JavaScript في وقت التشغيل. في هذا الدرس ستتعرف بالضبط على كيفية تشغيل تنفيذ السكريبت، **set script timeout**، واستخراج لون الخلفية المحسوب من عنصر ديناميكي — كل ذلك باستخدام Aspose.HTML.
@@ -210,8 +206,3 @@ public class JsAndDomTutorial {
 ---
 
 ![Screenshot showing enable script execution in Aspose.HTML](/images/enable-script-execution.png "Enable script execution in Aspose.HTML example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

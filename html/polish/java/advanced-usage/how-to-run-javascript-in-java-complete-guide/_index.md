@@ -24,10 +24,6 @@ title: Jak uruchomić JavaScript w Javie – kompletny przewodnik
 url: /pl/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić JavaScript w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak uruchomić JavaScript w Javie** bez wciągania ciężkiej przeglądarki? Nie jesteś sam. Wielu programistów musi **modyfikować HTML za pomocą JavaScript** po stronie serwera, generować dynamiczną zawartość lub po prostu testować fragmenty kodu bez opuszczania IDE. W tym samouczku przeprowadzimy praktyczny przykład, który pokaże dokładnie, jak uruchomić JavaScript w Javie, stworzyć dokument HTML w stylu Java i w końcu **pobrać zewnętrzny HTML w Javie** do dalszego przetwarzania.
@@ -272,8 +268,3 @@ Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na rozszerzenia, śmia�
 **Ostatnia aktualizacja:** 2026-03-07  
 **Testowano z:** Aspose.HTML 23.9 (najnowsza w momencie pisania)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

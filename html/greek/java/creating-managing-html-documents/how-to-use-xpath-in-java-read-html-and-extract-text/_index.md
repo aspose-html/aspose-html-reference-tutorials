@@ -24,10 +24,6 @@ title: Πώς να χρησιμοποιήσετε XPath στη Java – Διαβ
 url: /el/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε XPath σε Java – Ανάγνωση HTML και Εξαγωγή Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε xpath** όταν χρειάζεται να διαβάσετε ένα αρχείο HTML σε Java; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ίδιο εμπόδιο όταν προσπαθούν να εξάγουν τίτλους, επικεφαλίδες ή οποιονδήποτε άλλο κόμβο από μια σελίδα που δημιουργείται από το web. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να ερωτήσετε το DOM ακριβώς όπως θα το κάνατε σε ένα πρόγραμμα περιήγησης, και στη συνέχεια να πάρετε το κείμενο που χρειάζεστε.
@@ -201,8 +197,3 @@ Node paragraph = document.selectSingleNode("//p[@class='intro']");
 Στη συνέχεια, μπορείτε να εξερευνήσετε το **xpath select element java** για πιο σύνθετα ερωτήματα, ή να συνδυάσετε αυτήν την προσέγγιση με το **java extract element text** από πολλαπλούς κόμβους για να δημιουργήσετε έναν μικρό‑crawler. Οι δυνατότητες είναι ατελείωτες, και ο κώδικας που μόλις γράψατε θα λειτουργήσει ως αξιόπιστο δομικό στοιχείο.  
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση χαρακτηριστικών, ονοματοχώρων ή βελτιώσεις απόδοσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cara mengaktifkan antialiasing untuk rendering gambar HTML di C#
 url: /id/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengaktifkan antialiasing untuk rendering gambar HTML di C#
 
 Jika Anda perlu **cara mengaktifkan antialiasing** saat mengonversi konten web menjadi bitmap, tutorial ini memberikan solusi lengkap yang siap dijalankan. Rendering gambar berkualitas tinggi penting ketika Anda menghasilkan thumbnail, PDF, atau screenshot yang harus tampak tajam di semua tampilan. Pada akhir panduan ini Anda akan dapat merender HTML ke gambar dengan tepi yang halus dan tanpa artefak bergerigi.
@@ -229,7 +225,6 @@ class Program
         Console.Write
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -237,8 +232,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara merender html ke gambar dengan C# – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [Tutorial HTML ke Gambar – Render HTML ke PNG di C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Cara Menggunakan Aspose untuk Render HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

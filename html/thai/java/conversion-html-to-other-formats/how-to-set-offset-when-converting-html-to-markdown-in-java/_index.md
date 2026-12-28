@@ -22,10 +22,6 @@ title: วิธีกำหนดออฟเซ็ตเมื่อแปล�
 url: /th/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า Offset เมื่อแปลง HTML เป็น Markdown ใน Java
 
 เคยสงสัย **วิธีตั้งค่า offset** เพื่อให้หัวข้อของคุณจัดตำแหน่งได้อย่างถูกต้องหลังจาก *แปลง HTML เป็น markdown* หรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อ Markdown ที่สร้างขึ้นเริ่มต้นด้วย `#` แทน `##` โดยเฉพาะเมื่อ HTML ต้นฉบับใช้หัวข้อระดับบนสุดอยู่แล้ว ในบทเรียนนี้เราจะเดินผ่านขั้นตอนทั้งหมด—โหลดไฟล์ HTML, ปรับค่า offset ของระดับหัวข้อ, แปลงไฟล์, และสุดท้าย **บันทึกไฟล์ markdown** 
@@ -178,8 +174,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 เราได้อธิบาย **วิธีตั้งค่า offset** ด้วย `MarkdownSaveOptions`, แสดงตัวอย่างเต็มของ *convert html to markdown* และสาธิตวิธี **บันทึกไฟล์ markdown** อย่างปลอดภัย ด้วยขั้นตอนเหล่านี้คุณสามารถแปลงเนื้อหา HTML เป็น Markdown ที่มีโครงสร้างลำดับชั้นที่สะอาดจาก Java ได้อย่างเชื่อถือได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

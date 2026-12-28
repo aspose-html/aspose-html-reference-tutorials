@@ -22,10 +22,6 @@ title: تحويل المستند إلى PNG – دليل C# الكامل
 url: /ar/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المستند إلى PNG – دليل C# الكامل
 
 هل احتجت يومًا إلى **تحويل المستند إلى PNG** لكن لم تكن متأكدًا من الإعدادات التي تمنحك مخرجات واضحة ومقاسات صحيحة؟ لست وحدك. في العديد من المشاريع—التقارير، المصغرات، أو معاينات الويب—الحصول على أبعاد الصورة وجودتها أمر حاسم، والكود أدناه يوضح لك بالضبط كيفية القيام بذلك.
@@ -241,8 +237,3 @@ class ConvertToPngDemo
 أنت الآن تعرف كيف **convert document to PNG** في C# مع القدرة الدقيقة على **set image dimensions**، **adjust image quality**، و**save rendered image** بكفاءة. سواء كنت تولد مصغرة واحدة أو معرضًا كاملاً من الصفحات، فإن النمط المعروض يمنحك السيطرة الكاملة على المخرجات.
 
 الخطوات التالية؟ جرّب استبدال `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

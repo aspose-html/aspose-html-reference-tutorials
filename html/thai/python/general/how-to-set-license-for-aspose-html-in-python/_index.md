@@ -56,10 +56,6 @@ title: วิธีตั้งค่าไลเซนส์สำหรับ 
 url: /th/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าไลเซนส์สำหรับ Aspose.HTML ใน Python
 
 หากคุณต้องการ **วิธีตั้งค่าไลเซนส์** สำหรับ Aspose.HTML เมื่อใช้ Python คู่มือนี้จะให้โซลูชันที่พร้อมใช้งานและทำงานได้ครบถ้วน โดยทำตามขั้นตอนคุณจะสามารถ **ลบลายน้ำการประเมิน** ที่ปรากฏบน HTML หรือ PDF ที่สร้างออกมาได้
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

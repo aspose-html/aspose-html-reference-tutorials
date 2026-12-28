@@ -31,10 +31,6 @@ title: Python'da SaveOptions Nasıl Kullanılır – HTML Sayfalarını Kırpma
 url: /tr/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da SaveOptions Kullanımı – HTML Sayfalarını Kırpma
 
 Hiç **SaveOptions nasıl kullanılır** sorusunu aklınızda bulundunuz mu, devasa bir HTML dosyasını hiçbir şeyi bozmayacak şekilde küçültmek için? Tek başınıza değilsiniz. Bir sayfayı içe aktardığınızda, içinde onlarca iç içe kaynak—CSS, JS ya da hatta diğer HTML parçacıkları—bulunduğunda, çıktınız kontrol edilemez bir şekilde şişebilir.  
@@ -214,8 +210,3 @@ Bir deneyin, farklı `max_handling_depth` değerleriyle oynayın ve kırpılmı�
 - [C#’ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML’yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [C#’ta HTML’yi Zip’lemek – HTML’yi Zip’e Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

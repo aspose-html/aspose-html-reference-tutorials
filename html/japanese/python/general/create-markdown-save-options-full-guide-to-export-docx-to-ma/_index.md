@@ -57,10 +57,6 @@ title: Markdown保存オプションの作成 – DOCXからMarkdownへのエク
 url: /ja/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown保存オプションの作成 – DOCXをMarkdownにエクスポート
 
 APIドキュメントを何度も探さずに **markdown保存オプションを作成** したいと思ったことはありませんか？ あなただけではありません。Word の `.docx` ファイルをクリーンで Git 互換の Markdown に変換する際、適切な保存オプションが大きな違いを生みます。
@@ -229,8 +225,3 @@ A: 脚注はインライン参照（`[^1]`）として出力され、ファイ�
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

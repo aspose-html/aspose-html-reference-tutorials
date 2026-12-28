@@ -57,10 +57,6 @@ title: fetch json javascript – Πλήρης Οδηγός Java για τη Δη
 url: /el/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – Πλήρης Οδηγός Java για Δημιουργία Εγγράφου HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **fetch json javascript** από ένα δημόσιο API και να ενσωματώσετε το αποτέλεσμα απευθείας σε ένα στατικό αρχείο HTML που δημιουργείται από τη Java; Δεν είστε ο μόνος που σκεπάζεστε το κεφάλι σας γι' αυτό. Σε πολλά έργα—σκεφτείτε γρήγορα‑πρωτότυπα dashboards ή αυτοματοποιημένους δημιουργούς αναφορών—πρέπει να τραβήξετε δεδομένα JSON και **display json html** χωρίς να ξεκινήσετε έναν πλήρη web server.
@@ -314,8 +310,3 @@ public class JsExecution {
 - [Δημιουργία Εγγράφων HTML Ασύγχρονα στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Δημιουργία Αρχείου HTML Java & Ρύθμιση Υπηρεσίας Δικτύου (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,8 +65,8 @@ schemas:
       - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
       - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: HTML을 Zip으로 저장 – 인‑메모리 아카이브를 위한 완전 C# 가이드
 url: /ko/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML을 Zip으로 저장 – 인‑메모리 아카이브를 위한 완전 C# 가이드
 
@@ -310,8 +306,3 @@ A: 핸들러가 해당 리소스를 다운로드하려 시도합니다. 네트�
 
 **Q: `MemoryStream`에 대해 `Dispose`를 호출해야 하나요?**  
 A: 엄격히 말해 필수는 아닙니다—메서드가 반환되고 `using` 블록이 끝나면 자동으로 해제됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /id/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan aspose: Teknik Ekstensi CSS Lanjutan dengan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -216,10 +212,3 @@ Anda kini mengetahui **cara menggunakan Aspose.HTML untuk Java** untuk menerapka
 - [Cara Mengedit CSS - Penyuntingan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Buat dokumen html java dengan CSS internal menggunakan Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Buat PDF dari HTML – Atur User Style Sheet di Aspose.HTML untuk Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

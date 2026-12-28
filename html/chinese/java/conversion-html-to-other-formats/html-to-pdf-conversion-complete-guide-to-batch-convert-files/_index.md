@@ -21,10 +21,6 @@ title: HTML 转 PDF 转换 – 使用 Aspose.HTML 批量转换文件的完整指
 url: /zh/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – 完整功能批量转换教程
 
 是否曾经需要对数十个文件进行 **html to pdf conversion**，并且想知道是否必须为每个文件单独运行一个进程？这是一项常见的痛点，尤其是当同一项目还需要将 SVG 图形转换为 PNG 图像或将电子书转换为 Word 文档时。在本指南中，我们将向您展示 **how to batch convert** 一组混合文档，只需使用一个简洁的 Java 程序。
@@ -226,8 +222,3 @@ Aspose.HTML 默认将诊断信息写入控制台。您可以通过配置 `java.u
 准备好下一步了吗？尝试添加 PDF 水印、压缩 PNG 输出，或将此批处理作业集成到 Spring Boot 微服务中。同样的模式可扩展——只需继续排队作业，让批处理引擎完成繁重工作。
 
 如果您遇到任何问题或有进一步改进的想法，欢迎在下方留言。祝编码愉快，享受批处理转换的简洁！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

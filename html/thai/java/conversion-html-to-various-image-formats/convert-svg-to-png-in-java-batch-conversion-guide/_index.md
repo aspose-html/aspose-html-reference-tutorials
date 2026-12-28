@@ -22,10 +22,6 @@ title: แปลง SVG เป็น PNG ใน Java – คู่มือก�
 url: /th/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง SVG เป็น PNG ใน Java – คู่มือการแปลงแบบชุด
 
 เคยต้องการ **convert SVG to PNG** แต่ติดขัดในการจัดการกับหลายสิบไฟล์พร้อมกันหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อมีโฟลเดอร์เต็มด้วยไอคอนเวกเตอร์และต้องการภาพราสเตอร์ที่คมชัดโดยไม่ต้องเปิดแต่ละไฟล์ด้วยตนเอง  
@@ -231,8 +227,3 @@ A: Aspose.HTML โหลดฟอนต์ระบบโดยอัตโน�
 - **Embedding the conversion into a Spring Boot REST service** เพื่อให้แอปพลิเคชันอื่น ๆ สามารถขอ PNG ได้ทันที  
 - **Optimizing PNG output size** ด้วย `PngOptions` เพื่อปรับระดับการบีบอัด—มีประโยชน์เมื่อคุณส่งสินทรัพย์ไปยังเว็บ  
 - **Automating image asset pipelines** ด้วยปลั๊กอิน Maven หรือ Gradle ที่เรียกใช้  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: selector de consultas div class – Cómo seleccionar un div por clase y 
 url: /es/java/css-html-form-editing/query-selector-div-class-how-to-select-a-div-by-class-and-ge/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # query selector div class – Guía completa de Java
 
 ¿Alguna vez te has preguntado cómo **query selector div class** en Java sin volverte loco? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando necesitan *select element by class* y luego leer los valores finales de CSS como el color del texto. ¿La buena noticia? Con Aspose.HTML for Java todo el proceso es pan comido.
@@ -242,8 +238,3 @@ El ejemplo completo y ejecutable muestra el código exacto que necesitas, y las 
 Dominar el patrón **query selector div class** abre mucho poder cuando necesitas inspeccionar o transformar HTML de forma programática. Ya sea que estés construyendo un rastreador, una herramienta de pruebas UI o un generador de correos electrónicos dinámicos, la capacidad de **get element computed style** y **retrieve text color** (o cualquier otra propiedad) te brinda un control fino sin necesidad de un navegador.
 
 Ejecuta el código, ajusta el CSS y observa cómo la consola revela los colores exactos que usa tu página web. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

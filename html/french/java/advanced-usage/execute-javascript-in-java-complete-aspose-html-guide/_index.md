@@ -33,10 +33,6 @@ title: Exécuter du JavaScript en Java – Guide complet d’Aspose.HTML
 url: /fr/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter JavaScript en Java – Guide complet Aspose.HTML
 
 Vous êtes-vous déjà demandé comment **exécuter JavaScript en Java** sans passer par un navigateur ? Dans de nombreux scénarios d'automatisation, vous devez évaluer un script, lire une valeur ou simplement enregistrer quelque chose depuis le côté Java. La bonne nouvelle, c'est qu'Aspose.HTML rend cela très simple.
@@ -207,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exécuter JavaScript en Java – Guide complet](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Comment ajouter un gestionnaire avec Aspose.HTML pour Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Hogyan menthetünk SVG-t PNG-ként Python segítségével – teljes útm
 url: /hu/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az SVG-t PNG-ként Python segítségével – teljes útmutató
 
 Ha **hogyan mentse el az SVG-t** raszteres képként, ez a tutorial egy azonnal futtatható megoldást mutat be. Megtanulja, hogyan töltsön be egy vektor SVG fájlt, opcionálisan állítsa be a képm mentési beállításokat, és exportálja az eredményt PNG formátumba mindössze három sor kóddal.
@@ -253,8 +249,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [svg to png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG dokumentum PNG-ként való megjelenítése .NET-ben az Aspose.HTML segítségével](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Hogyan állítsuk be a DPI-t SVG PNG-re konvertálásakor Java-val](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

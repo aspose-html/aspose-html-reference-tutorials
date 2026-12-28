@@ -45,10 +45,6 @@ title: فتح الروابط في علامة تبويب جديدة – دليل 
 url: /ar/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح الروابط في علامة تبويب جديدة – دليل كامل لتحديث روابط HTML
 
 هل احتجت يومًا إلى **open links new tab** على صفحة HTML ثابتة لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عند تنظيف المواقع القديمة أو إضافة تحسينات الوصول. في هذا الدرس سنستعرض حلًا عمليًا يقوم بـ **adds target blank**، **changes link target**، ويحفظ **saves modified html** بأمان — كل ذلك ببضع أسطر من Python.
@@ -264,8 +260,3 @@ anchors = soup.select(selector)
 
 - [كيفية تعديل HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

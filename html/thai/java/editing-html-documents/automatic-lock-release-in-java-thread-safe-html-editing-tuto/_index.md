@@ -24,10 +24,6 @@ title: การปลดล็อกอัตโนมัติใน Java – 
 url: /th/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปล่อยล็อกอัตโนมัติใน Java – คู่มือการแก้ไข HTML อย่างปลอดภัยต่อเธรด
 
 เคยต้องการ **การปล่อยล็อกอัตโนมัติ** ขณะจัดการหลายเธรดที่แก้ไขไฟล์ HTML เดียวกันหรือไม่? นี่เป็นปัญหาที่พบบ่อย—โค้ดของคุณอาจทำให้ตัวเองทำงานทับกัน ส่งผลให้ markup เสียหายหรือเกิดข้อยกเว้นแบบสุ่ม ในคู่มือนี้เราจะสาธิตวิธีโหลดเอกสาร HTML ด้วย Java, สร้างองค์ประกอบ HTML ด้วย Java, และเพิ่มย่อหน้าไปยัง HTML อย่างปลอดภัย ทั้งหมดนี้ขณะ **run multiple threads java** โดยไม่ต้องปลดล็อกด้วยตนเอง
@@ -195,8 +191,3 @@ new Thread(imageTask, "ImgThread").start();
 - สำรวจ API การจัดการ CSS ของ Aspose.HTML เพื่อสไตล์ย่อหน้าที่คุณเพิ่งเพิ่ม
 
 หากเจอปัญหาใด ๆ หรืออยากแชร์วิธีที่คุณปรับใช้รูปแบบนี้ในโปรเจกต์ของคุณ อย่าลังเลที่จะคอมเมนต์ไว้ด้านล่าง ขอให้สนุกกับการทำงานหลายเธรด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

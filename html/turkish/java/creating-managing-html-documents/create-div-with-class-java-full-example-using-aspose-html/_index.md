@@ -47,10 +47,6 @@ title: java sınıfı ile div oluşturma – Aspose.HTML Kullanarak Tam Örnek
 url: /tr/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da sınıf ile div oluşturma – Tam Aspose.HTML Rehberi
 
 Hiç **create div with class java**'ı dize birleştirme ile uğraşmadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. İster bir gösterge paneli kartı, ister yeniden kullanılabilir bir widget oluşturuyor olun, ister sadece HTML üretimiyle oynuyor olun, Aspose.HTML'in Fluent API'si işi bir parkta yürümek gibi hissettiriyor.
@@ -288,8 +284,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.HTML'de Boş HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Java için Aspose.HTML'de CSS Ekleme – HTML Belgelerine Satır İçi CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java ile DOM Mutasyon Gözlemcisi Kullanarak Elemanı Gövdeye Ekleme](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

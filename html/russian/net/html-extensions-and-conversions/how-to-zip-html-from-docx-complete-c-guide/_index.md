@@ -26,10 +26,6 @@ title: Как архивировать HTML из DOCX – Полное руко�
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как упаковать HTML из DOCX – Полное руководство на C#  
 
 Когда‑нибудь задавались вопросом **how to zip html**, которую вы генерируете из документа Word? Возможно, вам нужен один архив для передачи клиенту или хранения в облаке, и вы не хотите папку с разрозненными файлами. В этом руководстве мы пройдём процесс преобразования .docx в HTML, упакуем результат в ZIP‑файл и затем отрендерим тот же документ в PNG‑изображение с пользовательским размером и жирным шрифтом. По пути мы также рассмотрим *convert docx to html*, *set image size*, *export word to png* и *how to set bold font* — всё в одном цельном примере.
@@ -274,8 +270,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | ZIP contains empty `document_files` folder | `MyResourceHandler` вернул другое имя файла или выбросил исключение | Убедитесь, что `ResourceSaving` не отменяет сохранение (`args.Cancel = false`). |
 | Text not bold in PNG |  |  |
 ` 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

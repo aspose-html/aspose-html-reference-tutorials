@@ -36,10 +36,6 @@ title: Comment lier des données à un tableau HTML dynamique avec les colonnes 
 url: /fr/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lier des données à un tableau HTML dynamique avec des colonnes prénom et nom de famille
 
 Si vous avez besoin de **comment lier des données** dans un tableau qui s’agrandit à chaque enregistrement, ce guide propose une solution complète. Vous verrez comment générer un tableau HTML dynamique, remplir les lignes du tableau et afficher le prénom et le nom de chaque personne sans écrire de balisage répétitif.
@@ -313,14 +309,8 @@ Vous savez maintenant **comment lier des données** à un **tableau HTML dynamiq
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Comment modifier l’arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Comment activer JavaScript dans Aspose HTML – Charger le HTML & obtenir le texte](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

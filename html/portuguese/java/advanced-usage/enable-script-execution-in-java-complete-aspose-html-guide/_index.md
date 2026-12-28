@@ -24,10 +24,6 @@ title: Habilitar a Execução de Scripts em Java – Guia Completo do Aspose.HTM
 url: /pt/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar Execução de Scripts em Java – Guia Completo do Aspose.HTML
 
 Já se perguntou como **habilitar a execução de scripts** ao processar um arquivo HTML em Java? Talvez você esteja construindo um renderizador do lado do servidor, ou simplesmente precise extrair valores gerados por JavaScript em tempo de execução. Neste tutorial você verá exatamente como ativar a execução de scripts, **definir o tempo limite do script**, e obter a cor de fundo calculada de um elemento dinâmico — tudo com Aspose.HTML.
@@ -210,8 +206,3 @@ Feliz codificação, e não se esqueça de experimentar as variações de tempo 
 ---
 
 ![Captura de tela mostrando habilitação da execução de scripts no Aspose.HTML](/images/enable-script-execution.png "Exemplo de habilitação da execução de scripts no Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

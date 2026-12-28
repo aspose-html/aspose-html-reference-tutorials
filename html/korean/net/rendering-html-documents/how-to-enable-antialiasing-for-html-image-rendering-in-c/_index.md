@@ -34,10 +34,6 @@ title: C#에서 HTML 이미지 렌더링에 안티앨리어싱을 활성화하�
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 이미지 렌더링을 위한 안티앨리어싱 활성화 방법
 
 웹 콘텐츠를 비트맵으로 변환할 때 **안티앨리어싱을 활성화하는 방법**이 필요하다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 썸네일, PDF, 또는 스크린샷을 생성할 때 고품질 이미지 렌더링은 어떤 디스플레이에서도 선명하게 보이도록 하는 데 중요합니다. 이 가이드를 끝까지 따라오면 부드러운 가장자리와 톱니 모양의 아티팩트 없이 HTML을 이미지로 렌더링할 수 있게 됩니다.
@@ -169,8 +165,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 아래는 새 콘솔‑앱 프로젝트에 복사해 바로 실행할 수 있는 완전한 프로그램입니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -178,8 +172,3 @@ Horizontal DPI: 300, Vertical DPI: 300
 - [C#으로 HTML을 이미지로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML을 이미지로 변환 튜토리얼 – C#에서 HTML을 PNG로 렌더링](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

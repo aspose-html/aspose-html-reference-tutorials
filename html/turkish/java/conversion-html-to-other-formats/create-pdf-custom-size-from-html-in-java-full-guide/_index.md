@@ -52,10 +52,6 @@ title: Java'da HTML'den PDF'ye dönüştürürken PDF sayfa boyutunu nasıl ayar
 url: /tr/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF'ye Dönüştürürken PDF Sayfa Boyutunu Java'da Nasıl Ayarlarsınız
 
 HTML kaynağından **PDF özel boyutlu** dosyalar oluşturmanız gerektiğinde, boyutları veya görüntü keskinliğini nasıl kontrol edeceğinizden emin olmadınız mı? Tek başınıza değilsiniz—birçok geliştirici, varsayılan A4 çıktısının fatura şablonları veya pazarlama broşürleri için yanlış göründüğü zaman bu sorunla karşılaşıyor.  
@@ -230,11 +226,3 @@ C: Üretim için ticari bir Aspose.HTML lisansı gereklidir; geliştirme ve test
 - [HTML'yi PDF'ye Dönüştür Java – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
 - [HTML'yi PDF'ye Dönüştür Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java ile Canvas'ı PDF'ye Dönüştür](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

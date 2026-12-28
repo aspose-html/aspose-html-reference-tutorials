@@ -22,10 +22,6 @@ title: Vytvořte HTML z Markdownu v Javě – Úplný průvodce krok za krokem
 url: /cs/java/creating-managing-html-documents/create-html-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML z Markdownu v Javě – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit HTML z markdownu**, ale nebyli jste si jisti, která knihovna to umožní v čisté Javě? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když chtějí převést obsah z lehkého značkovacího jazyka do web‑připraveného formátu. Dobrou zprávou je, že Aspose.HTML to udělá hračkou a můžete při tom ještě vložit vlastní CSS.
@@ -230,8 +226,3 @@ Nyní víte, jak **vytvořit HTML z markdownu** v Javě pomocí Aspose.HTML, jak
 Jste připraveni na další výzvu? Zkuste převést celou složku dokumentace nebo experimentujte s různými CSS tématy, aby odpovídala vaší značce. Pokud potřebujete převádět markdown v jiných jazycích, logika zůstává stejná – stačí vyměnit Java‑specifické API za jejich .NET nebo Python ekvivalenty.
 
 Šťastné kódování a ať se vám markdown vždy promění v krásné HTML bez zbytečných komplikací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

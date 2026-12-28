@@ -22,10 +22,6 @@ title: 在 C# 中创建内存流 – 完整指南，包含 HTML 渲染和 ZIP �
 url: /zh/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Memory Stream – 完整指南（HTML 渲染 & ZIP 导出）
 
 是否曾想过 **在 C# 中创建 memory stream**，然后将 HTML 文档转换为 PNG 图像、ZIP 文件，甚至实时更改其字体样式？你并不孤单。许多开发者在需要文档的内存表示却不想触碰文件系统时会卡住。
@@ -271,8 +267,3 @@ class Program
 - 将多个 HTML 页面 **合并为一个 ZIP**，实现批量导出。
 
 尽情实验吧，如有疑问欢迎留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

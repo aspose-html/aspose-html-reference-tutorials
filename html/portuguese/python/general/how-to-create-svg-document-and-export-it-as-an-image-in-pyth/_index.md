@@ -34,10 +34,6 @@ title: Como criar um documento SVG e exportá-lo como imagem em Python
 url: /pt/python/general/how-to-create-svg-document-and-export-it-as-an-image-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar documento SVG e exportá-lo como imagem em Python
 
 Se você precisar **create SVG document** programaticamente, este tutorial mostra exatamente como fazer isso com Python. Você verá um script completo que cria um círculo simples, salva o SVG em um arquivo e produz uma imagem SVG exportável que pode ser incorporada em qualquer lugar.
@@ -206,8 +202,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar e Gerenciar Documentos SVG no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Salvar Documento SVG no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

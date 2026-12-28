@@ -21,10 +21,6 @@ title: 如何使用样式化文本创建 HTML – 完整 C# 指南
 url: /zh/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 创建带样式的 HTML – 完整指南
 
 是否曾经想过 **how to create HTML**（如何创建 HTML）而不必与字符串拼接苦苦挣扎？你并不孤单。在许多项目中，你需要生成一小段标记——比如邮件正文或动态报告——同时保持样式的整洁和可维护。好消息是，使用 Aspose.HTML 你可以以编程方式完成，而且你将看到 **how to apply font**（如何应用字体）设置、**style text bold italic**（如何将文本加粗斜体）以及 **add paragraph element**（如何添加段落元素）的完整过程，全部在 IDE 中完成。
@@ -232,8 +228,3 @@ A: 可以设置 `paragraph.ClassName = "myClass"`，随后在文档头部添加 
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="how to create html screenshot"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

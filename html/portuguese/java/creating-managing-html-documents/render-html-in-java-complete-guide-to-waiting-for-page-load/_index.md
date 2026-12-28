@@ -23,10 +23,6 @@ title: Renderizar HTML em Java – Guia Completo para Esperar o Carregamento da 
 url: /pt/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML em Java – Guia Completo
 
 Já precisou **renderizar HTML em Java** mas a página ficava carregando para sempre por causa de scripts assíncronos? Você não é o único a bater nessa parede. Sites modernos dependem de `async/await`, chamadas `fetch` e templating do lado do cliente, então um simples `HttpURLConnection` só devolve o esqueleto, não o DOM final que realmente importa.
@@ -162,8 +158,3 @@ O que vem a seguir? Você pode:
 Sinta‑se à vontade para experimentar diferentes seletores, capturar screenshots (`htmlDoc.save("page.png")`) ou até injetar seu próprio JavaScript antes de chamar `waitForLoad()`. As possibilidades são tão infinitas quanto a web.
 
 Tem perguntas ou encontrou um bug estranho? Deixe um comentário abaixo e vamos solucionar juntos. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

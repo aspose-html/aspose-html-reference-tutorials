@@ -22,10 +22,6 @@ title: แปลง HTML เป็น PDF ใน Java – ตั้งค่า�
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ใน Java – ตั้งขนาดหน้าและระยะขอบ
 
 ต้องการ **แปลง HTML เป็น PDF ใน Java**? มีปัญหาในการ **ตั้งขนาดหน้าของ PDF** หรือ **เพิ่มระยะขอบของ PDF**? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ PDF สุดท้ายต้องสอดคล้องกับแบรนด์ของบริษัท ซึ่งหมายถึงขนาดหน้าที่แม่นยำและระยะขอบที่เรียบร้อย.  
@@ -186,8 +182,3 @@ Aspose.HTML ให้คุณแทรกส่วน HTML ที่ทำห�
 ## เคล็ดลับสำหรับโค้ดพร้อมใช้งานใน Production
 
 - **License the library** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

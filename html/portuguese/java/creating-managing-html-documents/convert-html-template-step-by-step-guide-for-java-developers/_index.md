@@ -66,10 +66,6 @@ title: Converter modelo HTML – guia passo a passo para desenvolvedores Java
 url: /pt/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter modelo html – guia completo para desenvolvedores Java
 
 Se você precisa **convert html template** com dados dinâmicos, este tutorial mostra exatamente como fazer isso em Java. Você aprenderá a **generate html from xml**, anexar a fonte XML a um modelo e executar uma **html to html conversion** confiável em apenas algumas linhas de código.
@@ -286,8 +282,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Como converter HTML para MHTML com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Converter HTML para String usando Aspose.HTML para Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

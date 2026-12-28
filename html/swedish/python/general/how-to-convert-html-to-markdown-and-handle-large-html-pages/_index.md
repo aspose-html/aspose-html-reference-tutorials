@@ -73,10 +73,6 @@ title: Hur man konverterar HTML till Markdown och hanterar stora HTML‑sidor
 url: /sv/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar HTML till Markdown och hanterar stora HTML‑sidor
 
 Om du behöver **konvertera HTML till Markdown** visar den här guiden ett pålitligt sätt att göra det med Aspose.HTML för Python. När källfilen är en **stor HTML‑sida** håller samma metod minnesanvändningen låg och undviker prestandaflaskhalsar.
@@ -250,8 +246,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

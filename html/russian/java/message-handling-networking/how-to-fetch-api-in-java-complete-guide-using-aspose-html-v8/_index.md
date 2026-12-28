@@ -26,10 +26,6 @@ title: Как использовать Fetch API в Java – Полное ру�
 url: /ru/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить fetch API в Java – Полное руководство с использованием Aspose HTML V8 Engine
 
 Когда‑то задавались вопросом **как выполнить fetch API** из Java без тяжёлого HTTP‑клиента? Вы не одиноки. Многие разработчики тянутся к Apache HttpClient или OkHttp, затем устают от шаблонного кода и думают: «Должен быть более чистый способ».  
@@ -194,8 +190,3 @@ A: Каждый `HTMLDocument` владеет собственным экзем�
 Экспериментируйте — заменяйте примерный API своим, меняйте извлечение JSON или даже рендерьте полученные данные в HTML‑шаблон с помощью возможностей DOM‑манипуляций Aspose HTML. Возможности безграничны, когда вы сочетаете надёжность Java с гибкостью JavaScript.
 
 Счастливого кодинга и наслаждайтесь простотой получения API **how to fetch api**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

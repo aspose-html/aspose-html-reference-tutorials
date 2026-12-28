@@ -34,10 +34,6 @@ title: วิธีเปิดใช้งานการแอนตี้เ�
 url: /th/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน antialiasing สำหรับการเรนเดอร์รูปภาพ HTML ใน C#
 
 หากคุณต้องการ **how to enable antialiasing** ขณะแปลงเนื้อหาเว็บเป็นบิตแมพ, บทแนะนำนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน คุณภาพการเรนเดอร์ภาพระดับสูงมีความสำคัญเมื่อคุณสร้างรูปย่อ, PDF หรือสกรีนช็อตที่ต้องดูคมชัดบนหน้าจอใดก็ได้ เมื่อจบคู่มือนี้คุณจะสามารถเรนเดอร์ HTML เป็นภาพที่มีขอบเรียบและไม่มีรอยหยัก
@@ -169,8 +165,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 ด้านล่างเป็นโปรแกรมสมบูรณ์ที่คุณสามารถคัดลอกไปยังโปรเจกต์ console‑app ใหม่และรันได้ทันที
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณเอง
@@ -178,8 +172,3 @@ Horizontal DPI: 300, Vertical DPI: 300
 - [วิธีเรนเดอร์ html เป็นภาพด้วย C# – คู่มือเต็ม](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [บทเรียน HTML เป็นภาพ – เรนเดอร์ HTML เป็น PNG ด้วย C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนต่อขั้นตอน](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

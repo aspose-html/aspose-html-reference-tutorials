@@ -56,10 +56,6 @@ title: 如何在 C# 中使用 Aspose.HTML 的 HtmlSaveOptions
 url: /zh/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.HTML 的 HtmlSaveOptions
 
 如果您需要控制 Aspose.HTML 保存 HTML 文档的方式，**学习如何使用 HtmlSaveOptions 至关重要**。本教程将逐步演示如何使用 HtmlSaveOptions 在保存文档时启用粗体和斜体网络字体样式。
@@ -301,8 +297,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [如何使用 Aspose.Html 保存 HTML – 完整 C# 指南](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [如何在 C# 中使用 Aspose 将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Δημιουργία PDF από HTML σε Java – Μετατροπή HTM
 url: /el/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML σε Java – Μετατροπή HTML σε PDF σε Μία Γραμμή
 
 Αν χρειάζεστε **δημιουργία PDF από HTML** άμεσα, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.HTML for Java. Σε λίγα δευτερόλεπτα θα μάθετε να μετατρέπετε ένα τοπικό ή απομακρυσμένο αρχείο `.html` σε PDF υψηλής πιστότητας χρησιμοποιώντας μία μόνο κλήση API. Αυτή η προσέγγιση εξαλείφει την ανάγκη για headless browsers, εξωτερικά εργαλεία γραμμής εντολών ή χειροκίνητη επεξεργασία.
@@ -254,10 +250,3 @@ Converter.convert(inputHtmlPath, outputPdfPath, options);
 - [Μετατροπή HTML σε PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/java/configuring-environment/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

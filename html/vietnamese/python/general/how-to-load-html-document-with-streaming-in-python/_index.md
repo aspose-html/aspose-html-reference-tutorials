@@ -59,10 +59,6 @@ title: Cách tải tài liệu HTML bằng streaming trong Python
 url: /vi/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu html bằng streaming trong Python
 
 Nếu bạn cần **tải tài liệu html** có kích thước hàng trăm megabyte hoặc lớn hơn, bạn sẽ nhanh chóng gặp phải vấn đề về sử dụng bộ nhớ. Hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy, sử dụng **HTML streaming** để giữ mức tiêu thụ bộ nhớ thấp đồng thời vẫn cho phép bạn truy cập đầy đủ nội dung của tài liệu.
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

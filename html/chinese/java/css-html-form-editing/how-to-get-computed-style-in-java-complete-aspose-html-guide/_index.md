@@ -22,10 +22,6 @@ title: 如何在 Java 中获取计算样式 — 完整 Aspose.HTML 指南
 url: /zh/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取计算样式 – 完整 Aspose.HTML 指南
 
 有没有想过在使用 Java 时 **how to get computed style** 对于 DOM 节点？也许你在构建 PDF 生成器、网页爬虫，或只是需要验证页面的最终外观——无论何种情况，你都需要在层叠计算后得到精确的 CSS 值。  
@@ -241,8 +237,3 @@ for (String prop : props) {
 - 将 Aspose.HTML 与 PDF 转换结合，直接在 PDF 中嵌入带样式的内容。
 
 动手尝试，修改选择器，获取不同属性，观察计算值的变化。祝编码愉快，如有问题欢迎留言讨论！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

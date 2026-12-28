@@ -29,10 +29,6 @@ title: Bewerk SVG met Python – Complete gids voor het wijzigen van vulkleuren
 url: /nl/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG bewerken met Python – Complete gids voor het wijzigen van vulkleuren
 
 Heb je ooit SVG moeten bewerken met Python maar wist je niet waar je moest beginnen? Je bent niet de enige. Of je nu de kleur van een logo aanpast voor een merkvernieuwing of icons on-the-fly genereert, leren hoe je **load SVG document python** en de attributen ervan kunt manipuleren is een handige vaardigheid. In deze tutorial lopen we een kort, praktisch voorbeeld door dat laat zien hoe je **change SVG fill programmatically** en **set SVG fill attribute** kunt uitvoeren zonder je script te verlaten.
@@ -230,7 +226,6 @@ Voel je vrij om te experimenteren, je bevindingen te delen, of vragen te stellen
 
 ![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -238,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [SVG-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg naar png java – SVG omzetten naar afbeelding met Aspose.HTML voor Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

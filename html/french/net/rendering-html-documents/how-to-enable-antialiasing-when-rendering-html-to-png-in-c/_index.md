@@ -24,10 +24,6 @@ title: Comment activer l'anticrénelage lors du rendu de HTML en PNG en C#
 url: /fr/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage lors du rendu HTML en PNG en C#
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** lorsque vous transformez une page web en bitmap ? C’est un obstacle fréquent pour quiconque a essayé de générer des captures d’écran nettes à partir de HTML sous Linux ou Windows. Dans ce guide, nous parcourrons un exemple complet, prêt à l’emploi, qui rend le HTML en PNG avec des bords lisses et du text hinting grâce à la bibliothèque Aspose.HTML.
@@ -168,8 +164,3 @@ Après avoir exécuté le programme, vous devriez voir un fichier nommé `hinted
 Nous avons couvert **how to enable antialiasing** lors du rendu du HTML en PNG en C#, démontré **render html to png**, montré comment **add paragraph to html**, et parcouru **create html document c#** avec Aspose.HTML. L’exemple complet et exécutable prouve que vous pouvez générer des images de haute qualité avec seulement quelques lignes de code, et les astuces supplémentaires traitent des pièges typiques que vous pourriez rencontrer sur différentes plateformes.
 
 Prêt pour l’étape suivante ? Essayez de remplacer le paragraphe par un tableau complexe, expérimentez avec des graphiques SVG, ou augmentez le DPI pour une sortie prête à l’impression. Le même schéma s’applique—créez le document, configurez le rendu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

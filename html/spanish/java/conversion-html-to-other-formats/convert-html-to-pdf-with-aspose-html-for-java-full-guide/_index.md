@@ -50,10 +50,6 @@ title: Convertir HTML a PDF con Aspose HTML para Java – Guía completa
 url: /es/java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF con Aspose HTML para Java – Tutorial Completo
 
 ¿Alguna vez necesitaste **convertir HTML a PDF** pero te quedaste atascado en los detalles? No eres el único: muchos desarrolladores se topan con el mismo obstáculo cuando quieren un PDF fiable y listo para producción a partir de contenido web. ¿La buena noticia? Con Aspose HTML para Java puedes hacerlo en unas pocas líneas, y además aprenderás a **activar smart shrinking**, **establecer el color de fondo del PDF** y crear un **PDF con fondo blanco** para una impresión impecable.
@@ -250,17 +246,10 @@ Acabamos de repasar cómo **convertir HTML a PDF** usando Aspose HTML para Jav
 
 ¿Listo para el siguiente paso? Prueba a añadir encabezados y pies de página, incrustar fuentes o generar PDFs a partir de plantillas HTML dinámicas. También puedes explorar **Aspose.PDF para Java**
 
-
 ## ¿Qué Deberías Aprender a Continuación?
-
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

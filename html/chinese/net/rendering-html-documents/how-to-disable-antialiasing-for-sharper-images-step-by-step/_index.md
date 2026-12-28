@@ -48,10 +48,6 @@ title: 如何禁用抗锯齿以获得更锐利的图像——逐步指南
 url: /zh/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何禁用抗锯齿以获得更清晰的图像 – 步骤指南
 
 是否曾经好奇在将 HTML 渲染为图像时 **如何禁用抗锯齿**？你并不孤单。许多开发者在图标或示意图因为渲染器默认平滑每条边缘而变得模糊时会卡住。好消息是？关闭抗锯齿只需一行代码，并能立即 **提升图像锐度**，适用于像素级完美的场景。
@@ -215,14 +211,8 @@ class SharpImageDemo
 
 ![如何禁用抗锯齿示例](/images/disable-antialiasing.png "how to disable antialiasing example")
 
-
 ## 相关教程
 
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML for Java 的 HTML5 与 Canvas 渲染](/html/english/java/html5-canvas-rendering/)
 - [如何使用 Aspose.HTML for Java - 精通 HTML5 Canvas 渲染](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

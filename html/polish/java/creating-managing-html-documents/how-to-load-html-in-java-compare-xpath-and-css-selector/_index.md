@@ -24,10 +24,6 @@ title: Jak wczytać HTML w Javie – Porównanie XPath i selektora CSS
 url: /pl/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować HTML w Javie – Porównanie XPath i selektora CSS
 
 Czy kiedykolwiek potrzebowałeś **how to load html** w aplikacji Java, ale nie byłeś pewien, którą metodę zapytań wybrać? Nie jesteś jedyny — większość programistów napotyka ten problem, gdy po raz pierwszy zajmuje się zeskrobywaniem HTML lub manipulacją DOM. Dobra wiadomość? Dzięki Aspose.HTML możesz załadować plik HTML w jednej linii, a następnie zdecydować, czy XPath czy selektor CSS dają najczystsze wyniki.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

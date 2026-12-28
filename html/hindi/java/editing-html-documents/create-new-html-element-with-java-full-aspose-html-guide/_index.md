@@ -24,10 +24,6 @@ title: Java के साथ नया HTML तत्व बनाएं – प
 url: /hi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ नया HTML तत्व बनाएं – Full Aspose.HTML Guide
 
 क्या आपने कभी सोचा है **how to create new html element** को Java से बिना लो‑लेवल पार्सर के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को **modify html with java** तुरंत करने की आवश्यकता होती है—जैसे ईमेल टेम्प्लेटिंग, डायनामिक रिपोर्ट जनरेशन, या साधारण कंटेंट टवीकिंग। इस ट्यूटोरियल में हम एक HTML फ़ाइल लोड करेंगे, एक नया `<p>` टैग इंजेक्ट करेंगे, और परिणाम सहेजेंगे, सब Aspose.HTML for Java का उपयोग करके।
@@ -209,8 +205,3 @@ paragraph.setAttribute("style", "color:#0066CC;font-weight:bold;");
 और प्रश्न हैं? टिप्पणी छोड़ें, कोड के साथ प्रयोग करें, और कोडिंग का आनंद लें!
 
 ![create new html element example](image.png "Screenshot showing a new paragraph added to the HTML page – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

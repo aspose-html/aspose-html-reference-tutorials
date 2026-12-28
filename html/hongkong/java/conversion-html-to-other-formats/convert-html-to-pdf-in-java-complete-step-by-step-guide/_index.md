@@ -73,10 +73,6 @@ title: 如何在 Java 中使用自訂 PDF 頁面尺寸將 HTML 轉換為 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用自訂 PDF 頁面尺寸將 HTML 轉換為 PDF
 
 是否曾需要**將 HTML 轉換為具有自訂 PDF 頁面尺寸的 PDF**，卻不確定哪個函式庫能提供乾淨、可直接列印的結果？你並不孤單。許多 Java 開發者常盯著瀏覽器渲染的頁面，思考如何在不失去 CSS 樣式的情況下，將這些標記轉換成可攜帶的文件。  
@@ -291,11 +287,3 @@ A: 可以，將遠端 URL 作為來源 `URI` 傳給 `Converter.convert`；函式
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

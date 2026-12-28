@@ -43,10 +43,6 @@ title: 使用 Python 从 HTML 中提取图标 – 完整指南
 url: /zh/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 从 HTML 中提取图标 – 完整指南
 
 是否曾想过 **如何在不打开浏览器的情况下提取网页图标**？也许你在构建站点目录、SEO 审计工具，或只是对标签页中出现的微小 favicon 感到好奇。好消息是，你只需几行 Python 代码即可实现——无需 Selenium、无需无头 Chrome，只需一个纯文本 HTML 文件。
@@ -250,8 +246,3 @@ Favicon URL: https://example.com/assets/apple-touch-icon.png
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C# में HTML को ZIP के रूप में सहेजे�
 url: /hi/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML as ZIP in C# – चरण‑दर‑चरण गाइड
 
 यदि आपको **HTML को ZIP के रूप में सहेजना** है किसी .NET एप्लिकेशन में, तो यह गाइड पूरी कार्यप्रणाली दिखाता है। आप सीखेंगे **HTML स्ट्रिंग लोड करना**, **कस्टम रिसोर्स हैंडलर** लागू करना, और बिना किसी मध्यवर्ती फ़ाइल को डिस्क पर लिखे ZIP आर्काइव बनाना।
@@ -315,8 +311,3 @@ class Program
 - [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C# में HTML को सहेजने का तरीका – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

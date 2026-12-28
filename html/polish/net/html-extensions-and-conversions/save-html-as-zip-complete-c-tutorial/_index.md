@@ -23,10 +23,6 @@ title: Zapisz HTML jako ZIP – Kompletny samouczek C#
 url: /pl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako ZIP – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś, jak **zapisz HTML jako ZIP** bez używania narzędzi firm trzecich? Nie jesteś sam. Wielu programistów musi zarchiwizować pełną stronę internetową — w tym obrazy, CSS i skrypty — aby móc ją udostępnić, przechowywać lub później analizować. Dobra wiadomość? Z Aspose.HTML możesz to zrobić programowo, a sztuczka polega na **niestandardowym obsługiwaczu zasobów**, który zapisuje każdy pobrany zasób bezpośrednio jako wpis ZIP.
@@ -216,8 +212,3 @@ Masz teraz w pełni funkcjonalną metodę do **save HTML as ZIP** przy użyciu *
 Co dalej? Spróbuj zamienić `FileStream` na `MemoryStream`, aby zwrócić ZIP bezpośrednio z endpointu API ASP.NET Core. Albo poeksperymentuj z post‑processingiem wyodrębnionego CSS — np. uruchom minifikator przed zapisaniem archiwum. Możliwości są praktycznie nieograniczone, a podstawowa koncepcja pozostaje ta sama: niech Aspose.HTML pobiera, a Twój obsługiwacz zapisuje.
 
 Jeśli napotkasz problemy, sprawdź wyjście konsoli pod kątem ostrzeżeń i pamiętaj o powyższych wskazówkach. Szczęśliwego archiwizowania! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

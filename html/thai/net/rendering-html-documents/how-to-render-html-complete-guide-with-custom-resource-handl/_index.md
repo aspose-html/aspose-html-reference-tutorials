@@ -22,10 +22,6 @@ title: วิธีการแสดงผล HTML – คู่มือฉบ
 url: /th/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเรนเดอร์ HTML – คู่มือฉบับเต็มพร้อมตัวจัดการทรัพยากรแบบกำหนดเอง
 
 เคยสงสัย **วิธีการเรนเดอร์ HTML** ให้เป็นบิตแมพโดยไม่ต้องจัดการกับเอนจินของเบราว์เซอร์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้องสร้างภาพหน้าจอของหน้าเว็บแบบไดนามิกสำหรับอีเมล รายงาน หรือรูปย่อ ข่าวดีคือ ด้วย Aspose.HTML คุณสามารถแปลงสตริง HTML ใด ๆ ให้เป็นภาพได้—ไม่มี UI, ไม่มี Chrome แบบ headless, เพียงแค่โค้ด C# ธรรมดา
@@ -221,8 +217,3 @@ pdf.Save("output.pdf");
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยนผลลัพธ์จาก PNG เป็น JPEG, ทดลองขนาดหน้าแตกต่างกัน, หรือเชื่อมต่อตัวจัดการกับชั้นแคชเพื่อให้การเรนเดอร์ซ้ำทำได้ทันที ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณควบคุมทุกทรัพยากรด้วยตนเอง
 
 มีคำถามหรือกรณีการใช้งานที่น่าสนใจอยากแชร์ไหม? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเรนเดอร์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

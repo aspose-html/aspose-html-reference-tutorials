@@ -23,10 +23,6 @@ title: HTML‑archief maken van DOCX – Stapsgewijze handleiding
 url: /nl/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑archief maken van DOCX – Complete C#‑tutorial
 
 Heb je ooit **een HTML‑archief van DOCX moeten maken** maar wist je niet hoe je de resulterende bestanden in één pakket kon bundelen? Je bent niet de enige. Of je nu een web‑preview‑functie bouwt of documenten exporteert voor offline gebruik, een Word‑bestand omzetten naar een zelfstandige HTML‑ZIP is een veelvoorkomende eis.  
@@ -199,8 +195,3 @@ We hebben zojuist het volledige proces behandeld om **een HTML‑archief van DOC
 Nu kun je dit fragment in grotere toepassingen integreren – web‑API’s, achtergrondservices of zelfs desktop‑tools. Probeer vervolgens te experimenteren met aangepaste CSS, het insluiten van fonts, of het toevoegen van een JSON‑manifest voor rijkere integraties.  
 
 Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een reactie achter hieronder. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

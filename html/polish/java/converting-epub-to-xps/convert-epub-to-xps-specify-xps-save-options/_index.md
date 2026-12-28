@@ -9,10 +9,6 @@ url: /pl/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać opcji zapisu Aspose HTML dla EPUB do XPS
 
 W tym przewodniku pokażemy **jak używać Aspose** HTML Save Options, aby przekonwertować dokument EPUB do XPS z pełną kontrolą nad wymiarami strony, kolorem tła i kwestiami licencyjnymi. Niezależnie od tego, czy budujesz potok przetwarzania wsadowego, czy jednorazowe narzędzie konwersji, te kroki pomogą Ci szybko uzyskać niezawodne wyniki.
@@ -139,10 +135,3 @@ A: Java Development Kit (JDK) 8+ oraz system operacyjny wspierany przez środowi
 **Ostatnia aktualizacja:** 2026-03-29  
 **Testowano z:** Aspose.HTML for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

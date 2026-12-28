@@ -45,10 +45,6 @@ title: Cara Menggunakan Aspose – Mengonversi HTML ke Markdown dan Mengekstrak 
 url: /id/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose – Mengonversi HTML ke Markdown dan Mengekstrak Tautan
 
 Pernah bertanya-tanya **cara menggunakan Aspose** untuk mengubah halaman HTML yang berantakan menjadi file Markdown yang rapi? Anda tidak sendirian. Banyak pengembang perlu mengambil hanya tautan dan paragraf dari dokumen HTML—misalnya untuk men-scrape blog demi buletin atau membangun generator situs statis. Kabar baiknya? Aspose.HTML untuk Python membuatnya sangat mudah.
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

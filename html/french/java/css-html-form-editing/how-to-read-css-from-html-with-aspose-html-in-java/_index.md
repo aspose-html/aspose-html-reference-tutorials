@@ -62,10 +62,6 @@ title: Comment lire le CSS depuis le HTML avec Aspose.HTML en Java
 url: /fr/java/css-html-form-editing/how-to-read-css-from-html-with-aspose-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire le CSS à partir de HTML avec Aspose.HTML en Java
 
 Si vous avez besoin de **comment lire le CSS** à partir d'un fichier HTML dans une application Java, ce guide vous montre exactement comment faire. À la fin des deux premières phrases, vous saurez comment sélectionner un élément par id, obtenir le style calculé et afficher la couleur d'arrière-plan — le tout avec Aspose.HTML.
@@ -270,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment obtenir le CSS en Java – Récupérer le style calculé avec Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
 - [comment lire le css en Java – Guide complet avec Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
 - [Obtenir le style calculé Java – Extraire la couleur d'arrière-plan depuis HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

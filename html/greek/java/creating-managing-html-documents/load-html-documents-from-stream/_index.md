@@ -67,10 +67,6 @@ url: /el/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε έγγραφα HTML από ροή με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -173,12 +169,3 @@ document.save("load-from-stream.html");
 - [Φόρτωση εγγράφων HTML από URL στο Aspose.HTML για Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Φόρτωση εγγράφων HTML από αρχείο στο Aspose.HTML για Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Διαχείριση συμβάντων φόρτωσης εγγράφου στο Aspose.HTML για Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

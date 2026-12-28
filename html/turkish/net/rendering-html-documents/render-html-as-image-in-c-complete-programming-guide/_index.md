@@ -23,10 +23,6 @@ title: C#'ta HTML'yi Görüntü Olarak Dönüştür – Tam Programlama Kılavuz
 url: /tr/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML’yi Görüntü Olarak Render Et – Tam Programlama Rehberi
 
 Hiç **render html as image** yapmanız gerekti ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Tek başınıza değilsiniz—bir web sayfasının küçük resmi, bir PDF önizlemesi veya anlık oluşturulan bir e-posta banner’ı gerektiğinde birçok geliştirici bu sorunla karşılaşıyor.  
@@ -277,8 +273,3 @@ Aspose.HTML kullanarak **render html as image** yapmayı, işaretlemenin yüklen
 - `ImageRenderingOptions.BackgroundColor` ile özel arka planlı görüntüler oluşturun.  
 
 Eksik fontlar veya harici kaynaklar gibi sorunlarla karşılaşırsanız, “Yaygın Sorular” bölümüne geri dönün veya aşağıya bir yorum bırakın. İyi render’lamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

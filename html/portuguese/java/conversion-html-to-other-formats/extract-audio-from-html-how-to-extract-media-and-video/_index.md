@@ -22,10 +22,6 @@ title: Extrair áudio de HTML – Como extrair mídia e vídeo
 url: /pt/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair áudio de HTML – Tutorial de Extração de Mídia Full‑Stack
 
 Já precisou **extrair áudio de HTML** mas não tinha certeza de qual biblioteca faria o trabalho pesado? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando uma página web incorpora vídeos ou podcasts e eles precisam dos arquivos brutos para processamento offline.  
@@ -193,8 +189,3 @@ Cobrimos tudo que você precisa para **extrair áudio de HTML** e, aproveitando,
 Próximos passos? Tente percorrer todos os elementos de mídia, experimente diferentes formatos de saída, ou integre o extractor em um pipeline maior de rastreamento web. As possibilidades são tão ilimitadas quanto a própria web.
 
 Tem perguntas ou encontrou um caso de borda estranho? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

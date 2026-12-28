@@ -45,10 +45,6 @@ title: HTML을 마크다운으로 변환 파이썬 – 파이썬으로 마크다
 url: /ko/python/general/convert-html-to-markdown-python-save-markdown-file-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to markdown python – 전체 안내
 
 머리카락을 뽑을 정도로 **how to convert html to markdown python**이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 조각—예를 들어 블로그 포스트, 이메일 템플릿, 혹은 스크랩한 페이지—을 가져와 정적 사이트 생성기나 문서 파이프라인을 위해 깔끔한 Markdown으로 변환해야 합니다.  
@@ -263,8 +259,3 @@ Aspose.HTML을 사용한 완전한 **convert html to markdown python** 솔루션
 - [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown을 HTML로 변환 Java - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

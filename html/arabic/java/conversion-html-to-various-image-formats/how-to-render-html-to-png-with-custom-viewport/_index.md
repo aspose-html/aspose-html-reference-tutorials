@@ -25,10 +25,6 @@ title: كيفية تحويل HTML إلى PNG مع مساحة عرض مخصصة
 url: /ar/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PNG مع عرض مخصص للمنطقة المرئية
 
 هل تساءلت يومًا **كيفية تحويل HTML** والحصول على صورة PNG دقيقة بالبكسل لتصميم يركز على الهواتف المحمولة؟ لست الوحيد. سواء كنت تبني اختبارات انحدار بصرية تلقائية، أو تولد صورًا مصغرة لنظام إدارة محتوى، أو تحتاج فقط إلى لقطة سريعة لصفحة تستجيب، فإن القدرة على **تحويل HTML إلى PNG** في الوقت الفعلي تُعَدُّ دفعة حقيقية للإنتاجية.
@@ -153,8 +149,3 @@ public class SandboxExample {
 هل أنت مستعد للتحدي التالي؟ جرّب تصيير PDF بدلاً من PNG، أو جرب استعلامات وسائط CSS لالتقاط كل من الوضع العمودي والأفقي. نفس آليات الساندبوكس تنطبق، لذا أنت مُعد مسبقًا لمجموعة كاملة من مهام توليد الصور.
 
 إذا واجهت أي مشكلة، تحقق مرة أخرى من أنك تستخدم أحدث ملفات JAR الخاصة بـ Aspose.HTML وأن بيئة تشغيل Java الخاصة بك تتطابق مع متطلبات المكتبة. Happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

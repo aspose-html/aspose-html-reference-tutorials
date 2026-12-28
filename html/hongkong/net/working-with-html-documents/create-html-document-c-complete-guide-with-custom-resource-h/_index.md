@@ -18,10 +18,6 @@ title: 使用 C# 建立 HTML 文件 – 完整指南與自訂資源處理程式
 url: /zh-hant/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML Document C# – 完整指南與自訂資源處理程式
 
 有沒有想過 **create HTML document C#** 時不必寫入實體檔案到磁碟？你並不是唯一有此需求的人。許多開發者需要即時產生 HTML——例如電子郵件內容、動態報表或伺服器端渲染——卻不想污染檔案系統。  
@@ -233,8 +229,3 @@ namespace HtmlGenerationDemo
 接下來的步驟？嘗試在處理程式中加入 CSS 樣式表，或直接將 HTML 串流寫入 ASP.NET Core 回應 (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`)。你也可以把輸出接到 PDF 轉換器或 HTML‑to‑image 函式庫，打造更豐富的工作流程。
 
 對於圖片處理、非同步儲存或與其他函式庫整合有任何問題，歡迎留言討論，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak omezit zdroje v Aspose.HTML Python
 url: /cs/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit zdroje v Aspose.HTML pro Python
 
 Už jste se někdy zamýšleli **jak omezit zdroje** při načítání obrovského HTML souboru? Nejste v tom sami. Když stránka obsahuje desítky obrázků, skriptů a stylových souborů, výchozí načítač může spotřebovat paměť rychleji než dítě na sladkém maratonu. Dobrá zpráva? Aspose.HTML vám poskytuje jemnou kontrolu a tento průvodce ukazuje **jak omezit zdroje** krok za krokem.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

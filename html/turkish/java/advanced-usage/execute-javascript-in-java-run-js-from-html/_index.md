@@ -25,10 +25,6 @@ title: Java'da JavaScript Çalıştır – HTML'den JS Çalıştır
 url: /tr/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da JavaScript Çalıştırma – HTML’den JS Çalıştırma
 
 Bir tarayıcı açmadan **Java’da JavaScript çalıştırmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir HTML dosyasının içinde yer alan küçük bir betiği çalıştırmaya ihtiyaç duyar—belki bir değeri hesaplamak, verileri doğrulamak ya da sadece bir değişkeni Java mantığınıza çekmek için.
@@ -254,8 +250,3 @@ Bir sonraki adımları merak ediyorsanız şunları deneyin:
 - Bu tekniği Selenium ile birleştirerek, hesaplanan değerleri incelemeniz gereken başsız UI testleri yapmak.
 
 Deneyin, kod parçacıklarını ayarlayın ve JavaScript motorunun ağır işleri halletmesine izin verin; Java kodunuz temiz ve tip‑güvenli kalsın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

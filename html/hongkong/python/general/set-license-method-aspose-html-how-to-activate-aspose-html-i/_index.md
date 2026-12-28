@@ -45,10 +45,6 @@ title: set_license 方法 Aspose HTML – 如何在 Python 中啟用 Aspose.HTML
 url: /zh-hant/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set_license method aspose html – 在 Python 中啟用 Aspose.HTML
 
 如果您需要使用 **set_license method aspose html** 來解鎖 Aspose.HTML 在 Python 專案中的完整功能，此指南將逐步帶您完成所有步驟。您將了解為何此方法重要、如何找到授權檔案，以及遇到常見問題時該怎麼處理。
@@ -245,8 +241,3 @@ A: 將授權檔案納入部署套件，並以從函式暫存目錄（Lambda 上�
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML for .NET 完整教學與範例](/html/indonesian/net/)
 - [Aspose.HTML for .NET 完整教學與範例（義大利語）](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

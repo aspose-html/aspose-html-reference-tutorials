@@ -22,10 +22,6 @@ title: Tạo PNG từ HTML – Hướng dẫn đầy đủ về việc render b�
 url: /vi/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML – Hướng dẫn đầy đủ về Render bằng C#  
 
 Bạn đã bao giờ cần **tạo PNG từ HTML** nhưng không chắc nên chọn thư viện nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn có một ảnh chụp pixel‑perfect của một trang web cho báo cáo, email hoặc ảnh thu nhỏ.  
@@ -242,8 +238,3 @@ Từ đây bạn có thể khám phá:
 * Thêm watermark hoặc overlay sau khi render.  
 
 Hãy thử, tinh chỉnh các tùy chọn, và để thư viện làm phần việc nặng. Nếu gặp bất kỳ vấn đề nào, để lại bình luận — chúc bạn render vui vẻ!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: HTML dokumentum létrehozása C#‑ban – Teljes útmutató egyedi erőf
 url: /hu/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása C#‑ben – Teljes útmutató egyedi erőforráskezelővel
 
 Gondolkodtál már azon, hogyan **hozz létre HTML dokumentumot C#‑ben** anélkül, hogy statikus fájlt írnál a lemezre? Nem vagy egyedül. Sok fejlesztőnek kell HTML‑t generálnia „on the fly” – például e‑mail törzsek, dinamikus jelentések vagy szerver‑oldali renderelés esetén – de nem akarják szennyezni a fájlrendszert.  
@@ -236,8 +232,3 @@ Megmutattuk, hogyan **hozz létre HTML dokumentumot C#‑ben** az Aspose.HTML‑
 Következő lépések? Próbáld meg egy CSS‑stíluslapot is hozzáadni a kezelőn keresztül, vagy streameld a HTML‑t közvetlenül egy ASP.NET Core válaszba (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Az outputot tovább is irányíthatod egy PDF konverterbe vagy egy HTML‑kép könyvtárba a komplexebb munkafolyamatokhoz.
 
 Van kérdésed a képek kezeléséről, az aszinkron mentésről vagy más könyvtárak integrálásáról? Írj kommentet, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

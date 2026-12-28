@@ -74,10 +74,6 @@ url: /hi/java/advanced-usage/adjust-xps-page-size/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को XPS में बदलते समय Java में XPS पेज आकार समायोजित करें
 
 इस ट्यूटोरियल में आप सीखेंगे **XPS पेज आकार को कैसे समायोजित करें** जब आप Aspose.HTML for Java के साथ HTML को XPS में बदलते हैं। चाहे आपको प्रिंटेबल इनवॉइस, अभिलेखीय रिपोर्ट, या कस्टम‑साइज़ लेबल चाहिए, पेज डाइमेंशन को नियंत्रित करने से अंतिम XPS ठीक वैसा ही दिखेगा जैसा आप चाहते हैं। हम पर्यावरण सेटअप, रेंडरिंग विकल्प, और अंतिम XPS जनरेशन को चरणबद्ध रूप से दिखाएंगे ताकि आप इस क्षमता को सीधे अपने Java एप्लिकेशन में एम्बेड कर सकें।
@@ -236,11 +232,3 @@ A: हाँ। `PageSetup.setMarginTop()`, `setMarginBottom()` आदि का
 - [Aspose.HTML for Java के साथ HTML को XPS में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [Aspose.HTML for Java के साथ PDF पेज आकार समायोजित करें](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Aspose.HTML for Java के साथ EPUB से XPS रूपांतरण](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

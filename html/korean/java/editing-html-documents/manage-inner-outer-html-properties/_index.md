@@ -57,10 +57,6 @@ url: /ko/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML을 문자열로 변환
 
 ## 소개
@@ -189,18 +185,11 @@ A: `document.save("output.pdf")` 또는 `document.save("output.png")`를 사용�
 ## 결론
 Aspose.HTML for Java에서 **HTML을 문자열로 변환**, `setInnerHTML`로 내부 HTML을 관리하고 `getOuterHTML`로 외부 HTML을 가져오는 방법을 배웠습니다. 이러한 기능을 통해 동적 웹 콘텐츠를 구축하고, 이메일을 생성하거나, 저장 전에 HTML을 전처리할 수 있으며, 모두 프로그래밍 방식으로 효율적으로 수행됩니다. 다음으로 라이브러리의 변환 기능을 탐색하여 HTML을 PDF, 이미지, 혹은 Word 문서 등으로 단일 API 호출만으로 변환해 보세요.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java에서 문자열로부터 HTML 문서 만들기](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java에서 HTML 문서 편집](/html/java/editing-html-documents/)
 - [Java에서 HTML을 PDF로 변환하는 단계별 가이드 (페이지 크기 포함)](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

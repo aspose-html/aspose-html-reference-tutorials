@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε έναν οδηγό html σε pdf 
 url: /el/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε ένα tutorial html σε pdf χρησιμοποιώντας Python
 
 Αν χρειάζεστε ένα **html σε pdf tutorial**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ένα PDF από HTML με λίγες μόνο γραμμές κώδικα Python. Είτε αυτοματοποιείτε τη δημιουργία αναφορών είτε εξάγετε περιεχόμενο ιστού για ανάγνωση εκτός σύνδεσης, η βιβλιοθήκη Aspose.HTML κάνει τη μετατροπή απλή.
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

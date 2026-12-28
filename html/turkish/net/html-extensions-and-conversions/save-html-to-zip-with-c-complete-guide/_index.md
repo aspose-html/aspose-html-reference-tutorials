@@ -26,10 +26,6 @@ title: C# ile HTML'yi ZIP'e kaydet – Tam Kılavuz
 url: /tr/net/html-extensions-and-conversions/save-html-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile HTML'yi ZIP'e kaydet – Tam Kılavuz
 
 Hiç **save html to zip** yapmanız gerektiğinde hangi API çağrılarını birleştirmeniz gerektiğinden emin olmadınız mı? Yalnız değilsiniz. Birçok sunucu‑tarafı projede HTML'yi anlık olarak oluşturur, ardından ya bir istemciye akıtır ya da daha sonra indirme için bir arşive paketleriz. Bu öğreticide, Aspose.HTML kullanarak **save html to zip** işlemini tam olarak nasıl yapacağınızı gösteriyoruz; ayrıca Linux'ta **render html to image**, **save html as zip** ve **save document to memory** konularını da kapsıyoruz.
@@ -275,7 +271,3 @@ Bu, tüm **save html to zip** işlem hattını bellek içinde tutar; yüksek ver
 ```csharp
 using var graphics = new Graphics(new Size(1024, 768), ImageFormat.J
 ```
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

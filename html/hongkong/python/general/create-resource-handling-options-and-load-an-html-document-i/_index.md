@@ -48,10 +48,6 @@ title: 在 Python 中建立資源處理選項並載入 HTML 文件
 url: /zh-hant/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立資源處理選項並在 Python 中載入 HTML 文件
 
 如果您需要 **建立資源處理選項** 以匯入 HTML，本指南將一步步說明如何操作。無論您面對的是一般網頁或是 *大型 HTML 頁面*，且該頁面會載入許多外部資源，以下步驟都能讓您控制深度、避免循環參照，並使記憶體使用保持可預測。
@@ -225,8 +221,3 @@ Fetched 8 external resources (max depth = 3).
 - [如何渲染 HTML – 完整指南與自訂資源處理程式](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [在 .NET 中使用 URL 載入 HTML（搭配 Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [在 .NET 中使用遠端伺服器載入 HTML（搭配 Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

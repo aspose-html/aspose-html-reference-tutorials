@@ -50,10 +50,6 @@ title: तीक्ष्ण छवियों के लिए एंटीए
 url: /hi/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एंटीएलियासिंग को डिसेबल करके तेज़ इमेजेज़ – स्टेप‑बाय‑स्टेप गाइड
 
 क्या आपने कभी सोचा है **HTML को इमेज में रेंडर करते समय एंटीएलियासिंग को कैसे डिसेबल करें**? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके आइकन या स्कीमैटिक धुंधले हो जाते हैं क्योंकि रेंडरर डिफ़ॉल्ट रूप से हर किनारे को स्मूद कर देता है। अच्छी खबर? एंटीएलियासिंग को बंद करना सिर्फ एक लाइन का काम है, और यह तुरंत **इमेज की शार्पनेस बढ़ा देता है** उन पिक्सेल‑परफेक्ट स्थितियों में।
@@ -217,14 +213,8 @@ class SharpImageDemo
 
 ![how to disable antialiasing example](/images/disable-antialiasing.png "how to disable antialiasing example")
 
-
 ## Related Tutorials
 
 - [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 और Canvas रेंडरिंग Aspose.HTML for Java के साथ](/html/english/java/html5-canvas-rendering/)
 - [Aspose.HTML for Java का उपयोग कैसे करें - HTML5 Canvas रेंडरिंग में महारत](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

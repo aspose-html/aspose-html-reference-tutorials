@@ -57,10 +57,6 @@ url: /cs/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit velikost PDF stránky pomocí Aspose.HTML pro Java
 
 Generování PDF z HTML je častá potřeba pro faktury, zprávy, e‑knihy a dokumenty pro soulad s předpisy. Když **upravit velikost PDF stránky**, zajistíte, že finální PDF odpovídá rozvržení, které jste navrhli v HTML, a vyhnete se oříznutému obsahu nebo nežádoucímu bílému prostoru. V tomto tutoriálu se naučíte, jak renderovat HTML do PDF, nastavit vlastní rozměry PDF a řídit, zda se stránka automaticky rozšíří na nejširší prvek. Provedeme kompletní praktický příklad s použitím Aspose.HTML pro Java, abyste mohli sebejistě měnit rozměry PDF stránky ve svých projektech.
@@ -237,10 +233,3 @@ Nyní víte, jak **adjust pdf page size**, **render html to pdf** a **set custom
 - [Nastavit velikost PDF stránky pomocí Aspose Html Full Java průvodce](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Převést HTML na PDF v Java – nastavit rozlišení velikosti PDF stránky a](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Převést HTML na XPS a upravit velikost XPS stránky pomocí Aspose.HTML pro Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

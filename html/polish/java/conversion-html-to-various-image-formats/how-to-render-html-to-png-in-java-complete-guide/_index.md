@@ -25,10 +25,6 @@ title: Jak renderować HTML do PNG w Javie – Kompletny przewodnik
 url: /pl/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderować HTML do PNG w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak renderować HTML** bezpośrednio do pliku obrazu, nie otwierając przeglądarki? Być może potrzebujesz miniaturki do e‑maila lub szybkiego zrzutu dynamicznego raportu. Tak czy inaczej, problem jest ten sam: masz jakiś znacznik, ewentualnie z CSS Grid, i chcesz PNG, które wygląda dokładnie tak, jak przeglądarka by je wyrenderowała.
@@ -269,8 +265,3 @@ Przeszliśmy przez **jak renderować HTML** do obrazu PNG w Javie przy użyciu A
 Gotowy na kolejne wyzwanie? Spróbuj wyrenderować dokument HTML wielostronicowy do serii PNG lub poeksperymentuj z wyjściem PDF, zamieniając `SaveFormat.PNG` na `SaveFormat.PDF`. To samo API sprawia, że jest to proste.
 
 Jeśli ten przewodnik okazał się pomocny, udostępnij go, zostaw komentarz z Twoim przypadkiem użycia lub odkryj inne funkcje przetwarzania HTML od Aspose, takie jak konwersja do PDF i manipulacja DOM. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

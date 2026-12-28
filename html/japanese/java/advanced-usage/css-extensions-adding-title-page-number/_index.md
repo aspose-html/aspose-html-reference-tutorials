@@ -50,10 +50,6 @@ url: /ja/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換する方法（Java）：Aspose.HTML でページ余白を設定する
 
 このチュートリアルでは、Aspose.HTML for Java を使用して **HTML を PDF に変換する方法（Java）**‑style を学びながら、カスタムページ余白の設定、ページ番号の挿入、ドキュメントタイトルの追加方法も紹介します。数分で HTML から直接プロフェッショナルな PDF を生成できる、コピーして自分のプロジェクトに組み込める明確なステップバイステップのガイドをご案内します。
@@ -209,15 +205,8 @@ try {
 **テスト環境:** Aspose.HTML for Java 23.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.HTML Java でページ番号を追加 – 高度な使用法](/html/java/advanced-usage/)
 - [Aspose.HTML for Java で PDF ページサイズを調整](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

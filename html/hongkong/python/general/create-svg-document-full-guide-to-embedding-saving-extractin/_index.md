@@ -46,10 +46,6 @@ title: 建立 SVG 文件 – 完整指南：嵌入、儲存與提取 SVG
 url: /zh-hant/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 SVG 文件 – 完整指南：嵌入、儲存與抽取 SVG
 
 有沒有想過要 **以程式方式建立 SVG 文件**，而不必開啟圖形編輯器？你並不孤單。無論是為 Web 應用程式製作動態商標，或是為報告快速產生圖表，即時產生 SVG 都能為你節省大量手動工作時間。在本教學中，我們將一步步說明如何建立 SVG 文件、將 SVG 嵌入 HTML 頁面、儲存 SVG 檔案，最後再將 SVG 抽回來——全部使用 Aspose.HTML for Python。
@@ -273,7 +269,6 @@ if __name__ == "__main__":
 
 祝向量程式開發愉快！
 
-
 ## 接下來你應該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -281,8 +276,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

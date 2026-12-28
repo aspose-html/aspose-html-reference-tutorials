@@ -25,10 +25,6 @@ title: HTML PDF konvertálás – Teljes útmutató a fájlok kötegelt konvert�
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf konvertálás – Teljes körű kötegelt konverziós útmutató
 
 Szükséged volt már **html to pdf conversion**-re tucatnyi fájl esetén, és azon tűnődtél, hogy minden egyes fájlhoz külön folyamatot kell‑e indítani? Ez gyakori fájdalompont, különösen akkor, ha ugyanazon projektben SVG grafikákat PNG képekké kell alakítani, vagy e‑könyveket Word dokumentumokká konvertálni. Ebben az útmutatóban megmutatjuk, **hogyan lehet kötegelt konverziót** végrehajtani vegyes dokumentumkészleten egyetlen, tiszta Java programmal.
@@ -252,8 +248,3 @@ Most már egy komplett, termelés‑kész példával rendelkezel, amely bemutatj
 Készen állsz a következő lépésre? Próbáld ki a PDF vízjelezést, a PNG kimenet tömörítését, vagy integráld ezt a köteg feladatot egy Spring Boot mikro‑szolgáltatásba. Ugyanaz a minta skálázható – csak sorba állíts feladatokat, és hagyd, hogy a köteg motor végezze a nehéz munkát.
 
 Ha bármilyen problémába ütközöl, vagy ötleted van a további fejlesztésekhez, nyugodtan írj egy megjegyzést alább. Boldog kódolást, és élvezd a kötegelt konverzió egyszerűségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

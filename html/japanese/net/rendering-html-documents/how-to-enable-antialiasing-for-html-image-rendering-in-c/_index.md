@@ -32,10 +32,6 @@ title: C#でHTML画像のレンダリングにアンチエイリアシングを�
 url: /ja/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML 画像レンダリングのアンチエイリアシングを有効にする方法
 
 Web コンテンツをビットマップに変換する際に **アンチエイリアシングの有効化方法** が必要な場合、本チュートリアルは完全に実行可能なソリューションを提供します。サムネイル、PDF、スクリーンショットなど、どのディスプレイでも鮮明に表示される必要がある高品質画像レンダリングは重要です。このガイドを終える頃には、滑らかなエッジでジャギーのない HTML 画像のレンダリングができるようになります。
@@ -167,8 +163,6 @@ DPI を上げ、アンチエイリアシングを組み合わせることで、�
 
 以下は新しいコンソールアプリプロジェクトにコピーしてすぐに実行できる完全プログラムです。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -176,8 +170,3 @@ DPI を上げ、アンチエイリアシングを組み合わせることで、�
 - [C# で HTML を画像にレンダリングする完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML to Image チュートリアル – C# で HTML を PNG にレンダリング](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Aspose を使用して HTML を PNG にレンダリングする手順別ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

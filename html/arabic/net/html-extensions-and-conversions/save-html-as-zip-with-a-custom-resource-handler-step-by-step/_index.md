@@ -22,10 +22,6 @@ title: حفظ HTML كملف ZIP باستخدام معالج موارد مخصص 
 url: /ar/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ html كملف zip – دليل كامل
 
 هل احتجت يومًا إلى **save html as zip** حتى تتمكن من إرسال صفحة كاملة مع صورها، وCSS، والسكريبتات في حزمة مرتبة؟ ربما تكون تبني زاحفًا يقوم بأرشفة المقالات، أو تريد ببساطة زرًا سريعًا “download html as zip” لمستخدميك. على أي حال، ربما تتساءل كيف تفعل ذلك دون كتابة ملايين السطور من كود الإدخال‑الإخراج.
@@ -229,8 +225,3 @@ class Program
 *نص بديل للصورة:* **مخطط سير عمل حفظ html كملف zip**
 
 إذا وجدت هذا الدرس مفيدًا، اترك تعليقًا، شاركه مع زميل، أو ضع نجمة على المستودع حيث تحتفظ ببرمجياتك المساعدة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

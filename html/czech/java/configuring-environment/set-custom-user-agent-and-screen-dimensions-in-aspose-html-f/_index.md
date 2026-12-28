@@ -37,10 +37,6 @@ title: Nastavte vlastní uživatelský agent a rozměry obrazovky v Aspose.HTML 
 url: /cs/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastního uživatelského agenta a rozměrů obrazovky v Aspose.HTML pro Java
 
 Pokud potřebujete **nastavit vlastní uživatelský agent** při renderování HTML pomocí Aspose.HTML pro Java, tento návod vám přesně ukáže, jak na to. Konfigurací sandboxu získáte také možnost **nastavit virtuální velikost obrazovky**, což zajistí, že rozvržení odpovídá skutečnému viewportu prohlížeče.
@@ -185,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vysoké DPI renderování v Javě – Zachycení screenshotů webových stránek s vlastním uživatelským agentem](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [Jak načíst HTML, nastavit DPI zařízení a přečíst barvu pozadí](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Vytvoření HTML souboru v Javě a nastavení síťové služby (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

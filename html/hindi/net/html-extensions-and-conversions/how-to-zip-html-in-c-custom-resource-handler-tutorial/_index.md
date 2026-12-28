@@ -23,10 +23,6 @@ title: C# में HTML को ज़िप कैसे करें – क�
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – कस्टम रिसोर्स हैंडलर ट्यूटोरियल
 
 क्या आपने कभी **HTML को सीधे .NET एप्लिकेशन से ज़िप** करने के बारे में सोचा है बिना फ़ाइल सिस्टम को छुए? आप अकेले नहीं हैं। कई डेवलपर्स को HTML दस्तावेज़ को उसकी सभी रिसोर्सेज—इमेजेज, CSS, स्क्रिप्ट्स—के साथ एक ही ZIP फ़ाइल में पैकेज करने की जरूरत पड़ती है, ताकि उसे आसानी से ट्रांसपोर्ट या स्टोर किया जा सके।  
@@ -233,8 +229,3 @@ A: प्रत्येक पेज के लिए अलग `HTMLDocument` 
 अगला कदम क्या है? हैंडलर को `System.IO.Compression.GZipStream` से और कॉम्प्रेस करने के लिए एक्सटेंड करें, या इसे एक ASP.NET Core कंट्रोलर में इंटीग्रेट करें जो सीधे ब्राउज़र को ZIP रिटर्न करे। संभावनाएँ अनंत हैं, और अब आपके पास निर्माण का आधार है।
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

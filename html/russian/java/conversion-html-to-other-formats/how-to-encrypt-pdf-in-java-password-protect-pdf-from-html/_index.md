@@ -22,10 +22,6 @@ title: Как зашифровать PDF в Java — Защитить PDF пар
 url: /ru/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как зашифровать PDF в Java – Защита PDF паролем из HTML
 
 Когда‑нибудь задавались вопросом **как зашифровать PDF**‑файлы напрямую из вашего Java‑кода? Возможно, вы создаёте веб‑портал, позволяющий пользователям скачивать отчёты, но вам нужно защитить эти документы от посторонних глаз. Хорошая новость? С Aspose.HTML for Java вы можете **защитить PDF паролем** во время конвертации HTML‑страниц в PDF — без дополнительных инструментов и без ручных шагов.
@@ -214,8 +210,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - **Исследуйте другие комбинации разрешений**: попробуйте отключить печать для особо конфиденциальных документов.  
 - **Обрабатывайте пакетно несколько HTML‑файлов**: оберните конвертацию в цикл и сформируйте ZIP‑архив зашифрованных PDF.  
 - **Комбинируйте с цифровыми подписями**: после шифрования используйте Aspose.PDF для добавления криптографической подписи, обеспечивая непризнание.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

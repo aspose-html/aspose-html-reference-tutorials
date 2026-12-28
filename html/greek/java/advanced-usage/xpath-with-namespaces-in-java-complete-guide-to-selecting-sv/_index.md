@@ -33,10 +33,6 @@ title: XPath με ονοματικούς χώρους στη Java – Πλήρη
 url: /el/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath με Namespaces σε Java – Πλήρης Οδηγός για την Επιλογή Στοιχείων SVG
 
 Έχετε αναρωτηθεί ποτέ πώς να χρησιμοποιήσετε **xpath with namespaces** όταν το HTML σας περιέχει ενσωματωμένο SVG; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε πίνακες ελέγχου που ενσωματώνουν γραφήματα ή web‑scrapers που χρειάζονται διανυσματικά δεδομένα—η απλή ερώτηση του DOM δεν αρκεί επειδή τα στοιχεία SVG ζουν σε ξεχωριστό XML namespace. Τα καλά νέα; Με μερικές γραμμές Java μπορείτε να καταχωρίσετε το namespace SVG, να εκτελέσετε μια έκφραση XPath και να εξάγετε κάθε `<svg:path>` που χρειάζεστε.
@@ -248,8 +244,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Αποθήκευση Εγγράφου SVG στο Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

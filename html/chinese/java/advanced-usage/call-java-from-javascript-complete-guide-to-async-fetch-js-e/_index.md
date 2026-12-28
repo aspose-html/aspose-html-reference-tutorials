@@ -59,10 +59,6 @@ tags:
 title: "如何在 JavaScript 中使用异步 fetch 调用 Java 和 JS 引擎"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 JavaScript 异步 fetch 和 JS 引擎调用 Java
 
 在本教程中，您将使用 Aspose.HTML 了解 **如何从 JavaScript 调用 Java**，使用现代 **fetch API** 运行异步 JavaScript，并将 JSON 数据检索回 Java。示例完全在 Java 支持的 HTML 文档中运行——无需外部 Web 服务器或额外库。完成后，您将拥有一个可直接运行的代码片段，展示 Java 与 JavaScript 之间的清晰桥梁，非常适合服务器端渲染或自定义脚本场景。
@@ -309,9 +305,3 @@ A: Use the `JavaScriptEngine.setDebugMode(true)` method to output console messag
 - [从 JavaScript 调用 Java 并添加主机对象运行 JavaScript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [如何在 Java 中运行 JavaScript 完整指南](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [在 Java 中启用脚本执行 完整 Aspose HTML 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

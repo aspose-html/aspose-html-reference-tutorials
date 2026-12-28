@@ -26,10 +26,6 @@ title: Comment intégrer les polices lors de la conversion d’EPUB en PDF – G
 url: /fr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de la conversion d'EPUB en PDF – Guide Java
 
 Vous vous êtes déjà demandé **comment intégrer des polices** lorsque vous devez transformer un fichier EPUB en un PDF soigné ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent un problème lorsque le PDF résultant ressemble à un désordre de polices système par défaut au lieu de la belle typographie du livre numérique original.
@@ -193,8 +189,3 @@ Ensuite, vous pourriez vouloir explorer :
 - Expérimenter différentes valeurs de marge pour s'adapter à des tailles de page spécifiques (`set pdf margins` par imprimante cible).
 
 N'hésitez pas à ajuster le code, essayer différentes polices, ou combiner cela avec d'autres fonctionnalités Aspose comme le chiffrement PDF. Bon codage, et que vos PDFs conservent toujours la typographie parfaite !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

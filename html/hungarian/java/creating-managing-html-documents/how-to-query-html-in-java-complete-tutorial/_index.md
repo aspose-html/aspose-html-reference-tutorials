@@ -21,10 +21,6 @@ title: HTML elemek kinyerése Java-ban – Teljes útmutató
 url: /hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elemek kinyerése Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan lehet html elemeket kinyerni** egy Java programból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor statikus katalógusból kell adatot nyerni vagy egy egyszerű oldalt lekaparni, és a szokásos DOM trükkök nehézkesnek tűnnek.
@@ -251,8 +247,3 @@ Van egy bonyolult szelektorod vagy egy szélsőséges eset, amit nem tudsz megol
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

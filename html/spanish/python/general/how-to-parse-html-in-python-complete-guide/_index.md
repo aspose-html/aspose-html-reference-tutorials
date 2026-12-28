@@ -52,10 +52,6 @@ title: Cómo analizar HTML en Python – Guía completa
 url: /es/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo analizar HTML en Python – Guía completa
 
 ¿Alguna vez te has preguntado **cómo analizar HTML** en un script de Python sin cargar un navegador pesado? No estás solo. La mayoría solo necesita **cargar un archivo HTML**, extraer algunos titulares y quizá obtener uno o dos enlaces de descarga. En este tutorial te mostraré exactamente eso—usando una biblioteca pequeña, un selector CSS y un ejemplo de XPath contains para **obtener valores del atributo href**.
@@ -253,8 +249,3 @@ Hemos cubierto **cómo analizar HTML** en Python de principio a fin: cargar un a
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cómo añadir CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

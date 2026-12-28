@@ -62,10 +62,6 @@ title: Cách tạo PDF từ mẫu trong Java với Aspose.HTML
 url: /vi/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ mẫu trong Java với Aspose.HTML
 
 Nếu bạn cần **tạo PDF từ mẫu** một cách nhanh chóng và đáng tin cậy, bạn đang ở đúng nơi. Trong nhiều kịch bản doanh nghiệp, các nhà phát triển phải chuyển đổi các trang HTML động thành tài liệu PDF ở quy mô lớn, và việc làm này mà không có một quy trình được thiết kế tốt có thể trở thành nút thắt hiệu năng. Hướng dẫn này sẽ chỉ cho bạn cách tạo PDF từ HTML bằng Aspose.HTML cho Java, tận dụng một pool tài liệu có thể tái sử dụng, và chạy các chuyển đổi qua một fixed thread pool để đạt hiệu suất tối đa. Khi kết thúc hướng dẫn, bạn sẽ có một mẫu mã hoàn chỉnh, sẵn sàng cho môi trường production mà bạn có thể đưa vào bất kỳ dịch vụ Java nào.
@@ -285,11 +281,3 @@ Mẫu này có thể mở rộng từ các tiện ích dòng lệnh đơn giản
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

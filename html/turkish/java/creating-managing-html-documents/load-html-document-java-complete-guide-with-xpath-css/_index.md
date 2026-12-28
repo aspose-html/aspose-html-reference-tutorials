@@ -25,10 +25,6 @@ title: HTML Belgesini Java ile Yükleme – XPath ve CSS ile Tam Kılavuz
 url: /tr/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesi Java’yı Yükleme – XPath & CSS ile Tam Kılavuz
 
 Ever needed to **load HTML document Java** and then pull out specific elements without pulling your hair out? You're not the only one. Whether you're scraping a product page or building a lightweight crawler, mastering how to parse HTML file Java is a must‑have skill.  
@@ -220,8 +216,3 @@ Diskten **load html document java** yaptık, hem **query selector all java** hem
 Sonraki adımlar? XPath ifadesini `//div[@id='content']//p` gibi bir şeyle değiştirin ya da daha karmaşık CSS birleştiricileri (`figure.photo img[data-large]`) ile deney yapın. Ayrıca Aspose.HTML’nin `HTMLDocument.save` metodunu keşfederek kaynağın temizlenmiş bir sürümünü diske yazabilirsiniz.
 
 Zor bir seçiciniz mi var, çözemiyor musunuz? Bir yorum bırakın, birlikte sorunu çözelim. İyi ayrıştırmalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

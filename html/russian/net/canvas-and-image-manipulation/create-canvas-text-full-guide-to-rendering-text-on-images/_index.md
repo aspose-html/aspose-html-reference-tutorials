@@ -25,10 +25,6 @@ title: Создание текста на холсте – Полное руко
 url: /ru/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание текста на canvas – Полное руководство по рендерингу
 
 Когда‑то вам нужно было **создать текст на canvas**, но вы не знали, как получить чёткие глифы на любой платформе? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их текст выглядит размытым в Linux, особенно при конвертации HTML в изображение.  
@@ -229,8 +225,3 @@ class Program
 ---  
 
 *Изображение, иллюстрирующее canvas с чётким текстом (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

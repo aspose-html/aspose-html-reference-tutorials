@@ -25,10 +25,6 @@ title: Obtener elemento por ID en Java – Guía completa para recuperar estilos
 url: /es/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener elemento por id en Java – Guía completa para recuperar estilos computados
 
 ¿Alguna vez necesitaste **obtener elemento por id** en Java pero no estabas seguro de cómo extraer los valores exactos de CSS que el navegador finalmente renderiza? No estás solo. En muchos proyectos de automatización web o procesamiento de HTML el truco no es solo localizar el nodo, sino también solicitar al motor de renderizado los valores *computados*, sobre todo cuando deseas **recuperar background color java** para una prueba de UI dinámica.
@@ -230,8 +226,3 @@ Con este patrón podrás extraer fuentes, márgenes, opacidad o cualquier atribu
 Siéntete libre de experimentar: cambia el CSS, agrega más IDs o incluso analiza páginas HTML remotas. La API es lo suficientemente flexible como para manejar la mayoría de los escenarios que encontrarás en aplicaciones Java modernas.
 
 ¡Feliz codificación, y que tus consultas de estilo siempre devuelvan los colores exactos que esperas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

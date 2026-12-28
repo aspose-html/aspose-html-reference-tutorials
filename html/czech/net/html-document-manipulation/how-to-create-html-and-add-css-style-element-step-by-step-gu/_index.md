@@ -23,10 +23,6 @@ title: Jak vytvořit HTML a přidat CSS stylový element – krok za krokem prů
 url: /cs/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit HTML a přidat CSS stylový prvek – Kompletní C# tutoriál
 
 Vytváření HTML v C# pomocí Aspose.Html je běžný úkol, když potřebujete generovat webové stránky za běhu. V tomto tutoriálu uvidíte **jak přidat CSS stylový prvek**, **jak upravit CSS** a **aplikovat styl písma** programově — vše bez zásahu do fyzického souboru.
@@ -218,8 +214,3 @@ Nyní víte **jak vytvořit HTML**, **jak přidat CSS**, **jak upravit CSS** a n
 Jste připraveni na další výzvu? Zkuste vyměnit `WebFontStyle.BoldItalic` za `WebFontStyle.Normal` a podívejte se, jak se stránka změní, nebo experimentujte s dalšími selektory jako `.subtitle`. Můžete také dynamicky vygenerovat celý stylesheet na základě preferencí uživatele a poté jej připojit pomocí stejného vzoru `CreateElement("style")`.
 
 Pokud se vám tento průvodce líbil, sdílejte ho se svými kolegy, zanechte komentář s vlastními úpravami nebo prozkoumejte související témata jako **jak upravit css za běhu** a **jak přidat css stylový prvek** pro složité scénáře tematizace. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

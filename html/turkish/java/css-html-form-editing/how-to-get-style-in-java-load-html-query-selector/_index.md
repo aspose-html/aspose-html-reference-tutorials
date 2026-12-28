@@ -24,10 +24,6 @@ title: Java'da stil nasıl alınır – HTML yükle ve sorgu seçicisi
 url: /tr/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da stil nasıl alınır – HTML yükleme ve sorgu seçici
 
 HTML’i Java ile ayrıştırırken bir elemanın **stili nasıl alınır** diye hiç merak ettiniz mi? Belki bir scraper, bir test aracı geliştiriyorsunuz ya da oluşturulan bir sayfada görsel ipuçlarını doğrulamanız gerekiyor. İyi haber, Aspose.HTML bu işi çocuk oyuncağı haline getiriyor. Bu öğreticide bir HTML belgesi yüklemeyi, bir **sorgu seçici örneği** kullanmayı ve son olarak bir `<div>` elemanının **background-color özelliğini** okumayı adım adım göstereceğiz. Hiçbir sihir yok, sadece kopyalayıp yapıştırıp çalıştırabileceğiniz net Java kodları.
@@ -179,8 +175,3 @@ Eğer `<div>`in arka plan rengi tanımlı değilse, çıktı boş bir satır olu
 Artık Aspose.HTML ile **html belgesini yükleyip**, bir **sorgu seçici örneği** çalıştırarak **background-color özelliğini** nasıl alacağınızı biliyorsunuz. Kod kendi içinde bağımsız, herhangi bir yeni JDK’da çalışır ve eksik öğeler ya da tanımsız stiller durumunu zarifçe ele alır. Bundan sonra bu yaklaşımı font boyutları, margin değerleri ya da JavaScript çalıştırıldıktan sonraki hesaplanmış değerleri çekmek için genişletebilirsiniz (Aspose.HTML script değerlendirmeyi de destekler).  
 
 Deneyin, seçiciyi değiştirin ve başka hangi CSS hazinelerini ortaya çıkarabileceğinizi görün. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

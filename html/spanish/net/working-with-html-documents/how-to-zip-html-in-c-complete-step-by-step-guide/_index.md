@@ -25,10 +25,6 @@ title: Cómo comprimir HTML en C# – Guía completa paso a paso
 url: /es/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo comprimir html en C# – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **comprimir html** archivos para poder enviar una página con su CSS, imágenes y scripts como un solo paquete? No eres el único. En muchos escenarios de despliegue web deseas un paquete portátil que un colega pueda colocar en una carpeta y abrir al instante. La buena noticia es que con unas pocas líneas de C# y la biblioteca Aspose.HTML puedes **guardar html con css**, incrustar imágenes y **crear archivo zip c#** sin carpetas temporales.
@@ -264,8 +260,3 @@ Acabamos de cubrir **cómo comprimir html** usando C# y Aspose.HTML, mostrándot
 Si encontraste útil esta guía, compártela, deja un comentario con tus propias adaptaciones, o explora la documentación de Aspose.HTML para escenarios más avanzados como conversión a PDF o renderizado de HTML a imagen. ¡Feliz codificación! 
 
 ![cómo comprimir html](/images/how-to-zip-html.png){: .center-image alt="ilustración de cómo comprimir html"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

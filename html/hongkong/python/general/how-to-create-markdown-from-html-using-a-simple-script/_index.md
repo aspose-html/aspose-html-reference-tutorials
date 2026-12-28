@@ -33,10 +33,6 @@ title: 如何使用簡易腳本將 HTML 轉換為 Markdown
 url: /zh-hant/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用簡易腳本從 HTML 建立 Markdown
 
 如果你需要 **從 HTML 建立 Markdown**，本指南提供完整、即時可執行的解決方案。無論你是為靜態網站撰寫文件、遷移部落格文章，或是自動化內容管線，你都會看到只需三行程式碼即可將 html 轉換為 markdown 的完整步驟。
@@ -190,8 +186,3 @@ for filename in os.listdir(input_dir):
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

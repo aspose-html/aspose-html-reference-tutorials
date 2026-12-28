@@ -47,10 +47,6 @@ title: Výběr HTML elementu podle třídy v Javě – Kompletní průvodce
 url: /cs/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyberte HTML prvek podle třídy v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **vybrat HTML prvek podle třídy v Javě**, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tento problém při tvorbě scraperů, testování UI komponent nebo generování reportů ze statických stránek. V tomto návodu načteme HTML soubor, rozparsujeme dokument a **získáme hodnotu CSS vlastnosti color** cílového prvku, a to vše pomocí čistého Java kódu.
@@ -306,8 +302,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

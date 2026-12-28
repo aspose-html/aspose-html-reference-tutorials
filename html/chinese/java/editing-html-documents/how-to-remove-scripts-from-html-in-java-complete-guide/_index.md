@@ -21,10 +21,6 @@ title: 如何在 Java 中从 HTML 中删除脚本 – 完整指南
 url: /zh/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中删除 HTML 脚本 – 完整指南
 
 有没有想过 **如何删除** 刚获取的页面中的脚本？也许你在为新闻聚合器抓取数据，或需要离线分析的站点的干净副本。好消息是，只需几行 Java 代码和 Aspose.HTML 库，你就可以从 HTML 中剥离 JavaScript，直接从 URL 加载 HTML，并遍历包含 `<script>` 标签的 NodeList，而不会破坏文档结构。
@@ -175,8 +171,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 准备好接受下一个挑战了吗？尝试扩展示例以删除内联事件处理器，或结合白名单实现完整的 HTML 清理。可能性无限，而你已经拥有了坚实的基础。
 
 祝编码愉快，愿你的 HTML 永远保持无脚本！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

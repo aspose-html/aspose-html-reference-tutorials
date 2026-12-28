@@ -46,10 +46,6 @@ title: Cómo aislar JavaScript – Guía completa de Aspose.HTML
 url: /es/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aislar JavaScript – guía completa de Aspose.HTML
 
 ¿Alguna vez te has preguntado **cómo aislar JavaScript** para que los scripts malintencionados no perforen tu sistema? No estás solo. En muchas canalizaciones de automatización web o procesamiento de HTML necesitas permitir que una página ejecute sus propios scripts, pero debes mantener esos scripts confinados — sin llamadas de red, sin bucles infinitos y sin sorpresas de tamaño de pantalla. Este tutorial te muestra exactamente eso, y también responde a la pregunta relacionada **cómo ejecutar JavaScript en sandbox** usando la biblioteca Aspose.HTML para Java.
@@ -251,8 +247,3 @@ Hemos cubierto **cómo aislar JavaScript** usando Aspose.HTML para Java, desde l
 - [Crear sandbox para HTML en Java Guía paso a paso](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Habilitar ejecución de scripts en Java Guía completa de Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Cómo ejecutar JavaScript en Java Guía completa](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Vytvořte PNG z HTML pomocí Aspose.Html – krok za krokem průvodce
 url: /cs/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z HTML pomocí Aspose.Html – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit PNG z HTML**, ale nebyli jste si jisti, která knihovna zvládne vektorovou grafiku, antialiasing a vlastní velikosti? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží převést webovou stránku na bitmapu pro náhledy e‑mailů, reporty nebo náhledy na sociálních sítích.  
@@ -202,8 +198,3 @@ Klidně experimentujte – třeba přidejte vodoznak nebo spojte více stránek 
 Šťastné kódování a užívejte si převod vašich webových stránek na ostré PNG!  
 
 ![Příklad vytvoření PNG z HTML](/images/create-png-from-html.png "příklad vytvoření png z html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Comment activer l'anticrénelage dans la conversion Aspose HTML vers PDF 
 url: /fr/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage dans la conversion Aspose HTML vers PDF (C#)
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** lors de la **conversion HTML en PDF** sur un serveur Linux ou une station de travail à haute résolution ? Vous n'êtes pas seul. Dans de nombreux projets réels, le texte par défaut apparaît dentelé, surtout lorsque le rendu est visualisé sur des écrans modernes.  
@@ -274,8 +270,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

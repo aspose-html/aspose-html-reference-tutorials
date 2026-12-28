@@ -21,10 +21,6 @@ title: 如何在 C# 中保存 HTML – 自定义资源处理程序与 ZIP
 url: /zh/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存 HTML – 自定义资源处理器 与 ZIP
 
 有没有想过 **如何在 C# 中保存 HTML** 而不触及文件系统？也许你需要将标记用于电子邮件模板，或者想直接流式传输到浏览器。无论哪种情况，问题都是一样的：你拥有一个 `HTMLDocument` 对象，却不知道输出应该去哪里。
@@ -283,8 +279,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## 结论
 
 现在你已经掌握了在 C# 中使用自定义 `MemoryResourceHandler` **保存 HTML** 的方法，并且看到了使用 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

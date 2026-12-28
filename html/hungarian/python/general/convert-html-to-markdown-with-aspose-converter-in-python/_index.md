@@ -36,10 +36,6 @@ title: HTML konvertálása Markdown-re az Aspose Converterrel Pythonban
 url: /hu/python/general/convert-html-to-markdown-with-aspose-converter-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown-re az Aspose Converterrel Pythonban
 
 Ha **HTML-t Markdown-re kell konvertálni**, ez a tutorial egy teljes, azonnal futtatható megoldást mutat be az Aspose HTML Converter for Python használatával. Megmutatja, hogyan exportálhatja a HTML-t Markdown-be, hogyan finomhangolhatja a konverziós beállításokat, és hogyan **mentse el a markdown fájlt** anélkül, hogy bármi hiányozna.
@@ -137,8 +133,6 @@ Ha hiányzó képeket észlel, ellenőrizze, hogy az eredeti HTML relatív útvo
 
 Az alábbi önálló szkriptet másolhatja, beillesztheti és futtathatja. Hibakezelést és megjegyzéseket tartalmaz, amelyek minden lépést magyaráznak.
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -146,8 +140,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása Markdown-re az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

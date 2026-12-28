@@ -59,10 +59,6 @@ title: Tạo tùy chọn lưu markdown – Hướng dẫn đầy đủ xuất DO
 url: /vi/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tùy chọn lưu markdown – Xuất DOCX sang Markdown
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo tùy chọn lưu markdown** mà không phải lục lọi vô số tài liệu API? Bạn không phải là người duy nhất. Khi cần chuyển một tệp Word `.docx` thành Markdown sạch sẽ, thân thiện với Git, việc cấu hình đúng các tùy chọn lưu sẽ tạo ra sự khác biệt lớn.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

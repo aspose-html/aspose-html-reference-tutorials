@@ -45,10 +45,6 @@ title: JavaでURLからHTMLを読み込む – CSSとXPathを使った完全ガ�
 url: /ja/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URLからHTMLをロードするJava – CSSとXPathによる完全ガイド
 
 Java アプリで **load HTML from URL** が必要になり、フルスクラッチのウェブクローラを書かずに特定のリンクを抽出したいことはありませんか？ ダウンロードマネージャーやコンテンツアグリゲーターを作るとき、あるいは単に訪問したページに興味があるとき、ページを取得し **search HTML with CSS** で要素を探し、さらに **count XPath nodes** で結果を確認できるスキルは非常に便利です。
@@ -293,8 +289,3 @@ XPath found 3 nodes.
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: HTML 表格数据绑定教程 – 创建动态 HTML 表格
 url: /zh/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – 完整编程指南
 
 如果你需要 **html table data binding** 将 JSON 列表转换为实时 HTML 表格，本指南将一步步教你如何实现。你将学习合并数据、遍历集合，并在不编写重复标记的情况下 **show first name** 与其他字段一起显示。
@@ -265,7 +261,6 @@ A: 分页是另一个关注点。只渲染需要显示的集合切片，用户�
 
 欢迎将此模式应用于其他数据结构，尝试添加更多列，或将表格集成到更大的单页应用中。祝编码愉快！
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -273,8 +268,3 @@ A: 分页是另一个关注点。只渲染需要显示的集合切片，用户�
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

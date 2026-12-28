@@ -37,10 +37,6 @@ title: Hogyan kövessünk egy HTML‑PDF oktatóanyagot Java-ban az Aspose.HTML 
 url: /hu/java/conversion-html-to-other-formats/how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF bemutató: HTML konvertálása PDF‑re Java‑ban az Aspose.HTML segítségével
 
 HTML PDF bemutatót keres, amely Java‑ban működik? Ez az útmutató megmutatja, hogyan **convert html to pdf** az Aspose.HTML könyvtár segítségével egyetlen API hívással. A bemutató végére képes lesz **generate pdf from html** fájlokat programozottan előállítani, anélkül, hogy külön konverter eszközre lenne szükség.
@@ -236,8 +232,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [HTML konvertálása PDF‑re Java – Környezet beállítása az Aspose.HTML‑ben](/html/english/java/configuring-environment/)
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

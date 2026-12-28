@@ -63,10 +63,6 @@ title: Java에서 HTML용 샌드박스 만들기 – 완전 단계별 가이드
 url: /ko/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 샌드박스 만들기 – 완전 단계별 가이드
 
 HTML을 **샌드박스**로 만들고 싶었지만 악성 스크립트를 어떻게 차단해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 현대의 웹 중심 Java 애플리케이션에서는 제3자 HTML을 적절히 격리하지 않고 로드하면 큰 문제가 발생합니다.  
@@ -264,8 +260,3 @@ CDN을 바꾸거나 디렉티브를 더 강화하거나 JavaScript 를 완전히
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

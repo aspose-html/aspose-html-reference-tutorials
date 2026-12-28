@@ -7,12 +7,7 @@ weight: 11
 url: /ko/net/working-with-html-documents/creating-a-simple-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용하여 .NET에서 간단한 문서 만들기
-
 
 ## 소개
 
@@ -158,10 +153,3 @@ document.Save(outputHtml);
 ### 5. .NET용 Aspose.HTML에 대한 지원은 어디서 받을 수 있나요?
 
  Aspose.HTML for .NET에 대한 지원을 받고 질문할 수 있습니다.[애스포지 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

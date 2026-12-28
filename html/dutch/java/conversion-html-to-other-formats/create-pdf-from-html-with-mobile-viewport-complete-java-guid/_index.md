@@ -25,10 +25,6 @@ title: PDF maken van HTML met mobiel viewport – Complete Java‑gids
 url: /nl/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PDF van HTML met Mobiele Viewport – Complete Java-gids
 
 Heb je ooit **PDF van HTML moeten maken**, maar zag de output eruit als een desktoppagina op een klein telefoonscherm? Je bent niet de enige. Wanneer je een responsieve website naar PDF converteert, negeert de standaard viewport vaak de mobiele breakpoints, waardoor je met een krappe rommel blijft zitten.  
@@ -240,8 +236,3 @@ Klaar voor de volgende uitdaging? Probeer deze aanpak te combineren met Aspose.P
 Veel plezier met coderen, en moge je PDF's altijd net zo scherp op papier zijn als op een telefoonscherm! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

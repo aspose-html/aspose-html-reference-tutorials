@@ -58,10 +58,6 @@ title: Python에서 스트리밍으로 HTML 문서를 로드하는 방법
 url: /ko/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 스트리밍으로 HTML 문서 로드하기
 
 수백 메가바이트 이상 크기의 **HTML 문서** 파일을 **로드**해야 할 경우, 메모리 사용량 문제가 빠르게 발생합니다. 이 가이드는 **HTML 스트리밍**을 사용하여 메모리 사용량을 최소화하면서도 문서 내용에 완전하게 접근할 수 있는 완전한 실행 가능한 솔루션을 제공합니다.
@@ -231,8 +227,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [HTML 문서 Java 로드 – XPath & CSS 완전 가이드](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [URL을 사용한 .NET HTML 로드 – Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

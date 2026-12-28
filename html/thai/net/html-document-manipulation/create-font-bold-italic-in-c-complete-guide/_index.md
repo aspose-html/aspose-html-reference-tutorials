@@ -25,10 +25,6 @@ title: สร้างฟอนต์แบบหนาและเอียง�
 url: /th/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างฟอนต์ตัวหนาเอียงใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **สร้างฟอนต์ตัวหนาเอียง** ในโครงการเรนเดอร์เว็บด้วย C# แต่ไม่แน่ใจว่าจะเรียก API ไหนใช่ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อตอนแรกเริ่มใช้ Aspose.Html ข่าวดีคือคุณสามารถ **สร้างฟอนต์ตัวหนาเอียง** ได้เพียงสองบรรทัดของโค้ด และคุณยังจะได้เรียนรู้วิธี **ใช้หลายสไตล์ฟอนต์พร้อมกัน** และ **ตั้งค่าขนาดและตระกูลฟอนต์** ขณะเดียวกัน
@@ -173,7 +169,6 @@ class Program
 
 ![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
 
-
 ## สิ่งต่อไปที่คุณควรเรียนรู้
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
@@ -181,8 +176,3 @@ class Program
 - [วิธีรวมฟอนต์แบบโปรแกรมเมติกใน C# – คู่มือขั้นตอนโดยละเอียด](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [วิธีฝังฟอนต์เมื่อแปลง EPUB เป็น PDF ใน Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

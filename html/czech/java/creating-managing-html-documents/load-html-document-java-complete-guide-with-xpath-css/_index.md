@@ -25,10 +25,6 @@ title: Načtení HTML dokumentu v Javě – Kompletní průvodce s XPath a CSS
 url: /cs/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML dokumentu v Javě – Kompletní průvodce s XPath a CSS
 
 Už jste někdy potřebovali **load HTML document Java** a poté vytáhnout konkrétní elementy, aniž byste si trhali vlasy? Nejste v tom sami. Ať už scrapujete stránku produktu nebo stavíte lehký crawler, ovládnutí toho, jak **parse html file java**, je nezbytná dovednost.  
@@ -220,8 +216,3 @@ Právě jsme **load html document java** načetli z disku, ukázali jak **query 
 Další kroky? Zkuste vyměnit XPath výraz za něco jako `//div[@id='content']//p` nebo experimentujte s komplexnějšími CSS kombinátory (`figure.photo img[data-large]`). Můžete také prozkoumat metodu `HTMLDocument.save` z Aspose.HTML, která zapíše vyčištěnou verzi zdroje zpět na disk.
 
 Máte obtížný selektor, který se vám nedaří rozlousknout? Zanechte komentář a společně to vyřešíme. Šťastné parsování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

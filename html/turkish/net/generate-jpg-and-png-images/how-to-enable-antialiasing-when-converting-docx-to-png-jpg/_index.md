@@ -23,10 +23,6 @@ title: DOCX'i PNG/JPG'ye Dönüştürürken Antialiasing'i Nasıl Etkinleştirir
 url: /tr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i PNG/JPG'ye Dönüştürürken Antialiasing'i Nasıl Etkinleştirirsiniz
 
 Hiç **antialiasing'i nasıl etkinleştirirsiniz** diye merak ettiniz mi, böylece dönüştürdüğünüz DOCX görselleri keskin, pürüzsüz görünür? Tek başınıza değilsiniz. Birçok geliştirici, bir Word belgesini PNG ya da JPG'ye dönüştürmek zorunda kaldığında, çizgi ve metin kenarlarında bulanıklaşmış kenarlar elde eder. İyi haber? Birkaç satır C# kodu ile bu kaba çıktıyı piksel‑mükemmel grafiklere dönüştürebilirsiniz—üçüncü‑taraf görüntü düzenleyicilere ihtiyaç yok.
@@ -252,8 +248,3 @@ class Program
 ## Sonuç
 
 **DOCX'i PNG ya da JPG'ye dönüştürürken antialiasing'i nasıl etkinleştirirsiniz** konusunu ele aldık, **convert docx to png**, **convert docx to jpg** adımlarını adım adım gösterdik ve hatta **how to render docx** için özelleştirilmiş ipuçlarına değindik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

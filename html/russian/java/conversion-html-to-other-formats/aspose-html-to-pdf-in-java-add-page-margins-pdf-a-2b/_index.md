@@ -25,10 +25,6 @@ title: aspose html to pdf в Java – Добавить поля страницы
 url: /ru/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf в Java – Добавление полей страницы и PDF/A‑2b
 
 Когда‑нибудь вам требовалось **aspose html to pdf**, но также нужно было гарантировать соответствие архивному уровню PDF/A‑2b и одинаковые поля? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой при преобразовании веб‑контента в долговременные PDF‑файлы.  
@@ -201,8 +197,3 @@ public class ConvertHtmlToPdfA {
 ### Итоги
 
 Мы прошли полный, автономный пример решения **aspose html to pdf** в Java, охватывающий **add page margins pdf**, **set pdf page margins** и **convert html to pdfa**. Теперь у вас есть исполняемый класс, чёткое понимание того, почему каждую настройку важно применять, и набор рекомендаций лучших практик для поддержания вашего кода
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

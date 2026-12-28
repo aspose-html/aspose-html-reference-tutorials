@@ -60,10 +60,6 @@ title: Cách chuyển đổi mẫu HTML thành trang cuối cùng bằng Java v�
 url: /vi/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi mẫu HTML với Java – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **convert HTML template** thành một trang sẵn sàng sử dụng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách tải dữ liệu JSON trong Java, hợp nhất nó với một tệp HTML, và cuối cùng **save the converted HTML file** vào đĩa. Cách tiếp cận này hoạt động cho nội dung email, báo cáo, hoặc bất kỳ nội dung web động nào bạn tạo ra ngay lập tức.
@@ -276,8 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /cs/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit CSS: Pokročilé externí úpravy CSS pomocí Aspose.HTML pro Java
 
 ## Úvod
@@ -181,11 +177,3 @@ Nyní máte kompletní, end‑to‑end příklad **jak upravit css** pomocí Asp
 - [Přidat CSS do HTML dokumentů pomocí Aspose.HTML pro Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Pokročilé techniky rozšíření CSS s Aspose.HTML pro Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

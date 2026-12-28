@@ -23,10 +23,6 @@ title: Jak włączyć JavaScript przy konwertowaniu HTML na PDF w Javie
 url: /pl/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć javascript podczas konwersji HTML do PDF w Javie
 
 Zastanawiałeś się kiedyś **jak włączyć javascript** podczas konwersji HTML‑do‑PDF? Być może próbowałeś wyrenderować pulpit, ale wykresy pozostały puste, ponieważ skrypty na stronie nigdy się nie wykonały. To powszechny problem — JavaScript jest domyślnie wyłączony ze względów bezpieczeństwa, więc dynamiczna zawartość zostaje utracona.  
@@ -148,8 +144,3 @@ Ready for the next step? Try converting to other formats, experiment with differ
 ---
 
 ![jak włączyć javascript w konwersji Aspose HTML do PDF](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

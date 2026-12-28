@@ -42,10 +42,6 @@ title: Render HTML ke PNG – Panduan Lengkap dengan Penangan Kustom & Opsi
 url: /id/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PNG – Panduan Lengkap dengan Penangan Kustom & Opsi
 
 Pernah perlu **render HTML ke PNG** tetapi tidak yakin panggilan API mana yang harus dipanggil? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat membuat buletin, thumbnail, atau pratinjau mirip PDF. Kabar baiknya? Dengan beberapa baris C# Anda dapat **mengonversi HTML ke gambar** secara langsung, dan Anda bahkan dapat menyesuaikan *opsi rendering gambar* untuk hasil yang tajam.
@@ -279,14 +275,8 @@ Kami telah membahas semua yang Anda perlukan untuk **render HTML ke PNG** dalam 
 
 Cobalah, ubah pengaturannya, dan biarkan gambar yang dirender berbicara dalam kampanye email, dasbor, atau alat pelaporan Anda berikutnya. Got
 
-
 ## Tutorial Terkait
 
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

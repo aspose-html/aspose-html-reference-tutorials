@@ -23,10 +23,6 @@ title: Cách Đặt DPI Khi Chuyển Đổi HTML Sang PNG – Hướng Dẫn Jav
 url: /vi/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt DPI Khi Chuyển Đổi HTML Sang PNG – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách đặt DPI** cho một hình ảnh được tạo từ HTML chưa? Có thể bạn đang chuẩn bị một báo cáo có thể in và DPI mặc định 96 DPI trông mờ trên giấy. Tin tốt là bạn không cần phải tìm kiếm các thư viện khó tìm—Aspose.HTML sẽ làm phần lớn công việc, và bạn chỉ cần vài dòng mã để kiểm soát độ phân giải. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **chuyển đổi HTML sang PNG**, **xuất HTML dưới dạng PNG**, và thậm chí **thay nền trong suốt bằng màu đặc**.
@@ -183,8 +179,3 @@ Chúc lập trình vui vẻ, và mong các PNG của bạn luôn sắc nét!
 ![Sơ đồ hiển thị luồng chuyển đổi DPI – cách đặt DPI khi chuyển đổi HTML sang PNG](/images/dpi-conversion-diagram.png){: .img-responsive alt="cách đặt dpi khi chuyển đổi html sang png"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

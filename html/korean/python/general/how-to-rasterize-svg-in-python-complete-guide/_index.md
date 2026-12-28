@@ -61,10 +61,6 @@ title: Python에서 SVG를 래스터화하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 래스터화하는 방법 – 완전 가이드
 
 웹 썸네일이나 인쇄용 이미지를 위해 비트맵이 필요할 때 **Python에서 SVG를 래스터화하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 SVG를 로드하고, 크기를 변경하고, PNG로 내보내는 과정을 몇 줄의 코드만으로 단계별로 안내합니다.
@@ -270,8 +266,3 @@ A: Aspose provides a 30‑day trial with full functionality. For long‑term pro
 - [How to Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

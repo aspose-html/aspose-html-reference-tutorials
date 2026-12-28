@@ -47,10 +47,6 @@ title: How to parse HTML with depth limiting using Python
 url: /python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to parse HTML with depth limiting using Python
 
 If you need to **how to parse html** from a large report, the first step is to load the HTML document with a safety net that stops deep nesting. This tutorial shows you how to load an HTML document, set a maximum handling depth, and **prevent infinite recursion** when resources reference each other.
@@ -212,17 +208,10 @@ Exploring these topics deepens your ability to **load html document** objects ef
 
 By following this guide you now know **how to parse html** safely, how to **load html document** with a custom depth limit, and how to **prevent infinite recursion** in any recursive traversal. Apply the pattern to your own projects and adjust the depth setting to match the complexity of your source files. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

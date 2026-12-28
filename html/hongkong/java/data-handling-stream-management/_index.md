@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java 中的資料處理與流管理
 
 ## 介紹
@@ -29,10 +25,3 @@ url: /zh-hant/java/data-handling-stream-management/
 
 ### [使用 Java 固定執行緒池在平行檔案中計算圖像數量](./java-fixed-thread-pool-count-images-in-parallel-files/)
 示範如何使用 Java 固定執行緒池，同時處理多個檔案以統計其中的圖像數量。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

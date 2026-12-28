@@ -29,10 +29,6 @@ title: Cómo guardar HTML con profundidad controlada – Guía paso a paso de Py
 url: /es/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML con profundidad controlada – Guía paso a paso en Python
 
 Guardar HTML puede resultar complicado cuando estás lidiando con páginas masivas que cargan docenas de imágenes, scripts y hojas de estilo. En este tutorial te guiaremos a través de la carga de un documento HTML, la configuración del manejo de recursos y **cómo limitar la profundidad** para que el proceso nunca se convierta en una recursión infinita.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Guardar documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

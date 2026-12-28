@@ -45,10 +45,6 @@ title: 创建带嵌入式 JavaScript 的 HTML 文档 – Java 示例
 url: /zh/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带嵌入式 JavaScript 的 HTML 文档 – Java 示例
 
 是否曾经需要从 Java 代码 **create HTML document** 并想知道如何在其中嵌入 JavaScript？在本指南中，我们将一步步展示如何实现，最终您将得到一个可运行的脚本引擎示例，打印出最终的计数器值。  
@@ -215,8 +211,6 @@ Final counter value: 5
 
 将所有内容整合在一起，下面是完整的、可直接运行的 Java 类：
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -224,8 +218,3 @@ Final counter value: 5
 - [在 Aspose.HTML for Java 中创建空的 HTML 文档](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

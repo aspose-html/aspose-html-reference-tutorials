@@ -15,10 +15,6 @@ url: /vi/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Outer HTML & Xử lý Sự kiện Tải trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -126,10 +122,3 @@ Bạn sẽ thấy HTML hoàn chỉnh của trang đã tải được in ra conso
 **Cập nhật lần cuối:** 2026-04-23  
 **Kiểm tra với:** Aspose.HTML cho Java 24.11  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

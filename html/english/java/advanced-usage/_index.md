@@ -8,10 +8,6 @@ url: /java/advanced-usage/
 date: 2025-11-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add page numbers with Aspose.HTML Java – Advanced Usage
 
 In modern web development, fine‑tuning the look of your HTML output can make a huge difference in readability and professionalism. **With Aspose.HTML for Java you can easily add page numbers, set margins, and control document layout**—all without leaving Java. In this guide we’ll walk through several advanced scenarios, from customizing page margins to monitoring DOM changes, manipulating HTML5 Canvas, automating form filling, and adjusting PDF/XPS page sizes.
@@ -133,7 +129,6 @@ A: No. A single Aspose.HTML for Java license covers all output formats, includin
 
 ## Advanced Usage of Aspose.HTML Java Tutorials
 
-
 ### [Customize HTML Page Margins with Aspose.HTML](./css-extensions-adding-title-page-number/)
 Learn how to customize page margins, add page numbers, and titles to HTML documents using Aspose.HTML for Java.
 
@@ -216,12 +211,6 @@ Learn how to execute JavaScript within Java using Aspose.HTML, covering setup, c
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ### [Execute JavaScript in Java – Complete Guide to Running JS from Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Learn how to run JavaScript from Java using Aspose.HTML, covering script evaluation, engine setup, and practical integration examples.
 
@@ -230,12 +219,6 @@ Learn how to run JavaScript from Java using Aspose.HTML, covering script evaluat
 **Last Updated:** 2025-11-29  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
-
-
-
-
-
-
 
 ### [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Step‑by‑step guide on using the Aspose.HTML sandbox to convert HTML to PDF in Java, covering setup, execution, and best practices.
@@ -260,10 +243,3 @@ Learn how to execute JavaScript in Java using Aspose.HTML, covering setup, examp
 **Last Updated:** 2025-11-29  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

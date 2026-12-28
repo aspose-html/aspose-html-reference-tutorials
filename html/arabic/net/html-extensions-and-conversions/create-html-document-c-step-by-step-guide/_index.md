@@ -22,10 +22,6 @@ title: إنشاء مستند HTML باستخدام C# – دليل خطوة بخ
 url: /ar/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء مستند HTML C#** وتحويله إلى PDF فورياً؟ لست الوحيد الذي يواجه هذه المشكلة—المطورون الذين يبنون تقارير، فواتير، أو قوالب بريد إلكتروني غالباً ما يطرحون نفس السؤال. الخبر السار هو أنه باستخدام Aspose.HTML يمكنك إنشاء ملف HTML، وتنسيقه باستخدام CSS برمجياً، و**تحويل HTML إلى PDF** في بضع أسطر فقط.
@@ -234,8 +230,3 @@ class Program
 ---
 
 *هل أنت مستعد للارتقاء؟ احصل على أحدث نسخة من Aspose.HTML، جرّب خصائص CSS مختلفة، وشارك نتائجك في التعليقات. برمجة سعيدة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

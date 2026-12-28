@@ -45,10 +45,6 @@ title: Převod HTML do EPUB v Pythonu – Kompletní průvodce krok za krokem
 url: /cs/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na EPUB v Pythonu – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamysleli, jak **convert HTML to EPUB** bez toho, aby vám to vypadlo z hlavy? Nejste jediní — vývojáři neustále potřebují převádět webové stránky na e‑knihy pro offline čtení a v Pythonu je to překvapivě jednoduché. V tomto tutoriálu vás provedeme načtením HTML souboru v Pythonu, převodem tohoto HTML na EPUB a dokonce i převodem stejného zdroje na MHTML pro archivaci vhodnou pro e‑mail.
@@ -289,8 +285,6 @@ Nyní máte oba soubory `sample.epub` a `sample.mhtml` vedle sebe.
 
 Níže je kompletní připravený skript, který kombinuje vše. Uložte jej jako `convert_html.py` a nahraďte `YOUR_DIRECTORY` cestou, kde se nachází váš `sample.html`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -298,8 +292,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML na MHTML pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Jak převést EPUB na PDF pomocí Javy – s použitím Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Jak převést EPUB na obrázky pomocí Aspose.HTML pro Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

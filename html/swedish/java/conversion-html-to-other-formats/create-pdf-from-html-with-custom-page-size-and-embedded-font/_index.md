@@ -23,10 +23,6 @@ title: Skapa PDF från HTML med anpassad sidstorlek och inbäddade teckensnitt
 url: /sv/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML med anpassad sidstorlek och inbäddade teckensnitt
 
 Har du någonsin behövt **create PDF from HTML** men känt dig fast i styling‑steget? Du är inte ensam. Oavsett om du omvandlar en marknadsförings‑landningssida till en utskrivbar broschyr eller arkiverar fakturor som genererats i en webbapp, vill du sannolikt ha en PDF som matchar ditt varumärkes exakta dimensioner och behåller varje teckensnitt skarpt.  
@@ -192,8 +188,3 @@ Vill du gå längre? Prova att experimentera med:
 Var och en av dessa bygger på samma grund som vi just lagt upp, så du är redo att ta itu med dem utan problem.
 
 Lycka till med kodandet, och njut av att förvandla dina webbsidor till perfekt formgivna PDF‑filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

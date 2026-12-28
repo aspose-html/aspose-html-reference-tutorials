@@ -48,10 +48,6 @@ title: Hur du skapar Aspose sandbox java – komplett guide
 url: /sv/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Aspose sandbox java – komplett guide
 
 Har du någonsin behövt **create Aspose HTML sandbox** men varit osäker på hur du håller den laddade sidan isolerad från din huvud‑JVM? Kanske bygger du en web‑scraper, ett test‑harnes, eller bara vill experimentera med fjärrsidor utan att riskera bieffekter. I den här handledningen går vi igenom exakt det, och vi visar dig också **how to retrieve page title java** från insidan av sandlådan.  
@@ -252,11 +248,3 @@ A: Ja. Efter att ha laddat dokumentet, anropa `document.save("snapshot.png", Sav
 - [Hur man använder sandbox för Html till Pdf Java steg‑för‑steg‑guide](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Skapa PDF från HTML med Aspose.HTML för Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Aktivera skriptkörning i Java komplett Aspose Html‑guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 在 C# 中從 HTML 產生 PNG – 將 HTML 渲染成 PNG
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 HTML 建立 PNG – 渲染 HTML 為 PNG
 
 是否曾在 .NET 應用程式中需要 **create PNG from HTML**？你並不孤單——將 HTML 片段轉換為清晰的 PNG 圖片是報表、縮圖產生或電子郵件預覽等常見任務。在本教學中，我們將一步步說明完整流程，從安裝函式庫到渲染最終圖像，讓你只需幾行程式碼即可 **render HTML to PNG**。
@@ -213,8 +209,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 有其他問題嗎？歡迎留言、試玩各種設定，祝開發順利！
 
 ![create png from html example](placeholder-image.png "create png from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

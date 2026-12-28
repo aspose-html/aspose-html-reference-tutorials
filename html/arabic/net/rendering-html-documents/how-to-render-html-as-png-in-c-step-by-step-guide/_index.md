@@ -22,10 +22,6 @@ title: كيفية تحويل HTML إلى PNG في C# – دليل خطوة بخ�
 url: /ar/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PNG في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف يتم تحويل HTML** مباشرةً إلى ملف PNG دون الحاجة إلى تشغيل متصفح؟ ربما تحتاج إلى تضمين لقطة صغيرة من صفحة ويب في بريد إلكتروني، أو أنك تبني خدمة إنشاء صور مصغرة لنظام إدارة محتوى. في كلتا الحالتين، المشكلة تتلخص في تحويل العلامات إلى صورة نقطية يمكنك تخزينها أو تقديمها.
@@ -215,8 +211,3 @@ class Program
 ---
 
 ![مثال على كيفية تحويل HTML إلى PNG](https://example.com/placeholder.png "كيفية تحويل HTML إلى PNG – عينة النتيجة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

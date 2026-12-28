@@ -66,10 +66,6 @@ title: Convertir plantilla HTML – guía paso a paso para desarrolladores Java
 url: /es/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir plantilla html – guía completa para desarrolladores Java
 
 Si necesitas **convertir plantilla html** con datos dinámicos, este tutorial te muestra exactamente cómo hacerlo en Java. Aprenderás a **generar html a partir de xml**, adjuntar la fuente XML a una plantilla y realizar una **conversión de html a html** confiable en solo unas pocas líneas de código.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cómo convertir HTML a MHTML con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Convertir HTML a String usando Aspose.HTML para Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: โหลด HTML ใน Python – คู่มือครบวงจ�
 url: /th/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด HTML ด้วย Python – คู่มือเต็มสำหรับการดึงภาพ SVG
 
 เคยต้อง **โหลด HTML ด้วย Python** เพียงเพื่อดึงกราฟิก SVG ทั้งหมดออกจากหน้าเว็บหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเว็บ‑สคราเปอร์, สร้างรายงานสินทรัพย์, หรือแค่อยากรู้ว่าไอคอนของเว็บไซต์ใช้อะไร การ **ดึงภาพ SVG** จะช่วยคุณประหยัดเวลาในการค้นหามากมาย
@@ -241,8 +237,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

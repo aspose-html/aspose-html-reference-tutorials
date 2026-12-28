@@ -67,10 +67,6 @@ title: Wie man Ressourcenoptionen mit Aspose.HTML für Python verwendet
 url: /de/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Ressourcenoptionen mit Aspose.HTML für Python verwendet
 
 Wenn Sie sich fragen **wie man Ressourcen**‑Verarbeitungsoptionen mit Aspose.HTML für Python verwendet, bietet Ihnen dieses Tutorial eine vollständige, sofort einsatzbereite Lösung. Sie lernen, wie man `ResourceHandlingOptions` konfiguriert, die maximale Verarbeitungstiefe begrenzt und eine große HTML‑Seite lädt, ohne den Speicher zu erschöpfen.
@@ -236,7 +232,6 @@ A: Nein. Inline‑Ressourcen sind Teil des ursprünglichen HTML und werden immer
 
 **
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -244,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Wie man einen Handler mit Aspose.HTML für Java hinzufügt](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

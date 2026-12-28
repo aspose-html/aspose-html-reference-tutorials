@@ -73,10 +73,6 @@ title: HTML in PNG konvertieren – Batch‑Export‑Anleitung für Java
 url: /de/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML zu PNG konvertieren – Vollständiges Java-Batch-Export-Tutorial
 
 Hatten Sie schon einmal das Bedürfnis, **HTML zu PNG zu konvertieren**, aber nur eine Handvoll Dateien und keine Zeit, sie einzeln auszuführen? Sie sind nicht allein. In vielen Automatisierungspipelines – denken Sie an Rechnungsgeneratoren, Thumbnail-Ersteller oder statische Webseiten‑Snapshots – müssen Entwickler **mehrere HTML‑Dateien** auf einmal **konvertieren**. Die gute Nachricht? Mit Aspose.HTML für Java können Sie einen *parallel verarbeitenden Thread‑Pool* starten und **die Bildauflösung DPI** für jeden Job festlegen, und das alles, ohne Ihre IDE zu verlassen.
@@ -297,8 +293,3 @@ A: Ja, Sie könnten Selenium + headless Chrome oder wkhtmltoimage verwenden, abe
 
 **Q: Respektiert der Thread‑Pool Hyper‑Threading?**  
 A: Standardmäßig entspricht die Pool‑Größe `Runtime.getRuntime().availableProcessors()`. Das schließt logische Kerne ein, sodass Hyper‑Threading automatisch genutzt wird.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

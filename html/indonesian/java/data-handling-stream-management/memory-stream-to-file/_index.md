@@ -65,10 +65,6 @@ url: /id/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke JPEG dan Menyimpan Memory Stream ke File menggunakan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -178,18 +174,11 @@ Anda kini telah mempelajari cara **convert HTML to JPEG** menggunakan Aspose.HTM
 **Diuji Dengan:** Aspose.HTML 23.12 untuk Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Penanganan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/java/data-handling-stream-management/)
 - [Mengonversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/java/configuring-environment/use-message-handlers/)
 - [Menyimpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

@@ -24,10 +24,6 @@ title: Πώς να απενεργοποιήσετε την εξομάλυνση 
 url: /el/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Απενεργοποιήσετε το Antialiasing Κατά τη Μετατροπή HTML σε PNG
 
 Έχετε αναρωτηθεί ποτέ **πώς να απενεργοποιήσετε το antialiasing** ώστε η μετατροπή HTML‑σε‑PNG να φαίνεται ακριβώς όπως η πηγαία σήμανση; Ίσως δημιουργείτε έναν γεννήτρια μικρογραφιών για UI στοιχεία και οι θολές άκρες καταστρέφουν την οπτική πιστότητα. Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να **μετατρέψουν HTML σε PNG** για στιγμιότυπα οθόνης pixel‑perfect.
@@ -233,8 +229,3 @@ namespace HtmlToPngDemo
 Αν θέλετε να προχωρήσετε παραπέρα, δοκιμάστε διαφορετικές μορφές εικόνας (JPEG, BMP), εξερευνήστε τεχνικές κλιμάκωσης vector‑to‑raster, ή ενσωματώστε αυτό το snippet σε μια web υπηρεσία που δημιουργεί μικρογραφίες on‑the‑fly. Οι ίδιες αρχές ισχύουν είτε χτίζετε έναν γεννήτρια τεκμηρίωσης, ένα εργαλείο visual regression testing, είτε έναν δυναμικό εξαγωγέα γραφημάτων.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με ιδιαιτερότητες απόδοσης ή δυνατότητες του Aspose.HTML; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

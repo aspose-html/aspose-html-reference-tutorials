@@ -46,10 +46,6 @@ title: Aspose.HTML ile Python'da HTML nasıl dışa aktarılır
 url: /tr/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html'yi dışa aktarma – Tam Python Rehberi
 
 Hiç **html'yi nasıl dışa aktaracağınızı** bir web sayfasından düzenli bir PDF, net bir PNG ya da hatta düz‑metin Markdown olarak dışa aktarmayı merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede dinamik bir HTML raporunu paylaşılabilir bir belgeye dönüştürme ihtiyacı, “render” demeden önce ortaya çıkıyor. Neyse ki, Python için Aspose.HTML kütüphanesi bunu çocuk oyuncağı haline getiriyor.
@@ -263,8 +259,3 @@ Bir deneyin, proje ihtiyaçlarınıza göre seçenekleri ayarlayın; web içeri�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

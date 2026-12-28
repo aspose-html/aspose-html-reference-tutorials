@@ -21,10 +21,6 @@ title: ดึงชื่อเรื่องจาก HTML ด้วย Java �
 url: /th/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดหัวเรื่องจาก HTML ใน Java – คู่มือ Sandbox ฉบับสมบูรณ์
 
 เคยต้องการ **สกัดหัวเรื่องจาก HTML** แต่ไม่แน่ใจว่าจะรันหน้าเว็บอย่างปลอดภัยอย่างไร?  
@@ -194,8 +190,3 @@ sandbox จะบล็อกการร้องขอเครือข่า
 หากเจอปัญหาใด ๆ คอมเมนต์หรือดูเอกสาร Aspose HTML for Java เพิ่มเติม—มีตัวอย่างมากมายเกี่ยวกับการจัดการ frames, SVG, และอื่น ๆ
 
 ขอให้เขียนโค้ดสนุกและหัวเรื่องของคุณถูกสกัดออกมาอย่างแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

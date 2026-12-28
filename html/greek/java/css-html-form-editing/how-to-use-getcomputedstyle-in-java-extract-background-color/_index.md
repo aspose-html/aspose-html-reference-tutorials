@@ -25,10 +25,6 @@ title: πώς να χρησιμοποιήσετε το getcomputedstyle στη J
 url: /el/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε το getcomputedstyle σε Java – Εξαγωγή χρώματος φόντου και άλλων ιδιοτήτων CSS
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το getcomputedstyle** για να διαβάσετε τα ακριβή χρώματα που εφαρμόζει ένα πρόγραμμα περιήγησης σε ένα στοιχείο; Ίσως να δημιουργείτε μια σουίτα δοκιμών οπτικής παλινδρόμησης, ή απλώς χρειάζεστε το τελικό μέγεθος γραμματοσειράς για εξαγωγή PDF. Ό,τι και να είναι, η πρόκληση είναι η ίδια: έχετε ένα αρχείο HTML, χρειάζεστε το *computed* CSS, όχι μόνο τους ακατέργαστους κανόνες του φύλλου στυλ.
@@ -263,8 +259,3 @@ Text color: #333
 - Ενσωματώσετε με έναν headless browser για πλήρη διαχείριση media‑queries.
 
 Νιώστε ελεύθεροι να πειραματιστείτε, και ενημερώστε μας
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /id/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan elemen style ke dokumen HTML dalam Java dengan Aspose.HTML
 
 ## Pendahuluan
@@ -205,11 +201,3 @@ Anda kini memiliki contoh lengkap, end‑to‑end tentang cara **add style eleme
 - [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML di Aspose.HTML untuk Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Menambahkan CSS ke Dokumen HTML dengan Aspose.HTML untuk Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Menyimpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Leer documento HTML en Python – guía completa paso a paso
 url: /es/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer documento HTML en Python – guía completa paso a paso
 
 Si necesitas **leer documento HTML en Python**, este tutorial te muestra exactamente cómo hacerlo. Ya sea que quieras analizar un archivo HTML con Python, obtener HTML de un sitio web con Python, o simplemente cargar HTML en Python para extracción de datos, la solución a continuación cubre todos los escenarios comunes.
@@ -267,8 +263,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Guardar documento HTML en archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

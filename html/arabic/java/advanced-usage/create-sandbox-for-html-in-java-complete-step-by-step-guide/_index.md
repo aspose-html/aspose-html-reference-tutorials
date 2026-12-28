@@ -63,10 +63,6 @@ title: إنشاء صندوق رملية لـ HTML في Java – دليل خطو�
 url: /ar/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صندوق رمل للـ HTML في جافا – دليل خطوة‑بخطوة كامل
 
 هل احتجت يوماً إلى **إنشاء صندوق رمل للـ HTML** في تطبيق جافا لكنك لم تكن متأكدًا من كيفية إبعاد النصوص الخبيثة؟ لست وحدك. في تطبيقات جافا الحديثة الموجهة للويب، تحميل HTML من طرف ثالث دون عزل مناسب هو وصفة للمشاكل.  
@@ -264,8 +260,3 @@ Document loaded with CSP enforcement.
 - [إنشاء PDF من HTML باستخدام Aspose.HTML لجافا – صندوق رمل](/html/english/java/configuring-environment/implement-sandboxing/)
 - [إنشاء مستندات HTML فارغة في Aspose.HTML لجافا](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [إنشاء مستندات HTML من سلسلة نصية في Aspose.HTML لجافا](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

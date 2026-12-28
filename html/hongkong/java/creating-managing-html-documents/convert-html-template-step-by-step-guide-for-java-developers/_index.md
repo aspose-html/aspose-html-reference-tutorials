@@ -64,10 +64,6 @@ title: HTML 模板轉換 – 為 Java 開發者的逐步指南
 url: /zh-hant/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 html 模板 – Java 開發者完整指南
 
 如果您需要 **convert html template** 並使用動態資料，本教學將向您展示如何在 Java 中完成。您將學會 **generate html from xml**，將 XML 來源附加到模板，並僅用幾行程式碼執行可靠的 **html to html conversion**。
@@ -284,8 +280,3 @@ A: 在完成 **convert html template** 步驟後，將產生的 HTML 輸入 PDF 
 - [如何使用 Aspose.HTML for Java 於 Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 於 Java 轉換 HTML 為 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: HTMLからドキュメントを作成 – 画像付きHTMLをエクスポ
 url: /ja/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML からドキュメントを作成 – 完全チュートリアル
 
 Ever needed to **create document from HTML** but weren’t sure how to keep the images together? You’re not alone. In many web‑to‑document scenarios the images get lost, leaving a broken page that looks nothing like the original.  
@@ -301,8 +297,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C# で HTML を ZIP に圧縮する方法 – HTML を ZIP に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML を ZIP として保存 – 完全 C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

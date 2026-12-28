@@ -68,10 +68,6 @@ url: /sv/java/advanced-usage/dom-mutation-observer-observing-node-additions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till element i body med Aspose.HTML för Java med en DOM-mutationsobservatör
 
 Om du är en Java‑utvecklare som behöver **append element to body** medan du håller ett öga på varje förändring som sker i DOM:en, har du kommit till rätt ställe. Aspose.HTML för Java gör det enkelt att **create HTML document Java**‑objekt, fästa en Mutation Observer och reagera omedelbart när noder läggs till, tas bort eller ändras. I den här steg‑för‑steg‑handledningen går vi igenom hela processen — från att skapa dokumentet till att på ett rent sätt **disconnect mutation observer** — så att du tryggt kan övervaka DOM‑förändringar i dina Java‑applikationer.
@@ -226,10 +222,3 @@ A: Anropa `observer.disconnect()` (Steg 5) och, om du skapade ett `HTMLDocumen
 - [Avancerad Mutation Observer med Aspose.HTML för Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Hantera dokumentladdnings‑händelser i Aspose.HTML för Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
 - [Skapa HTML‑dokument från sträng i Aspose.HTML för Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

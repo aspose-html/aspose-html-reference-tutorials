@@ -29,10 +29,6 @@ title: HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법 – 완전 가이드
 
 HTML‑to‑PNG 파이프라인에서 **how to enable antialiasing**을(를) 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. HTML 페이지를 이미지로 렌더링하면 톱니 모양 가장자리와 흐릿한 텍스트가 깔끔한 외관을 망칠 수 있습니다. 좋은 소식은? 몇 줄의 Aspose.HTML 코드만으로 그 라인을 부드럽게 하고 가독성을 높이며 굵은‑이탤릭 폰트 스타일까지 한 번에 적용할 수 있다는 것입니다.
@@ -233,7 +229,6 @@ namespace HtmlToPngDemo
 
 ![Rendered PNG showing antialiased heading and clear paragraph – how to enable antialiasing when rendering HTML to PNG](rendered-output.png "how to enable antialiasing when rendering HTML to PNG")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 제공하여 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
@@ -241,8 +236,3 @@ namespace HtmlToPngDemo
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

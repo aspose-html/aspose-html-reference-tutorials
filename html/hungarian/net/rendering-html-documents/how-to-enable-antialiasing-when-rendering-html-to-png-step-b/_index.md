@@ -77,10 +77,6 @@ title: Hogyan kapcsoljuk be az antialiasingot HTML PNG-re rendereléskor – Lé
 url: /hu/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot HTML PNG-re történő renderelésekor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezzük az antialiasingot**, miközben HTML‑t PNG‑re renderelsz? Lehet, hogy egy gyors képernyőképet próbáltál, és a szöveg szaggatottnak tűnt, vagy a vonalak kissé durvák voltak a széleken. Ez egy gyakori probléma, különösen akkor, ha éles grafikára van szükséged jelentésekhez vagy marketing anyagokhoz. Ebben a tutorialban egy tiszta, termelés‑kész módszert mutatunk be a **HTML PNG-re renderelésére** sima élekkel, egyedi méretekkel és egyetlen soros mentési művelettel.
@@ -284,17 +280,10 @@ Ha elakadsz vagy ötleteid vannak a továbbfejlesztéshez, nyugodtan írj egy me
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "Hogyan engedélyezzük az antialiasingot HTML PNG-re történő renderelésekor")
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy a további API‑funkciókat is elsajátíthasd, illetve alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

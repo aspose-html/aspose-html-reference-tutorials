@@ -48,10 +48,6 @@ title: HTML を ZIP 圧縮して PNG にレンダリングする方法 – 完�
 url: /ja/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP に圧縮して PNG としてレンダーする方法 – 完全 C# ガイド
 
 HTML ファイルを **ZIP に圧縮** しながら、画像としてプレビューできる方法を考えたことはありますか？レポート エンジンで、スタイルが適用された HTML とクイックビュー用の PNG サムネイルを一緒にパッケージ化したい場合などに便利です。このチュートリアルでは、スタイル付き HTML スニペットを作成し、**太字下線** を適用し、ZIP アーカイブとして保存し、最後に HTML を PNG にレンダーしてアンチエイリアスやヒンティングを確認する手順を詳しく解説します。
@@ -238,8 +234,3 @@ using (var ms = new MemoryStream())
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment activer l'anticrénelage en C# – Guide complet du style de poli
 url: /fr/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment activer l'antialiasing en C# – Guide complet des styles de police
 
 Vous vous êtes déjà demandé **comment activer l'antialiasing** lors du rendu de texte dans une application .NET ? Vous n'êtes pas seul. La plupart des développeurs rencontrent un problème lorsque leur UI apparaît dentelée sur des écrans haute‑DPI, et la solution se cache souvent derrière quelques bascules de propriétés. Dans ce tutoriel, nous parcourrons les étapes exactes pour activer l'antialiasing, **comment appliquer le gras**, et même **comment utiliser le hinting** afin que les écrans basse résolution restent nets. À la fin, vous pourrez **définir le style de police par programme** et combiner **plusieurs styles de police** sans effort.
@@ -253,8 +249,3 @@ Et après ? Vous pourriez :
 - Ajouter une **interface utilisateur contrôlée par l’utilisateur** (cases à cocher pour antialiasing/hinting) afin de voir l’impact en temps réel.
 
 N’hésitez pas à ajuster la classe `TextOptions`, à changer de police, ou à intégrer cette logique dans une application WPF ou WinUI. Les principes restent les mêmes : définissez le
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

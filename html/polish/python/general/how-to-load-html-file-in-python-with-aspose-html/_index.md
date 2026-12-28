@@ -56,10 +56,6 @@ title: Jak załadować plik HTML w Pythonie przy użyciu Aspose.HTML
 url: /pl/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać plik HTML w Pythonie przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **load HTML file python** i pracować z jego DOM, ten tutorial pokazuje pełny przepływ pracy. Zobaczysz, jak zaimportować bibliotekę Aspose.HTML, wczytać plik HTML, manipulować DOM poprzez dodawanie elementów oraz ostatecznie **convert HTML to PDF** — wszystko przy użyciu przejrzystego, uruchamialnego kodu.
@@ -197,8 +193,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik manipulacji](/html/english/)
 - [Wczytywanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

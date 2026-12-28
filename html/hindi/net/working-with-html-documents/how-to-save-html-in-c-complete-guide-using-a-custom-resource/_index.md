@@ -24,10 +24,6 @@ title: C# में HTML कैसे सहेजें – कस्टम र
 url: /hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को कैसे सहेजें – Complete Guide Using a Custom Resource Handler
 
 क्या आप कभी सोचते थे **HTML को कैसे सहेजें** बिना फ़ाइल सिस्टम को छुए? शायद आप एक क्लाउड‑नेटिव सर्विस बना रहे हैं जिसे ऑन‑द‑फ्लाई HTML पेज जेनरेट करना, ज़िप करना, या सीधे क्लाइंट को वापस भेजना पड़ता है। ऐसे में, मेमोरी‑ओनली अप्रोच बिल्कुल वही है जिसकी आपको जरूरत है।
@@ -257,8 +253,3 @@ class Program
 - परिणाम को सीधे ASP.NET Core में HTTP रिस्पॉन्स में स्ट्रीम करना।
 
 इसे आज़माएँ, हैंडलर को अपनी जरूरतों के अनुसार कस्टमाइज़ करें, और इन‑मेमोरी मैजिक को आपके HTML प्रोसेसिंग पाइपलाइन को सरल बनाने दें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

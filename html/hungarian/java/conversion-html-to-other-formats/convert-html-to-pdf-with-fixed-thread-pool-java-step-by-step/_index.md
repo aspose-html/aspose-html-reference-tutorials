@@ -52,10 +52,6 @@ title: HTML PDF-re konvertálása Fixed Thread Pool Java‑val – Lépésről�
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re fix szálkészlettel Java – Teljes útmutató
 
 Valaha is szükséged volt **HTML PDF‑re konvertálásra**, de úgy érezted, hogy az egyszálú megközelítés szűk keresztmetszet? Nem vagy egyedül. Sok kötegelt feldolgozási helyzetben—gondolj hírlevelekre, számlákra vagy statikus weboldalak építésére—a sebesség számít, és egy fix szálkészlet megadhatja a szükséges lendületet.  
@@ -326,10 +322,3 @@ Nyugodtan kísérletezz, oszd meg a tapasztalataidat, vagy tegyél fel kérdése
 - [Fix szálkészlet létrehozása párhuzamos HTML‑PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [HTML mentése PDF‑ként Java‑val: Teljes útmutató szálkészlet használatával](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [HTML konvertálása PDF‑re Java‑ban: PDF oldalméret, felbontás beállítása és](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

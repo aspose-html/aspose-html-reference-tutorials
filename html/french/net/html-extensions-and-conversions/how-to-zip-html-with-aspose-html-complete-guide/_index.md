@@ -25,10 +25,6 @@ title: Comment compresser du HTML avec Aspose.HTML – Guide complet
 url: /fr/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment compresser HTML avec Aspose.HTML – Guide complet
 
 Vous êtes-vous déjà demandé **comment compresser HTML** des fichiers contenant des ressources externes comme des images, du CSS ou du JavaScript ? Vous n'êtes pas le seul. Dans de nombreux projets, nous devons livrer un seul paquet qui préserve la mise en page, et compresser le HTML avec ses ressources est la solution la plus élégante.  
@@ -256,8 +252,3 @@ Essayez, ajustez le gestionnaire pour qu'il corresponde à votre structure de do
 ---  
 
 ![exemple de compression html](/images/how-to-zip-html.png "Illustration montrant comment compresser html avec Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

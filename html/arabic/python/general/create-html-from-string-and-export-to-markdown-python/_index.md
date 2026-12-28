@@ -53,10 +53,6 @@ title: إنشاء HTML من سلسلة وتصديره إلى Markdown (Python)
 url: /ar/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من سلسلة وتصديره إلى Markdown (Python)
 
 إذا كنت بحاجة إلى **إنشاء HTML من سلسلة** ثم **تحويل HTML إلى Markdown**، فإن هذا الدليل يشرح لك العملية بالكامل. ستتعلم كيفية تصدير HTML إلى Markdown مع التحكم في الميزات التي تُضمّن—مثل الروابط والفقرات.
@@ -266,8 +262,3 @@ test_markdown_file(output_path)
 - [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

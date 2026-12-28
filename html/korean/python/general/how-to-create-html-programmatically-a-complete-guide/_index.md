@@ -34,10 +34,6 @@ title: 프로그래밍으로 HTML을 만드는 방법 – 완전 가이드
 url: /ko/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그래밍으로 HTML 만들기 – 완전 가이드
 
 If you need to **how to create html** from scratch, this tutorial shows you exactly that. You’ll also discover **how to add body**, **how to insert paragraph**, **how to set text**, and **how to append child** elements using Python’s standard library. By the end of the guide you have a fully‑formed HTML document you can save to disk or embed in a web response.
@@ -196,8 +192,3 @@ The following tutorials cover closely related topics that build on the technique
 - [HTML 만들기 및 CSS 스타일 요소 추가 – 단계별 가이드](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [CSS 추가 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 적용](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Java DOM에서 자식 요소 추가 – 완전 Aspose.HTML 가이드](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

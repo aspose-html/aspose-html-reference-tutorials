@@ -24,10 +24,6 @@ title: Ekspor docx ke png – Panduan Lengkap C#
 url: /id/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor docx sebagai png – Panduan Lengkap C#
 
 Pernah membutuhkan untuk **export docx as png** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika mereka membutuhkan snapshot cepat dari file Word untuk thumbnail, pratinjau email, atau pengarsipan.  
@@ -235,8 +231,3 @@ Cobalah, sesuaikan dimensi atau DPI, dan Anda akan cepat menguasai seni **conver
 
 *Contoh gambar (hanya ilustrasi):*  
 ![Export docx as png example](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

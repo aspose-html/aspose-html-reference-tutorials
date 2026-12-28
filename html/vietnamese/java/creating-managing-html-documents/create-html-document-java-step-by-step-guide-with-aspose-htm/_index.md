@@ -61,10 +61,6 @@ title: Tạo tài liệu HTML bằng Java – Hướng dẫn từng bước vớ
 url: /vi/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu HTML bằng Java – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **tạo tài liệu HTML Java** từ đầu nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang tạo mẫu email, xây dựng các trang web tĩnh một cách tự động, hay tự động xuất báo cáo, việc biết cách lập trình tạo một file HTML trong Java có thể tiết kiệm hàng giờ sao chép‑dán thủ công.
@@ -249,8 +245,3 @@ Bạn có cách tiếp cận nào muốn chia sẻ? Có thể bạn muốn tạo
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

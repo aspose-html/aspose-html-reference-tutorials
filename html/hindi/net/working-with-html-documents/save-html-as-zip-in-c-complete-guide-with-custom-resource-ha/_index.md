@@ -21,10 +21,6 @@ title: C# में HTML को ZIP के रूप में सहेजे�
 url: /hi/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ZIP के रूप में सहेजें – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड
 
 क्या आप कभी सोचते थे कि C# में **HTML को ZIP के रूप में सहेजें** बिना सिर दर्द के? आप अकेले नहीं हैं—कई डेवलपर्स को तब रुकावट आती है जब उन्हें HTML पेज को इमेजेज, CSS, या JavaScript फ़ाइलों के साथ पैकेज करना होता है। अच्छी खबर? Aspose.HTML के साथ आप इसे कुछ सरल चरणों में कर सकते हैं, और एक **कस्टम रिसोर्स हैंडलर** प्रक्रिया को बिलकुल आसान बना देता है।
@@ -232,8 +228,3 @@ ZIP से सीधे `index.html` खोलें (अधिकांश OS �
 ### Final Thoughts
 
 आपने अभी देखा कि Aspose.HTML को उपयोग करके C# में **HTML को ZIP के रूप में सहेजना** कितना आसान है
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

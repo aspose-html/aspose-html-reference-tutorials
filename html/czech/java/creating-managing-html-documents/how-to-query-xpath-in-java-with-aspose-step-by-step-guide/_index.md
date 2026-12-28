@@ -24,10 +24,6 @@ title: Jak dotazovat xpath v Javě s Aspose – průvodce krok za krokem
 url: /cs/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dotazovat xpath v Javě s Aspose – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak dotazovat xpath** uvnitř Java programu, aniž byste museli načítat těžkou DOM knihovnu? Nejste v tom sami. Mnoho vývojářů potřebuje načíst HTML soubor java, najít konkrétní elementy a poté spočítat odkazy nebo iterovat přes NodeList java – vše v čistém, typově bezpečném způsobu.  
@@ -217,8 +213,3 @@ Nyní víte **jak dotazovat xpath** v Javě pomocí Aspose HTML API, jak **čís
 Další kroky? Zkuste extrahovat jiné atributy (např. `data-id`), změňte selektor tak, aby cílil na elementy `<section>`, nebo experimentujte s XPath funkcemi jako `position()` pro stránkování výsledků. Stejný vzor škáluje od malých útržků po plnohodnotné web‑scraping utility.
 
 Máte nápad, který byste chtěli sdílet? Zanechte komentář, nebo forkujte úryvek na GitHubu a pošlete pull request. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

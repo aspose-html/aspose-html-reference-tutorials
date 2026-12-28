@@ -32,10 +32,6 @@ title: 創建資源處理選項以載入大型 HTML 頁面
 url: /zh-hant/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立資源處理選項以載入大型 HTML 頁面
 
 如果你需要**建立資源處理選項**來處理巨大的 HTML 檔案，本指南會精確說明如何設定它們，並安全地**載入大型 HTML 頁面**內容。大型頁面常包含深層巢狀的腳本、圖片或外部資源，可能導致解析器無限遞迴。透過限制自動載入深度，你可以讓記憶體使用保持可預測，並避免逾時。
@@ -183,8 +179,3 @@ Root children count: 42
 - [如何渲染 HTML – 完整指南與自訂資源處理器](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose HTML 中的自訂資源處理器 – 儲存至串流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

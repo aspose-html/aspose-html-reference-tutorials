@@ -64,10 +64,6 @@ title: HTML을 Markdown으로 변환 – 완전 프로그래밍 가이드
 url: /ko/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – 완전 프로그래밍 가이드
 
 Ever wondered how to **convert HTML to markdown** without losing any of those inline pictures? You're not the only one. Many developers hit a wall when their markdown files end up with broken image links or, worse, missing pictures entirely.  
@@ -270,14 +266,8 @@ A: `resource_opts.embed_images = False`로 설정하세요. 변환기는 원본 
 
 ![Convert HTML to Markdown example](/images/convert-html-to-markdown.png "Screenshot showing the conversion result with embedded images")
 
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML를 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

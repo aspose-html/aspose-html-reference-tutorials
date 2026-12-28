@@ -23,10 +23,6 @@ title: إنشاء مجموعة مؤشرات ثابتة للتحويل المتو
 url: /ar/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجموعة خيوط ثابتة لتحويل HTML إلى PDF بشكل متوازي
 
 هل تساءلت يوماً كيف **تنشئ مجموعة خيوط ثابتة** يمكنها *تحويل HTML إلى PDF* دون أن تثقل وحدة المعالجة المركزية لديك؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى **معالجة ملفات متعددة** بسرعة. الخبر السار هو أن `ExecutorService` في جافا يجعل الأمر سهلًا، خاصةً عند دمجه مع Aspose.HTML. في هذا الدرس سنستعرض إعداد مجموعة خيوط ثابتة، تحميل كل ملف HTML، **إضافة فقرة HTML** لتعليم عملية المعالجة، وأخيرًا **حفظ HTML كملف PDF**. في النهاية ستحصل على مثال كامل جاهز للإنتاج يمكنك إدراجه في أي مشروع جافا.
@@ -208,8 +204,3 @@ public class ParallelConversion {
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة ورقة أنماط CSS قبل التحويل، أو جرب استراتيجيات مجموعة خيوط مختلفة مثل `ForkJoinPool`. الأساس الذي بنيناه هنا سيساعدك في أي مهمة معالجة دفعية تحتاج إلى تحويل مستندات HTML بسرعة.
 
 إذا وجدت هذا الدليل مفيدًا، أعطه نجمة، شاركه مع زملائك، أو اترك تعليقًا بتعديلاتك الخاصة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

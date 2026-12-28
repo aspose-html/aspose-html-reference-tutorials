@@ -72,10 +72,6 @@ title: HTMLをPNGにレンダリングする際のアンチエイリアシング
 url: /ja/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLをPNGにレンダリングする際の Antialiasing を有効にする方法 – 完全ガイド
 
 HTMLをPNGにレンダリングする際に **Antialiasing を有効にする方法** を疑問に思ったことはありませんか？ 簡単なスクリーンショットを試したら、テキストがギザギザだったり、線が少し荒く見えたりしたかもしれません。これは特に、レポートやマーケティング資産のために鮮明なグラフィックが必要なときに共通の課題です。本チュートリアルでは、**HTMLをPNGにレンダリング**し、滑らかなエッジ、カスタムサイズ、そしてワンラインの保存操作で実現する、クリーンで本番環境向けの方法をご紹介します。
@@ -277,7 +273,6 @@ A: PNG はデフォルトで透過をサポートしています。HTML に背�
 
 ![HTMLレンダリングから得られるアンチエイリアスPNG出力のスクリーンショット – Antialiasing の有効化方法](assets/antialiasing-demo.png "HTMLをPNGにレンダリングする際の Antialiasing の有効化方法")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -285,8 +280,3 @@ A: PNG はデフォルトで透過をサポートしています。HTML に背�
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

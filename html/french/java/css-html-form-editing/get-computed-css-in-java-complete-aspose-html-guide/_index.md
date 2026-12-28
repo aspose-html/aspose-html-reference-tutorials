@@ -24,10 +24,6 @@ title: Obtenir le CSS calculé en Java – Guide complet Aspose HTML
 url: /fr/java/css-html-form-editing/get-computed-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # obtenir le css calculé en Java – Guide complet Aspose HTML
 
 Vous avez déjà eu besoin de **get computed css** pour un élément DOM en travaillant avec Java ? Peut‑être que vous scrapez une page, testez un composant UI, ou êtes simplement curieux des styles finaux après la cascade. Dans ce tutoriel, nous parcourrons un exemple pratique qui vous montre comment **find element by id**, **retrieve computed style**, et même **load html string java** avec Aspose HTML — le tout en quelques étapes simples.
@@ -213,8 +209,3 @@ Dans ce guide, nous vous avons montré comment **get computed css** en Java avec
 Et après ? Essayez de remplacer le bloc `<style>` en ligne par une feuille de style externe, expérimentez les media queries, ou intégrez cette logique dans un cadre de tests plus large. La technique s’adapte parfaitement, que vous validiez des composants UI ou construisiez un inspecteur CSS léger.
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, ou à partager comment vous avez étendu l’exemple dans vos propres projets. Bon codage, et profitez de la puissance du **get computed css** programmatique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

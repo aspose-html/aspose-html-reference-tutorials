@@ -76,10 +76,6 @@ url: /id/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menangani kredensial di Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -197,11 +193,3 @@ Anda kini tahu **cara menangani kredensial** di Aspose.HTML untuk Java menggunak
 - [Muat Dokumen HTML dengan Kredensial di .NET dengan Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Muat HTML Menggunakan URL di .NET dengan Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Muat Dokumen HTML Secara Asinkron di .NET dengan Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

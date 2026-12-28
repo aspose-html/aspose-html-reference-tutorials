@@ -61,10 +61,6 @@ url: /ar/java/conversion-html-to-other-formats/convert-svg-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من SVG باستخدام Aspose.HTML للـ Java
 
 في التطبيقات الحديثة الموجهة للويب، يُعد **svg to pdf java** مطلبًا شائعًا — سواءً كنت تنشئ فواتير قابلة للطباعة، أو موارد تسويقية عالية الدقة، أو تقارير ديناميكية. تقدم Aspose.HTML للـ Java واجهة برمجة تطبيقات سريعة وعالية الجودة تحول الرسومات المتجهة إلى صفحات PDF ببضع نداءات للطرق فقط. في هذا الدليل ستتعلم كيفية **convert SVG to PDF** في Java، وتستكشف المعالجة الدفعية، وتضبط خيارات الإخراج للحصول على أفضل دقة بصرية.
@@ -200,18 +196,11 @@ A: بالتأكيد. ضع مقتطف التحويل داخل حلقة أو اس�
 **تم الاختبار مع:** Aspose.HTML for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [svg to png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [كيفية تحويل SVG إلى XPS باستخدام Aspose.HTML للـ Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.html.dom.svg.SVGDocument;

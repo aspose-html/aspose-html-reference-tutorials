@@ -59,10 +59,6 @@ title: PythonでHTMLをMarkdownに変換する際に画像を埋め込む方法
 url: /ja/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換する際の画像埋め込み方法（Python）
 
 HTML から Markdown への変換中に画像を **埋め込む方法** が必要な場合、このガイドは完全で実行可能なソリューションを提供します。Aspose.HTML for Python を使用すると、画像を Base‑64 文字列として埋め込むことができ、結果の Markdown ファイルに画像がインラインで含まれます。これによりリンク切れがなくなり、ドキュメントがポータブルになります。
@@ -215,8 +211,3 @@ Python を使用して **HTML を Markdown に変換** する際に **画像を�
 - [Java で HTML を Markdown に変換する際のオフセット設定方法](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown から HTML へ（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

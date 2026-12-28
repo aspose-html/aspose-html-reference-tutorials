@@ -22,10 +22,6 @@ title: How to Enable Antialiasing in C# – Smooth Edges
 url: /net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable Antialiasing in C# – Smooth Edges
 
 Ever wondered **how to enable antialiasing** in a C# drawing routine? You’re not the only one—developers constantly battle jagged lines and blurry text, especially when rendering UI‑rich graphics. The good news is that a few property tweaks can turn those rough edges into silky‑smooth visuals, and you’ll also get a noticeable boost in **improve text rendering** quality.
@@ -218,8 +214,3 @@ Ready for the next step? Try experimenting with different pen widths, custom fon
 Happy coding, and enjoy those buttery‑smooth visuals! 
 
 ![Screenshot of antialias_demo.png showing smooth edges and clear text – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

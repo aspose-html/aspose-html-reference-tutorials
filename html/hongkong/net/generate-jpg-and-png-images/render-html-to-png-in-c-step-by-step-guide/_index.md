@@ -22,10 +22,6 @@ title: 在 C# 中將 HTML 渲染為 PNG – 步驟指南
 url: /zh-hant/net/generate-jpg-and-png-images/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 渲染為 PNG – 完整教學
 
 是否曾經需要 **將 HTML 渲染為 PNG**，卻不確定哪個函式庫能提供像素完美的結果？你並不孤單。許多開發者在嘗試 **將 HTML 儲存為 PNG** 用於電子郵件、報告或縮圖時，常會遇到模糊或尺寸不正確的問題。
@@ -172,8 +168,3 @@ A: Aspose.HTML 不會執行 JavaScript。若需動態內容，請先在無頭瀏
 歡迎自行嘗試：變更尺寸、改用 JPEG 以符合網路需求，或批次處理整個 HTML 報表資料夾。同樣的流程也適用於將 HTML 電子郵件轉為預覽圖、產生縮圖相簿，或製作社群媒體素材。
 
 如果你喜歡本教學，別忘了參考相關主題，如 *如何使用 Aspose.HTML 將 HTML 轉換為 PDF* 或 *在 .NET 中最佳化影像渲染效能*。祝開發愉快，願你的 PNG 永遠像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

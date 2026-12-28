@@ -48,10 +48,6 @@ title: क्लियर टाइप को कैसे सक्षम क�
 url: /hi/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे सक्षम करें Clear Type – .NET में Smoothing Mode सक्षम करें
 
 क्या आपने कभी **clear type को कैसे सक्षम करें** के बारे में सोचा है ताकि आपका .NET UI टेक्स्ट तेज़‑धार दिखे? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उनके ऐप के लेबल हाई‑DPI स्क्रीन पर धुंधले दिखते हैं, और समाधान आश्चर्यजनक रूप से सरल है। इस ट्यूटोरियल में हम ठीक‑ठीक कदम‑दर‑कदम बताएँगे कि clear type **और** smoothing mode कैसे सक्षम करें ताकि आपके ग्राफ़िक्स को एक पॉलिश्ड फ़िनिश मिल सके।
@@ -207,8 +203,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 नीचे एक स्व-समाहित WinForms प्रोजेक्ट स्निपेट है जिसे आप नई फ़ॉर्म क्लास में पेस्ट कर सकते हैं। इसमें हमने चर्चा किए सभी हिस्से शामिल हैं, यूज़िंग डायरेक्टिव्स से लेकर `OnPaint` मेथड तक।
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -216,8 +210,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

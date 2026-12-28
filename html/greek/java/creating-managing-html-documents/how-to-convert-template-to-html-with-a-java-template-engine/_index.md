@@ -48,10 +48,6 @@ title: Πώς να μετατρέψετε το πρότυπο σε HTML με μ�
 url: /el/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε ένα πρότυπο σε HTML με μια μηχανή προτύπων Java
 
 Αν χρειάζεστε **how to convert template** σε μια έτοιμη για εξυπηρέτηση σελίδα HTML, αυτός ο οδηγός παρέχει μια πλήρη λύση. Θα δείτε πώς να **generate HTML from template** αρχεία, να ενεργοποιήσετε την επανάληψη με **how to use foreach**, και να περάσετε από ένα **java template engine example** που λειτουργεί με πηγές δεδομένων XML ή JSON.
@@ -217,8 +213,6 @@ Template conversion completed: src/main/resources/result.html
 
 Παρακάτω υπάρχει μια αυτόνομη κλάση Java που συνδυάζει όλα τα βήματα. Αποθηκεύστε την ως `TemplateConverter.java` και εκτελέστε την από το IDE ή τη γραμμή εντολών.
 
-
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -226,8 +220,3 @@ Template conversion completed: src/main/resources/result.html
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

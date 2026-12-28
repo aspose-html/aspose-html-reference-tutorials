@@ -75,10 +75,6 @@ title: Java'da özel PDF sayfa boyutu ile HTML'yi PDF'ye dönüştürme
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Java'da özel pdf sayfa boyutu ile PDF'ye dönüştürme
 
 Özel bir pdf sayfa boyutu ile **HTML'yi PDF'ye dönüştürmek** gerektiğinde, hangi kütüphanenin temiz, yazdırmaya hazır bir sonuç vereceğinden emin olamıyor muydunuz? Yalnız değilsiniz. Birçok Java geliştiricisi tarayıcıda render edilen bir sayfaya bakar ve bu işaretlemeyi CSS stilini kaybetmeden taşınabilir bir belgeye nasıl dönüştürebileceklerini merak eder.
@@ -293,10 +289,3 @@ C: Evet, uzaktaki URL'yi kaynak `URI` olarak `Converter.convert`'e geçirin; kü
 - [HTML'yi Java'da PDF'ye Dönüştür – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
 - [HTML'yi Java'da PDF'ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML'yi Java'da PDF'ye Dönüştür – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

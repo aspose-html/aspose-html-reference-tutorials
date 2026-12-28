@@ -37,10 +37,6 @@ title: Hoe functies inschakelen tijdens het converteren van HTML naar Markdown
 url: /nl/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe functies in te schakelen tijdens het converteren van HTML naar Markdown
 
 Als je **hoe functies in te schakelen** tijdens een conversie nodig hebt, biedt deze gids een volledige, uitvoerbare oplossing. Je ziet precies hoe je HTML naar Markdown converteert, welke Markdown‑functies worden uitgegeven, en hoe je HTML als Markdown opslaat in één stap.
@@ -206,17 +202,10 @@ Je weet nu **hoe functies in te schakelen** wanneer je **html naar markdown conv
 
 Voel je vrij om te experimenteren met verschillende functiereeksen en deel je bevindingen met de community. Veel plezier met converteren!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

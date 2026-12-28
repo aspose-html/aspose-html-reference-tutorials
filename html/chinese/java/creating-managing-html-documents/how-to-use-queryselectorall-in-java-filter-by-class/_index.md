@@ -20,10 +20,6 @@ title: 如何在 Java 中使用 querySelectorAll – 按类过滤
 url: /zh/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 querySelectorAll – 按类过滤
 
 在需要从 HTML 文档中获取特定元素时，如何在 Java 中使用 querySelectorAll 是关键。在本教程中，我们将按类过滤元素，读取属性值，并遍历 NodeList 从目录页面提取产品价格。  
@@ -209,8 +205,3 @@ public class CssSelectorDemo {
 | *`querySelectorAll` 是否区分大小写？* | 是的——在 HTML5 中，CSS 选择器对类名和属性名是区分大小写的。 |
 | *如何处理巨大的 HTML 文件？* | Aspose.HTML 会对文档进行流式处理，但您也可以将选择器限制在子树上（`someElement.querySelectorAll(...)`）。 |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

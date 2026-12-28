@@ -24,10 +24,6 @@ title: Trích xuất âm thanh từ HTML – Cách trích xuất phương tiện
 url: /vi/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất âm thanh từ HTML – Hướng dẫn Trích xuất Media Full‑Stack
 
 Bạn đã bao giờ cần **trích xuất âm thanh từ HTML** nhưng không chắc thư viện nào sẽ thực hiện công việc? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi một trang web nhúng video hoặc podcast và họ cần các tệp gốc để xử lý ngoại tuyến.  
@@ -195,8 +191,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **trích xuất âm thanh
 Bước tiếp theo? Thử lặp qua tất cả các phần tử media, thử các định dạng đầu ra khác nhau, hoặc tích hợp extractor vào một pipeline thu thập web lớn hơn. Khả năng là vô hạn như chính internet.
 
 Có câu hỏi hoặc gặp trường hợp đặc biệt? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

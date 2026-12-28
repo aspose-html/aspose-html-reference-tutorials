@@ -24,10 +24,6 @@ title: MHTML को PDF में बदलते समय छवियों �
 url: /hi/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML को PDF में बदलते समय इमेजेज़ को एम्बेड कैसे करें – Aspose गाइड
 
 क्या आपने कभी सोचा है **कि इमेजेज़ को एम्बेड** कैसे किया जाए MHTML‑से‑PDF रूपांतरण के दौरान और परिणामस्वरूप फ़ाइल को हल्का रखा जाए? आप अकेले नहीं हैं। कई डेवलपर्स तब अटक जाते हैं जब उनके PDFs बहुत बड़े हो जाते हैं क्योंकि हर रिसोर्स—फ़ॉन्ट्स, स्क्रिप्ट्स, यहाँ तक कि छोटे आइकॉन—भी अंदर समा जाते हैं। अच्छी खबर? Aspose.HTML for Java के साथ आप कनवर्टर को बता सकते हैं कि **सिर्फ इमेजेज़** एम्बेड करे, बाकी सब को बाहरी रेफ़रेंसेज़ के रूप में छोड़ दे। यह छोटा बदलाव अक्सर PDF का आकार काफी घटा देता है।
@@ -195,8 +191,3 @@ Aspose.HTML कंटेंट को स्ट्रीम करता है,
 चाहे आप रिपोर्टिंग सर्विस बना रहे हों, ईमेल‑से‑PDF पाइपलाइन, या सिर्फ आर्काइव्ड वेब पेज़ को साफ़ करना चाहते हों, एम्बेडिंग को नियंत्रित करना प्रदर्शन और लागत के लिए एक प्रमुख लीवर है। इसे आज़माएँ, विकल्पों को ट्यून करें, और अपने PDFs को यथासंभव पतला रखें।
 
 *कोडिंग का आनंद लें!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

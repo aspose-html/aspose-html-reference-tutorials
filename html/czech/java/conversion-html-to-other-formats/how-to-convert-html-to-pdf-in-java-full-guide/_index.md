@@ -21,10 +21,6 @@ title: Jak převést HTML do PDF v Javě – kompletní průvodce
 url: /cs/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak převést html na pdf** bez nekonečného prohledávání fór? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují spolehlivý způsob, jak převést webovou stránku na tisknutelný PDF, a zároveň **přidat čísla stránek pdf** a zachovat rozvržení.  
@@ -172,8 +168,3 @@ Nyní máte solidní, end‑to‑end řešení **jak převést html na pdf** pom
 Vyzkoušejte kód, upravte HTML záhlaví/patičky a experimentujte s různými velikostmi stránek. Čím více si s tím pohráváte, tím jistější budete v generování PDF v Javě.  
 
 Pokud narazíte na potíže nebo máte nápady na další vylepšení, neváhejte zanechat komentář níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

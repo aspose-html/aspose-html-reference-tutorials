@@ -24,10 +24,6 @@ title: Tworzenie PNG z HTML – Przewodnik krok po kroku dla programistów C#
 url: /pl/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie PNG z HTML – Kompletny poradnik renderowania w C#
 
 Kiedykolwiek potrzebowałeś **utworzyć PNG z HTML**, ale nie byłeś pewien, która biblioteka zapewni Ci wyraźne, antyaliasowane wyniki? Nie jesteś sam. W wielu przepływach pracy web‑to‑image największym problemem jest uzyskanie tekstu i grafiki o takiej samej ostrości, jak w przeglądarce.  
@@ -233,8 +229,3 @@ Masz teraz solidne, kompleksowe rozwiązanie do **tworzenia PNG z HTML** przy u�
 Od tego momentu możesz eksperymentować z wyższym DPI, przezroczystymi tłami lub przetwarzaniem wsadowym dziesiątek fragmentów HTML. Ten sam wzorzec sprawdzi się, czy budujesz usługę miniatur, pipeline generowania PDF, czy narzędzie podglądu statycznych stron.
 
 Miłego renderowania, a w razie problemów zostaw komentarz! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

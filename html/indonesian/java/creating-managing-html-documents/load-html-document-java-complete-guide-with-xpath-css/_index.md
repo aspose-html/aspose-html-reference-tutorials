@@ -25,10 +25,6 @@ title: Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS
 url: /id/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS
 
 Pernahkah Anda perlu **load HTML document Java** dan kemudian mengambil elemen tertentu tanpa membuat kepala Anda berantakan? Anda bukan satu-satunya. Baik Anda sedang meng-scrape halaman produk atau membangun crawler ringan, menguasai cara **parse html file java** adalah keterampilan yang wajib dimiliki.  
@@ -208,8 +204,3 @@ Kami baru saja **load html document java** dari disk, mendemonstrasikan baik **q
 Langkah selanjutnya? Coba ganti ekspresi XPath dengan sesuatu seperti `//div[@id='content']//p` atau bereksperimen dengan kombinator CSS yang lebih kompleks (`figure.photo img[data-large]`). Anda juga dapat menjelajahi metode `HTMLDocument.save` dari Aspose.HTML untuk menulis versi bersih dari sumber kembali ke disk.
 
 Punya selector rumit yang tidak dapat dipecahkan? Tinggalkan komentar, dan kami akan membantu memecahkannya bersama. Selamat parsing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

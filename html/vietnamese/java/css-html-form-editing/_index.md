@@ -7,10 +7,6 @@ weight: 21
 url: /vi/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa biểu mẫu CSS và HTML bằng Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -44,12 +40,6 @@ Hướng dẫn cách tải HTML, sử dụng CSS selector và trích xuất các
 
 ### [Lấy Kiểu Tính Toán Java – Trích xuất màu nền từ HTML](./get-computed-style-java-extract-background-color-from-html/)
 Hướng dẫn cách sử dụng Aspose.HTML cho Java để lấy kiểu tính toán và trích xuất màu nền từ tài liệu HTML.
-
-
-
-
-
-
 
 ### [Lấy Kiểu Tính Toán của Phần Tử trong Java – Hướng Dẫn Chi Tiết Từng Bước](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Hướng dẫn chi tiết cách lấy kiểu tính toán của phần tử trong Java bằng Aspose.HTML, bao gồm các ví dụ thực tế và mã nguồn mẫu.
@@ -129,10 +119,3 @@ Hướng dẫn chi tiết cách truy xuất CSS của phần tử HTML trong Jav
 
 ### [Cách đọc CSS và trích xuất màu nền từ tệp HTML trong Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Cách đọc CSS trong Java và trích xuất màu nền từ một phần tử. Tìm hiểu cách phân tích tệp HTML, lấy style của phần tử và đọc màu nền.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML'yi PNG'ye Render Etme – Tam Adım Adım Kılavuz
 url: /tr/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Render Etme – Tam Adım‑Adım Kılavuz
 
 Eğer **html'yi nasıl render edeceğinizi** bir görüntüye dönüştürmek istiyorsanız, doğru yere geldiniz. Küçük resimler için **web sayfasını görüntüye dönüştürme**, bir sayfayı PNG olarak arşivleme ya da sosyal medya ön izlemelerini anında oluşturma ihtiyacınız olsun, doğru kütüphane ile süreç şaşırtıcı derecede basit olabilir.
@@ -226,8 +222,3 @@ Kendi URL'lerinizle deneyin, farklı boyutlarla oynayın ve belki ürün katalo�
 ---
 
 *Daha da ileri gitmeye hazır mısınız?* NuGet paketini indirin, kodu projenize ekleyin ve bugün web sayfalarını görüntülere dönüştürmeye başlayın. Herhangi bir sorunla karşılaşırsanız yorum bırakın—mutlu render'lar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

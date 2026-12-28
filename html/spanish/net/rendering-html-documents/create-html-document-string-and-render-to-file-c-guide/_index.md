@@ -23,10 +23,6 @@ title: Crear cadena de documento HTML y renderizar a archivo – Guía de C#
 url: /es/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear cadena de documento HTML y renderizar a archivo – Guía C#
 
 ¿Alguna vez necesitaste **crear una cadena de documento html** sobre la marcha y te preguntaste cómo obtener un archivo real a partir de ella? No eres el único. En muchos escenarios de automatización web o generación de informes comienzas con un pequeño fragmento HTML y luego necesitas **renderizar html a archivo** para que navegadores, clientes de correo o servicios posteriores puedan consumirlo.  
@@ -295,8 +291,3 @@ Abrir `result.html` en cualquier navegador mostrará el encabezado con estilo, e
 ## Conclusión
 
 Ahora sabes **cómo crear una cadena de documento html**, pasarla a Aspose.HTML y **renderizar html a archivo** preservando CSS e imágenes. El tutorial cubrió todo, desde el
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

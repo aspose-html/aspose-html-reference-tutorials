@@ -53,10 +53,6 @@ title: PDF'ye Yazı Tipi Gömme – Aspose HTML Kullanarak Tam Java Kılavuzu
 url: /tr/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Yazı Tipi Gömme – Aspose HTML Kullanarak Tam Java Rehberi
 
 Java ile HTML dönüştürürken **PDF'ye yazı tiplerini gömmek** mi istiyorsunuz? Doğru yerdesiniz. Faturalar, raporlar veya pazarlama broşürleri oluşturuyor olun, eksik yazı tipleri şık bir belgeyi alıcının makinesinde karışık bir karmaşaya dönüştürebilir. Bu öğreticide, **aspose convert html to pdf** iş akışını baştan sona temiz bir şekilde ele alacağız ve yazı tiplerinin tam olarak yerinde kalmasını sağlayacağız.
@@ -217,15 +213,8 @@ Aynı **aspose convert html to pdf** mantığı geçerlidir; `PdfSaveOptions` ne
 
 ## Tam Çalışan Örnek (Tüm Kod Tek Bir Yerde)
 
-
-
 ## İlgili Öğreticiler
 
 - [Aspose.HTML'yi HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [EPUB'yi PDF'ye Dönüştürürken Yazı Tipi Gömme Java'da](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

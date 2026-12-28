@@ -31,10 +31,6 @@ title: Načíst velké HTML s vlastním zpracováním zdrojů v Pythonu
 url: /cs/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení velkého HTML s vlastním zpracováním zdrojů v Pythonu
 
 Pokud potřebujete **načíst velké HTML** soubory v Pythonu, tento průvodce ukazuje, jak to provést pomocí Aspose.HTML. Pomocí **vlastního zpracování zdrojů** můžete omezit hloubku vnořených zdrojů, udržet spotřebu paměti předvídatelnou a vyhnout se nekonečné rekurzi, když stránka odkazuje na mnoho externích aktiv.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní obslužná rutina zdrojů v Aspose HTML – Průvodce ukládáním do proudu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Jak zkomprimovat HTML v C# – Načíst HTML a použít vlastní obslužnou rutinu](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

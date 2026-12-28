@@ -23,10 +23,6 @@ title: Contoh top‑level await – Menggunakan await delay dalam JavaScript
 url: /id/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # contoh top level await – Menggunakan await delay dalam JavaScript
 
 Pernah bertanya-tanya bagaimana cara menjeda eksekusi modul tanpa membungkus semuanya dalam async IIFE? Itulah yang dilakukan oleh **top level await example**. Dalam tutorial ini kami akan menelusuri sebuah halaman web kecil yang menggunakan `await delay javascript` untuk menunda pekerjaan, lalu membuat sebuah `increment counter class` yang memanfaatkan **public class fields javascript**. Pada akhir tutorial Anda akan memiliki potongan kode lengkap yang dapat disalin‑tempel dan berjalan di semua browser modern.
@@ -163,8 +159,3 @@ Anda baru saja membangun **top level await example** yang menampilkan `await del
 Dari sini Anda dapat bereksperimen dengan alur async yang lebih kompleks, mengganti delay dengan panggilan API nyata, atau memperluas kelas dengan metode tambahan. Ingat, JavaScript modern memungkinkan Anda memperlakukan modul sebagai entitas async kelas‑satu—tanpa pembungkus tambahan.
 
 Selamat coding, dan silakan bagikan variasi Anda di komentar. Jika panduan ini berguna, bagikan kepada rekan yang masih bergulat dengan pola async!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

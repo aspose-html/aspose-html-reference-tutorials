@@ -57,10 +57,6 @@ title: SVG 편집 방법 – 초보자를 위한 완전한 파이썬 가이드
 url: /ko/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Edit SVG – Complete Python Guide for Beginners
 
 SVG를 그래픽 편집기 없이 **편집하는 방법**이 궁금하셨나요? 실시간으로 아이콘 색상을 바꾸거나 마케팅 캠페인을 위해 맞춤형 로고를 대량으로 생성해야 할 때가 있을 겁니다. 좋은 소식은 이 모든 작업을 Python만으로 바로 할 수 있다는 점입니다. 이번 튜토리얼에서는 SVG를 로드하고, 채우기 색상을 변경하며, 견고한 Python SVG 조작을 위한 몇 가지 추가 팁을 살펴보겠습니다.
@@ -278,8 +274,3 @@ Python을 이용해 **how to edit SVG**하는 전체 과정을 다루었습니�
 - [Aspose.HTML for Java를 사용하여 SVG를 XPS로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML을 사용해 .NET에서 SVG를 PDF로 변환하기](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML을 사용해 .NET에서 SVG 문서를 PNG로 렌더링하기](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

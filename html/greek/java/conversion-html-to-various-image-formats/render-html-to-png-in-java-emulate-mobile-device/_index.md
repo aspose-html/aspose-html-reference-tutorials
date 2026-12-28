@@ -24,10 +24,6 @@ title: Απόδοση HTML σε PNG σε Java – Εξομοίωση κινητ�
 url: /el/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-emulate-mobile-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG σε Java – Προσομοίωση Κινητής Συσκευής
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PNG** αλλά δεν ήξερες πώς να πετύχεις μια αληθινή εμφάνιση κινητής συσκευής; Δεν είστε ο μόνος. Σε πολλές δοκιμαστικές αλυσίδες πρέπει να δημιουργούμε στιγμιότυπο μιας σελίδας ακριβώς όπως θα εμφανιζόταν σε ένα τηλέφωνο, και η προγραμματιστική εκτέλεση εξοικονομεί ώρες χειροκίνητης δουλειάς.  
@@ -175,8 +171,3 @@ public class SandboxRendering {
         sandbox.setViewportHeight(667);
         sandbox
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

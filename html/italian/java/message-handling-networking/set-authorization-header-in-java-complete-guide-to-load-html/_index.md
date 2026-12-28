@@ -26,10 +26,6 @@ title: Imposta l'intestazione di autorizzazione in Java – Guida completa per c
 url: /it/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'header di autorizzazione – Carica HTML da URL con Aspose.HTML
 
 Ti è mai capitato di dover **impostare l'header di autorizzazione** quando estrai una pagina web protetta in Java? Forse stai recuperando un report da un'API interna, o facendo scraping di una dashboard che solo il tuo token di servizio può sbloccare. La buona notizia è che non devi assemblare codice a basso livello con `HttpURLConnection`. Con Aspose.HTML puoi allegare header HTTP personalizzati—*incluso* l'importante header `Authorization`—direttamente al caricatore del documento.
@@ -210,8 +206,3 @@ Ora sai come **impostare l'header di autorizzazione**, **impostare l'header Acce
 Successivamente, potresti voler **aggiungere header HTTP in Java** per richieste POST, analizzare il DOM recuperato, o integrare questo snippet in un framework di web‑scraping più ampio. Qualunque sia la tua scelta, il pattern rimane lo stesso: costruisci una mappa di header, allegala tramite `HTMLDocumentLoadOptions`, e lascia che Aspose.HTML faccia il lavoro pesante.
 
 Buon coding, e che le tue chiamate HTTP restituiscano sempre i dati di cui hai bisogno!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

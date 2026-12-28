@@ -68,10 +68,6 @@ title: Aspose HTML का उपयोग करके Java में NodeList �
 url: /hi/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList को Java में Aspose HTML का उपयोग करके कैसे इटररेट करें
 
 क्या आप कभी सोचते थे **how to use Aspose** को बिना कस्टम पार्सर लिखे HTML कैटलॉग से डेटा निकालने के लिए? आप अकेले नहीं हैं। अधिकांश Java डेवलपर्स को तब रुकावट आती है जब उन्हें XPath 3.1 के साथ HTML फ़ाइल को क्वेरी करना पड़ता है, विशेष रूप से जब लक्ष्य **get element text java** को विशिष्ट नोड्स के लिए प्राप्त करना होता है।
@@ -301,10 +297,3 @@ NodeList priceNodes = htmlDoc.evaluateXPath(
 - [Iterate Nodelist Java Read Html Get Image Src](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [How To Use Xpath In Java Read Html And Extract Text](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How To Use Aspose Html In Java Full Xpath Filtering Guide](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

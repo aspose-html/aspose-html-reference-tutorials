@@ -50,10 +50,6 @@ title: 创建 SVG 文档——初学者分步指南
 url: /zh/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 SVG 文档 – 初学者分步指南
 
 有没有想过在不打开图形编辑器的情况下 **create SVG document**？你并不是唯一有这种想法的人。无论你需要一个用于网页的微型图标，还是实时生成的动态图表，能够以编程方式 **create SVG document** 都能节省时间，并且让所有内容都受到版本控制。
@@ -276,8 +272,3 @@ def pretty_save(svg_doc, path):
 - [在 Aspose.HTML for Java 中保存 SVG 文档](/html/english/java/saving-html-documents/save-svg-document/)
 - [在 Aspose.HTML for Java 中创建和管理 SVG 文档](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg 转 png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

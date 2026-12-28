@@ -32,10 +32,6 @@ title: Создание HTML‑документа с Aspose.HTML — Полно�
 url: /ru/java/creating-managing-html-documents/create-html-document-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа с Aspose.HTML – Полное руководство для Java
 
 Когда‑то задавались вопросом, как **создать HTML‑документ с Aspose.HTML** без необходимости запускать полноценный браузерный движок? Вы не одиноки. Многие Java‑разработчики ищут лёгкий способ генерировать или изменять HTML на стороне сервера, и Aspose.HTML делает это удивительно просто.
@@ -209,17 +205,10 @@ java -cp "path/to/aspose-html.jar;." JsExecutionExample
 
 ![Result of creating HTML document with Aspose.HTML in Java](images/result.png "Result of creating HTML document with Aspose.HTML in Java")
 
-
 ## Что изучать дальше?
-
 
 Следующие учебные материалы охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

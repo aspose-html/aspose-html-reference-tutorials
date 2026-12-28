@@ -26,10 +26,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Μετατροπή HTML σε Αρχείο ZIP από Μνήμη
 
 Έχετε ποτέ χρειαστεί έναν **custom resource handler** για να συλλάβετε κάθε εικόνα, αρχείο CSS ή script που φορτώνει μια σελίδα HTML, και στη συνέχεια να συμπιέσετε τα πάντα χωρίς να αγγίξετε το δίσκο; Δεν είστε μόνοι. Σε πολλές περιπτώσεις web‑automation ή email‑templating θέλετε ολόκληρη τη σελίδα να είναι σε ένα ενιαίο, φορητό πακέτο, και προτιμάτε να διατηρείτε όλα στη RAM για ταχύτητα και ασφάλεια.
@@ -266,8 +262,3 @@ class Program
 ---
 
 *Έτοιμοι να ανεβάσετε επίπεδο;* Στη συνέχεια, εξερευνήστε πώς να **convert HTML to PDF** χρησιμοποιώντας το Aspose.HTML, ή πειραματιστείτε με την κρυπτογράφηση του ZIP για πρόσθετη ασφάλεια. Ο ουρανός είναι το όριο όταν κυριαρχείτε το in‑memory streaming σε C#. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

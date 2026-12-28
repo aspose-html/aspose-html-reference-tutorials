@@ -61,10 +61,6 @@ title: Πώς να εφαρμόσετε το αρχείο άδειας Aspose.HT
 url: /el/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε το αρχείο άδειας Aspose.HTML σε Python – οδηγός βήμα‑βήμα
 
 Αν χρειάζεται να **εφαρμόσετε το αρχείο άδειας Aspose.HTML** σε ένα έργο Python, αυτός ο οδηγός σας δείχνει τον ακριβή κώδικα που χρειάζεστε. Είτε δημιουργείτε ένα εργαλείο web‑scraping είτε παράγετε αναφορές HTML, η σωστή φόρτωση της άδειας ξεκλειδώνει το πλήρες σύνολο λειτουργιών χωρίς υδατογραφήματα αξιολόγησης.
@@ -220,7 +216,6 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 
 *Έτοιμοι για πιο βαθιά εμβάθυνση; Ρίξτε μια ματιά στα επόμενα tutorials “Aspose.HTML HTML to PDF conversion in Python” και “Manipulating DOM with Aspose.HTML for Python”.*
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -228,8 +223,3 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

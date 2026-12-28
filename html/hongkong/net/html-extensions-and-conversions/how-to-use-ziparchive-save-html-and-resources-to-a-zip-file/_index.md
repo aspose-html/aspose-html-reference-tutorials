@@ -21,10 +21,6 @@ title: 如何使用 ZipArchive – 將 HTML 與資源儲存至 ZIP 檔案
 url: /zh-hant/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 ZipArchive – 將 HTML 與資源儲存為 ZIP 檔案
 
 有沒有想過 **如何使用 ZipArchive** 把 HTML 頁面與其圖片、CSS 以及其他資源打包在一起？你並不孤單。許多開發者在需要發佈一個自包含的 HTML 套件時會卡關，尤其是當頁面引用外部資源時。好消息是，只要寫幾行 C# 程式碼結合 Aspose.HTML，就能 **將 HTML 轉成 ZIP**、**將 HTML 儲存至 ZIP**，甚至 **壓縮 HTML 圖片**，全程不離開 IDE。
@@ -270,8 +266,3 @@ class Program
 - **與 ASP.NET Core 整合**，直接把 ZIP 串流回客戶端瀏覽器（`FileStreamResult`）。
 
 對於 HTML 壓縮、字型處理或圖片最佳化還有其他問題嗎？歡迎在評論區留言或於 Stack Overflow 上找我。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

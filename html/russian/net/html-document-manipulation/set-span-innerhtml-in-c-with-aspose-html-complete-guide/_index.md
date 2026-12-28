@@ -45,10 +45,6 @@ title: Установка innerHTML у <span> в C# с Aspose.HTML – П
 url: /ru/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка span innerHTML в C# с Aspose.HTML – Полное руководство
 
 Когда‑нибудь задумывались, как **установить span innerHTML** при динамической генерации HTML в C#? Возможно, вы создаёте отчёт, шаблон письма или быстрый фрагмент UI и хотите, чтобы текст отображался жирным и курсивом. Хорошая новость? С Aspose.HTML это можно сделать всего в нескольких строках — без сложных конкатенаций строк.
@@ -262,8 +258,3 @@ HTML‑парсер корректно обработает разрыв стр�
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

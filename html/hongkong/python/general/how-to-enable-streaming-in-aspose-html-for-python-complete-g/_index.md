@@ -28,10 +28,6 @@ title: 如何在 Aspose HTML for Python 中啟用串流 – 完整指南
 url: /zh-hant/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML for Python 中啟用串流 – 完整指南
 
 有沒有想過在 Python 中處理大型 HTML 檔案時 **如何啟用串流**？在許多實務專案中，當你嘗試載入或儲存龐大的頁面時，記憶體限制會立刻出現，而串流正是拯救此問題的利器。  
@@ -159,8 +155,3 @@ save_opts.resource_handling_options = resource_opts
 - [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
 - [在 Aspose.HTML for Java 中將 HTML 文件儲存至檔案](/html/english/java/saving-html-documents/save-html-to-file/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

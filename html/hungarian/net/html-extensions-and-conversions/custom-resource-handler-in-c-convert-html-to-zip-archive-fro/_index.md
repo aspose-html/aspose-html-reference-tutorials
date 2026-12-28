@@ -25,10 +25,6 @@ title: Egyéni erőforráskezelő C#-ban – HTML konvertálása ZIP archívumm�
 url: /hu/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni erőforráskezelő – HTML konvertálása ZIP archívummá memóriából
 
 Volt már szükséged **custom resource handler**‑re, hogy minden képet, CSS‑fájlt vagy szkriptet, amelyet egy HTML‑oldal betölt, összegyűjts, majd mindent ZIP‑be csomagolj anélkül, hogy a lemezt érintenéd? Nem vagy egyedül. Sok web‑automatizálási vagy e‑mail‑sablonozási helyzetben szeretnéd az egész oldalt egyetlen, hordozható csomagba foglalni, és inkább a RAM‑ban tartanád a gyorsaság és a biztonság érdekében.
@@ -265,8 +261,3 @@ Próbáld ki – cseréld le a `YOUR_DIRECTORY/input.html`‑t bármelyik oldalr
 ---
 
 *Készen állsz a következő szintre?* Ezután fedezd fel, hogyan **convert HTML to PDF** az Aspose.HTML‑del, vagy kísérletezz a ZIP titkosításával a biztonság növelése érdekében. A határ a csillagos ég, ha elsajátítod a memóriában történő streaminget C#‑ban. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

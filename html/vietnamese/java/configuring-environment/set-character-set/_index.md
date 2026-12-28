@@ -13,10 +13,6 @@ url: /vi/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Bộ Ký Tự (Charset) trong Java với Aspose.HTML
 
 ## Giới thiệu
@@ -158,10 +154,3 @@ Bây giờ bạn đã biết **cách đặt charset trong java** với Aspose.HT
 **Cập nhật lần cuối:** 2026-04-05  
 **Đã kiểm tra với:** Aspose.HTML for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

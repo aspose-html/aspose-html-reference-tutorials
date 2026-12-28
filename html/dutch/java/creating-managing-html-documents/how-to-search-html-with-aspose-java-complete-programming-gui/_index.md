@@ -32,10 +32,6 @@ title: Hoe HTML te doorzoeken met Aspose Java – Complete programmeergids
 url: /nl/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML zoeken met Aspose Java – Complete Programmeergids
 
 Heb je je ooit afgevraagd **hoe je HTML kunt doorzoeken** naar een specifiek woord zonder een eigen parser te schrijven? Je bent niet de enige—ontwikkelaars hebben voortdurend een betrouwbare manier nodig om tekst in grote HTML‑bestanden te vinden, of het nu gaat om data‑extractie, inhoudsvalidatie of geautomatiseerd testen. Het goede nieuws is dat Aspose.HTML for Java deze taak bijna triviaal maakt.
@@ -209,8 +205,3 @@ Als je vragen hebt, laat een reactie achter—veel plezier met coderen!
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

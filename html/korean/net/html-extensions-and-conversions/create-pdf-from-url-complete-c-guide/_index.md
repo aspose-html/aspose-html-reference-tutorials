@@ -23,10 +23,6 @@ title: URL에서 PDF 만들기 – 완전한 C# 가이드
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL에서 PDF 만들기 – 완전 C# 가이드
 
 웹 페이지를 **URL에서 PDF로 만들**고 싶지만 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 웹 페이지를 보관하거나, 온라인 템플릿으로 청구서를 생성하거나, 사이트에 “PDF로 다운로드” 버튼을 제공하려 할 때 이 문제에 부딪힙니다.
@@ -192,8 +188,3 @@ class CreatePdfFromUrlDemo
 - **Aspose.PDF**를 사용해 서로 다른 URL에서 생성된 여러 PDF를 하나의 보고서로 병합.
 
 궁금한 점이 있나요? 아래 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

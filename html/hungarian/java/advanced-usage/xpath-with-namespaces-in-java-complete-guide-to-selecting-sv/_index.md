@@ -32,10 +32,6 @@ title: XPath névterekkel Java-ban – Teljes útmutató az SVG elemek kiválasz
 url: /hu/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath névterekkel Java-ban – Teljes útmutató az SVG elemek kiválasztásához
 
 Gondolkodtál már azon, hogyan használj **xpath with namespaces**-t, amikor a HTML‑ed beágyazott SVG‑t tartalmaz? Nem vagy egyedül. Sok valós projektben—gondolj a diagramokat beágyazó irányítópultokra vagy a vektorrajt adatokat igénylő web‑kaparókra—csak a DOM lekérdezése nem elég, mert az SVG elemek egy külön XML névtérben élnek. A jó hír? Néhány Java sorral regisztrálhatod az SVG névteret, futtathatsz egy XPath kifejezést, és kinyerheted minden szükséges `<svg:path>` elemet.
@@ -247,8 +243,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan szerkessz HTML dokumentumfát az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [SVG dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

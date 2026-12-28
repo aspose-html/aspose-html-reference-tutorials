@@ -36,10 +36,6 @@ title: 'Java XPath útmutató: képek src attribútumának kinyerése egy HTML-f
 url: /hu/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath oktató – képek src attribútumának kinyerése HTML fájlból
 
 Ha **java xpath tutorial**-ra van szükséged, ez az útmutató megmutatja, hogyan olvass be egy HTML fájlt, töltsd be a HTML dokumentumot, és nyerd ki minden kép `src` attribútumát XPath segítségével. Látni fogsz egy teljes, fordítható programot, és megérted, miért fontos minden egyes lépés.
@@ -203,8 +199,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML dokumentum betöltése Java – Teljes útmutató XPath & CSS használatával](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [NodeList iterálása Java – HTML olvasása és kép src lekérése](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Hogyan használjuk az XPath-et Java-ban – HTML olvasása és szöveg kinyerése](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

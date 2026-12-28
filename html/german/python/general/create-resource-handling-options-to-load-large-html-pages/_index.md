@@ -35,10 +35,6 @@ title: Optionen zur Ressourcenverwaltung erstellen, um große HTML‑Seiten zu l
 url: /de/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optionen zur Ressourcenverwaltung erstellen, um große HTML‑Seiten zu laden
 
 Wenn Sie **Optionen zur Ressourcenverwaltung** für eine massive HTML‑Datei erstellen müssen, zeigt Ihnen diese Anleitung genau, wie Sie sie einrichten und anschließend **große HTML‑Seiten** sicher **laden**. Große Seiten enthalten häufig tief verschachtelte Skripte, Bilder oder externe Ressourcen, die dazu führen können, dass ein Parser unendlich rekursiv arbeitet. Durch Begrenzung der automatischen Ladetiefe bleibt der Speicherverbrauch vorhersehbar und Zeitüberschreitungen werden vermieden.
@@ -181,14 +177,8 @@ Als Nächstes können Sie **HTML‑Dokument‑Parsing**‑Techniken wie XPath‑
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man HTML rendert – Komplett‑Guide mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Wie man HTML in C# speichert – Komplett‑Guide mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Save to Stream‑Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

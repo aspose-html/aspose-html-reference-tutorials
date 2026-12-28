@@ -69,10 +69,6 @@ title: บทแนะนำการผูกข้อมูลตาราง 
 url: /th/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผูกข้อมูลตาราง HTML – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 หากคุณต้องการ **html table data binding** เพื่อแปลงรายการ JSON ให้เป็นตาราง HTML ที่ทำงานแบบไดนามิก คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้การรวมข้อมูล, การวนลูปผ่านคอลเลกชัน, และ **show first name** พร้อมกับฟิลด์อื่น ๆ โดยไม่ต้องเขียนมาร์กอัปซ้ำซ้อน
@@ -274,8 +270,3 @@ Feel free to adapt the pattern to other data structures, experiment with additio
 - [รวม HTML กับ Json ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [รวม HTML กับ XML ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 문자열로 HTML 만들기 – 단계별 가이드
 url: /ko/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문자열에서 HTML 생성하기 – 단계별 가이드
 
 .NET 앱에서 **문자열에서 HTML을 생성**해야 하는 상황, 어디서부터 시작해야 할지 막막하지 않으셨나요? 많은 개발자들이 동적 페이지, 이메일 본문, 혹은 PDF용 마크업을 즉석에서 만들고자 할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose.HTML을 사용하면 원시 문자열을 완전한 HTML 문서로 변환하고, 저장 방식을 정확히 지정하며, 결과를 바로 메모리 스트림으로 파이프할 수 있습니다. 이번 튜토리얼에서는 **HTML 저장 방법**, **HTML을 스트림으로 변환**, 그리고 `HtmlSaveOptions`를 이용한 **커스텀 리소스 핸들러** 연결까지 전체 과정을 단계별로 살펴보겠습니다.
@@ -215,8 +211,3 @@ A: 가능합니다. `saveOptions.EmbeddedResources = true;` 로 설정하면 CSS
 ### TL;DR
 
 이제 C#에서 **문자열에서 HTML을 생성**, **HTML 저장 방법 제어**, **HTML을 스트림으로 변환**, 그리고 `Aspose.HtmlSaving.HtmlSaveOptions`를 통한 **커스텀 리소스 핸들러** 연결 방법을 알게 되었습니다. 코드는 바로 실행 가능하고, 설명은 *무엇을* 그리고 *왜* 하는지 모두 다루며, 실제 적용 시 고려해야 할 팁도 제공됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

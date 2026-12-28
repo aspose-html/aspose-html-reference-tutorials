@@ -64,10 +64,6 @@ title: HTML 템플릿 변환 – Java 개발자를 위한 단계별 가이드
 url: /ko/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 템플릿 변환 – Java 개발자를 위한 완전 가이드
 
 동적 데이터를 사용해 **HTML 템플릿을 변환**해야 할 때, 이 튜토리얼은 Java에서 정확히 어떻게 수행하는지 보여줍니다. **XML에서 HTML 생성**, 템플릿에 XML 소스를 연결하고, 몇 줄의 코드만으로 신뢰할 수 있는 **HTML‑to‑HTML 변환**을 수행하는 방법을 배웁니다.
@@ -279,7 +275,6 @@ A: After the **convert html template** step, feed the resulting HTML into a PDF 
 
 다양한 템플릿, 대용량 데이터, 다른 출력 포맷을 실험해 보세요—정적 HTML에 동적 콘텐츠를 삽입해야 하는 모든 시나리오를 간소화하는 새로운 스킬을 얻게 될 것입니다.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
@@ -287,8 +282,3 @@ A: After the **convert html template** step, feed the resulting HTML into a PDF 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

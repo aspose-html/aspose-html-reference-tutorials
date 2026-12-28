@@ -33,10 +33,6 @@ title: C#でAspose.HTMLを使用してHTMLをZIPとして保存する方法
 url: /ja/net/html-extensions-and-conversions/how-to-save-html-as-zip-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用して C# で HTML を zip として保存する方法
 
 オフライン配布やアーカイブのために **HTML を zip として保存** したい場合、本ガイドでは Aspose.HTML for .NET を使った完全なソリューションを示します。**HTML から zip を生成** し、**HTML を zip アーカイブへエクスポート** する方法を、テンポラリファイルをディスクに書き込むことなく実現できます。
@@ -240,7 +236,6 @@ public override Stream HandleResource(ResourceInfo info)
 
 ![HTML 文字列 → Document → ResourceHandler → HtmlSaveOptions → ZIP アーカイブ のフロー図](save-html-as-zip-workflow.png)
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -248,8 +243,3 @@ public override Stream HandleResource(ResourceInfo info)
 - [Aspose.HTML でハンドラを使用する – HTML をロードし ZIP として保存](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [C# で HTML を ZIP にする – Aspose.HTML でウェブページを ZIP にエクスポート](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
 - [C# で HTML を保存する – カスタムリソースハンドラと ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

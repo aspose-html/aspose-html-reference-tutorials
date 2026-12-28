@@ -43,10 +43,6 @@ title: เรนเดอร์ HTML เป็นภาพด้วย Aspose.HT
 url: /th/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็นภาพด้วย Aspose.HTML – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **render html to image** ทำได้อย่างไรโดยตรงจากแอปพลิเคชัน .NET? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนต้องการวิธีที่รวดเร็วในการแปลงหน้าเว็บที่ซับซ้อนเป็นไฟล์ PNG หรือ JPEG เพื่อใช้ในรายงาน, ภาพย่อ, หรือพรีวิวอีเมล ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบ ซึ่งไม่เพียงแต่เรนเดอร์ HTML เป็นภาพเท่านั้น แต่ยังแสดง **how to convert html to pdf**, บีบอัดทรัพยากรต้นฉบับเป็นไฟล์ ZIP, และให้เคล็ดลับการปรับประสิทธิภาพเล็กน้อยระหว่างทาง
@@ -273,8 +269,3 @@ class ZipResourceHandler : ResourceHandler
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

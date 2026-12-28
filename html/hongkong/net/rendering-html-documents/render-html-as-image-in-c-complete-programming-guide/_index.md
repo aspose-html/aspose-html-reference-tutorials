@@ -21,10 +21,6 @@ title: 在 C# 中將 HTML 渲染為圖像 – 完整程式設計指南
 url: /zh-hant/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 渲染為圖像 – 完整程式指南
 
 曾經需要 **render html as image** 但不確定該選哪個函式庫嗎？你並非唯一遇到此問題的人——許多開發者在需要即時產生網頁縮圖、PDF 預覽或電子郵件橫幅時，都會卡在這裡。  
@@ -275,8 +271,3 @@ class Program
 - 使用 `ImageRenderingOptions.BackgroundColor` 產生自訂背景的影像。  
 
 如果遇到任何怪異情況——例如缺少字型或外部資源——請回顧「常見問題」章節或在下方留言。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

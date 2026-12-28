@@ -22,10 +22,6 @@ title: 在 C# 中建立記憶體串流 – 完整指南，含 HTML 呈現與 ZIP
 url: /zh-hant/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 Memory Stream – 完整指南：HTML 渲染與 ZIP 匯出
 
 有冇諗過點樣喺 C# 入面 **create memory stream**，然後將 HTML 文件轉成 PNG 圖片、ZIP 檔，甚至即時改變字型樣式？你唔係唯一有呢個疑問嘅人。好多開發者喺需要文件嘅記憶體表示，但又唔想觸及檔案系統時，會卡住。  
@@ -271,8 +267,3 @@ class Program
 - **Combine multiple HTML pages**：將多個 HTML 頁面合併成一個 ZIP 以進行批量匯出。  
 
 歡迎自行實驗，如有任何問題，請隨時留言。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Convertir docx a markdown con Aspose.Words – Guía completa de Python
 url: /es/python/general/convert-docx-to-markdown-with-aspose-words-complete-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx a markdown con Aspose.Words – Guía completa en Python
 
 ¿Alguna vez te has preguntado cómo **convertir docx a markdown** sin volverte loco? No estás solo. Muchos desarrolladores necesitan **guardar word como markdown** para generadores de sitios estáticos, pipelines de documentación o vistas previas rápidas, y el truco típico de copiar‑pegar simplemente no sirve.
@@ -270,8 +266,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: HTML naar Markdown converteren in Python – HTML opslaan als Markdown me
 url: /nl/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Markdown converteren in Python – HTML opslaan als Markdown met Aspose.HTML
 
 Als je **HTML naar Markdown wilt converteren** in een Python‑project, laat deze gids je een kant‑klaar werkende oplossing zien. Je leert ook hoe je **HTML als Markdown kunt opslaan** op schijf zonder eigen parsers te schrijven. Het voorbeeld maakt gebruik van de officiële **Aspose.HTML for Python via .NET**‑bibliotheek, die een volledig uitgeruste Markdown‑formatter biedt en fijnmazige controle over het conversieproces.
@@ -169,8 +165,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML naar Markdown – Complete C#‑gids](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

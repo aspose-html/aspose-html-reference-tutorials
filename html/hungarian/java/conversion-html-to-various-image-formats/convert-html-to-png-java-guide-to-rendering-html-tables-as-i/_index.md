@@ -25,10 +25,6 @@ title: HTML konvertálása PNG-re – Java útmutató HTML táblázatok képkén
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – Java útmutató a HTML táblázatok képpé rendereléséhez
 
 Valaha szükséged volt már **convert html to png**-re, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy dinamikus HTML részletet—különösen, ha JavaScript‑ben készült—statikus képpé kell alakítani. Ebben az útmutatóban végigvezetünk egy teljes, futtatható példán, amely egy apró HTML oldalt vesz, JavaScript‑kel feltölti a táblázatot, majd végül PNG fájlként rendereli az Aspose.HTML for Java segítségével.  
@@ -201,8 +197,3 @@ A kép egy 5 soros táblázatot mutat a “Row 1 – Odd” … “Row 5
 Most már van egy stabil, termelésre kész recept a **convert html to png** végrehajtásához tiszta Java‑val. Az útmutató mindent lefedett az üres HTML dokumentum létrehozásától, a markup írásáig, a **populate html table javascript**-t, a **render html to png** opciók konfigurálásáig, és végül a konverzió végrehajtásáig.  
 
 Nyugodtan kísérletezz: próbálj ki nagyobb táblázatokat, különböző CSS témákat, vagy akár SVG grafikákat is ágyazz be. Amikor készen állsz, fedezd fel az Aspose.HTML további funkcióit, mint a PDF konverzió vagy a HTML‑to‑DOCX. Boldog kódolást, és legyenek a képernyőképeid mindig pixel‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

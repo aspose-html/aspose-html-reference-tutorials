@@ -15,10 +15,6 @@ url: /ko/java/advanced-usage/html5-canvas-manipulation-using-code/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 캔버스를 PDF로 내보내기
 
 이 튜토리얼에서는 Aspose.HTML for Java를 사용하여 **export canvas as PDF**(캔버스를 PDF로 내보내는) 방법을 배우게 됩니다. 클라이언트‑측 Canvas 그림을 고품질 PDF 문서로 변환합니다. HTML5의 **Canvas** 요소는 개발자에게 브라우저 내에서 강력한 그리기 표면을 제공하고, **Aspose.HTML for Java**는 해당 캔버스 콘텐츠를 서버‑측에서 **render HTML to PDF**할 수 있게 해줍니다. 빈 HTML 문서를 생성하고, 캔버스를 추가하고, 도형과 텍스트를 그리며, 그라디언트 브러시를 적용하고, 최종적으로 캔버스를 PDF 파일로 내보내는 과정을 확인할 수 있습니다. 끝까지 진행하면 몇 줄의 Java 코드만으로 **export canvas as PDF**를 수행할 수 있게 됩니다.
@@ -179,10 +175,3 @@ A: 예, 메모리 스트림으로 렌더링한 후 PDF 바이트를 직접 클�
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.HTML for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

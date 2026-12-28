@@ -52,10 +52,6 @@ title: Cách nhúng phông chữ PDF trong Java – Hướng dẫn toàn diện
 url: /vi/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ vào PDF trong Java – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ pdf** để tài liệu của mình trông giống hệt trên mọi máy chưa? Nếu bạn đang viết mã Java và cần chuyển các báo cáo HTML thành PDF chuyên nghiệp, bạn đang ở đúng chỗ. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **chuyển đổi HTML sang PDF Java**, chọn kích thước trang phù hợp, và làm cho PDF đầu ra tuân thủ chuẩn PDF/A‑1b — tất cả đều với Aspose.HTML.
@@ -193,8 +189,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Δημιουργία νέου στοιχείου HTML με Java – Πλ�
 url: /el/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου στοιχείου html με Java – Πλήρης Οδηγός Aspose.HTML
 
 Ever wondered **how to create new html element** from Java without wrestling with low‑level parsers? You're not alone. Many developers need to **modify html with java** on the fly—think email templating, dynamic report generation, or simple content tweaking. In this tutorial we'll load an HTML file, inject a fresh `<p>` tag, and save the result, all using Aspose.HTML for Java.
@@ -210,8 +206,3 @@ Next steps? Try loading an HTML document from a URL, manipulate multiple nodes, 
 Got more questions? Drop a comment, experiment with the code, and happy coding! 
 
 ![παράδειγμα δημιουργίας νέου στοιχείου html](image.png "Στιγμιότυπο οθόνης που δείχνει μια νέα παράγραφο προστιθέμενη στη σελίδα HTML – δημιουργία νέου στοιχείου html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

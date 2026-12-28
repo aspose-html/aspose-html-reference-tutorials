@@ -7,10 +7,6 @@ weight: 25
 url: /ru/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка сообщений и сетевое взаимодействие в Aspose.HTML для Java
 
 ## Введение
@@ -62,10 +58,3 @@ Aspose.HTML для Java — это мощный набор инструмент�
 Узнайте, как задать собственный User-Agent при загрузке веб-страницы в безопасной песочнице с помощью Aspose.HTML для Java.
 ### [Получение данных API в Java с Aspose.HTML — Полное руководство](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Узнайте, как получать данные из API в Java с помощью Aspose.HTML, следуя этому подробному пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

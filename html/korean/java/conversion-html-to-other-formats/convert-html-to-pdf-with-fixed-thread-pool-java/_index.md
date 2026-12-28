@@ -59,10 +59,6 @@ title: Fixed Thread Pool Java를 사용해 HTML을 PDF로 변환
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixed Thread Pool Java를 사용하여 HTML을 PDF로 변환하기
 
 CPU를 과부하 시키지 않으면서 번개 같은 속도로 **HTML을 PDF로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—많은 개발자들이 한 번에 수십 개의 HTML 보고서를 처리하려 할 때 벽에 부딪히곤 합니다. 좋은 소식은? **fixed thread pool java**가 그 병목 현상을 부드러운 병렬 파이프라인으로 바꿀 수 있다는 것입니다.
@@ -220,8 +216,6 @@ Generated PDF files:
 
 ## 전체 소스 코드 (복사‑붙여넣기 준비)
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
@@ -229,8 +223,3 @@ Generated PDF files:
 - [Convert HTML to PDF Java – Aspose.HTML에서 환경 구성](/html/english/java/configuring-environment/)
 - [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

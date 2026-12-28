@@ -22,10 +22,6 @@ title: カスタムリソースハンドラでHTMLをZIPとして保存する �
 url: /ja/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP として保存 – 完全チュートリアル
 
 ページ全体（画像、CSS、スクリプト）を 1 つのきれいなパッケージにまとめて **HTML を ZIP として保存** したいことはありませんか？記事をアーカイブするクローラを作っているか、ユーザー向けに手軽な「HTML を ZIP としてダウンロード」ボタンを提供したいだけかもしれません。どちらにせよ、膨大なファイル I/O コードを書かずに実現する方法を知りたくなるでしょう。
@@ -231,8 +227,3 @@ Aspose.Html と **カスタム リソース ハンドラ** を組み合わせる
 *画像の代替テキスト:* **HTML を ZIP として保存 ワークフロー図**
 
 このチュートリアルが役に立ったら、コメントを残すか、チームメンバーと共有するか、ユーティリティスクリプトを管理しているリポジトリにスターを付けてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

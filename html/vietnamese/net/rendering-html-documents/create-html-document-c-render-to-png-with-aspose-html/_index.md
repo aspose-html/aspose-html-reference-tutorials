@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML C# – Kết xuất sang PNG với Aspose.Html
 url: /vi/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML C# – Render thành PNG với Aspose.Html
 
 Bạn đã bao giờ **tạo tài liệu HTML C#** và chuyển nó thành hình ảnh cho báo cáo hoặc thumbnail email chưa? Bạn không phải là người duy nhất. Trong nhiều dự án .NET, chúng ta thường có những đoạn HTML cần chuyển thành PNG ngay lập tức, và làm việc này thủ công thật là phiền phức.  
@@ -187,8 +183,3 @@ Hãy thoải mái thử nghiệm với các phông chữ, màu sắc, hoặc th�
 ---
 
 *Chúc lập trình vui! Nếu gặp bất kỳ vấn đề nào hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Chúng tôi sẽ tiếp tục trao đổi.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

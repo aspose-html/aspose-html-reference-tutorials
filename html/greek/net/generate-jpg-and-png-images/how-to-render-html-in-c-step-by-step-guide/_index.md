@@ -77,10 +77,6 @@ title: πώς να αποδίδετε HTML σε C# – βήμα‑βήμα οδ�
 url: /el/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αποδίδετε html σε C# – οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδίδετε html** σε μια εφαρμογή .NET χωρίς να ενσωματώνετε έναν πλήρη μηχανισμό περιήγησης; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν γεννήτρια μικρογραφιών, μια προεπισκόπηση email, ή απλώς χρειάζεστε ένα γρήγορο στιγμιότυπο μιας ιστοσελίδας, η κατανόηση αυτής της τεχνικής μπορεί να σας εξοικονομήσει ώρες εργασίας.
@@ -278,8 +274,3 @@ class Program
 - [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Πώς να αποδώσετε HTML ως PNG – Πλήρης οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

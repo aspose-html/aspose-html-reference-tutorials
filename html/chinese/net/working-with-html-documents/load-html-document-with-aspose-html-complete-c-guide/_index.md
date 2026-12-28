@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 加载 HTML 文档 – 完整 C# 指南
 url: /zh/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 加载 HTML 文档 – 完整 C# 指南
 
 是否曾经需要在 .NET 应用中 **加载 HTML 文档**，但不确定如何保留每个资源——CSS、图像，甚至嵌入的字体——在需要的位置？你并不孤单。在本教程中，我们将逐步演示加载 HTML 文档、使用 **自定义资源处理程序**、嵌入字体、回退内存流，以及最终调用 **aspose html save**，使输出准备好供后续使用。
@@ -218,8 +214,3 @@ Aspose.HTML 支持 TrueType（`.ttf`）和 OpenType（`.otf`）字体。`.woff` 
 - **实现缓存层**，用于频繁访问的资源，减少后续保存时的 I/O。
 
 随意尝试、实验，甚至弄坏它们，然后回到本指南快速复习。祝编码愉快，愿你的 HTML 始终如你所愿地渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

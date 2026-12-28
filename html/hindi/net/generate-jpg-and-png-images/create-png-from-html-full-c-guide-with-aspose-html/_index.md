@@ -24,10 +24,6 @@ title: HTML से PNG बनाएं – Aspose.HTML के साथ पू�
 url: /hi/net/generate-jpg-and-png-images/create-png-from-html-full-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG from HTML – Complete C# Tutorial
 
 क्या आपको कभी **HTML से PNG बनाने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी पिक्सेल‑परफेक्ट रिज़ल्ट देगी? आप अकेले नहीं हैं। कई डेवलपर्स को एक डायनामिक वेब पेज को रिपोर्ट, थंबनेल या ई‑मेल प्रीव्यू के लिए स्थिर इमेज में बदलते समय दिक्कत आती है।  
@@ -252,8 +248,3 @@ Aspose.HTML स्वचालित रूप से रिलेटिव URL 
 ---
 
 ![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "Create PNG from HTML flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

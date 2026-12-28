@@ -26,10 +26,6 @@ title: Jak spakować HTML z DOCX – Kompletny przewodnik C#
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML z DOCX – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak spakować html**, który generujesz z dokumentu Word? Być może potrzebujesz jednego archiwum do wysłania klientowi lub przechowania w chmurze i nie chcesz mieć folderu pełnego luźnych plików. W tym samouczku przeprowadzimy Cię przez konwersję pliku .docx do HTML, spakowanie wyniku do pliku ZIP, a następnie renderowanie tego samego dokumentu do obrazu PNG o niestandardowym rozmiarze i pogrubionym tekście. Po drodze omówimy także *convert docx to html*, *set image size*, *export word to png* oraz *how to set bold font* — wszystko w jednym spójnym przykładzie.
@@ -289,8 +285,3 @@ Oczywiście. Aspose.Words jest wieloplatformowy; wystarczy mieć odpowiednie śr
 | `OutOfMemoryException` during PNG render | Very large document or huge image dimensions | Reduce `Width`/`Height` or render pages individually (`ImageRenderer.Render(pageIndex)`). |
 | ZIP contains empty `document_files` folder | `MyResourceHandler` returned a different file name or threw | Ensure `ResourceSaving` does not cancel the save (`args.Cancel = false`). |
 | Text not bold in PNG | ` |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

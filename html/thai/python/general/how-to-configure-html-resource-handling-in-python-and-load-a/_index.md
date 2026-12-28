@@ -32,10 +32,6 @@ title: วิธีกำหนดค่าการจัดการทรั�
 url: /th/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกำหนดค่าการจัดการทรัพยากร HTML ใน Python และโหลดเอกสาร HTML
 
 หากคุณต้องการ **configure HTML resource handling** ขณะทำงานกับไฟล์ HTML ใน Python คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณยังจะได้เรียนรู้วิธีที่ดีที่สุดในการ **load HTML document python** ด้วยไลบรารี Aspose.HTML for Python เพื่อให้คุณสามารถประมวลผลทรัพยากรที่ซ้อนกันได้อย่างปลอดภัยและมีประสิทธิภาพ
@@ -188,8 +184,3 @@ python configure_html_resource_handling_example.py
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

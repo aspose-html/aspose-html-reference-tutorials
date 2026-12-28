@@ -82,10 +82,6 @@ title: Como converter HTML para PDF em Java e ler a cor de fundo
 url: /pt/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter HTML para PDF em Java e ler a cor de fundo
 
 Se você precisa **converter HTML para PDF em Java** e também inspecionar programaticamente valores de CSS, está no lugar certo. Este tutorial mostra como carregar um arquivo HTML com Aspose.HTML, emular um DPI de dispositivo específico, definir um tamanho de tela virtual e, finalmente, ler a cor de fundo computada de qualquer elemento — perfeito para geração de PDF, automação de capturas de tela ou teste de UI. Ao final, você terá um trecho Java pronto‑para‑executar que imprime o valor exato da cor de fundo.
@@ -256,11 +252,6 @@ A: Sim, uma licença comercial do Aspose.HTML remove limites de avaliação e ha
 **Tested With:** Aspose.HTML for Java 23.9  
 **Author:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -270,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Como converter HTML para PDF Java - Definir margens de página com Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Converter HTML para PDF em Java - Definir tamanho e resolução da página PDF](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Converter HTML para PDF Java – Configurando o ambiente no Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

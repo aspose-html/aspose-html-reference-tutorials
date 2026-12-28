@@ -49,10 +49,6 @@ title: Απενεργοποίηση εξωτερικών εικόνων κατά
 url: /el/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απενεργοποίηση Εξωτερικών Εικόνων Κατά τη Σχεδίαση Ιστοσελίδας σε PNG με Java
 
 Έχετε χρειαστεί ποτέ να **απενεργοποιήσετε εξωτερικές εικόνες** όταν μετατρέπετε μια ιστοσελίδα σε PNG με Java; Ίσως δημιουργείτε μια υπηρεσία μικρογραφιών που πρέπει να παραμείνει απομονωμένη από το δημόσιο διαδίκτυο, ή απλώς θέλετε να εξασφαλίσετε ότι καμία εικόνα τρίτου δεν θα διαρρεύσει κατά τη μετατροπή. Σε κάθε περίπτωση, βρίσκεστε στο σωστό σημείο.
@@ -263,8 +259,3 @@ PNG image saved to: output/sandboxed.png
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

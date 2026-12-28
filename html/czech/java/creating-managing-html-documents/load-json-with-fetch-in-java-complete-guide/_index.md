@@ -51,10 +51,6 @@ title: Načtení JSON pomocí Fetch v Javě – Kompletní průvodce
 url: /cs/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení JSON pomocí fetch – Kompletní Java tutoriál
 
 Už jste se někdy zamýšleli, jak **load JSON with fetch** provést, aniž byste opustili čistou Java aplikaci? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují zavolat moderní REST endpoint, ale nechtějí přidávat těžkopádnou HTTP knihovnu. Dobrá zpráva? Můžete využít sílu třídy `HTMLDocument` podobné prohlížeči, spustit JavaScript engine a nechat `fetch` udělat těžkou práci – vše z Java.
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

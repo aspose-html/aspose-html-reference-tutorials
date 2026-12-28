@@ -30,10 +30,6 @@ title: Python에서 맞춤형 리소스 처리를 사용하여 대용량 HTML �
 url: /ko/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 사용자 정의 리소스 처리로 큰 HTML 로드하기
 
 Python에서 **큰 HTML** 파일을 로드해야 할 경우, 이 가이드는 Aspose.HTML을 사용하여 수행하는 방법을 보여줍니다. **사용자 정의 리소스 처리**를 활용하면 중첩 리소스 깊이를 제한하고 메모리 사용량을 예측 가능하게 유지하며, 페이지가 많은 외부 자산을 참조할 때 무한 재귀를 방지할 수 있습니다.
@@ -222,17 +218,10 @@ print(f"Processed HTML saved to {output_path}")
 
 코딩을 즐기시고, 정밀한 **사용자 정의 리소스 처리**가 가져다 주는 성능 향상을 경험하세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

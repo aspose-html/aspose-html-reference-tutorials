@@ -23,10 +23,6 @@ title: Java'da HTML'den Başlığı Çıkarma – Tam Sandbox Rehberi
 url: /tr/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Başlık Çıkarma Java’da – Tam Sandbox Rehberi
 
 Hiç **HTML'den başlık çıkarma** ihtiyacı duydunuz mu ama sayfayı güvenli bir şekilde nasıl çalıştıracağınızı bilemediniz mi?  
@@ -198,8 +194,3 @@ Ekran boyutlarını değiştirin, zaman aşımını artırın ya da sandbox'ı u
 Sorunla karşılaşırsanız yorum bırakın ya da Aspose HTML for Java dokümantasyonuna göz atın—çerçeveler, SVG ve daha fazlasını ele alan pek çok örnek bulabilirsiniz.
 
 İyi kodlamalar, ve başlıklarınız her zaman yerinde olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

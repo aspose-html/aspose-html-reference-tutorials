@@ -23,10 +23,6 @@ title: Konvertera HTML till PDF – Anpassad sidstorlek och marginaler i Java
 url: /sv/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till PDF – Anpassad sidstorlek och marginaler i Java
 
 Har du någonsin behövt **konvertera HTML till PDF** och undrat hur du kan kontrollera sidans dimensioner? I den här handledningen går vi igenom en komplett, färdig‑att‑köra‑lösning som visar hur du **konverterar HTML till PDF** med en *anpassad PDF‑sidstorlek*, hur du **ställer in PDF‑marginaler**, och till och med hur du **ställer in PDF‑sidbredd** med Aspose.HTML för Java.  
@@ -232,8 +228,3 @@ public class PdfConversionAdvanced {
 ```
 
 Att köra detta program genererar `output.pdf` med de exakta dimensionerna och marginalerna du specificerade, vilket ger dig en
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

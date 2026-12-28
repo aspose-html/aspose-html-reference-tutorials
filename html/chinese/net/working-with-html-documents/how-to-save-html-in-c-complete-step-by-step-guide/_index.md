@@ -20,10 +20,6 @@ title: 如何在 C# 中保存 HTML – 完整的逐步指南
 url: /zh/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存 HTML – 完整分步指南
 
 是否曾经想过 **如何在不触碰文件系统的情况下保存 html**，从 `HTMLDocument` 中获取？也许你正在构建一个需要将生成的标记作为响应返回的 Web 服务，或者只是想在内存中进行测试。无论哪种情况，你都来对地方了。
@@ -235,8 +231,3 @@ class SaveHtmlToMemory
 还有其他场景想了解？欢迎留言，祝编码愉快！
 
 ![如何保存 HTML 示例](/images/save-html.png "如何保存 HTML 插图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

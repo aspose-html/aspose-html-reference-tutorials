@@ -33,10 +33,6 @@ title: SVGの抽出方法 – HTMLからSVGファイルを保存する完全ガ�
 url: /ja/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG を抽出する方法 – HTML から SVG ファイルを保存する完全ガイド
 
 ウェブページから **SVG を抽出する方法** を手動でマークアップをコピーせずに知りたくありませんか？ あなただけではありません。開発者はデザイン資産ライブラリを作成したり、アイコンをバッチ処理したりするために、HTML ページからベクターグラフィックを取り出す必要が頻繁にあります。このチュートリアルでは、**HTML から SVG を抽出する** 迅速で信頼できる方法を紹介し、各グラフィックを個別のファイルとして保存し、HTML の SVG スニペットをスタンドアロンの資産に変換する方法も解説します。
@@ -271,8 +267,3 @@ HTML から **SVG を抽出する方法**、**SVG ファイルを保存**、そ�
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

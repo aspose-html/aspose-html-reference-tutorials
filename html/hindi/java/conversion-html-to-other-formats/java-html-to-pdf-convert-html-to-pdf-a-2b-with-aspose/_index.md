@@ -24,10 +24,6 @@ title: जावा एचटीएमएल को पीडीएफ़ – As
 url: /hi/java/conversion-html-to-other-formats/java-html-to-pdf-convert-html-to-pdf-a-2b-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – Aspose के साथ HTML को PDF/A‑2b में बदलें
 
 क्या आपको कभी **java html to pdf** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि आउटपुट को आर्काइव‑सुरक्षित कैसे रखें? आप अकेले नहीं हैं। कई डेवलपर्स को यह पता चलने पर रुकावट आती है कि एक साधारण PDF दीर्घकालिक संग्रहण के नियमों का उल्लंघन कर सकता है।  
@@ -196,8 +192,3 @@ PDF खोलें और आप डॉक्यूमेंट प्रॉप
 अगला कदम उठाने के लिए तैयार हैं? एक मल्टी‑पेज HTML रिपोर्ट को कन्वर्ट करें, या Aspose.PDF का उपयोग करके PDF/A फ़ाइल में डिजिटल सिग्नेचर जोड़ें। संभावनाएँ अनंत हैं, और अब आपके पास सभी Java‑आधारित PDF/A जरूरतों के लिए एक ठोस आधार है।
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

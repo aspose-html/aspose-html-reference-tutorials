@@ -52,10 +52,6 @@ title: Como incorporar fontes PDF em Java – Guia Completo
 url: /pt/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes pdf em Java – Guia Completo
 
 Já se perguntou **como incorporar fontes pdf** para que seus documentos pareçam idênticos em qualquer máquina? Se você está escrevendo código Java e precisa transformar relatórios HTML em PDFs bem acabados, está no lugar certo. Neste tutorial também mostraremos como **converter HTML para PDF Java**, escolher as dimensões corretas da página e tornar a saída compatível com PDF/A‑1b — tudo com Aspose.HTML.
@@ -193,8 +189,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como usar Aspose.HTML para configurar fontes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Ajustar tamanho da página PDF com Aspose.HTML para Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

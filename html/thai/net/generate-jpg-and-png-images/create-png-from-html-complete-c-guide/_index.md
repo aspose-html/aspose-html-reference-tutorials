@@ -22,10 +22,6 @@ title: สร้าง PNG จาก HTML – คู่มือ C# ฉบับ
 url: /th/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก HTML – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PNG จาก HTML** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ที่ต้องแปลงเว็บเป็นเดสก์ท็อป—เช่น รูปย่ออีเมล, ภาพสแนปช็อตของรายงาน, หรือพรีวิว PDF—การแปลงหน้า HTML ให้เป็นภาพ PNG เป็นงานที่พบได้บ่อย แต่กลับค่อนข้างซับซ้อน  
@@ -190,8 +186,3 @@ foreach (var file in htmlFiles)
 * ใช้วิธี `ImageDevice` เพื่อสร้างรูปย่อสำหรับแกลเลอรี
 
 หากมีส่วนใดไม่ชัดเจน แสดงความคิดเห็นด้านล่างได้เลย ขอให้เขียนโค้ดสนุกและเพลิดเพลินกับการแปลง HTML เป็น PNG ที่สวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

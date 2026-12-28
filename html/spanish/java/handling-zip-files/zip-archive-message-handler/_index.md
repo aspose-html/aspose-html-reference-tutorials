@@ -65,10 +65,6 @@ url: /es/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer archivo zip java – controlador de mensajes Aspose.HTML
 
 ## Introducción
@@ -217,11 +213,3 @@ Ahora tienes una solución completa y lista para producción para **leer archivo
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [How to remove files from zip with Aspose.HTML for Java](/html/java/handling-zip-files/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

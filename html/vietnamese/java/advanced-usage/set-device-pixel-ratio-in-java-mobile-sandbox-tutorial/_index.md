@@ -53,10 +53,6 @@ title: Lấy tiêu đề trang java – hướng dẫn thiết lập tỷ lệ p
 url: /vi/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy tiêu đề trang java – thiết lập tỷ lệ pixel thiết bị trong hướng dẫn sandbox Java
 
 Bạn đã bao giờ cần **thiết lập tỷ lệ pixel thiết bị** khi kiểm thử một trang web đáp ứng trong Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi trang trông hoàn hảo trên máy tính để bàn nhưng bị lỗi trên điện thoại có DPI cao. Tin tốt? Với sandbox của Aspose.HTML, bạn có thể mô phỏng iPhone X (hoặc bất kỳ thiết bị nào) ngay từ mã Java của mình—không cần trình duyệt.
@@ -243,10 +239,3 @@ Chúc lập trình vui vẻ, và hy vọng các bố cục di động của bạ
 - [Lấy tiêu đề HTML Java Render Page trong Sandbox với chiều rộng màn hình](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Tạo Aspose Html Sandbox - Hướng dẫn Java đầy đủ](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Thiết lập tỷ lệ pixel thiết bị trong Java - Hướng dẫn đầy đủ](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

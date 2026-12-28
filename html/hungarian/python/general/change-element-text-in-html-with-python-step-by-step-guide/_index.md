@@ -52,10 +52,6 @@ title: HTML elem szövegének módosítása Python‑nal – lépésről‑lép�
 url: /hu/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elem szövegének módosítása Python‑nal – lépésről‑lépésre útmutató
 
 Ha **elem szövegét** kell módosítania egy HTML dokumentumban, ez az útmutató pontosan megmutatja, hogyan teheti ezt Python‑nal. Akár egy elavult `<title>` címkét javít, akár bármely más elemet frissít, megtanulja, hogyan **töltse be a HTML fájlt**, módosítsa a szöveget, és **frissítse a HTML címet** (vagy bármely elemet) biztonságosan.
@@ -223,8 +219,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML dokumentumfa szerkesztése az Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [HTML Java elemzés – betöltés, lekérdezés és elemek számlálása](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

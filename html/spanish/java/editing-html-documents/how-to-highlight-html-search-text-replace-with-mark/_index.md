@@ -23,10 +23,6 @@ title: Cómo resaltar HTML – Buscar texto y reemplazar con <mark>
 url: /es/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo resaltar HTML – Buscar texto y reemplazar con `<mark>`
 
 ¿Alguna vez te has preguntado **cómo resaltar HTML** cuando una palabra aparece varias veces? Tal vez estés construyendo un sitio de documentación, un motor de blogs, o simplemente necesites enfatizar el nombre de una marca en una página estática. ¿La buena noticia? Es bastante sencillo una vez que sabes cómo buscar texto en HTML y envolver los resultados con un elemento `<mark>`.
@@ -194,8 +190,3 @@ Hemos cubierto **cómo resaltar HTML** mediante la **búsqueda de texto en HTML*
 Estas variaciones profundizarán tu comprensión tanto de la API de Aspose.HTML como de los patrones generales de procesamiento de texto.  
 
 Si encuentras algún problema o tienes ideas para mejoras, deja un comentario abajo. ¡Feliz resaltado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

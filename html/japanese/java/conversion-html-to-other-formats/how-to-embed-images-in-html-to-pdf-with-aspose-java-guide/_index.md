@@ -21,10 +21,6 @@ title: Aspose を使用した HTML から PDF への画像埋め込み方法 –
 url: /ja/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose – Java ガイドで HTML から PDF へ画像を埋め込む方法
 
 HTML を PDF に変換する際に **画像を埋め込む方法** を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が、HTML が JAR 内やプライベートサーバー上の画像を参照しているときに、変換結果が空白のプレースホルダーになるという壁にぶつかります。朗報です！ Aspose HTML for Java では **カスタムリソースハンドラ** を差し込むことで、画像、CSS、スクリプトを必要な方法で正確に解決できます。
@@ -270,8 +266,3 @@ public class CustomResourceHandler {
 ---  
 
 ![how to embed images example](placeholder.png "how to embed images in PDF conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

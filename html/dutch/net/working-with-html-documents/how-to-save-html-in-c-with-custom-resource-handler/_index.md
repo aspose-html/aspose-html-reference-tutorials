@@ -24,10 +24,6 @@ title: Hoe HTML op te slaan in C# met een aangepaste resourcehandler
 url: /nl/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML opslaan in C# met een aangepaste resource‑handler
 
 Heb je je ooit afgevraagd **hoe je html** direct vanuit een string kunt opslaan zonder eerst naar de schijf te schrijven? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze rapporten on‑the‑fly moeten genereren of content naar een browser moeten streamen. Het goede nieuws is dat Aspose.HTML het hele proces kinderspel maakt, en je kunt zelfs je eigen opslaglogica aansluiten met een aangepaste resource‑handler.
@@ -235,8 +231,3 @@ Open `result.html` in een willekeurige browser en je ziet “Hello, Aspose!” w
 
 - **Kan ik de codering wijzigen?**  
   Ja—stel `saveOptions.Encoding = Encoding.UTF8` in (of een andere gewenste codering).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

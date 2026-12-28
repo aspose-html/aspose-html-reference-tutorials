@@ -49,10 +49,6 @@ title: Jak načíst HTML v Pythonu – krok za krokem průvodce
 url: /cs/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Pythonu – Kompletní tutoriál
 
 Už jste se někdy zamysleli **jak načíst HTML** v Python skriptu, aniž byste si trhali vlasy? Nejste v tom sami. Ať už scrapujete zpravodajský web, zpracováváte lokální zprávu, nebo jen potřebujete získat titulek z e‑mailové šablony, ovládnutí načítání HTML je nezbytná dovednost pro každého vývojáře.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Jak dotazovat HTML v Javě — Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak upravit HTML pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cara Mengatur max_handling_depth di Aspose.HTML Python – Panduan Lengka
 url: /id/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur max_handling_depth di Aspose.HTML Python – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengatur max_handling_depth** saat memuat file HTML yang sangat besar dengan Aspose.HTML di Python? Anda bukan satu‑satunya. Halaman besar dapat berisi sumber daya yang bersarang dalam‑dalam—bayangkan iframe yang tak berujung, impor style, atau fragmen yang dihasilkan skrip—yang dapat membuat parser Anda berputar selamanya atau mengonsumsi terlalu banyak memori.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/)
 - [Cara Menambahkan Handler dengan Aspose.HTML untuk Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Penanganan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

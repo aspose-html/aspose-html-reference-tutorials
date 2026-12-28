@@ -65,10 +65,6 @@ title: Vytvořte PDF z HTML v Pythonu – kompletní průvodce
 url: /cs/python/general/create-pdf-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit PDF z HTML** pomocí Pythonu, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. V mnoha webových aplikacích generujeme účtenky, zprávy nebo marketingové letáky za běhu a nejlepší způsob, jak získat tisknutelný dokument, je **převést HTML na PDF**.  
@@ -281,8 +277,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Převod HTML na PDF v .NET pomocí Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

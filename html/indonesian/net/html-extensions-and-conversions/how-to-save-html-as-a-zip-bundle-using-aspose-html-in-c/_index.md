@@ -36,10 +36,6 @@ title: Cara menyimpan HTML sebagai bundel ZIP menggunakan Aspose.HTML di C#
 url: /id/net/html-extensions-and-conversions/how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan HTML sebagai bundel ZIP menggunakan Aspose.HTML di C#
 
 Jika Anda perlu **how to save html** bersama dengan gambar, CSS, dan JavaScript untuk konsumsi offline, panduan ini memberi Anda solusi lengkap yang siap‑dijalankan. Pada akhir artikel Anda akan dapat **convert html to zip**, **save html as zip**, dan **export html** dari memori tanpa menyentuh sistem file.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengompres HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Simpan HTML sebagai ZIP – Tutorial C# Lengkap](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

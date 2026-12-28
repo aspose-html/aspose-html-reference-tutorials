@@ -23,10 +23,6 @@ title: Utwórz ciąg dokumentu HTML i renderuj do pliku – przewodnik C#
 url: /pl/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz ciąg dokumentu HTML i renderuj do pliku – Przewodnik C#  
 
 Czy kiedykolwiek potrzebowałeś **create html document string** w locie i zastanawiałeś się, jak uzyskać z niego prawdziwy plik? Nie jesteś jedyny. W wielu scenariuszach automatyzacji sieciowej lub generowania raportów zaczynasz od małego fragmentu HTML, a następnie musisz **render html to file**, aby przeglądarki, klienci poczty elektronicznej lub usługi downstream mogły go wykorzystać.  
@@ -275,8 +271,3 @@ Otwierając `result.html` w dowolnej przeglądarce, zobaczysz sformatowany nagł
 ## Zakończenie
 
 Teraz wiesz **how to create html document string**, jak podać go do Aspose.HTML i **render html to file**, zachowując CSS i obrazy. Samouczek obejmował wszystko od the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

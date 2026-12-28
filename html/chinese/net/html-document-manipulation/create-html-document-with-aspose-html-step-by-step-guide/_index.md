@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 创建 HTML 文档 – 步骤指南
 url: /zh/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 创建 HTML 文档 – 步骤指南
 
 是否曾经需要**以编程方式创建 html 文档**，却发现输出的页面很普通？你并不是唯一的遇到这种情况的人。在许多项目中，我们需要即时生成片段——比如邮件模板、动态报告或小型 UI 小部件。好消息是，Aspose.HTML 能让**创建 html 文档**变得轻而易举，您可以轻松**创建 html 文档**、设置样式，并将其插入页面，而无需手写原始字符串。
@@ -231,8 +227,3 @@ Aspose.HTML 目标为 .NET Standard 2.0+，因此代码可在 .NET Core、
 准备好下一步了吗？尝试将 `<span>` 替换为带有多个 CSS 类的 `<p>`，或使用 `Document` → `PdfSaveOptions` 将相同的 DOM 渲染为 PDF。相同的原理同样适用，您会发现 Aspose.HTML 是任何服务器端 HTML 生成任务的可靠伙伴。
 
 有问题或发现了巧妙的用法？在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

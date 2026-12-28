@@ -24,10 +24,6 @@ title: docx konvertálása png-re C#-ban – Teljes lépésről‑lépésre útm
 url: /hu/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to png – Egy teljes C# útmutató
 
 Valaha szükséged volt **convert docx to png**-ra, de nem tudtad, melyik könyvtárat vagy beállítást válaszd? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a problémába, amikor Word tartalmat kell megjeleníteniük egy webes felületen vagy beágyazniuk egy jelentésbe.  
@@ -167,8 +163,3 @@ Most már egy teljes, azonnal futtatható megoldással rendelkezel, amely **conv
 Innen tovább felfedezheted más formátumokba (JPEG, BMP) való konvertálást, vagy a PNG-k integrálását egy ASP.NET Core API-ba, amely valós időben szolgálja ki őket. A lehetőségek végtelenek – kísérletezz különböző `Width`/`Height` kombinációkkal, játszd a `TextOptions`-t, például a `UseHinting`-et, és figyeld, ahogy a Word tartalmad élénk, tiszta képekké válik.
 
 Van még kérdésed a Word‑kép konvertálással kapcsolatban? Hagyj megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

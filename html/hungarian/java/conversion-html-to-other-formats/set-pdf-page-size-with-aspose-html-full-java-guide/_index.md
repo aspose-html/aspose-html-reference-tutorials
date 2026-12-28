@@ -25,13 +25,6 @@ title: PDF oldalméret beállítása az Aspose HTML segítségével – Teljes J
 url: /hu/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméret beállítása Aspose HTML‑vel – Teljes Java útmutató
 
 Valaha is szükséged volt **PDF oldalméret beállítására**, amikor egy élő weboldalt nyomtatható dokumentummá alakítod? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek a margókkal, DPI‑val és az oldalméretekkel, amikor **weboldalt PDF‑re konvertálnak** jelentések, számlák vagy archiválás céljából.  
@@ -208,8 +201,3 @@ Innen tovább felfedezheted a fejlécek/láblécek hozzáadását, vízjelezést
 További kérdéseid vannak a **aspose html to pdf** témában, vagy segítségre van szükséged egy konkrét szélsőséges esetben? Hagyj megjegyzést alább, vagy nézd meg az hivatalos Aspose dokumentációt a részletesebb információkért. Boldog kódolást, és legyenek a PDF‑jeid mindig pontosan úgy renderelve, ahogy elképzelted!  
 
 ![PDF oldalméret beállítása illusztráció](set-pdf-page-size.png "PDF oldalméret beállítása példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

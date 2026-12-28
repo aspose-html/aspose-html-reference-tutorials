@@ -66,10 +66,6 @@ title: HTML टेम्पलेट को बदलें – जावा ड
 url: /hi/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML टेम्प्लेट को परिवर्तित करें – जावा डेवलपर्स के लिए संपूर्ण गाइड
 
 यदि आपको गतिशील डेटा के साथ **convert html template** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको जावा में इसे कैसे करना है, बिल्कुल दिखाता है। आप सीखेंगे कि **generate html from xml** कैसे किया जाता है, XML स्रोत को टेम्प्लेट से कैसे जोड़ा जाता है, और केवल कुछ कोड लाइनों में विश्वसनीय **html to html conversion** कैसे किया जाता है।
@@ -286,8 +282,3 @@ A: **convert html template** चरण के बाद, उत्पन्न H
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

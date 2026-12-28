@@ -23,10 +23,6 @@ title: Combiner le gras et l'italique en HTML avec C# – Guide complet
 url: /fr/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combiner gras et italique en HTML avec C# – Guide complet
 
 Vous avez déjà eu besoin de **combiner gras et italique** dans un extrait HTML mais vous ne saviez pas comment le faire de façon programmatique ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils génèrent des e‑mails ou des rapports dynamiques. La bonne nouvelle, c’est qu’avec quelques lignes de C# et la bibliothèque Aspose.HTML, vous pouvez appliquer un style de police à la fois gras et italique à n’importe quel document, puis **enregistrer le HTML modifié** pour une utilisation ultérieure.
@@ -192,8 +188,3 @@ Vous savez maintenant comment **combiner gras et italique** dans un document HTM
 Et après ? Essayez d’expérimenter avec d’autres valeurs de `WebFontStyle`—`Underline`, `StrikeThrough`, ou même des classes CSS personnalisées—pour enrichir votre boîte à outils de style. Vous pouvez également explorer les fonctionnalités de gestion d’images ou de conversion PDF d’Aspose.HTML pour transformer le même document stylisé en PDF à la volée.
 
 Des questions ou un cas limite difficile ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

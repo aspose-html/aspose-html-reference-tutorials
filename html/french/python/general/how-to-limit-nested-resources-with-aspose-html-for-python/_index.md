@@ -36,10 +36,6 @@ title: Comment limiter les ressources imbriquées avec Aspose.HTML pour Python
 url: /fr/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources imbriquées avec Aspose.HTML pour Python
 
 Si vous devez **limiter les ressources imbriquées** lors du chargement d’une grande page HTML, ce guide vous montre une méthode fiable pour arrêter la récursion profonde en utilisant Aspose.HTML pour Python. En configurant `ResourceHandlingOptions`, vous pouvez empêcher le parseur de poursuivre indéfiniment les cadres, iframes ou importations CSS qui, autrement, exploseraient la consommation de mémoire.
@@ -199,8 +195,3 @@ Si le fichier est introuvable ou qu’une autre erreur survient, le script affic
 Vous savez maintenant comment **limiter les ressources imbriquées** lors du chargement d’un HTML avec Aspose.HTML pour Python. En créant un objet `ResourceHandlingOptions`, en définissant `max_handling_depth` et en le transmettant à `HTMLDocument`, vous protégez votre application contre les récursions incontrôlées tout en gérant les ressources nécessaires. Ajustez la profondeur selon vos exigences de performance et de complétude, et combinez cette technique avec d’autres fonctionnalités d’Aspose.HTML pour des pipelines de traitement HTML complets.
 
 Prêt à traiter davantage de HTML ? Essayez d’expérimenter avec `ResourceLoadingMode` pour contrôler la façon dont les images et les scripts sont récupérés, ou enchaînez le document chargé avec l’API de conversion PDF pour générer automatiquement des rapports.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

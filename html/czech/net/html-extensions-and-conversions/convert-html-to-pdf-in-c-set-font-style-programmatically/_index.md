@@ -31,10 +31,6 @@ title: Převod HTML na PDF v C# – nastavení stylu písma programově
 url: /cs/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v C# – nastavení stylu písma programově
 
 Pokud potřebujete **převést HTML do PDF** v .NET aplikaci, tento tutoriál vás provede kompletním, připraveným řešením pro produkci. Ukážeme si, jak **nastavit styl písma programově**, vylepšit vykreslování obrázků a povolit hintování textu — vše bez opuštění vašeho C# kódu.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

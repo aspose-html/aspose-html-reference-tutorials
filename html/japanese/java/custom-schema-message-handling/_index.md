@@ -37,10 +37,6 @@ url: /ja/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java を使用したメッセージのフィルタリング方法
 
 ## はじめに
@@ -122,15 +118,8 @@ A: 評価版を超えて展開する場合は、商用の Aspose.HTML for Java �
 **Tested With:** Aspose.HTML for Java 23.12 (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.HTML for Java でカスタムスキーマハンドラを作成する方法](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java のデータハンドリングとストリーム管理](/html/java/data-handling-stream-management/)
 - [Aspose.HTML for Java のメッセージハンドリングとネットワーキング](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Comment définir le DPI lors de la conversion de HTML en PNG – Guide Ja
 url: /fr/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le DPI lors de la conversion de HTML en PNG – Guide Java
 
 Définir le DPI est souvent le maillon manquant lorsque vous avez besoin d’un PNG ultra‑net depuis une page HTML. Vous avez du mal à obtenir une capture d’écran floue ? La réponse est généralement aussi simple que d’ajuster les paramètres DPI avant l’exportation. Dans ce tutoriel, vous apprendrez **comment définir le DPI**, **convertir HTML en PNG**, et même explorerez quelques variantes comme **comment générer des fichiers PNG** pour des rapports ou de la documentation.  
@@ -227,8 +223,3 @@ Vous savez maintenant **comment définir le DPI** lorsque vous **convertissez du
 Si ce guide vous a été utile, donnez‑lui une étoile sur GitHub, partagez‑le avec vos collègues, ou expérimentez avec différentes valeurs DPI pour voir l’impact sur la qualité d’impression. Bon codage !  
 
 ![exemple de réglage du DPI](example.png){alt="exemple de réglage du DPI"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

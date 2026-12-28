@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML في C# – دليل خطوة بخطوة كام�
 url: /ar/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في C# – دليل كامل خطوة‑بخطوة
 
 هل تساءلت يومًا كيف **create PDF from HTML** دون التعامل مع أدوات الطرف الثالث الفوضوية؟ لست وحدك. سواء كنت تبني نظام فواتير، لوحة تقارير، أو مولد موقع ثابت، تحويل HTML إلى PDF مصقول هو حاجة شائعة. في هذا الدرس سنستعرض حلًا نظيفًا وعالي الجودة **convert html to pdf** باستخدام Aspose.HTML لـ .NET.
@@ -149,8 +145,3 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 لا تتردد في تجربة خيارات العرض؛ تعديل بسيط قد يحدث فرقًا بصريًا كبيرًا. إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع وثائق Aspose.HTML للمزيد من التفاصيل.
 
 برمجة سعيدة، واستمتع بملفات PDF الواضحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

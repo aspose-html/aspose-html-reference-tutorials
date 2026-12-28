@@ -48,10 +48,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένος Διαχειριστής Πόρων – Μετατροπή Word σε PNG με Έντονη Γραμματοσειρά και Υποδείξεις Γραμματοσειράς
 
 Έχετε αναρωτηθεί ποτέ πώς να **custom resource handler** το μονοπάτι σας από ένα αρχείο .docx απευθείας σε μια καθαρή εικόνα PNG; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν χρειάζονται λεπτομερή έλεγχο του τρόπου που τα έγγραφα Word μεταδίδονται και αποδίδονται, ειδικά όταν θέλουν να **set bold font** ή να ενεργοποιήσουν **font hinting** για πιο οξυγόνα κείμενο.
@@ -292,8 +288,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Δημιουργία HTML από String σε C# – Οδηγός Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Δημιουργία PNG από HTML – Πλήρης Οδηγός Rendering σε C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

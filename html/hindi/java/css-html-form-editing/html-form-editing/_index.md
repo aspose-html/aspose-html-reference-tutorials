@@ -98,10 +98,6 @@ url: /hi/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML फ़ॉर्म जावा सबमिट करें – संपादन, सबमिट करना, और Aspose.HTML for Java के साथ फ़ॉर्म सबमिशन की जाँच
 
 ## परिचय
@@ -270,10 +266,3 @@ document.save("output/out.html");
 - [फ़ॉर्म सबमिशन की जाँच - Aspose.HTML for Java के साथ HTML फ़ॉर्म संपादन और सबमिशन](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java के साथ Aspose HTML फ़ॉर्म भरने का स्वचालन](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Aspose.HTML for Java के साथ CSS और HTML फ़ॉर्म संपादन](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 使用 Aspose.HTML 在 Java 中執行 JavaScript
 url: /zh-hant/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中執行 JavaScript – 完整步驟指南
 
 是否曾經需要 **execute javascript in java**，卻不確定如何執行位於 HTML 字串中的腳本？你並不孤單。許多 Java 開發者在嘗試自動化網頁、抓取動態內容，或在沒有瀏覽器的情況下測試客戶端邏輯時，都會碰到這個問題。  
@@ -214,8 +210,3 @@ public class JsExecutionExample {
 - [如何在 Java 中執行 JavaScript – 完整指南](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [編輯 HTML 文件樹（Aspose.HTML for Java）](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

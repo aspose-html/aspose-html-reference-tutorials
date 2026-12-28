@@ -22,10 +22,6 @@ title: C#에서 텍스트를 굵게 기울임꼴로 만들기 – HTML 스타일
 url: /ko/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 텍스트를 굵은 이탤릭체로 만들기 – HTML 스타일링 빠른 가이드
 
 C# 애플리케이션에서 HTML 파일의 텍스트를 **굵은 이탤릭체** 로 만들어야 했던 적이 있나요? 당신만 그런 것이 아닙니다; 보고서, 이메일, 혹은 동적 웹 스니펫을 생성할 때 흔히 요구되는 작업입니다. 좋은 소식은? Aspose.HTML을 사용하면 몇 줄만으로도 구현할 수 있습니다.
@@ -226,8 +222,3 @@ C#에서 HTML 조작에 대해 더 궁금한 점이 있나요? *load html docume
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

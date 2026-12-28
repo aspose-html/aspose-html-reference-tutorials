@@ -22,10 +22,6 @@ title: 如何使用 Aspose.HTML 查詢 HTML – 完整 Java 指南
 url: /zh-hant/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 查詢 HTML – 完整 Java 指南
 
 有沒有想過在需要從頁面中抽取特定元素時，**如何查詢 HTML**？也許你正在開發爬蟲、測試框架，或只是需要在內部入口網站驗證圖片標籤。依我的經驗，最省事的方式是讓穩健的函式庫來處理繁重工作，而 **Aspose.HTML for Java** 正好符合這個需求。  
@@ -175,8 +171,3 @@ for (int i = 0; i < xpathImages.getLength(); i++) {
 如果你覺得本指南對你有幫助，歡迎分享、留言，或探索其他 Aspose.HTML 主題，如修改 DOM 或渲染成 PDF。祝查詢順利！
 
 ![如何查詢 HTML 範例](/images/aspose-html-query.png "如何查詢 HTML 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

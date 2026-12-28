@@ -37,10 +37,6 @@ title: Guardar HTML en ZIP con Aspose.HTML – guía completa
 url: /es/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar HTML en ZIP con Aspose.HTML – guía completa
 
 Si necesitas **guardar HTML en ZIP** rápidamente, este tutorial te muestra exactamente cómo hacerlo con Aspose.HTML para .NET. Al final de las dos primeras frases entenderás cómo un **custom resource handler** te permite controlar dónde termina cada recurso, permitiéndote **convertir HTML a ZIP**, **guardar HTML como ZIP**, o **crear ZIP a partir de HTML** con solo unas pocas líneas de código.
@@ -251,8 +247,6 @@ Ahora el archivo también contiene `README.txt`, demostrando cómo **create zip 
 
 A continuación se muestra un programa de consola de un solo archivo que puedes copiar, pegar y ejecutar. Incluye todas las piezas discutidas arriba.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -260,8 +254,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo guardar HTML en C# – Guía completa usando un Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Guardar HTML como ZIP – Tutorial completo en C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

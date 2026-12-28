@@ -24,10 +24,6 @@ title: Menghitung Karakter HTML dalam Java – Panduan Lengkap dengan Aspose HTM
 url: /id/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menghitung karakter html di Java – Panduan Lengkap dengan Aspose HTML
 
 Pernah membutuhkan untuk **menghitung karakter html** dalam file yang sangat besar tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat pertama kali mencoba menganalisis konten hasil web‑scraping. Kabar baiknya, dengan Aspose HTML untuk Java Anda dapat melakukannya hanya dalam beberapa baris kode, sekaligus belajar cara *extract text from html*, menjalankan pencarian **case insensitive search java** style, dan **retrieve character index** untuk istilah apa pun yang Anda inginkan.
@@ -165,8 +161,3 @@ Kami baru saja mendemonstrasikan cara **count html characters** di Java mengguna
 Langkah selanjutnya? Coba ganti “Aspose” dengan kata kunci yang diberikan pengguna secara dinamis, atau perpanjang loop untuk mengumpulkan *semua* kecocokan. Anda juga dapat memasukkan jumlah karakter ke dalam dasbor SEO, atau menggunakan indeks untuk menyorot hasil pencarian di UI web.
 
 Jika Anda menyukai panduan ini, lihat topik terkait seperti **getting plain html text without tags**, **streaming large HTML files**, atau **building a simple full‑text search engine with Java**. Selamat coding, dan semoga hitungan karakter Anda selalu tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

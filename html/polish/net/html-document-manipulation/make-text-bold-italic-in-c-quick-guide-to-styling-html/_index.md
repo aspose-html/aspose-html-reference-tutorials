@@ -25,10 +25,6 @@ title: Utwórz tekst pogrubiony i pochylony w C# – Szybki przewodnik po styliz
 url: /pl/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zrób tekst pogrubiony i pochylony w C# – Szybki przewodnik po stylizacji HTML
 
 Kiedykolwiek potrzebowałeś **pogrubić i pochylić tekst** w pliku HTML z aplikacji C#? Nie jesteś sam; to częste zapytanie przy generowaniu raportów, e‑maili czy dynamicznych fragmentów stron. Dobra wiadomość? Możesz to osiągnąć w kilku linijkach przy użyciu Aspose.HTML.
@@ -224,8 +220,3 @@ Masz więcej pytań dotyczących manipulacji HTML w C#? Śmiało zagłębiaj si�
 ---
 
 ![przykład pogrubionego i pochyłego tekstu](image.png "Zrzut ekranu pokazujący akapit wyświetlony pogrubiony i pochylony po zastosowaniu stylu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

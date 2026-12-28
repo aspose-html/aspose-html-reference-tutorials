@@ -21,10 +21,6 @@ title: 如何在 Java 中載入 HTML – 完整指南與 CSS 顏色提取
 url: /zh-hant/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入 HTML – 完整指南與 CSS 顏色提取
 
 有沒有想過 **how to load html** 在 Java 應用程式中，然後提取像文字顏色這樣的樣式？你並不是唯一的。許多開發者在需要讀取 HTML 檔案、遍歷 DOM，並在不開啟瀏覽器的情況下問「我到底看到什麼顏色？」時，常會卡住。  
@@ -183,8 +179,3 @@ A: 當然可以。修改 `firstParagraph.getStyle().setProperty("color", "blue")
 盡情實驗吧——API 足夠彈性，能應付幾乎所有你能想像的靜態分析任務。
 
 **有問題或有趣的使用案例嗎？** 歡迎在下方留言，或在你保存程式碼片段的 GitHub 倉庫開啟 issue。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Rendering ad alta DPI in Java – Cattura screenshot di pagine web con us
 url: /it/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering ad alta DPI – Cattura screenshot di pagine web in Java
 
 Ti è mai servito **high dpi rendering** per uno screenshot di una pagina web ma non sapevi come simulare un display Retina in Java? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando il risultato appare sfocato su monitor ad alta risoluzione, soprattutto quando convertono HTML in un'immagine con Java.  
@@ -235,8 +231,3 @@ Sentiti libero di sperimentare—cambia l'URL, modifica il DPI o cambia i format
 Hai altre domande? Lascia un commento, e buona programmazione!
 
 ![esempio di rendering ad alta dpi](https://example.com/high-dpi-rendering.png "esempio di rendering ad alta dpi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

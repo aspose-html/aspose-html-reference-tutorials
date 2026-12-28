@@ -52,10 +52,6 @@ title: 在 Python 中使用 Aspose.HTML 限制 HTML 處理深度
 url: /zh-hant/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中使用 Aspose.HTML 限制 HTML 處理深度
 
 如果您需要在 Python 中**限制 HTML 處理深度**，Aspose.HTML 提供了一個簡單的方法。控制 CSS 和 JavaScript 處理的深度可防止深層嵌套的資源鏈佔用過多記憶體，這對於大型頁面或伺服器端批次作業尤為重要。
@@ -188,8 +184,3 @@ Processed HTML saved to processed.html
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

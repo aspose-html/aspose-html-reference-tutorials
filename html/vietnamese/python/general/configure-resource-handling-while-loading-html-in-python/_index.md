@@ -33,10 +33,6 @@ title: Cấu hình xử lý tài nguyên khi tải HTML trong Python
 url: /vi/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình xử lý tài nguyên khi tải HTML trong Python
 
 Nếu bạn cần **cấu hình xử lý tài nguyên** cho một quy trình chuyển đổi HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Python bằng cách sử dụng Aspose.HTML. Bạn cũng sẽ học cách **tải một tài liệu HTML trong Python** một cách đáng tin cậy nhất, để mã của bạn chạy an toàn ngay cả khi nguồn chứa nhiều tài nguyên bên ngoài.
@@ -179,8 +175,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách sử dụng tùy chọn tài nguyên với Aspose.HTML cho Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [Cách lưu tài liệu HTML với giới hạn tài nguyên – Hướng dẫn Python đầy đủ](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Cách đặt max_handling_depth trong Aspose.HTML Python – Hướng dẫn đầy đủ](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

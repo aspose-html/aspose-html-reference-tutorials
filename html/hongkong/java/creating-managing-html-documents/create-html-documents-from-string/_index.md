@@ -12,10 +12,6 @@ url: /zh-hant/java/creating-managing-html-documents/create-html-documents-from-s
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 從程式碼建立 HTML 並儲存
 
 ## 簡介
@@ -122,10 +118,3 @@ A: `HTMLDocument` 實作了 `AutoCloseable`，您可以在 try‑with‑resource
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.HTML for Java 23.12（撰寫時的最新版本）  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

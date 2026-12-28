@@ -53,10 +53,6 @@ title: Définir la largeur et la hauteur de l'image lors de la conversion de Wor
 url: /fr/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la largeur et la hauteur d'une image lors de la conversion de Word en PNG – Guide complet
 
 Vous êtes-vous déjà demandé comment **définir la largeur et la hauteur d'une image** tout en **convertissant Word en PNG** ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque l'exportation par défaut donne une image floue ou aux mauvaises dimensions, puis ils passent des heures à chercher une solution qui fonctionne réellement.
@@ -264,14 +260,8 @@ namespace WordToPngDemo
 
 **Exécution :** Compilez le projet, placez un `input.docx` valide au chemin indiqué, puis lancez l’application. Vous devriez obtenir un `output.png` exactement **1024 × 768** pixels, rendu avec des bords lisses.
 
-
 ## Tutoriels associés
 
 - [Comment activer l’antialiasing lors de la conversion de DOCX en PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convertir docx en png – créer une archive zip c# tutoriel](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: docx を PNG にエクスポート – 完全な C# ガイド
 url: /ja/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx を png にエクスポート – 完全 C# ガイド
 
 **docx を png にエクスポート**したいと思ったことはありませんか？どの API 呼び出しを使えば良いか分からないこともあるでしょう。サムネイル、メールプレビュー、アーカイブ用に Word ファイルのクイックスナップショットが必要な開発者は多く、この壁にぶつかっています。  
@@ -233,8 +229,3 @@ class ExportDocxAsPng
 
 *画像例（イラストのみ）:*  
 ![Export docx as png example](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

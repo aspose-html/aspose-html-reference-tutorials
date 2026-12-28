@@ -51,10 +51,6 @@ title: Tải JSON bằng Fetch trong Java – Hướng dẫn toàn diện
 url: /vi/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải JSON bằng Fetch – Hướng Dẫn Java Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi làm sao **load JSON with fetch** mà vẫn ở trong một ứng dụng Java thuần? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần gọi một endpoint REST hiện đại nhưng không muốn kéo vào một thư viện HTTP nặng. Tin tốt là gì? Bạn có thể tận dụng sức mạnh của lớp `HTMLDocument` kiểu trình duyệt, khởi tạo một engine JavaScript, và để `fetch` thực hiện công việc nặng—tất cả đều từ Java.
@@ -278,14 +274,8 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java에서 PDF 페이지 크기 설정 – 완전한 HTML을 PDF로 변�
 url: /ko/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 PDF 페이지 크기 설정 – 완전한 HTML to PDF 가이드
 
 HTML 파일을 Java로 PDF로 변환할 때 **PDF 페이지 크기 설정**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 같은 문제에 직면합니다: 기본 페이지 크기가 브라우저에서 디자인한 레이아웃과 맞지 않아 결과물이 눌리거나 넘쳐 보입니다.
@@ -226,8 +222,3 @@ license.setLicense("Aspose.Total.Java.lic");
 **html file to pdf** 변환에 대해 더 궁금한 점이 있거나 폰트 임베드 방법을 보고 싶다면 댓글을 남겨 주세요. 계속해서 이야기를 나눠요. Happy coding! 
 
 ![Diagram showing the conversion flow with set pdf page size](/images/set-pdf-page-size.png "set pdf page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Załaduj HTML z adresu URL i pobierz ikony witryny – kompletny przewodn
 url: /pl/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie HTML z URL i Pobieranie Ikon Strony – Kompletny Przewodnik
 
 Kiedykolwiek potrzebowałeś **load HTML from URL**, aby pobrać małe logo strony? Nie jesteś sam. Niezależnie od tego, czy tworzysz menedżer zakładek, pulpit SEO, czy po prostu osobisty projekt hobbystyczny, pobieranie ikon stron to mały, ale istotny element układanki.
@@ -204,8 +200,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Ładowanie dokumentów HTML ze strumienia w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

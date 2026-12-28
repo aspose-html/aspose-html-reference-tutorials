@@ -25,10 +25,6 @@ title: Cara Mendapatkan Properti CSS di Java – Membaca Warna Latar Belakang El
 url: /id/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Properti CSS di Java – Membaca Warna Latar Belakang Elemen
 
 Pernah bertanya-tanya **cara mendapatkan properti CSS** dari elemen tertentu saat Anda mem‑parsing file HTML di Java? Mungkin Anda sedang membuat web‑scraper, konverter PDF, atau hanya perlu memverifikasi aturan styling sebelum Anda merilis sebuah halaman. Kabar baiknya, Anda tidak perlu membuka browser atau menulis parser khusus—Aspose.HTML untuk Java melakukan pekerjaan berat untuk Anda.
@@ -250,8 +246,3 @@ Silakan **bereksperimen**—ganti selector `id` dengan selector kelas, atau quer
 Kami telah membahas **cara mendapatkan properti CSS** untuk elemen tertentu, mendemonstrasikan **memuat dokumen html java**, menunjukkan cara **membaca warna latar belakang elemen**, dan bahkan **mengekstrak background-color java** dalam format `rgb` dan hex. Dengan pengetahuan ini, Anda dapat dengan yakin memeriksa gaya, memvalidasi implementasi desain, atau memasukkan nilai CSS ke dalam pipeline pemrosesan downstream.
 
 Ada variasi pada contoh ini? Mungkin Anda perlu mengambil `color` dari paragraf atau `border` dari tombol. Tinggalkan komentar, dan mari teruskan diskusinya. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

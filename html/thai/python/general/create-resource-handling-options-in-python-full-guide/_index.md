@@ -51,10 +51,6 @@ title: สร้างตัวเลือกการจัดการทร�
 url: /th/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตัวเลือกการจัดการทรัพยากรใน Python – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะแ**create resource handling options**สำหรับหน้า HTML ขนาดมหึมาโดยไม่ทำให้หน่วยความจำระเบิดไหม? คุณไม่ได้เป็นคนเดียวที่คิดแบบนั้น. เมื่อคุณป้อนเอกสารขนาดใหญ่เข้าไปในตัวพาร์สเซอร์, ทรัพยากรที่ซ้อนกันเช่น frames, iframes หรือ CSS ที่เชื่อมโยงอาจพุ่งขึ้นอย่างรวดเร็ว.  
@@ -239,8 +235,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [สร้าง HTML จากสตริงใน C# – คู่มือ Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยขั้นตอน](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

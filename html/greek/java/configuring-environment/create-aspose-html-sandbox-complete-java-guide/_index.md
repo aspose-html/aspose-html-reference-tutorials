@@ -50,10 +50,6 @@ title: Πώς να δημιουργήσετε Aspose sandbox java – πλήρη
 url: /el/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Aspose sandbox java – πλήρης οδηγός
 
 Ever needed to **create Aspose HTML sandbox** but weren’t sure how to keep the loaded page isolated from your main JVM? Maybe you’re building a web‑scraper, a testing harness, or just want to experiment with remote pages without risking side‑effects. In this tutorial we’ll walk through exactly that, and we’ll also show you **how to retrieve page title java** from inside the sandbox.  
@@ -254,11 +250,3 @@ A: Ναι. Μετά τη φόρτωση του εγγράφου, καλέστε 
 - [Πώς να χρησιμοποιήσετε Sandbox για Html σε Pdf Java – Οδηγός βήμα προς βήμα](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Ενεργοποίηση εκτέλεσης script σε Java – Πλήρης οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

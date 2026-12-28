@@ -24,10 +24,6 @@ title: Αποθήκευση σελίδας HTML ως PNG σε Java – Πλήρ�
 url: /el/java/conversion-html-to-various-image-formats/save-html-page-as-png-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση σελίδας HTML ως PNG σε Java – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε σελίδα HTML ως PNG** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται ένα γρήγορο στιγμιότυπο μιας ιστοσελίδας για αναφορές, μικρογραφίες ή δοκιμές. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από το **πώς να αποδώσετε HTML σε PNG** χρησιμοποιώντας το Aspose.HTML for Java, και θα σας δείξουμε επίσης πώς να **ορίσετε το μέγεθος του viewport σε Java** ώστε το αποτέλεσμα να φαίνεται ακριβώς όπως το περιμένετε.
@@ -227,8 +223,3 @@ public class SandboxRenderTutorial {
 Μη διστάσετε να τροποποιήσετε τον κώδικα, να μοιραστείτε τα αποτελέσματά σας ή να θέσετε ερωτήσεις στα σχόλια. Καλή απόδοση!  
 
 ![Στιγμιότυπο HTML αποθηκευμένο ως PNG](https://example.com/placeholder.png "παράδειγμα αποθήκευσης html σε png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

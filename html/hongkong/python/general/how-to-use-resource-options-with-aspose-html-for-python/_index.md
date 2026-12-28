@@ -63,10 +63,6 @@ title: 如何在 Aspose.HTML for Python 中使用資源選項
 url: /zh-hant/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中使用資源選項
 
 如果你想了解 **如何使用資源** 處理選項於 Aspose.HTML for Python，本教學提供完整、即時可執行的解決方案。你將學會如何設定 `ResourceHandlingOptions`、限制最大處理深度，並在不耗盡記憶體的情況下載入大型 HTML 頁面。
@@ -239,8 +235,3 @@ Document title: Sample Big Page
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何在 Aspose.HTML for Java 中加入處理器](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Aspose.HTML for Java 的資料處理與串流管理](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

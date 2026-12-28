@@ -24,10 +24,6 @@ title: Geräte‑Pixelverhältnis in Java festlegen – Komplettanleitung
 url: /de/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geräte‑Pixel‑Verhältnis in Java festlegen – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **set device pixel ratio** beim Rendern einer Webseite aus Java? Sie sind nicht allein. Viele Entwickler müssen hoch‑DPI‑Mobile‑Screens emulieren, damit Screenshots scharf aussehen, besonders wenn sie später **save html as image** für Berichte oder Marketing‑Assets verwenden. In diesem Tutorial führen wir Sie durch ein praktisches Beispiel, das genau das tut – und zeigen Ihnen außerdem, wie man **set custom user agent**, **get page title java** und **convert html to png** mit Aspose.HTML verwendet.
@@ -196,8 +192,3 @@ Fühlen Sie sich frei zu experimentieren – ändern Sie das DPR auf 3.0, tausch
 Wenn Ihnen diese Anleitung geholfen hat, erwägen Sie, verwandte Themen wie **PDF generation with Aspose.HTML**, **headless Chrome alternatives** oder **batch rendering of multiple URLs** zu erkunden. Viel Spaß beim Coden, und möge Ihr Screenshot immer messerscharf sein! 
 
 ![Geräte-Pixel-Verhältnis in Java Sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

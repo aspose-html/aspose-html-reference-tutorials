@@ -15,10 +15,6 @@ url: /th/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)
 
 ## บทนำ
@@ -158,10 +154,3 @@ A: ตรวจสอบเอกสาร Aspose.HTML for Java และหน�
 **Last Updated:** 2026-04-23  
 **Tested With:** Aspose.HTML for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

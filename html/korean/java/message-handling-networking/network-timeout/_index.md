@@ -9,13 +9,6 @@ url: /ko/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 타임아웃 설정 방법 – Aspose.HTML for Java에서 네트워크 타임아웃 관리
 
 ## 소개
@@ -132,10 +125,3 @@ A: 테스트용 임시 라이선스를 [여기](https://purchase.aspose.com/temp
 **마지막 업데이트:** 2026-02-23  
 **테스트 환경:** Aspose.HTML for Java 23.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

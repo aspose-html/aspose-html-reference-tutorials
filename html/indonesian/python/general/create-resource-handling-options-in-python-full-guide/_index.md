@@ -54,10 +54,6 @@ title: Buat Opsi Penanganan Sumber Daya di Python – Panduan Lengkap
 url: /id/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Resource handling options di Python – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create resource handling options** untuk halaman HTML yang sangat besar tanpa menghabiskan memori Anda? Anda tidak sendirian. Ketika Anda memberi dokumen raksasa ke parser, sumber daya bersarang seperti frame, iframe, atau CSS yang ditautkan dapat dengan cepat menjadi tidak terkendali.  
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat HTML dari String di C# – Panduan Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Buat sandbox untuk HTML di Java – Panduan Langkah‑per‑Langkah](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose.HTML का उपयोग करके जावा में HT
 url: /hi/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.HTML का उपयोग करके HTML तत्व कैसे बनाएं
 
 यदि आपको जावा एप्लिकेशन में **HTML तत्व बनाना** है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे **एक पैराग्राफ जोड़ें**, उसका टेक्स्ट सेट करें, और **मौजूदा HTML फ़ाइल के बॉडी में तत्व जोड़ें** Aspose.HTML के साथ।  
@@ -176,8 +172,3 @@ public class DomManipulation {
 - [जावा के साथ नया HTML तत्व बनाएं – पूर्ण Aspose.HTML गाइड](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [जावा में बॉडी में चाइल्ड जोड़ें – पूर्ण Aspose.HTML ट्यूटोरियल](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [Aspose.HTML for Java के साथ DOM म्यूटेशन ऑब्ज़र्वर का उपयोग करके बॉडी में तत्व जोड़ें](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

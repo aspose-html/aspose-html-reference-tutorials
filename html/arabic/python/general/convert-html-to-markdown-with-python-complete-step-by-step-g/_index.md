@@ -47,10 +47,6 @@ title: تحويل HTML إلى ماركداون باستخدام بايثون –
 url: /ar/python/general/convert-html-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown باستخدام Python – دليل كامل خطوة بخطوة
 
 هل احتجت يومًا إلى **convert html to markdown** لكنك لم تكن متأكدًا أي مكتبة يمكنها معالجة عنوان URL كامل دون استهلاك الذاكرة؟ لست وحدك. في نظام Python هناك عدد قليل من المحللات، لكن معظمها يواجه صعوبات عندما يحتوي المصدر على أصول متداخلة أو صور عن بُعد.  
@@ -251,8 +247,3 @@ For more details, visit [our documentation](https://example.com/docs).
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

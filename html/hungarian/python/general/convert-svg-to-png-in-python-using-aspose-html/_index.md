@@ -36,10 +36,6 @@ title: SVG konvertálása PNG-re Pythonban az Aspose.HTML használatával
 url: /hu/python/general/convert-svg-to-png-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG konvertálása PNG-re Pythonban az Aspose.HTML használatával
 
 Ha Pythonban szeretnél SVG-t PNG-re konvertálni, ez az útmutató megmutatja, hogyan teheted ezt meg az Aspose.HTML segítségével. Az SVG fájlok PNG képekké konvertálása gyakori igény webes irányítópultok, jelentéskészítő eszközök és asztali segédprogramok számára.
@@ -223,8 +219,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [svg to png java – SVG kép konvertálása Aspose.HTML for Java-val](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

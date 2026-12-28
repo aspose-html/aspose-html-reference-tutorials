@@ -23,10 +23,6 @@ title: Wie man CSS in Java liest – Schritt‑für‑Schritt‑Anleitung
 url: /de/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS in Java auslesen – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man CSS** aus einer HTML‑Datei ausliest, während Sie Java‑Code schreiben? Sie sind nicht allein – Entwickler stoßen häufig an Grenzen, wenn sie sowohl den rohen Stil, den sie geschrieben haben, als auch den endgültigen berechneten Wert nach dem Durchlauf der Kaskade benötigen.  
@@ -221,8 +217,3 @@ All diese Ideen bauen auf den Kernkonzepten auf, die wir behandelt haben: **load
 ---
 
 *Viel Spaß beim Coden! Wenn Sie beim Herausfinden von **how to read css** auf seltsame Probleme gestoßen sind, hinterlassen Sie einen Kommentar unten und wir lösen das gemeinsam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

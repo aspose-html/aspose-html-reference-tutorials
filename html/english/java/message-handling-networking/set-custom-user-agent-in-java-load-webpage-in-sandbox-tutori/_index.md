@@ -22,10 +22,6 @@ title: Set custom user agent in Java – Load webpage in sandbox tutorial
 url: /java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set custom user agent in Java – Load webpage in sandbox
 
 Ever needed to **set custom user agent in Java** but weren’t sure how to make the target site think you’re a mobile browser? You’re not the only one. Many sites serve different HTML or even block requests unless the *User‑Agent* header looks familiar. The good news? With Aspose.HTML you can **set custom user agent** inside a sandbox, load the page, and work with the DOM exactly as if a real device rendered it.
@@ -188,8 +184,3 @@ Next, consider extending the example to extract specific elements (`htmlDoc.getE
 Feel free to experiment with different device strings, screen sizes, or even custom headers. The more you play around, the better you’ll understand how servers react to various agents—a crucial skill for web automation, testing, and data extraction.
 
 Happy coding, and may your requests always be welcomed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Vykreslení HTML do PDF v C# – Kompletní krok‑za‑krokem průvodce
 url: /cs/net/html-extensions-and-conversions/render-html-as-pdf-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení HTML jako PDF v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **render HTML as PDF**, ale nebyli jste si jisti, kterou knihovnu zvolit pro .NET projekt? Nejste v tom sami. V mnoha podnikových aplikacích se setkáte s potřebou **convert HTML to PDF C#** pro faktury, zprávy nebo marketingové brožury – v podstatě kdykoli chcete tisknutelnou verzi webové stránky.
@@ -301,8 +297,3 @@ Máte otázky nebo jste narazili na problém? Zanechte komentář níže a pojď
 - [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

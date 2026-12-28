@@ -56,10 +56,6 @@ title: Comment limiter la récursion dans le traitement HTML – Guide complet
 url: /fr/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter la récursion dans le traitement HTML – Guide complet
 
 Vous vous êtes déjà demandé **comment limiter la récursion** lorsque vous analysez un fichier HTML massif ? Il y a de fortes chances que vous ayez rencontré une erreur de débordement de pile ou que votre script se bloque indéfiniment parce qu’une ressource continue d’en charger d’autres. En bref, une profondeur de récursion incontrôlée peut transformer une simple transformation en cauchemar.  
@@ -254,8 +250,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีแปลง HTML เป็น PNG ด้วย Aspose – �
 url: /th/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแปลง html** โดยตรงเป็นไฟล์ PNG ที่คมชัดหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากมักติดขัดเมื่อจำเป็นต้องได้ภาพสแนปช็อตที่พิกเซล‑เพอร์เฟ็กต์ของหน้าเว็บสำหรับอีเมล รายงาน หรือรูปย่อ ข่าวดีคือ ด้วย Aspose.HTML คุณสามารถ **convert html to png**, render html as image, และแม้กระทั่งปรับแต่งการตั้งค่าเพื่อ **how to improve png** คุณภาพ—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -200,8 +196,3 @@ Converter.ConvertHTML(stream, destinationPngPath, pngDevice);
 ขอให้การเรนเดอร์เป็นไปอย่างราบรื่น และ PNG ของคุณเต็มไปด้วยพิกเซล‑เพอร์เฟ็กต์! 
 
 ![How to render html as PNG example](/images/render-html-to-png.png "How to render html as PNG example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

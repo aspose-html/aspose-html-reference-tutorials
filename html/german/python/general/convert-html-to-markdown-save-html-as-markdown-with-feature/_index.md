@@ -48,10 +48,6 @@ title: HTML in Markdown konvertieren – HTML als Markdown speichern mit Feature
 url: /de/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Markdown konvertieren – HTML als Markdown speichern mit Feature‑Filterung
 
 Haben Sie sich schon einmal gefragt, wie man **HTML in Markdown konvertiert**, ohne jedes einzelne Tag mitzunehmen? Sie sind nicht allein. Viele Entwickler benötigen eine saubere, leichte Markdown‑Version einer Webseite – vielleicht für statische Seitengeneratoren, Dokumentations‑Pipelines oder schnelles Notieren. Die gute Nachricht? Mit ein paar Code‑Zeilen können Sie **HTML als markdown speichern**, indem Sie genau die Elemente auswählen, die Sie benötigen.
@@ -232,8 +228,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: تكرار NodeList في جافا – قراءة HTML والحصول عل
 url: /ar/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار NodeList Java – قراءة HTML والحصول على src للصورة
 
 هل احتجت يومًا إلى **iterate nodelist java** لسحب عناوين URL للصور من صفحة HTML؟ لست وحدك—العديد من مطوري Java يواجهون هذه العقبة بالضبط عندما يحاولون استخراج أو معالجة محتوى الويب. الخبر السار؟ ببضع أسطر من كود Aspose.HTML يمكنك تحميل مستند HTML، تحليله، واستخراج كل سمة `src` للعنصر `<img>` بسرعة.
@@ -218,8 +214,3 @@ htmlDoc.getOptions().setEnableCss(false);
 جرّبه—استبدل استعلام XPath بـ `//a/@href` إذا كنت تحتاج إلى الروابط، أو غيّر مسار الملف للإشارة إلى صفحة ويب حية (فقط تذكر جلب HTML أولًا). النمط يبقى نفسه، والاحتمالات لا حصر لها تقريبًا.
 
 إذا واجهت أي مشاكل أو لديك أفكار لتوسيع هذا الدرس، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتكرار تلك الـ NodeLists!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

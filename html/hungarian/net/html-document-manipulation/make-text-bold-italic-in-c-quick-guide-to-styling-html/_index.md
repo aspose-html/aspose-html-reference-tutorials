@@ -25,10 +25,6 @@ title: Szöveg félkövér és dőlt formázása C#-ban – Gyors útmutató a H
 url: /hu/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg félkövér dőlt formázása C#-ban – Gyors útmutató a HTML stílusozásához
 
 Valaha is szükséged volt **szöveg félkövér dőlt** formázására egy HTML fájlban C# alkalmazásból? Nem vagy egyedül; ez gyakori kérés jelentések, e‑mailek vagy dinamikus webes kódrészletek generálásakor. A jó hír? Néhány sor kóddal megvalósítható az Aspose.HTML használatával.
@@ -227,8 +223,3 @@ Innen tovább kísérletezhetsz más stíluslehetőségekkel, több csomópont f
 Van még kérdésed a HTML manipulációval C#‑ban? Nyugodtan böngészd a kapcsolódó témákat, mint a *load html document c#*, *use GetElementsByTagName* vagy *set font style programmatically* a mélyebb elmélyüléshez. Boldog kódolást!
 
 ![szöveg félkövér dőlt példa](image.png "Képernyőkép, amely egy félkövér és dőlt stílusra formázott bekezdést mutat a stílus alkalmazása után")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

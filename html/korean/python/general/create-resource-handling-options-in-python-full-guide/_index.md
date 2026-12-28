@@ -51,10 +51,6 @@ title: Python에서 리소스 처리 옵션 만들기 – 전체 가이드
 url: /ko/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 리소스 처리 옵션 만들기 – 전체 가이드
 
 거대한 HTML 페이지에 대해 메모리를 초과하지 않으면서 **리소스 처리 옵션을 만들** 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 거대한 문서를 파서에 넣으면 프레임, iframe, 연결된 CSS와 같은 중첩된 리소스가 금방 제어 불가능해질 수 있습니다.  
@@ -239,8 +235,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

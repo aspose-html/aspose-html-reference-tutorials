@@ -51,10 +51,6 @@ title: Hướng dẫn đầy đủ về việc chạy JavaScript trong Java vớ
 url: /vi/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy JavaScript trong Java với hướng dẫn đầy đủ Aspose.HTML
 
 Nếu bạn cần **chạy JavaScript trong Java** khi xử lý HTML trên máy chủ, Aspose.HTML cung cấp cho bạn một engine nhẹ có thể thực thi các script mà không cần khởi chạy trình duyệt đầy đủ. Trong hướng dẫn này, bạn sẽ học cách tải một tệp HTML, bật engine scripting, và sau đó đọc giá trị đã tính toán từ một phần tử theo ID của nó. Khi kết thúc, bạn sẽ có thể **chạy JavaScript trong Java**, **đọc phần tử theo ID**, và **lấy nội dung văn bản bên trong phần tử** chỉ trong vài dòng mã.
@@ -234,11 +230,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Bật thực thi script trong Java – Hướng dẫn đầy đủ Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Cách bật Javascript trong Aspose Html – Load Html lấy văn bản](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Cách Sandbox Javascript – Hướng dẫn đầy đủ Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

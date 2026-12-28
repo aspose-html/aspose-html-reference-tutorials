@@ -24,10 +24,6 @@ title: Giải phóng khóa tự động trong Java – Hướng dẫn chỉnh s�
 url: /vi/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khóa tự động giải phóng trong Java – Hướng dẫn chỉnh sửa HTML an toàn đa luồng
 
 Bạn đã bao giờ cần **khóa tự động giải phóng** khi đang xử lý nhiều luồng cùng truy cập một tệp HTML? Đó là một vấn đề phổ biến—code của bạn dễ dàng “đụng nhau”, gây ra markup bị hỏng hoặc các ngoại lệ ngẫu nhiên. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **load an HTML document Java**, **create an HTML element Java**, và **append a paragraph to HTML** một cách an toàn, đồng thời **run multiple threads java** mà không cần mở khóa thủ công.
@@ -195,8 +191,3 @@ Chúng ta bắt đầu bằng **load html document java**, sau đó trình bày 
 - Khám phá API thao tác CSS của Aspose.HTML để tạo kiểu cho các đoạn văn bạn vừa thêm.
 
 Bạn có thể để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cách bạn đã áp dụng mẫu này trong dự án của mình. Chúc bạn threading vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

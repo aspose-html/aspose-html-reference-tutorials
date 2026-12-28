@@ -22,10 +22,6 @@ title: HTML에서 PNG 만들기 – 완전 C# 가이드
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PNG 만들기 – 완전 C# 가이드
 
 HTML에서 **PNG 만들기**가 필요했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적 있나요? 당신만 그런 것이 아닙니다. 이메일 썸네일, 보고서 스냅샷, PDF 미리보기와 같은 웹‑to‑데스크톱 시나리오에서는 HTML 페이지를 PNG 이미지로 변환하는 일이 흔하지만, 생각보다 까다로운 작업입니다.  
@@ -190,8 +186,3 @@ A: Remote fonts are downloaded automatically if you have internet access. For of
 * `ImageDevice` 방식을 활용해 갤러리 뷰용 썸네일 생성.
 
 궁금한 점이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, HTML을 아름다운 PNG로 변환하는 재미를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

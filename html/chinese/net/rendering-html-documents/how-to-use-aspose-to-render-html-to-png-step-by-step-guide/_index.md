@@ -22,10 +22,6 @@ title: 如何使用 Aspose 将 HTML 渲染为 PNG——一步一步指南
 url: /zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose 将 HTML 渲染为 PNG
 
 是否曾想过 **如何使用 Aspose** 将一小段 HTML 转换为清晰的 PNG 文件？你并不是唯一的遇到此问题的人。许多开发者在需要在 Linux 服务器或 CI 流水线中 *render HTML to PNG* 时会卡住，最终只能自己重新实现一遍。
@@ -193,8 +189,3 @@ for (int y = 0; y < totalHeight; y += pageHeight)
 - 在 `Bitmap` 上渲染并保存为 PNG（或其他所需格式）。  
 
 接下来，你可以尝试更高的 DPI 设置、多页渲染，甚至将 PNG 流入 PDF 生成器，实现完整文档工作流。Aspose.HTML 的灵活性让你可以构建缩略图服务、报表生成器或无头截图工具——想象力才是唯一的限制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

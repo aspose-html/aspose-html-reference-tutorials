@@ -22,10 +22,6 @@ title: 從 HTML 產生 PNG – 完整 C# 指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG – 完整 C# 指南
 
 曾經需要 **create PNG from HTML** 但不確定該選擇哪個函式庫嗎？你並不孤單。在許多 web‑to‑desktop 的情境下——例如電子郵件縮圖、報告快照或 PDF 預覽——將 HTML 頁面轉換為 PNG 圖像是一項常見卻相當棘手的工作。  
@@ -185,8 +181,3 @@ A: 若有網路連線，遠端字型會自動下載。離線情況下，請使�
 * 使用 `ImageDevice` 方法為相簿檢視產生縮圖。
 
 如果有任何不清楚的地方，歡迎在下方留言。祝程式開發愉快，盡情將 HTML 轉換成精美的 PNG！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

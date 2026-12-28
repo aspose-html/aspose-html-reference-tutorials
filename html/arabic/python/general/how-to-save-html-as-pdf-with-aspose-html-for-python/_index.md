@@ -56,10 +56,6 @@ title: كيفية حفظ HTML كملف PDF باستخدام Aspose.HTML للبا
 url: /ar/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML كملف PDF باستخدام Aspose.HTML للغة Python
 
 إذا كنت بحاجة إلى **حفظ HTML كملف PDF** دون تثبيت متصفح ثقيل، فإن Aspose.HTML للغة Python يوفر حلاً خفيف الوزن على الخادم. سواء كان ملف المصدر صفحة ويب بسيطة أو مستندًا ضخمًا متعدد الميجابايت، يمكنك تحويله إلى PDF ببضع أسطر من الشيفرة مع التحكم في استهلاك الذاكرة.
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للغة Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

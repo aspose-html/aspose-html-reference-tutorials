@@ -61,10 +61,6 @@ title: Comment améliorer la clarté du texte dans Aspose.HTML avec le hinting
 url: /fr/net/rendering-html-documents/how-to-improve-text-clarity-in-aspose-html-with-hinting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer la clarté du texte dans Aspose.HTML avec le hinting
 
 Si vous devez améliorer la clarté du texte lors du rendu HTML avec Aspose.HTML, ce guide vous présente une solution complète. En activant le hinting, vous obtenez des glyphes plus nets, en particulier sur les plateformes non‑Windows où le rendu par défaut peut apparaître flou.
@@ -287,8 +283,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Créer un document HTML avec du texte stylisé et l’exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

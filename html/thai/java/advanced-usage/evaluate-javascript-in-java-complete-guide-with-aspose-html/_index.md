@@ -21,10 +21,6 @@ title: ประเมิน JavaScript ใน Java – คู่มือฉบ
 url: /th/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ประเมิน JavaScript ใน Java – คู่มือฉบับสมบูรณ์กับ Aspose.HTML
 
 เคยต้องการ **evaluate JavaScript in Java** แต่ไม่แน่ใจว่า API ตัวไหนจะเชื่อมต่อได้? คุณไม่ได้อยู่คนเดียว; นักพัฒนา Java จำนวนมากเจออุปสรรคนี้เมื่อต้องการจัดการ HTML หรือรันตรรกะฝั่งไคลเอนต์บนเซิร์ฟเวอร์ ข่าวดีคือ Aspose.HTML มอบสคริปต์เอนจินที่ให้คุณ **run JavaScript from Java**, แก้ไข DOM, และเรียกฟังก์ชัน—ทั้งหมดโดยไม่ต้องใช้เบราว์เซอร์.
@@ -204,8 +200,3 @@ Body text: Hello
 ลองทดลองได้—เปลี่ยนฟังก์ชัน `add` เป็นสิ่งที่ซับซ้อนกว่า, หรือส่งสตริง JSON เข้าไปในสคริปต์และแปลงกลับใน Java. ความเป็นไปได้นั้นเปิดกว้างเท่ากับคอนโซลของเบราว์เซอร์, แต่มีความปลอดภัยและประสิทธิภาพของกระบวนการ Java ฝั่งเซิร์ฟเวอร์.
 
 มีคำถามหรือเจออุปสรรค? ทิ้งคอมเมนต์ไว้, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

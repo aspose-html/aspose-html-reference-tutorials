@@ -24,10 +24,6 @@ title: HTML dokumentum létrehozása és zip-be mentése – Teljes C# útmutat�
 url: /hu/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása és mentése ZIP-be – Teljes C# útmutató
 
 Volt már szükséged arra, hogy **html dokumentumot** hozz létre menet közben, és egy ZIP fájlba csomagold a szállításhoz? Lehet, hogy egy jelentéskészítő szolgáltatást építesz, amely egy önálló HTML csomagot ad ki, vagy egyszerűen csak egy generált oldalt szeretnél archiválni a képekkel, CSS‑sel és betűtípusokkal együtt. Bármelyik esetben a megfelelő helyen vagy.
@@ -216,8 +212,3 @@ Most már tudod, hogyan **create html document**, **convert html to zip**, és *
 Készen állsz a következő lépésre? Próbáld megcserélni az üres `MemoryStream`‑et valódi képekre, húzz CSS‑t egy CDN‑ről, vagy akár betűtípusokat is ágyazz be. Ugyanez a minta működik nagyobb jelentések, e‑mail sablonok vagy bármely olyan esetben, ahol egy önálló HTML csomag értékes.
 
 Boldog kódolást, és legyenek a ZIP‑jeid mindig rendezettek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

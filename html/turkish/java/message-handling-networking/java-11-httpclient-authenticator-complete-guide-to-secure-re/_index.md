@@ -25,10 +25,6 @@ title: java 11 httpclient kimlik doğrulayıcısı – Güvenli İstekler için 
 url: /tr/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – Güvenli İstekler İçin Tam Kılavuz
 
 Korunan bir API'den veri çekmek için **java 11 httpclient authenticator**'a ihtiyaç duydunuz mu? Yalnız değilsiniz. Birçok geliştirici, basit bir GET isteğinin sunucunun Basic Auth beklemesi nedeniyle 401 hatası vermesiyle karşılaşıyor. Bu öğreticide, Java 11 ile gelen modern `HttpClient` kullanarak **how to set basic auth java**'yı nasıl yapılandıracağınızı gösterecek ve bunu Aspose.HTML ile birleştirerek uzaktaki HTML belgelerini zahmetsizce yükleyebileceksiniz.
@@ -221,8 +217,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 - OAuth‑korumalı uç noktalar için token yenileme mantığını uygulama.
 
 Deneyin, kimlik bilgilerini ayarlayın ve Java 11 kodunuzun güvenli servislerle ne kadar sorunsuz iletişim kurabildiğini görün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

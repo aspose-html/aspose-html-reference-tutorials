@@ -64,10 +64,6 @@ title: Získání vypočteného stylu v Javě – Ladění CSS Grid pomocí Aspo
 url: /cs/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vypočteného stylu v Javě – Ladění CSS Grid s Aspose.HTML
 
 Už jste někdy potřebovali **získat vypočtený styl** elementu CSS Grid při ladění rozvržení? Je to častý problém – zejména když nástroje vývojáře v prohlížeči nestačí pro automatizované kontroly. V tomto tutoriálu vás provedeme načtením HTML dokumentu, získáním elementu podle jeho ID a nakonec zobrazením čar mřížky, mezer a pozic přímo ve vaší konzoli.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

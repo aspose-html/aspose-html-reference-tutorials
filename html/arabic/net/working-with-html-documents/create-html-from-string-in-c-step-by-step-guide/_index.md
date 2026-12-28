@@ -22,10 +22,6 @@ title: إنشاء HTML من سلسلة في C# – دليل خطوة بخطوة
 url: /ar/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من سلسلة في C# – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء HTML من سلسلة** في تطبيق .NET ولم تكن متأكدًا من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين هذه العقبة عندما يرغبون في توليد صفحات ديناميكية، أو محتوى رسائل بريد إلكتروني، أو علامات جاهزة للتحويل إلى PDF في الوقت الفعلي. الخبر السار؟ باستخدام Aspose.HTML يمكنك تحويل سلسلة نصية خام إلى مستند HTML كامل، وتحديد بالضبط كيف يتم حفظه، وحتى توجيه النتيجة مباشرة إلى تدفق الذاكرة. في هذا الدرس سنستعرض العملية بالكامل—**كيفية حفظ HTML**، **تحويل HTML إلى تدفق**، وربط **معالج موارد مخصص** باستخدام `HtmlSaveOptions`.
@@ -215,8 +211,3 @@ Console.WriteLine($"HTML saved to {outputPath}");
 ### TL;DR
 
 أنت الآن تعرف كيف **تنشئ HTML من سلسلة** في C#، وتتحكم في **كيفية حفظ HTML**، و**تحول HTML إلى تدفق**، وتدمج **معالج موارد مخصص** عبر `Aspose.HtmlSaving.HtmlSaveOptions`. الكود جاهز للتنفيذ، والشروحات تغطي الـ *ماذا* والـ *لماذا*، ولديك نصائح لحالات الاستخدام الواقعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

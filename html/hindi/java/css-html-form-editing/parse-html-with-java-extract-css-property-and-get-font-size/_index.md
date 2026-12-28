@@ -26,10 +26,6 @@ title: 'जावा के साथ HTML पार्स करें: CSS प
 url: /hi/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse HTML with Java – Complete Guide to Extract CSS Property and Get Font Size
 
 क्या आपने कभी सोचा है कि **parse HTML with Java** कैसे किया जाए और किसी एलिमेंट की सटीक स्टाइलिंग निकाली जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब दिक्कत होती है जब उन्हें मार्कअप से सीधे पैराग्राफ का रंग या फ़ॉन्ट‑साइज़ पढ़ना होता है, ख़ासकर जब पेज बाहरी स्टाइलशीट्स या इनलाइन नियमों का उपयोग करता है।
@@ -264,8 +260,3 @@ A: प्रत्येक `HtmlDocument` इंस्टेंस अलग �
 ## Conclusion
 
 हमने एक पूर्ण, रन‑टाइम उदाहरण के माध्यम से दिखाया कि कैसे **parse HTML with Java** किया जाता है, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

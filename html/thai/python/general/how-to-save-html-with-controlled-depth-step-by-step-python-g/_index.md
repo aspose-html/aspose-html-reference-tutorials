@@ -27,10 +27,6 @@ title: วิธีบันทึก HTML ด้วยความลึกท�
 url: /th/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ด้วยความลึกที่ควบคุม – คู่มือ Python ทีละขั้นตอน
 
 การบันทึก html อาจรู้สึกยากเมื่อคุณต้องจัดการกับหน้าเว็บขนาดใหญ่ที่ดึงรูปภาพ, สคริปต์, และไฟล์สไตล์ชีตหลายสิบไฟล์ ในบทแนะนำนี้เราจะพาคุณผ่านการโหลดเอกสาร HTML, การกำหนดค่าการจัดการทรัพยากร, และ **วิธีจำกัดความลึก** เพื่อให้กระบวนการไม่กลายเป็นการเรียกซ้ำไม่มีที่สิ้นสุด
@@ -240,8 +236,3 @@ Happy coding!
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

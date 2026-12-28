@@ -46,10 +46,6 @@ title: Как sandbox JavaScript – Полное руководство по As
 url: /ru/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изолировать JavaScript – полное руководство Aspose.HTML
 
 Когда‑то задавались вопросом **как изолировать JavaScript**, чтобы вредоносные скрипты не могли пробить дыры в вашей системе? Вы не одиноки. Во многих конвейерах веб‑автоматизации или обработки HTML необходимо позволить странице выполнять свои скрипты, но при этом удерживать их в рамках — без сетевых запросов, бесконечных циклов и неожиданного изменения размеров экрана. Это руководство показывает, как именно это сделать, и также отвечает на связанный вопрос **как выполнить JavaScript в песочнице** с использованием библиотеки Aspose.HTML для Java.
@@ -251,9 +247,3 @@ sandbox.setExecutionTimeout(5000); // миллисекунды
 - [Создать песочницу для HTML в Java пошаговое руководство](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Включить выполнение скриптов в Java полное руководство Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Как выполнить JavaScript в Java полное руководство](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

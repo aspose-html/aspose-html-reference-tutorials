@@ -7,10 +7,6 @@ weight: 11
 url: /tr/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.HTML'de Kimlik Bilgisi İşleyicisini Kullanma
 
 ## giriiş
@@ -98,9 +94,3 @@ Java için Aspose.HTML, Java uygulamalarında HTML dosyalarını düzenlemek ve 
  Kesinlikle! Topluluktan destek alabilir ve onlarla etkileşime girebilirsiniz[Aspose forumları](https://forum.aspose.com/c/html/29).
 ###  Amacı nedir?`setPreAuthenticate(true)` method?  
 Bu yöntem, kimlik bilgilerinin kullanıcıya sorulmadan kimlik doğrulaması için istek başlığında otomatik olarak kullanılmasını sağlar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

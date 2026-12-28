@@ -24,10 +24,6 @@ title: Создание HTML из строки в C# – пошаговое р�
 url: /ru/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML из строки в C# – пошаговое руководство
 
 Когда‑то вам нужно **создать HTML из строки** в .NET‑приложении, но вы не знаете, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда нужно генерировать динамические страницы, тела писем или разметку, готовую к PDF‑генерации «на лету». Хорошая новость: с Aspose.HTML вы можете превратить сырую строку в полноценный HTML‑документ, точно определить, как его сохранять, и даже направить результат сразу в поток памяти. В этом руководстве мы пройдем весь процесс — **как сохранить HTML**, **как преобразовать HTML в поток**, и как подключить **пользовательский обработчик ресурсов** с помощью `HtmlSaveOptions`.
@@ -217,8 +213,3 @@ Console.WriteLine($"HTML saved to {outputPath}");
 ### TL;DR
 
 Теперь вы знаете, как **создать HTML из строки** в C#, управлять **как сохранять HTML**, **преобразовать HTML в поток**, и подключить **пользовательский обработчик ресурсов** через `Aspose.HtmlSaving.HtmlSaveOptions`. Код полностью готов к запуску, объяснения охватывают как *что*, так и *почему*, а также содержат советы по реальным краевым случаям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

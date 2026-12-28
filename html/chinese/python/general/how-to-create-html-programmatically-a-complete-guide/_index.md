@@ -32,10 +32,6 @@ title: 如何以编程方式创建HTML——完整指南
 url: /zh/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何以编程方式创建 HTML – 完整指南
 
 如果你需要 **how to create html** 从零开始，本教程将为你展示完整过程。你还将学习 **how to add body**、**how to insert paragraph**、**how to set text**，以及使用 Python 标准库 **how to append child** 元素的方式。阅读完本指南后，你将拥有一个完整的 HTML 文档，能够保存到磁盘或嵌入到网页响应中。
@@ -187,7 +183,6 @@ if __name__ == '__main__':
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中尝试不同实现方式。
@@ -195,8 +190,3 @@ if __name__ == '__main__':
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

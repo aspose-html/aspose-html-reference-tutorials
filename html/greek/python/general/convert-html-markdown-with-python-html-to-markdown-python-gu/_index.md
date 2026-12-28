@@ -48,10 +48,6 @@ title: 'Μετατροπή HTML markdown με Python: οδηγός Python για
 url: /el/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή html markdown με Python: οδηγός html σε markdown με Python
 
 Αν χρειάζεστε να **convert html markdown**, αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML for Python. Θα δείτε πώς να φορτώσετε ένα αρχείο HTML, να διαμορφώσετε τον markdown formatter και να αποθηκεύσετε το αποτέλεσμα ως ένα καθαρό έγγραφο Markdown. Στο τέλος, θα μπορείτε να μετατρέψετε οποιοδήποτε *html file to markdown* με μια μόνο γραμμή κώδικα.
@@ -240,8 +236,3 @@ This is an example paragraph rendered from HTML.
 - [Μετατροπή HTML σε Markdown με Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

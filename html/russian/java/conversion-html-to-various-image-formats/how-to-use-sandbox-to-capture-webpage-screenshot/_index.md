@@ -24,10 +24,6 @@ title: Как использовать Sandbox для захвата скрин�
 url: /ru/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Sandbox для создания скриншота веб‑страницы
 
 Создание скриншота веб‑страницы в sandbox — частая задача, когда нужен пиксель‑точный предварительный просмотр адаптивной страницы. В этом руководстве мы также покажем, как **сохранить HTML как PNG** с помощью Aspose.HTML for Java, охватывая всё от *преобразования html в изображение* до *преобразования html в png* в одном воспроизводимом примере.
@@ -197,8 +193,3 @@ public class SandboxResponsiveExample {
 **Что дальше?** Попробуйте заменить вывод PNG на PDF, поэкспериментировать с различными коэффициентами `devicePixelRatio`, чтобы имитировать Retina‑дисплеи, или автоматизировать пакетную обработку десятков URL. Тот же приём sandbox можно также использовать для **преобразования html в png** в CI‑конвейерах, визуальном регрессионном тестировании или генерации миниатюр для системы управления контентом.
 
 Не стесняйтесь оставлять комментарии, если возникнут проблемы, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

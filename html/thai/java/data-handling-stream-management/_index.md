@@ -7,10 +7,6 @@ weight: 22
 url: /th/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อมูลและการจัดการสตรีมใน Aspose.HTML สำหรับ Java
 
 ## การแนะนำ
@@ -29,10 +25,3 @@ url: /th/java/data-handling-stream-management/
 
 ### [java fixed thread pool: นับรูปภาพในไฟล์แบบขนาน](./java-fixed-thread-pool-count-images-in-parallel-files/)
 ใช้ java fixed thread pool เพื่อประมวลผลและนับจำนวนรูปภาพในหลายไฟล์พร้อมกันอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

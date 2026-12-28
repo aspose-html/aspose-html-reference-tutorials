@@ -42,10 +42,6 @@ title: 如何在 Java 中將 HTML 模板轉換為結果檔案
 url: /zh-hant/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 HTML 模板轉換為結果檔案
 
 如果您需要**將 HTML 模板 轉換**為最終的 HTML 檔案，本指南將教您如何操作。我們將示範如何載入 JSON 資料來源、將其附加至模板，並使用幾行 Java 程式碼**從模板產生 HTML**。
@@ -282,8 +278,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [使用 Java 建立 HTML 文件 – 取得 JSON 並產生內容](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [如何使用 Java 將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

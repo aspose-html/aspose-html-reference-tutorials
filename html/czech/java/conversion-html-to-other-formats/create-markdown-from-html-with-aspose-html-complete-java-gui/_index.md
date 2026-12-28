@@ -23,10 +23,6 @@ title: Vytvořte Markdown z HTML pomocí Aspose.HTML – Kompletní průvodce pr
 url: /cs/java/conversion-html-to-other-formats/create-markdown-from-html-with-aspose-html-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Markdownu z HTML – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **vytvořit markdown z html**, ale nebyli jste si jisti, která knihovna zvládne těžkou práci? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží automatizovat pipeline dokumentace nebo migrovat starý webový obsah na platformy přátelské k markdownu.  
@@ -185,8 +181,3 @@ Právě jsme vám ukázali, jak **vytvořit markdown z html** pomocí Aspose.HTM
 Jste připraveni na další krok? Zkuste propojit tento konvertor se statickým generátorem stránek, nebo experimentujte s dávkovým zpracováním pro migraci celé dokumentační stránky. Můžete také prozkoumat příznaky `MarkdownSaveOptions` pro jemné doladění tabulek, bloků kódu a poznámek pod čarou.
 
 Pokud se vám tento průvodce líbil, neváhejte jej sdílet, dát hvězdičku repozitáři Aspose.HTML nebo zanechat komentář s vlastními tipy. Šťastné kódování a užívejte si jednoduchost převodu HTML na čistý markdown!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

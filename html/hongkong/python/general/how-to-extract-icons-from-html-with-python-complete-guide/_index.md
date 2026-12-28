@@ -43,10 +43,6 @@ title: 如何使用 Python 從 HTML 中提取圖示 – 完整指南
 url: /zh-hant/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 從 HTML 中提取圖示 – 完整指南
 
 有沒有想過 **如何從網頁中提取圖示** 而不需要開啟瀏覽器？也許你正在建立網站目錄、SEO 稽核工具，或只是對在分頁中出現的微小 favicon 好奇。好消息是，你只需幾行 Python 代碼即可完成——不需要 Selenium、也不需要無頭 Chrome，只要一個純文字的 HTML 檔案。
@@ -244,8 +240,3 @@ A: 完全可以。將讀取檔案的步驟改為 `requests.get(page_url).text`�
 - [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中將 HTML 文件儲存為檔案](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Aspose.HTML for Python ile HTML Kaynak Derinliğini Sınırlama – Tam K
 url: /tr/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python ile HTML Kaynak Derinliğini Sınırlama – Tam Kılavuz
 
 Python'da web sayfalarını dönüştürürken veya işlerken **HTML kaynak derinliğini sınırlamanın** nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Görseller, betikler veya stiller gibi dış varlıklar, aslında ihtiyaç duyduklarından çok daha derin bir şekilde zincirlenerek daha yavaş derlemelere ve şişirilmiş çıktılara neden oluyor.  
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Aspose.HTML for Java'da Mesaj İşleme ve Ağ Bağlantısı](/html/english/java/message-handling-networking/)
 - [Aspose.HTML for Java'da Veri İşleme ve Akış Yönetimi](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

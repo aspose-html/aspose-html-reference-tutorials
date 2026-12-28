@@ -23,10 +23,6 @@ title: cách sử dụng aspose để chuyển đổi SVG sang WebP – Hướng
 url: /vi/java/conversion-html-to-various-image-formats/how-to-use-aspose-to-convert-svg-to-webp-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng aspose để chuyển đổi SVG sang WebP – Hướng dẫn Java
 
 Bạn đã bao giờ tự hỏi **cách sử dụng aspose** để biến đồ họa vector thành các ảnh WebP hiện đại chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **chuyển đổi SVG sang WebP** một cách nhanh chóng, đặc biệt trong các pipeline tự động. Tin tốt là gì? Aspose.HTML cung cấp cho bạn một API chỉ cần một dòng để thực hiện công việc nặng, vì vậy bạn có thể **lưu SVG dưới dạng WebP** mà không phải loay hoay với các codec ảnh cấp thấp.
@@ -207,8 +203,3 @@ Hãy thử nghiệm: thay đổi mức chất lượng, nhúng chuyển đổi v
 Chúc bạn lập trình vui vẻ, và tận hưởng những hình ảnh nhỏ hơn, nhanh hơn mà bạn sẽ cung cấp ngay bây giờ!
 
 ![cách sử dụng luồng chuyển đổi aspose](https://example.com/images/aspose-conversion-flow.png "cách sử dụng luồng chuyển đổi aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

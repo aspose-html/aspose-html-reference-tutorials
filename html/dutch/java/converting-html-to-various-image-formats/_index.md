@@ -15,10 +15,6 @@ url: /nl/java/converting-html-to-various-image-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak png van html en converteer HTML naar BMP, GIF, JPG
 
 Als je **png van html wilt maken** of andere rasterafbeeldingen zoals BMP, GIF of JPG wilt genereren, ben je hier op de juiste plek. Deze gids leidt je stap‑voor‑stap door het omzetten van HTML‑documenten naar hoogwaardige afbeeldingsbestanden met Aspose.HTML for Java, en legt uit waarom je dit zou willen doen, wat je van tevoren nodig hebt en hoe je elke conversiestap uitvoert.
@@ -105,10 +101,3 @@ A: Een eeuwigdurende licentie met optionele ondersteuningscontracten. Een gratis
 **Auteur:** Aspose  
 ### [HTML naar afbeelding tutorial – Converteer HTML-bestanden naar PNG & JPEG met Java](./html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/)
 Leer hoe u HTML-bestanden naar PNG en JPEG converteert met Aspose.HTML voor Java. Volg onze eenvoudige stap‑voor‑stap handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

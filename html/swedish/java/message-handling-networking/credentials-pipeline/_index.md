@@ -75,10 +75,6 @@ url: /sv/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hanterar autentiseringsuppgifter i Aspose.HTML för Java
 
 ## Introduktion
@@ -197,11 +193,3 @@ Du vet nu **hur man hanterar autentiseringsuppgifter** i Aspose.HTML för Java m
 - [Load HTML Documents with Credentials in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

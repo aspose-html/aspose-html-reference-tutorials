@@ -73,10 +73,6 @@ title: Đọc tệp tài nguyên nhúng trong Python – Hướng dẫn đầy �
 url: /vi/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tệp Tài Nguyên Nhúng trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **đọc tệp tài nguyên nhúng** trong Python nhưng không chắc nên dùng module nào không? Bạn không phải là người duy nhất. Dù bạn đang đóng gói một giấy phép, một hình ảnh, hay một tệp dữ liệu nhỏ trong wheel của mình, việc trích xuất tài nguyên đó tại thời gian chạy có thể giống như giải một câu đố.  
@@ -313,8 +309,3 @@ Có thêm câu hỏi về tài nguyên nhúng hoặc giấy phép? Hãy để l�
 - [Áp Dụng Giấy Phép Được Định Mức trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Tải Tài Liệu HTML từ Tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

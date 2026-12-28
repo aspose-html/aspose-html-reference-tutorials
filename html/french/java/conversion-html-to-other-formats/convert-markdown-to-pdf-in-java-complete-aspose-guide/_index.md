@@ -50,10 +50,6 @@ title: Convertir le Markdown en PDF en Java – Guide complet Aspose
 url: /fr/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le Markdown en PDF en Java – Guide complet Aspose
 
 Vous êtes-vous déjà demandé comment **convertir le markdown en pdf** sans recourir à un outil CLI tiers ? Vous n'êtes pas le seul. De nombreux développeurs doivent transformer un README.md ou tout autre fichier markdown en un PDF soigné, et ils souhaitent également archiver des pages web entières sous forme d’un seul fichier MHTML. Bonne nouvelle : Aspose.HTML pour Java gère les deux tâches avec seulement quelques lignes de code.
@@ -216,8 +212,6 @@ Si tout se passe bien, vous verrez deux messages de succès dans la console. Vé
 
 Ci‑dessous se trouve le programme Java complet, autonome, que vous pouvez copier‑coller dans un nouveau projet Maven. Il comprend les imports, la gestion des erreurs et des commentaires expliquant chaque ligne non évidente.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -225,8 +219,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

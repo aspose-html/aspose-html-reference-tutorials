@@ -31,10 +31,6 @@ title: html to image tutorial – Convert HTML Files to PNG & JPEG with Java
 url: /java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – Turning HTML Pages into PNG or JPEG Images in Java
 
 Ever stared at an *html to image tutorial* and wondered why the examples feel half‑baked? Maybe you need to embed a website snapshot into a report, or generate thumbnails for a gallery, and you just can’t find a clear, end‑to‑end guide. **Good news:** this article walks you through a complete, ready‑to‑run solution that **converts HTML to PNG**, lets you **save HTML as PNG** with custom compression, and even shows how to **convert HTML to JPEG** while you **set JPEG quality** for perfect balance between size and clarity.
@@ -233,17 +229,10 @@ The numbers will differ based on your HTML content, but you should see the high�
 * **What about transparent backgrounds?**  
   PNG supports transparency out of the box. If you need a solid background for JPEG, set `options.setBackground
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

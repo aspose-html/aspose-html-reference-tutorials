@@ -37,10 +37,6 @@ title: Hoe HTML te maken en op te slaan met Java met behulp van Aspose.HTML
 url: /nl/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te maken en op te slaan met Java met Aspose.HTML
 
 Als je **HTML wilt maken en opslaan** vanuit een Java‑applicatie, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet hoe je tekst aan HTML toevoegt, een volledig HTML‑document genereert en een alinea‑element invoegt — alles met de Aspose.HTML for Java‑bibliotheek.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML maken vanuit code met Aspose.HTML for Java en opslaan](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Hoe een HTML‑document opslaan in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Nieuw HTML‑element maken met Java – volledige Aspose.HTML‑gids](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

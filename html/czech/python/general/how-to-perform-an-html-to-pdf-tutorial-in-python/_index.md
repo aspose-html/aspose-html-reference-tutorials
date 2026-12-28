@@ -48,10 +48,6 @@ title: Jak provést tutoriál převodu HTML na PDF v Pythonu
 url: /cs/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést tutoriál html na pdf v Pythonu
 
 Pokud potřebujete **html to pdf tutorial**, tento průvodce vám ukáže, jak **uložit html jako pdf**, **převést html na pdf** a **exportovat html do pdf** pomocí Pythonu. Také se naučíte, jak nakonfigurovat možnosti **resource handling pdf**, aby konverze zůstala rychlá a spolehlivá.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF v Javě – Nastavení velikosti stránky PDF, rozlišení a uložení HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML to PDF Tutoriál: Převod webových stránek do PDF pomocí Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Převod HTML do PDF v Javě jedním řádkem](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

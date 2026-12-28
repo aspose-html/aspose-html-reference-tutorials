@@ -25,10 +25,6 @@ title: كيفية الحصول على CSS في جافا – استرجاع ال�
 url: /ar/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على CSS في Java – استرجاع النمط المحسوب باستخدام Aspose.HTML
 
 هل تساءلت يومًا **كيف تحصل على CSS** من مستند HTML أثناء كتابة كود Java؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى قراءة سمة النمط التي تم حسابها بواسطة محرك المتصفح، خاصةً عندما يكون CSS الأصلي موجودًا في ورقة أنماط خارجية.  
@@ -284,8 +280,3 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 * **دمج** هذا النهج في خط أنابيب أكبر لاستخلاص البيانات من الويب.
 
 جرّبه، اكسرّه، ثم أعد بناءه—التعلم بالممارسة هو أسرع طريق للإتقان. إذا واجهت أي صعوبات، اترك تعليقًا أدناه؛ برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

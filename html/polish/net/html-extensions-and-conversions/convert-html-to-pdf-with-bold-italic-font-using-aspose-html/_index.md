@@ -58,10 +58,6 @@ title: Konwertuj HTML na PDF z czcionką pogrubioną‑pochyloną przy użyciu A
 url: /pl/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML do PDF z czcionką pogrubioną‑pochyloną przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **konwertować HTML do PDF** i chcesz, aby wynik zachował pogrubiony i pochylony tekst, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.HTML. Nauczysz się, jak *zapisać HTML jako PDF* konfigurować opcje renderowania dla płynnych obrazów i czytelnego tekstu.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do PDF w Javie – Kompletny przewodnik z osadzaniem czcionek](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Konwertuj HTML do PDF w Javie – Ustaw rozmiar strony PDF, rozdzielczość i zapisz HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Jak używać Aspose – Batchowa konwersja HTML do PDF w Javie](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

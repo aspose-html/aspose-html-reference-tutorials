@@ -37,10 +37,6 @@ title: HTML betöltése fájlból Pythonban – lépésről lépésre útmutató
 url: /hu/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML betöltése fájlból Pythonban – lépésről‑lépésre útmutató
 
 Ha **load html from file in Python**-ra van szükséged, ez az útmutató pontosan megmutatja, hogyan. Emellett megtanulod, hogyan **read html file using python**, HTML betöltése URL-ről, és **create htmldocument from string**, hogy bármilyen HTML tartalom forrást kezelhess.
@@ -205,8 +201,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Αξιολόγηση JavaScript σε Java – Πλήρης Οδηγός �
 url: /el/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αξιολόγηση JavaScript σε Java – Πλήρης Οδηγός με Aspose.HTML
 
 Έχετε ποτέ χρειαστεί να **αξιολογήσετε JavaScript σε Java** αλλά δεν ήσασταν σίγουροι ποιο API μπορεί να γεφυρώσει το κενό; Δεν είστε μόνοι· πολλοί προγραμματιστές Java αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να χειριστούν HTML ή να εκτελέσουν λογική στην πλευρά του πελάτη στον διακομιστή. Τα καλά νέα; Η Aspose.HTML σας παρέχει μια μηχανή script που σας επιτρέπει να **εκτελείτε JavaScript από Java**, να αλλάζετε το DOM και να καλείτε συναρτήσεις—όλα χωρίς πρόγραμμα περιήγησης.
@@ -210,8 +206,3 @@ Body text: Hello
 Νιώστε ελεύθεροι να πειραματιστείτε—αντικαταστήστε τη συνάρτηση `add` με κάτι πιο σύνθετο, ή περάστε συμβολοσειρές JSON στο script και αναλύστε τις ξανά στη Java. Οι δυνατότητες είναι ανοιχτές όπως η κονσόλα ενός περιηγητή, αλλά με την ασφάλεια και την απόδοση μιας διαδικασίας Java στο διακομιστή.
 
 Έχετε ερωτήσεις ή αντιμετωπίσατε πρόβλημα; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

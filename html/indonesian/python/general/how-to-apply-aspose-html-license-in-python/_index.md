@@ -61,10 +61,6 @@ title: Cara menerapkan lisensi Aspose HTML di Python
 url: /id/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan lisensi Aspose HTML di Python
 
 Jika Anda perlu **menerapkan lisensi Aspose HTML** dalam proyek Python, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat skrip lengkap yang dapat dijalankan untuk mengaktifkan lisensi Aspose.HTML untuk .NET dan mempelajari mengapa setiap baris penting.
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [cara memuat lisensi di Aspose.HTML Python – Panduan Langkah‑demi‑Langkah Lengkap](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [Cara Menetapkan Lisensi Aspose – Panduan Python Lengkap](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [Konfigurasi Lisensi Aspose HTML di Python – Panduan Lengkap](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Как установить размер страницы PDF при ко
 url: /ru/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить размер страницы PDF при конвертации HTML в PDF на Java
 
 Когда‑нибудь вам нужно было **создать PDF пользовательского размера** из HTML‑источника, но вы не знали, как контролировать размеры или чёткость изображений? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда вывод по умолчанию A4 выглядит некорректно для их шаблонов счетов или рекламных листовок.  
@@ -230,10 +226,3 @@ A: Для продакшна требуется коммерческая лиц�
 - [Конвертация HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Как конвертировать HTML в PDF Java — Установка полей страницы с Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Конвертация Canvas в PDF с помощью Aspose.HTML для Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: HTML 테이블 데이터 바인딩 튜토리얼 – 동적 HTML 테이블
 url: /ko/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – 완전 프로그래밍 가이드
 
 If you need **html table data binding** to turn a JSON list into a live HTML table, this guide shows you exactly how to do it. You’ll learn to merge data, loop through a collection, and **show first name** alongside other fields without writing repetitive markup.
@@ -274,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

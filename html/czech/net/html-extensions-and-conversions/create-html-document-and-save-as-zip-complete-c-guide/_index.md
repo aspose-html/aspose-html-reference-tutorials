@@ -23,10 +23,6 @@ title: Vytvořte HTML dokument a uložte jej jako ZIP – Kompletní průvodce C
 url: /cs/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte HTML dokument a uložte jej jako zip – Kompletní průvodce pro C#
 
 Už jste někdy potřebovali **vytvořit html dokument** za běhu a zabalit jej do ZIP souboru pro přenos? Možná budujete reportingovou službu, která vytváří samostatný HTML balíček, nebo jednoduše chcete archivovat vygenerovanou stránku spolu s jejími obrázky, CSS a fonty. V každém případě jste na správném místě.
@@ -215,8 +211,3 @@ Nyní víte, jak **create html document**, **convert html to zip** a **generate 
 Jste připraveni na další krok? Zkuste nahradit prázdný `MemoryStream` skutečnými obrázky, načíst CSS z CDN nebo dokonce vložit fonty. Stejný vzor funguje pro větší reporty, e‑mailové šablony nebo jakýkoli scénář, kde je užitečný samostatný HTML balíček.
 
 Šťastné programování a ať jsou vaše ZIPy vždy přehledné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ schemas:
       community and staff assistance.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure Aspose.HTML for Java Runtime Service to Set Timeout for HTML‑to‑PNG Conversion
 
 ## Introduction
@@ -185,24 +181,10 @@ A: Absolutely – change the `TimeSpan.fromSeconds()` argument to whatever limit
 **Q: Where can I find help if I run into issues?**  
 A: Visit the [Aspose.HTML forum](https://forum.aspose.com/c/html/29) for community and staff assistance.
 
-
-
 ## Related Tutorials
 
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/java/message-handling-networking/network-timeout/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 
-
-
-
-
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

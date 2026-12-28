@@ -33,10 +33,6 @@ title: GitLab 마크다운 형식으로 HTML을 마크다운으로 변환
 url: /ko/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GitLab 마크다운 플레버로 HTML을 Markdown으로 변환하기
 
 HTML을 **Markdown으로 변환**해야 할 경우, 이 가이드는 **GitLab 마크다운 플레버**를 활성화하는 완전한 솔루션을 보여줍니다. GitLab 전용 마크다운 기능을 활성화하고 HTML 파일을 GitLab 저장소에 적합한 깔끔한 `README.md`로 변환하는 방법을 배울 수 있습니다.
@@ -249,8 +245,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET에서 Aspose.HTML으로 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

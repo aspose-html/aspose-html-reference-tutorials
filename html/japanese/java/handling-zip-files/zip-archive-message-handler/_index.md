@@ -61,10 +61,6 @@ url: /ja/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIPファイルをJavaで読み取る – Aspose.HTML メッセージハンドラ
 
 ## はじめに
@@ -213,11 +209,3 @@ A: もちろんです。Aspose.HTML のネットワークスタックと統合�
 - [ZIP エントリの読み取り Java – Aspose.HTML の ZIP ハンドラ](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Aspose.HTML for Java で ZIP からファイルを削除する方法](/html/java/handling-zip-files/)
 - [Aspose.HTML for Java のメッセージ処理とネットワーキング](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

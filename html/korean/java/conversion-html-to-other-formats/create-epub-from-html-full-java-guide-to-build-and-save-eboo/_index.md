@@ -23,10 +23,6 @@ title: HTML에서 EPUB 만들기 – 전자책을 구축하고 저장하는 완�
 url: /ko/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 EPUB 만들기 – 완전한 Java 튜토리얼
 
 HTML에서 **EPUB 만들기**가 필요했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 웹 콘텐츠를 전자책으로 변환할 때 이 장벽에 부딪힙니다. 좋은 소식은 Aspose.HTML for Java를 사용하면 HTML을 EPUB으로 변환하고, 표지 이미지를 추가하고, 몇 줄의 코드만으로 **EPUB 파일 저장**을 할 수 있다는 것입니다.
@@ -189,8 +185,3 @@ public class HtmlToEpub {
 - CI/CD 파이프라인과 결합해 매 릴리스마다 자동으로 최신 EPUB을 배포하도록 설정하세요.
 
 코드를 자유롭게 수정하고, 자체 자산으로 교체하고, 상상력을 발휘해 보세요. 즐거운 전자책 제작 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

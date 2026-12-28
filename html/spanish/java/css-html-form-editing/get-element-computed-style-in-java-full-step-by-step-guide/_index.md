@@ -24,10 +24,6 @@ title: Obtener el estilo computado del elemento en Java – Guía completa paso 
 url: /es/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el estilo computado de un elemento en Java – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **obtener el estilo computado de un elemento** en Java pero no estabas seguro de qué API usar? No eres el único—muchos desarrolladores se topan con este obstáculo cuando pasan de la programación del lado del navegador al procesamiento del lado del servidor. La buena noticia es que con Aspose.HTML puedes cargar un archivo HTML, seleccionar un elemento por clase y extraer cualquier propiedad CSS—incluido el escurridizo color de fondo—sin salir de Java.
@@ -219,8 +215,3 @@ Acabamos de demostrar una forma limpia y de extremo a extremo para **obtener el 
 ¿Próximos pasos? Intenta ampliar el ejemplo para iterar sobre todos los elementos con una clase dada, o escribe los estilos extraídos en un archivo JSON para un análisis posterior. También podrías combinar esto con Aspose.PDF para generar un informe que incluya los colores computados—perfecto para pipelines automatizados de pruebas de UI.
 
 ¿Tienes más preguntas? Deja un comentario, o consulta la documentación oficial de Aspose para profundizar en la API del DOM. ¡Feliz codificación y disfruta del poder de la extracción de CSS del lado del servidor!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 Java 创建新的 HTML 元素 – 完整 Aspose.HTML 指南
 url: /zh/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建新 HTML 元素 – 完整 Aspose.HTML 指南
 
 是否曾想过 **如何在 Java 中创建新 HTML 元素**，而不必与底层解析器搏斗？你并不孤单。许多开发者需要 **使用 Java 修改 HTML**，比如邮件模板、动态报表生成或简单的内容微调。在本教程中，我们将加载一个 HTML 文件，注入一个全新的 `<p>` 标签，并保存结果，全部使用 Aspose.HTML for Java。
@@ -207,8 +203,3 @@ paragraph.setAttribute("style", "color:#0066CC;font-weight:bold;");
 还有其他疑问吗？欢迎留言、实验代码，祝编码愉快！
 
 ![创建新 HTML 元素示例](image.png "截图显示在 HTML 页面中添加了一个新段落 – 创建新 HTML 元素")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

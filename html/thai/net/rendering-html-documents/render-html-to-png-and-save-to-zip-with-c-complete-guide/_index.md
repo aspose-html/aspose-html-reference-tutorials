@@ -23,10 +23,6 @@ title: เรนเดอร์ HTML เป็น PNG และบันทึ�
 url: /th/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PNG และบันทึกเป็น ZIP ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **render HTML to PNG** แต่ไม่แน่ใจว่าจะเก็บภาพและ markup ดั้งเดิมไว้ด้วยกันอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องสร้างเครื่องมือรายงาน, รูปย่ออีเมล, หรือชุดเอกสารออฟไลน์  
@@ -258,8 +254,3 @@ A: `ZipArchive` ในตัวไม่รองรับการเข้า�
 ## สรุป
 
 คุณตอนนี้  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hướng dẫn chuyển HTML sang hình ảnh – Chuyển đổi tệp H
 url: /vi/java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn html sang hình ảnh – Chuyển các trang HTML thành PNG hoặc JPEG trong Java
 
 Bạn đã bao giờ nhìn chằm chằm vào một *hướng dẫn html sang hình ảnh* và tự hỏi tại sao các ví dụ lại cảm giác chưa hoàn thiện? Có thể bạn cần nhúng một ảnh chụp nhanh của website vào báo cáo, hoặc tạo các thumbnail cho một bộ sưu tập, và bạn không thể tìm thấy một hướng dẫn rõ ràng, từ đầu đến cuối. **Tin tốt:** bài viết này sẽ hướng dẫn bạn qua một giải pháp hoàn chỉnh, sẵn sàng chạy, mà **chuyển đổi HTML sang PNG**, cho phép bạn **lưu HTML dưới dạng PNG** với nén tùy chỉnh, và thậm chí chỉ ra cách **chuyển đổi HTML sang JPEG** trong khi bạn **đặt chất lượng JPEG** để cân bằng hoàn hảo giữa kích thước và độ rõ.
@@ -241,8 +237,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chuyển đổi HTML sang PNG với Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML sang Hình ảnh Java – Chuyển HTML sang TIFF với Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

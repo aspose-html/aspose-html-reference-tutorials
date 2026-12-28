@@ -14,10 +14,6 @@ url: /el/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το Charset σε Java με το Aspose.HTML
 
 ## Εισαγωγή
@@ -161,10 +157,3 @@ A: Κατεβάστε μια δοκιμή από τη [Aspose releases page](htt
 **Τελευταία ενημέρωση:** 2026-04-05  
 **Δοκιμή με:** Aspose.HTML for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

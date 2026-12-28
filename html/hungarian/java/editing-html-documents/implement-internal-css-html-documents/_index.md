@@ -66,10 +66,6 @@ url: /hu/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentumhoz stíluselem hozzáadása Java-ban az Aspose.HTML segítségével
 
 ## Bevezetés
@@ -203,11 +199,3 @@ Most már van egy teljes, vég‑től‑végig példád arra, hogyan **add style
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSS hozzáadása HTML dokumentumokhoz az Aspose.HTML for Java segítségével](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [HTML dokumentum mentése fájlba az Aspose.HTML for Java-ban](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

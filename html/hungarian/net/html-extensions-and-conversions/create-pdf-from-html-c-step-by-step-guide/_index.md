@@ -25,10 +25,6 @@ title: PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató
 
 Valaha szükséged volt **PDF‑t létrehozni HTML‑ből**, de nem tudtad, melyik könyvtár biztosítja a tiszta tipográfiát és a teljes kontrollt az oldal méretei felett? Nem vagy egyedül. Sok web‑to‑document folyamatban a legnagyobb fejfájás az, hogy a renderelt PDF pontosan úgy nézzen ki, mint a böngészőben – különösen Linuxon, ahol a hinting dönthet a szöveg tisztaságáról.
@@ -188,8 +184,3 @@ A következő lépésként érdemes lehet fejléceket/lábléceket hozzáadni CS
 Van egy ötleted, amit ki szeretnél próbálni? Oszd meg a kommentekben, vagy nyiss egy pull request‑et a lentebb található GitHub gist‑en. Boldog kódolást, és élvezd a tiszta PDF‑eket!  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

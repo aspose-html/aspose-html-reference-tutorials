@@ -50,10 +50,6 @@ title: Rendu du HTML en image avec Aspose.HTML – Guide complet
 url: /fr/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu HTML en image avec Aspose.HTML – Guide complet
 
 Vous avez déjà eu besoin de **render HTML to image** mais vous n'étiez pas sûr des paramètres qui offrent un texte net sur chaque plateforme ? Vous n'êtes pas seul. Dans ce guide, nous passerons en revue la création d'options d'image, la configuration du rendu du texte, et même **comment désactiver le hinting** afin que le résultat corresponde parfaitement à votre conception pixel‑par‑pixel.
@@ -294,8 +290,3 @@ Les possibilités sont infinies, et avec Aspose.HTML vous disposez d’un moteur
 - [Comment rendre HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Comment rendre HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

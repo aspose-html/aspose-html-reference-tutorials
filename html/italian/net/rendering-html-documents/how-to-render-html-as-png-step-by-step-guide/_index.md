@@ -23,10 +23,6 @@ title: Come rendere HTML in PNG – Guida passo passo
 url: /it/net/rendering-html-documents/how-to-render-html-as-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come renderizzare HTML come PNG – Tutorial completo in C#
 
 Ti sei mai chiesto **come renderizzare html** direttamente in un file immagine senza gestire un browser headless? Non sei solo. Molti sviluppatori hanno bisogno di generare miniature, anteprime email o PDF da contenuti web, e il percorso più veloce è spesso **convertire html in png** lato server.  
@@ -231,8 +227,3 @@ Ora sai **come renderizzare html** in un file PNG usando Aspose.HTML, come **con
 Pronto per il passo successivo? Prova a sperimentare con valori DPI diversi, cambia il formato di output in JPEG (`ImageFormat.Jpeg`) o incorpora il PNG direttamente in un PDF usando Aspose.PDF. Ogni variazione si basa sugli stessi principi fondamentali che hai appena appreso.
 
 Se questo tutorial ti è stato utile, condividilo, lascia un commento con il tuo caso d'uso, o esplora le nostre altre guide su elaborazione di immagini e automazione di documenti. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

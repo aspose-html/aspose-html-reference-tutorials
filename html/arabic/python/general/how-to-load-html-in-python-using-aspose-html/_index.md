@@ -33,10 +33,6 @@ title: كيفية تحميل HTML في بايثون باستخدام Aspose.HTML
 url: /ar/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **how to load html** في تطبيق بايثون، يوضح لك هذا الدليل الخطوات الدقيقة باستخدام Aspose.HTML. سواءً كنت تقوم بتحليل صفحة ويب، استخراج بيانات، أو ببساطة عرض المحتوى، سترى كيفية قراءة ملف HTML يمكن لبايثون معالجته وكيفية إنشاء كائن `HTMLDocument` منه.
@@ -213,8 +209,3 @@ String title: Generated Page
 - [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية استخدام المعالج في Aspose.HTML – تحميل HTML، حفظ كملف ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

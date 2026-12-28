@@ -24,10 +24,6 @@ title: HTML stílusozása Aspose.Html segítségével – Betűstílus beállít
 url: /hu/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan formázzuk a HTML-t az Aspose.Html segítségével – Betűstílus beállítása C#-ban
 
 Gondolkodtál már azon, **hogyan lehet programozottan stílusozni a HTML-t** anélkül, hogy CSS fájlt érintenél? Lehet, hogy egy jelentéskészítő motoron dolgozol, amely futás közben generál HTML-t, vagy vállalati megjelenést kell érvényesítened tucatnyi generált oldalon. Bármelyik esetben is, szükséged lesz egy megbízható módra, hogy **betöltsd a HTML dokumentumot**, módosítsd a megjelenését, és elmentsd az eredményt – mindezt C#-ból.
@@ -230,8 +226,3 @@ Ez egy elegáns módja a **betűtípus beállításának** az alapértelmezett r
 Nyugodtan kísérletezz – lehet, hogy hozzáadsz egy vállalati logót, beágyazol egy vízjelet, vagy másik betűtípust választasz. A lehetőségek végtelenek, és az API minden lépést egyszerűvé tesz.
 
 Van kérdésed vagy egy izgalmas felhasználási eseted? Hagyj egy megjegyzést alább, és tartsuk a beszélgetést folytonosnak. Jó stílusolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

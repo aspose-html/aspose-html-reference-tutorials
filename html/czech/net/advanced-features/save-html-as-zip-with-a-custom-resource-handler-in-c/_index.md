@@ -54,10 +54,6 @@ title: Uložte HTML jako ZIP s vlastním handlerem zdrojů v C#
 url: /cs/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP s vlastním manipulátorem zdrojů v C#
 
 Pokud potřebujete **uložit HTML jako ZIP** a zároveň mít kontrolu nad tím, jak jsou ukládány propojené zdroje, tento návod poskytuje kompletní řešení. Naučíte se vytvořit vlastní manipulátor zdrojů, nakonfigurovat možnosti uložení v Aspose.HTML a vygenerovat přenosný ZIP archiv, který obsahuje HTML soubor i jeho soubory.
@@ -312,8 +308,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

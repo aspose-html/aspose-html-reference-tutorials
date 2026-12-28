@@ -52,10 +52,6 @@ title: SVG 문서 만들기 – 초보자를 위한 단계별 가이드
 url: /ko/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG 문서 만들기 – 초보자를 위한 단계별 가이드
 
 그래픽 편집기를 열지 않고 **create SVG document**를 만드는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 웹 페이지용 작은 아이콘이 필요하든, 실시간으로 생성되는 동적 차트가 필요하든, 프로그램matically **create SVG document**를 만들 수 있으면 시간을 절약하고 모든 것이 버전 관리됩니다.
@@ -278,8 +274,3 @@ def pretty_save(svg_doc, path):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

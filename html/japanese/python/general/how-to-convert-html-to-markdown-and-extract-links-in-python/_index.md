@@ -47,10 +47,6 @@ title: PythonでHTMLをMarkdownに変換し、リンクを抽出する方法
 url: /ja/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換し、Python でリンクを抽出する方法
 
 HTML を **Markdown に変換** する必要がある場合、このチュートリアルは完全な、すぐに実行できるソリューションを提供します。HTML からリンクを抽出し、GitLab 風の Markdown フォーマッタを選択し、数行のコードだけで結果を保存する方法が分かります。
@@ -235,8 +231,3 @@ python convert_html_to_markdown.py
 - [HTML を Markdown に変換（Python） – リンクと段落を抽出](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Python で HTML を Markdown に変換 – GitLab 風ガイド](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Python で HTML を Markdown に変換 – 完全ガイド](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

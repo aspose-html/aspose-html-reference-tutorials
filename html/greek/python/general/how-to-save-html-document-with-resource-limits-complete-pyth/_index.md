@@ -67,10 +67,6 @@ title: Πώς να αποθηκεύσετε ένα έγγραφο HTML με πε
 url: /el/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Έγγραφο HTML – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε ένα html έγγραφο** διατηρώντας τον έλεγχο στο μέγεθος των συνδεδεμένων πόρων του; Ίσως έχετε ανιχνεύσει έναν τεράστιο ιστότοπο, αλλά το εξαγόμενο HTML μεγαλώνει επειδή κάθε αρχείο CSS και JavaScript φέρνει περισσότερα αρχεία, και αυτά φέρνουν ακόμη περισσότερα. Συνοπτικά, χρειάζεστε έναν τρόπο να πείτε στον αποθηκευτή: «σταμάτα να σκάβεις μετά από μερικά επίπεδα».
@@ -268,8 +264,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

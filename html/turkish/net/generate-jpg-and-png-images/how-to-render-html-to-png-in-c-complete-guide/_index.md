@@ -24,10 +24,6 @@ title: C#'ta HTML'yi PNG'ye Nasıl Render'layabilirsiniz – Tam Rehber
 url: /tr/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML’yi PNG’ye Nasıl Render Edilir – Tam Kılavuz
 
 **How to render html** bir geliştiricinin bir web sayfasının statik bir resmine ihtiyacı olduğunda sık sorulan bir sorudur. Bu öğreticide **how to render html**’yi Aspose.Html kütüphanesini kullanarak bir PNG dosyasına nasıl render edeceğimizi adım adım gösterecek ve ayrıca **convert html to image**, **set output image size** ve daha keskin sonuçlar için metin ipuçlarını (text hinting) nasıl yöneteceğinizi keşfedeceksiniz.  
@@ -206,8 +202,3 @@ Farklı boyutlarla, renk derinlikleriyle ya da hatta SVG çıktısıyla denemele
 İyi kodlamalar ve HTML’yi net görüntülere dönüştürmenin tadını çıkarın!  
 
 ![HTML'yi render etme örnek çıktısı](output.png "HTML'yi render etme örnek çıktısı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

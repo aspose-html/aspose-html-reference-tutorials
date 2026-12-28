@@ -49,10 +49,6 @@ title: Aspose HTML 라이브러리를 사용하여 Java에서 HTML 텍스트를 
 url: /ko/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose HTML 라이브러리를 사용하여 HTML에서 텍스트 가져오기
 
 이 튜토리얼에서는 Aspose.HTML 라이브러리를 사용하여 **Java에서 HTML에서 텍스트를 가져오는 방법**을 배웁니다. JavaScript 활성화, 스크립트를 포함한 HTML 파일 로드, 그리고 렌더링된 DOM에서 요소 텍스트를 추출하는 과정을 단계별로 살펴봅니다. 마지막으로 **load html with js**, **extract element text java**를 이해하고 샌드박스를 안전하게 유지하는 방법도 알게 됩니다.
@@ -204,11 +200,6 @@ A: 전체 파일을 메모리에 로드하는 대신 `HtmlLoadOptions.setPageLoa
 **테스트 환경:** Aspose.HTML for Java 24.12 (latest)  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.scripting.*;
@@ -303,11 +294,3 @@ public class JsSandbox {
 - [Aspose HTML에서 JavaScript 활성화 및 HTML 로드 텍스트 가져오기](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

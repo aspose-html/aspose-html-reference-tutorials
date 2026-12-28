@@ -75,10 +75,6 @@ url: /cs/java/saving-html-documents/save-html-to-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML souboru aspose pomocí Aspose.HTML pro Java
 
 ## Úvod
@@ -195,11 +191,3 @@ document.save("save-with-linked-file_out.html", options);
 - [Vytvořit prázdné HTML dokumenty v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Vytvořit HTML dokumenty ze řetězce v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Uložit HTML dokument v Aspose.HTML pro Java](/html/java/saving-html-documents/save-html-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

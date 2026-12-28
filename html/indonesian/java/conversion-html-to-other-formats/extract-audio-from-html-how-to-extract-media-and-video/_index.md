@@ -24,10 +24,6 @@ title: Ekstrak audio dari HTML – Cara mengekstrak media dan video
 url: /id/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak audio dari HTML – Tutorial Ekstraksi Media Full‑Stack
 
 Pernah perlu **mengekstrak audio dari HTML** tapi tidak yakin library mana yang dapat menangani pekerjaan berat? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika sebuah halaman web menyematkan video atau podcast dan mereka membutuhkan file mentah untuk diproses secara offline.  
@@ -195,8 +191,3 @@ Kami telah membahas segala yang Anda perlukan untuk **mengekstrak audio dari HTM
 Langkah selanjutnya? Coba loop melalui semua elemen media, bereksperimen dengan format output berbeda, atau integrasikan extractor ke dalam pipeline perayapan web yang lebih besar. Kemungkinannya seluas web itu sendiri.
 
 Ada pertanyaan atau menemukan kasus tepi yang aneh? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีตั้งค่า DPI – แปลง HTML เป็น 
 url: /th/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า DPI – แปลง HTML เป็น PNG ด้วย AsposeHTML
 
 เคยสงสัย **วิธีตั้งค่า DPI** สำหรับภาพที่คล้ายกับสกรีนช็อตที่สร้างจากหน้าเว็บหรือไม่? บางครั้งคุณอาจต้องการ PNG 300 DPI สำหรับการพิมพ์, หรือภาพขนาดเล็กความละเอียดต่ำสำหรับแอปมือถือ. ไม่ว่ากรณีใดก็ตาม เทคนิคคือบอกเครื่องมือเรนเดอร์ว่าต้องการ DPI เชิงตรรกะเท่าใด, แล้วให้มันทำงานหนักให้เอง.  
@@ -217,8 +213,3 @@ public class RenderHtmlToPng {
 ต่อจากนี้คุณสามารถทดลองกับค่า DPI ต่าง ๆ, viewport ที่ใหญ่ขึ้น, หรือแม้กระทั่งประมวลผลหลาย URL พร้อมกัน. อยากแปลงเว็บไซต์ทั้งหมดเป็นภาพย่อ PNG? เพียงวนลูปอาร์เรย์ของ URL แล้วใช้การตั้งค่า sandbox เดียวกัน.
 
 ขอให้การเรนเดอร์ของคุณสนุกและภาพสกรีนช็อตของคุณเต็มไปด้วยพิกเซลที่สมบูรณ์แบบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

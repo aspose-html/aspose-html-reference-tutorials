@@ -46,10 +46,6 @@ title: วิธีสร้าง PDF จาก SVG ด้วย Python – ค
 url: /th/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF จาก SVG ด้วย Python – คู่มือเต็ม
 
 หากคุณต้องการ **สร้าง PDF จาก SVG** อย่างรวดเร็ว บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด เราจะอธิบายการแปลงไฟล์ SVG ไปเป็น PDF ด้วยตัวแปลง SVG‑to‑PDF ที่เป็นที่นิยม เพื่อให้คุณสามารถฝังกราฟิกเวกเตอร์ในรายงาน ใบแจ้งหนี้ หรืออี‑บุ๊คได้โดยไม่ต้องออกจากโค้ด Python ของคุณ
@@ -265,8 +261,6 @@ if __name__ == "__main__":
 
 ### Expected console output
 
-
-
 ## What Should You Learn Next?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -274,8 +268,3 @@ if __name__ == "__main__":
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – สร้าง PDF จาก SVG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: สร้างเอกสาร HTML ด้วย Java – คู่ม
 url: /th/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ด้วย Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้อง **สร้างเอกสาร HTML ด้วย Java** ตั้งแต่เริ่มต้นแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเทมเพลตอีเมล, สร้างหน้าเว็บสแตติกแบบอัตโนมัติ, หรือทำรายงานอัตโนมัติ การรู้วิธีประกอบไฟล์ HTML ด้วย Java อย่างโปรแกรมเมติกจะช่วยคุณประหยัดเวลาการคัดลอก‑วางเป็นชั่วโมงๆ
@@ -249,8 +245,3 @@ public class BuildHtmlDocument {
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

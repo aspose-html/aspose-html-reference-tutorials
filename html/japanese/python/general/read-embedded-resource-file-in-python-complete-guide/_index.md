@@ -73,10 +73,6 @@ title: Pythonで埋め込みリソースファイルを読み取る – 完全�
 url: /ja/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで埋め込みリソースファイルを読む – 完全ガイド
 
 Pythonで **埋め込みリソースファイルを読む** 必要があったけれど、どのモジュールを使えばいいか分からなかったことはありませんか？ あなただけではありません。ライセンス、画像、または小さなデータファイルを wheel にパッケージングする場合でも、実行時にそのリソースを抽出するのはパズルを解くように感じることがあります。  
@@ -308,14 +304,8 @@ Python で **埋め込みリソースファイルを読む** 方法、パッケ�
 
 ![埋め込みリソースファイルの読み取り例図](read-embedded-resource.png "Pythonで埋め込みリソースファイルを読むフローを示す図")
 
-
 ## Related Tutorials
 
 - [.NETで Aspose.HTML の従量課金ライセンスを適用する](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java向け Aspose.HTML でファイルからHTMLドキュメントをロード](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

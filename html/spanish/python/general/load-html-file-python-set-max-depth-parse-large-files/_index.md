@@ -50,10 +50,6 @@ title: Cargar archivo HTML en Python – Establecer profundidad máxima y analiz
 url: /es/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar archivo HTML con Python – Establecer profundidad máxima y analizar archivos grandes
 
 ¿Alguna vez te has preguntado cómo **load html file python** manteniendo el uso de memoria bajo control? No estás solo: muchos desarrolladores se topan con un muro cuando una página HTML gigantesca sobrecarga su analizador o hace que el script se bloquee. La buena noticia es que, configurando una *profundidad máxima de manejo*, puedes indicarle al analizador que deje de profundizar demasiado, permitiéndote **parse large html file** sin que tu máquina se desborde.
@@ -224,17 +220,10 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

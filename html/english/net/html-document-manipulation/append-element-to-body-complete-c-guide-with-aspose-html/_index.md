@@ -24,10 +24,6 @@ title: Append Element to Body – Complete C# Guide with Aspose.HTML
 url: /net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Append Element to Body – Complete C# Guide with Aspose.HTML
 
 Ever needed to **append element to body** of an HTML document from C# and wondered why the examples always look half‑baked? You're not alone. In many quick‑start snippets you’ll see a paragraph get added, but the styling details—like making the text **set font weight bold** or using **set font family arial**—are left out.  
@@ -282,8 +278,3 @@ Got a twist you tried? Share it in the comments, and happy coding!
 <img src="append-element-to-body.png" alt="append element to body example" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

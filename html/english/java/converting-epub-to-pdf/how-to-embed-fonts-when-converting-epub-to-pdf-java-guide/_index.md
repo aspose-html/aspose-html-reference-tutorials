@@ -24,10 +24,6 @@ title: How to embed fonts when converting EPUB to PDF – Java guide
 url: /java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts when converting EPUB to PDF – Java guide
 
 Ever wondered **how to embed fonts** when you need to turn an EPUB file into a polished PDF? You're not the only one. Many developers hit a snag when the resulting PDF looks like a default system font mess instead of the beautiful typography of the original e‑book.  
@@ -201,8 +197,3 @@ Next, you might want to explore:
 - Experimenting with different margin values to fit specific page sizes (`set pdf margins` per target printer).  
 
 Feel free to tweak the code, try different fonts, or combine this with other Aspose features like PDF encryption. Happy coding, and may your PDFs always keep the perfect typography!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

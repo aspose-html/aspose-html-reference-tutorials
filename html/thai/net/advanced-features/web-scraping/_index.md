@@ -7,12 +7,7 @@ weight: 13
 url: /th/net/advanced-features/web-scraping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การขูดเว็บใน .NET ด้วย Aspose.HTML
-
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการและดึงข้อมูลจากเอกสาร HTML เป็นงานทั่วไปสำหรับนักพัฒนา Aspose.HTML สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยลดความซับซ้อนของการประมวลผลและการจัดการ HTML ในแอปพลิเคชัน .NET ในบทช่วยสอนนี้ เราจะสำรวจแง่มุมต่างๆ ของ Aspose.HTML สำหรับ .NET รวมถึงข้อกำหนดเบื้องต้น เนมสเปซ และตัวอย่างทีละขั้นตอนเพื่อช่วยให้คุณใช้ประโยชน์จากศักยภาพทั้งหมดได้
 
@@ -210,9 +205,3 @@ A1: Aspose.HTML สำหรับ .NET นำเสนอเวอร์ชั�
 ### คำถามที่ 5 Aspose.HTML สำหรับ .NET เข้ากันได้กับเวอร์ชัน .NET ล่าสุดหรือไม่
 
 A5: Aspose.HTML สำหรับ .NET ได้รับการอัปเดตเป็นประจำเพื่อให้แน่ใจถึงความเข้ากันได้กับเวอร์ชันและเทคโนโลยี .NET ล่าสุด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Как загрузить HTML‑документ из файла с по
 url: /ru/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML‑документ из файла с помощью Aspose.HTML в C#
 
 Если вам нужно **load HTML document from file** и контролировать его рендеринг, этот учебник покажет готовое, готовое к запуску решение. Вы увидите, как настроить рендеринг изображений, включить подсказки текста и предоставить пользовательский обработчик ресурсов, который возвращает пустые потоки для внешних ресурсов. К концу руководства вы сможете сохранить обработанный HTML в поток памяти или в любое другое место по вашему выбору.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

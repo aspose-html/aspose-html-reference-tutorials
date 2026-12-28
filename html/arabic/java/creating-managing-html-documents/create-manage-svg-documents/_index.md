@@ -15,10 +15,6 @@ url: /ar/java/creating-managing-html-documents/create-manage-svg-documents/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستندات SVG باستخدام Aspose.HTML للـ Java
 
 توفر لك رسومات المتجهات القابلة للتوسع (SVG) رسومات واضحة ومستقلة عن الدقة يمكنها التوسع على أي جهاز. في هذا البرنامج التعليمي ستتعلم **كيفية إنشاء صور SVG** برمجيًا باستخدام Aspose.HTML للـ Java، وتعيين لون تعبئة SVG، وإنشاء الأشكال ديناميكيًا، وأخيرًا تصدير مستند SVG كملف. سواءً كنت تبني أداة تقارير، أو مكتبة رسم بياني، أو تحتاج فقط إلى رسومات متجهة في الوقت الفعلي، يوضح لك هذا الدليل كل خطوة.
@@ -134,10 +130,3 @@ SVG تعني رسومات المتجهات القابلة للتوسع، وهي 
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.HTML للـ Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

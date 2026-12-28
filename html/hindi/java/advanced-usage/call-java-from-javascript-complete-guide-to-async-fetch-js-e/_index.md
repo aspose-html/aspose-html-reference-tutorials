@@ -61,10 +61,6 @@ tags:
 title: "JavaScript से Java को कॉल करने का तरीका, async fetch और JS engine"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript async fetch और JS इंजन से Java को कैसे कॉल करें
 
 इस ट्यूटोरियल में आप Aspose.HTML का उपयोग करके **JavaScript से Java को कैसे कॉल करें** सीखेंगे, आधुनिक **fetch API** के साथ असिंक्रोनस JavaScript चलाएँगे, और JSON डेटा को फिर से Java में प्राप्त करेंगे। उदाहरण पूरी तरह से एक Java‑समर्थित HTML दस्तावेज़ के भीतर चलता है—कोई बाहरी वेब सर्वर या अतिरिक्त लाइब्रेरी आवश्यक नहीं है। अंत तक आपके पास एक तैयार‑चलाने योग्य स्निपेट होगा जो Java और JavaScript के बीच एक साफ़ पुल दर्शाता है, जो सर्वर‑साइड रेंडरिंग या कस्टम स्क्रिप्टिंग परिदृश्यों के लिए आदर्श है।
@@ -293,8 +289,3 @@ A: Use the `JavaScriptEngine.setDebugMode(true)` method to output console messag
 - [Java से Javascript कॉल करें, होस्ट ऑब्जेक्ट जोड़ें और Javascript चलाएँ](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java में Javascript चलाने की पूरी गाइड](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java में स्क्रिप्ट निष्पादन सक्षम करें – पूरी Aspose Html गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

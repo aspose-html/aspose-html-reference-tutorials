@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中儲存 SVG 文檔
 
 ## 介紹
@@ -73,9 +69,3 @@ SVG 代表可縮放向量圖形，它是一種支援互動性和動畫的二維�
 您可以查看[Aspose HTML 文件](https://reference.aspose.com/html/java/)有關其類別和方法的詳細資訊。
 ### Aspose 產品有可用的支援嗎？
 是的，您可以訪問[Aspose論壇](https://forum.aspose.com/c/html/29)用於支持和社區討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

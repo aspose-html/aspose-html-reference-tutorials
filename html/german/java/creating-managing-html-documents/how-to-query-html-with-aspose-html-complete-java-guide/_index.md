@@ -24,10 +24,6 @@ title: Wie man HTML mit Aspose.HTML abfragt – Vollständiger Java-Leitfaden
 url: /de/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML mit Aspose.HTML abfragt – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man HTML abfragt**, wenn Sie bestimmte Elemente aus einer Seite extrahieren müssen? Vielleicht bauen Sie einen Scraper, ein Test‑Framework oder müssen einfach Bild‑Tags in einem internen Portal validieren. Nach meiner Erfahrung ist der einfachste Weg, einer soliden Bibliothek die schwere Arbeit zu überlassen, und **Aspose.HTML for Java** erfüllt diese Anforderung perfekt.  
@@ -177,8 +173,3 @@ Als Nächstes versuchen Sie, die Bedingung `alt='logo'` durch etwas Komplexeres 
 Wenn Ihnen dieser Leitfaden nützlich war, teilen Sie ihn, hinterlassen Sie einen Kommentar oder erkunden Sie weitere Aspose.HTML‑Themen wie das Modifizieren des DOM oder das Rendern zu PDF. Viel Spaß beim Abfragen!  
 
 ![Beispiel für HTML‑Abfrage](/images/aspose-html-query.png "Beispiel für HTML‑Abfrage")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

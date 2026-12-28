@@ -30,10 +30,6 @@ title: แปลง HTML เป็น PDF ใน C# – คู่มือแป
 url: /th/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF in C# – Full Walkthrough
 
 เคยต้องการ **render HTML to PDF** จากสตริงแต่ไม่อยากสัมผัสระบบไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ micro‑service หรือ server‑less คุณต้องสร้าง PDF **โดยไม่ต้องสร้างไฟล์จริง** และนั่นคือจุดที่ **custom resource handler** เป็นผู้ช่วยชีวิต
@@ -268,8 +264,3 @@ A: ให้ base URI เมื่อเรียก `Open` เช่น `doc.Op
 - [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 从流加载 HTML 文档
 
 ## 介绍
@@ -174,12 +170,3 @@ A: 如果您遇到任何问题，请访问[support forum](https://forum.aspose.c
 - [在 Aspose.HTML for Java 中从 URL 加载 HTML 文档](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

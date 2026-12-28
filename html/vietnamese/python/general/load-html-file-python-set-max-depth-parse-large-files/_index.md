@@ -47,10 +47,6 @@ title: Tải tệp HTML bằng Python – Đặt độ sâu tối đa và phân 
 url: /vi/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tập Tin HTML bằng Python – Đặt Độ Sâu Tối Đa & Phân Tích Tập Tin Lớn
 
 Bạn đã bao giờ thắc mắc cách **load html file python** mà vẫn kiểm soát được mức sử dụng bộ nhớ chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi một trang HTML khổng lồ làm parser bị sập hoặc làm script bị crash. Tin tốt là bằng cách cấu hình *max handling depth* bạn có thể yêu cầu parser ngừng dò quá sâu, cho phép bạn **parse large html file** mà không làm máy tính của mình bị sập.
@@ -221,7 +217,6 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -229,8 +224,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tải Tài Liệu HTML Từ File trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Tải File Nâng Cao cho Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Lưu Tài Liệu HTML Thành File trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

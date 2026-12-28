@@ -48,10 +48,6 @@ title: تحويل HTML إلى PDF في بايثون – دليل خطوة بخط
 url: /ar/python/general/convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في Python – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PDF** بسرعة، فإن هذا الدرس يوضح حلاً كاملاً في Python. ستتعرف على كيفية إنشاء PDF من HTML، وحفظ HTML كـ PDF، والتحكم في عملية التحويل دون مغادرة الكود الخاص بك.
@@ -209,8 +205,6 @@ pdfkit.from_file(str(html_path), str(pdf_path), options=options)
 
 احفظ التالي كملف `html_to_pdf.py` وشغّله باستخدام `python html_to_pdf.py`. عدّل `YOUR_DIRECTORY` لتشير إلى مجلد مشروعك.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -218,8 +212,3 @@ pdfkit.from_file(str(html_path), str(pdf_path), options=options)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [كيفية تحويل HTML إلى PDF في Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

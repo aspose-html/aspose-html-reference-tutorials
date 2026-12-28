@@ -28,10 +28,6 @@ title: Получение JSON с помощью JavaScript в Java – По
 url: /ru/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json with javascript in Java – Полное руководство
 
 Когда‑то вам нужно было **fetch json with javascript**, работая внутри Java‑приложения? Вы не одиноки. Во многих сценариях интеграции требуется получить удалённые данные, позволить скрипту их обработать и затем захватить сгенерированный HTML — всё без запуска браузера.  
@@ -219,8 +215,3 @@ public class JsAsyncExample {
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

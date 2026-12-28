@@ -23,10 +23,6 @@ title: MHTML을 PDF로 변환할 때 이미지를 삽입하는 방법 – Aspose
 url: /ko/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML을 PDF로 변환할 때 이미지를 삽입하는 방법 – Aspose 가이드
 
 MHTML‑to‑PDF 변환 중에 **이미지를 삽입하는 방법**을 궁금해 본 적 있나요, 그리고 결과 파일을 가볍게 유지하고 싶으신가요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 PDF 파일이 모든 리소스—폰트, 스크립트, 심지어 작은 아이콘까지—가 내부에 포함되면서 급격히 커지는 문제에 부딪힙니다. 좋은 소식은? Aspose.HTML for Java를 사용하면 변환기에 **이미지만 삽입**하도록 지시하고 나머지는 외부 참조로 남길 수 있다는 것입니다. 이 한 가지 설정만으로도 PDF 크기가 크게 줄어듭니다.
@@ -192,8 +188,3 @@ Aspose.HTML은 스트리밍 방식으로 콘텐츠를 처리하므로 메모리 
 보고서 서비스, 이메일‑to‑PDF 파이프라인, 혹은 보관된 웹 페이지 정리 등 어떤 작업을 하든, 무엇을 삽입할지 제어하는 것이 성능과 비용을 최적화하는 핵심 레버입니다. 한번 시도해 보고 옵션을 조정해 보세요. PDF를 가능한 한 얇게 유지할 수 있습니다.
 
 *코딩 즐겁게!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

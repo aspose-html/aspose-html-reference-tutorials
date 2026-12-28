@@ -22,10 +22,6 @@ title: 如何在 C# 中啟用 HTML 轉 PDF 的抗鋸齒
 url: /zh-hant/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中啟用 HTML‑to‑PDF 的抗鋸齒
 
 有沒有想過 **如何啟用抗鋸齒**，在將 HTML 頁面轉成 PDF 時？你並不孤單——許多開發人員在輸出看起來鋸齒狀，尤其是在基於 Linux 的 CI 流水線上，會遇到同樣的問題。好消息是？只要幾行 Aspose.Html 程式碼，就能平滑這些邊緣、套用粗體樣式，輕鬆取得乾淨的 PDF。
@@ -184,8 +180,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 我們已說明在 C# 中 **如何啟用抗鋸齒** 於 **渲染 HTML PDF** 時的做法，示範了 **如何套用粗體** 樣式，並介紹了使用 Aspose.Html **如何將 HTML 轉換** 為 PDF。上方完整的程式碼片段可直接放入任何 .NET 專案，且可選的變化提供了穩固的基礎，適用於如串流或 Docker 為基礎的建置等更複雜情境。
 
 下一步？試著將 `PdfSaveOptions` 換成 `PngSaveOptions` 以產生高解析度的螢幕截圖，或是實驗自訂 CSS 以驅動動態品牌。如果你對其他輸出方式感到好奇
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

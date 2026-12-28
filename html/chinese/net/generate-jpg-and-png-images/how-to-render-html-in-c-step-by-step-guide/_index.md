@@ -73,10 +73,6 @@ title: 如何在 C# 中渲染 HTML – 逐步指南
 url: /zh/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中渲染 HTML – 步骤指南
 
 是否曾想过 **如何在 .NET 应用程序中渲染 HTML** 而不需要引入完整的浏览器引擎？你并不是唯一有此疑问的人。无论你是在构建缩略图生成器、邮件预览，还是仅仅需要快速截取网页的截图，掌握这项技术都能为你节省大量时间。
@@ -278,8 +274,3 @@ class Program
 - [如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

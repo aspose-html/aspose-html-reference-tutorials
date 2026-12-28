@@ -23,10 +23,6 @@ title: 'Απόδοση HTML Java: Μετατροπή μεγάλης σελίδα
 url: /el/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML Java – Μετατροπή Μακράς Σελίδας σε PNG
 
 Έχετε ποτέ χρειαστεί να **render HTML Java** και να καταλήξετε με ένα καθαρό αρχείο PNG, αλλά η σελίδα που αντιμετωπίζετε εκτείνεται ατέλειωτα; Είναι ένα συχνό πρόβλημα όταν έχετε μια μακρά αναφορά, μια λίστα τιμολογίων ή μια κυλιόμενη ανάρτηση ιστολογίου που θέλετε να αποτυπώσετε για email ή αρχειοθέτηση.  
@@ -220,8 +216,3 @@ A: Ο renderer κλιμακώνει το περιεχόμενο ώστε να τ
 ## Συμπέρασμα
 
 Μόλις **rendered HTML Java** σε εικόνα PNG, χωρίσαμε μια μακριά σελίδα σε διαχειρίσιμο τμήμα, και καλύψαμε τις πιο συνηθισμένες προσαρμογές που μπορεί να χρειαστείτε. Είτε δημιουργείτε μικρογραφίες για ένα CMS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

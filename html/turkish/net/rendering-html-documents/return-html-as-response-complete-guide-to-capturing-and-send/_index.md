@@ -52,10 +52,6 @@ title: HTML'yi Yanıt Olarak Döndür – Aspose.HTML ile HTML Yakalama ve Gönd
 url: /tr/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Yanıt Olarak Döndürme – Aspise.HTML ile HTML Yakalama ve Gönderme Tam Kılavuzu
 
 Bir .NET uç noktasından geçici dosyalar diske yazmadan **HTML'yi yanıt olarak döndürmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok mikro‑servis veya sunucusuz işlevde HTML işaretlemesini anında ihtiyacınız olur, belki bir e-postaya gömmek ya da bir tarayıcıya akıtmak için.  
@@ -247,8 +243,3 @@ Kodlamanın tadını çıkarın ve herhangi bir sorunla karşılaşırsanız yor
 - [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML for Java'da Veri İşleme ve Akış Yönetimi](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

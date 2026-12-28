@@ -65,11 +65,6 @@ title: Převod html na png – Průvodce hromadným převodem
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod html na png – Průvodce hromadným převodem
 
 Už jste někdy potřebovali **convert html to png**, ale měli jste jen pár souborů po ruce? Nejste v tom sami – vývojáři často čelí stejnému dilematu při tvorbě miniatur, náhledů e‑mailů nebo automatizovaných reportů. Dobrou zprávou je, že s několika řádky Javy a knihovnou Aspose.HTML můžete **save html as png** hromadně, bez nutnosti ručního klikání.
@@ -297,11 +292,3 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na další vylepšen
 - [Průvodce hromadným převodem Html na Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Kompletní Java průvodce převodem Html na Webp s Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Průvodce převodem Html na Pdf v Javě s paralelním fixním thread poolem](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

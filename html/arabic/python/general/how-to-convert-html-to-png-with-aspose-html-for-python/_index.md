@@ -52,10 +52,6 @@ title: كيفية تحويل HTML إلى PNG باستخدام Aspose.HTML للب
 url: /ar/python/general/how-to-convert-html-to-png-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PNG باستخدام Aspose.HTML للغة Python
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PNG** في مشروع Python، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية حفظ HTML كـ PNG، وتصدير HTML كـ PNG، وإنشاء PNG من HTML باستخدام مكتبة Aspose.HTML.
@@ -240,8 +236,3 @@ python convert_html_to_png.py
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Convert HTML to PNG – Batch Conversion Guide](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

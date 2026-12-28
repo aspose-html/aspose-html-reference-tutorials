@@ -23,10 +23,6 @@ title: Guardar HTML como ZIP en C# – Guía completa
 url: /es/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar HTML como ZIP en C# – Guía completa
 
 ¿Alguna vez necesitaste **guardar HTML como ZIP** pero no estabas seguro de qué clases de .NET usar? No eres el único: muchos desarrolladores se topan con este problema cuando quieren empaquetar una página web junto con sus recursos para uso sin conexión o para distribución. ¿La buena noticia? Con la clase incorporada `System.IO.Compression.ZipArchive` puedes hacerlo en unas pocas líneas, y además tendrás una forma limpia de controlar cómo se escribe cada recurso.
@@ -242,8 +238,3 @@ class Program
 2. **Paralelizar recursos grandes** – Si tienes decenas de megabytes de imágenes, considera encolar llamadas a `HandleResource` en un pool de `Task` y escribir al archivo concurrentemente (respetando la naturaleza de un solo escritor de `ZipArchive`).  
 3. **Comprimir con criterio** – `ZipArchive` usa Deflate por defecto. Para archivos ya comprimidos (JPEG, PNG), puedes establecer `entry.CompressionLevel = CompressionLevel.NoCompression` para acelerar la operación.  
 4. **Seguridad** – Si el ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

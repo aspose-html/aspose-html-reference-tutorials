@@ -24,10 +24,6 @@ title: Hur man kombinerar teckensnitt programatiskt i C# – Steg‑för‑steg�
 url: /sv/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kombinerar teckensnitt programatiskt i C#
 
 Har du någonsin undrat **hur man kombinerar teckensnitt** i en enda rad C#‑kod? Kanske bygger du en webbaserad redigerare, en PDF‑generator eller ett spel‑UI, och du behöver text som är både **fet** *och* *kursiv* samtidigt. Den goda nyheten är att du inte behöver skriva ett dussin separata anrop—bara ett litet bitvis trick och du är klar.
@@ -228,8 +224,3 @@ Vi har gått igenom **hur man kombinerar teckensnitt** i C# från grunden: defin
 Nu när du känner till tricket, kör igång och experimentera—lägg till understrykning, genomstrykning eller till och med anpassade flaggor för skugga eller relief‑effekter. Mönstret skalar vackert och låter dig hålla din UI‑kod ren och uttrycksfull.
 
 Om du fann den här guiden hjälpsam, överväg att dela den med kollegor eller ge ett stjärnmärke till repot där du förvarar dina grafik‑verktyg. Lycka till med kodandet, och må din text alltid se exakt ut som du föreställer dig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

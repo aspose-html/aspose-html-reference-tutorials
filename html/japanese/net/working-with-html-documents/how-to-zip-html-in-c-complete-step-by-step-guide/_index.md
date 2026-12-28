@@ -22,16 +22,6 @@ title: C#でHTMLをZIPする方法 – 完全ステップバイステップガ�
 url: /ja/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをZIPに圧縮する方法 – 完全ステップバイステップガイド
 
 CSS、画像、スクリプトをすべて単一のパッケージとして配布できるように、**how to zip html** ファイルが必要になったことはありませんか？ あなただけではありません。多くのウェブデプロイシナリオでは、同僚がフォルダーにドロップしてすぐに開けるポータブルなバンドルが欲しいものです。良いニュースは、数行の C# と Aspose.HTML ライブラリを使えば、**save html with css** が可能で、画像を埋め込み、**create zip archive c#** を一時フォルダーなしで実現できることです。
@@ -267,8 +257,3 @@ class Program
 このガイドが役立ったらシェアしたり、独自の工夫をコメントで共有したり、Aspose.HTML のドキュメントで PDF 変換や HTML から画像へのレンダリングなど、さらに高度なシナリオを探求してください。Happy coding!
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="how to zip html illustration"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

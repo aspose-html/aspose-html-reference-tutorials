@@ -23,10 +23,6 @@ title: uruchom wiele wątków w Javie – użyj try‑with‑resources w Javie
 url: /pl/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uruchamianie wielu wątków java – użycie try with resources java
 
 Zastanawiałeś się kiedyś, jak **uruchamiać wiele wątków java** bez wzajemnego kolidowania? Nie jesteś jedyny — większość programistów napotyka ten sam problem, gdy próbują współdzielić mutowalny obiekt między wątkami. Dobre wieści? Istnieje czyste, nowoczesne rozwiązanie, które zaczyna się od instrukcji `try‑with‑resources`.
@@ -233,8 +229,3 @@ Od tego momentu możesz rozważyć:
 - Dodanie bardziej zaawansowanej obsługi błędów lub logiki ponownych prób dla zawodnych operacji I/O.
 
 Wypróbuj to, zmień liczbę pracowników i obserwuj, jak wyjście konsoli pozostaje uporządkowane — bez
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /zh-hant/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML 中加入自訂 Java 處理程式
 
 ## 介紹
@@ -179,9 +175,3 @@ A: 您可在 Aspose 社群論壇 [here](https://forum.aspose.com/c/html/29) 尋�
 - [使用 URL 載入 HTML（.NET）— Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [.NET 環境設定 — Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [.NET 建立串流提供者 — Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

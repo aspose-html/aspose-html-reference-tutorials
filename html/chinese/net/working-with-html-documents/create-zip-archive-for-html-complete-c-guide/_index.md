@@ -23,10 +23,6 @@ title: 为HTML创建ZIP压缩档案 – 完整C#指南
 url: /zh/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 HTML 创建 Zip 存档 – 完整 C# 指南
 
 是否曾经需要为网页 **创建 zip 存档** 却不知从何入手？你并非唯一——许多开发者在想要发布 HTML 报告、离线文档包或静态站点快照时都会遇到这个难题。好消息是，只需几行 C# 代码和 Aspose.HTML，你就可以 **将 HTML 保存为 zip**，几乎像魔法一样。
@@ -232,8 +228,3 @@ class ZipResourceHandler : ResourceHandler
 我们刚刚介绍了如何使用 C# 和 Aspose.HTML **创建 zip 存档** 用于 HTML 页面，演示了 **自定义资源处理器** 的工作原理、**将 HTML 保存为 zip** 的完整步骤，以及一系列面向真实场景的实用技巧。无论你是在构建离线文档生成器、报表引擎，还是一个简单的 “下载此页面” 功能，这种模式都能很好地扩展。
 
 接下来，你可能会探索 **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

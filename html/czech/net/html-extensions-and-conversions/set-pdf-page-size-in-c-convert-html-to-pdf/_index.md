@@ -23,10 +23,6 @@ title: Nastavte velikost stránky PDF v C# – Převod HTML na PDF
 url: /cs/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte velikost stránky PDF v C# – Převod HTML na PDF
 
 Už jste někdy potřebovali **nastavit velikost stránky PDF** při *převodu HTML na PDF* a přemýšleli, proč výstup vypadá posunutý? Nejste v tom sami. V tomto tutoriálu vám ukážeme, jak **nastavit velikost stránky PDF** pomocí Aspose.HTML, uložit HTML jako PDF a dokonce vygenerovat PDF formátu A4 s ostrým textovým hintováním.
@@ -189,8 +185,3 @@ Prošli jsme celý proces, jak **nastavit velikost stránky PDF** při **konverz
 Co dál? Zkuste nahradit rozměry A4 vlastní velikostí účtenky, experimentujte s různými `TextOptions` (např. `FontEmbeddingMode`) nebo spojte více HTML fragmentů do vícestránkového PDF. Knihovna je flexibilní – tak neváhejte posouvat hranice.
 
 Pokud vám tento průvodce přišel užitečný, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy nebo zanechte komentář s vlastními tipy. Šťastné programování a užívejte si ty perfektně velké PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

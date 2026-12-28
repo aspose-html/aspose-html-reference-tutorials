@@ -31,10 +31,6 @@ title: كيفية تنزيل الأيقونات باستخدام بايثون �
 url: /ar/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تُحمِّل الأيقونات باستخدام بايثون – دليل شامل
 
 هل تساءلت يوماً **كيف تُحمِّل الأيقونات** من موقع ويب دون النقر بزر الفأرة الأيمن على كل واحدة؟ لست وحدك. سواءً كنت تبني أداة تدقيق للعلامات التجارية أو تريد نسخة محلية من كل أيقونة (favicon) تصادفها، فإن إتقان هذه المهمة سيوفر لك الوقت والجهد.
@@ -245,8 +241,3 @@ for index, href in enumerate(icon_hrefs):
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

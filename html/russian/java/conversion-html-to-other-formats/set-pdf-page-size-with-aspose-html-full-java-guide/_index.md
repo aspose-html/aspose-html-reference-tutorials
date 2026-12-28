@@ -26,12 +26,6 @@ title: Установка размера страницы PDF с помощью 
 url: /ru/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить размер страницы PDF с помощью Aspose HTML – Полное руководство по Java
 
 Когда‑то вам нужно было **установить размер страницы PDF** при преобразовании живой веб‑страницы в печатный документ? Вы не одиноки — разработчики постоянно борются с полями, DPI и размерами страниц, когда они **конвертируют веб‑страницу в PDF** для отчетов, счетов или архивирования.  
@@ -208,8 +202,3 @@ public class ConvertWithOptions {
 Есть дополнительные вопросы по **aspose html to pdf** или нужна помощь с конкретным краевым случаем? Оставляйте комментарий ниже или смотрите официальную документацию Aspose для более глубокого погружения. Приятного кодинга, и пусть ваши PDF всегда выглядят именно так, как вы задумали!  
 
 ![Set PDF page size illustration](set-pdf-page-size.png "Set PDF page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

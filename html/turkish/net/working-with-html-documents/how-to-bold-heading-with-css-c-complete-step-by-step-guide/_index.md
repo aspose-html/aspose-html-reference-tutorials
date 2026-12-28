@@ -23,10 +23,6 @@ title: CSS ve C# ile Başlığı Kalınlaştırma – Tam Adım Adım Rehber
 url: /tr/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlığı Kalın Yapma – CSS & C# İçin Tam Kılavuz
 
 Web sayfasında **başlığı kalın yapma** konusunda sonsuz belgeler arasında kaybolmadan merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, özellikle HTML, CSS ve biraz C#'ı UI'yi yönlendirmek için karıştırdıklarında hızlı bir görsel ayar gerektiğinde bu sorunu yaşar.  
@@ -286,8 +282,3 @@ Kalın ve italik görsel ipuçlarıdır, anlamsal değildir. Ekran okuyucular i�
 ## Sonuç
 
 **Başlığı kalın yapma**, **italik nasıl uygulanır** ve **kalın ve italik birlikte nasıl uygulanır** konularının yanı sıra **başlık yazı tipi kalınlığını** C# üzerinden programatik olarak ayarlama konusundaki tüm incelikleri ele aldık. Küçük bir HTML sayfası, WinForms WebView2 hostu ve birkaç `ExecuteScriptAsync` çağrısı kullanarak,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

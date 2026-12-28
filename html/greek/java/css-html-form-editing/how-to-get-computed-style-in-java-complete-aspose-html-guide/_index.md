@@ -25,10 +25,6 @@ title: Πώς να Λάβετε το Υπολογισμένο Στυλ σε Java
 url: /el/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε το Υπολογισμένο Στυλ σε Java – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε το υπολογισμένο στυλ** για έναν κόμβο DOM όταν εργάζεστε με Java; Ίσως να δημιουργείτε έναν δημιουργό PDF, έναν web‑scraper, ή απλώς χρειάζεστε να επικυρώσετε την τελική εμφάνιση μιας σελίδας — ό,τι και να είναι, θα χρειαστείτε τις ακριβείς τιμές CSS μετά την εκτέλεση της αλυσίδας.
@@ -240,8 +236,3 @@ for (String prop : props) {
 - Συνδυασμός Aspose.HTML με μετατροπή PDF για ενσωμάτωση του στυλιζαρισμένου περιεχομένου απευθείας σε PDF.
 
 Δοκιμάστε το, τροποποιήστε τον επιλογέα, ανακτήστε διαφορετικές ιδιότητες και δείτε πώς προσαρμόζονται οι υπολογισμένες τιμές. Καλή προγραμματιστική, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

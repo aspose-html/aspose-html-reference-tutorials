@@ -22,10 +22,6 @@ title: Cara Mengaktifkan Antialiasing – Render HTML ke PNG dalam C#
 url: /id/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Antialiasing – Render HTML ke PNG di C#
 
 Pernah bertanya‑tanya **bagaimana cara mengaktifkan antialiasing** saat mengubah halaman web menjadi gambar? Anda tidak sendirian—para pengembang terus meminta screenshot yang lebih tajam, terutama ketika outputnya berupa PNG yang akan ditampilkan di layar ber‑DPI tinggi. Kabar baiknya, dengan Aspose.Html Anda cukup mengubah satu flag dan mendapatkan tepi yang halus tanpa trik pemrosesan gambar tambahan.
@@ -189,8 +185,3 @@ Kami telah membahas semua yang perlu Anda ketahui untuk **cara mengaktifkan anti
 Jika Anda siap untuk tantangan berikutnya, coba **convert html to image** secara massal, bereksperimen dengan format output berbeda, atau integrasikan kode ini ke dalam API web yang menyajikan screenshot sesuai permintaan. Prinsip yang sama berlaku, dan saklar antialiasing akan membuat visual Anda selalu tampak profesional.
 
 Selamat coding, semoga piksel Anda selalu halus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

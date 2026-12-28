@@ -24,10 +24,6 @@ title: 'Parsowanie HTML w Javie: wyodrębnij właściwość CSS i uzyskaj rozmia
 url: /pl/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza HTML w Javie – Kompletny przewodnik po wyodrębnianiu właściwości CSS i uzyskiwaniu rozmiaru czcionki
 
 Zastanawiałeś się kiedyś, jak **parse HTML with Java** i wyciągnąć dokładne style elementu? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą odczytać kolor akapitu lub jego rozmiar czcionki bezpośrednio z kodu, szczególnie gdy strona korzysta z zewnętrznych arkuszy stylów lub reguł inline.
@@ -250,8 +246,3 @@ Każde z tych rozszerzeń opiera się na technice, którą omówiliśmy — wię
 ## Zakończenie
 
 Przeszliśmy przez kompletny, gotowy do uruchomienia przykład, który pokazuje, jak **parse HTML with Java**, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

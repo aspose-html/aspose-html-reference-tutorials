@@ -22,10 +22,6 @@ title: เพิ่มองค์ประกอบลงใน Body – คู
 url: /th/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มองค์ประกอบลงใน Body – คู่มือ C# ฉบับสมบูรณ์ด้วย Aspose.HTML
 
 เคยต้องการ **append element to body** ของเอกสาร HTML จาก C# แล้วสงสัยทำไมตัวอย่างมักดูครึ่ง ๆ ครึ่ง ๆ ไหม? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ ตัวอย่างเริ่มต้นคุณจะเห็นว่ามีการเพิ่มพารากราฟเข้ามา แต่รายละเอียดการจัดสไตล์—เช่นการทำให้ข้อความ **set font weight bold** หรือการใช้ **set font family arial**—มักถูกละเว้น  
@@ -262,8 +258,3 @@ paragraph.SetAttribute("data-id", "12345");
 <img src="append-element-to-body.png" alt="ตัวอย่างการเพิ่มองค์ประกอบลงใน body" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

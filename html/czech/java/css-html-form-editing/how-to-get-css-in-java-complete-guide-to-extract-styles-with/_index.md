@@ -23,10 +23,6 @@ title: Jak získat CSS v Javě – Kompletní průvodce extrakcí stylů pomocí
 url: /cs/java/css-html-form-editing/how-to-get-css-in-java-complete-guide-to-extract-styles-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat CSS v Javě – Kompletní průvodce extrakcí stylů pomocí Aspose.HTML
 
 Už jste se někdy zamýšleli **jak získat CSS** z HTML souboru při psaní Java kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují načíst CSS vlastnost v Javě, zejména když je styl výsledkem kaskádových pravidel, nikoli jednoduché inline hodnoty.  
@@ -241,8 +237,3 @@ Pokud jste připraveni na další výzvu, zkuste extrahovat více vlastností na
 - Prozkoumat podrobněji **načtení HTML dokumentu v Javě** možnosti, jako nastavení vlastního base URL nebo zpracování skriptů.
 
 Nebojte se experimentovat, rozbíjet věci a pak je opravovat – tak opravdu pochopíte **jak získat CSS** v Java prostředí. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

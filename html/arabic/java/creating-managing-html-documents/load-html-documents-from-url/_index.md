@@ -65,10 +65,6 @@ url: /ar/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صفحة ويب Java – تحميل مستندات HTML من URL باستخدام Aspose.HTML
 
 ## مقدمة
@@ -202,15 +198,8 @@ public class LoadHtmlFromUrl {
 **تم الاختبار مع:** Aspose.HTML for Java 24.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [تحميل مستندات HTML من تدفق مع Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

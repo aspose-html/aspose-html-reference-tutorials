@@ -24,10 +24,6 @@ title: Εξαγωγή ήχου από HTML – Πώς να εξάγετε πολ
 url: /el/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ήχου από HTML – Πλήρης Εκμάθηση Εξαγωγής Πολυμέσων
 
 Κάποτε χρειάστηκε να **εξάγετε ήχο από HTML** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα κάνει τη βαριά δουλειά; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν μια ιστοσελίδα ενσωματώνει βίντεο ή podcasts και χρειάζονται τα ακατέργαστα αρχεία για επεξεργασία εκτός σύνδεσης.  
@@ -195,8 +191,3 @@ public class ExtractMedia {
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να κάνετε βρόχο σε όλα τα στοιχεία πολυμέσων, πειραματιστείτε με διαφορετικές μορφές εξόδου, ή ενσωματώστε τον extractor σε μια μεγαλύτερη διαδικασία web‑crawling. Οι δυνατότητες είναι απεριόριστες όπως το διαδίκτυο.
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε κάποιο ασυνήθιστο σενάριο; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

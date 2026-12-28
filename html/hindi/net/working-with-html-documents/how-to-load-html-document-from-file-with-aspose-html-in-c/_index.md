@@ -36,10 +36,6 @@ title: Aspose.HTML का उपयोग करके C# में फ़ाइ
 url: /hi/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल से HTML दस्तावेज़ को Aspose.HTML के साथ C# में लोड कैसे करें
 
 यदि आपको **फ़ाइल से HTML दस्तावेज़ लोड** करना है और उसकी रेंडरिंग को नियंत्रित करना है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि इमेज रेंडरिंग कैसे कॉन्फ़िगर करें, टेक्स्ट हिन्टिंग सक्षम करें, और एक कस्टम रिसोर्स हैंडलर प्रदान करें जो बाहरी एसेट्स के लिए खाली स्ट्रीम लौटाता है। गाइड के अंत तक आप प्रोसेस किए गए HTML को मेमोरी स्ट्रीम या अपनी पसंद के किसी अन्य गंतव्य में सहेज सकते हैं।
@@ -229,8 +225,3 @@ class MemoryResourceHandler : ResourceHandler
 - [Aspose.HTML के साथ .NET में रिमोट सर्वर से HTML लोड करना](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Aspose.HTML के साथ .NET में URL से HTML लोड करना](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [C# में HTML सहेजना – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Java’da Özel Kullanıcı Aracısını Ayarlama – Sandbox'ta Web Sayf
 url: /tr/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Özel Kullanıcı Aracısı (User Agent) Ayarlama – Web Sayfasını Sandbox’da Yükleme
 
 Hiç **Java’da özel kullanıcı aracısı ayarlama** ihtiyacı duydunuz mu, ancak hedef sitenin sizi bir mobil tarayıcı olarak algılamasını nasıl sağlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok site, *User‑Agent* başlığı tanıdık gelmediği sürece farklı HTML sunar ya da istekleri engeller. İyi haber? Aspose.HTML ile **sandbox içinde özel kullanıcı aracısı ayarlayabilir**, sayfayı yükleyebilir ve gerçek bir cihazın sayfayı render etmesi gibi DOM ile çalışabilirsiniz.
@@ -191,8 +187,3 @@ Sonraki adım olarak örneği, belirli öğeleri (`htmlDoc.getElementById(...)`)
 Farklı cihaz dizesi, ekran boyutu ya da özel başlıklarla denemeler yapmaktan çekinmeyin. Ne kadar çok oynarsanız, sunucuların çeşitli ajanlara nasıl tepki verdiğini o kadar iyi anlarsınız—bu, web otomasyonu, test ve veri çıkarımı için kritik bir beceridir.
 
 Kodlamanın tadını çıkarın, istekleriniz her zaman karşılanmış olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

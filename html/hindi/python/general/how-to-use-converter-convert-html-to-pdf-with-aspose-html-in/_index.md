@@ -30,10 +30,6 @@ title: कन्वर्टर का उपयोग कैसे करें
 url: /hi/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कनवर्टर का उपयोग कैसे करें – Aspose.HTML के साथ Python में HTML को PDF में बदलें
 
 क्या आपने कभी सोचा है **how to use converter** कि एक बड़े HTML पेज को एक सुगम PDF फ़ाइल में कैसे बदला जाए? आप अकेले नहीं हैं। कई डेवलपर्स को **convert html to pdf** करने की ज़रूरत पड़ने पर दिक्कत होती है और उन्हें नहीं पता कि कौन सी API सेटिंग्स प्रक्रिया को तेज़ और मेमोरी‑फ़्रेंडली रखती हैं। इस ट्यूटोरियल में, मैं आपको बिल्कुल दिखाऊँगा **how to use converter** Aspose.HTML for Python से, कैसे एक HTML दस्तावेज़ लोड करें, रिसोर्स हैंडलिंग को ट्यून करें, और अंत में PDF सहेजें। अंत तक आपके पास एक तैयार‑चलाने‑योग्य स्क्रिप्ट और यह स्पष्ट समझ होगी कि प्रत्येक विकल्प क्यों महत्वपूर्ण है।
@@ -222,8 +218,3 @@ doc = HTMLDocument(stream)
 - [HTML को PDF में Java के साथ कैसे कनवर्ट करें – Aspose.HTML for Java का उपयोग]( /html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/ )
 - [HTML‑to‑PDF Java के लिए फ़ॉन्ट्स कॉन्फ़िगर करने हेतु Aspose.HTML का उपयोग कैसे करें]( /html/english/java/configuring-environment/configure-fonts/ )
 - [Java में HTML को PDF में कनवर्ट करें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड]( /html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 將 docx 轉換為 markdown – 完整逐步指南
 url: /zh-hant/python/general/convert-docx-to-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 docx 轉換為 markdown – 完整逐步指南
 
 有沒有想過要 **將 docx 轉換為 markdown** 卻不想抓狂？你並不孤單。許多開發者需要 *將 word 匯出為 markdown* 以供靜態網站產生器、文件流程或只是保留合約的輕量版。在本教學中，我們將示範如何使用 Aspose.Words for Python / .NET 以乾淨且可重現的方式 **將 docx 轉換為 markdown**，並說明那些常讓人卡關的小細節。
@@ -298,8 +294,3 @@ Markdown 預設使用 UTF‑8 編碼，但若來源檔案含有特殊符號（�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

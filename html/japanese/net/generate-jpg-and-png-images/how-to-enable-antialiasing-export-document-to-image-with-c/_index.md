@@ -21,10 +21,6 @@ title: アンチエイリアスの有効化方法 – C#でドキュメントを
 url: /ja/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アンチエイリアシングの有効化方法 – C#でドキュメントを画像としてエクスポート
 
 ドキュメントを画像に変換するときに **アンチエイリアシングを有効にする方法** を疑問に思ったことはありませんか？ `Save` を手早く呼び出してみて、特に斜めの線がギザギザに見えることがあったかもしれません。良いニュースは、グラフィックの専門家は必要なく、C# の数行と適切なオプションさえあればできる、ということです。
@@ -214,8 +210,3 @@ class Program
 Happy coding, and enjoy those crisp, antialiased images!
 
 ![アンチエイリアシングが有効なレンダリングPNG](output.png "アンチエイリアシングが有効なレンダリングPNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

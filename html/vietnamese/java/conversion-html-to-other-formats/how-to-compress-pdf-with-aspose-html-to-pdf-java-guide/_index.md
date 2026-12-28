@@ -22,10 +22,6 @@ title: Cách nén PDF bằng Aspose HTML sang PDF – Hướng dẫn Java
 url: /vi/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nén PDF với Aspose HTML sang PDF – Hướng dẫn Java
 
 Bạn có bao giờ tự hỏi **cách nén pdf** nhanh chóng khi chuyển các trang HTML thành PDF không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các PDF của họ phình to sau khi chuyển đổi, đặc biệt trên các trang ưu tiên di động nơi băng thông quan trọng. Tin tốt? Với Aspose.HTML cho Java, bạn có thể thu nhỏ các PDF — và bạn cũng có thể chỉ cho bộ chuyển đổi hiển thị trang như thể nó được hiển thị trên một thiết bị có kích thước tùy chỉnh.
@@ -204,8 +200,3 @@ Chúng tôi đã trình bày cách **nén pdf** khi chuyển đổi HTML sang PD
 Bước tiếp theo? Hãy thử nghiệm với các kích thước màn hình khác nhau, điều chỉnh `setImageQuality` để nén chặt hơn, hoặc nối chuỗi chuyển đổi với bước ký PDF. Bạn cũng có thể khám phá các định dạng đầu ra khác của Aspose (ví dụ, DOCX hoặc PNG) bằng cùng kỹ thuật sandbox.
 
 Chúc lập trình vui vẻ, và tận hưởng những PDF gọn nhẹ hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

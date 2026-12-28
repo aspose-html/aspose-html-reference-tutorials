@@ -24,10 +24,6 @@ title: Como combinar fontes programaticamente em C# – Guia passo a passo
 url: /pt/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Combinar Fontes Programaticamente em C#
 
 Já se perguntou **como combinar fontes** em uma única linha de código C#? Talvez você esteja construindo um editor baseado na web, um gerador de PDF ou uma UI de jogo, e precise de texto que seja **negrito** *e* *itálico* ao mesmo tempo. A boa notícia é que você não precisa escrever dezenas de chamadas separadas — apenas um pequeno truque bitwise e pronto.
@@ -242,8 +238,3 @@ Cobremos **como combinar fontes** em C# do zero: definindo um enum `[Flags]`, me
 Agora que você conhece o truque, experimente — adicione sublinhado, tachado ou até flags customizadas para sombra ou efeito emboss. O padrão escala perfeitamente, permitindo que seu código UI permaneça limpo e expressivo.
 
 Se este guia foi útil, compartilhe com a equipe ou dê uma estrela ao repositório onde você guarda suas utilidades gráficas. Boa codificação, e que seu texto sempre apareça exatamente como você imagina!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

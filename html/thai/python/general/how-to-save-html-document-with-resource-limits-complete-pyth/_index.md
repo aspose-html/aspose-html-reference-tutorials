@@ -64,10 +64,6 @@ title: วิธีบันทึกเอกสาร HTML ด้วยข้�
 url: /th/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสาร HTML – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึกเอกสาร html** พร้อมควบคุมขนาดของทรัพยากรที่เชื่อมโยงหรือไม่? บางทีคุณอาจได้ทำการรวบรวมเว็บไซต์ขนาดใหญ่ แต่ไฟล์ HTML ที่ส่งออกกลับพองใหญ่เพราะทุกไฟล์ CSS และ JavaScript ดึงไฟล์อื่นเข้ามาอีกและต่อเนื่อง สรุปคือคุณต้องการวิธีบอกตัวบันทึกว่า “หยุดดึงลึกเกินกว่าที่กำหนด”
@@ -265,8 +261,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

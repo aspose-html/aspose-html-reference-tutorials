@@ -23,10 +23,6 @@ title: Δημιουργία συμβολοσειράς HTML εγγράφου κ�
 url: /el/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Συμβολοσειράς Εγγράφου HTML και Απόδοση σε Αρχείο – Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **create html document string** επί τόπου και να αναρωτηθείτε πώς να πάρετε ένα πραγματικό αρχείο από αυτό; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις web‑automation ή δημιουργίας αναφορών ξεκινάτε με ένα μικρό απόσπασμα HTML, έπειτα χρειάζεται να **render html to file** ώστε οι browsers, email clients ή downstream services να το χρησιμοποιήσουν.  
@@ -273,8 +269,3 @@ Verification passed – heading is present.
 ## Συμπέρασμα
 
 Τώρα ξέρετε **how to create html document string**, το τροφοδοτείτε στο Aspose.HTML, και **render html to file** διατηρώντας το CSS και τις εικόνες. Το tutorial κάλυψε τα πάντα από το
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

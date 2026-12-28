@@ -25,10 +25,6 @@ title: HTML PNG-re konvertálása – Teljes Java útmutató
 url: /hu/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a HTML-t PNG-re – Teljes Java útmutató
 
 Valaha is elgondolkodtál **hogyan renderelj HTML‑t** egy képfájlba anélkül, hogy böngészőt indítanál? Nem vagy egyedül – sok fejlesztőnek szüksége van egy megbízható módszerre, hogy egy weboldalt PNG‑vé alakítson jelentésekhez, bélyegképekhez vagy PDF‑ekhez. A jó hír, hogy az Aspose.HTML ezt gyerekjátékra változtatja. Ebben a tutorialban végigvezetünk a teljes folyamaton, a HTML dokumentum betöltésétől a viewport méret és DPI beállításáig, egészen a PNG kép konvertálásáig.
@@ -229,8 +225,3 @@ Ezekkel az eszközökkel automatizálhatod a bélyegkép‑generálást, PDF‑e
 - **Performance Tuning:** Kísérletezz különböző DPI értékekkel és a sandbox újrahasználatával a nagy‑léptékű feladatok felgyorsításához.
 
 Ha kérdésed van – például „Mi van, ha a HTML‑m JavaScript‑et használ?” – írd meg kommentben. Boldog renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

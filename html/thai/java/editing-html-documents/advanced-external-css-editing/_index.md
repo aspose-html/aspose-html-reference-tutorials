@@ -40,10 +40,6 @@ url: /th/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข CSS: การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -178,11 +174,3 @@ A: แน่นอน. สร้างสตริง CSS ใน Java ตาม�
 - [เพิ่ม CSS ไปยังเอกสาร HTML ด้วย Aspose.HTML สำหรับ Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [วิธีเพิ่ม CSS – CSS แบบอินไลน์ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [เทคนิคการขยาย CSS ขั้นสูงด้วย Aspose.HTML สำหรับ Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

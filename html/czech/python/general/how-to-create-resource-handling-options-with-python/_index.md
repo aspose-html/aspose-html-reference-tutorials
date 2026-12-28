@@ -34,10 +34,6 @@ title: Jak vytvořit možnosti správy zdrojů v Pythonu
 url: /cs/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit možnosti zpracování zdrojů v Pythonu
 
 Pokud potřebujete **vytvořit možnosti zpracování zdrojů** pro export do Markdownu, tento průvodce vám poskytne kompletní řešení. Uvidíte přesně **jak nastavit maximální hloubku zpracování**, aby se vnořené zdroje přestaly zpracovávat po požadované úrovni.
@@ -185,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak zkomprimovat HTML v C# – Tutoriál pro vlastní správce zdrojů](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Jak vytvořit vlastní správce schématu s Aspose.HTML pro Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

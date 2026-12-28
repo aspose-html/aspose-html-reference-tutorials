@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML ด้วย C# – แปลง H
 url: /th/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ด้วย C# – แปลง HTML เป็น PNG
 
 เคยต้อง **สร้างเอกสาร HTML ด้วย C#** แล้วแปลงเป็นภาพ PNG อย่างรวดเร็วหรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่ต้องการภาพตัวอย่างย่อส่วน, หรือแค่ต้องการวิธีง่าย ๆ ในการสร้างกราฟิกจาก markup. ไม่ว่ากรณีใดก็ตาม คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างที่พร้อมรันเต็มรูปแบบที่ **สร้างเอกสาร HTML ด้วย C#**, ตั้งสไตล์ให้ย่อหน้า, และ **แปลง HTML เป็น PNG** ด้วย Aspose.HTML.
@@ -210,8 +206,3 @@ class FontStyleDemo
 คุณได้เรียนรู้วิธี **สร้างเอกสาร HTML ด้วย C#**, ตั้งสไตล์ให้องค์ประกอบ, และ **เรนเดอร์ HTML เป็น PNG** ด้วย Aspose.HTML. โค้ดเต็มด้านบนครอบคลุมเวิร์กโฟลว์ **convert HTML to image** ตั้งแต่การสร้างเอกสารจนถึงการบันทึกไฟล์ PNG. อย่าลังเลทดลองกับฟอนต์, สี, และการปรับเลย์เอาต์—เพราะขีดจำกัดมีแค่จินตนาการของคุณ.
 
 ขอให้เขียนโค้ดสนุกและภาพหน้าจอของคุณเต็มไปด้วยพิกเซลที่สมบูรณ์แบบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

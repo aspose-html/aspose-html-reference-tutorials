@@ -24,10 +24,6 @@ title: Thêm phần tử vào Body – Hướng dẫn C# đầy đủ với Aspo
 url: /vi/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Phần Tử Vào Body – Hướng Dẫn C# Hoàn Chỉnh với Aspose.HTML
 
 Bạn đã bao giờ cần **append element to body** một tài liệu HTML từ C# và tự hỏi tại sao các ví dụ luôn trông chưa hoàn thiện? Bạn không phải là người duy nhất. Trong nhiều đoạn mã nhanh, bạn sẽ thấy một đoạn văn được thêm vào, nhưng các chi tiết về kiểu dáng—như làm cho văn bản **set font weight bold** hoặc sử dụng **set font family arial**—đều bị bỏ qua.  
@@ -266,8 +262,3 @@ Bạn có cách tiếp cận nào khác? Hãy chia sẻ trong phần bình luậ
 <img src="append-element-to-body.png" alt="append element to body example" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

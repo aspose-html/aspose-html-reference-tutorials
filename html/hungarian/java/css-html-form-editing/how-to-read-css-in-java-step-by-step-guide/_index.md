@@ -24,10 +24,6 @@ title: Hogyan olvassuk a CSS-t Java-ban – Lépésről lépésre útmutató
 url: /hu/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan olvassuk a css-t Java-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan olvassuk a css-t** egy HTML fájlból, miközben Java kódot írsz? Nem vagy egyedül – a fejlesztők gyakran elakadnak, amikor a saját, nyers stílusra és a kaszkád lefutása után kapott végső számított értékre is szükségük van.  
@@ -222,8 +218,3 @@ Mindezek az ötletek az általunk lefedett alapvető koncepciókra épülnek: **
 ---
 
 *Boldog kódolást! Ha bármilyen furcsasággal találkoztál a **how to read css** megértése közben, hagyj megjegyzést alább, és együtt megoldjuk a problémát.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

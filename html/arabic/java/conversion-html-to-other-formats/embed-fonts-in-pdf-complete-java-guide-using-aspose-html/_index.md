@@ -53,10 +53,6 @@ title: تضمين الخطوط في PDF – دليل Java الكامل باست�
 url: /ar/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في PDF – دليل Java كامل باستخدام Aspose HTML
 
 Need to **embed fonts in PDF** when converting HTML with Java? You're in the right place. Whether you're generating invoices, reports, or marketing flyers, missing fonts can turn a polished document into a garbled mess on the recipient’s machine. In this tutorial we’ll walk through a clean, end‑to‑end **aspose convert html to pdf** workflow that guarantees the fonts stay right where you put them.
@@ -249,15 +245,8 @@ The same **aspose convert html to pdf** logic applies; fonts remain embedded bec
 
 ## مثال كامل يعمل (جميع الشيفرات في مكان واحد)
 
-
-
 ## دروس ذات صلة
 
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF باستخدام Java](/html/english/java/configuring-environment/configure-fonts/)
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية تضمين الخطوط عند تحويل EPUB إلى PDF باستخدام Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

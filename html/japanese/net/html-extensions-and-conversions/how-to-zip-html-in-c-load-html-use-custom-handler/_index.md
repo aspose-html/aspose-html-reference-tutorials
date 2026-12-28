@@ -21,21 +21,6 @@ title: C#でHTMLをZIPする方法 – HTMLを読み込み、カスタムハン�
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を ZIP 圧縮する方法 – 完全エンドツーエンドガイド
 
 HTML を **ZIP 圧縮**しながら、元のファイルを編集したり画像としてレンダリングしたりできる方法を考えたことはありますか？たとえば、レポートツールでウェブページとそのアセットをまとめて配布したい場合や、静的サイトを単一のアーカイブとして配布したい場合に役立ちます。どちらにせよ、ここに来たあなたは正しい場所にいます。
@@ -252,8 +237,3 @@ C# で **HTML を ZIP 圧縮**する手順を最初から最後まで網羅し�
 Happy coding, and enjoy the simplicity of bundling web content with C#!
 
 ![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "HTML を ZIP 圧縮し PNG にレンダリングするフロー図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

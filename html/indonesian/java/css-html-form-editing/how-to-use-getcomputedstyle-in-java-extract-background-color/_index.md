@@ -25,10 +25,6 @@ title: Cara menggunakan getcomputedstyle di Java – Ekstrak warna latar belakan
 url: /id/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan getcomputedstyle di Java – Ekstrak warna latar belakang dan properti CSS lainnya
 
 Pernah bertanya-tanya **bagaimana cara menggunakan getcomputedstyle** untuk membaca warna tepat yang diterapkan browser pada sebuah elemen? Mungkin Anda sedang membangun suite pengujian visual‑regression, atau Anda hanya perlu mengambil ukuran font akhir untuk ekspor PDF. Apa pun kasusnya, tantangannya tetap sama: Anda memiliki file HTML, Anda membutuhkan CSS yang *computed*, bukan sekadar aturan stylesheet mentah.
@@ -279,8 +275,3 @@ Langkah selanjutnya? Coba perluas helper untuk:
 - Mengintegrasikan dengan browser headless untuk penanganan media‑query penuh.
 
 Silakan bereksperimen, dan beri tahu kami
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

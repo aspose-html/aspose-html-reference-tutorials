@@ -63,10 +63,6 @@ title: إنشاء ماركداون من HTML – دليل بايثون الكا�
 url: /ar/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء markdown من html – دليل Python الكامل (Aspose.HTML)
 
 هل احتجت يوماً إلى **إنشاء markdown من html** لكن لم تكن متأكدًا أي مكتبة تثق بها؟ لست وحدك. يواجه العديد من المطورين عائق العثور على طريقة موثوقة لـ *تحويل html إلى markdown* دون التعامل مع تعبيرات regex الفوضوية.  
@@ -306,7 +302,6 @@ Converter.convert_html(doc, "inline.md", MarkdownSaveOptions())
 *صورة: لقطة شاشة لنتيجة التحويل (sample.md) تُظهر Markdown نظيف بعد استخدام Aspose.HTML.*  
 **النص البديل:** *إنشاء markdown من html – مثال ملف Markdown تم إنشاؤه بواسطة Aspose.HTML للـ Python*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -314,8 +309,3 @@ Converter.convert_html(doc, "inline.md", MarkdownSaveOptions())
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

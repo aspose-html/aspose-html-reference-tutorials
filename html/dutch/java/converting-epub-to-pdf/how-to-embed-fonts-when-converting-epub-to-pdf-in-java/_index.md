@@ -23,10 +23,6 @@ title: PDF-paginagrootte instellen & lettertypen insluiten voor EPUB naar PDF in
 url: /nl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginagrootte instellen & lettertypen insluiten voor EPUB naar PDF in Java
 
 Als je **PDF-paginagrootte moet instellen** terwijl je **EPUB naar PDF converteert** en wilt garanderen dat het resulterende document er precies uitziet als de bron, ben je hier op het juiste adres. In deze tutorial lopen we een volledig, productie‑klaar Java‑voorbeeld door dat laat zien hoe je **lettertypen insluit in PDF**, een **aangepaste PDF-paginagrootte** kiest, en de conversie uitvoert met Aspose.HTML. Aan het einde heb je een kant‑klaar programma dat elke keer een getrouwe PDF produceert.
@@ -220,10 +216,3 @@ Happy coding, en moge je PDF‑bestanden altijd precies zo eruitzien als jij wil
 **Laatst bijgewerkt:** 2026-04-12  
 **Getest met:** Aspose.HTML for Java 23.10  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Πώς να Αναλύσετε HTML σε Python – Πλήρης Οδηγ
 url: /el/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναλύσετε HTML σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναλύσετε HTML** σε ένα script Python χωρίς να φορτώσετε έναν βαρύ περιηγητή; Δεν είστε μόνοι. Οι περισσότεροι από εμάς χρειάζονται απλώς να **φορτώσουμε ένα αρχείο HTML**, να εξάγουμε μερικές επικεφαλίδες, και ίσως να πάρουμε ένα ή δύο συνδέσμους λήψης. Σε αυτό το tutorial θα σας δείξω ακριβώς αυτό—χρησιμοποιώντας μια μικρή βιβλιοθήκη, έναν CSS selector, και ένα παράδειγμα XPath contains για **να λάβετε τις τιμές του χαρακτηριστικού href**.
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Πώς να Προσθέσετε CSS – Inline CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

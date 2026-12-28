@@ -22,10 +22,6 @@ title: Jak číst CSS v Javě – Získat vypočtený styl
 url: /cs/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst CSS v Javě – Získat vypočtený styl
 
 Chtěli jste někdy vědět **jak číst CSS** z HTML souboru při psaní Java kódu? Nejste sami – mnoho vývojářů narazí na tuto překážku, když potřebují logiku citlivou na styly nebo generovat reporty, které odrážejí vzhled stránky. Dobrou zprávou je, že s několika moderními API můžete získat přesně vypočtené hodnoty, které potřebujete, například barvu pozadí divu, aniž byste museli sami parsovat surové stylové listy.
@@ -188,8 +184,3 @@ public class CssReader {
 ```
 
 **Očekávaný výstup** (předpokládáme, že `sample.html` obsahuje `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

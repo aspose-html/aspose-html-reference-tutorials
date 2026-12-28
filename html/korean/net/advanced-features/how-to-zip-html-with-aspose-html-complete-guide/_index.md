@@ -22,10 +22,6 @@ title: Aspose HTML로 HTML 압축하는 방법 – 완전 가이드
 url: /ko/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML을 사용하여 HTML 압축하기 – 완전 가이드
 
 HTML을 모든 이미지, CSS 파일 및 참조하는 스크립트와 함께 **HTML을 zip** 해야 할 때가 있나요? 오프라인 도움말 시스템을 위한 다운로드 패키지를 만들거나, 정적 사이트를 하나의 파일로 배포하고 싶을 수도 있습니다. 어느 경우든 **HTML을 zip하는 방법**을 배우는 것은 .NET 개발자 도구 상자에 유용한 기술입니다.
@@ -224,8 +220,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 이제 정적 사이트용 zip 패키지, 문서 번들 내보내기, 혹은 오프라인 백업 자동화 등을 몇 줄의 C# 코드만으로 자신 있게 만들 수 있습니다.
 
 특별한 팁이 있나요? 댓글로 공유해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

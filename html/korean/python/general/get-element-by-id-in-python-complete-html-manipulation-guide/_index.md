@@ -52,10 +52,6 @@ title: Python에서 ID로 요소 가져오기 – 완전한 HTML 조작 가이�
 url: /ko/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 id로 요소 가져오기 – 완전한 HTML 조작 가이드
 
 빠른 Python 스크립트를 작성하면서 HTML 페이지에서 **get element by id**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 사이트를 크롤링하거나 로컬 보고서를 수정하기 시작할 때 바로 그 장애물에 부딪힙니다. 좋은 소식은? 몇 줄의 코드만으로 요소의 텍스트를 읽고, 배경 색을 변경하고, 새로운 속성을 설정할 수 있으며, 모두 편집기를 떠나지 않고 할 수 있다는 것입니다.
@@ -277,8 +273,3 @@ Now that you’ve mastered the basics, consider these next steps:
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

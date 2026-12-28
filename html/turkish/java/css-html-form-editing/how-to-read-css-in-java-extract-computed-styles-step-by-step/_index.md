@@ -24,10 +24,6 @@ title: Java'da CSS Nasıl Okunur – Hesaplanmış Stilleri Adım Adım Çıkarm
 url: /tr/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da CSS Nasıl Okunur – Hesaplanmış Stiller Adım Adım Çıkarılıyor
 
 HTML dosyasından **CSS’i nasıl okuyacağınızı** hiç merak ettiniz mi? Belki vurgulanan bir paragrafın arka plan rengini çekmeniz gerekiyor ya da kullanıcı‑tanımlı stillere uyum sağlayan bir tema motoru geliştiriyorsunuz. Kısacası **class’a göre eleman seçmek**, hesaplanmış stilini almak ve ardından **CSS özelliklerini çıkarmak** istiyorsunuz.  
@@ -225,8 +221,3 @@ Sonraki adımda **extract css properties java** konusunu daha karmaşık senaryo
 Sorularınız mı var ya da ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın, mutlu kodlamalar!
 
 ![Java’nın CSS’i nasıl okuduğunu, sınıfa göre bir elemanı seçtiğini ve hesaplanmış stili çıkardığını gösteren diyagram – how to read css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

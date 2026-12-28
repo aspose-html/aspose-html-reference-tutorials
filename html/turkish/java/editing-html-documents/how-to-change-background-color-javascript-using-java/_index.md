@@ -37,10 +37,6 @@ title: Java kullanarak JavaScript ile arka plan rengini nasıl değiştiririz
 url: /tr/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak background color javascript değiştirme
 
 Mevcut bir HTML dosyasında **change background color javascript** değiştirmeniz gerekiyorsa, bunu tarayıcı açmadan tamamen Java üzerinden yapabilirsiniz. Bu öğreticide **load html in java**, küçük bir JavaScript kod parçasını çalıştırmayı ve ardından **modify html with java** sayesinde sayfanın arka planının güncellenmesini gösteriyoruz.  
@@ -239,8 +235,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Computed Style Java – HTML'den Arka Plan Rengini Çıkar](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [HTML'yi Nasıl Yüklenir, Cihaz DPI'sı Ayarlanır ve Arka Plan Rengi Okunur](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Java'da JavaScript'ten HTML Oluşturma – Tam Adım Adım Kılavuz](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

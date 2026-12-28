@@ -69,10 +69,6 @@ title: Vykreslit HTML do PDF v C# – Zlepšit kvalitu textu v PDF
 url: /cs/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PDF v C# – Zlepšení kvality textu PDF
 
 Už jste někdy potřebovali **renderovat HTML do PDF**, ale obávali se, že výsledný text bude rozmazaný? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když poprvé zkusí převést webové stránky do tištěných dokumentů. Dobrá zpráva? S několika drobnými úpravami můžete získat břitko ostré glyfy díky subpixelovému renderování a celý proces zůstane jedním čistým voláním C#.
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte HTML dokument se stylovaným textem a exportujte do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Převod HTML do PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

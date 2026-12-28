@@ -55,10 +55,6 @@ title: Сохранить HTML как ZIP с пользовательским о
 url: /ru/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить HTML в ZIP с пользовательским обработчиком ресурсов в C#
 
 Если вам нужно **сохранить HTML в ZIP**, контролируя, как сохраняются связанные ресурсы, это руководство предоставляет полное решение. Вы узнаете, как создать пользовательский обработчик ресурсов, настроить параметры сохранения Aspose.HTML и сформировать переносимый ZIP‑архив, содержащий HTML‑файл и его активы.
@@ -313,8 +309,3 @@ HTML saved as ZIP at: C:\path\to\YOUR_DIRECTORY\output.zip
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

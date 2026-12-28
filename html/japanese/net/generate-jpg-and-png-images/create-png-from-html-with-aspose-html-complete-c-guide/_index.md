@@ -56,10 +56,6 @@ title: Aspose.HtmlでHTMLからPNGを作成する – 完全なC#ガイド
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HtmlでHTMLからPNGを作成 – 完全なC#ガイド
 
 HTMLからPNGを**作成**する方法を、何十ものコマンドラインツールと格闘せずに知りたくありませんか？ あなたは一人ではありません。多くの開発者が動的なウェブスニペットをレポート、メール、サムネイル用の鮮明なPNG画像に変換したいと考えており、信頼できるプログラム的な方法を求めています。このガイドではHTMLをPNGにレンダリングし、HTMLをPNGとして保存し、さらに**フォントスタイルの結合**（イタリック + ボールド）を単一のクリーンなC#ソリューションで実現します。
@@ -268,8 +264,3 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 - [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML を PNG としてレンダリングする方法 – 完全な C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [HTML から PNG を作成 – 完全な C# レンダリングガイド](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

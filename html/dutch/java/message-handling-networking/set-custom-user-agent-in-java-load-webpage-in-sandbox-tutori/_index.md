@@ -24,10 +24,6 @@ title: Aangepaste user‑agent instellen in Java – Webpagina laden in sandbox�
 url: /nl/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste user agent instellen in Java – Webpagina laden in sandbox
 
 Heb je ooit **een aangepaste user agent moeten instellen in Java** maar wist je niet hoe je de doelwebsite kunt laten denken dat je een mobiele browser bent? Je bent niet de enige. Veel sites leveren verschillende HTML of blokkeren zelfs verzoeken tenzij de *User‑Agent* header er vertrouwd uitziet. Het goede nieuws? Met Aspose.HTML kun je **een aangepaste user agent instellen** binnen een sandbox, de pagina laden en met de DOM werken alsof een echt apparaat deze heeft gerenderd.
@@ -190,8 +186,3 @@ Vervolgens kun je overwegen het voorbeeld uit te breiden om specifieke elementen
 Voel je vrij om te experimenteren met verschillende apparaat‑strings, schermgroottes, of zelfs aangepaste headers. Hoe meer je speelt, hoe beter je begrijpt hoe servers reageren op verschillende agents—een cruciale vaardigheid voor web‑automatisering, testen en data‑extractie.
 
 Veel plezier met coderen, en moge je verzoeken altijd welkom zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

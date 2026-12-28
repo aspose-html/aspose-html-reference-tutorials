@@ -22,10 +22,6 @@ title: كيفية ضغط ملفات HTML باستخدام Aspose.HTML – دلي
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML باستخدام Aspose.HTML – دليل خطوة بخطوة
 
 هل تساءلت يومًا **how to zip HTML** للملفات دون الحاجة إلى أداة سطر أوامر أو كتابة الكثير من الشيفرة المتكررة؟ أنت لست وحدك. يحتاج العديد من المطورين إلى تجميع صفحة HTML مع صورها وCSS والسكريبتات حتى يمكنهم إرسالها كأرشيف واحد — فكر في حزمة ويب محمولة يمكنك إرسالها عبر البريد الإلكتروني أو تخزينها في السحابة.
@@ -177,8 +173,3 @@ Files inside the generated ZIP:
 | **تصادم أسماء الملفات** | موردان يشاركان نفس الاسم في مجلدات مختلفة، لكن إدخال ZIP يستخدم اسم الملف فقط. | احفظ المسار النسبي الكامل (`info.Url.AbsolutePath`) عند إنشاء الإدخال (كما نفعل). |
 | **الملفات الكبيرة تسبب ضغطًا على الذاكرة** | يتم فتح الـ Streams بشكل متسلسل، لكن الـ ZIP يبقى في وضع التحديث. | للتعامل مع الأصول الضخمة، فكر في البث مباشرة إلى `FileStream` خارج الـ ZIP، ثم إضافتها لاحقًا باستخدام `CreateEntryFromFile`. |
 | **أسماء الملفات Unicode تتعطل** | الأحرف غير ASCII لا تُشفّر بشكل صحيح. | تأكد من أن المشروع يستخدم UTF-8 واضبط `entry.NameEncoding = Encoding.UTF8`. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

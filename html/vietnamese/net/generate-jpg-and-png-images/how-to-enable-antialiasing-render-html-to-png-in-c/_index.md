@@ -22,10 +22,6 @@ title: Cách bật khử răng cưa – Render HTML sang PNG trong C#
 url: /vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật khử răng cưa – Render HTML sang PNG trong C#
 
 Bạn đã bao giờ tự hỏi **cách bật khử răng cưa** khi chuyển một trang web thành hình ảnh chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn yêu cầu ảnh chụp màn hình sắc nét hơn, đặc biệt khi đầu ra là PNG sẽ được hiển thị trên màn hình DPI cao. Tin tốt là với Aspose.Html, bạn chỉ cần bật một cờ duy nhất và sẽ có các cạnh mượt mà mà không cần bất kỳ thủ thuật xử lý ảnh nào thêm.
@@ -189,8 +185,3 @@ Chúng ta đã bao quát mọi thứ bạn cần biết để **cách bật kh�
 Nếu bạn đã sẵn sàng cho thử thách tiếp theo, hãy thử **chuyển đổi html sang ảnh** hàng loạt, khám phá các định dạng đầu ra khác nhau, hoặc tích hợp đoạn mã này vào một API web cung cấp ảnh chụp màn hình theo yêu cầu. Các nguyên tắc vẫn áp dụng, và công tắc khử răng cưa sẽ giữ cho hình ảnh của bạn luôn chuyên nghiệp mỗi khi sử dụng.
 
 Chúc lập trình vui vẻ, và mong các pixel của bạn luôn mượt mà!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

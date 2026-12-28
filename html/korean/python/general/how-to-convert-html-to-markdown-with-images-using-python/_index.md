@@ -59,10 +59,6 @@ title: Python을 사용하여 이미지가 포함된 HTML을 마크다운으로 
 url: /ko/python/general/how-to-convert-html-to-markdown-with-images-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 이미지와 함께 마크다운으로 변환하는 방법 (Python 사용)
 
 HTML을 **마크다운으로 변환**하고 모든 연결된 이미지를 유지해야 한다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 블로그를 마이그레이션하거나, 문서를 추출하거나, 정적 사이트 생성기를 구축하는 경우에도 아래 단계들을 통해 **HTML을 마크다운으로 내보내기**를 몇 초 안에 할 수 있습니다.
@@ -222,8 +218,3 @@ Conversion complete! Markdown saved to: YOUR_DIRECTORY/page.md
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML에서 Java로 Markdown을 HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

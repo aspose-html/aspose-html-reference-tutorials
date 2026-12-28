@@ -51,10 +51,6 @@ title: Jak omezit vnořené zdroje v Aspose.HTML pro Python
 url: /cs/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit vnořené zdroje v Aspose.HTML pro Python
 
 Pokud potřebujete **omezit vnořené zdroje** při načítání HTML dokumentu pomocí Aspose.HTML, tento průvodce vám přesně ukáže, jak na to. Řízení hloubky zpracování zdrojů také **zabraňuje nekonečné rekurzi**, když stránka odkazuje na sebe sama prostřednictvím CSS, skriptů nebo obrázků.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní obsluha zdrojů v Aspose HTML – Průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Jak sandboxovat JavaScript – Kompletní průvodce Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Renderování HTML do PDF s Aspose.HTML – Krok za krokem](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

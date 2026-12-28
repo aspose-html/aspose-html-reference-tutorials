@@ -65,10 +65,6 @@ title: PDF generálása HTML-ből Pythonban – Teljes Aspose.HTML útmutató
 url: /hu/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF generálása HTML-ből Pythonban – Teljes Aspose.HTML útmutató
 
 Valaha is szükséged volt **PDF generálására HTML-ből** egy Python projektben, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor egy e‑mail sablont, egy jelentést vagy egy statikus weboldalt nyomtatható PDF‑be szeretne átalakítani.  
@@ -298,8 +294,3 @@ Nyugodtan kísérletezz, és ha bármilyen akadályba ütközöl, írj egy megje
 - [HTML konvertálása PDF‑be Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF‑be konvertálása Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF‑be konvertálása .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

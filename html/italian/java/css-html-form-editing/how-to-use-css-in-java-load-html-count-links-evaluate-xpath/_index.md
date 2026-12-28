@@ -50,10 +50,6 @@ title: Come usare CSS in Java – Caricare HTML, contare i link e valutare XPath
 url: /it/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare CSS in Java – Caricare HTML, Contare i link e valutare XPath
 
 Ti sei mai chiesto **come usare i selettori CSS** durante l'elaborazione di un file HTML in Java? Forse stai costruendo un web‑crawler, uno scraper, o semplicemente devi verificare un sito statico. La buona notizia? Non devi scrivere un parser personalizzato da zero—le librerie moderne ti permettono di combinare i selettori CSS4 con le espressioni XPath 3.1 in un unico flusso di lavoro ordinato.
@@ -272,8 +268,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Come modificare CSS - Modifica avanzata di CSS esterno con Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

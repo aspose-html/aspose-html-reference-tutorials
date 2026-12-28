@@ -73,10 +73,6 @@ title: Чтение встроенного ресурсного файла в Py
 url: /ru/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение встроенного ресурсного файла в Python – Полное руководство
 
 Когда‑то вам нужно **прочитать встроенный ресурсный файл** в Python, но вы не знаете, какой модуль использовать? Вы не одиноки. Будь то лицензия, изображение или небольшой файл данных, упакованный в ваш wheel, извлечение этого ресурса во время выполнения может ощущаться как решение головоломки.  
@@ -308,14 +304,8 @@ PDF generated – license applied successfully!
 
 ![Пример диаграммы чтения встроенного ресурсного файла](read-embedded-resource.png "Диаграмма, показывающая поток чтения встроенного ресурсного файла в Python")
 
-
 ## Связанные руководства
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

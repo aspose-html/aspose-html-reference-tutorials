@@ -34,10 +34,6 @@ title: Python में HTML संसाधन प्रबंधन को क
 url: /hi/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML संसाधन हैंडलिंग को कॉन्फ़िगर करने और HTML दस्तावेज़ लोड करने का तरीका
 
 यदि आपको Python में HTML फ़ाइलों के साथ काम करते समय **HTML संसाधन हैंडलिंग को कॉन्फ़िगर** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल सही तरीका दिखाता है। आप Aspose.HTML for Python लाइब्रेरी का उपयोग करके **load HTML document python** का सबसे अच्छा तरीका भी सीखेंगे, ताकि आप नेस्टेड संसाधनों को सुरक्षित और प्रभावी ढंग से प्रोसेस कर सकें।
@@ -190,8 +186,3 @@ python configure_html_resource_handling_example.py
 - [HTML को रेंडर करने का तरीका – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Aspose.HTML के साथ HTML दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

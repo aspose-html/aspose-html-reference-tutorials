@@ -44,10 +44,6 @@ title: Hướng dẫn HTML sang PDF – Chuyển đổi HTML sang PDF trong Java
 url: /vi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn html sang pdf – Chuyển đổi HTML sang PDF trong Java
 
 Bạn có bao giờ tự hỏi làm thế nào để chuyển đổi html sang pdf mà không phải vật lộn với các công cụ dòng lệnh hoặc các thủ thuật trình duyệt không? Bạn không phải là người duy nhất. Trong **html to pdf tutorial** này, chúng tôi sẽ cho bạn thấy một cách sạch sẽ, lập trình để biến bất kỳ tệp HTML nào thành một PDF được định dạng đẹp mắt bằng cách sử dụng Aspose.HTML cho Java.
@@ -258,8 +254,6 @@ Giải quyết những vấn đề này sớm sẽ giúp bạn tránh các buổ
 
 Dưới đây là lớp Java cuối cùng, tự chứa, tích hợp các cài đặt tùy chọn và kích hoạt giấy phép. Sao chép‑dán vào IDE của bạn, điều chỉnh các đường dẫn, và chạy—không cần tệp khác.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, có hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -267,8 +261,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, dự
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/english/java/configuring-environment/)
 - [Cách Chuyển đổi HTML sang PDF Java - Đặt Lề Trang với Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Cách Chuyển đổi EPUB sang PDF với Java – Sử dụng Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

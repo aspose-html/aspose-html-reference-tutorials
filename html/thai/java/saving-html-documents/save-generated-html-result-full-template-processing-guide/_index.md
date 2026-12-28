@@ -56,10 +56,6 @@ title: บันทึกผลลัพธ์ HTML ที่สร้างข�
 url: /th/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Generated HTML Result – คู่มือการประมวลผลเทมเพลตเต็มรูปแบบ
 
 เคยสงสัยไหมว่าจะแบบไหนที่จะ **save generated HTML result** โดยไม่ต้องบิดหัวของคุณ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้าง static site generator, email templating engine, หรือแค่ต้องการดึงข้อมูลบางอย่างไปใส่ในหน้าเว็บที่จัดรูปแบบอย่างสวยงาม ขั้นตอนก็ง่ายกว่าที่คิดเมื่อคุณแยกย่อยมันออก
@@ -261,8 +257,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

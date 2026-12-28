@@ -7,12 +7,7 @@ weight: 11
 url: /th/net/generate-jpg-and-png-images/generate-png-images-by-imagedevice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพ PNG โดย ImageDevice ใน .NET ด้วย Aspose.HTML
-
 
 คุณพร้อมที่จะใช้ประโยชน์จากพลังของ Aspose.HTML สำหรับ .NET เพื่อสร้างหน้าเว็บที่สวยงามและจัดการเอกสาร HTML หรือไม่ บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับสิ่งสำคัญต่างๆ ตั้งแต่ข้อกำหนดเบื้องต้นไปจนถึงตัวอย่างขั้นสูง เราจะแบ่งขั้นตอนต่างๆ ออกเป็นขั้นตอนต่างๆ และทำให้แน่ใจว่าคุณเข้าใจทุกแง่มุมของไลบรารีอเนกประสงค์นี้
 
@@ -115,9 +110,3 @@ A3: ใช่ คุณสามารถรับรุ่นทดลองใ
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.HTML สำหรับ .NET ได้อย่างไร
 
  A5: คุณสามารถซื้อใบอนุญาตได้จาก[https://purchase.aspose.com/buy](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

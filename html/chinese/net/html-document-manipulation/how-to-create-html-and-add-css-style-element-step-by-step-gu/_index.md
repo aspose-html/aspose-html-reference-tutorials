@@ -22,10 +22,6 @@ title: 如何创建HTML并添加CSS样式元素——一步一步指南
 url: /zh/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 HTML 并添加 CSS 样式元素 – 完整 C# 教程
 
 在 C# 中使用 Aspose.Html 创建 HTML 是在需要动态生成网页时的常见任务。在本教程中，你将看到 **如何添加 CSS 样式元素**、**如何修改 CSS**，以及 **如何以编程方式应用字体样式**——全部无需触及物理文件。
@@ -219,8 +215,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试将 `WebFontStyle.BoldItalic` 替换为 `WebFontStyle.Normal`，观察页面的变化，或为 `.subtitle` 等额外选择器进行实验。你甚至可以根据用户偏好动态生成整套样式表，然后使用相同的 `CreateElement("style")` 模式将其附加。
 
 如果本指南对你有帮助，请与团队分享，留下你的改进建议，或探索诸如 **how to modify css at runtime** 与 **how to add css style element** 等相关主题，以实现更复杂的主题方案。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Simpan Hasil HTML yang Dihasilkan – Panduan Lengkap Pemrosesan Template
 url: /id/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Hasil HTML yang Dihasilkan – Panduan Pemrosesan Template Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menyimpan hasil HTML yang dihasilkan** tanpa membuat rambut Anda rontok? Anda bukan satu‑satunya. Baik Anda sedang membangun static site generator, mesin templating email, atau hanya perlu menumpahkan beberapa data ke halaman yang diformat dengan rapi, langkah‑langkahnya ternyata sangat sederhana setelah Anda memecahnya.
@@ -268,17 +264,10 @@ public class TemplateRunner {
 
 - **Bagaimana jika placeholder saya mengandung spasi atau karakter khusus
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Java'da Java NIO toplu işleme kullanarak HTML'yi PDF'ye dönüştürün
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Java'da Java NIO toplu işleme kullanarak PDF'ye dönüştürme
 
 Eğer **Java'da HTML'yi PDF'ye dönüştürmek** için onlarca hatta yüzlerce dosya gerekiyorsa, tek tek yapmak hız darboğazına dönüşür. Çoğu gerçek dünya projesi HTML sayfalarını bir klasörde saklar ve her sayfanın arşivleme, raporlama veya çevrim dışı dağıtım için bir PDF sürümünü gerektirir. **Java NIO**'yu hızlı dosya sayma ile birleştirerek ve Aspose.HTML'in **parallel processing** yeteneğini kullanarak, yavaş bir toplu işi yüksek verimli bir boru hattına dönüştürebilir ve sürenin bir kısmında bitirebilirsiniz.
@@ -337,11 +333,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
 - [Java'da Paralel Sabit İş Parçacığı Havuzu Rehberi ile HTML'yi PDF'ye Dönüştürme](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Paralel HTML'den PDF'ye Dönüşüm İçin Sabit İş Parçacığı Havuzu Oluşturma](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

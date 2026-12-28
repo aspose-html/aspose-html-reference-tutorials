@@ -23,10 +23,6 @@ title: كيفية الحصول على النمط في جافا – العثور 
 url: /ar/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النمط في جافا – دليل كامل
 
 هل تساءلت يومًا **how to get style** لعنصر DOM عندما تعمل بجافا؟ ربما تقوم بإنشاء أداة استخراج ويب، مولد PDF، أو تحتاج فقط إلى التحقق من مظهر الصفحة. في هذه الحالة، لقد وصلت إلى المكان الصحيح. يوضح هذا الدرس **how to get style** باستخدام Aspose.HTML، بدءًا من تحميل ملف HTML إلى قراءة لون الخلفية لعنصر `<div>` محدد.
@@ -190,8 +186,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **Multiple CSS files** – تقوم Aspose.HTML بتحميل أوراق الأنماط الخارجية المشار إليها عبر وسوم `<link>` تلقائيًا. تأكد فقط من أن مسارات `href` قابلة للوصول من نظام الملفات أو URL.
 - **Inline vs. External** – سمات `style` المضمنة لها أولوية أعلى، لكن النمط المحسوب يأخذ السلسلة في الاعتبار بالفعل، لذا لا تحتاج إلى منطق إضافي.
 - **Transparency handling** – إذا كان الـ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

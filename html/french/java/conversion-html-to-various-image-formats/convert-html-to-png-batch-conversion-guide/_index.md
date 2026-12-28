@@ -65,10 +65,6 @@ title: Convertir html en png – Guide de conversion par lots
 url: /fr/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir html en png – Guide de conversion par lots
 
 Vous avez déjà eu besoin de **convertir html en png** mais vous ne disposiez que de quelques fichiers ? Vous n'êtes pas le seul—les développeurs sont souvent confrontés au même dilemme lorsqu'ils créent des vignettes, des aperçus d'e‑mail ou des rapports automatisés. La bonne nouvelle, c'est qu'avec quelques lignes de Java et la bibliothèque Aspose.HTML, vous pouvez **enregistrer html en png** en masse, sans aucun clic manuel.
@@ -296,11 +292,3 @@ Si vous avez rencontré des problèmes ou avez des idées d'améliorations suppl
 - [Guide de conversion par lots Convert Html To Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Guide complet Java Convert Html To Webp avec Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Guide Convert Html To Pdf en Java avec pool de threads fixe parallèle](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

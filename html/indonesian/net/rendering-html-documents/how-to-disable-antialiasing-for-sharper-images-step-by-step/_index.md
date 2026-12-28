@@ -51,10 +51,6 @@ title: Cara Menonaktifkan Antialiasing untuk Gambar Lebih Tajam – Panduan Lang
 url: /id/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menonaktifkan Antialiasing untuk Gambar Lebih Tajam – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **cara menonaktifkan antialiasing** saat merender HTML menjadi gambar? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika ikon atau skema mereka menjadi buram karena renderer secara default menghaluskan setiap tepi. Kabar baiknya? Menonaktifkan antialiasing hanya satu baris kode, dan secara instan **meningkatkan ketajaman gambar** untuk skenario pixel‑perfect.
@@ -221,8 +217,3 @@ Jika Anda menemukan panduan ini berguna, beri jempol, bagikan kepada rekan tim, 
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 dan Rendering Canvas dengan Aspose.HTML untuk Java](/html/english/java/html5-canvas-rendering/)
 - [Cara Menggunakan Aspose.HTML untuk Java - Menguasai Rendering Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

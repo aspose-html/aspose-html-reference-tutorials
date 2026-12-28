@@ -59,10 +59,6 @@ title: Como converter HTML para Markdown com imagens usando Python
 url: /pt/python/general/how-to-convert-html-to-markdown-with-images-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter HTML para markdown com imagens usando Python
 
 Se você precisa **converter HTML para markdown** e manter todas as imagens vinculadas, este guia oferece uma solução completa, pronta‑para‑executar. Seja migrando um blog, extraindo documentação ou construindo um gerador de site estático, os passos abaixo permitem que você **exporte HTML como markdown** em apenas alguns segundos.
@@ -224,8 +220,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Converter HTML para Markdown em Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

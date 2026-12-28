@@ -22,10 +22,6 @@ title: C#でHTMLをPNGにレンダリング – ステップバイステップ�
 url: /ja/net/generate-jpg-and-png-images/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG にレンダリング – 完全チュートリアル
 
 **HTML を PNG にレンダリング**したいことはありませんか？でも、どのライブラリがピクセル単位で完璧な結果を出すか分からない…という方は多いです。メールやレポート、サムネイル用に **HTML を PNG として保存**しようとすると、画像がぼやけたりサイズが合わなかったりする壁にぶつかることがあります。  
@@ -172,8 +168,3 @@ A: Aspose.HTML は JavaScript を実行しません。動的コンテンツは�
 ぜひ色々試してみてください。サイズを変えてみたり、Web 用に JPEG に切り替えたり、フォルダ単位でバッチ処理したり。HTML メールのプレビュー画像作成、サムネイルギャラリー生成、ソーシャルメディア用資産作成など、同じパターンで活用できます。
 
 このチュートリアルが役立ったら、*Aspose.HTML で HTML を PDF に変換する方法* や *.NET における画像レンダリング性能の最適化* といった関連記事もチェックしてみてください。コーディングを楽しみながら、ピクセル単位で完璧な PNG を作りましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

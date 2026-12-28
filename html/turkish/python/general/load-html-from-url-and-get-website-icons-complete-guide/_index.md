@@ -31,10 +31,6 @@ title: URL'den HTML Yükle ve Web Sitesi Simgelerini Al – Tam Rehber
 url: /tr/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL'den HTML Yükleme ve Web Sitesi Simgelerini Alma – Tam Kılavuz
 
 Bir sitenin küçük logosunu çekmek için **URL'den HTML yükleme** ihtiyacı hiç duydunuz mu? Yalnız değilsiniz. İster bir yer imi yöneticisi, bir SEO kontrol paneli ya da sadece kişisel bir hobi projesi oluşturuyor olun, web sitesi simgelerini elde etmek bulmacanın küçük ama önemli bir parçasıdır.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

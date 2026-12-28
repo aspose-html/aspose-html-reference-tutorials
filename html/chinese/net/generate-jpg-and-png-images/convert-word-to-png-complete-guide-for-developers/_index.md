@@ -20,10 +20,6 @@ title: 将 Word 转换为 PNG – 开发者完整指南
 url: /zh/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 转换为 PNG – 开发者完整指南
 
 是否曾经需要**将 Word 转换为 PNG**，但不确定哪个 API 调用可以实现？你并不是唯一遇到这种情况的人——许多开发者在构建文档预览功能时都会碰到这个难题。好消息是，只需几行 C# 代码，你就可以直接将 `.docx` 渲染为位图，控制其尺寸，并开启抗锯齿以获得平滑的效果。
@@ -175,8 +171,3 @@ renderOptions.BackgroundColor = System.Drawing.Color.Transparent;
 欢迎尝试不同的宽度、高度和抗锯齿设置，找出最适合你应用的效果。如果遇到问题，Aspose.Words 文档是可靠的参考，但上述代码在大多数场景下应能直接使用。
 
 祝编码愉快，尽情将 Word 文件转换为清晰的 PNG 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

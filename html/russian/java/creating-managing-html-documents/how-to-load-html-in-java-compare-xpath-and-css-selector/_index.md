@@ -24,10 +24,6 @@ title: Как загрузить HTML в Java — сравнение XPath и CS
 url: /ru/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML в Java – Сравнение XPath и CSS‑селекторов
 
 Когда‑нибудь вам нужно было **как загрузить html** в Java‑приложении, но вы не знали, какой метод запросов выбрать? Вы не одиноки — большинство разработчиков сталкиваются с этим, когда впервые берутся за парсинг HTML или работу с DOM. Хорошая новость? С Aspose.HTML вы можете загрузить HTML‑файл одной строкой, а затем решить, лучше ли подходит XPath или CSS‑селектор.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

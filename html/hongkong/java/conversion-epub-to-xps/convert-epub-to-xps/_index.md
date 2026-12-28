@@ -71,10 +71,6 @@ url: /zh-hant/java/conversion-epub-to-xps/convert-epub-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批次將 EPUB 轉換為 XPS（使用 Aspose.HTML for Java）
 
 在本完整教學中，您將學習如何使用 Aspose.HTML for Java **批次將 EPUB 轉換為 XPS**。我們會逐步說明每個步驟——從在 Java 中載入 EPUB 檔案到自訂 XPS 輸出——讓您不僅能讓程式碼正常運作，亦能了解每個環節的原因。完成後，您即可將此轉換整合至任何基於 Java 的工作流程，無論是處理少量書籍或是成千上萬本。
@@ -200,10 +196,3 @@ Converter.convertEPUB(fileInputStream, options, outputFile);
 - [如何使用 Aspose.HTML 於 Java 將 EPUB 轉換為 PDF](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [如何使用 Aspose.HTML for Java 將 EPUB 頁面轉換為圖像](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 XPS 並調整 XPS 頁面尺寸](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

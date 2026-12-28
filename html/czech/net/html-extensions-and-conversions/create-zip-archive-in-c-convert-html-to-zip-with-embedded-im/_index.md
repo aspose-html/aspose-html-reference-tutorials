@@ -23,10 +23,6 @@ title: Vytvořit ZIP archiv v C# – Převod HTML do ZIP s vloženými obrázky
 url: /cs/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření ZIP archivu v C# – Převod HTML do ZIP s vloženými obrázky
 
 Už jste někdy potřebovali **vytvořit zip archiv** z HTML stránky, ale nebyli jste si jisti, jak zabalit HTML, jeho styly a vykreslený snímek do jednoho souboru? Nejste v tom sami. V mnoha scénářích web‑na‑desktop chcete doručit samostatný balíček, který obsahuje původní značkování **a** náhledový obrázek — například offline dokumentaci, e‑mailové přílohy nebo přenosné demoverze.
@@ -294,8 +290,3 @@ Spuštěním programu se vypíše:
 ```
 
 A `result.zip` obsahuje HTML soubor, vložené CSS, všechny původní assety a `preview.png`, který odráží tučné‑podtržené `<h1>`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

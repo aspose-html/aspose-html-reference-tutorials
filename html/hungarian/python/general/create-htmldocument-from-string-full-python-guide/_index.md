@@ -51,10 +51,6 @@ title: HTMLDocument létrehozása karakterláncból – Teljes Python útmutató
 url: /hu/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLDocument létrehozása karakterláncból – Teljes Python útmutató
 
 Valaha is elgondolkodtál azon, hogyan **create HTMLDocument from string** anélkül, hogy előbb a fájlrendszert érintenéd? Sok automatizálási szkriptben nyers HTML-t kapsz – lehet, hogy egy API‑ból vagy egy sablonmotorból – és úgy kell kezelned, mint egy valódi dokumentumot. A jó hír? Létrehozhatsz egy `HTMLDocument` objektumot közvetlenül ebből a karakterláncból, beágyazhatsz egy **inline SVG in HTML**‑t, majd mindezt egyetlen hívással elmentheted.  
@@ -252,8 +248,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-file/)
 - [SVG dokumentumok létrehozása és kezelése Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [HTML dokumentumok létrehozása karakterláncból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

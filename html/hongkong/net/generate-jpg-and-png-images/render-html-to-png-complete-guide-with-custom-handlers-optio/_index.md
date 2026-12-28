@@ -38,10 +38,6 @@ title: 將 HTML 轉換為 PNG – 完整指南（含自訂處理程式與選項�
 url: /zh-hant/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PNG – 完整指南與自訂處理程式與選項
 
 有沒有曾經需要 **render HTML to PNG**，卻不確定該呼叫哪個 API？你並非唯一遇到這個問題的人——許多開發者在製作電子報、縮圖或類 PDF 預覽時都會卡在這裡。好消息是，只要幾行 C# 程式碼，你就可以即時 **convert HTML to image**，甚至可以調整 *image rendering options* 以獲得銳利的效果。
@@ -280,8 +276,3 @@ class Program
 - [如何將 HTML 渲染為 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [從 HTML 建立 PNG – 完整 C# 渲染指南](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

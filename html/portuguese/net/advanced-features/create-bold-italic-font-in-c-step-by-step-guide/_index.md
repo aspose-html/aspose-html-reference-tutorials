@@ -51,10 +51,6 @@ title: Crie fonte em negrito e itálico no C# – guia passo a passo
 url: /pt/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar fonte negrito itálico em C# – guia passo a passo
 
 Se você precisa **criar fonte negrito itálico** em C#, este guia mostra exatamente como fazer isso. Você verá um exemplo completo e executável que também demonstra como **criar fonte em C#** usando a classe padrão .NET `Font`.
@@ -251,8 +247,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como combinar fontes programaticamente em C# – Guia passo a passo](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Criar documento HTML com texto formatado e exportar para PDF – Guia completo](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [converter docx para png – criar arquivo zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

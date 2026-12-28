@@ -43,10 +43,6 @@ title: 將 HTML 轉換為 PDF（Python）– 轉換大型 HTML 為 PDF
 url: /zh-hant/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to pdf python – 完整指南
 
 如果您需要 **convert html to pdf python** 來產生網頁報告或發票，本指南將示範如何使用 Aspose.HTML 完成。當來源文件包含大量巢狀資源時，您亦可學習 **convert large html to pdf**，而不會耗盡記憶體或觸發遞迴限制。
@@ -264,8 +260,3 @@ if __name__ == "__main__":
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML 在 .NET 中轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

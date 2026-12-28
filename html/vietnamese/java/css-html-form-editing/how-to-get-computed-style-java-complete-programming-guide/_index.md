@@ -55,10 +55,6 @@ title: Cách lấy Computed Style trong Java – Hướng dẫn lập trình to�
 url: /vi/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy Computed Style Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to get computed style java** cho một phần tử trong tệp HTML chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một web‑scraper, một công cụ kiểm thử, hay chỉ cần xác minh CSS tại thời gian chạy, việc đọc computed style từ Java có thể giống như tìm kim trong đống cỏ khô.  
@@ -293,8 +289,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thêm CSS – CSS nội tuyến vào tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cách chỉnh sửa CSS - Chỉnh sửa CSS bên ngoài nâng cao với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Tạo tài liệu HTML java với CSS nội bộ bằng Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

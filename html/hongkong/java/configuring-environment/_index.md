@@ -8,10 +8,6 @@ url: /zh-hant/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PDF（Java） – 在 Aspose.HTML 中設定環境
 
 ## 介紹
@@ -140,10 +136,3 @@ A: 沙盒會限制某些 API（例如 `window.open`），但一般的 DOM 操作
 
 ### [如何在 Java 中建立 HTML 渲染的沙盒環境](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 在 Java 中建立沙盒環境，並設定視口大小以渲染 HTML。學習如何使用逐步程式碼安全載入 HTML 檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

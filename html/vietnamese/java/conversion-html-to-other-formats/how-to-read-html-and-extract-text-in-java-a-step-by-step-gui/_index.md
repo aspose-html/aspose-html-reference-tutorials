@@ -51,10 +51,6 @@ title: Cách đọc HTML và trích xuất văn bản trong Java – hướng d�
 url: /vi/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc HTML và trích xuất văn bản trong Java – hướng dẫn từng bước
 
 Nếu bạn cần **how to read html** từ một tệp cục bộ, hướng dẫn này cung cấp giải pháp đầy đủ. Bạn sẽ học cách tải một tài liệu HTML, trích xuất văn bản thuần, và tùy chọn chuyển đổi HTML sang văn bản với kiểm soát chi tiết. Khi kết thúc tutorial, bạn có thể chạy mã ví dụ và thấy văn bản đã trích xuất được in ra console.
@@ -307,8 +303,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

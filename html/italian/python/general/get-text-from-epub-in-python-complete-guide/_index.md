@@ -61,10 +61,6 @@ title: Estrai il testo da EPUB in Python – Guida completa
 url: /it/python/general/get-text-from-epub-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni testo da EPUB in Python – Guida completa
 
 Ti sei mai chiesto **come leggere i file EPUB** senza aprire un ingombrante lettore? Forse devi estrarre il primo capitolo per un'analisi, o vuoi semplicemente **convertire EPUB in testo** per una ricerca rapida. Qualunque sia il caso, sei nel posto giusto. In questo tutorial ti mostreremo come **ottenere testo da EPUB** usando poche righe di Python, e spiegheremo anche il perché di ogni passaggio così potrai adattare la soluzione a qualsiasi libro.
@@ -255,14 +251,8 @@ Buon coding, e sentiti libero di lasciare un commento se incontri difficoltà!
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Come convertire EPUB in PDF con Java – Usando Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Converti EPUB in immagini usando Aspose HTML per Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Converti EPUB in PDF e immagini con Aspose.HTML per Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

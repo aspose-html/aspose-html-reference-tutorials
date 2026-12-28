@@ -34,10 +34,6 @@ title: วิธีโหลดเอกสาร HTML จากไฟล์ด�
 url: /th/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดเอกสาร HTML จากไฟล์ด้วย Aspose.HTML ใน C#
 
 หากคุณต้องการ **load HTML document from file** และควบคุมการเรนเดอร์ของมัน บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งาน คุณจะได้เห็นวิธีตั้งค่าการเรนเดอร์รูปภาพ, เปิดใช้งาน text hinting, และจัดหา custom resource handler ที่คืนค่า empty streams สำหรับแอสเซ็ตภายนอก เมื่อจบคู่มือคุณจะสามารถบันทึก HTML ที่ประมวลผลแล้วลงใน memory stream หรือปลายทางอื่น ๆ ที่คุณต้องการได้
@@ -227,8 +223,3 @@ class MemoryResourceHandler : ResourceHandler
 - [โหลด HTML โดยใช้เซิร์ฟเวอร์ระยะไกลใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aktifkan Eksekusi Skrip di Java – Panduan Lengkap Aspose.HTML
 url: /id/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengaktifkan Eksekusi Skrip di Java – Panduan Lengkap Aspose.HTML
 
 Pernah bertanya-tanya bagaimana **mengaktifkan eksekusi skrip** saat memproses file HTML di Java? Mungkin Anda sedang membangun renderer sisi‑server, atau cukup perlu mengekstrak nilai yang dihasilkan oleh JavaScript pada runtime. Pada tutorial ini Anda akan melihat secara tepat cara menyalakan eksekusi skrip, **mengatur batas waktu skrip**, dan mengambil warna latar belakang yang dihitung dari elemen dinamis—semua dengan Aspose.HTML.
@@ -210,8 +206,3 @@ Selamat coding, dan jangan lupa bereksperimen dengan variasi batas waktu serta s
 ---
 
 ![Tangkapan layar yang menunjukkan mengaktifkan eksekusi skrip di Aspose.HTML](/images/enable-script-execution.png "Contoh mengaktifkan eksekusi skrip di Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

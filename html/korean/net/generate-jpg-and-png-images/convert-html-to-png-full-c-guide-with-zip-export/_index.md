@@ -21,10 +21,6 @@ title: HTML을 PNG로 변환 – ZIP 내보내기가 포함된 전체 C# 가이�
 url: /ko/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환 – ZIP 내보내기 포함 전체 C# 가이드
 
 **convert HTML to PNG**가 필요했지만 헤드리스 브라우저 없이 이를 수행할 수 있는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—이메일 썸네일, 문서 미리보기, 혹은 퀵‑룩 이미지—에서 웹 페이지를 정적인 그림으로 바꾸는 것은 실제적인 요구입니다.  
@@ -225,8 +221,3 @@ class Converter
 문제가 발생했거나 확장 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![HTML을 PNG로 변환 예시](example.png "HTML을 PNG로 변환 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Membuat file zip C# – Panduan Langkah demi Langkah untuk Meng‑zip HTM
 url: /id/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat file zip C# – Panduan Lengkap untuk Meng‑zip HTML
 
 Pernah bertanya‑tanya **bagaimana cara meng‑zip HTML** langsung dari aplikasi C# Anda tanpa menyentuh sistem file? Anda tidak sendirian. Banyak pengembang perlu **create zip file C#**‑style untuk laporan web, lampiran email, atau penyimpanan sementara, dan proses “simpan ke disk → zip” biasanya terasa canggung.  
@@ -327,8 +323,3 @@ Itu saja—tidak ada folder sementara, tidak ada utilitas zip eksternal, dan kon
 - **Perluas handler** untuk menyertakan file tambahan (mis., manifes JSON) bersama HTML.  
 
 Silakan bereksperimen: ubah HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

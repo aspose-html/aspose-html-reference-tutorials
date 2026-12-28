@@ -51,10 +51,6 @@ title: How to enable antialiasing while rendering HTML to PNG
 url: /net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to enable antialiasing while rendering HTML to PNG
 
 If you need to **how to enable antialiasing** when converting web pages to bitmap files, this guide shows you the exact steps. By the end of the tutorial you will be able to **render HTML to PNG**, apply bold‑and‑italic font styles, and produce a high‑quality image from any HTML document.
@@ -229,17 +225,10 @@ You now know **how to enable antialiasing while rendering HTML to PNG**, how to 
 
 Feel free to experiment with other rendering options, such as background color, page margins, or custom fonts. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

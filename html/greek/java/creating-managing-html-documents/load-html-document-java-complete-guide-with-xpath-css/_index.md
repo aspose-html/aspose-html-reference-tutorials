@@ -26,10 +26,6 @@ title: Φόρτωση Εγγράφου HTML σε Java – Πλήρης Οδηγ�
 url: /el/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Εγγράφου HTML Java – Πλήρης Οδηγός με XPath & CSS
 
 Κάποτε χρειάστηκε να **φορτώσετε ένα έγγραφο HTML Java** και μετά να εξάγετε συγκεκριμένα στοιχεία χωρίς να τρελαίνεστε; Δεν είστε μόνοι. Είτε κάνετε scraping μιας σελίδας προϊόντος είτε δημιουργείτε έναν ελαφρύ crawler, η εξοικείωση με το πώς να αναλύετε ένα αρχείο HTML Java είναι απαραίτητη δεξιότητα.  
@@ -221,8 +217,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε την XPath έκφραση με κάτι όπως `//div[@id='content']//p` ή πειραματιστείτε με πιο σύνθετους CSS συνδυαστές (`figure.photo img[data-large]`). Μπορείτε επίσης να εξερευνήσετε τη μέθοδο `HTMLDocument.save` του Aspose.HTML για να γράψετε μια καθαρισμένη έκδοση της πηγής πίσω στο δίσκο.
 
 Έχετε κάποιο δύσκολο selector που δεν μπορείτε να λύσετε; Αφήστε ένα σχόλιο και θα το αντιμετωπίσουμε μαζί. Καλή ανάλυση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

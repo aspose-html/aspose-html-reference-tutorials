@@ -24,10 +24,6 @@ title: Как парсить HTML в Java – загрузка, запрос �
 url: /ru/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как парсить HTML Java – загрузка, запросы и подсчёт элементов
 
 Когда‑нибудь задавались вопросом **how to parse HTML Java**, когда нужно собрать данные о продуктах или проанализировать веб‑страницу? Вы не одиноки — разработчики постоянно сталкиваются с проблемой чтения статического HTML‑файла и извлечения только нужных им частей.  
@@ -160,8 +156,3 @@ Aspose.HTML включает толерантный парсер, который
 Если этот гид оказался полезным, поставьте лайк, поделитесь им с коллегой или оставьте комментарий ниже со своим случаем использования. Счастливого парсинга!  
 
 ![Пример парсинга HTML Java](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

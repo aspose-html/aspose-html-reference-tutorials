@@ -7,10 +7,6 @@ weight: 14
 url: /es/net/html-extensions-and-conversions/convert-html-to-bmp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convierte HTML a BMP en .NET con Aspose.HTML
 
 En el mundo del desarrollo web, que está en constante evolución, crear, manipular y convertir documentos HTML es una necesidad común. Como redactor experto en SEO, estoy aquí para brindarte un tutorial detallado sobre el uso de Aspose.HTML para .NET. Esta poderosa biblioteca te permite realizar varias tareas, como convertir documentos HTML a diferentes formatos. En esta guía, exploraremos los aspectos esenciales de esta biblioteca paso a paso.
@@ -114,10 +110,3 @@ Si necesita una licencia temporal, puede obtenerla en[aquí](https://purchase.as
 ### 5. ¿Cuáles son los formatos de imagen admitidos para la conversión en Aspose.HTML para .NET?
 
 Aspose.HTML para .NET admite una variedad de formatos de imagen, incluidos BMP, PNG, JPEG y más. Puede consultar la documentación para obtener una lista completa de los formatos admitidos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

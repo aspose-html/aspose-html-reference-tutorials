@@ -31,10 +31,6 @@ title: حفظ HTML كملف ZIP في C# – دليل خطوة بخطوة
 url: /ar/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ HTML كملف ZIP في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **حفظ HTML كملف ZIP** في تطبيق .NET، يوضح هذا الدليل سير العمل الكامل. ستتعلم كيفية **تحميل سلسلة HTML**، وتنفيذ **معالج موارد مخصص**، وإنتاج أرشيف ZIP دون كتابة ملفات وسيطة على القرص.
@@ -312,8 +308,3 @@ class Program
 - [حفظ HTML كملف ZIP – دليل C# كامل](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

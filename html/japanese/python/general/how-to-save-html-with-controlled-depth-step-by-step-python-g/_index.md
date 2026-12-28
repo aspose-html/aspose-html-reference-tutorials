@@ -25,10 +25,6 @@ title: 深さを制御してHTMLを保存する方法 – ステップバイス�
 url: /ja/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を制御された深さで保存する方法 – ステップバイステップ Python ガイド
 
 HTML を保存するのは、大量の画像、スクリプト、スタイルシートを取り込む巨大なページと格闘すると難しく感じることがあります。このチュートリアルでは、HTML ドキュメントの読み込み、リソース処理の設定、そして **深さを制限する方法** を順を追って説明し、処理が無限再帰に陥らないようにします。
@@ -238,8 +234,3 @@ else:
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

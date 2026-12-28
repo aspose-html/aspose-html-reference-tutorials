@@ -50,10 +50,6 @@ title: Charger un fichier HTML avec Python – Définir la profondeur maximale e
 url: /fr/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un fichier HTML avec Python – Définir la profondeur maximale et analyser de gros fichiers
 
 Vous vous êtes déjà demandé comment **load html file python** tout en maîtrisant l'utilisation de la mémoire ? Vous n'êtes pas seul—de nombreux développeurs se heurtent à un mur lorsqu'une page HTML gigantesque fait exploser leur analyseur ou plante le script. La bonne nouvelle, c'est qu'en configurant une *max handling depth* vous pouvez indiquer à l'analyseur d'arrêter de creuser trop profondément, vous permettant de **parse large html file** sans faire exploser votre machine.
@@ -199,8 +195,6 @@ Comme nous avons précédemment **set max depth** à `2`, l'analyseur n'explorer
 
 En rassemblant le tout, voici un fichier unique que vous pouvez copier‑coller et exécuter immédiatement (il suffit d'ajuster le chemin vers votre gros fichier HTML).
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -208,8 +202,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Charger des documents HTML depuis un fichier dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Chargement avancé de fichiers pour les documents HTML dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Enregistrer un document HTML dans un fichier dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

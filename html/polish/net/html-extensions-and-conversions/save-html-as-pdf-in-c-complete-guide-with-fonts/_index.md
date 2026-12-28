@@ -24,10 +24,6 @@ title: Zapisz HTML jako PDF w C# – Kompletny przewodnik z czcionkami
 url: /pl/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako PDF w C# – Kompletny przewodnik z czcionkami
 
 Czy kiedykolwiek potrzebowałeś **zapisania HTML jako PDF** z aplikacji C#, ale nie byłeś pewien, której biblioteki wybrać? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy chcą wysyłać faktury, raporty lub drukowalne paragony bezpośrednio z treści internetowej.  
@@ -269,8 +265,3 @@ Korzystając z tego przewodnika możesz także **konwertować HTML do PDF**, **g
 - Zintegruj ten przepływ pracy z API ASP.NET Core, aby Twoja usługa internetowa mogła zwracać PDF-y na żądanie.  
 
 Masz pytania dotyczące przypadków brzegowych lub potrzebujesz pomocy przy dostosowywaniu potoku renderowania? Zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

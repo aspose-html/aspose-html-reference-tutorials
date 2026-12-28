@@ -46,10 +46,6 @@ title: JavaでquerySelectorAllを使用してクラスで要素を選択する�
 url: /ja/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでquerySelectorAllを使用してクラスで要素を選択する方法
 
 JavaでHTMLファイルを処理する際に **クラスで要素を選択** する必要がある場合、このガイドではその手順を正確に示します。ファイルからHTMLを読み取り、`querySelectorAll` を使用して外部リンクを見つけ、結果の `NodeList` を安全に反復処理する方法を学びます。
@@ -242,8 +238,3 @@ A: 各 `Element` を取得した後、`link.attr("href", "newUrl")` を呼び出
 - [JavaでHTMLをクエリする方法 – 要素を選択し、属性でフィルタリングし、テキストを取得](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [NodeList Java を反復 – HTML を読み込み画像 src を取得](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Aspose.HTML for Java でファイルから HTML ドキュメントをロード](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

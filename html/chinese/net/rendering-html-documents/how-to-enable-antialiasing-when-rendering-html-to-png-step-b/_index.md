@@ -73,10 +73,6 @@ title: 在将HTML渲染为PNG时如何启用抗锯齿——一步步指南
 url: /zh/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 HTML 渲染为 PNG 时启用抗锯齿 – 完整指南
 
 是否曾想过 **如何在渲染 HTML 为 PNG 时启用抗锯齿**？也许你尝试过快速截图，结果文字出现锯齿，线条边缘也有点粗糙。这是一个常见痛点，尤其是当你需要为报告或营销素材提供清晰图形时。本教程将手把手演示一种干净、可用于生产环境的 **将 HTML 渲染为 PNG** 的方式，支持平滑边缘、自定义尺寸以及一行代码完成保存。
@@ -280,7 +276,6 @@ namespace HtmlToPngDemo
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "How to enable antialiasing when rendering HTML to PNG")
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
@@ -288,8 +283,3 @@ namespace HtmlToPngDemo
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

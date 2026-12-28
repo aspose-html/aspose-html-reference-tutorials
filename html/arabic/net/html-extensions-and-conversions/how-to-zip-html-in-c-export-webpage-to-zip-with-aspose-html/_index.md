@@ -23,10 +23,6 @@ title: كيفية ضغط HTML في C# – تصدير صفحة الويب إلى 
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML في C# – تصدير صفحة الويب إلى ZIP باستخدام Aspose.HTML
 
 هل تساءلت يومًا **كيفية ضغط HTML** مباشرةً من تطبيق C# الخاص بك؟ لست وحدك. في العديد من المشاريع نحتاج إلى **تصدير صفحة الويب**، وجمع كل صورة، وCSS، وscript، ثم تجميعها في أرشيف واحد للاستخدام دون اتصال أو للتوزيع.  
@@ -236,8 +232,3 @@ class Program
 ## الخلاصة
 
 لقد غطينا الآن **كيفية ضغط HTML** في C# من البداية إلى النهاية، موضحين لك كيفية **export webpage** للموارد، **download webpage resources**، و**save HTML as zip** باستخدام `ResourceHandler` مخصص. النهج مرن بما يكفي للتعامل مع ملفات كبيرة، مواقع تتطلب مصادقة 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose - Μετατροπ
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EPUB σε Εικόνα με Aspose.HTML για Java
 
 Αν αναρωτιέστε **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε ένα έγγραφο EPUB σε εικόνα, βρίσκεστε στο σωστό μέρος. Σε αυτό το σεμινάριο θα περάσουμε από όλη τη διαδικασία, από τη ρύθμιση του περιβάλλοντος Java μέχρι τη δημιουργία μιας εικόνας JPEG (ή PNG) με λίγες μόνο γραμμές κώδικα. Στο τέλος θα μπορείτε να **μετατρέψετε EPUB σε JPG** ή ακόμη και **java convert EPUB PNG** όποτε χρειάζεστε μια γρήγορη οπτική προεπισκόπηση των e‑books σας.
@@ -170,14 +166,7 @@ Aspose.HTML offers a powerful, single‑method API that supports over 30 input f
 **Δοκιμάστηκε Με:** Aspose.HTML for Java (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Aspose HTML Μετατροπή EPUB σε PNG σε Java – Οδηγός Βήμα‑Βήμα](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [Μετατροπή EPUB σε JPG με Aspose.HTML για Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-jpg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

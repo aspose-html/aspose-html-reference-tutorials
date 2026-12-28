@@ -27,10 +27,6 @@ title: convert local html file to pdf with C# – step‑by‑step guide
 url: /net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert local html file to pdf with C# – Complete Programming Walkthrough
 
 Ever needed to **convert local html file to pdf** but weren’t sure which library would keep your styles intact? You’re not the only one—developers constantly juggle HTML‑to‑PDF needs, especially when generating invoices or reports on the fly.
@@ -239,17 +235,10 @@ What’s next? Try adding a custom header/footer, experiment with PDF/A complian
 
 Got more questions or a tricky HTML layout that refuses to cooperate? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

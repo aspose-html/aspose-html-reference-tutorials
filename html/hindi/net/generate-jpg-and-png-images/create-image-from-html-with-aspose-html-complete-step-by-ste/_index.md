@@ -24,10 +24,6 @@ title: Aspose.HTML के साथ HTML से इमेज बनाएं –
 url: /hi/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML से इमेज बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML से इमेज बनानी** पड़ी लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी ब्राउज़र इंजन के बिना यह कर सकती है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे वेब‑पेज का छोटा स्नैपशॉट PDF रिपोर्ट, ईमेल, या डेस्कटॉप विजेट में एम्बेड करना चाहते हैं।  
@@ -268,8 +264,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

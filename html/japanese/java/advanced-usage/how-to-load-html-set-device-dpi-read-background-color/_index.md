@@ -80,10 +80,6 @@ title: JavaでHTMLをPDFに変換し、background colorを取得する方法
 url: /ja/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で HTML を PDF に変換し、背景色を取得する方法
 
 If you need to **Java で HTML を PDF に変換** while also programmatically inspecting CSS values, you’re in the right place. This tutorial shows you how to load an HTML file with Aspose.HTML, emulate a specific device DPI, define a virtual screen size, and finally read the computed background color of any element—perfect for PDF generation, screenshot automation, or UI testing. By the end you’ll have a ready‑to‑run Java snippet that prints the exact background color value.
@@ -254,11 +250,6 @@ A: Yes, a commercial Aspose.HTML license removes evaluation limits and enables f
 **Tested With:** Aspose.HTML for Java 23.9  
 **Author:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -268,11 +259,3 @@ Computed background color: rgba(255,255,255,1)
 - [HTML を PDF に変換する Java - Aspose.HTML でページ余白を設定](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java で HTML を PDF に変換 – PDF ページサイズと解像度を設定](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Java の Aspose.HTML で環境設定](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

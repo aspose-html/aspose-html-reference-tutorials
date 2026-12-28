@@ -23,10 +23,6 @@ title: HTML को PNG में बदलते समय एंटीएलि
 url: /hi/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में बदलते समय एंटीएलियासिंग को कैसे डिसेबल करें
 
 क्या आपने कभी **एंटीएलियासिंग को डिसेबल करने** के बारे में सोचा है ताकि आपका HTML‑to‑PNG रूपांतरण स्रोत मार्कअप जैसा ही दिखे? शायद आप UI कॉम्पोनेन्ट्स के लिए थंबनेल जेनरेटर बना रहे हैं और धुंधली किनारें विजुअल फिडेलिटी को बिगाड़ रही हैं। आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे **HTML को PNG में बदलते** हैं पिक्सेल‑परफेक्ट स्क्रीनशॉट्स के लिए।
@@ -232,8 +228,3 @@ namespace HtmlToPngDemo
 अगर आप आगे बढ़ना चाहते हैं, तो विभिन्न इमेज फ़ॉर्मैट्स (JPEG, BMP) के साथ प्रयोग करें, वेक्टर‑से‑रास्टर स्केलिंग ट्रिक्स देखें, या इस स्निपेट को वेब सर्विस में इंटीग्रेट करें जो ऑन‑द‑फ़्लाई थंबनेल जेनरेट करती है। वही सिद्धांत तब भी लागू होते हैं जब आप डॉक्यूमेंटेशन जेनरेटर, विज़ुअल रिग्रेशन टेस्टिंग टूल, या डायनामिक चार्ट एक्सपोर्टर बना रहे हों।
 
 रेंडरिंग क्विर्क्स या Aspose.HTML फीचर्स के बारे में और सवाल हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

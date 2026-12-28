@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML với văn bản được định dạng và xuấ
 url: /vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML có định dạng văn bản và xuất ra PDF
 
 Bạn đã bao giờ cần **tạo tài liệu HTML** ngay lập tức và chuyển nó thành PDF mà không rời khỏi code C#? Có thể bạn đang xây dựng một engine báo cáo, một trình tạo hoá đơn, hoặc chỉ đơn giản là một bản xem trước nhanh cho người dùng. Tin tốt là bạn có thể làm điều này trong vài dòng code bằng Aspose.HTML, và sẽ có toàn quyền kiểm soát font family, kích thước font, và thậm chí cả định dạng in đậm‑nghiêng.
@@ -188,8 +184,3 @@ Chúng ta đã tìm hiểu cách **tạo tài liệu HTML** trong C#, **đặt f
 - Khám phá tuân thủ PDF/A nếu bạn cần tài liệu lưu trữ cấp cao.  
 
 Hãy thoải mái tùy chỉnh font, kích thước hoặc màu sắc — không có giới hạn gì cho những gì bạn có thể tạo ra bằng code. Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách Tạo HTML và Thêm Phần Tử CSS – Hướng Dẫn Từng Bư�
 url: /vi/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo HTML và Thêm Phần Tử CSS Style – Hướng Dẫn Toàn Diện C#
 
 Cách tạo HTML trong C# bằng Aspose.Html là một nhiệm vụ phổ biến khi bạn cần tạo các trang web một cách nhanh chóng. Trong hướng dẫn này, bạn sẽ thấy **cách thêm phần tử CSS style**, **cách sửa đổi CSS**, và **cách áp dụng kiểu phông chữ** một cách lập trình—tất cả mà không cần chạm vào tệp vật lý.
@@ -221,8 +217,3 @@ Bạn giờ đã biết **cách tạo HTML**, **cách thêm CSS**, **cách sửa
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay `WebFontStyle.BoldItalic` bằng `WebFontStyle.Normal` và xem trang thay đổi như thế nào, hoặc thử nghiệm các selector bổ sung như `.subtitle`. Bạn cũng có thể tạo toàn bộ stylesheet một cách động dựa trên sở thích người dùng, rồi gắn nó bằng cùng mẫu `CreateElement("style")`.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp, để lại bình luận với các chỉnh sửa của bạn, hoặc khám phá các chủ đề liên quan như **cách sửa đổi css tại thời gian chạy** và **cách thêm css style element** cho các kịch bản theme phức tạp. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

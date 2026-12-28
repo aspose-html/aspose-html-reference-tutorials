@@ -53,10 +53,6 @@ title: 取得 JSON 的 JavaScript – 完整的 Java 指南：建立 HTML 文件
 url: /zh-hant/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – 完整 Java 指南：建立 HTML 文件
 
 有沒有想過如何從公共 API **fetch json javascript**，並直接嵌入由 Java 產生的靜態 HTML 檔案？你並不是唯一對此感到困惑的人。在許多專案中——例如快速原型儀表板或自動化報告產生器——你需要取得 JSON 資料並 **display json html**，而不必啟動完整的 Web 伺服器。
@@ -310,8 +306,3 @@ public class JsExecution {
 - [在 Aspose.HTML for Java 中非同步建立 HTML 文件](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [在 Aspose.HTML for Java 中從字串建立 HTML 文件](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [建立 HTML 檔案 Java 並設定網路服務 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

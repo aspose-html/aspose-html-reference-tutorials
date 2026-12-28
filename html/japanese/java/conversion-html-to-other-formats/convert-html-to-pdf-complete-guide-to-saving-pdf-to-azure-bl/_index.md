@@ -21,10 +21,6 @@ title: HTML を PDF に変換 – PDF を Azure Blob に保存する完全ガイ
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換 – PDF を Azure Blob に保存する完全ガイド
 
 Ever needed to **convert HTML to PDF** and then drop the PDF straight into Azure Blob storage? You're not the only one. Many developers hit this exact roadblock when building reporting pipelines, invoice generators, or static‑site exporters. The good news? With Aspose HTML Cloud you can do it in a few lines of Java—no local PDF libraries required.
@@ -172,8 +168,3 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 次は何をしますか？ `PdfSaveOptions` を `ImageSaveOptions` に置き換えて PNG を生成したり、Azure Event Grid のトリガーに関数をフックして新しい HTML ファイルが自動的に変換されるようにしたりしてみてください。クラウドストレージとオンデマンド変換を組み合わせれば、可能性は無限です。
 
 コーディングを楽しんでください。また、問題が発生したら遠慮なくコメントを残してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

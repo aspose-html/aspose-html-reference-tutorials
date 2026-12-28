@@ -73,10 +73,6 @@ title: Ingebedde resourcebestand lezen in Python – Complete gids
 url: /nl/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedded resourcebestand lezen in Python – Complete gids
 
 Heb je ooit een **embedded resource file** moeten lezen in Python, maar wist je niet welke module je moest gebruiken? Je bent niet de enige. Of je nu een licentie, een afbeelding of een klein gegevensbestand in je wheel verpakt, het extraheren van die resource tijdens runtime kan aanvoelen als het oplossen van een puzzel.  
@@ -308,14 +304,8 @@ Heb je meer vragen over embedded resources of licenties? Laat een reactie achter
 
 ![Voorbeeld diagram van embedded resourcebestand lezen](read-embedded-resource.png "Diagram dat de stroom van het lezen van een embedded resourcebestand in Python toont")
 
-
 ## Gerelateerde tutorials
 
 - [Metered licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [HTML maken vanuit string in C# – Gids voor aangepaste resourcehandler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML-documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

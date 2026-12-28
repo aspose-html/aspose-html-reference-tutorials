@@ -56,10 +56,6 @@ title: Manejador de recursos personalizado en C# – Renderizar página web a im
 url: /es/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejador de Recursos Personalizado en C# – Renderizar página web a imagen
 
 ¿Alguna vez te has preguntado cómo **custom resource handler** tu camino a una captura de pantalla perfecta de cualquier sitio? No eres el único. Capturar una captura de pantalla de una página web programáticamente puede sentirse como perseguir un objetivo en movimiento, especialmente cuando necesitas que las imágenes y fuentes se guarden exactamente donde deseas.
@@ -243,8 +239,3 @@ No dudes en dejar un comentario si encuentras algún problema o descubres un aju
 - [Cómo guardar HTML en C# – Guía completa usando un Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Crear HTML a partir de una cadena en C# – Guía de Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

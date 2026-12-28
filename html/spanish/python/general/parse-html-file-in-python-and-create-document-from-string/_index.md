@@ -55,10 +55,6 @@ title: Analizar archivo HTML en Python y crear documento a partir de una cadena
 url: /es/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analizar archivo HTML en Python y crear documento a partir de una cadena
 
 Si necesitas **parse HTML file in Python**, esta guía te muestra exactamente cómo leer un archivo HTML local, cargar un documento HTML desde un archivo y también **create HTML document from string**. Ya sea que estés extrayendo datos, probando plantillas o generando contenido dinámico, los pasos a continuación te ofrecen una solución completa y ejecutable.
@@ -270,7 +266,6 @@ def main():
     string_doc = HTMLDocument(html
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -278,8 +273,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Crear documento HTML con Aspose.HTML – Guía paso a paso](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

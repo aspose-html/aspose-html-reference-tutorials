@@ -22,10 +22,6 @@ title: 从HTML创建PDF，使用自定义页面尺寸和嵌入字体
 url: /zh/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自定义页面尺寸和嵌入字体从 HTML 创建 PDF
 
 是否曾需要**create PDF from HTML**但在样式阶段卡住了？你并不是唯一遇到这种情况的人。无论是将营销登陆页面转换为可打印的宣传册，还是归档在 Web 应用中生成的发票，你可能都希望 PDF 能够匹配品牌的精确尺寸，并且保持每种字体的清晰锐利。  
@@ -191,8 +187,3 @@ pdfOptions.setPageSize(new SizeF(Unit.inch(11), Unit.inch(8.5)));
 上述每项功能都基于我们刚刚奠定的相同基础，你可以轻松上手。
 
 祝编码愉快，尽情将你的网页转换为完美样式的 PDF 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

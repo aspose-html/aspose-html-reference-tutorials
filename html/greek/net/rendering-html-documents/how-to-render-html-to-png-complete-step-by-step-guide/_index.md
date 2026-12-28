@@ -24,10 +24,6 @@ title: Πώς να μετατρέψετε HTML σε PNG – Πλήρης οδη�
 url: /el/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε HTML σε PNG – Πλήρης Οδηγός Βήμα‑βήμα
 
 Αν ψάχνετε για **πώς να μετατρέψετε html** σε εικόνα, βρίσκεστε στο σωστό μέρος. Είτε χρειάζεστε **convert webpage to image** για μικρογραφίες, είτε θέλετε να αρχειοθετήσετε μια σελίδα ως PNG, είτε να δημιουργήσετε προεπισκοπήσεις κοινωνικών μέσων σε πραγματικό χρόνο, η διαδικασία μπορεί να είναι εκπληκτικά απλή με τη σωστή βιβλιοθήκη.
@@ -226,8 +222,3 @@ public IActionResult RenderHtml(string url)
 ---
 
 *Έτοιμοι για επόμενη ενίσχυση;* Κατεβάστε το πακέτο NuGet, ενσωματώστε τον κώδικα στο πρόγραμμά σας και αρχίστε να μετατρέπετε ιστοσελίδες σε εικόνες σήμερα. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο — καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: HTML mentése ZIP-ként C#-ban – lépésről lépésre útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP‑ként C#‑ban – lépésről‑lépésre útmutató
 
 Ha **HTML-t ZIP‑ként kell menteni** egy .NET alkalmazásban, ez az útmutató bemutatja a teljes munkafolyamatot. Megtanulja, hogyan **töltsön be HTML karakterláncot**, hogyan valósítson meg egy **egyéni erőforrás kezelőt**, és hogyan állítson elő ZIP‑archívumot anélkül, hogy köztes fájlokat írna a lemezre.
@@ -315,8 +311,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML mentése ZIP‑ként – Teljes C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Hogyan mentse a HTML-t C#‑ban – Teljes útmutató egyedi erőforrás kezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforrás kezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

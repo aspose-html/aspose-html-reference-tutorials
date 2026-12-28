@@ -61,10 +61,6 @@ url: /ru/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как использовать aspose: Расширенные техники CSS‑расширений с Aspose.HTML для Java
 
 ## Введение
@@ -218,11 +214,3 @@ A: Нет, одна лицензия Aspose.HTML покрывает все по�
 - [Как редактировать CSS — расширенное внешнее редактирование CSS с Aspose.HTML для Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Создать HTML‑документ Java с внутренним CSS с помощью Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Создать PDF из HTML — установить пользовательскую таблицу стилей в Aspose.HTML для Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

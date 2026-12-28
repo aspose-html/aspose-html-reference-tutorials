@@ -35,10 +35,6 @@ title: Konvertera HTML till Markdown med GitLabs markdown-variant
 url: /sv/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till Markdown med GitLab markdown flavor
 
 Om du behöver **konvertera HTML till Markdown**, visar den här guiden en komplett lösning som aktiverar **GitLab markdown flavor**. Du kommer att lära dig hur du aktiverar GitLab‑specifika markdown‑funktioner och omvandlar en HTML‑fil till en ren `README.md` som är klar för GitLab‑arkiv.
@@ -251,8 +247,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvořte PNG ze SVG v C# – Úplný krok‑za‑krokem průvodce
 url: /cs/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG ze SVG v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit PNG ze SVG**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když je potřeba zobrazit návrhový prvek na platformě podporující jen rastrové obrázky. Dobrou zprávou je, že s několika řádky C# a knihovnou Aspose.HTML můžete **převést SVG na PNG**, **uložit SVG jako PNG** a během několika minut zvládnout celý proces **převodu vektorů na rastrový formát**.
@@ -193,8 +189,3 @@ Nyní máte kompletní, připravený průvodce pro **vytvoření PNG ze SVG** po
 Nebojte se experimentovat: změňte `Width`/`Height`, přepněte `UseAntialiasing`, nebo integrujte převod do ASP.NET Core API, které na požádání poskytuje PNG. Dále můžete prozkoumat **převod vektorů na rastrový formát** pro další formáty (JPEG, BMP) nebo spojit více PNG do sprite sheetu pro výkon webu.
 
 Máte otázky ohledně okrajových případů nebo chcete vidět, jak to zapadá do většího pipeline pro zpracování obrázků? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

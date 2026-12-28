@@ -23,10 +23,6 @@ title: Vytvořte obrázek z HTML pomocí Aspose.HTML – Kompletní krok‑za‑
 url: /cs/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku z HTML pomocí Aspose.HTML – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **create image from HTML**, ale nebyli jste si jisti, která knihovna to dokáže bez prohlížečového enginu? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí vložit malý snímek webové stránky do PDF zprávy, e‑mailu nebo desktopového widgetu.  
@@ -267,8 +263,3 @@ Pokud se vám tento průvodce líbil, dejte mu hvězdičku na GitHubu, sdílejte
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

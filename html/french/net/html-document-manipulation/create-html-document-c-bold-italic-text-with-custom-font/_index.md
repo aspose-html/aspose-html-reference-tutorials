@@ -24,10 +24,6 @@ title: Créer un document HTML C# – Texte en gras et italique avec police pers
 url: /fr/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML C# – Texte gras italique avec police personnalisée
 
 Vous avez déjà eu besoin de **créer un document HTML C#** et vous vous êtes demandé comment rendre le texte à la fois gras *et* italique sans vous battre avec des concaténations de chaînes désordonnées ? Vous n'êtes pas seul—la plupart des développeurs rencontrent ce problème lorsqu'ils essaient pour la première fois de styliser du HTML depuis le code. La bonne nouvelle, c'est qu'avec Aspose.Html vous pouvez générer un fichier HTML complet en quelques lignes, puis **rendre le texte gras italique** en appliquant un style de police personnalisé.
@@ -164,8 +160,3 @@ Utiliser une classe garde votre HTML plus propre, surtout lorsque vous avez des 
 | Supposer que `FirstChild` est toujours un `<p>` | Validez avec `if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

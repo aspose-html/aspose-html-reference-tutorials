@@ -63,10 +63,6 @@ title: 从HTML创建Markdown – 完整Python指南 (Aspose.HTML)
 url: /zh/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 Markdown – 完整 Python 指南 (Aspose.HTML)
 
 是否曾需要**从 html 创建 markdown**但不确定该信任哪个库？你并不孤单。许多开发者在寻找一种可靠的*将 html 转换为 markdown*方式时，常常卡在要避免使用混乱的正则表达式的难题上。
@@ -311,8 +307,3 @@ A: 库可处理高达数百兆字节的文档，主要受限于机器内存。�
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 转 HTML（Java）— 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

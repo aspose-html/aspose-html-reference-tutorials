@@ -51,10 +51,6 @@ title: Java-ban JavaScript futtatása az Aspose.HTML segítségével – teljes 
 url: /hu/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása az Aspose.HTML teljes útmutatóval
 
 Ha **Java-ban JavaScript-et kell futtatnod** HTML feldolgozása közben a szerveren, az Aspose.HTML egy könnyűsúlyú motorral biztosítja a szkriptek végrehajtását anélkül, hogy teljes böngészőt indítana. Ebben az útmutatóban megtanulod, hogyan tölts be egy HTML-fájlt, engedélyezd a szkriptmotorot, majd hogyan olvasd ki egy elem számított értékét az ID-ja alapján. A végére képes leszel **Java-ban JavaScript-et futtatni**, **elemet ID alapján olvasni**, és **az elem belső szövegét lekérni** néhány kódsorral.
@@ -190,7 +186,6 @@ A: Add át ugyanazt a `HTMLDocument` példányt a `new PDFDocument(htmlDoc, pdfO
 **Tested With:** Aspose.HTML 24.11 for Java  
 **Author:** Aspose  
 
-
 ```java
         var outputElem = htmlDocWithJs.getElementById("output");
         if (outputElem != null) {
@@ -234,11 +229,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Java-ban a szkript végrehajtásának engedélyezése – Teljes Aspose HTML útmutató](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Hogyan engedélyezzük a JavaScript-et az Aspose HTML-ben – HTML betöltése és szöveg lekérése](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [JavaScript sandbox használata – Teljes Aspose HTML útmutató](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

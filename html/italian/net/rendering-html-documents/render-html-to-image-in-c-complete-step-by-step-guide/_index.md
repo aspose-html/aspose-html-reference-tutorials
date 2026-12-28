@@ -24,10 +24,6 @@ title: Converti HTML in immagine in C# – Guida completa passo passo
 url: /it/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti HTML in Immagine – Tutorial Completo C#
 
 Hai mai avuto bisogno di **render HTML to image** ma non eri sicuro quale libreria scegliere? Non sei l'unico. In molti scenari di web‑automation o reporting ti ritrovi con una pagina live che vuoi archiviare come PNG, JPEG o anche BMP. La buona notizia è che Aspose.HTML rende tutto semplice, permettendoti di **convert webpage to PNG** con poche righe di codice.
@@ -262,8 +258,3 @@ Ora puoi **convert webpage to PNG** al volo, inserire screenshot nei report o ge
 Hai domande su casi limite, licenze o ottimizzazione delle prestazioni? Lascia un commento qui sotto, e buona programmazione! 
 
 ![Screenshot of a rendered page showing the result of render html to image](/images/render-html-to-image-example.png "render html to image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

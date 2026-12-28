@@ -71,10 +71,6 @@ title: html‑tabel databinding‑tutorial – maak een dynamische HTML‑tabel
 url: /nl/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – volledige programmeergids
 
 Als je **html table data binding** nodig hebt om een JSON‑lijst om te zetten in een live HTML‑tabel, laat deze gids je precies zien hoe je dat doet. Je leert data samenvoegen, door een collectie te itereren, en **show first name** naast andere velden weergeven zonder repetitieve markup te schrijven.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML samenvoegen met Json in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [HTML samenvoegen met XML in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [Hoe HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

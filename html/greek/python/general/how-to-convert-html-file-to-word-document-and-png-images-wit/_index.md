@@ -49,10 +49,6 @@ title: Πώς να μετατρέψετε αρχείο HTML σε έγγραφο 
 url: /el/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε αρχείο HTML σε έγγραφο Word και εικόνες PNG με Python
 
 Αν χρειάζεστε να **μετατρέψετε αρχείο HTML σε έγγραφο Word** γρήγορα, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε επίσης να δημιουργείτε στιγμιότυπα PNG από την ίδια πηγή HTML, όλα με λίγες γραμμές κώδικα Python.
@@ -271,8 +267,3 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 - [Μετατροπή HTML σε PNG σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

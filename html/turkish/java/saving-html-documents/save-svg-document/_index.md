@@ -7,10 +7,6 @@ weight: 14
 url: /tr/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.HTML'de SVG Belgesini Kaydetme
 
 ## giriiş
@@ -73,9 +69,3 @@ Kesinlikle! SVG karmaşık şekilleri ve yolları destekler, bu sayede istediği
  Şunu kontrol edebilirsiniz:[Aspose HTML belgeleri](https://reference.aspose.com/html/java/) Sınıfları ve metodları hakkında detaylı bilgi için.
 ### Aspose ürünleri için destek mevcut mu?
  Evet, ziyaret edebilirsiniz[Aspose Forum](https://forum.aspose.com/c/html/29) destek ve topluluk tartışmaları için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

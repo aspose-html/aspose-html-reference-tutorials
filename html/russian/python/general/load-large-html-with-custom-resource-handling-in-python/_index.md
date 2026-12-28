@@ -32,10 +32,6 @@ title: Загрузка большого HTML с пользовательско�
 url: /ru/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка больших HTML с пользовательской обработкой ресурсов в Python
 
 Если вам нужно **загружать большие HTML** файлы в Python, это руководство покажет, как сделать это с помощью Aspose.HTML. Используя **пользовательскую обработку ресурсов**, вы можете ограничить глубину вложенных ресурсов, сделать потребление памяти предсказуемым и избежать бесконечной рекурсии, когда страница ссылается на множество внешних ресурсов.
@@ -229,8 +225,3 @@ print(f"Processed HTML saved to {output_path}")
 - [Пользовательский обработчик ресурсов в Aspose HTML – Руководство по сохранению в поток](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Как упаковать HTML в C# – Загрузка HTML и использование пользовательского обработчика](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Загрузка HTML по URL в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

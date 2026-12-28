@@ -26,10 +26,6 @@ title: Hogyan futtassunk szkripteket Java-ban – Teljes útmutató a JavaScript
 url: /hu/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk szkripteket Java-ban – Teljes útmutató a JavaScript végrehajtásához és adatok kinyeréséhez
 
 Gondolkodtál már azon, **hogyan futtassunk szkripteket**, amelyek egy HTML fájlban élnek egy egyszerű Java programból? Lehet, hogy lekérdeztél egy oldalt, de a szükséges adatok csak a lap JavaScript‑ének futása után jelennek meg. Ez egy gyakori akadály, különösen dinamikus oldalakkal dolgozva.  
@@ -238,8 +234,3 @@ Szeretnél továbbmenni? Próbáld ki:
 - Ezt a megközelítést kombinálva a Selenium‑nal vizuális validációhoz.
 
 Próbáld ki, módosítsd a HTML‑t, és lásd, mennyire rugalmas a megoldás. Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

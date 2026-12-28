@@ -21,10 +21,6 @@ title: 如何在 Java 中查詢 HTML – 載入 HTML、CSS 選擇器，並提取
 url: /zh-hant/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中查詢 HTML – 完整功能教學
 
 有沒有想過 **how to query html** 從本機檔案使用純 Java？也許你正在建立價格監控器、內容爬蟲，或只是需要從電子書中抓取章節標題。依我的經驗，最大的障礙不是函式庫，而是要找出正確的載入、選取與擷取資料的組合，否則會讓人抓狂。  
@@ -181,8 +177,3 @@ Heading 2: Chapter 2 – Getting Started
 * **Combine with Selenium** 結合 Selenium 處理需要 JavaScript 執行的動態頁面。  
 
 祝程式開發愉快，願你的 HTML 查詢永遠返回所需資料！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Get page title java – руководство по установке de
 url: /ru/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить заголовок страницы java – установить коэффициент пикселей устройства в руководстве по песочнице Java
 
 Когда‑нибудь нужно было **set device pixel ratio** при тестировании адаптивного сайта в Java? Вы не одиноки. Многие разработчики сталкиваются с тем, что страница выглядит идеально на десктопе, но ломается на телефонах с высоким DPI. Хорошая новость? С песочницей Aspose.HTML вы можете эмулировать iPhone X (или любое устройство) прямо из вашего Java‑кода — без браузера.
@@ -246,10 +242,3 @@ Happy coding, and may your mobile layouts always look crisp—no matter the pixe
 - [Получить заголовок HTML Java рендеринг страницы в песочнице с шириной экрана](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Создать полное руководство по Aspose Html Sandbox на Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Установить коэффициент пикселей устройства в Java: полное руководство](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

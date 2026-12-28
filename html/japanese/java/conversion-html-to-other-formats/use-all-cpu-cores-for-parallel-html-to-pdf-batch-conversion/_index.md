@@ -26,10 +26,6 @@ title: 全CPUコアを活用した並列HTMLからPDFへのバッチ変換
 url: /ja/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すべての CPU コアを使って並列 HTML‑to‑PDF バッチ変換を行う
 
 カスタムスレッドプールを書かずに、HTML を PDF に超高速で変換したいと思ったことはありませんか？コツは **マシンが持つすべての CPU コアを使う** ことです。このチュートリアルでは、Aspose.HTML for Java を使用して複数の HTML ファイルを並列に PDF に変換する手順を解説します。最後まで読めば、ハードウェアを最大限に活用しながら HTML ファイルをバッチ変換できる実行可能なプログラムが手に入ります。
@@ -183,8 +179,3 @@ Batch conversion finished.
 問題があれば下のコメント欄で教えてください。快適な変換を！
 
 ![Diagram illustrating parallel batch conversion that uses all CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

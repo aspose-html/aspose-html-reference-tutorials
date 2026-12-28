@@ -24,10 +24,6 @@ title: 'Các tùy chọn lưu HTML của Aspose: Lưu HTML vào Stream trong C#'
 url: /vi/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Lưu HTML vào Stream trong C#
 
 Bạn đã bao giờ cần **Aspose HTML Save Options** để lấy một tài liệu HTML được tạo mà không cần chạm vào hệ thống tệp? Bạn không phải là người duy nhất. Trong nhiều ứng dụng tập trung vào web, chúng ta muốn giữ mọi thứ trong bộ nhớ — dù là để kiểm thử đơn vị, gửi markup qua mạng, hoặc đơn giản là tránh các tệp tạm thời.  
@@ -227,8 +223,3 @@ Chúng ta đã đi qua một kịch bản **Aspose HTML Save Options** hoàn ch�
 Tiếp theo gì? Hãy thử mở rộng handler để nắm bắt các tệp CSS, hoặc truyền chuỗi kết quả trực tiếp vào phản hồi HTTP cho một web API. Bạn cũng có thể thử `PdfSaveOptions` để tạo PDF từ cùng một tài liệu trong bộ nhớ — Aspose làm cho việc chuyển đổi này trở nên đơn giản.
 
 Có câu hỏi hoặc trường hợp sử dụng lạ? Để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

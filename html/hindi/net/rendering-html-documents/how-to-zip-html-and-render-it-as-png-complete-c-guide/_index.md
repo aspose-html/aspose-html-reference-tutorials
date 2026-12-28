@@ -50,10 +50,6 @@ title: HTML को ज़िप करके PNG के रूप में र�
 url: /hi/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML and Render It as PNG – Complete C# Guide
 
 क्या आपने कभी सोचा है **HTML को ज़िप** कैसे करें और फिर भी उसे इमेज के रूप में प्रीव्यू किया जा सके? शायद आप एक रिपोर्टिंग इंजन बना रहे हैं जिसे स्टाइल्ड HTML को एक त्वरित‑लुक PNG थंबनेल के साथ पैकेज करना है। इस ट्यूटोरियल में हम ठीक वही करेंगे—एक स्टाइल्ड HTML स्निपेट बनाएँगे, **बोल्ड अंडरलाइन** फॉर्मेटिंग लागू करेंगे, पूरे को एक ZIP आर्काइव के रूप में सहेजेंगे, और अंत में HTML को PNG में रेंडर करेंगे ताकि आप एंटी‑एलियासिंग और हिन्टिंग देख सकें।
@@ -240,8 +236,3 @@ using (var ms = new MemoryStream())
 - [C# में HTML को ज़िप कैसे करें – HTML को ज़िप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करना – स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML को PNG के रूप में रेंडर करना – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

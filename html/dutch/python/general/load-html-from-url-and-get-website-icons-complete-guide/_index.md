@@ -31,10 +31,6 @@ title: HTML laden van URL en website‑iconen ophalen – Complete gids
 url: /nl/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML laden van URL en website‑pictogrammen ophalen – Complete gids
 
 Heb je ooit **HTML van URL laden** nodig gehad alleen om het kleine logo van een site te halen? Je bent niet de enige. Of je nu een bladwijzer‑manager, een SEO‑dashboard bouwt, of gewoon een persoonlijk hobby‑project, het ophalen van website‑pictogrammen is een klein maar essentieel onderdeel van de puzzel.
@@ -204,8 +200,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

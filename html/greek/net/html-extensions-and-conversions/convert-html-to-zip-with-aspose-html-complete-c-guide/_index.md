@@ -55,10 +55,6 @@ title: Μετατροπή HTML σε ZIP με το Aspose.HTML – Πλήρης �
 url: /el/net/html-extensions-and-conversions/convert-html-to-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε ZIP με Aspose.HTML – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε HTML σε ZIP** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τις συνδεδεμένες εικόνες μαζί; Δεν είστε μόνοι. Σε πολλές περιπτώσεις web‑σε‑έγγραφο έχετε ένα απόσπασμα HTML που αναφέρει εικόνες, σενάρια ή στυλ, και θέλετε ένα ενιαίο αρχείο που μπορείτε να στείλετε ή να αποθηκεύσετε.  
@@ -342,8 +338,3 @@ zipStream.Position = 0; // Ready for further processing, e.g., sending over HTTP
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Ανάγνωση Αρχείου ZIP Java – Tutorial Διαχειριστή Μηνυμάτων Aspose.HTML](/html/english/java/handling-zip-files/zip-archive-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

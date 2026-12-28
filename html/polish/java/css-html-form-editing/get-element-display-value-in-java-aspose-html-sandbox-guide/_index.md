@@ -34,10 +34,6 @@ title: Pobierz wartość właściwości display elementu w Javie – Przewodnik 
 url: /pl/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wartość wyświetlania elementu w Javie – Przewodnik po piaskownicy Aspose HTML
 
 Zastanawiałeś się kiedyś, jak **pobrać wartość wyświetlania elementu** z żywej strony HTML, udając, że jesteś na telefonie? Nie jesteś sam. W wielu scenariuszach testowych lub automatyzacji musisz wiedzieć, czy pasek nawigacji jest ukryty, widoczny lub przełączany przez zapytania mediów CSS. Ten samouczek przeprowadzi Cię dokładnie przez to — używając funkcji piaskownicy Aspose.HTML dla Javy do załadowania dokumentu HTML, skonfigurowania agenta użytkownika przypominającego telefon, zapytania elementu za pomocą selektora i ostatecznego odczytania jego obliczonego stylu.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapytać HTML w Javie – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [wybierz element po klasie w Javie – Kompletny przewodnik](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

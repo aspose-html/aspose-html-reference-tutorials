@@ -48,10 +48,6 @@ title: Jak tworzyć piaskownicę JavaScript – Kompletny przewodnik Aspose.HTML
 url: /pl/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak izolować JavaScript – kompletny przewodnik Aspose.HTML
 
 Zastanawiałeś się kiedyś **jak izolować JavaScript**, aby nieuczciwe skrypty nie mogły wnikać w Twój system? Nie jesteś sam. W wielu pipeline'ach automatyzacji sieciowej lub przetwarzania HTML musisz pozwolić stronie uruchomić własne skrypty, ale jednocześnie musisz je ograniczyć — brak wywołań sieciowych, brak nieskończonych pętli i brak niespodziewanych rozmiarów ekranu. Ten samouczek pokazuje dokładnie to, a także odpowiada na powiązane pytanie **jak uruchomić JavaScript w sandbox** przy użyciu biblioteki Aspose.HTML dla Javy.
@@ -253,8 +249,3 @@ Miłego kodowania i pamiętaj — sandboxing to nie tylko siatka bezpieczeństwa
 - [Utwórz sandbox dla HTML w Javie – przewodnik krok po kroku](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Włącz wykonywanie skryptów w Javie – kompletny przewodnik Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Jak uruchomić JavaScript w Javie – kompletny przewodnik](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

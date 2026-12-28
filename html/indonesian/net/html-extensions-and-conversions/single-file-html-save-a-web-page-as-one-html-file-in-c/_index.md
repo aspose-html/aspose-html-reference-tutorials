@@ -22,10 +22,6 @@ title: HTML satu berkas – Simpan Halaman Web sebagai Satu File HTML di C#
 url: /id/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Simpan Halaman Web sebagai Satu File HTML di C#
 
 Pernah membutuhkan **single file html** yang dapat Anda sisipkan ke dalam email atau sematkan dalam laporan tanpa harus mencari aset eksternal? Anda bukan satu-satunya. Sebagian besar browser memisahkan halaman menjadi HTML, CSS, gambar, dan font, yang membuat berbagi menjadi merepotkan. Untungnya, dengan Aspose.Html Anda dapat memuat halaman dari URL, menempatkan semua CSS dan gambar secara inline, dan menulis hasilnya ke satu file—semua dalam beberapa baris C#.
@@ -224,8 +220,3 @@ Itu mencakup alur kerja inti untuk mengonversi halaman apa pun yang dapat diakse
 - Jelajahi opsi rendering PDF atau gambar Aspose.Html jika Anda memerlukan format arsip non‑HTML.
 
 Selamat coding, dan nikmati kesederhanaan **single file html** yang sesungguhnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

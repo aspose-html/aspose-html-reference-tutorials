@@ -25,10 +25,6 @@ title: HTML mentése ZIP-be C#-ban – Teljes memória‑alapú példa
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be C#-ban – Teljes memóriában végrehajtott példa
 
 Valaha is szükséged volt **HTML ZIP-be mentésére**, de nem tudtad, hogyan tartsd mindent a memóriában? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor egy generált HTML oldalt szeretnék az erőforrásaival együtt csomagolni, anélkül, hogy a lemezhez nyúlnának, egészen az utolsó pillanatig.  
@@ -254,8 +250,3 @@ Boldog kódolást, és legyenek a archívumaid mindig zip‑tastic!
 ![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="save html to zip diagram"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

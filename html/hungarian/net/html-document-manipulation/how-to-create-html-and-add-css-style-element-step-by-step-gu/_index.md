@@ -26,10 +26,6 @@ title: HTML létrehozása és CSS stíluselem hozzáadása – Lépésről lép�
 url: /hu/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre HTML-t és adjunk hozzá CSS stíluselemet – Teljes C# oktatóanyag
 
 A C#-ban az Aspose.Html használatával HTML létrehozása gyakori feladat, amikor dinamikusan kell weboldalakat generálni. Ebben az oktatóanyagban megmutatjuk, hogyan **adjunk hozzá CSS stíluselemet**, **módosítsuk a CSS-t**, és **alkalmazzunk betűtípus‑stílust** programozottan – mindezt anélkül, hogy fizikai fájlt érintenénk.
@@ -223,8 +219,3 @@ Most már tudod, **hogyan hozzunk létre HTML-t**, **hogyan adjunk hozzá CSS-t*
 Készen állsz a következő kihívásra? Próbáld ki a `WebFontStyle.BoldItalic` helyett a `WebFontStyle.Normal` használatát, és nézd meg, hogyan változik az oldal, vagy kísérletezz további szelektorokkal, például a `.subtitle`‑val. Generálhatsz egy teljes stíluslapot is dinamikusan a felhasználói beállítások alapján, majd ugyanazzal a `CreateElement("style")` mintával csatolhatod.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapattársaiddal, hagyj egy megjegyzést a saját módosításaidról, vagy fedezd fel a kapcsolódó témákat, mint a **hogyan módosítsuk css-t futásidőben** és a **hogyan adjunk hozzá css stíluselemet** összetett témázási forgatókönyvekhez. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

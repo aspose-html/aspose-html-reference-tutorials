@@ -41,10 +41,6 @@ title: 要素属性取得（Java） – SVG選択とXPathの完全ガイド
 url: /ja/java/editing-html-documents/get-element-attribute-java-complete-guide-to-svg-selection-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Element Attribute Java – SVG選択とXPathの完全ガイド
 
 Ever needed to **get element attribute java** but weren’t sure which API to pull? You’re not the only one—working with SVGs in Java can feel like navigating a maze without a map. In this tutorial we’ll walk through a practical, end‑to‑end solution that lets you **get element attribute java** using Aspose.HTML, while also showing you how to **xpath select element id** and **select svg elements java** in a single, cohesive example.
@@ -320,8 +316,3 @@ Got questions or a tricky SVG case you’d like to share? Drop a comment below, 
   DOM Mutation Observer を使用して Aspose.HTML for Java で要素を Body に追加
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)  
   Aspose.HTML for Java で SVG を XPS に変換する方法
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

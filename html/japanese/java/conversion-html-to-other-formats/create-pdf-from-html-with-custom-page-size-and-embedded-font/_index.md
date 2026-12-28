@@ -22,10 +22,6 @@ title: HTMLからカスタムページサイズと埋め込みフォントでPDF
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PDF を作成（カスタムページサイズと埋め込みフォント）
 
 HTML から PDF を **作成** したいと思ったことはありませんか？スタイリング段階で行き詰まってしまうこともあるでしょう。マーケティング用ランディングページを印刷用のパンフレットに変換したり、Web アプリで生成された請求書を保存したりする場合でも、ブランドの正確なサイズに合わせ、すべてのフォントが鮮明に表示される PDF が欲しいはずです。
@@ -191,8 +187,3 @@ HTML にラテン文字以外が含まれる場合、埋め込むフォントが
 これらはすべて、今回示した基盤の上に構築できるので、スムーズに取り組めます。
 
 コーディングを楽しんで、ウェブページを完璧にスタイリングされた PDF に変換してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

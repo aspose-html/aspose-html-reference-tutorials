@@ -51,10 +51,6 @@ title: Cách java lấy phiên bản jar – hướng dẫn nhanh
 url: /vi/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy phiên bản thư viện trong Java – hướng dẫn nhanh để hiển thị phiên bản thư viện
 
 Bạn đã bao giờ cần **get library version** khi gỡ lỗi một ứng dụng Java mà không chắc nơi cần xem? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn khi bản dựng giống như “hộp bí ẩn”. Tin tốt là việc lấy phiên bản rất đơn giản—chỉ một lời gọi duy nhất, và bạn có thể **show library version** ngay trong console. Trong hướng dẫn này, chúng tôi cũng sẽ đề cập cách **print library version java** cho Aspose.HTML, để bạn không bao giờ phải tự hỏi jar nào đang chạy.
@@ -255,11 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Lấy phiên bản thư viện trong Java – Hướng dẫn nhanh để hiển thị phiên bản](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Đọc file ZIP Java – Hướng dẫn Aspose.HTML Message Handler](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Đọc entry ZIP Java – ZIP Handler trong Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

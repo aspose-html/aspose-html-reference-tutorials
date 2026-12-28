@@ -23,10 +23,6 @@ title: Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계�
 url: /ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 사용 방법 – C#에서 HTML을 PNG로 렌더링하기
 
 작은 HTML 조각을 선명한 PNG 파일로 변환하기 위해 **Aspose를 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Linux 서버나 CI 파이프라인에서 *HTML을 PNG로 렌더링*해야 할 때 벽에 부딪히고, 결국 휠을 다시 만들게 됩니다.
@@ -192,8 +188,3 @@ A: `Encoder.Compression` 인코더와 함께 `System.Drawing.Imaging.EncoderPara
 - `Bitmap`에 렌더링하고 PNG(또는 필요한 다른 포맷)로 저장합니다.  
 
 이제 더 높은 DPI 설정, 다중 페이지 렌더링, 혹은 PNG를 PDF 생성기로 파이프하여 전체 문서 워크플로우를 구현해 볼 수 있습니다. Aspose.HTML의 유연성 덕분에 썸네일 서비스, 보고서 생성기, 헤드리스 스크린샷 도구 등 어떤 프로젝트든 무한히 확장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: รับสไตล์ที่คำนวณแล้วใน Java �
 url: /th/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับสไตล์ที่คำนวณแล้วใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **get computed style java** ทำอย่างไรสำหรับองค์ประกอบเฉพาะเมื่อคุณกำลังแยกวิเคราะห์ HTML ในแอปพลิเคชัน Java? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อต้องอ่านค่าของ CSS สุดท้ายที่เบราว์เซอร์จะนำไปใช้ ในบทแนะนำนี้เราจะพาคุณผ่านการโหลดเอกสาร HTML java, การดึงองค์ประกอบด้วย id java, และสุดท้ายการดึงสีพื้นหลังที่คำนวณแล้วโดยใช้ Aspose.HTML. เมื่อจบคุณจะมีโปรแกรมที่พร้อมรันและเข้าใจเหตุผลของแต่ละขั้นตอนอย่างชัดเจน.
@@ -230,8 +226,3 @@ public class ComputedStyleExample {
 - [วิธีแก้ไขโครงสร้างต้นไม้ของ HTML Document ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [บันทึก HTML Document ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

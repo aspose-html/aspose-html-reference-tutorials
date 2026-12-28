@@ -54,10 +54,6 @@ title: HTML'yi PNG'ye render ederken antialiasing'i nasıl etkinleştirirsiniz
 url: /tr/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye render ederken antialiasing'i nasıl etkinleştirirsiniz
 
 Web sayfalarını bitmap dosyalara dönüştürürken **antialiasing'i nasıl etkinleştireceğinizi** öğrenmek istiyorsanız, bu rehber tam adımları gösterir. Eğitim sonunda **HTML'yi PNG'ye render** edebilecek, kalın‑ve‑italik yazı stillerini uygulayabilecek ve herhangi bir HTML belgesinden yüksek kaliteli bir görüntü üretebileceksiniz.
@@ -234,14 +230,8 @@ Diğer render seçeneklerini, arka plan rengini, sayfa kenar boşluklarını vey
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım kod örnekleri içerir.
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

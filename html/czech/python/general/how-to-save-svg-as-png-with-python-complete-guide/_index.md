@@ -58,10 +58,6 @@ title: Jak uložit SVG jako PNG pomocí Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit SVG jako PNG pomocí Pythonu – kompletní průvodce
 
 Pokud potřebujete **jak uložit SVG** jako rastrový obrázek, tento tutoriál vám ukáže připravené řešení připravené k okamžitému spuštění. Naučíte se, jak načíst vektorový SVG soubor, volitelně upravit nastavení ukládání obrázku a exportovat výsledek do PNG pomocí pouhých tří řádků kódu.
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [svg na png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Zobrazit SVG dokument jako PNG v .NET pomocí Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Jak nastavit DPI při převodu SVG na PNG pomocí Javy](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

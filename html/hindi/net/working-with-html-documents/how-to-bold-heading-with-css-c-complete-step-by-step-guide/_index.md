@@ -23,10 +23,6 @@ title: CSS और C# के साथ हेडिंग को बोल्ड 
 url: /hi/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडिंग को बोल्ड कैसे करें – CSS और C# के लिए पूर्ण गाइड
 
 क्या आपने कभी वेब पेज में **हेडिंग को बोल्ड कैसे करें** के बारे में सोचा है बिना अनगिनत दस्तावेज़ों में खोए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को यह समस्या तब आती है जब उन्हें जल्दी से दृश्य परिवर्तन चाहिए, विशेषकर जब वे HTML, CSS, और थोड़ा C# मिलाकर UI बनाते हैं।  
@@ -284,8 +280,3 @@ h1 {
 ## निष्कर्ष
 
 हमने **हेडिंग को बोल्ड कैसे करें** और **इटैलिक कैसे लागू करें** के बारे में सब कुछ कवर किया है, साथ ही **बोल्ड और इटैलिक एक साथ लागू करने** और C# से प्रोग्रामेटिकली **हेडिंग फ़ॉन्ट वेट सेट** करने का ट्रिक भी बताया है। एक छोटा HTML पेज, WinForms WebView2 होस्ट, और कुछ `ExecuteScriptAsync` कॉल्स का उपयोग करके,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

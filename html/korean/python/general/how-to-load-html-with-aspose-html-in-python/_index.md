@@ -47,10 +47,6 @@ title: Python에서 Aspose.HTML으로 HTML 로드하는 방법
 url: /ko/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용한 Python에서 HTML 로드 방법
 
 Python 프로젝트에서 **HTML을 로드하는 방법**을 빠르고 안전하게 구현해야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. 처음 두 문장을 읽고 나면 리소스 처리 설정, 파일 로드, 그리고 이후 **HTML 변환**이나 편집을 위해 프로세스를 준비하는 방법을 알게 됩니다.
@@ -273,8 +269,3 @@ python load_html_demo.py
 - [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Chỉnh sửa SVG bằng Python – Hướng dẫn toàn diện về vi�
 url: /vi/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa SVG bằng Python – Hướng dẫn đầy đủ để thay đổi màu nền
 
 Bạn đã bao giờ cần chỉnh sửa SVG bằng Python nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Dù bạn đang điều chỉnh màu của logo cho một đợt làm mới thương hiệu hay tạo các biểu tượng một cách tự động, việc học **load SVG document python** và thao tác các thuộc tính của nó là một kỹ năng hữu ích. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ ngắn gọn, thực tế, cho bạn thấy cách **change SVG fill programmatically** và **set SVG fill attribute** mà không cần rời khỏi script.
@@ -231,7 +227,6 @@ Hãy thoải mái thử nghiệm, chia sẻ phát hiện của bạn, hoặc đ�
 
 ![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
 
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -239,8 +234,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

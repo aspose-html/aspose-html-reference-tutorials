@@ -21,10 +21,6 @@ title: Как извлечь HTML в Java – извлечь текст и вы�
 url: /ru/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь HTML в Java – извлечение текста и выделение слов
 
 Когда‑то задавались вопросом **how to extract html** из огромного файла, не теряя волосы? Вы не одиноки. Когда нужно извлечь простой текст с определённых страниц, отметить каждое вхождение термина и затем сохранить выделенную версию, процесс может ощущаться как жонглирование ножами.  
@@ -187,8 +183,3 @@ public class TextDemo {
 Мы только что рассмотрели **how to extract html** с помощью Aspose.HTML for Java, показали, как **extract text from html**, продемонстрировали простой способ **highlight word in html**, и объяснили **how to search html** для любого интересующего вас термина. Полный пример объединяет всё, так что вы можете скопировать, вставить и запустить его прямо сейчас.
 
 Next steps? Try swapping the red
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

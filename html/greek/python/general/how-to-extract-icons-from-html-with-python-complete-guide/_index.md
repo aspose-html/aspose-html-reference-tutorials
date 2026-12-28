@@ -46,10 +46,6 @@ title: Πώς να εξάγετε εικονίδια από HTML με Python –
 url: /el/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε εικονίδια από HTML με Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε εικονίδια** από μια ιστοσελίδα χωρίς να ανοίξετε έναν περιηγητή; Ίσως δημιουργείτε έναν κατάλογο ιστότοπων, ένα εργαλείο ελέγχου SEO, ή απλώς είστε περίεργοι για τα μικρά favicons που εμφανίζονται στις καρτέλες. Τα καλά νέα είναι ότι μπορείτε να το κάνετε με λίγες γραμμές Python—χωρίς Selenium, χωρίς headless Chrome, μόνο ένα αρχείο HTML απλού κειμένου.
@@ -250,8 +246,3 @@ Favicon URL: https://example.com/assets/apple-touch-icon.png
 - [Πώς να Αναζητήσετε HTML σε Java – Πλήρης Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

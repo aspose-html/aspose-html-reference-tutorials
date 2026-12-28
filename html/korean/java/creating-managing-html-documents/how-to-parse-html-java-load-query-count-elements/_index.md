@@ -22,10 +22,6 @@ title: HTML Java 파싱 방법 – 로드, 쿼리 및 요소 개수 세기
 url: /ko/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Parse HTML Java – Load, Query & Count Elements
 
 제품 데이터를 스크래핑하거나 웹 페이지를 분석해야 할 때 **HTML Java를 파싱하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 정적 HTML 파일을 읽고 필요한 부분만 추출하려다 벽에 부딪히곤 합니다.  
@@ -172,8 +168,3 @@ Aspose.HTML은 대부분의 깨진 태그를 자동으로 복구하는 관용적
 이 가이드가 도움이 되었다면 👍을 눌러 주시고, 동료와 공유하거나 아래 댓글에 여러분만의 사용 사례를 남겨 주세요. 즐거운 파싱 되세요!  
 
 ![HTML Java 파싱 예시](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

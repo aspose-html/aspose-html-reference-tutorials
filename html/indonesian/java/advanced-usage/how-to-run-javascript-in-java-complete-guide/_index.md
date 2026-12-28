@@ -50,10 +50,6 @@ title: Cara menjalankan JavaScript di Java – panduan lengkap
 url: /id/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan JavaScript di Java – Panduan Lengkap
 
 Jika Anda perlu **menjalankan JavaScript di Java** tanpa meluncurkan browser penuh, Anda berada di tempat yang tepat. Manipulasi HTML sisi‑server, pembuatan email dinamis, dan pengujian otomatis sering memerlukan eksekusi JavaScript di dalam proses Java. Tutorial ini akan memandu Anda membuat dokumen HTML gaya Java, melampirkan mesin skrip ringan, mengeksekusi potongan kode yang **modify html java**, dan akhirnya mengambil hasil **get outer html java** untuk penggunaan lebih lanjut.
@@ -356,11 +352,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

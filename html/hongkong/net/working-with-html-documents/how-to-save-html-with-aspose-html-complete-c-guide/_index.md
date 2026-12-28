@@ -22,10 +22,6 @@ title: 如何使用 Aspose.Html 保存 HTML – 完整 C# 指南
 url: /zh-hant/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Html 儲存 HTML – 完整 C# 教學
 
 Ever wondered **how to save HTML** that you fetch from the web without writing a temporary file to disk? You're not alone. Many developers need to pull a page, tweak it, and then either stream it back to a client or store it in memory. In this tutorial we’ll walk through exactly that—using Aspose.Html to **load HTML from URL**, convert the URL to HTML, retrieve the result **as a string**, and, crucially, show **how to create handler** for custom resource management.
@@ -198,8 +194,3 @@ Aspose.Html 會遵循頁面宣告的字元集。若您需要特定編碼，可�
 如果本指南對您有幫助，請給予星標、分享給同事，或在下方留言分享您的變化。祝開發愉快，盡情享受全記憶體處理 HTML 的自由吧！  
 
 ![如何儲存 HTML](/images/how-to-save-html.png "如何儲存 HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

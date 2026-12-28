@@ -28,10 +28,6 @@ title: استخدام جميع نوى المعالج للتحويل المتوا
 url: /ar/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم جميع أنوية المعالج لتحويل دفعة HTML‑إلى‑PDF بشكل متوازي
 
 هل تساءلت يوماً كيف يمكنك تحويل HTML إلى PDF بسرعة البرق دون كتابة مجموعة خيوط مخصصة؟ الحيلة هي **استخدام جميع أنوية المعالج** التي يوفرها جهازك. في هذا الدرس سنستعرض تحويل ملفات HTML متعددة إلى PDF بشكل متوازي، باستخدام Aspose.HTML للغة Java. في النهاية ستحصل على برنامج جاهز للتنفيذ يحول دفعة من ملفات HTML إلى PDF مستفيداً بالكامل من عتادك.
@@ -185,8 +181,3 @@ Batch conversion finished.
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه. تحويل سعيد! 
 
 ![مخطط يوضح تحويل دفعة متوازي يستخدم جميع أنوية المعالج](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

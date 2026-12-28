@@ -54,10 +54,6 @@ title: 生成されたHTML結果の保存 – 完全テンプレート処理ガ�
 url: /ja/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成されたHTML結果の保存 – 完全テンプレート処理ガイド
 
 生成されたHTML結果を **保存** したいのに、どうすればいいか悩んだことはありませんか？ あなただけではありません。静的サイトジェネレータを作るときでも、メールテンプレートエンジンを構築するときでも、単にデータをきれいに整形したページにダンプしたいときでも、手順を分解すれば意外とシンプルです。
@@ -271,8 +267,3 @@ public class TemplateRunner {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

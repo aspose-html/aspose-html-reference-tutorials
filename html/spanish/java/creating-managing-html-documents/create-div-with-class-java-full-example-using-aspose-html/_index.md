@@ -47,10 +47,6 @@ title: Crear div con clase java – Ejemplo completo usando Aspose.HTML
 url: /es/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear div con clase java – Guía completa de Aspose.HTML
 
 ¿Alguna vez te has preguntado cómo **crear div con clase java** sin luchar con la concatenación de cadenas? No eres el único. Ya sea que estés construyendo una tarjeta de panel, un widget reutilizable o simplemente experimentando con la generación de HTML, la API Fluent de Aspose.HTML hace que la tarea se sienta como un paseo por el parque.
@@ -281,7 +277,6 @@ Si tienes curiosidad por manipulaciones más profundas del DOM, revisa la docume
 
 Hemos recorrido todo el ciclo de vida de **create div with class java**: desde **how
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -289,8 +284,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

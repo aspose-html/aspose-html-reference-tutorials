@@ -24,10 +24,6 @@ title: ضبط نسبة بكسل الجهاز في جافا – دليل شامل
 url: /ar/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نسبة بكسل الجهاز في جافا – دليل كامل
 
 هل تساءلت يومًا كيف **set device pixel ratio** عند عرض صفحة ويب من جافا؟ أنت لست الوحيد. يحتاج العديد من المطورين إلى محاكاة شاشات الهواتف المحمولة عالية‑DPI بحيث تكون لقطات الشاشة واضحة، خاصةً عندما يقومون لاحقًا **save html as image** للتقارير أو الأصول التسويقية. في هذا الدرس سنستعرض مثالًا عمليًا يفعل ذلك تمامًا—مع إظهار كيفية **set custom user agent**، **get page title java**، و**convert html to png** باستخدام Aspose.HTML.
@@ -210,8 +206,3 @@ public class SandboxDemo {
 إذا وجدت هذا الدليل مفيدًا، فكر في استكشاف مواضيع ذات صلة مثل **PDF generation with Aspose.HTML**، **headless Chrome alternatives**، أو **batch rendering of multiple URLs**. برمجة سعيدة، ولتكن لقطاتك دائمًا حادة كالشفرة!
 
 ![تعيين نسبة بكسل الجهاز في رمل جافا](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

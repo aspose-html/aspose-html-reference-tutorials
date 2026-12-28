@@ -24,10 +24,6 @@ title: Cách Render HTML – Hướng Dẫn Toàn Diện với Trình Xử Lý T
 url: /vi/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML – Hướng Dẫn Toàn Diện với Trình Xử Lý Tài Nguyên Tùy Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách render HTML** thành bitmap mà không phải tự mình điều khiển một engine trình duyệt chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một ảnh chụp nhanh của trang động cho email, báo cáo, hoặc hình thu nhỏ. Tin tốt? Với Aspose.HTML bạn có thể chuyển bất kỳ chuỗi HTML nào thành hình ảnh—không cần UI, không cần Chrome headless, chỉ cần mã C# thuần.
@@ -217,8 +213,3 @@ Chúng tôi đã trình bày **cách render HTML** thành bitmap hoàn toàn tro
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi đầu ra PNG thành JPEG, thử nghiệm các kích thước trang khác nhau, hoặc kết nối handler với lớp cache để các lần render lặp lại diễn ra ngay lập tức. Không gì là không thể khi bạn kiểm soát mọi tài nguyên.
 
 Có câu hỏi hoặc một trường hợp sử dụng thú vị muốn chia sẻ? Để lại bình luận bên dưới, và chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

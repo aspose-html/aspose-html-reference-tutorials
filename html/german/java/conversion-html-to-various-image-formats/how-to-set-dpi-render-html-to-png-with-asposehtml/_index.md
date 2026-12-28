@@ -24,10 +24,6 @@ title: Wie man DPI einstellt – HTML zu PNG rendern mit AsposeHTML
 url: /de/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DPI festlegt – HTML zu PNG rendern mit AsposeHTML
 
 Haben Sie sich jemals gefragt, **wie man DPI** für ein screenshot‑ähnliches Bild, das aus einer Webseite erzeugt wird, festlegt? Vielleicht benötigen Sie ein 300 DPI PNG für den Druck oder ein niedrigauflösendes Thumbnail für eine mobile App. In beiden Fällen besteht der Trick darin, der Rendering‑Engine das gewünschte logische DPI mitzuteilen und sie dann die schwere Arbeit erledigen zu lassen.  
@@ -219,8 +215,3 @@ Wir haben gezeigt, **wie man DPI festlegt**, wenn Sie **HTML zu PNG rendern**, d
 Ab hier können Sie mit verschiedenen DPI‑Werten, größeren Viewports oder sogar einer Batch‑Verarbeitung einer URL‑Liste experimentieren. Möchten Sie eine komplette Website in PNG‑Thumbnails umwandeln? Durchlaufen Sie einfach ein Array von URLs und verwenden Sie dieselbe Sandbox‑Konfiguration erneut.
 
 Viel Spaß beim Rendern, und möge Ihr Screenshot immer pixel‑perfekt sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

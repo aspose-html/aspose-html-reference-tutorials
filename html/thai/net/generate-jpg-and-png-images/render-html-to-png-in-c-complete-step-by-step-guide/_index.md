@@ -22,10 +22,6 @@ title: เรนเดอร์ HTML เป็น PNG ใน C# – คู่ม
 url: /th/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็น PNG ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **render HTML to PNG** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการสร้างภาพย่อ, ตัวอย่างอีเมล, หรือ PDF จากเว็บเพจสด ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถแปลงเว็บเพจเป็นภาพได้ด้วยไม่กี่บรรทัด และยังได้การควบคุมละเอียดเกี่ยวกับสีพื้นหลัง, ขนาดภาพ, และการเรนเดอร์ข้อความ
@@ -183,8 +179,3 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 ลองใช้งานดู: ปรับขนาด, ทดลอง URL อื่น, หรือบันทึกเป็น JPEG แทน. รูปแบบเดียวกันนี้ทำงานกับ PDF, SVG, หรือแม้แต่ TIFF หลายหน้า—เพียงสลับคลาส renderer.  
 
 หากคุณเจอปัญหาใดหรืออยากสำรวจสถานการณ์ขั้นสูงเช่นการรัน JavaScript แบบ headless, ดูเอกสารอย่างเป็นทางการของ Aspose หรือแสดงความคิดเห็นด้านล่าง. ขอให้เรนเดอร์สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

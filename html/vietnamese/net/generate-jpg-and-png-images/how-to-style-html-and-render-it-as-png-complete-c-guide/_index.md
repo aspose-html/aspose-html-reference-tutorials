@@ -24,10 +24,6 @@ title: Cách tạo kiểu cho HTML và chuyển đổi thành PNG – Hướng d
 url: /vi/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách tạo kiểu html – Render HTML sang PNG với C#
 
 Bạn đã bao giờ tự hỏi **cách tạo kiểu html** và sau đó chuyển đoạn markup đã được tạo kiểu thành một hình ảnh mà bạn có thể chèn vào báo cáo hoặc email chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một PNG nhanh của một đoạn văn với phông chữ tùy chỉnh, kết hợp in đậm‑in nghiêng, và kích thước chính xác—mà không cần mở trình duyệt.
@@ -178,8 +174,3 @@ Mã tạo kiểu giống nhau vẫn hoạt động mà không thay đổi, chứ
 - Khám phá xử lý hàng loạt: render một tập hợp các đoạn HTML thành một bộ sưu tập PNG.  
 
 Có câu hỏi nào về việc mở rộng giải pháp này hoặc tích hợp vào ASP.NET Core API không? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: كيفية تمكين البث في Aspose HTML للبايثون – دل
 url: /ar/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين البث في Aspose HTML للبايثون – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تمكين البث** عند العمل مع ملفات HTML الكبيرة في بايثون؟ في العديد من المشاريع الواقعية ستواجه حدود الذاكرة في اللحظة التي تحاول فيها تحميل أو حفظ صفحة ضخمة، وهنا يأتي البث لإنقاذ الموقف.  
@@ -159,8 +155,3 @@ save_opts.resource_handling_options = resource_opts
 - [حفظ مستند HTML في Aspose.HTML للجاڤا](/html/english/java/saving-html-documents/save-html-document/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML للجاڤا](/html/english/java/saving-html-documents/save-html-to-file/)
 - [كيفية تعديل شجرة مستند HTML في Aspose.HTML للجاڤا](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

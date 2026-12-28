@@ -46,10 +46,6 @@ title: Jak wyodrębnić ikony z HTML za pomocą Pythona – kompletny przewodnik
 url: /pl/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić ikony z HTML przy użyciu Pythona – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak wyodrębnić ikony** ze strony internetowej bez otwierania przeglądarki? Może tworzysz katalog witryn, narzędzie do audytu SEO lub po prostu jesteś ciekawy małych favikon, które pojawiają się w kartach. Dobra wiadomość jest taka, że możesz to zrobić w kilku linijkach Pythona — bez Selenium, bez headless Chrome, po prostu w zwykłym pliku HTML.
@@ -253,8 +249,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapytać HTML w Javie – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Zapisz dokument HTML do pliku w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

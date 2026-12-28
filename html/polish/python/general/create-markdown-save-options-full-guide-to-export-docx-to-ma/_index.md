@@ -60,10 +60,6 @@ title: Utwórz opcje zapisu markdown – Kompletny przewodnik eksportu DOCX do M
 url: /pl/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz opcje zapisu markdown – Eksportuj DOCX do Markdown
 
 Zastanawiałeś się kiedyś, jak **utworzyć opcje zapisu markdown** bez przeszukiwania niekończących się dokumentacji API? Nie jesteś jedyny. Gdy potrzebujesz zamienić plik Worda `.docx` na czysty, przyjazny Git‑owi Markdown, odpowiednie opcje zapisu robią całą różnicę.
@@ -232,8 +228,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

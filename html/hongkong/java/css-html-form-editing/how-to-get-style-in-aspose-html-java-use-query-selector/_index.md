@@ -20,10 +20,6 @@ title: 如何在 Aspose HTML Java 中取得樣式 – 使用 Query Selector
 url: /zh-hant/java/css-html-form-editing/how-to-get-style-in-aspose-html-java-use-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML Java 中取得樣式 – 使用 Query Selector
 
 有沒有想過 **如何取得樣式**，在使用 Aspose HTML for Java 時從 HTML 元素中取得？你並不孤單。許多開發者在嘗試讀取元素所使用的精確 CSS 規則時會卡住，尤其是當頁面同時混合了行內樣式、外部樣式表以及瀏覽器預設值時。
@@ -234,8 +230,3 @@ Specified font‑size: 1.2em
 接下來，試著抽取其他屬性如 `background-color` 或 `border-width`，或是實驗即時產生的動態 HTML。若您對更廣泛的樣式任務感興趣，可研究偽元素（`::before`、`::after`）的「取得 computed style」——Aspose HTML 亦支援這些功能。
 
 祝編程愉快，若遇到任何問題，歡迎留下評論！🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

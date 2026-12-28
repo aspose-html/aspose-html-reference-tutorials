@@ -24,10 +24,6 @@ title: Создание HTML‑документа C# – пошаговое р�
 url: /ru/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа C# – Пошаговое руководство
 
 Когда‑нибудь нужно было **создать HTML‑документ C#** с нуля и затем изменить внешний вид одного абзаца? Вы не одиноки. Во многих проектах веб‑автоматизации вы генерируете HTML‑файл, ищете тег по его ID и применяете стили — часто жирный + курсив — без обращения к браузеру.  
@@ -183,8 +179,3 @@ System.IO.File.WriteAllText("output.html", result);
 Готовы к следующему шагу? Попробуйте заменить `WebFontStyle` на другие перечисления, например `Underline`, или комбинировать несколько стилей вручную. Или загрузите внешний HTML‑файл и примените ту же технику к сотням элементов. Возможности безграничны, а теперь у вас есть надёжная основа для дальнейшего развития.
 
 Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

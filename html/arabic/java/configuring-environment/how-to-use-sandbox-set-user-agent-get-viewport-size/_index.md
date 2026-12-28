@@ -23,10 +23,6 @@ title: كيفية استخدام Sandbox – تعيين وكيل المستخد�
 url: /ar/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Sandbox – تعيين وكيل المستخدم والحصول على حجم نافذة العرض
 
 هل تساءلت يومًا **كيفية استخدام sandbox** عند عرض HTML باستخدام Aspose.HTML for Java؟ ربما واجهت صعوبة في محاكاة حجم شاشة محدد أو تحتاج إلى تزوير سلسلة وكيل المستخدم حتى يتصرف الموقع كما لو أنه يُزار من متصفح هاتف محمول.  
@@ -202,8 +198,3 @@ Viewport: 1280×800
 بالطبع. DPI أعلى يجعل بكسل CSS واحد يطابق المزيد من بكسلات الجهاز، مما قد يجعل الصور عالية الدقة تظهر أكثر وضوحًا. إذا كنت تختبر موارد بنمط Retina، جرّب `sandbox.setDeviceDpi(144)`.
 
 ### كيف أتعامل مع شهادات HTTPS ذاتية التوقيع
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

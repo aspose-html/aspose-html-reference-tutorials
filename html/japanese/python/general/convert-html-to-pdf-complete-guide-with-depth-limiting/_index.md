@@ -57,10 +57,6 @@ title: HTML を PDF に変換 – 深さ制限付き完全ガイド
 url: /ja/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換 – 深さ制限付き完全ガイド
 
 HTML を PDF に **変換**したいけれど、リンクされたリソースが無限に増えてファイルサイズが膨らむことを心配したことはありませんか？ あなただけではありません。多くの開発者が **ウェブページを PDF として保存**しようとしたときに、外部の CSS、JavaScript、画像が大量に含まれた巨大なドキュメントになってしまうという壁にぶつかります。
@@ -284,8 +280,3 @@ print(f"✅ Conversion complete! PDF saved to: {OUTPUT_FILE}")
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

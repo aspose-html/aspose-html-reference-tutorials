@@ -50,10 +50,6 @@ title: Πώς να εκτελέσετε JavaScript σε Java – πλήρης ο
 url: /el/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε JavaScript σε Java – πλήρης οδηγός
 
 Αν χρειάζεστε να **run JavaScript in Java** χωρίς να εκκινήσετε έναν πλήρη περιηγητή, βρίσκεστε στο σωστό μέρος. Η διαχείριση HTML από την πλευρά του διακομιστή, η δυναμική δημιουργία email και οι αυτοματοποιημένες δοκιμές συχνά απαιτούν εκτέλεση JavaScript μέσα σε μια διεργασία Java. Αυτό το tutorial σας καθοδηγεί στη δημιουργία ενός εγγράφου HTML σε στυλ Java, στην προσθήκη μιας ελαφριάς μηχανής script, στην εκτέλεση ενός αποσπάσματος που **modify html java**, και τελικά στην ανάκτηση του αποτελέσματος **get outer html java** για περαιτέρω χρήση.
@@ -385,11 +381,3 @@ jsEngine.put("data", data);
 - [Ενεργοποίηση Εκτέλεσης Script σε Java Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Εκτέλεση Async Javascript σε Java Πλήρης Οδηγός Βήμα προς Βήμα](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Δημιουργία Sandbox για Html σε Java Οδηγός Βήμα προς Βήμα](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

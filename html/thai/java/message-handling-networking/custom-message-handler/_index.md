@@ -57,10 +57,6 @@ url: /th/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มตัวจัดการแบบกำหนดเองสำหรับ Java กับ Aspose.HTML
 
 ## บทนำ
@@ -179,8 +175,3 @@ A: คุณสามารถขอรับการสนับสนุน�
 - [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [การกำหนดค่าสภาพแวดล้อมใน .NET ด้วย Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [สร้าง Stream Provider ใน .NET ด้วย Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

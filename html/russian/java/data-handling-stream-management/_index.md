@@ -7,10 +7,6 @@ weight: 22
 url: /ru/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка данных и управление потоками в Aspose.HTML для Java
 
 ## Введение
@@ -28,9 +24,3 @@ url: /ru/java/data-handling-stream-management/
 Конвертируйте HTML в JPEG с помощью Aspose.HTML для Java, используя потоки памяти. Следуйте этому пошаговому руководству для бесшовного преобразования HTML в изображение.
 ### [java фиксированный пул потоков: подсчет изображений в параллельных файлах](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Подсчитайте количество изображений в нескольких файлах одновременно, используя фиксированный пул потоков в Java.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

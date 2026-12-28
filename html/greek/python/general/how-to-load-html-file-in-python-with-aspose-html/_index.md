@@ -56,10 +56,6 @@ title: Πώς να φορτώσετε αρχείο HTML σε Python με το As
 url: /el/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε αρχείο HTML σε Python με Aspose.HTML
 
 Αν χρειάζεστε **load HTML file python** και θέλετε να εργαστείτε με το DOM του, αυτό το tutorial σας δείχνει τη πλήρη ροή εργασίας. Θα δείτε πώς να εισάγετε τη βιβλιοθήκη Aspose.HTML, να φορτώσετε ένα αρχείο HTML, να χειριστείτε το DOM προσθέτοντας στοιχεία, και τελικά **convert HTML to PDF**—όλα με σαφή, εκτελέσιμο κώδικα.
@@ -197,8 +193,3 @@ HTML loaded, element appended, and PDF saved as output.pdf
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

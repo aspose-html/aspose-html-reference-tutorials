@@ -36,10 +36,6 @@ title: Hogyan változtassuk meg a címet egy HTML-fájlban Python használatáva
 url: /hu/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a címet egy HTML fájlban Python segítségével
 
 Ha **hogyan változtassuk meg a címet** egy HTML dokumentumban programozottan, a Python egyszerűvé teszi a feladatot. Ebben az útmutatóban beolvasunk egy HTML fájlt, frissítjük a `<title>` elemet, majd elmentjük a módosított HTML-t a lemezre – mindezt tiszta, futtatható kóddal.
@@ -258,8 +254,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

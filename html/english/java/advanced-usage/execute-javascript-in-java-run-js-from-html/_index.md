@@ -25,10 +25,6 @@ title: Execute JavaScript in Java – Run JS from HTML
 url: /java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute JavaScript in Java – Run JS from HTML
 
 Ever wondered how to **execute JavaScript in Java** without firing up a browser? You’re not alone. Many developers need to run a tiny script that lives inside an HTML file—maybe to calculate a value, validate data, or simply pull a variable into their Java logic.  
@@ -254,8 +250,3 @@ If you’re curious about the next steps, try:
 - Combining this technique with Selenium for headless UI testing where you need to inspect computed values.
 
 Give it a spin, tweak the snippets, and let the JavaScript engine do the heavy lifting while your Java code stays clean and type‑safe. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

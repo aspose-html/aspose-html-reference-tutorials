@@ -23,10 +23,6 @@ title: Konvertera EPUB till PNG i Java – Ange bilddimensioner
 url: /sv/java/conversion-epub-to-image-and-pdf/convert-epub-to-png-in-java-set-image-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera EPUB till PNG i Java – Ställ in bilddimensioner
 
 Har du någonsin undrat hur man **convert EPUB to PNG** utan att dra in ett tungt grafikbibliotek? Du är inte ensam. Många utvecklare behöver ett snabbt sätt att generera en omslagsbild eller miniatyr från en e‑bok, men de stöter på problem när API:et kräver extra steg för sidval och storlek.  
@@ -177,8 +173,3 @@ Du har nu ett robust, självständigt recept för att **convert EPUB to PNG** i 
 Känn dig fri att experimentera—ändra dimensionerna, prova ett annat sidnummer, eller integrera detta kodsnutt i ett större e‑bokshanteringsverktyg. Om du stöter på problem är Aspose.HTML för Java‑dokumentationen en bra följeslagare, men koden ovan bör fungera direkt i de flesta scenarier.
 
 Lycka till med kodandet, och njut av de skarpa PNG‑omslagen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

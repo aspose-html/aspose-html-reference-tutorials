@@ -97,10 +97,6 @@ url: /tr/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Formunu Java ile Gönder – Düzenleme, Gönderme ve Form Gönderimini Kontrol Etme Aspose.HTML for Java
 
 ## Giriş
@@ -267,11 +263,3 @@ A: `result.isSuccess()` `false` döner; sorunu teşhis etmek için HTTP durum ko
 - [Form Gönderimini Kontrol Et - Aspose.HTML for Java ile HTML Form Düzenleme ve Gönderme](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java ile Aspose HTML Form Doldurmayı Otomatikleştir](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Aspose.HTML for Java ile CSS ve HTML Form Düzenleme](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Convert HTML to Markdown – Save HTML as Markdown with Feature Filtering
 url: /tr/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'e Dönüştür – HTML'yi Özellik Filtreleme ile Markdown Olarak Kaydet
 
 Hiç **convert HTML to Markdown** yaparken tüm gereksiz etiketleri de alıp almadığınızı merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, statik site jeneratörleri, dokümantasyon akışları veya hızlı not alma için bir web sayfasının temiz, hafif bir Markdown sürümüne ihtiyaç duyuyor. İyi haber? Birkaç satır kodla **save HTML as markdown** yapabilir, tam olarak ihtiyacınız olan öğeleri seçebilirsiniz.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak uložit HTML – Kompletní průvodce Aspose HTMLDocument
 url: /cs/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML – Kompletní průvodce Aspose HTMLDocument
 
 Už jste se někdy zamýšleli **jak uložit html** z živé stránky, aniž byste museli ručně stahovat zdrojový kód? Nejste v tom sami — vývojáři často potřebují archivovat stránku, vložit ji do e‑mailu nebo předat jinému servisu. V tomto tutoriálu vás provedeme čistým, end‑to‑end řešením, které **načte html z url**, použije **vlastní resource handler** a nakonec **zachytí assety webové stránky** do memory streamu.
@@ -305,8 +301,3 @@ Spusťte program a uvidíte začátek zachyceného HTML vytištěného do konzol
 ## Závěr
 
 Nyní máte solidní, produkčně připravený vzor pro **jak uložit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

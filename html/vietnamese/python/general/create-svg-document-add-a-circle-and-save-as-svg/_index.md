@@ -61,10 +61,6 @@ title: Tạo tài liệu SVG – Thêm một vòng tròn và lưu dưới dạng
 url: /vi/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu SVG – Thêm Hình Tròn và Lưu dưới dạng SVG
 
 Bạn đã bao giờ cần **create SVG document** từ mã nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên làm việc với đồ họa vector. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ nhỏ, tự chứa, cho bạn thấy cách **add circle to SVG**, sau đó **save SVG file** để bạn có thể **export graphic as SVG** để sử dụng trên web hoặc trong các công cụ thiết kế.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

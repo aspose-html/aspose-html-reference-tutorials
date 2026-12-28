@@ -74,10 +74,6 @@ url: /zh/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中处理凭证的方法
 
 ## 介绍
@@ -196,10 +192,3 @@ A: 在凭证处理程序之后添加日志处理程序（例如 `new LoggingHand
 - [在 .NET 中使用 Aspose.HTML 加载带凭证的 HTML 文档](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [在 .NET 中使用 Aspose.HTML 通过 URL 加载 HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [在 .NET 中使用 Aspose.HTML 异步加载 HTML 文档](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

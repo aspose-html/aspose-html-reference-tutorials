@@ -23,10 +23,6 @@ title: Java'da PDF Nasıl Şifrelenir – HTML'den PDF'yi Parola ile Koruma
 url: /tr/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da PDF Şifreleme – HTML'den PDF'yi Parola ile Koruma
 
 Java kodunuzdan doğrudan **PDF nasıl şifrelenir** diye hiç merak ettiniz mi? Belki raporları kullanıcıların indirebileceği bir web portalı oluşturuyorsunuz, ancak bu belgeleri meraklı gözlerden korumanız gerekiyor. İyi haber? Aspose.HTML for Java ile **PDF'yi parola ile koruyabilirsiniz**; HTML sayfalarını PDF'ye dönüştürürken—ekstra araçlara, manuel adımlara gerek yok.
@@ -215,8 +211,3 @@ Java'da HTML'yi PDF'ye dönüştürürken **PDF nasıl şifrelenir** sorusuyla b
 - **Diğer izin kombinasyonlarını keşfedin**: çok gizli belgeler için yazdırmayı devre dışı bırakmayı deneyin.
 - **Birden fazla HTML dosyasını toplu işleyin**: dönüşümü bir döngüye sarın ve şifreli PDF'lerin bir zip dosyasını oluşturun.
 - **Dijital imzalarla birleştirin**: şifrelemeden sonra, Aspose.PDF'yi kullanarak reddedilemezlik için kriptografik bir imza ekleyin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

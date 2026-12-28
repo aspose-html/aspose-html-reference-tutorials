@@ -25,10 +25,6 @@ title: Wie man Bilder beim Konvertieren von MHTML zu PDF einbettet – Aspose‑
 url: /de/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder einbettet, wenn man MHTML zu PDF konvertiert – Aspose‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Bilder einbettet** bei einer MHTML‑zu‑PDF‑Konvertierung und die resultierende Datei schlank hält? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn ihre PDFs aufblähen, weil jede Ressource – Schriftarten, Skripte, sogar winzige Symbole – eingebettet wird. Die gute Nachricht? Mit Aspose.HTML für Java können Sie dem Konverter sagen, **nur die Bilder** einzubetten und alles andere als externe Verweise zu belassen. Diese eine Einstellung reduziert die PDF‑Größe oft dramatisch.
@@ -196,8 +192,3 @@ Von hier aus können Sie:
 Egal, ob Sie einen Reporting‑Service, eine E‑Mail‑zu‑PDF‑Pipeline bauen oder einfach archivierte Webseiten aufräumen – die Kontrolle darüber, was eingebettet wird, ist ein entscheidender Hebel für Performance und Kosten. Probieren Sie es aus, passen Sie die Optionen an und halten Sie Ihre PDFs so schlank wie möglich.
 
 *Viel Spaß beim Coden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

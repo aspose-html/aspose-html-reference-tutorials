@@ -37,10 +37,6 @@ title: 'Aspose HTML Python: tải tài liệu HTML trong khi giới hạn tài n
 url: /vi/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: tải tài liệu HTML trong khi giới hạn tài nguyên
 
 Nếu bạn cần **tải một tài liệu HTML bằng Aspose HTML Python**, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách cấu hình thư viện sao cho các tài nguyên lồng nhau dừng lại sau một độ sâu xác định, điều này **ngăn ngừa vòng lặp vô hạn** khi một trang tham chiếu lại chính nó nhiều lần.
@@ -176,8 +172,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,17 +23,6 @@ title: JavaでHTMLをPNGにレンダリングする方法 – 完全ガイド
 url: /ja/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをPNGにレンダリングする方法 – 完全ガイド
 
 ブラウザを開かずに **HTMLをレンダリングする方法** を画像ファイルに直接変換することを考えたことはありますか？メール用のサムネイルが必要だったり、動的レポートのクイックスナップショットが欲しかったりするかもしれません。どちらにせよ問題は同じです：CSS Grid を含む可能性のあるマークアップがあり、ブラウザがレンダリングしたのと全く同じ見た目の PNG が欲しい、ということです。
@@ -274,8 +263,3 @@ public class CssGridExample {
 次の課題に挑戦する準備はできましたか？複数ページの HTML ドキュメントを一連の PNG にレンダリングしてみたり、`SaveFormat.PNG` を `SaveFormat.PDF` に置き換えて PDF 出力を試してみたりしてください。同じ API で手間なく実現できます。
 
 このガイドが役立ったと思ったら、シェアしたり、使用例をコメントで共有したり、PDF 変換や DOM 操作など Aspose の他の HTML 処理機能を探ってみてください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,15 +23,6 @@ title: Đặt kích thước trang PDF với Aspose HTML – Hướng dẫn Java
 url: /vi/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kích Thước Trang PDF với Aspose HTML – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ cần **đặt kích thước trang PDF** khi chuyển một trang web trực tiếp thành tài liệu có thể in không? Bạn không phải là người duy nhất—các nhà phát triển luôn phải vật lộn với lề, DPI và kích thước trang khi họ **chuyển đổi trang web sang PDF** cho báo cáo, hoá đơn hoặc lưu trữ.  
@@ -208,8 +199,3 @@ Từ đây, bạn có thể khám phá việc thêm header/footer, watermark, ho
 Có thêm câu hỏi về **aspose html to pdf** hoặc cần trợ giúp với một trường hợp đặc biệt? Để lại bình luận bên dưới hoặc xem tài liệu chính thức của Aspose để tìm hiểu sâu hơn. Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn hiển thị đúng như mong muốn!  
 
 ![Minh hoạ đặt kích thước trang PDF](set-pdf-page-size.png "Set PDF page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

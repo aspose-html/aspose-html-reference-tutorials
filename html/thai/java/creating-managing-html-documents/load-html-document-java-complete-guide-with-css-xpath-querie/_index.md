@@ -44,10 +44,6 @@ title: โหลดเอกสาร HTML ด้วย Java – คู่มื
 url: /th/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML Document Java – Complete Guide with CSS & XPath Queries
 
 เคยต้อง **load html document java** แต่ไม่แน่ใจว่าจะใช้ API ไหนที่ให้ทั้งพลังของ CSS‑selector และความยืดหยุ่นของ XPath หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—เช่น ตัวดึงข้อมูล, ตัวสร้างรายงาน, หรือเครื่องตรวจสอบเนื้อหาแบบง่าย—การได้ DOM ที่สามารถสอบถามได้มักเป็นอุปสรรคแรกที่ใหญ่ที่สุด  
@@ -255,7 +251,6 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 
 ![Load HTML document Java example](/images/load-html-document-java.png "load html document java diagram")
 
-
 ## What Should You Learn Next?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจคของคุณ
@@ -263,8 +258,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

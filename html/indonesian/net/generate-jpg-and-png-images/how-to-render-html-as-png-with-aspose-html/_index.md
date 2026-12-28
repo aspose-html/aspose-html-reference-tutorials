@@ -55,10 +55,6 @@ title: Cara Merender HTML menjadi PNG dengan Aspose.HTML
 url: /id/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender HTML menjadi PNG dengan Aspose.HTML
 
 Pernah bertanya‑tanya **bagaimana merender HTML** langsung ke dalam file gambar tanpa harus mengambil screenshot browser? Anda tidak sendirian. Baik Anda sedang membangun generator thumbnail untuk buletin atau membutuhkan pratinjau cepat markup yang dibuat pengguna, mengonversi HTML ke gambar adalah trik yang berguna. Pada tutorial ini kami akan membahas seluruh proses—**mengonversi HTML ke gambar**, **mengatur ukuran gambar**, dan **menetapkan opsi teks**—sehingga Anda dapat **menyimpan HTML sebagai PNG** hanya dengan beberapa baris C#.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

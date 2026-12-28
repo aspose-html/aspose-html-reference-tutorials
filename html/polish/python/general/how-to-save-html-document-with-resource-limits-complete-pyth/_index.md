@@ -65,10 +65,6 @@ title: Jak zapisać dokument HTML z ograniczeniami zasobów – Kompletny przewo
 url: /pl/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać dokument HTML – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś **jak zapisać dokument html**, jednocześnie kontrolując rozmiar powiązanych zasobów? Być może przechwyciłeś ogromną witrynę, ale wyeksportowany HTML rośnie, ponieważ każdy plik CSS i JavaScript pobiera kolejne pliki, a te znowu kolejne. Krótko mówiąc, potrzebujesz sposobu, aby powiedzieć zapisującemu: „przestań zagłębiać się po kilku poziomach”.
@@ -259,17 +255,10 @@ Spróbuj: zmień głębokość, eksperymentuj z osadzaniem obrazów lub opakuj f
 
 Masz pytania lub przypadek użycia, z którym nie możesz sobie poradzić? zostaw komentarz poniżej, a pomożemy rozwiązać problem. Szczęśliwego kodowania!
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

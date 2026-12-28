@@ -19,10 +19,6 @@ title: Jak zapisać HTML przy użyciu Aspose.Html – Przewodnik krok po kroku
 url: /pl/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML przy użyciu Aspose.Html – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak zapisać html** z aplikacji C# bez tracenia włosów? Nie jesteś jedyny. Wielu programistów musi generować stronę w locie — może fakturę, raport lub dynamiczny szablon e‑mail — a następnie zapisać tę stronę na dysku. Dobra wiadomość jest taka, że Aspose.Html sprawia, że cały proces jest zaskakująco prosty.
@@ -226,8 +222,3 @@ Gotowy do eksperymentów? Spróbuj zmienić markup, aby zawierał blok CSS, lub 
 Jeśli ten przewodnik okazał się pomocny, daj łapkę w górę, podziel się nim z kolegą lub zostaw komentarz z własnymi wariantami. Szczęśliwego kodowania!
 
 ![Diagram showing the flow from HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html)](image-placeholder.png "diagram przepływu od ciągu HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (jak zapisać html)")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /zh/java/saving-html-documents/save-html-to-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 创建 HTML 文件 aspose
 
 ## 介绍
@@ -191,11 +187,3 @@ document.save("save-with-linked-file_out.html", options);
 - [在 Aspose.HTML for Java 中创建空 HTML 文档](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中保存 HTML 文档](/html/java/saving-html-documents/save-html-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

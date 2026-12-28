@@ -51,10 +51,6 @@ title: Hoe een licentie toe te passen in Aspose.HTML voor Python
 url: /nl/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een licentie toe te passen in Aspose.HTML voor Python
 
 Als je **hoe een licentie toe te passen** in Aspose.HTML voor Python nodig hebt, biedt deze gids een complete, kant‑klaar oplossing. Aan het einde van de eerste twee zinnen weet je precies hoe je het licentiepad moet instellen zodat de bibliotheek werkt zonder beperkingen van de proefmodus.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Metered licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML naar PDF te converteren met Aspose HTML – Async Java gids](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

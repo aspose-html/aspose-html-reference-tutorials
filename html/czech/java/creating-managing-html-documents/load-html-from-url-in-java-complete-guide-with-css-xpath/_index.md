@@ -47,10 +47,6 @@ title: Načtení HTML z URL v Javě – Kompletní průvodce s CSS a XPath
 url: /cs/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML z URL v Javě – Kompletní průvodce s CSS a XPath
 
 Už jste někdy potřebovali **načíst HTML z URL** v Java aplikaci a získat konkrétní odkazy, aniž byste psali plnohodnotný web‑crawler? Nejste v tom sami. Ať už vytváříte správce stahování, agregátor obsahu, nebo jste jen zvědaví na stránky, které navštěvujete, schopnost načíst stránku, **prohledat HTML pomocí CSS** a následně **počítat uzly XPath** je užitečná dovednost.
@@ -297,8 +293,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst HTML dokumenty ze streamu s Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Zpracovat události načítání dokumentu v Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

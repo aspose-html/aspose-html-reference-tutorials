@@ -57,10 +57,6 @@ title: Oluşturulan HTML Sonucunu Kaydet – Tam Şablon İşleme Kılavuzu
 url: /tr/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Generated HTML Result – Full Template Processing Guide
 
 Hiç **save generated HTML result** ifadesini saçınızı yolmak zorunda kalmadan nasıl kaydedeceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Statik site üreticisi, e‑posta şablon motoru oluşturuyor olun ya da sadece bazı verileri güzel biçimlendirilmiş bir sayfaya dökmek istiyor olun, adımlar veriyi parçaladığınızda şaşırtıcı derecede basit.
@@ -274,8 +270,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

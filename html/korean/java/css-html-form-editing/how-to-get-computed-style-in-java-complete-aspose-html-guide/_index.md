@@ -23,10 +23,6 @@ title: Java에서 계산된 스타일 가져오기 – 완전한 Aspose.HTML 가
 url: /ko/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Computed Style 가져오기 – 완전한 Aspose.HTML 가이드
 
 Java로 작업할 때 DOM 노드에 대한 **computed style을 가져오는 방법**이 궁금했나요? PDF 생성기, 웹 스크래퍼를 만들고 있거나 페이지의 최종 모습을 검증해야 할 수도 있습니다—어떤 경우든 cascade가 적용된 정확한 CSS 값을 필요로 합니다.  
@@ -242,8 +238,3 @@ for (String prop : props) {
 - Aspose.HTML과 PDF 변환을 결합해 스타일이 적용된 콘텐츠를 직접 PDF에 삽입
 
 셀렉터를 바꾸고, 다양한 속성을 가져가며 계산된 값이 어떻게 변하는지 확인해 보세요. 즐거운 코딩 되시고, 문제가 생기면 언제든 댓글로 알려주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

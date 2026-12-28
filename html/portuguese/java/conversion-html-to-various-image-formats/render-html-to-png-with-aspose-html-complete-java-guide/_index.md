@@ -23,10 +23,6 @@ title: Renderizar HTML para PNG com Aspose.HTML – Guia Completo de Java
 url: /pt/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML para PNG – Guia Completo em Java
 
 Já precisou **renderizar HTML para PNG** mas não tinha certeza de qual API escolher? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando querem uma captura de tela pixel‑perfect de uma página web para relatórios, miniaturas ou pré‑visualizações de e‑mail. A boa notícia? Com Aspose.HTML for Java você pode **salvar HTML como PNG** em apenas algumas linhas de código—sem navegador headless, sem serviços externos.
@@ -136,8 +132,3 @@ Cada um desses se baseia no mesmo conceito de sandbox, portanto você não preci
 Cobrimos todo o pipeline para **renderizar HTML para PNG** usando Aspose.HTML for Java: definir o tamanho da tela, definir um user agent personalizado, configurar as opções de salvamento PNG e, finalmente, **converter HTML para PNG** com uma única chamada de método. O código completo e executável foi mostrado acima, e agora você tem uma base sólida para gerar pré‑visualizações de imagens, miniaturas de e‑mail ou qualquer outra representação visual de conteúdo web.
 
 Experimente com suas próprias páginas HTML, experimente diferentes dimensões de viewport e deixe o sandbox fazer o trabalho pesado. Boa renderização!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

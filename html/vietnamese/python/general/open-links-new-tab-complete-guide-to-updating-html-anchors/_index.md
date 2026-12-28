@@ -46,10 +46,6 @@ title: Mở Liên Kết Trong Tab Mới – Hướng Dẫn Toàn Diện Về C�
 url: /vi/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở Liên Kết Trong Tab Mới – Hướng Dẫn Toàn Diện Để Cập Nhật Anchor HTML
 
 Bạn đã bao giờ cần **open links new tab** trên một trang HTML tĩnh nhưng không chắc bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi dọn dẹp các trang cũ hoặc thêm các cải tiến về khả năng truy cập. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế giúp **adds target blank**, **changes link target**, và an toàn **saves modified html**—tất cả chỉ với vài dòng Python.
@@ -265,8 +261,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách Chỉnh Sửa HTML Bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

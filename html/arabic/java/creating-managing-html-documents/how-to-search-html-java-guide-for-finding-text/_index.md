@@ -25,10 +25,6 @@ title: كيفية البحث في HTML – دليل جافا للعثور على
 url: /ar/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية البحث في HTML – دليل جافا للعثور على النص
 
 هل تساءلت يومًا **how to search html** من داخل تطبيق جافا؟ في هذا الدرس سنرشدك إلى تحميل مستند HTML، والبحث عن نص داخل HTML، واستخراج مواضع كل تطابق—كل ذلك باستخدام Aspose HTML for Java. سواء كنت بحاجة إلى العثور على كلمة واحدة أو تنفيذ استعلام **search text case insensitive**، فإن الخطوات أدناه تغطي كل ما تحتاجه.
@@ -135,8 +131,3 @@ Found 3 occurrences:
 ما التالي؟ جرّب استبدال المصطلح المضمن بسلسلة يزودها المستخدم، أو دمج النتائج مع روتين تمييز يضيف وسوم `<mark>` مرة أخرى إلى الـ DOM. يمكنك أيضًا استكشاف طريقة المكتبة `replaceText` لإجراء تحديثات جماعية—مفيدة لأتمتة SEO أو مهام ترحيل المحتوى.
 
 إذا أعجبك هذا الدليل، تفقد دروسنا الأخرى حول مواضيع **load html document java**، مثل تحويل HTML إلى PDF أو استخراج الصور من صفحة. ترميز سعيد، ولتُعيد عمليات البحث دائمًا النتائج التي تتوقعها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

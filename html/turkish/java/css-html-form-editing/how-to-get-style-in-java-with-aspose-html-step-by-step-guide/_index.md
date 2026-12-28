@@ -24,10 +24,6 @@ title: Java'da Aspose.HTML ile stil nasıl elde edilir – Adım Adım Rehber
 url: /tr/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.HTML'de stil nasıl alınır – Tam Programlama Öğreticisi
 
 Sunucu tarafında HTML ayrıştırırken bir DOM öğesinden **stili nasıl alacağınızı** hiç merak ettiniz mi? Belki bir düğmenin rengini marka spesifikasyonuna uydurmak istiyorsunuz ya da bir PDF oluşturma hattı için tam font boyutuna ihtiyacınız var. Kısacası, CSS'i birkaç dış dosyadan çeken bir sayfadan **arka plan rengini çıkarmak** ve **yazı tipini boyutunu çıkarmak** için güvenilir bir yola ihtiyacınız var.
@@ -172,8 +168,3 @@ Sunucu‑tarafı Java ortamında **stili nasıl alacağınız** sorusuyla başla
 Diğer CSS özelliklerini, medya sorgularını ya da dinamik HTML dizelerini (`new HTMLDocument("<html>…</html>")`) denemekten çekinmeyin. Aynı desen geçerlidir: yükle → bekle → seç → hesapla → çıkar.
 
 Belirli bir kenar durumu hakkında sorularınız mı var ya da CSS değişkenlerini nasıl ele alacağınızı görmek mi istiyorsunuz? Aşağıya bir yorum bırakın, memnuniyetle daha derine inarım. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: How to save SVG as PNG with Python – complete guide
 url: /python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save SVG as PNG with Python – complete guide
 
 If you need to **how to save SVG** as a raster image, this tutorial shows you a ready‑to‑run solution. You’ll learn how to load a vector SVG file, optionally adjust image‑save settings, and export the result to PNG in just three lines of code.
@@ -244,17 +240,10 @@ You now know **how to save SVG** as PNG using Python, how to **convert SVG to PN
 
 Next, explore related topics such as **save SVG as PNG** in batch mode, using alternative libraries like **CairoSVG**, or generating multi‑page PDFs from SVG sources. Experiment with different `ImageSaveOptions` settings to fine‑tune quality, DPI, and compression for your specific use case.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [How to Set DPI When Converting SVG to PNG with Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

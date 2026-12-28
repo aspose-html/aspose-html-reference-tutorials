@@ -49,10 +49,6 @@ title: Đọc tệp HTML bằng Java – Hướng dẫn đầy đủ sử dụng
 url: /vi/java/creating-managing-html-documents/read-html-file-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tệp HTML Java – Hướng Dẫn Toàn Diện Sử Dụng Aspose.HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào để **read HTML file Java** và lấy ra các liên kết cụ thể mà không cần viết bộ phân tích tùy chỉnh chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như trình thu thập dữ liệu web, công cụ SEO, hay kiểm thử tự động—khả năng tải một tài liệu HTML và truy vấn các phần tử của nó là nhu cầu hằng ngày.  
@@ -287,8 +283,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

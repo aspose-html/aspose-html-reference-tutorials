@@ -23,10 +23,6 @@ title: Render HTML to PNG and Save to ZIP with C# – Complete Guide
 url: /net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG and Save to ZIP with C# – Complete Guide
 
 Ever needed to **render HTML to PNG** but weren’t sure how to keep the image and the original markup together? You’re not alone—many developers hit that exact roadblock when building reporting tools, email thumbnails, or offline documentation bundles.  
@@ -272,8 +268,3 @@ A: The built‑in `ZipArchive` doesn’t support encryption. For that, consider 
 ## Conclusion
 
 You now
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: 在 Java 中设置 PDF 纸张尺寸和 DPI 进行 HTML‑to‑PDF
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 PDF 纸张大小和 DPI 以在 Java 中进行 HTML‑to‑PDF 转换
 
 如果您需要在 Java 应用程序中**将 HTML 转换为 PDF**，并希望对页面尺寸和图像清晰度进行精确控制，那么您来对地方了。无论您是在构建发票引擎、报表微服务，还是 Web 仪表板的可打印版本，设置 PDF 纸张大小和 DPI 都能确保生成的文档在任何打印机上都能如预期般呈现。
@@ -243,8 +239,3 @@ A: 对于大体积输入，考虑通过 `InputStream` 流式传输 HTML，并启
 - [将 HTML 转换为 PDF Java – 在 Aspose.HTML 中配置环境](/html/java/configuring-environment/)
 - [如何将 HTML 转换为 PDF Java - 使用 Aspose.HTML 设置页面边距](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [如何将 HTML 转换为 PDF Java – 使用 Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

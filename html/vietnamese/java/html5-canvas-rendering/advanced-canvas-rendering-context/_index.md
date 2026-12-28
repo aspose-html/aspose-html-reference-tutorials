@@ -85,10 +85,6 @@ url: /vi/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ gradient trên Canvas với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -233,15 +229,8 @@ Bạn đã học **cách vẽ gradient** trên HTML5 Canvas bằng Aspose.HTML c
 **Được kiểm tra với:** Aspose.HTML cho Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Tạo PDF từ Canvas bằng Aspose.HTML cho Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Cách sử dụng Aspose.HTML cho Java - Làm chủ việc render HTML5 Canvas](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Δημιουργία εικόνας από HTML με το Aspose.HTML –
 url: /el/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας από HTML με Aspose.HTML – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε εικόνα από HTML** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να το κάνει χωρίς μηχανή προγράμματος περιήγησης; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν θέλουν να ενσωματώσουν μια μικρή λήψη μιας ιστοσελίδας σε μια αναφορά PDF, ένα email ή ένα widget επιφάνειας εργασίας.  
@@ -268,8 +264,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![Στιγμιότυπο του παραγόμενου StyledSpan.png που δείχνει έντονο‑πλάγιο κείμενο](/images/styled-span.png "παράδειγμα δημιουργίας εικόνας από html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

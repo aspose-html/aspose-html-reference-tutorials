@@ -56,10 +56,6 @@ title: 在 Python 中获取 HTML 元素 ID – 完整指南
 url: /zh/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中获取 HTML 元素 ID – 完整指南
 
 是否曾经需要 **在 Python 中获取 HTML 元素 ID**，但不确定如何将原始字节加载为文档？在本教程中，我们将展示如何 **将字节转换为 HTML**、**通过 ID 检索元素**，以及使用 Aspose.HTML 库 **显示 HTML 元素**。
@@ -252,8 +248,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

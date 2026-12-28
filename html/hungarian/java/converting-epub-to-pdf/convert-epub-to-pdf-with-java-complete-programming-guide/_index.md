@@ -54,10 +54,6 @@ title: EPUB konvertálása PDF-re Java-val – Teljes programozási útmutató
 url: /hu/java/converting-epub-to-pdf/convert-epub-to-pdf-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása PDF-re Java-val – Teljes programozási útmutató
 
 Valaha is szükséged volt **EPUB PDF-re konvertálásra**, de nem tudtad, melyik könyvtár tartja meg a layoutot? Nem vagy egyedül. Akár e‑learning platformot építesz, akár csak egy digitális könyvet szeretnél archiválni, egy EPUB fájl nyomtatható PDF‑re alakítása gyakori akadály. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk, amely **PDF-et generál EPUB-ból** az Aspose.HTML használatával, és megmutatjuk, hogyan futtatható ugyanaz a konverzió a parancssorból.
@@ -298,15 +294,8 @@ java -jar epub-to-pdf.jar mybook.epub mybook.pdf
 
 If you want to ship this as a single runnable JAR (no Maven on the target machine), use the Maven Shade plugin:
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [EPUB konvertálása PDF-re és képekre az Aspose.HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/)
 - [Hogyan ágyazzunk be betűkészleteket EPUB PDF-re konvertálásakor Java-ban](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [HTML PDF-re konvertálása Java-ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

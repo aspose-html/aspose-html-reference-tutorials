@@ -54,10 +54,6 @@ title: HTML konvertálása bájtokká C#-ban az Aspose.Html használatával
 url: /hu/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t bájtokká C#-ban az Aspose.Html használatával
 
 Ha egy .NET alkalmazásban **HTML-t szeretne bájtokká konvertálni**, ez az útmutató végigvezeti a teljes folyamaton. Megmutatjuk, hogyan **menthet HTML-t adatfolyamként**, hogyan illeszthet be egy **egyéni erőforráskezelőt**, és végül hogyan szerezhet meg egy bájt tömböt, amelyet tárolhat, továbbíthat vagy beágyazhat máshová.
@@ -247,8 +243,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

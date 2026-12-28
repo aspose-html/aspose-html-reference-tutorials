@@ -51,10 +51,6 @@ title: Cargar JSON con Fetch en Java – Guía completa
 url: /es/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar JSON con Fetch – Tutorial Completo de Java
 
 ¿Alguna vez te has preguntado cómo **cargar JSON con fetch** sin salir de una aplicación Java pura? No eres el único. Muchos desarrolladores se topan con un muro cuando necesitan llamar a un endpoint REST moderno pero no quieren incorporar una biblioteca cliente HTTP pesada. ¿La buena noticia? Puedes aprovechar el poder de la clase `HTMLDocument` similar a un navegador, iniciar un motor de JavaScript y dejar que `fetch` haga el trabajo pesado, todo desde Java.
@@ -283,8 +279,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

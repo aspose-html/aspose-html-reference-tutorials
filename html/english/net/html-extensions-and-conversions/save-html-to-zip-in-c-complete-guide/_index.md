@@ -23,10 +23,6 @@ title: Save HTML to ZIP in C# – Complete Guide
 url: /net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML to ZIP – Complete Guide
 
 Ever needed to **save HTML to ZIP** but weren’t sure which classes to use? You’re not alone. In many web‑automation projects you’ll end up with an HTML file plus images, CSS, and scripts that all need to travel together. The good news is that with a few lines of C# you can stream every resource straight into a ZIP file—no temporary folders required.  
@@ -236,8 +232,3 @@ We’ve just demonstrated how to **save HTML to ZIP** in C# by wiring Aspose.Htm
 From here you might want to:
 
 - Explore streaming large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

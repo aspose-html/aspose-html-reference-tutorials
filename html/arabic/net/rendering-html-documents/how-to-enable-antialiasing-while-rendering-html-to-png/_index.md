@@ -51,10 +51,6 @@ title: كيفية تمكين التنعيم أثناء تحويل HTML إلى PN
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين مضاد التعرج أثناء تحويل HTML إلى PNG
 
 إذا كنت بحاجة إلى **كيفية تمكين مضاد التعرج** عند تحويل صفحات الويب إلى ملفات bitmap، يوضح لك هذا الدليل الخطوات الدقيقة. في نهاية البرنامج التعليمي ستتمكن من **تحويل HTML إلى PNG**، وتطبيق أنماط الخط العريضة والمائلة، وإنتاج صورة عالية الجودة من أي مستند HTML.
@@ -234,8 +230,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [كيفية تصيير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [كيفية تصيير HTML إلى PNG – دليل خطوة‑بخطوة كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [كيفية ضبط DPI عند تحويل HTML إلى PNG – دليل كامل](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

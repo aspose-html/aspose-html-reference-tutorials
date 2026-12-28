@@ -22,10 +22,6 @@ title: HTML 문서 생성 C# – HTML을 PNG로 렌더링
 url: /ko/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 C# 생성 – HTML을 PNG로 렌더링
 
 HTML 문서를 **create HTML document C#** 하고 즉시 PNG 이미지로 변환해야 했던 적이 있나요? 보고서 도구에서 썸네일 미리보기가 필요하거나, 마크업에서 그래픽을 빠르게 생성하고 싶을 때가 있을 겁니다. 어느 쪽이든, 여기서 바로 해결할 수 있습니다. 이 튜토리얼에서는 **HTML 문서를 C#으로 생성**하고, 단락에 스타일을 적용한 뒤, Aspose.HTML을 사용해 **HTML을 PNG로 렌더링**하는 완전 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -210,8 +206,3 @@ class FontStyleDemo
 이제 **HTML 문서를 C#으로 생성**, 요소에 스타일을 적용하고 Aspose.HTML을 사용해 **HTML을 PNG로 렌더링**하는 방법을 알게 되었습니다. 위의 전체 코드는 **convert HTML to image** 워크플로 전체를 다루며, 문서 생성부터 PNG 저장까지 포함합니다. 폰트, 색상, 레이아웃을 자유롭게 실험해 보세요—상상의 한계가 전부입니다.
 
 코딩 즐겁게, 스크린샷은 언제나 픽셀 완벽하게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

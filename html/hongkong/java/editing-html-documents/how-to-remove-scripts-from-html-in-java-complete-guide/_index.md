@@ -21,10 +21,6 @@ title: 如何在 Java 中從 HTML 移除腳本 – 完整指南
 url: /zh-hant/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中移除 HTML 的腳本 – 完整指南
 
 有沒有想過 **如何移除腳本** 從剛抓取的頁面？也許你正在為新聞聚合器抓取資料，或需要一份離線分析用的網站乾淨副本。好消息是，只要幾行 Java 程式碼加上 Aspose.HTML 函式庫，你就能從 HTML 中剝除 JavaScript、從 URL 載入 HTML，並遍歷 NodeList 中的每個節點而不破壞文件結構。
@@ -175,8 +171,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 準備好迎接下一個挑戰了嗎？試著擴充範例以剝除內聯事件處理器，或結合允許標籤白名單以完成完整的 HTML 淨化。沒有極限，而你現在已擁有堅實的基礎可供構築。
 
 祝程式開發愉快，願你的 HTML 永遠保持無腳本！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

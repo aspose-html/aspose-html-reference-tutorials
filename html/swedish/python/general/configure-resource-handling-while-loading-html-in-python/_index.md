@@ -34,10 +34,6 @@ title: Konfigurera resurshantering vid inläsning av HTML i Python
 url: /sv/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera resurs‑hantering vid inläsning av HTML i Python
 
 Om du behöver **configure resource handling** för en HTML‑konverteringspipeline visar den här guiden exakt hur du gör det i Python med Aspose.HTML. Du får också lära dig det mest pålitliga sättet att **load an HTML document in Python**, så att din kod körs säkert även när källan innehåller många externa resurser.
@@ -180,8 +176,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to use resource options with Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [How to Save HTML Document with Resource Limits – Complete Python Guide](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

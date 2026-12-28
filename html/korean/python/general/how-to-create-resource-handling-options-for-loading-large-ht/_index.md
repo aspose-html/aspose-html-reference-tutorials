@@ -63,10 +63,6 @@ title: Python에서 대용량 HTML 문서를 로드하기 위한 리소스 처�
 url: /ko/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대용량 HTML 문서를 Python에서 로드하기 위한 리소스 처리 옵션 생성 방법
 
 대용량 HTML 파일에 대한 **리소스 처리 옵션을 생성**해야 하는 경우, 이 튜토리얼에서 정확한 방법을 알려드립니다. 큰 HTML 문서를 로드하면 메모리를 빠르게 소모하거나 재귀 제한에 걸릴 수 있지만, 올바른 옵션을 구성하면 프로세스를 안정적이고 성능 있게 유지할 수 있습니다.
@@ -259,8 +255,3 @@ with FileStream(document_path, FileStream.READ) as stream:
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

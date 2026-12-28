@@ -23,10 +23,6 @@ title: Extrair título de HTML em Java – Guia Completo do Sandbox
 url: /pt/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair título de HTML em Java – Guia Completo de Sandbox
 
 Já precisou **extrair título de HTML** mas não tinha certeza de como executar a página com segurança?  
@@ -180,8 +176,3 @@ Sinta-se à vontade para experimentar — altere as dimensões da tela, aumente 
 Se você encontrar peculiaridades, deixe um comentário ou consulte a documentação do Aspose HTML for Java — há uma abundância de exemplos sobre como lidar com frames, SVG e muito mais.
 
 Feliz codificação, e que seus títulos estejam sempre corretos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

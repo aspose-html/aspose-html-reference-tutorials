@@ -48,10 +48,6 @@ title: كيفية تحويل SVG إلى PNG في Java باستخدام Aspose HT
 url: /ar/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل SVG إلى PNG في Java باستخدام Aspose HTML
 
 إذا كنت بحاجة إلى **تحويل SVG إلى PNG** بسرعة مع الحفاظ على حواف المتجه الحادة، فأنت في المكان المناسب. في العديد من مشاريع الويب‑والهواتف المحمولة، تعتبر أيقونات SVG مثالية للتوسع، لكن الأنظمة اللاحقة غالبًا ما تتطلب صيغًا نقطية مثل PNG أو JPEG للبريد الإلكتروني، ملفات PDF، أو المتصفحات القديمة. تجعل Aspose.HTML for Java هذه التحويلة سهلة، مما يتيح لك التحكم في **إعدادات جودة JPEG**، وتغيير الحجم في الوقت الفعلي، ومعالجة دفعة كاملة من أوراق sprites.
@@ -330,10 +326,3 @@ java -cp ".:libs/*" SvgToPngAndJpeg
 - [تحويل HTML إلى PNG باستخدام Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [كيفية تحويل SVG إلى XPS باستخدام Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [تحويل HTML إلى PNG باستخدام معالجات الرسائل Aspose.HTML في Java](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

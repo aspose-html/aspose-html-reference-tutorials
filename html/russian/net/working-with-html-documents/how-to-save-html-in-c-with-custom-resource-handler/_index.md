@@ -24,10 +24,6 @@ title: Как сохранить HTML в C# с пользовательским 
 url: /ru/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML в C# с помощью пользовательского обработчика ресурсов
 
 Когда‑то задавались вопросом **как сохранить html** напрямую из строки, не записывая его на диск? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда нужно генерировать отчёты «на лету» или передавать контент в браузер. Хорошая новость: Aspose.HTML делает весь процесс простым, а также позволяет подключить собственную логику хранения через пользовательский обработчик ресурсов.
@@ -235,8 +231,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **Можно ли изменить кодировку?**  
   Да — установите `saveOptions.Encoding = Encoding.UTF8` (или любую другую).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

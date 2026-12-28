@@ -25,10 +25,6 @@ title: Nastavte vlastní uživatelský agent v Javě – Návod na načtení web
 url: /cs/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte vlastní uživatelský agent v Javě – Načtěte webovou stránku v sandboxu
 
 Už jste někdy potřebovali **set custom user agent in Java**, ale nebyli jste si jisti, jak přimět cílový web, aby si myslel, že jste mobilní prohlížeč? Nejste v tom jediní. Mnoho stránek poskytuje odlišné HTML nebo dokonce blokuje požadavky, pokud hlavička *User‑Agent* není známá. Dobrá zpráva? S Aspose.HTML můžete **set custom user agent** uvnitř sandboxu, načíst stránku a pracovat s DOM přesně tak, jako by ji skutečné zařízení vykreslilo.
@@ -191,8 +187,3 @@ Dále zvažte rozšíření příkladu o extrakci konkrétních elementů (`html
 Neváhejte experimentovat s různými řetězci zařízení, velikostmi obrazovky nebo dokonce vlastními hlavičkami. Čím více si s tím pohráváte, tím lépe pochopíte, jak servery reagují na různé agenty—klíčová dovednost pro webovou automatizaci, testování a extrakci dat.
 
 Šťastné kódování a ať jsou vaše požadavky vždy vítány!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

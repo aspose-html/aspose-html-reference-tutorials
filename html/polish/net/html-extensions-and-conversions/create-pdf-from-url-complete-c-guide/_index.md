@@ -25,10 +25,6 @@ title: Utwórz PDF z adresu URL – Kompletny przewodnik C#
 url: /pl/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie PDF z adresu URL – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć PDF z URL**, ale nie wiedziałeś, którą bibliotekę wybrać? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy chce zarchiwizować stronę internetową, wygenerować faktury z szablonu online lub po prostu udostępnić przycisk „pobierz jako PDF” na swojej witrynie.
@@ -194,8 +190,3 @@ Właśnie pokazaliśmy, **jak tworzyć PDF z URL** przy użyciu C#. Omówiliśmy
 - Użycie **Aspose.PDF** do scalania wielu PDF‑ów wygenerowanych z różnych URL‑ów w jeden raport.
 
 Masz pytania? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

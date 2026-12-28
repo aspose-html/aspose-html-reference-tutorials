@@ -12,10 +12,6 @@ url: /zh-hant/java/creating-managing-html-documents/create-html-documents-async/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html maven dependency – 在 Java 中非同步建立 HTML 文件
 
 ## 介紹
@@ -139,10 +135,3 @@ A: 完全可以。建立報表的 DOM，監聽 ready state，然後將 `outerHTM
 **最後更新：** 2026-04-08  
 **測試環境：** Aspose.HTML for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

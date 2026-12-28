@@ -24,10 +24,6 @@ title: Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hant
 url: /sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare
 
 Har du någonsin funderat **hur man sparar HTML** utan att röra filsystemet? Kanske bygger du en molnbaserad tjänst som behöver generera en HTML‑sida i farten, zip‑a den, eller skicka den direkt tillbaka till en klient. I så fall är ett minnes‑endast tillvägagångssätt exakt vad du behöver.  
@@ -257,8 +253,3 @@ Tillvägagångssättet är lättviktigt, testvänligt och perfekt för moln‑f�
 - Strömma resultatet direkt till ett HTTP‑svar i ASP.NET Core.
 
 Prova det, justera hanteraren efter dina behov, och låt minnes‑magin förenkla din HTML‑bearbetningspipeline. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

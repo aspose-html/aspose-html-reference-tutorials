@@ -40,10 +40,6 @@ title: HTML を Markdown に変換 – 完全な Python ガイド
 url: /ja/python/general/convert-html-to-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – 完全な Python ガイド
 
 Ever wondered **how to convert HTML** into clean, readable Markdown without losing the important links? You’re not alone. Many developers need to **convert HTML to Markdown** for static‑site generators, documentation pipelines, or simply to keep version‑controlled content lightweight. In this tutorial we’ll walk through a practical, end‑to‑end solution that not only **convert html to markdown**, but also lets you **extract links from HTML** and **save HTML as Markdown** with just a few lines of Python.
@@ -244,8 +240,3 @@ Python で **convert html to markdown** を行うために必要なすべてを�
 - [Markdown から HTML へ（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

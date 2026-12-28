@@ -63,10 +63,6 @@ url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-s
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 EPUB 提取圖像 – 為 EPUB 到圖像轉換指定自訂串流提供者
 
 在本教學中，您將學習如何使用 **Aspose.HTML for Java** 以及自訂串流提供者，從 **EPUB** 檔案中提取圖像。無論您是構建基於雲端的電子書預覽服務，或是需要為數位圖書館產生縮圖，本文所示的方法都能讓您在不觸及檔案系統的情況下，完整掌控圖像輸出。
@@ -205,15 +201,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.HTML for Java 轉換 EPUB 為圖像 – 設定自訂頁面大小](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [如何使用 Aspose.HTML for Java 轉換 EPUB 為圖像](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB 轉 PDF – 指定自訂串流提供者](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

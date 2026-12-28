@@ -24,10 +24,6 @@ title: Java ile HTML Belgesi Oluştur – JSON Çek ve İçerik Oluştur
 url: /tr/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesi Oluşturma – Tam Java Öğreticisi
 
 Her zaman **HTML belgesi oluşturma** ihtiyacınız oldu mu ama uzaktan veri nasıl çekileceğinden emin değildiniz? Tek başınıza değilsiniz. Birçok projede JSON'u JavaScript ile çekmek, sonucu bir sayfaya enjekte etmek ve ardından son işaretlemeyi statik bir dosya olarak kaydetmek istersiniz. Bu kılavuz, Aspose.HTML for Java kullanarak bunu tam olarak nasıl yapacağınızı gösterir.
@@ -220,8 +216,3 @@ Artık Java'da programlı olarak **HTML belgesi oluşturma**, **fetch JSON JavaS
 Şimdi, scripti bir nesne dizisi üzerinde döngü yapacak şekilde genişletmeyi, CSS stil eklemeyi veya aynı teknikle birden fazla sayfa yazmayı deneyin. `fetch` URL'sini kendi API'nizle değiştirerek dinamik verileri statik anlık görüntülere dönüştürebilirsiniz—SEO‑dostu ön‑renderleme için mükemmel.
 
 Kodlamaktan keyif alın, ve deneyimlerinizi yorumlarda paylaşmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

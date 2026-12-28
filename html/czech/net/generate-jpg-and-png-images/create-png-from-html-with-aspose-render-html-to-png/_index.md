@@ -57,10 +57,6 @@ title: Vytvořit PNG z HTML pomocí Aspose – renderovat HTML do PNG
 url: /cs/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # create png from html – Complete C# Guide with Aspose.HTML
 
 Už jste se někdy zamýšleli, jak **create png from html** bez toho, abyste museli ovládat spoustu nástrojů v příkazové řádce? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují rychlý snímek části HTML – třeba pro náhled v e‑mailu, ukázku v reportu nebo kartu pro sociální sítě. Dobrá zpráva? S Aspose.HTML můžete **render html to png** během několika řádků kódu a zůstat plně v ekosystému .NET.
@@ -227,14 +223,8 @@ class Program
         var renderingOptions =
 ```
 
-
 ## Related Tutorials
 
 - [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Jak renderovat HTML do PNG s Aspose – kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Renderovat HTML jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

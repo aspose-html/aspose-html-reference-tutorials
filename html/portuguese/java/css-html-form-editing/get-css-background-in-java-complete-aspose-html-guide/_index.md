@@ -33,10 +33,6 @@ title: Obtenha o plano de fundo CSS em Java – Guia completo do Aspose.HTML
 url: /pt/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter Fundo CSS em Java – Guia Completo do Aspose.HTML
 
 Já precisou **obter fundo CSS** de um elemento ao processar HTML no lado do servidor? Talvez você esteja construindo um gerador de PDF, um web‑scraper, ou apenas queira validar estilos. Em Java, a biblioteca Aspose.HTML torna isso muito fácil. Neste tutorial, vamos **carregar documento HTML Java**, extrair o estilo computado e **recuperar a cor de fundo** assim como **recuperar o tamanho da fonte** — tudo em poucas linhas.
@@ -273,8 +269,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Adicionar CSS – CSS Inline a Documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Como Editar CSS - Edição Avançada de CSS Externo com Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Criar documento HTML Java com CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML dokumentum létrehozása C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása C#‑ban – Lépés‑ről‑lépésre útmutató
 
 Valaha szükséged volt már **HTML dokumentum C#‑ban** létrehozására a semmiből, majd egyetlen bekezdés megjelenésének módosítására? Nem vagy egyedül. Sok web‑automatizálási projektben létrehozol egy HTML fájlt, megtalálod a kívánt elemet az ID‑ja alapján, és alkalmazol némi stílust – gyakran félkövér + dőlt – anélkül, hogy bármilyen böngészőt megnyitnál.  
@@ -183,8 +179,3 @@ Most **HTML dokumentumot C#‑ban** hoztunk létre, **got element by id**, **loc
 Készen állsz a következő lépésre? Próbáld ki a `WebFontStyle` helyett más felsorolásokat, például `Underline`, vagy kombináld manuálisan több stílust. Vagy kísérletezz egy külső HTML fájl betöltésével és ugyanazzal a technikával több száz elemre. A lehetőségek végtelenek, és most már szilárd alapod van a további fejlesztéshez.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

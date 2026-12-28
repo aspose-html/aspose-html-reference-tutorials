@@ -57,10 +57,6 @@ url: /ja/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム スキーマ フィルタ (Java) を使用した HTML のフィルタリング方法
 
 ## はじめに
@@ -198,11 +194,3 @@ A: コミュニティや開発者からの支援は、[Aspose サポートフォ
 - [Aspose.HTML for Java のカスタム スキーマ フィルタとメッセージ ハンドリング](/html/java/custom-schema-message-handling/)
 - [Aspose.HTML for Java でカスタム スキーマ ハンドラを作成する方法](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java のメッセージ ハンドリングとネットワーキング](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

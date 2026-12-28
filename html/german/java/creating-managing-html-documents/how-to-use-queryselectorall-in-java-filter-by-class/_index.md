@@ -24,10 +24,6 @@ title: Wie man querySelectorAll in Java verwendet – nach Klasse filtern
 url: /de/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man querySelectorAll in Java verwendet – Filtern nach Klasse
 
 querySelectorAll in Java zu verwenden ist entscheidend, wenn Sie bestimmte Elemente aus einem HTML-Dokument extrahieren müssen. In diesem Tutorial filtern wir Elemente nach Klasse, lesen Attributwerte aus und iterieren über eine NodeList, um Produktpreise von einer Katalogseite zu holen.  
@@ -213,8 +209,3 @@ Speichern Sie die Datei, kompilieren und führen Sie sie aus – beobachten Sie,
 | *Ist `querySelectorAll` case‑sensitive?* | Ja – CSS‑Selektoren behandeln Klassen- und Attributnamen in HTML5 als case‑sensitive. |
 | *Wie gehe ich mit einer riesigen HTML‑Datei um?* | Aspose.HTML streamt das Dokument, Sie können den Selektor jedoch auch auf einen Teilbaum beschränken (`someElement.querySelectorAll(...)`). |
 | *What |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

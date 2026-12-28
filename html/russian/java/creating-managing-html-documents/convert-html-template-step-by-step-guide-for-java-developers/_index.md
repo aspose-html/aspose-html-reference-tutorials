@@ -66,10 +66,6 @@ title: Конвертация HTML‑шаблона — пошаговое ру�
 url: /ru/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML‑шаблона – полное руководство для Java‑разработчиков
 
 Если вам нужно **преобразовать HTML‑шаблон** с динамическими данными, это руководство покажет, как сделать это в Java. Вы научитесь **генерировать HTML из XML**, привязывать XML‑источник к шаблону и выполнять надёжное **преобразование HTML в HTML** всего в несколько строк кода.
@@ -288,8 +284,3 @@ public class HtmlTemplateConverter {
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML naar PDF converteren in C# met Aspose – Complete gids
 url: /nl/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in C# met Aspose – Complete gids
 
 Heb je je ooit afgevraagd hoe je **HTML naar PDF** kunt **converteren** zonder te worstelen met low‑level PDF‑primitieven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *HTML als PDF* moeten opslaan voor facturen, rapporten of e‑books, en ze eindigen met het wiel opnieuw uitvinden.
@@ -234,8 +230,3 @@ Al deze bouwen voort op dezelfde basis die we hebben behandeld, en ze helpen je 
 ### TL;DR
 
 We liepen een volledig **convert html to pdf** voorbeeld door met Aspose HTML in C#. Door de HTML te laden, `PdfSaveOptions` te configureren (inclusief **how to set font**, anti‑aliasing van afbeeldingen en tekst‑hinting), en uiteindelijk `Save` aan te roepen, krijg je een PDF van hoge kwaliteit klaar voor distributie. De code is productie‑klaar, werkt op Windows, macOS en Linux, en kan worden
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

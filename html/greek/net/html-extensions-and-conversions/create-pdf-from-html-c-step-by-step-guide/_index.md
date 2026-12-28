@@ -24,10 +24,6 @@ title: Δημιουργία PDF από HTML – Οδηγός βήμα‑προς
 url: /el/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML – Οδηγός Βήμα‑βήμα για C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε PDF από HTML** αλλά δεν ήξερες ποια βιβλιοθήκη θα σου προσφέρει καθαρή τυπογραφία και πλήρη έλεγχο στις διαστάσεις της σελίδας; Δεν είστε μόνοι. Σε πολλές αλυσίδες web‑to‑document το μεγαλύτερο πρόβλημα είναι να κάνετε το παραγόμενο PDF να φαίνεται ακριβώς όπως η προβολή στο πρόγραμμα περιήγησης — ειδικά σε Linux, όπου το hinting μπορεί να κάνει τη διαφορά στην ευκρίνεια του κειμένου.  
@@ -187,8 +183,3 @@ namespace HtmlToPdfDemo
 Έχετε μια ιδέα που θέλετε να δοκιμάσετε; Μοιραστείτε τη στα σχόλια ή στείλτε pull request στο GitHub gist που συνδέεται παρακάτω. Καλή προγραμματιστική δουλειά και απολαύστε τα καθαρά PDFs!  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

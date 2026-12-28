@@ -26,10 +26,6 @@ title: जावा में HTML को WebP में कैसे बदल�
 url: /hi/java/conversion-html-to-various-image-formats/how-to-convert-html-to-webp-in-java-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Java में WebP में कैसे बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप कभी **HTML को WebP में कैसे बदलें** बिना कमांड‑लाइन टूल्स से जूझे, इस बारे में सोचते रहे हैं? शायद आपके पास एक स्थिर लैंडिंग पेज है और आपको हीरो बैनर के लिए एक छोटा, लॉसलेस‑तैयार इमेज चाहिए। मेरे अनुभव में, सबसे तेज़ तरीका यह है कि लाइब्रेरी को भारी काम करने दें, और Aspose HTML for Java बिल्कुल वही करता है।
@@ -220,8 +216,3 @@ A: आप Aspose HTML → WebP → Aspose PDF को चेन कर सक
 यदि यह गाइड आपके काम आया, तो इसे शेयर करें, रेपो को स्टार दें, या अपने टिप्स के साथ कमेंट छोड़ें। Happy coding! 
 
 ![HTML को WebP में बदलने का उदाहरण](placeholder-image.png "HTML को WebP में बदलने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

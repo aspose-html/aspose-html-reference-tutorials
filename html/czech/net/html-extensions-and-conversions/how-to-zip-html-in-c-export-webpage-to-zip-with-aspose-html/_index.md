@@ -24,10 +24,6 @@ title: Jak zkomprimovat HTML v C# – Exportovat webovou stránku do ZIP pomocí
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML v C# – Exportovat webovou stránku do ZIP pomocí Aspose.HTML
 
 Už jste se někdy zamýšleli **jak zkomprimovat HTML** přímo z vaší C# aplikace? Nejste v tom sami. V mnoha projektech potřebujeme **exportovat webovou stránku** a získat každý obrázek, CSS a skript, a poté je zabalit do jednoho archivu pro offline použití nebo distribuci.  
@@ -237,8 +233,3 @@ Otevřete `output.zip` a uvidíte plně funkční offline kopii `https://example
 ## Závěr
 
 Právě jsme prošli **jak zkomprimovat HTML** v C# od začátku do konce, ukázali vám, jak **exportovat webovou stránku** zdroje, **stáhnout zdroje webové stránky** a **uložit HTML jako zip** pomocí vlastního `ResourceHandler`. Přístup je dostatečně flexibilní pro práci s velkými soubory, autentizovanými
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

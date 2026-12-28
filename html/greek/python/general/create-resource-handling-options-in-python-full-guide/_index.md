@@ -53,10 +53,6 @@ title: Δημιουργία επιλογών διαχείρισης πόρων �
 url: /el/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επιλογών διαχείρισης πόρων σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **create resource handling options** για μια τεράστια σελίδα HTML χωρίς να εξαντλήσετε τη μνήμη σας; Δεν είστε ο μόνος. Όταν τροφοδοτείτε ένα τεράστιο έγγραφο σε έναν parser, οι ένθετοι πόροι όπως frames, iframes ή συνδεδεμένα CSS μπορούν γρήγορα να βγουν εκτός ελέγχου.  
@@ -242,8 +238,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [Δημιουργία HTML από String σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Δημιουργία sandbox για HTML σε Java – Οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

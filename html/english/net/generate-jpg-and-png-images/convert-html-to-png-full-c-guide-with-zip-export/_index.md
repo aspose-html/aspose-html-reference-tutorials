@@ -21,10 +21,6 @@ title: Convert HTML to PNG – Full C# Guide with ZIP Export
 url: /net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PNG – Full C# Guide with ZIP Export
 
 Ever needed to **convert HTML to PNG** but weren’t sure which library could do it without pulling in a headless browser? You’re not alone. In many projects—email thumbnails, documentation previews, or quick‑look images—turning a web page into a static picture is a real‑world need.  
@@ -225,8 +221,3 @@ Ready for the next step? Try swapping the rendering size, experiment with other 
 If you ran into hiccups or have ideas for extensions, drop a comment below. Happy coding! 
 
 ![convert html to png example](example.png "convert html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

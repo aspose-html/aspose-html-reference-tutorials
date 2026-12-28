@@ -22,10 +22,6 @@ title: Jak nastavit offset při převodu HTML na Markdown v Javě
 url: /cs/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit offset při převodu HTML na Markdown v Javě
 
 Už jste se někdy zamysleli **jak nastavit offset**, aby se vaše nadpisy správně zarovnaly po *převodu HTML na markdown*? Nejste v tom sami. Mnoho vývojářů narazí na problém, když vygenerovaný Markdown začíná `#` místo `##`, zejména když zdrojové HTML již používá nadpisy nejvyšší úrovně. V tomto tutoriálu projdeme celý proces – načtení HTML souboru, úpravu offsetu úrovně nadpisu, převod a nakonec **uložení markdown souboru**.
@@ -178,8 +174,3 @@ Každé z těchto témat přirozeně rozšiřuje workflow *html to markdown java
 ### TL;DR
 
 Pokrývali jsme **jak nastavit offset** pomocí `MarkdownSaveOptions`, ukázali kompletní příklad *convert html to markdown* a ukázali, jak **bezpečně uložit markdown soubor**. S těmito kroky můžete spolehlivě převést HTML obsah na čistý, hierarchii‑respektující Markdown přímo z Javy. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: HTML konvertálása DOCX-re Pythonban – HTML exportálása PNG‑ként
 url: /hu/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to docx in Python – Export HTML as PNG
 
 Szükséged volt már **convert html to docx** műveletre, de nem tudtad, hogyan csináld Pythonban? Nem vagy egyedül – sok fejlesztő szeretne **export html as png** megoldást gyors bélyegképek vagy e‑mail előnézetek készítéséhez. Ebben az útmutatóban végigvezetünk a teljes, futtatható megoldáson az Aspose.HTML használatával, az telepítéstől a hiányzó képek vagy nagy fájlok kezeléseig.
@@ -192,8 +188,6 @@ Az Aspose.HTML gazdag beállítási lehetőségeket kínál:
 
 Bármelyik opciót kombinálhatod egyetlen hívásban:
 
-
-
 ## What Should You Learn Next?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
@@ -201,8 +195,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Come avviare un thread in Java – Guida completa
 url: /it/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come avviare un thread in Java – Guida completa
 
 Ti sei mai chiesto **come avviare un thread** in Java senza annegare nel codice boilerplate? Non sei l'unico. Che tu stia costruendo un web crawler, un aggiornatore di UI, o semplicemente abbia bisogno di delegare un calcolo pesante, padroneggiare la creazione dei thread è una competenza indispensabile per ogni sviluppatore Java.
@@ -238,8 +234,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

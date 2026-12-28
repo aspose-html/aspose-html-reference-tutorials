@@ -24,10 +24,6 @@ title: Lägg till element i body – Komplett C#-guide med Aspose.HTML
 url: /sv/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till element i body – Komplett C#-guide med Aspose.HTML
 
 Har du någonsin behövt **append element to body** i ett HTML-dokument från C# och undrat varför exemplen alltid ser halvt färdiga ut? Du är inte ensam. I många snabbstart‑snuttar ser du ett stycke läggas till, men stildetaljerna—som att göra texten **set font weight bold** eller använda **set font family arial**—utelämnas.
@@ -276,8 +272,3 @@ Har du ett eget knep du provat? Dela det i kommentarerna, och lycka till med kod
 <img src="append-element-to-body.png" alt="exempel på lägg till element i body" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

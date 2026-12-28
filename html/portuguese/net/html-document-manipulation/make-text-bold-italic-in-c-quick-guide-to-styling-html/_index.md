@@ -24,10 +24,6 @@ title: Deixar o Texto em Negrito e Itálico em C# – Guia Rápido de Estilizaç
 url: /pt/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deixar Texto em Negrito Itálico em C# – Guia Rápido para Estilizar HTML
 
 Já precisou **deixar texto em negrito itálico** em um arquivo HTML a partir de uma aplicação C#? Você não está sozinho; é uma solicitação comum ao gerar relatórios, e‑mails ou trechos de web dinâmicos. A boa notícia? Você pode conseguir isso em apenas algumas linhas usando Aspose.HTML.
@@ -226,8 +222,3 @@ A partir daqui você pode experimentar outras opções de estilo, processar múl
 Tem mais perguntas sobre manipulação de HTML em C#? Sinta‑se à vontade para explorar tópicos relacionados como *load html document c#*, *use GetElementsByTagName* ou *set font style programmatically* para aprofundamentos. Feliz codificação!
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

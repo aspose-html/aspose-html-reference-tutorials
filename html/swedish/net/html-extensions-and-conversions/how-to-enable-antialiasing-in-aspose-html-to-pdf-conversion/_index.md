@@ -75,10 +75,6 @@ title: Hur du aktiverar kantutjämning i Aspose HTML till PDF‑konvertering (C#
 url: /sv/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning i Aspose HTML till PDF-konvertering (C#)
 
 Har du någonsin funderat **hur man aktiverar kantutjämning** när du **konverterar HTML till PDF** på en Linux‑server eller en hög‑DPI‑arbetsstation? Du är inte ensam. I många verkliga projekt ser standardtexten hackig ut, särskilt när resultatet visas på moderna skärmar.  
@@ -268,8 +264,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
 - [Hur man konverterar HTML till PDF i Java – Använd Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF i Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: วิธีเปิดใช้งานการสตรีมมิ�
 url: /th/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งานการสตรีมใน Aspose HTML สำหรับ Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งานการสตรีม** เมื่อทำงานกับไฟล์ HTML ขนาดใหญ่ใน Python หรือไม่? ในหลายโครงการจริง ๆ คุณจะเจอขีดจำกัดของหน่วยความจำทันทีที่พยายามโหลดหรือบันทึกหน้าเว็บที่มีขนาดใหญ่ และนั่นคือจุดที่การสตรีมเข้ามาช่วยเหลือ  
@@ -159,8 +155,3 @@ save_opts.resource_handling_options = resource_opts
 - [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
 - [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [วิธีแก้ไขโครงสร้างต้นไม้ของเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

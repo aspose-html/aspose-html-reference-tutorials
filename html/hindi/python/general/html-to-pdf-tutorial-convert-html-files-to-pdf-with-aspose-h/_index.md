@@ -69,10 +69,6 @@ title: HTML से PDF ट्यूटोरियल – Aspose.HTML के स
 url: /hi/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF ट्यूटोरियल – Aspose.HTML के साथ HTML फ़ाइलों को PDF में बदलें
 
 क्या आपने कभी सोचा है कि वेब पेज को प्रिंटेबल PDF में कैसे बदला जाए बिना ब्राउज़र प्रिंट डायलॉग के साथ झंझट किए? यही वह **html to pdf tutorial** है जो इस समस्या को हल करता है। इस गाइड में आप देखेंगे कि कैसे **generate pdf from html** केवल तीन पंक्तियों के Python कोड से किया जा सकता है, शक्तिशाली **Aspose.HTML** लाइब्रेरी का उपयोग करके।
@@ -305,8 +301,3 @@ else:
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hogyan futtassuk a JavaScriptet, és rendereljük a HTML-t PNG-re az Aspo
 url: /hu/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan futtassunk javascriptet és rendereljünk html-t png-re az aspose-szal
 
 Valaha is elgondolkodtál **hogyan futtassunk javascriptet** egy tisztán Java környezetben, anélkül hogy böngészőbe lépnél? Lehet, hogy dinamikus grafikákat kell generálnod a szerveren, vagy egyszerűen csak egy olyan kódrészletet szeretnél tesztelni, ami a DOM-ot manipulálja. Ebben a bemutatóban pontosan ezt mutatjuk be, és végigvezetünk a **render html png-re** folyamaton az Aspose HTML for Java segítségével. A végére egy működő programod lesz, amely JavaScript‑el egy `<div>`‑et injektál, az elem ID‑jával lekéri, majd a végső oldalt PNG képként elmenti.
@@ -197,8 +193,3 @@ Add hozzá ezt a sort a `Converter.convertHtmlToPng` hívás előtt, ha a kódot
 | **`getElementById` returns null** | A szkript sosem futott le vagy elírás történt az elem ID‑jában | Nézd át a JavaScript stringet, győződj meg róla, hogy pontosan `<div id=\"msg\">…</div>` |
 | **PNG is empty** | A dokumentum nem töltődött be teljesen a konverzió előtt | Hívd meg a `htmlDoc.waitForLoad()`‑t (ha aszinkron betöltést használsz) vagy biztosítsd, hogy minden szkript befejeződjön a konverzió előtt |
 | **FileNotFoundException for template** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

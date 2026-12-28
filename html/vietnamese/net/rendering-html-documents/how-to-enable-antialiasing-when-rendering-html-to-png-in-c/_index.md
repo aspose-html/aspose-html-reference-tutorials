@@ -23,10 +23,6 @@ title: Cách bật khử răng cưa khi render HTML sang PNG trong C#
 url: /vi/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật Antialiasing khi render HTML sang PNG trong C#
 
 Bạn đã bao giờ tự hỏi **cách bật antialiasing** khi chuyển một trang web thành bitmap chưa? Đây là một rào cản thường gặp đối với bất kỳ ai đã cố gắng tạo các ảnh chụp màn hình sắc nét từ HTML trên Linux hoặc Windows. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn qua một ví dụ hoàn chỉnh, sẵn sàng chạy, để render HTML sang PNG với các cạnh mượt mà và text hinting bằng thư viện Aspose.HTML.
@@ -167,8 +163,3 @@ Sau khi chạy chương trình, bạn sẽ thấy một tệp có tên `hinted.p
 Chúng tôi đã trình bày **cách bật antialiasing** khi render HTML sang PNG trong C#, minh họa **render html to png**, chỉ cho bạn cách **add paragraph to html**, và hướng dẫn **create html document c#** bằng Aspose.HTML. Ví dụ đầy đủ, có thể chạy được chứng minh rằng bạn có thể tạo ra các hình ảnh chất lượng cao chỉ với vài dòng mã, và các mẹo bổ sung giải quyết các khó khăn thường gặp trên các nền tảng khác nhau.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đoạn văn bằng một bảng phức tạp, thử nghiệm với đồ họa SVG, hoặc tăng DPI cho đầu ra sẵn sàng in. Mẫu tương tự vẫn áp dụng—tạo tài liệu, cấu hình render
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

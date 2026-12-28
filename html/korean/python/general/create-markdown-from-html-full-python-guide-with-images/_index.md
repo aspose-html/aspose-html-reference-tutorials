@@ -49,10 +49,6 @@ title: HTML을 마크다운으로 변환하기 – 이미지 포함 파이썬 �
 url: /ko/python/general/create-markdown-from-html-full-python-guide-with-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 마크다운 만들기 – 이미지 포함 전체 Python 가이드
 
 HTML에서 마크다운을 **만들어야** 했지만 이미지들을 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 블로그를 마이그레이션하거나 정적 사이트 생성기를 구축하거나 문서 작성을 위해 깔끔한 복사‑붙여넣기가 필요할 때, HTML을 마크다운으로 변환하면서 자산을 보존하는 일은 마치 불타는 토치를 저글링하는 것처럼 느껴질 수 있습니다.
@@ -288,8 +284,3 @@ if __name__ == "__main__":
 - [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

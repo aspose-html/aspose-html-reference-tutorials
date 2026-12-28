@@ -24,10 +24,6 @@ title: Převod HTML na PDF v Javě – Nastavení velikosti stránky a okrajů
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Javě – nastavení velikosti stránky a okrajů
 
 Potřebujete **převést HTML do PDF v Javě**? Bojujete s **nastavením velikosti stránky PDF** nebo **přidáním okrajů PDF**? Nejste v tom sami. V mnoha projektech musí finální PDF odpovídat firemnímu brandingu, což vyžaduje přesné rozměry stránky a úhledné okraje.  
@@ -190,8 +186,3 @@ Aspose.HTML vám umožní vložit HTML úryvky, které fungují jako záhlaví n
 ## Tipy pro produkční kód
 
 - **Licencujte knihovnu** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

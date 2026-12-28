@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน Antialiasing เมื่อ�
 url: /th/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing เมื่อแปลง HTML เป็น PNG ใน C#
 
 เคยสงสัย **วิธีเปิดใช้งาน antialiasing** เมื่อต้องแปลงหน้าเว็บเป็นบิตแมพหรือไม่? นี่เป็นอุปสรรคที่หลายคนเจอเมื่อต้องสร้างภาพหน้าจอที่คมชัดจาก HTML บน Linux หรือ Windows ในคู่มือนี้ เราจะพาคุณผ่านตัวอย่างเต็มรูปแบบที่พร้อมรันซึ่งแปลง HTML เป็น PNG พร้อมขอบและข้อความที่เรียบเนียนโดยใช้ไลบรารี Aspose.HTML
@@ -166,8 +162,3 @@ htmlDoc.Body.AppendChild(p);
 เราได้ครอบคลุม **วิธีเปิดใช้งาน antialiasing** เมื่อเรนเดอร์ HTML เป็น PNG ใน C#, สาธิต **render html to png**, แสดงวิธี **add paragraph to html**, และอธิบาย **create html document c#** ด้วย Aspose.HTML ตัวอย่างครบชุดที่รันได้แสดงว่าคุณสามารถสร้างภาพคุณภาพสูงด้วยเพียงไม่กี่บรรทัดโค้ด และเคล็ดลับเพิ่มเติมช่วยแก้ปัญหาที่อาจเจอบนแพลตฟอร์มต่าง ๆ
 
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยนพารากราฟเป็นตารางซับซ้อน, ทดลองกราฟิก SVG, หรือเพิ่ม DPI เพื่อการพิมพ์ที่พร้อมใช้งาน รูปแบบเดียวกันยังคงใช้ได้ — สร้างเอกสาร, ตั้งค่าการเรนเดอร์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

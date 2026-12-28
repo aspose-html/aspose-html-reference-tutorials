@@ -65,10 +65,6 @@ title: Utwórz piaskownicę dla HTML w Javie – Kompletny przewodnik krok po kr
 url: /pl/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz sandbox dla HTML w Javie – Kompletny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **create sandbox for HTML** w aplikacji Java, ale nie byłeś pewien, jak trzymać złośliwe skrypty na dystans? Nie jesteś jedyny. W nowoczesnych aplikacjach Java skoncentrowanych na sieci, ładowanie HTML od stron trzecich bez odpowiedniej izolacji to przepis na kłopoty.  
@@ -266,8 +262,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

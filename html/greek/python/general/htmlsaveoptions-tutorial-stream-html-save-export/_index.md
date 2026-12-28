@@ -43,10 +43,6 @@ title: 'Οδηγός htmlsaveoptions: Αποθήκευση & Εξαγωγή HTML
 url: /el/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions tutorial – Ροή Αποθήκευσης & Εξαγωγής HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **htmlsaveoptions tutorial** διασχίσετε τεράστια αρχεία HTML χωρίς να εξαντλήσετε τη μνήμη; Δεν είστε οι μόνοι. Όταν χρειάζεται να εξάγετε HTML σε μορφή ροής, η συνηθισμένη κλήση `save()` μπορεί να κολλήσει σε σελίδες μεγέθους gigabyte.  
@@ -241,17 +237,10 @@ python stream_save_example.py
 
 Καλή προγραμματιστική! 🚀
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Αποθήκευση HTML ως ZIP – Πλήρες C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Πώς να συμπιέσετε HTML σε ZIP με C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Προσαρμοσμένο Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

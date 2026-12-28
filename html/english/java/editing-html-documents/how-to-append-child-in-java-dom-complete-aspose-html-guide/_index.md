@@ -25,10 +25,6 @@ title: How to Append Child in Java DOM – Complete Aspose.HTML Guide
 url: /java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Append Child in Java DOM – Complete Aspose.HTML Guide
 
 Ever wondered **how to append child** nodes to an HTML document using Java? Maybe you’ve stared at a static page and thought, “I need to inject a fresh `<div>` without rewriting the whole file.” Well, you’re not alone. In this tutorial we’ll walk through a real‑world scenario where we **add div element**, modify its content with **set inner html**, give it a **set element class**, and even **remove element by id** when it’s no longer needed.
@@ -210,8 +206,3 @@ If you’re curious about deeper DOM tricks—like traversing parents, handling 
 ---
 
 Happy coding! Feel free to drop a comment if you hit a snag, or share how you’ve customized the example for your own projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

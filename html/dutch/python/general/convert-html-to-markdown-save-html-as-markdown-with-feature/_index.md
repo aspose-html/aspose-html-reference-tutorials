@@ -49,10 +49,6 @@ title: HTML naar Markdown omzetten – HTML opslaan als Markdown met functiefilt
 url: /nl/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Markdown converteren – HTML opslaan als Markdown met functie‑filtering
 
 Heb je je ooit afgevraagd hoe je **convert HTML to Markdown** zonder elke losse tag mee te nemen? Je bent niet de enige. Veel ontwikkelaars hebben een schone, lichtgewicht Markdown‑versie van een webpagina nodig — misschien voor statische site‑generators, documentatie‑pijplijnen, of snelle notities. Het goede nieuws? Met een paar regels code kun je **save HTML as markdown**, en precies de elementen selecteren waar je om geeft.
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

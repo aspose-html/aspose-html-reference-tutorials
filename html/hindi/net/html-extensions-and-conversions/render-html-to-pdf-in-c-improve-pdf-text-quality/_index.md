@@ -69,10 +69,6 @@ title: C# में HTML को PDF में रेंडर करें – P
 url: /hi/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PDF में रेंडर करें – PDF टेक्स्ट क्वालिटी सुधारें
 
 क्या आपको कभी **HTML को PDF में रेंडर** करने की ज़रूरत पड़ी है लेकिन परिणामस्वरूप टेक्स्ट धुंधला दिखता है, इस बात की चिंता हुई है? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार वेब पेज को प्रिंटेबल डॉक्यूमेंट में बदलते समय यही समस्या आती है। अच्छी खबर? कुछ छोटे‑छोटे बदलावों से आप सबपिक्सेल रेंडरिंग की मदद से तेज़‑धार वाले ग्लिफ़ प्राप्त कर सकते हैं, और पूरा प्रोसेस एक ही साफ़ C# कॉल में रहता है।
@@ -248,8 +244,3 @@ A: मल्टी‑पेज HTML के लिए लाइब्रेरी
 - [स्टाइल्ड टेक्स्ट के साथ HTML डॉक्यूमेंट बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [HTML को PDF में जावा में कैसे बदलें – Aspose.HTML फॉर जावा का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

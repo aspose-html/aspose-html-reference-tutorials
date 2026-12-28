@@ -35,10 +35,6 @@ title: วิธีสร้างและบันทึก HTML ด้วย 
 url: /th/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างและบันทึก HTML ด้วย Java โดยใช้ Aspose.HTML
 
 หากคุณต้องการ **สร้างและบันทึก HTML** จากแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งาน คุณจะได้เห็นวิธีเพิ่มข้อความลงใน HTML, สร้างเอกสาร HTML เต็มรูปแบบ, และแทรกองค์ประกอบย่อหน้า — ทั้งหมดนี้ด้วยไลบรารี Aspose.HTML for Java
@@ -213,8 +209,3 @@ public class DomManipulation {
 - [สร้าง HTML จากโค้ดด้วย Aspose.HTML for Java และบันทึก](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [วิธีบันทึกเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [สร้างองค์ประกอบ HTML ใหม่ด้วย Java – คู่มือเต็มของ Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

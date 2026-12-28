@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML في C# – تضمين الخطوط وتحويل
 url: /ar/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في C# – تضمين الخطوط وتحويل إلى PDF
 
 هل احتجت يومًا إلى **إنشاء PDF من HTML** لكن لم تكن متأكدًا من كيفية الحفاظ على وضوح الخطوط المخصصة؟ لست وحدك—فالعديد من المطورين يواجهون هذه المشكلة عند نقل محتوى الويب إلى صيغة قابلة للطباعة. الخبر السار هو أن Aspose.HTML يجعل الأمر سهلًا: يمكنك تضمين خط ويب، تحويل HTML إلى PDF، وحتى **حفظ HTML كـ PDF** ببضع أسطر من C#.
@@ -237,8 +233,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="مثال إنشاء PDF من HTML مع خط مضمّن">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

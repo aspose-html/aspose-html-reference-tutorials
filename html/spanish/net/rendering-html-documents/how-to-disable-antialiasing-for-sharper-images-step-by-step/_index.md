@@ -53,10 +53,6 @@ title: Cómo desactivar el antialiasing para obtener imágenes más nítidas –
 url: /es/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo desactivar el antialiasing para obtener imágenes más nítidas – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo desactivar el antialiasing** al renderizar HTML a una imagen? No estás solo. Muchos desarrolladores se topan con un problema cuando sus íconos o esquemas se ven borrosos porque el renderizador suaviza cada borde por defecto. ¿La buena noticia? Desactivar el antialiasing es una sola línea de código y mejora instantáneamente la **nitidez de la imagen** para esos escenarios de píxel perfecto.
@@ -220,14 +216,8 @@ Si encontraste útil esta guía, dale un pulgar arriba, compártela con un compa
 
 ![ejemplo de cómo desactivar el antialiasing](/images/disable-antialiasing.png "how to disable antialiasing example")
 
-
 ## Tutoriales relacionados
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

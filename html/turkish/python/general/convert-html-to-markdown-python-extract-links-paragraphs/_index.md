@@ -50,10 +50,6 @@ title: HTML'yi Python ile Markdown'a Dönüştür – Bağlantıları ve Paragra
 url: /tr/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'a Dönüştürme Python – Bağlantıları ve Paragrafları Çıkarma
 
 HTML'yi **Markdown'a dönüştürmeniz** gerektiğinde, bu öğretici Python'da bunu nasıl yapacağınızı ve **HTML'den bağlantıları çıkarmayı** ve **HTML'den paragrafları çıkarmayı** nasıl seçici bir şekilde gerçekleştirebileceğinizi gösterir. Filtrelenmiş içeriği temiz bir Markdown dosyası olarak kaydeden tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -164,18 +160,10 @@ md_options.features = link_only_features
 
 Bu yapılandırma ile dönüşümü çalıştırdığınızda her bağlantı kendi satırında yer alan bir Markdown dosyası elde edersiniz, örneğin:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
 
 - [HTML'yi Markdown'a Dönüştürme – Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML'yi Markdown'a Dönüştürme – .NET ile Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML'yi PDF'ye Dönüştürme – Java (Aspose.HTML for Java kullanarak)](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

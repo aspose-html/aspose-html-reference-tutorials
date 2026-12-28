@@ -35,10 +35,6 @@ title: Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML használatával
 url: /hu/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML segítségével
 
 Ha **hogyan töltsünk be html-t** egy Python alkalmazásban, ez az útmutató pontos lépéseket mutat be az Aspose.HTML használatával. Akár weboldalt parse-olsz, adatot nyersz ki, vagy egyszerűen csak tartalmat jelenítesz meg, megtudod, hogyan olvass be egy HTML-fájlt, amelyet a Python feldolgozhat, és hogyan hozd létre belőle az `HTMLDocument` objektumot.
@@ -217,8 +213,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

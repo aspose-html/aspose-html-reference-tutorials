@@ -72,10 +72,6 @@ title: Учебник по привязке данных к HTML‑таблиц�
 url: /ru/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – полное руководство по программированию
 
 Если вам нужен **html table data binding** для преобразования списка JSON в живую HTML‑таблицу, это руководство покажет, как это сделать. Вы научитесь объединять данные, проходить по коллекции и **show first name** вместе с другими полями без написания повторяющегося разметки.
@@ -277,8 +273,3 @@ A: Пагинация — отдельная задача. Отрисовыва�
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

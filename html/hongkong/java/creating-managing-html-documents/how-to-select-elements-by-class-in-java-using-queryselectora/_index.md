@@ -47,10 +47,6 @@ title: 如何在 Java 中使用 querySelectorAll 依類別選取元素
 url: /zh-hant/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 querySelectorAll 按類別選取元素
 
 如果您需要在 Java 中處理 HTML 檔案時 **按類別選取元素**，本指南將完整說明操作步驟。您將學會從檔案讀取 HTML、使用 `querySelectorAll` 找出外部連結，並安全地遍歷產生的 `NodeList`。
@@ -245,8 +241,3 @@ A: 取得每個 `Element` 後，可呼叫 `link.attr("href", "newUrl")` 變更�
 - [如何在 Java 中查詢 HTML – 選取元素、依屬性篩選並取得文字](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [遍歷 NodeList Java – 讀取 HTML 並取得 Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

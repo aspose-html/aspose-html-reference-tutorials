@@ -50,10 +50,6 @@ title: Cách bật phát luồng khi chuyển đổi HTML sang PDF trong Python
 url: /vi/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật streaming khi chuyển đổi HTML sang PDF trong Python
 
 Nếu bạn cần **cách bật streaming** trong quá trình chuyển đổi HTML‑to‑PDF lớn, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bằng cách bật streaming, bạn tránh việc tải toàn bộ tài liệu vào bộ nhớ, điều này rất quan trọng khi bạn chuyển đổi HTML sang PDF cho các tệp lớn.
@@ -214,14 +210,8 @@ Hãy tự do thử nghiệm với các nguồn HTML khác nhau, kích thước t
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Fixed Thread Pool for Parallel HTML to PDF Conversion](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

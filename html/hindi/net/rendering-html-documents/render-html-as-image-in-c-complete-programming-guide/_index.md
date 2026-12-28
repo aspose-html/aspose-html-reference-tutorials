@@ -23,10 +23,6 @@ title: C# में HTML को छवि के रूप में रें�
 url: /hi/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को इमेज के रूप में रेंडर करना – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **render html as image** करने की ज़रूरत पड़ी, लेकिन सही लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं—कई डेवलपर्स को वेब पेज का थंबनेल, PDF प्रीव्यू, या ऑन‑द‑फ़्लाई ईमेल बैनर बनाते समय यही समस्या आती है।  
@@ -277,8 +273,3 @@ class Program
 - `ImageRenderingOptions.BackgroundColor` के साथ कस्टम बैकग्राउंड वाली इमेज बनाएं।  
 
 यदि आपको फ़ॉन्ट मिसिंग या बाहरी रिसोर्सेज जैसी समस्याएँ मिलें, तो “Common Questions” सेक्शन देखें या नीचे कमेंट करें। हैप्पी रेंडरिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

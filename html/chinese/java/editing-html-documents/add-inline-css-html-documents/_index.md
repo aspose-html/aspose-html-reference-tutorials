@@ -56,10 +56,6 @@ url: /zh/java/editing-html-documents/add-inline-css-html-documents/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加内联 CSS – add inline css java – Aspose.HTML for Java
 
 ## 介绍
@@ -183,8 +179,6 @@ A: 不需要。库安装后，所有处理均在本地完成。
 **测试环境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 com.aspose.html.rendering.pdf.PdfDevice device = new com.aspose.html.rendering.pdf.PdfDevice("edit-inline-css.pdf");
 document.renderTo(device);
@@ -195,7 +189,3 @@ document.renderTo(device);
 - [使用 Aspose.HTML for Java 为 HTML 文档添加 CSS](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [如何编辑 CSS - 使用 Aspose.HTML for Java 的高级外部 CSS 编辑](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [使用 Aspose.HTML for Java 的 CSS 和 HTML 表单编辑](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

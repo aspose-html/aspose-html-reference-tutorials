@@ -50,10 +50,6 @@ title: Πώς να διαβάσετε CSS και να εξάγετε το χρώ
 url: /el/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε CSS και να εξάγετε το χρώμα φόντου από ένα αρχείο HTML σε Java
 
 Αν χρειάζεστε **how to read css** από ένα στατικό έγγραφο HTML, αυτός ο οδηγός σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα μάθετε πώς να **parse html file**, να εντοπίσετε ένα στοιχείο με το ID του, να ανακτήσετε το υπολογισμένο στυλ και να **extract background color** χωρίς να φύγετε από τον κώδικα Java.
@@ -259,8 +255,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Βήμα 4: Συνδυασμός όλων – πλήρες εκτελέσιμο παράδειγμα
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -268,8 +262,3 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 - [Πώς να λάβετε ιδιότητα CSS σε Java – Ανάγνωση χρώματος φόντου στοιχείου](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [πώς να χρησιμοποιήσετε getcomputedstyle σε Java – Εξαγωγή χρώματος φόντου και άλλων CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Πώς να διαβάσετε CSS σε Java – Εξαγωγή υπολογισμένων στυλ βήμα‑βήμα](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

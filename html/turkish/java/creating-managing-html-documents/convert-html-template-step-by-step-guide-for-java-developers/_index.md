@@ -66,10 +66,6 @@ title: HTML şablonunu dönüştür – Java geliştiricileri için adım adım 
 url: /tr/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML şablonunu dönüştür – Java geliştiricileri için tam kılavuz
 
 Eğer dinamik veriyle **convert html template** yapmanız gerekiyorsa, bu öğretici Java’da bunu tam olarak nasıl yapacağınızı gösterir. **generate html from xml** öğrenerek, XML kaynağını bir şablona eklemeyi ve sadece birkaç satır kodla güvenilir bir **html to html conversion** gerçekleştirmeyi öğreneceksiniz.
@@ -284,8 +280,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML'yi MHTML'ye Dönüştürme Aspose.HTML for Java ile](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [HTML'yi Dize'ye Dönüştürme Aspose.HTML for Java Kullanarak](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

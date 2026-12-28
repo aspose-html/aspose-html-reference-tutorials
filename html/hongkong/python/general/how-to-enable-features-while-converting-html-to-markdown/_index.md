@@ -34,10 +34,6 @@ title: 在將 HTML 轉換為 Markdown 時，如何啟用功能
 url: /zh-hant/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在將 HTML 轉換為 Markdown 時如何啟用功能
 
 如果您在轉換過程中需要 **如何啟用功能**，本指南將提供完整且可執行的解決方案。您將清楚看到如何將 HTML 轉換為 Markdown、控制產生的 Markdown 功能，以及在一次操作中將 HTML 儲存為 Markdown。
@@ -210,8 +206,3 @@ Another paragraph follows without any images or tables.
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown 轉 HTML Java - 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [如何在 Aspose HTML 中啟用 JavaScript – 載入 HTML 並取得文字](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

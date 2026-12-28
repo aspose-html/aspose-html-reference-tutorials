@@ -22,10 +22,6 @@ title: Create HTML Document with Styled Text and Export to PDF – Full Guide
 url: /net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document with Styled Text and Export to PDF
 
 Ever needed to **create HTML document** on the fly and turn it into a PDF without leaving your C# code? Maybe you’re building a reporting engine, an invoice generator, or just a quick‑look preview for users. The good news is you can do it in a few lines using Aspose.HTML, and you’ll get full control over font family, font size, and even bold‑italic styling.
@@ -186,8 +182,3 @@ We’ve covered how to **create HTML document** in C#, **set font family**, **se
 - Explore PDF/A compliance if you need archival‑grade documents.  
 
 Feel free to tweak the font, size, or colors—there’s no limit to what you can generate programmatically. Happy coding, and may your PDFs always render exactly as you envision!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

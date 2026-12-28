@@ -30,10 +30,6 @@ title: Как рендерить HTML – Полное руководство A
 url: /ru/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рендерить HTML – Полное руководство Aspose HTML в PNG
 
 Когда‑то задавались вопросом **как отрендерить HTML** в чёткое изображение, не теряя волосы? Вы не одиноки. Нужно ли вам миниатюра для веб‑краулера, офлайн‑снимок для отчёта или просто быстрый способ превратить огромную страницу в PNG, библиотека Aspose.HTML for Java делает это удивительно просто.
@@ -153,8 +149,3 @@ public class LargePageToPng {
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

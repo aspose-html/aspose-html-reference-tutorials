@@ -32,10 +32,6 @@ title: Получить значение свойства display элеме
 url: /ru/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить значение свойства display элемента в Java – Руководство по песочнице Aspose HTML
 
 Когда‑то задумывались, как **получить значение свойства display элемента** с живой HTML‑страницы, притворяясь, что вы на телефоне? Вы не одиноки. Во многих сценариях тестирования или автоматизации необходимо знать, скрыта ли навигационная панель, отображается или переключается с помощью CSS‑медиа‑запросов. Это руководство проведёт вас через всё это — используя функцию sandbox в Aspose.HTML for Java для загрузки HTML‑документа, настройки пользовательского агента, имитирующего мобильное устройство, выборки элемента по селектору и, наконец, чтения его вычисленного стиля.
@@ -233,8 +229,3 @@ public class CustomSandboxDemo {
 - [Как выполнять запрос HTML в Java – Полный учебник](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Полное руководство](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

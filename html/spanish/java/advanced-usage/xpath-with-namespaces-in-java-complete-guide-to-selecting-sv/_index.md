@@ -33,10 +33,6 @@ title: XPath con espacios de nombres en Java – Guía completa para seleccionar
 url: /es/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath con espacios de nombres en Java – Guía completa para seleccionar elementos SVG
 
 ¿Alguna vez te has preguntado cómo usar **xpath con espacios de nombres** cuando tu HTML contiene SVG en línea? No eres el único. En muchos proyectos del mundo real —piensa en paneles de control que incrustan gráficos o raspadores web que necesitan datos vectoriales— simplemente consultar el DOM no es suficiente porque los elementos SVG viven en un espacio de nombres XML separado. ¿La buena noticia? Con unas pocas líneas de Java puedes registrar el espacio de nombres SVG, ejecutar una expresión XPath y extraer cada `<svg:path>` que necesites.
@@ -248,8 +244,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

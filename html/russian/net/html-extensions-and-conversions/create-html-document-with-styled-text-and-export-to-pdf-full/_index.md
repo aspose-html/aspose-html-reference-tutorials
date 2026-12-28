@@ -25,10 +25,6 @@ title: Создайте HTML‑документ со стилизованным 
 url: /ru/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа со стилизованным текстом и экспорт в PDF
 
 Когда‑нибудь нужно **создать HTML‑документ** «на лету» и превратить его в PDF, не выходя из кода C#? Возможно, вы разрабатываете движок отчётности, генератор счетов‑фактур или просто быстрый предварительный просмотр для пользователей. Хорошая новость: это можно сделать в пару строк с помощью Aspose.HTML, получив полный контроль над семейством шрифтов, размером шрифта и даже стилями полужирный‑курсив.
@@ -189,8 +185,3 @@ class Program
 - Изучите соответствие PDF/A, если нужны архивные документы.  
 
 Не стесняйтесь менять шрифт, размер или цвета — возможности генерации программно ограничены только вашим воображением. Приятного кодинга, и пусть ваши PDF всегда отображаются точно так, как вы задумали!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

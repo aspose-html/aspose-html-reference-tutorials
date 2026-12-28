@@ -45,10 +45,6 @@ title: Java에서 클래스별 HTML 요소 선택 – 완전 가이드
 url: /ko/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 클래스별 HTML 요소 선택하기 – 완전 가이드
 
 Java에서 **클래스별 HTML 요소를 선택**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 스크래퍼를 만들거나 UI 컴포넌트를 테스트하거나 정적 페이지에서 보고서를 생성할 때 이 문제에 부딪힙니다. 이번 안내서에서는 HTML 파일을 로드하고, 문서를 파싱한 뒤, 대상 요소의 **CSS 색상 속성**을 추출하는 과정을 순수 Java 코드만으로 보여드립니다.
@@ -302,8 +298,3 @@ Computed color: rgb(34, 34, 34)
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java에서 HTML 문서에 CSS 추가 – 인라인 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

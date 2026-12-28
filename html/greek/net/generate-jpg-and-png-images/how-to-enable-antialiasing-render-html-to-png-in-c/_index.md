@@ -24,10 +24,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση – 
 url: /el/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το Antialiasing – Απόδοση HTML σε PNG σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** όταν μετατρέπετε μια ιστοσελίδα σε εικόνα; Δεν είστε οι μόνοι—οι προγραμματιστές ζητούν συνεχώς πιο καθαρά στιγμιότυπα, ειδικά όταν η έξοδος είναι ένα PNG που θα εμφανίζεται σε οθόνες υψηλής ανάλυσης (high‑DPI). Τα καλά νέα είναι ότι με το Aspose.Html μπορείτε να ενεργοποιήσετε μια μόνο σημαία και να έχετε ομαλές άκρες χωρίς επιπλέον τεχνάσματα επεξεργασίας εικόνας.
@@ -191,8 +187,3 @@ class AntialiasDemo
 Αν είστε έτοιμοι για την επόμενη πρόκληση, δοκιμάστε **convert html to image** μαζικά, πειραματιστείτε με διαφορετικές μορφές εξόδου, ή ενσωματώστε αυτόν τον κώδικα σε ένα web API που παρέχει στιγμιότυπα κατόπιν αιτήματος. Οι ίδιες αρχές ισχύουν, και το κουμπί antialiasing θα διατηρεί τα γραφικά σας επαγγελματικά κάθε φορά.
 
 Καλή προγραμματιστική, και οι εικονοστοιχεία σας να είναι πάντα λείες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

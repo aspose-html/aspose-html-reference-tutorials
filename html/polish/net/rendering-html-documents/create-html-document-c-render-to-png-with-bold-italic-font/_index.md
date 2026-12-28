@@ -23,10 +23,6 @@ title: Utwórz dokument HTML w C# – Renderuj do PNG z czcionką pogrubioną i 
 url: /pl/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument HTML C# – Renderowanie do PNG z czcionką pogrubioną i kursywą
 
 Zastanawiałeś się kiedyś, jak **create HTML document C#** i od razu uzyskać z tego PNG? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą **render HTML to PNG** dla miniatur e‑maili, pulpitów raportowych lub po prostu szybkich podglądów.  
@@ -160,8 +156,3 @@ Właśnie pokazaliśmy, jak **create HTML document C#**, skonfigurować pipeline
 Co dalej? Spróbuj zamienić `<div>` na pełnoprawną stronę HTML, eksperymentuj z różnymi wartościami `DpiX/DpiY` dla wyjścia wysokiej rozdzielczości lub podłącz kod do punktu końcowego ASP.NET, który zwraca PNG w locie. Możliwości są praktycznie nieograniczone.
 
 Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na rozszerzenia, zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

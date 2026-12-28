@@ -54,10 +54,6 @@ title: Zapisz HTML jako ZIP z niestandardowym obsługiwaczem zasobów w C#
 url: /pl/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako ZIP przy użyciu własnego obsługiwacza zasobów w C#
 
 Jeśli potrzebujesz **zapisania HTML jako ZIP**, jednocześnie kontrolując sposób przechowywania powiązanych zasobów, ten przewodnik dostarcza kompletną rozwiązanie. Nauczysz się, jak stworzyć własny obsługiwacz zasobów, skonfigurować opcje zapisu Aspose.HTML oraz wygenerować przenośny archiwum ZIP zawierające plik HTML i jego zasoby.
@@ -312,8 +308,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

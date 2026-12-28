@@ -15,10 +15,6 @@ url: /hi/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट कॉन्फ़िगर करें HTML‑to‑PDF जावा के साथ Aspose.HTML
 
 ## परिचय
@@ -192,10 +188,3 @@ A: अस्थायी लाइसेंस मूल्यांकन म�
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

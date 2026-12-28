@@ -23,10 +23,6 @@ title: Antialiasing'i Nasıl Etkinleştirirsiniz – C# ile HTML'yi PNG'ye Dön�
 url: /tr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Antialiasing'i Etkinleştirme – C#'ta HTML'yi PNG'ye Render Etme
 
 Bir web sayfasını resme dönüştürürken **antialiasing'i nasıl etkinleştireceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli daha keskin ekran görüntüleri istiyor, özellikle çıktı yüksek‑DPI ekranlarda gösterilecek bir PNG olduğunda. İyi haber, Aspose.Html ile tek bir bayrağı değiştirerek ekstra görüntü‑işleme hilesi olmadan pürüzsüz kenarlar elde edebilirsiniz.
@@ -190,8 +186,3 @@ C# içinde HTML‑to‑PNG dönüşümü için **antialiasing'i nasıl etkinleş
 Bir sonraki meydan okumaya hazırsanız, **convert html to image** işlemini toplu olarak deneyin, farklı çıktı formatlarıyla oynayın ya da bu kodu talep üzerine ekran görüntüsü sunan bir web API'sine entegre edin. Aynı prensipler geçerli olur ve antialiasing anahtarı görsellerinizin her seferinde profesyonel görünmesini sağlar.
 
 Kodlamaktan keyif alın, pikselleriniz her zaman yumuşak olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

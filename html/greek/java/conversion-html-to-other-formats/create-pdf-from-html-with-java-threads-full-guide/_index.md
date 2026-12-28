@@ -24,10 +24,6 @@ title: Δημιουργία PDF από HTML με νήματα Java – Πλήρ�
 url: /el/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML με Java Threads – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε PDF από HTML** αλλά νιώσατε κολλημένοι παρακολουθώντας μια μονή‑νήμα μετατροπή να προχωρά αργά; Δεν είστε μόνοι. Σε πολλές περιπτώσεις web‑app έχετε δεκάδες αναφορές HTML που πρέπει να μετατραπούν σε PDF με αστραπιαία ταχύτητα, και ένα μόνο νήμα μετατροπής απλώς δεν αρκεί.
@@ -290,8 +286,3 @@ public class ParallelPdfConverter {
 ## Συμπέρασμα
 
 Μόλις δείξαμε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

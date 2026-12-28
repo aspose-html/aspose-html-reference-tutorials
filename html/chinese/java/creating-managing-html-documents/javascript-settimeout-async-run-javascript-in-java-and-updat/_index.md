@@ -22,10 +22,6 @@ title: javascript settimeout async：在 Java 中运行 JavaScript 并更新 HTM
 url: /zh/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – 在 Java 中运行 JavaScript 并更新 HTML
 
 是否曾好奇 **javascript settimeout async** 在需要在 Java 托管的页面中暂停脚本时是如何工作的？你并不孤单。许多开发者在 *run javascript in java* 时遇到瓶颈，同时又想 **load html document java**，随后在模拟延迟后 **update page content javascript**。  
@@ -210,8 +206,3 @@ try (ScriptEngine scriptEngine = new ScriptEngine()) {
 如果本教程对你有帮助，请分享、留言，或深入阅读 Aspose.HTML 文档以获取更高级的自定义功能。祝编码愉快，愿你的异步脚本总能准时完成！  
 
 ![javascript settimeout async 在 Java 中的流程示意图](/images/js-settimeout-async-java.png "javascript settimeout async diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

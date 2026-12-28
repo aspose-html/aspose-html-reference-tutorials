@@ -24,10 +24,6 @@ title: Jak spakować HTML w C# – wczytaj HTML i użyj niestandardowego handler
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML w C# – Kompletny przewodnik od początku do końca
 
 Zastanawiałeś się kiedyś **jak spakować HTML**, jednocześnie będąc w stanie edytować oryginalny plik i nawet renderować go jako obraz? Może tworzysz narzędzie raportujące, które musi spakować stronę internetową wraz z jej zasobami, albo po prostu chcesz dostarczyć statyczną witrynę jako pojedynczy archiwum. Tak czy inaczej, trafiłeś we właściwe miejsce.
@@ -229,8 +225,3 @@ Kolejne kroki? Spróbuj skompresować wiele stron w jednym archiwum lub generowa
 Miłego kodowania i ciesz się prostotą pakowania treści webowych w C#!
 
 ![Diagram przedstawiający przepływ od ładowania HTML, zastosowania własnego obsługującego, pakowania i renderowania do PNG](https://example.com/placeholder.png "diagram przykładu zipowania html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

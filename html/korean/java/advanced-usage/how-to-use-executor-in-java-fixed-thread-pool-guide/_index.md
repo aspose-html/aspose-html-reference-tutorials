@@ -29,10 +29,6 @@ title: Java에서 Executor 사용 방법 – 고정 스레드 풀 가이드
 url: /ko/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Executor 사용 방법 – 고정 스레드 풀 가이드
 
 많은 작업을 한 번에 실행하면서 메모리를 초과하지 않게 **executor를 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션에서는 HTML 파일이 들어 있는 폴더를 크롤링하고, 본문 텍스트를 추출하며, 이를 빠르게 처리해야 하는 경우가 많습니다—바로 이 튜토리얼이 해결하는 시나리오입니다.
@@ -261,8 +257,3 @@ YOUR_DIRECTORY/d.html → 1120 chars
 - [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Java용 Aspose.HTML 사용법 - HTML5 Canvas 렌더링 마스터](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

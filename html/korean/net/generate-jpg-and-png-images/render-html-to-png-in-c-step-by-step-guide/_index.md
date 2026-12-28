@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링 – 단계별 가이드
 url: /ko/net/generate-jpg-and-png-images/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링 – 전체 튜토리얼
 
 HTML을 **PNG로 렌더링**해야 할 때, 어떤 라이브러리가 픽셀 단위까지 완벽한 결과를 제공할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이메일, 보고서, 썸네일 등을 위해 **HTML을 PNG로 저장**하려 할 때 벽에 부딪히고, 흐릿하거나 크기가 맞지 않는 이미지가 생성되는 경우가 많습니다.  
@@ -172,8 +168,3 @@ You now have a complete, production‑ready recipe to **render HTML to PNG** wit
 Feel free to experiment: try different dimensions, switch to JPEG for web‑friendly sizes, or batch‑process a folder of HTML reports. The same pattern works for converting HTML emails into preview images, generating thumbnail galleries, or creating assets for social media.
 
 If you enjoyed this walkthrough, check out related topics like *how to convert HTML to PDF with Aspose.HTML* or *optimizing image rendering performance in .NET*. Happy coding, and may your PNGs always be pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

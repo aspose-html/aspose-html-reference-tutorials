@@ -23,10 +23,6 @@ title: Aspose.HTML를 사용하여 HTML에서 마크다운 만들기 – 완전�
 url: /ko/java/conversion-html-to-other-formats/create-markdown-from-html-with-aspose-html-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 Markdown 만들기 – 완전한 Java 가이드
 
 HTML에서 markdown을 **create markdown from html** 해야 할 때, 어떤 라이브러리가 무거운 작업을 처리할지 확신이 없었나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 문서 파이프라인을 자동화하거나 레거시 웹 콘텐츠를 markdown‑friendly 플랫폼으로 마이그레이션하려 할 때 벽에 부딪히곤 합니다.  
@@ -181,8 +177,3 @@ A: 각 `HTMLDocument` 인스턴스는 독립적이므로, 같은 객체를 스�
 다음 단계가 준비되셨나요? 이 변환기를 정적 사이트 생성기와 연결해 보거나, 배치 처리를 실험하여 전체 문서 사이트를 마이그레이션해 보세요. `MarkdownSaveOptions` 플래그를 탐색하여 테이블, 코드 블록, 각주 등을 세밀하게 조정할 수도 있습니다.
 
 이 가이드가 도움이 되었다면 자유롭게 공유하고, Aspose.HTML 저장소에 별표를 달거나, 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되시고, HTML을 깔끔한 markdown으로 변환하는 단순함을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

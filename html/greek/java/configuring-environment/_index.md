@@ -10,10 +10,6 @@ url: /el/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML
 
 ## Εισαγωγή
@@ -116,10 +112,3 @@ weight: 29
 
 ### [Πώς να δημιουργήσετε περιβάλλον sandbox για την απόδοση HTML σε Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Δημιουργήστε περιβάλλον sandbox σε Java και ορίστε το μέγεθος του viewport για την απόδοση HTML. Μάθετε πώς να φορτώνετε αρχεία HTML με ασφάλεια, βήμα προς βήμα, με κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: समांतर HTML से PDF रूपांतरण के लि
 url: /hi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # समांतर HTML से PDF रूपांतरण के लिए फिक्स्ड थ्रेड पूल बनाएं
 
 क्या आपने कभी सोचा है कि **create fixed thread pool** कैसे बनाएं जो *HTML को PDF में बदल सके* बिना आपके CPU को थकाए? आप अकेले नहीं हैं—कई डेवलपर्स को जल्दी से **process multiple files** करने की जरूरत पड़ने पर रुकावट आती है। अच्छी खबर यह है कि Java का `ExecutorService` इसे बहुत आसान बनाता है, विशेष रूप से जब इसे Aspose.HTML के साथ जोड़ा जाता है। इस ट्यूटोरियल में हम फिक्स्ड थ्रेड पूल सेटअप करना, प्रत्येक HTML फ़ाइल लोड करना, **add paragraph HTML** को प्रोसेसिंग को चिह्नित करने के लिए जोड़ना, और अंत में **save HTML as PDF** करेंगे। अंत तक आपके पास एक पूर्ण, प्रोडक्शन‑रेडी उदाहरण होगा जिसे आप किसी भी Java प्रोजेक्ट में डाल सकते हैं।
@@ -204,8 +200,3 @@ public class ParallelConversion {
 अगले चरण के लिए तैयार हैं? रूपांतरण से पहले एक CSS स्टाइलशीट जोड़ें, या `ForkJoinPool` जैसी विभिन्न थ्रेड‑पूल रणनीतियों के साथ प्रयोग करें। यहाँ बनाई गई नींव आपको किसी भी बैच‑प्रोसेसिंग जॉब में मदद करेगी जो तेज़ी से HTML दस्तावेज़ों को प्रोसेस करना चाहता है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे स्टार दें, टीम के साथ शेयर करें, या अपने खुद के बदलावों के साथ टिप्पणी छोड़ें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PNG létrehozása HTML-ből C#-ban – HTML renderelése PNG-be
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML-ből C#-ban – HTML renderelése PNG-be
 
 Szükséged volt már **PNG létrehozására HTML-ből** egy .NET alkalmazásban? Nem vagy egyedül – a HTML‑részletek éles PNG képekké alakítása gyakori feladat jelentésekhez, bélyegkép‑generáláshoz vagy e‑mail előnézetekhez. Ebben az útmutatóban végigvezetünk a teljes folyamaton, a könyvtár telepítésétől a végső kép rendereléséig, így **HTML‑t PNG‑be renderelhetsz** néhány kódsorral.
@@ -215,8 +211,3 @@ A következő lépésként érdemes lehet egyedi betűtípusokat hozzáadni, tö
 Van még kérdésed? Írj kommentet, kísérletezz a beállításokkal, és jó kódolást kívánunk! 
 
 ![create png from html example](placeholder-image.png "create png from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

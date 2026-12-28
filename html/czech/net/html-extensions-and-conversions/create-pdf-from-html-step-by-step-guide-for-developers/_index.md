@@ -24,10 +24,6 @@ title: Vytvořit PDF z HTML – krok za krokem průvodce pro vývojáře
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale nebyli jste si jisti, které API volání použít? Nejste v tom sami. Ať už budujete dashboard pro reporty, generátor faktur nebo exportér statických stránek, převod HTML do PDF je častý požadavek moderních web‑centrických aplikací.
@@ -199,8 +195,3 @@ Klidně experimentujte s různými možnostmi — například přepněte na 
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké nejasnosti, zanechte komentář níže nebo se podívejte na GitHub issue stránku knihovny. Komunita ráda sdílí tipy, které dělají **html to pdf conversion** ještě plynulejší.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

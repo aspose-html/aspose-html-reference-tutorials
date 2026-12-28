@@ -22,10 +22,6 @@ title: ตั้งค่า User Agent สำหรับการเรนเ�
 url: /th/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า User Agent สำหรับการเรนเดอร์ HTML แบบ Headless – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **ตั้งค่า user agent** ขณะทำการสครัปไซต์แต่ไม่แน่ใจว่ามันส่งผลต่อหน้าที่เรนเดอร์อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ headless เซิร์ฟเวอร์จะตัดสินใจว่าจะส่ง HTML อย่างไรตามสตริง UA ดังนั้นการตั้งค่าให้ถูกต้องอาจเป็นความแตกต่างระหว่างหน้าว่างเปล่าและเนื้อหาที่คุณต้องการจริงๆ  
@@ -192,8 +188,3 @@ Title: Example Domain
 ต่อไปลองเปลี่ยน URL เป็นไซต์ที่ให้เนื้อหาแตกต่างตามสตริง UA หรือทดลองค่า DPI สูงกว่าเพื่อดูการเปลี่ยนแปลงของเลย์เอาต์ CSS คุณอาจสำรวจ overload ของ `HTMLDocument.save` เพื่อสร้าง PDF—วิธีที่สะดวกอีกทางหนึ่งในการเก็บบันทึกหน้าที่เรนเดอร์
 
 ขอให้เขียนโค้ดสนุกและสครัปของคุณไม่ถูกตรวจจับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

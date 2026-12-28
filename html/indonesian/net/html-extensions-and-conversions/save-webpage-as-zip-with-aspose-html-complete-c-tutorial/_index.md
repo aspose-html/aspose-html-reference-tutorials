@@ -25,10 +25,6 @@ title: Simpan Halaman Web sebagai ZIP dengan Aspose.HTML – Tutorial C# Lengkap
 url: /id/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Halaman Web sebagai ZIP dengan Aspose.HTML – Tutorial Lengkap C#
 
 Perlu **save webpage as zip** untuk pengarsipan offline, pengujian otomatis, atau sekadar mengirimkan snapshot sebuah situs? Anda tidak sendirian. Pada tutorial ini kami akan menjelaskan cara **convert URL to zip**, **export HTML to zip**, dan bahkan **download webpage as zip** dengan beberapa baris C# yang bersih.  
@@ -211,8 +207,3 @@ A: `ZipArchive` bawaan tidak mendukung enkripsi. Dalam kasus tersebut, alirkan o
 
 - **Reuse the `ZipHandler`** ketika memproses beberapa halaman dalam satu batch; cukup reset `MemoryStream` yang mendasarinya di antara setiap run.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

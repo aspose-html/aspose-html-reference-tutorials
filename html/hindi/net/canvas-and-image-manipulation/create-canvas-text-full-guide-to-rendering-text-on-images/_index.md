@@ -24,10 +24,6 @@ title: कैनवास टेक्स्ट बनाएं – छविय
 url: /hi/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैनवास टेक्स्ट बनाएं – पूर्ण रेंडरिंग गाइड
 
 क्या आपको कभी **create canvas text** बनाना पड़ा है लेकिन हर प्लेटफ़ॉर्म पर स्पष्ट glyphs प्राप्त करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब उनका टेक्स्ट Linux पर धुंधला दिखता है, विशेषकर जब HTML को इमेज में बदलते हैं।  
@@ -210,8 +206,3 @@ class Program
 यदि आपको कोई अजीब समस्या मिली या आपके पास विस्तार के विचार हैं, तो टिप्पणी छोड़ें। कोडिंग का आनंद लें, और उन तेज़‑तीक्ष्ण अक्षरों का मज़ा लें!  
 
 *एक इमेज जो स्पष्ट टेक्स्ट वाले कैनवास को दर्शाती है (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

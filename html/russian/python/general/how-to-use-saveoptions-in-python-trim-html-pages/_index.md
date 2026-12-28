@@ -31,10 +31,6 @@ title: Как использовать SaveOptions в Python — Обрезка 
 url: /ru/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать SaveOptions в Python – Обрезка HTML‑страниц
 
 Задумывались ли вы когда‑нибудь **как использовать SaveOptions**, чтобы уменьшить огромный HTML‑файл, не ломая ничего? Вы не одиноки. Когда вы загружаете страницу, содержащую десятки вложенных ресурсов — например CSS, JS или даже другие HTML‑фрагменты — ваш результат может выйти из‑под контроля.  
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Как сохранить HTML в C# — Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Как отрендерить HTML в PNG — Полное руководство для C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Как упаковать HTML в ZIP в C# — Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

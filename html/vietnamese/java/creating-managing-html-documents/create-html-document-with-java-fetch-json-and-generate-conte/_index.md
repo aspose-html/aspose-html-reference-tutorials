@@ -23,14 +23,6 @@ title: Tạo tài liệu HTML bằng Java – Lấy JSON và tạo nội dung
 url: /vi/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu HTML – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ cần **tạo tài liệu HTML** một cách nhanh chóng nhưng không chắc làm sao để kéo dữ liệu từ xa vào đó? Bạn không phải là người duy nhất. Trong nhiều dự án, bạn sẽ muốn lấy JSON bằng JavaScript, chèn kết quả vào một trang, và sau đó lưu markup cuối cùng thành một tệp tĩnh. Hướng dẫn này sẽ chỉ cho bạn cách thực hiện điều đó bằng Aspose.HTML cho Java.
@@ -223,8 +215,3 @@ Bây giờ bạn đã biết cách **create HTML document** một cách lập tr
 Tiếp theo, hãy thử mở rộng script để lặp qua một mảng các đối tượng, thêm CSS styling, hoặc viết nhiều trang bằng cùng một kỹ thuật. Bạn cũng có thể thay đổi URL `fetch` bằng API của riêng mình để biến dữ liệu động thành các ảnh chụp tĩnh—hoàn hảo cho việc render trước thân thiện SEO.
 
 Chúc lập trình vui vẻ, và đừng ngại chia sẻ các thí nghiệm của bạn trong phần bình luận!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

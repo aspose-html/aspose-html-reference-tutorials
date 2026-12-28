@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML – คู่มือขั้นต�
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PDF จาก HTML** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้อยู่คนเดียว ไม่ว่าจะเป็นการสร้างแดชบอร์ดรายงาน, ตัวสร้างใบแจ้งหนี้, หรือการส่งออกเว็บไซต์แบบสแตติก การแปลง HTML เป็น PDF เป็นความต้องการที่พบบ่อยสำหรับแอปสมัยใหม่ที่เน้นเว็บ
@@ -197,8 +193,3 @@ using (var pdfReader = new PdfReader(outputPath))
 ---
 
 *ขอให้เขียนโค้ดสนุก! หากเจอข้อบกพร่องใด ๆ คอมเมนต์ด้านล่างหรือดูหน้า Issues ของ GitHub ของไลบรารี ชุมชนพร้อมแชร์เทคนิคที่ทำให้ **html to pdf conversion** ราบรื่นยิ่งขึ้น*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

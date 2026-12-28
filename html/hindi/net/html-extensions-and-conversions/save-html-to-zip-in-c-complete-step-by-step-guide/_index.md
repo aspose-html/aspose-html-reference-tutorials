@@ -24,10 +24,6 @@ title: C# में HTML को ZIP में सहेजें – पूर�
 url: /hi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ZIP में सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML को ZIP में सहेजने** की ज़रूरत पड़ी, लेकिन कौन‑सी क्लासेज़ इस्तेमाल करनी हैं, इस बारे में अनिश्चित रहे? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे एक ऐसा आर्काइव चाहते हैं जिसमें HTML पेज के साथ‑साथ उसकी सभी इमेज, CSS या स्क्रिप्ट भी शामिल हों।  
@@ -267,8 +263,3 @@ foreach (var (html, name) in pages)
 ध्यान रखें कि ज़िप के अंदर प्रत्येक HTML फ़ाइल का नाम अलग हो—`info.FileName` को ओवरराइड करके `saveOptions.FileName = $"{name}.html"` सेट कर सकते हैं।
 
 ## Conclusion
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

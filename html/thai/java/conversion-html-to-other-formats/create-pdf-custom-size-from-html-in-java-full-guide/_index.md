@@ -52,10 +52,6 @@ title: วิธีตั้งขนาดหน้ากระดาษ PDF �
 url: /th/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งขนาดหน้ากระดาษ PDF ขณะแปลง HTML เป็น PDF ใน Java
 
 เคยต้องการ **สร้างไฟล์ PDF ขนาดกำหนดเอง** จากแหล่ง HTML แต่ไม่แน่ใจว่าจะควบคุมมิติหรือความคมชัดของภาพอย่างไรไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อผลลัพธ์ A4 เริ่มต้นดูไม่ตรงกับเทมเพลตใบแจ้งหนี้หรือโบรชัวร์การตลาดของพวกเขา.  
@@ -229,10 +225,3 @@ A: จำเป็นต้องมีลิขสิทธิ์ Aspose.HTML �
 - [แปลง HTML เป็น PDF Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/java/configuring-environment/)
 - [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [แปลง Canvas เป็น PDF ด้วย Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

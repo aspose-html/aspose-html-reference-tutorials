@@ -44,10 +44,6 @@ title: C# 自定义资源处理程序——高效将 Word 转换为 PNG
 url: /zh/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义资源处理程序 – 将 Word 转换为 PNG 并使用粗体字体和字体 Hinting
 
 是否曾想过如何使用 **custom resource handler** 将 .docx 文件直接转换为清晰的 PNG 图像？你并不孤单。许多开发者在需要对 Word 文档的流式传输和渲染进行细粒度控制时会遇到瓶颈，尤其是当他们想要 **set bold font** 或启用 **font hinting** 以获得更锐利的文字时。
@@ -308,8 +304,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

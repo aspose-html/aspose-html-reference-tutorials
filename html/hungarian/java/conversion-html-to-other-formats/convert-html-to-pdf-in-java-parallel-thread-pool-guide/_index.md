@@ -52,10 +52,6 @@ title: HTML konvertálása PDF-re Java-ban – Párhuzamos szálkészlet útmuta
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Java-ban – Párhuzamos szálkészlet útmutató  
 
 Gondoltad már, hogyan **konvertálhatod a HTML-t PDF-re** anélkül, hogy blokkolnád a felhasználói felületet vagy egyes fájlok befejezésére várnál egy‑esével? Nem vagy egyedül. Sok vállalati helyzetben tucatnyi jelentés, számla vagy marketing oldal van, amelyet egyszerre kell PDF‑vé alakítani, és a soros feldolgozás egyszerűen nem hatékony.  
@@ -288,8 +284,3 @@ Most már van egy kipróbált recepted a **HTML PDF-re konvertálásához** Java
 - [Hogyan konvertáljunk HTML-t PDF-re Java – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF-re konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
 - [HTML PDF-re konvertálás Java-ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

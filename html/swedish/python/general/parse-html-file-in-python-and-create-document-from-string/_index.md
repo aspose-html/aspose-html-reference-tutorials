@@ -54,10 +54,6 @@ title: Parsa HTML-fil i Python och skapa dokument från sträng
 url: /sv/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse HTML file in Python and create document from string
 
 Om du behöver **parse HTML file in Python**, den här guiden visar exakt hur du läser en lokal HTML‑fil, laddar ett HTML‑dokument från fil och även **create HTML document from string**. Oavsett om du skrapar data, testar mallar eller genererar dynamiskt innehåll, ger stegen nedan dig en komplett, körbar lösning.
@@ -269,7 +265,6 @@ def main():
     string_doc = HTMLDocument(html
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -277,8 +272,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara HTML‑dokument till fil i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

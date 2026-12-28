@@ -25,10 +25,6 @@ title: जावा में Aspose HTML को PDF में बदलें �
 url: /hi/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf in Java – पेज मार्जिन जोड़ें & PDF/A‑2b
 
 क्या आपको कभी **aspose html to pdf** करने की जरूरत पड़ी है लेकिन साथ ही आपको आर्काइव‑ग्रेड PDF/A‑2b अनुपालन और समान मार्जिन की गारंटी भी देनी पड़ी? आप अकेले नहीं हैं। कई डेवलपर्स को वेब कंटेंट को दीर्घकालिक‑स्थिर PDFs में बदलते समय यही समस्या आती है।  
@@ -201,8 +197,3 @@ public class ConvertHtmlToPdfA {
 ### सारांश
 
 हमने Java में **aspose html to pdf** के लिए एक पूर्ण, स्व-निहित समाधान पर चर्चा की, जिसमें **add page margins pdf**, **set pdf page margins**, और **convert html to pdfa** शामिल हैं। अब आपके पास एक रन करने योग्य क्लास, प्रत्येक सेटिंग के महत्व की स्पष्ट समझ, और कोड को बनाए रखने के लिए सर्वोत्तम‑प्रैक्टिस टिप्स का सेट है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

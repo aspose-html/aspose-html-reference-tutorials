@@ -25,10 +25,6 @@ title: jak spakować HTML w C# – przewodnik po niestandardowym obsługiwaniu z
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak spakować html w C# – przewodnik po własnym obsługiwaniu zasobów
 
 Zastanawiałeś się kiedyś, **jak spakować html** bezpośrednio z kodu C#, nie zapisując najpierw plików na dysku? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą spakować stronę HTML wraz z jej CSS, obrazkami i czcionkami do dystrybucji offline, i kończą pisząc ad‑hocowy kod operujący na systemie plików, który szybko staje się koszmarem utrzymaniowym.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Typowe warianty i przypadki brzegowe
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

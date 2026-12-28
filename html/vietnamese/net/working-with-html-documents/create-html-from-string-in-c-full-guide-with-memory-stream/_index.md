@@ -24,10 +24,6 @@ title: Tạo HTML từ chuỗi trong C# – Hướng dẫn đầy đủ với Me
 url: /vi/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML từ chuỗi trong C# – Hướng dẫn đầy đủ với Memory Stream
 
 Bạn đã bao giờ cần **tạo HTML từ chuỗi** và giữ mọi thứ trong bộ nhớ mà không chạm tới hệ thống tệp? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi muốn tạo markup động ngay lập tức—ví dụ cho mẫu email hoặc chuyển đổi PDF—nhưng không muốn tạo tệp tạm thời trên đĩa.
@@ -271,8 +267,3 @@ Chúng ta đã trình bày cách **tạo HTML từ chuỗi** trong C#, bắt k�
 Mô hình này đủ linh hoạt cho việc tạo mẫu email, tạo PDF, hoặc bất kỳ kịch bản nào cần markup HTML ngay lập tức. Tiếp theo, bạn có thể khám phá việc nhúng hình ảnh dưới dạng Base64, tinh chỉnh `HtmlSaveOptions` để giảm kích thước, hoặc truyền chuỗi này vào Aspose.PDF để chuyển sang PDF.
 
 Có câu hỏi nào thêm về xử lý tài nguyên, mã hoá, hoặc hiệu năng không? Hãy để lại bình luận bên dưới—chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

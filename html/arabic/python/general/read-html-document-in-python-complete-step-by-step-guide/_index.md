@@ -37,10 +37,6 @@ title: قراءة مستند HTML في بايثون – دليل كامل خطو
 url: /ar/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة مستند HTML في بايثون – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **قراءة مستند HTML في بايثون**، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. سواء كنت تريد تحليل ملف HTML باستخدام بايثون، أو جلب HTML من موقع ويب باستخدام بايثون، أو ببساطة تحميل HTML في بايثون لاستخراج البيانات، فإن الحل أدناه يغطي جميع السيناريوهات الشائعة.
@@ -267,8 +263,3 @@ python example.py
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

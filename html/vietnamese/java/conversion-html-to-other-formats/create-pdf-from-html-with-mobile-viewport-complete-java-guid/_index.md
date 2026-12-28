@@ -26,10 +26,6 @@ title: Tạo PDF từ HTML với Mobile Viewport – Hướng dẫn Java toàn d
 url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML với Viewport di động – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng kết quả lại trông như một trang desktop trên màn hình điện thoại nhỏ? Bạn không phải là người duy nhất. Khi chuyển đổi một trang web đáp ứng sang PDF, viewport mặc định thường bỏ qua các breakpoint di động, để lại cho bạn một bố cục chật chội.  
@@ -241,8 +237,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp cách này vớ
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn sắc nét trên giấy như trên màn hình điện thoại!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

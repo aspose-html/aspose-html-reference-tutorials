@@ -33,10 +33,6 @@ title: Uzyskaj tło CSS w Javie – Kompletny przewodnik Aspose.HTML
 url: /pl/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz tło CSS w Javie – Kompletny przewodnik Aspose.HTML
 
 Czy kiedykolwiek potrzebowałeś **pobrać tło CSS** elementu podczas przetwarzania HTML po stronie serwera? Być może tworzysz generator PDF, web‑scraper lub po prostu chcesz zweryfikować stylizację. W Javie biblioteka Aspose.HTML ułatwia to zadanie. W tym samouczku **załadujemy dokument HTML w Javie**, wyodrębnimy obliczony styl i **pobierzemy kolor tła** oraz **pobierzemy rozmiar czcionki** — wszystko w kilku linijkach.
@@ -251,8 +247,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Utwórz dokument HTML w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

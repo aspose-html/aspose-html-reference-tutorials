@@ -25,10 +25,6 @@ title: Come incorporare i font durante la conversione da EPUB a PDF – Guida Ja
 url: /it/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font durante la conversione da EPUB a PDF – Guida Java
 
 Ti sei mai chiesto **come incorporare i font** quando devi trasformare un file EPUB in un PDF rifinito? Non sei l'unico. Molti sviluppatori incontrano un ostacolo quando il PDF risultante appare come un caos di font di sistema predefiniti invece della splendida tipografia dell'e‑book originale.  
@@ -202,8 +198,3 @@ Successivamente, potresti voler esplorare:
 - Sperimentare con valori di margine diversi per adattarsi a dimensioni di pagina specifiche (`set pdf margins` per la stampante di destinazione).
 
 Sentiti libero di modificare il codice, provare font diversi o combinare questo con altre funzionalità Aspose come la crittografia PDF. Buon coding, e che i tuoi PDF mantengano sempre la tipografia perfetta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

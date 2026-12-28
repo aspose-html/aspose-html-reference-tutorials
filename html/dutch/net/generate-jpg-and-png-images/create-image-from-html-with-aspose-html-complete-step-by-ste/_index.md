@@ -23,10 +23,6 @@ title: Afbeelding maken van HTML met Aspose.HTML – Complete stap‑voor‑stap
 url: /nl/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding maken van HTML met Aspose.HTML – Complete stapsgewijze handleiding
 
 Heb je ooit **een afbeelding maken van HTML** nodig gehad, maar wist je niet welke bibliotheek dat kon doen zonder een browser‑engine? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze een klein momentopname van een webpagina in een PDF‑rapport, een e‑mail of een desktop‑widget willen opnemen.  
@@ -267,8 +263,3 @@ Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met teamgeno
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

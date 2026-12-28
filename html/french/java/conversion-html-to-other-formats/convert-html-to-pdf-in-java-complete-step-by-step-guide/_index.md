@@ -77,10 +77,6 @@ title: Comment convertir HTML en PDF avec une taille de page PDF personnalisée 
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir HTML en PDF avec une taille de page PDF personnalisée en Java
 
 Vous avez déjà eu besoin de **convertir HTML en PDF avec une taille de page PDF personnalisée** mais vous ne saviez pas quelle bibliothèque vous offrirait un résultat propre, prêt à l’impression ? Vous n’êtes pas seul. De nombreux développeurs Java regardent une page rendue par le navigateur et se demandent comment transformer ce balisage en un document portable sans perdre le style CSS.  
@@ -295,10 +291,3 @@ R : Oui, passez l’URL distante comme `URI` source à `Converter.convert` ;
 - [Convertir HTML en PDF Java – Configurer l’environnement dans Aspose.HTML](/html/java/configuring-environment/)
 - [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment convertir HTML en PDF Java – Définir les marges de page avec Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

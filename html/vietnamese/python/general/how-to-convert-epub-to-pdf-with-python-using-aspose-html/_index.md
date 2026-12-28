@@ -36,10 +36,6 @@ title: Cách chuyển đổi EPUB sang PDF bằng Python sử dụng Aspose.HTML
 url: /vi/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi EPUB sang PDF bằng Python sử dụng Aspose.HTML
 
 Nếu bạn cần **chuyển đổi EPUB sang PDF** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn các bước cụ thể. Bạn sẽ học cách tạo PDF từ các tệp EPUB, thực hiện một lần chuyển đổi, và mở rộng quy trình thành một quy trình chuyển đổi hàng loạt EPUB sang PDF.
@@ -205,8 +201,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Cách chuyển đổi EPUB sang PDF với Java – Sử dụng Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Chuyển đổi EPUB sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Chuyển đổi EPUB sang PDF và Hình ảnh với Aspose.HTML cho Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /zh/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java 中的消息处理和网络
 
 ## 介绍
@@ -62,10 +58,3 @@ Aspose.HTML for Java 是一款功能强大的工具包，用于管理和操作 H
 本完整指南展示如何在 Java 中设置授权标头，以从 URL 加载 HTML 内容。
 ### [在 Java 中设置自定义用户代理 – 在沙盒中加载网页教程](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
 了解如何在 Aspose.HTML for Java 中设置自定义用户代理，以在沙盒环境加载网页。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

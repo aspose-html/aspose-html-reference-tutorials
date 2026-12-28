@@ -24,10 +24,6 @@ title: HTML को ZIP में सहेजें और HTML को PNG म�
 url: /hi/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP में सहेजें और HTML को PNG में रेंडर करें – पूर्ण C# गाइड
 
 क्या आपको कभी **HTML को ZIP में सहेजने** की ज़रूरत पड़ी है लेकिन आप यह नहीं जानते थे कि प्रक्रिया को पूरी तरह मेमोरी में रखकर भी एक साफ़ आर्काइव कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे वेब‑एसेट्स को पैकेज करने की कोशिश करते हैं बिना डिस्क को दो बार छुए।  
@@ -259,8 +255,3 @@ All operations completed. Verify the ZIP and PNG files.
 | **क्या मैं एक ही ZIP में कई HTML फ़ाइलें जोड़ सकता हूँ?** | बिल्कुल। बस अतिरिक्त `HTMLDocument` इंस्टेंसेज़ बनाएं और प्रत्येक के लिए `Save(zipHandler)` कॉल करें। प्रत्येक कॉल दस्तावेज़ के मूल फ़ाइलनाम के साथ एक नई एंट्री बनाता है। |
 | **अगर मेरा HTML बाहरी इमेजेज़ को रेफ़र करता है तो क्या होगा?** | सुनिश्चित करें कि ये इमेजेज़ रिलेटिव पाथ्स के माध्यम से पहुँच योग्य हों और रेंडरिंग से पहले उन्हें ज़िप में कॉपी करें, या उन्हें base‑64 डेटा URI के रूप में एम्बेड करें। |
 | **क्या `Font` क्लास क्रॉस‑प्लेटफ़ॉर्म है?** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

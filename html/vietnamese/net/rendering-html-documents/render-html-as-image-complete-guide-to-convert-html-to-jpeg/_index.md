@@ -22,10 +22,6 @@ title: Hiển thị HTML dưới dạng hình ảnh – Hướng dẫn toàn di�
 url: /vi/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML as Image – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **render HTML as image** nhưng không chắc nên chọn thư viện nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn chuyển một đoạn mã HTML thành JPEG cho ảnh thu nhỏ email, PDF, hoặc bảng điều khiển báo cáo. Tin tốt? Với Aspose.HTML, bạn có thể **render HTML as image** chỉ trong vài dòng mã C#, và bạn cũng sẽ học cách **convert HTML to JPEG**, **save HTML as JPG**, và **generate image from HTML document** mà không rời khỏi IDE của mình.
@@ -215,8 +211,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **render HTML as image*
 Bước tiếp theo? Hãy thử đổi định dạng đầu ra sang PNG, thử nghiệm các cài đặt DPI khác nhau, hoặc tích hợp mã vào một endpoint ASP.NET Core để ứng dụng web của bạn có thể trả về preview JPEG ngay lập tức. Các khả năng là vô hạn, và với kiến thức vừa học được, bạn đã sẵn sàng triển khai.
 
 Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn render sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

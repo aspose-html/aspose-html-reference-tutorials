@@ -26,10 +26,6 @@ title: Как выполнять запросы к HTML в Java — извлек
 url: /ru/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять запросы к HTML в Java – Извлечение URL изображений
 
 Когда‑то задумывались **как выполнять запросы к HTML** в Java, чтобы вытянуть каждое изображение со страницы? Вы не одиноки — разработчикам постоянно нужно читать HTML‑файлы, собирать изображения и делать с полученными URL что‑то полезное. В этом руководстве мы пройдем практический пример, который показывает точно **как выполнять запросы к HTML**, как читать HTML‑файл в стиле Java и получать URL изображений на Java.
@@ -187,8 +183,3 @@ Image src: images/pic2.png
 Не стесняйтесь адаптировать код под свои задачи скрейпинга — будь то извлечение других атрибутов, работа с тегами `<a>` или передача URL в загрузчик. Схема остаётся той же: загрузить, запросить, перебрать и выполнить действие.
 
 Есть вопросы или хотите поделиться интересным кейсом? Оставляйте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

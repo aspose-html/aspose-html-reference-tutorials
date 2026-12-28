@@ -23,10 +23,6 @@ title: как запустить JavaScript и отрендерить HTML в PN
 url: /ru/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как запустить javascript и отрендерить html в png с помощью aspose
 
 Вы когда‑нибудь задумывались **как запустить javascript** внутри чистой Java‑среды, не переходя в браузер? Возможно, вам нужно генерировать динамическую графику на сервере, или вы просто хотите протестировать фрагмент кода, который манипулирует DOM. В этом руководстве мы покажем именно это, а также пройдемся по **рендерить html в png** с использованием Aspose HTML for Java. К концу у вас будет работающая программа, которая вставляет `<div>` через JavaScript, получает элемент по его ID и сохраняет итоговую страницу как PNG‑изображение.
@@ -194,8 +190,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` возвращает null** | Скрипт не выполнился или опечатка в ID элемента | Проверьте строку JavaScript, убедитесь, что она точно `<div id=\"msg\">…</div>` |
 | **PNG пустой** | Документ не полностью загружен перед конвертацией | Вызовите `htmlDoc.waitForLoad()` (если используете асинхронную загрузку) или убедитесь, что все скрипты завершились перед конвертацией |
 | **FileNotFoundException for template** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

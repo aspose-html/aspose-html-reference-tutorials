@@ -26,10 +26,6 @@ title: Comment interroger le HTML en Java – Extraire les URL d'images
 url: /fr/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment interroger le HTML en Java – Extraire les URL d'images
 
 Vous vous êtes déjà demandé **comment interroger le HTML** en Java pour extraire chaque image d’une page ? Vous n’êtes pas le seul—les développeurs ont constamment besoin de lire des fichiers HTML, de récupérer des images, puis de faire quelque chose d’utile avec les URL. Dans ce tutoriel, nous allons parcourir un exemple pratique qui montre exactement **comment interroger le HTML**, lire un fichier HTML à la manière Java, et obtenir les URL d’images en Java.
@@ -185,8 +181,3 @@ Dans ce guide, nous avons couvert **how to query HTML** en Java du début à la 
 N’hésitez pas à adapter le code à vos besoins de scraping—que ce soit pour extraire d’autres attributs, gérer les balises `<a>`, ou alimenter les URL dans un téléchargeur. Le schéma reste le même : charger, interroger, itérer, et agir.
 
 Des questions ou envie de partager un cas d’utilisation intéressant ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

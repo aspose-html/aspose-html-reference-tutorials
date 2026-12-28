@@ -24,10 +24,6 @@ title: Gestore di risorse personalizzato in C# – Carica HTML e salva come ZIP
 url: /it/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestore di risorse personalizzato – Carica HTML da URL e salva HTML come ZIP
 
 Ti è mai capitato di aver bisogno di un **custom resource handler** per estrarre una pagina live, salvare ogni immagine, script e foglio di stile, e poi distribuire il tutto in un pratico file ZIP? Non sei l’unico. In molti progetti di automazione—pensa a lettori offline, strumenti di archiviazione o suite di test—vuoi **load HTML from URL**, catturare ogni risorsa esterna e poi **save HTML as ZIP** senza toccare il disco.  
@@ -212,8 +208,3 @@ Abbiamo appena dimostrato come un **custom resource handler** possa essere la ch
 Prossimi passi? Prova a sostituire `MemoryStream` con uno stream basato su file per gestire siti molto grandi, o sperimenta con `HtmlSaveOptions` per personalizzare il layout dell’output. Potresti anche esplorare le capacità di conversione PDF di Aspose.HTML se mai avrai bisogno di **download HTML with resources** come PDF invece che come ZIP.
 
 Buon coding, e che i tuoi archivi siano sempre ordinati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

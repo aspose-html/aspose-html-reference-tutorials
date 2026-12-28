@@ -46,10 +46,6 @@ title: Najít prvek podle ID v Pythonu – Kompletní průvodce úpravou HTML
 url: /cs/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # najít prvek podle id v Pythonu – Kompletní průvodce úpravou HTML
 
 Už jste někdy potřebovali **find element by id** v HTML souboru a okamžitě aktualizovat název stránky? Nejste v tom sami. Ať už automatizujete migraci statického webu nebo ladíte šablonu před nasazením, schopnost **change html title** programově šetří hodiny ručního kopírování‑vkládání.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Uložení HTML dokumentu do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

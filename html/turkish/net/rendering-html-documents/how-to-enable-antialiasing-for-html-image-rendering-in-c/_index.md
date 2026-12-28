@@ -36,10 +36,6 @@ title: C#'ta HTML görüntü render'ı için antialiasing'i nasıl etkinleştiri
 url: /tr/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML görüntü oluşturma için antialiasing nasıl etkinleştirilir
 
 Web içeriğini bitmap'e dönüştürürken **antialiasing nasıl etkinleştirilir** ihtiyacınız varsa, bu öğretici size eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar. Yüksek kaliteli görüntü oluşturma, küçük resimler, PDF'ler veya herhangi bir ekranda net görünmesi gereken ekran görüntüleri oluştururken önemlidir. Bu rehberin sonunda HTML'yi pürüzsüz kenarlarla ve tırtıklı artefaktlar olmadan görüntüye dönüştürebileceksiniz.
@@ -171,8 +167,6 @@ Bir dizi görüntü oluştururken tek bir `HTMLDocument` örneğini yeniden kull
 
 Aşağıda, yeni bir console‑app projesine kopyalayıp hemen çalıştırabileceğiniz tam program yer almaktadır.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -180,8 +174,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile html'yi bir görüntüye render etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML'den Görüntü Öğreticisi – C# ile HTML'yi PNG'ye render et](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Aspose'u Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 從 HTML 建立 PDF – 完整 C# 指南（含抗鋸齒）
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – 完整 C# 教學
 
 是否曾需要 **從 HTML 建立 PDF**，卻不確定哪個函式庫能提供清晰的文字與流暢的圖形？你並不孤單。許多開發者在將網頁轉換為可列印的 PDF 時，常常需要保留版面配置、字型與影像品質。
@@ -300,8 +296,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 有其他問題嗎？歡迎留言、嘗試不同設定，祝開發順利！
 
 ![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

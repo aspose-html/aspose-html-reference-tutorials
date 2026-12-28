@@ -58,10 +58,6 @@ title: Python में HTML एलिमेंट ID प्राप्त क�
 url: /hi/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML तत्व ID प्राप्त करें – पूर्ण गाइड
 
 क्या आपको कभी **Python में HTML तत्व ID प्राप्त करने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कच्चे बाइट्स को दस्तावेज़ के रूप में कैसे लोड किया जाए? इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे **बाइट्स को HTML में बदलें**, **ID द्वारा तत्व प्राप्त करें**, और **HTML तत्व प्रदर्शित करें** Aspose.HTML लाइब्रेरी का उपयोग करके।  
@@ -254,8 +250,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

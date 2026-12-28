@@ -22,10 +22,6 @@ title: Javaで埋め込みフォント付きEPUBをPDFに変換
 url: /ja/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で埋め込みフォント付き EPUB を PDF に変換する
 
 **EPUB を PDF に変換**したいけれど、変換後のファイルで美しいタイポグラフィが失われるのが心配…という方は多いです。PDF が汎用フォントにフォールバックしてしまい、読書体験が台無しになることがあります。  
@@ -200,8 +196,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 本稿では **EPUB を PDF に変換**しつつ **PDF にフォントを埋め込む**、**フォント埋め込み PDF**、**サブセット化フォント PDF**、**PDF のフォント埋め込みを有効化**する完全な実装例を示しました。要点は `setEmbedFonts` と `setSubsetFonts` をオンにして、タイポグラフィを保持しつつファイルサイズを抑えることです。  
 
 自分の EPUB で試し、変換オプションを微調整すれば、毎回美しくレンダリングされた PDF を安定的に提供できるパイプラインが手に入ります。質問や変換できない EPUB があれば、下のコメント欄へどうぞ—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

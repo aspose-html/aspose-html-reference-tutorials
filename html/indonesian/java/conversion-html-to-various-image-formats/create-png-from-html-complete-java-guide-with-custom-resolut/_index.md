@@ -46,10 +46,6 @@ title: Buat PNG dari HTML – Panduan Java Lengkap dengan Resolusi Kustom
 url: /id/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari HTML – Panduan Java Lengkap dengan Resolusi Kustom
 
 Pernah membutuhkan untuk **create PNG from HTML** tetapi tidak yakin library mana yang memberikan hasil pixel‑perfect? Anda tidak sendirian. Baik Anda membuat thumbnail produk, pratinjau email, atau grafik yang dapat dicetak, mengubah halaman web menjadi PNG beresolusi tinggi adalah permintaan yang sering.
@@ -243,7 +239,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendal
 
 ![Diagram yang menunjukkan input HTML → Aspose rendering engine → output PNG (300 DPI)](image-placeholder.png "Alur kerja Create PNG from HTML – konversi resolusi tinggi")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -251,8 +246,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

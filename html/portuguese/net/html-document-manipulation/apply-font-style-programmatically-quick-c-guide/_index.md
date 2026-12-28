@@ -25,10 +25,6 @@ title: Aplicar Estilo de Fonte Programaticamente – Guia Rápido de C#
 url: /pt/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Estilo de Fonte Programaticamente – Guia Rápido em C#
 
 Já precisou **aplicar estilo de fonte** a um elemento de UI mas não sabia por onde começar? Você não está sozinho—a maioria dos desenvolvedores encontra esse obstáculo ao primeiro contato com formatação de texto dinâmica. A boa notícia? Em poucos minutos você saberá exatamente como mudar a aparência de um label, remover sublinhado do texto e definir texto em negrito programaticamente sem precisar vasculhar documentação interminável.
@@ -234,8 +230,3 @@ Se este **tutorial de formatação de texto** foi útil, deixe um comentário ou
 ---
 
 ![Captura de tela mostrando como aplicar estilo de fonte a um label em C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

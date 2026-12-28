@@ -36,10 +36,6 @@ title: Cómo convertir HTML a markdown con imágenes incrustadas usando Python
 url: /es/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir HTML a markdown con imágenes incrustadas usando Python
 
 Si necesitas **convertir HTML a markdown** mientras preservas cada imagen, esta guía te muestra exactamente cómo hacerlo. Configurando el motor de conversión para incrustar imágenes como Base64, obtienes un único archivo `.md` auto‑contenedor que funciona en cualquier lugar, desde los READMEs de GitHub hasta generadores de sitios estáticos.
@@ -198,7 +194,6 @@ Al dominar **html to markdown conversion python**, ahora tienes un flujo de trab
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -206,8 +201,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Crear PDF a partir de Markdown usando Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление номеров страниц с Aspose.HTML Java – Расширенное использование
 
 В современной веб‑разработке точная настройка внешнего вида HTML‑вывода может существенно повлиять на читаемость и профессиональный вид. **С Aspose.HTML for Java вы можете легко добавить номера страниц, задать поля и управлять макетом документа** — всё без выхода из Java. В этом руководстве мы рассмотрим несколько продвинутых сценариев: от настройки полей страницы до мониторинга изменений DOM, работы с HTML5 Canvas, автоматизации заполнения форм и изменения размеров страниц PDF/XPS.
@@ -113,7 +109,6 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 
 ## Расширенные руководства по Aspose.HTML Java
 
-
 ### [Настройка полей HTML‑страницы с Aspose.HTML](./css-extensions-adding-title-page-number/)
 Узнайте, как настраивать поля страницы, добавлять номера страниц и заголовки в HTML‑документы с помощью Aspose.HTML for Java.
 ### [Наблюдатель изменений DOM с Aspose.HTML for Java](./dom-mutation-observer-observing-node-additions/)
@@ -196,12 +191,6 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 **Тестировано с:** Aspose.HTML for Java 24.11  
 **Автор:** Aspose  
 
-
-
-
-
-
-
 ### [Извлечение HTML из MHTML – Полное руководство по Java](./extract-html-from-mhtml-complete-java-guide/)
 Узнайте, как извлечь HTML‑контент из MHTML‑файлов с помощью Aspose.HTML for Java.
 
@@ -211,12 +200,6 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 **Тестировано с:** Aspose.HTML for Java 24.11  
 **Автор:** Aspose  
 
-
-
-
-
-
-
 ### [Выполнение JavaScript в Java – Полное руководство по запуску JS из Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Узнайте, как выполнять JavaScript из Java с помощью Aspose.HTML for Java, включая настройку среды и примеры кода.
 
@@ -225,12 +208,6 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 **Последнее обновление:** 2025-11-29  
 **Тестировано с:** Aspose.HTML for Java 24.11  
 **Автор:** Aspose  
-
-
-
-
-
-
 
 ### [Как использовать Sandbox для конвертации HTML в PDF Java – пошаговое руководство](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Подробное руководство по использованию Sandbox в Aspose.HTML for Java для безопасного преобразования HTML в PDF.
@@ -244,10 +221,3 @@ Aspose.HTML позволяет прикрепить `DomMutationObserver` к л�
 **Последнее обновление:** 2025-11-29  
 **Тестировано с:** Aspose.HTML for Java 24.11  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

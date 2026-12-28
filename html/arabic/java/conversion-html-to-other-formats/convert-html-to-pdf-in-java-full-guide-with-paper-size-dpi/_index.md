@@ -72,10 +72,6 @@ title: تعيين حجم ورقة PDF و DPI لتحويل HTML إلى PDF في J
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حجم ورق PDF ودقة DPI لتحويل HTML‑إلى‑PDF في Java
 
 إذا كنت بحاجة إلى **convert HTML to PDF** في تطبيق Java وتريد تحكمًا دقيقًا في أبعاد الصفحة وحدّة الصورة، فقد وجدت المكان المناسب. سواءً كنت تبني محرك فواتير، أو خدمة تقارير صغيرة، أو نسخة قابلة للطباعة من لوحة تحكم ويب، فإن تعيين حجم ورق PDF وDPI يضمن أن المستند المُولد يبدو تمامًا كما هو مقصود على أي طابعة.
@@ -243,8 +239,3 @@ A: بالنسبة للمدخلات الضخمة، فكر في بث HTML عبر `
 - [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF Java - تعيين هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [كيفية تحويل HTML إلى PDF Java – استخدام Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

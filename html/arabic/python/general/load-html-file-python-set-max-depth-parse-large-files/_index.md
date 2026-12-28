@@ -46,10 +46,6 @@ title: تحميل ملف HTML في بايثون – تعيين الحد الأق
 url: /ar/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف HTML باستخدام Python – تعيين أقصى عمق ومعالجة ملفات كبيرة
 
 هل تساءلت يومًا كيف **load html file python** مع الحفاظ على استهلاك الذاكرة تحت السيطرة؟ لست وحدك—الكثير من المطورين يواجهون مشكلة عندما تتسبب صفحة HTML ضخمة في فشل المحلل أو تعطل السكريبت. الخبر السار هو أنه من خلال تكوين *max handling depth* يمكنك إخبار المحلل بالتوقف عن الحفر بعمق كبير، مما يتيح لك **parse large html file** دون أن يتعطل جهازك.
@@ -220,7 +216,6 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -228,8 +223,3 @@ class HTMLDocument:
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

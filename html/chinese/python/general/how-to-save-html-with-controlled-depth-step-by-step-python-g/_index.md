@@ -25,10 +25,6 @@ title: 如何在受控深度下保存HTML——一步一步的Python指南
 url: /zh/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在受控深度下保存 HTML – 步骤式 Python 指南
 
 在处理包含数十张图片、脚本和样式表的大型页面时，保存 HTML 可能会让人感到棘手。在本教程中，我们将逐步演示如何加载 HTML 文档、配置资源处理，并 **如何限制深度**，以防止过程陷入无限递归。
@@ -238,8 +234,3 @@ else:
 - [在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
 - [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
 - [在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

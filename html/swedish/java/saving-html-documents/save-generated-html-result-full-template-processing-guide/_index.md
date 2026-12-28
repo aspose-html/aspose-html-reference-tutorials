@@ -58,10 +58,6 @@ title: Spara genererat HTML‑resultat – Fullständig guide för mallbearbetni
 url: /sv/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara genererat HTML‑resultat – Fullständig guide för mallbearbetning
 
 Har du någonsin funderat på hur du **sparar genererat HTML‑resultat** utan att dra i håret? Du är inte ensam. Oavsett om du bygger en statisk webbplatsgenerator, en e‑post‑mallmotor eller bara behöver dumpa data till en snyggt formaterad sida, är stegen förvånansvärt enkla när du bryter ner dem.
@@ -268,17 +264,10 @@ public class TemplateRunner {
 
 - **Vad händer om mina platshållare innehåller mellanslag eller specialtecken
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta, fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

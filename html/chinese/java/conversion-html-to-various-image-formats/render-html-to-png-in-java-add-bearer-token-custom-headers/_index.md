@@ -23,10 +23,6 @@ title: 在 Java 中将 HTML 渲染为 PNG – 添加 Bearer 令牌和自定义�
 url: /zh/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 HTML 渲染为 PNG – 完整指南
 
 是否曾经需要在 Java 中 **将 HTML 渲染为 PNG**，同时处理受保护的端点？使用 Aspose.HTML，您可以加载受保护的页面，**添加 Bearer 令牌**，并 **将 HTML 保存为 PNG**——只需几行代码。  
@@ -163,8 +159,3 @@ Converter.convertHtmlToPng(document, outputImagePath);
 随意调整头部 Map、替换令牌提供者，或将代码集成到更大的微服务中。可能性几乎是无限的，而核心模式——**使用自定义头部、加载文档、转换为 PNG**——始终不变。
 
 祝编码愉快，愿您的截图始终清晰如晶！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: HTML'yi Java Sabit İş Parçacığı Havuzu ile PDF'ye Dönüştür
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştürmek için Sabit İş Parçacığı Havuzu Java
 
 Hiç **HTML'yi PDF'ye dönüştürmenin** CPU'nuzu boğmadan yıldırım hızıyla nasıl yapılabileceğini merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir kerede düzinelerce HTML raporunu işlemeye çalıştığında bir duvara çarpar. İyi haber? Bir **fixed thread pool java**, bu darboğazı sorunsuz, paralel bir boru hattına dönüştürebilir.
@@ -262,7 +258,6 @@ public class ParallelHtmlToPdf {
             System.err.println
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -270,8 +265,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Convert HTML to PDF Java – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – ExecutorService ile Paralel HTML Temizleme](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

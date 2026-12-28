@@ -22,10 +22,6 @@ title: Cara mengompres PDF dengan Aspose HTML ke PDF – Panduan Java
 url: /id/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengompres PDF dengan Aspose HTML to PDF – Panduan Java
 
 Pernah bertanya-tanya **cara mengompres pdf** secara langsung saat mengubah halaman HTML menjadi PDF? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika PDF mereka membengkak setelah konversi, terutama pada situs yang mengutamakan seluler di mana bandwidth sangat penting. Kabar baiknya? Dengan Aspose.HTML untuk Java Anda dapat memperkecil PDF — dan Anda juga dapat memberi tahu konverter untuk merender halaman seolah‑olah ditampilkan pada perangkat dengan ukuran khusus.
@@ -204,8 +200,3 @@ Kami telah membahas **cara mengompres pdf** saat mengonversi HTML ke PDF di Java
 Langkah selanjutnya? Cobalah bereksperimen dengan ukuran layar yang berbeda, atur `setImageQuality` untuk kompresi yang lebih ketat, atau rangkaikan konversi dengan langkah penandatanganan PDF. Anda juga dapat menjelajahi format output lain dari Aspose (misalnya DOCX atau PNG) menggunakan teknik sandbox yang sama.
 
 Selamat coding, dan nikmati PDF yang lebih ringan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

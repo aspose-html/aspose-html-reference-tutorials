@@ -64,10 +64,6 @@ title: C# में HTML को इमेज में रेंडर करे
 url: /hi/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को इमेज में रेंडर करना – पूर्ण गाइड
 
 क्या आपको कभी **HTML को इमेज में रेंडर** करने की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। चाहे आप वेब प्रीव्यू के लिए थंबनेल जेनरेटर बना रहे हों या ई‑मेल टेम्प्लेट को शेयर करने योग्य PNG में बदल रहे हों, साफ़ ग्राफ़िक्स और पढ़ने योग्य टेक्स्ट होना बहुत महत्वपूर्ण है।
@@ -222,8 +218,3 @@ class Program
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

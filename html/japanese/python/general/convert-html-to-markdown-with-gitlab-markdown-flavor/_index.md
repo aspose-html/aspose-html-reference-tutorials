@@ -33,10 +33,6 @@ title: GitLabマークダウンフレーバーでHTMLをMarkdownに変換する
 url: /ja/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GitLab markdown flavor で HTML を Markdown に変換する
 
 HTML を **Markdown に変換** する必要がある場合、このガイドでは **GitLab markdown flavor** を有効にする完全なソリューションを示します。GitLab 固有のマークダウン機能の有効化方法と、HTML ファイルを GitLab リポジトリで使用できるクリーンな `README.md` に変換する手順を学びます。
@@ -251,8 +247,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML を使用した .NET で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown から HTML へ（Java） - Aspose.HTML で変換する](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

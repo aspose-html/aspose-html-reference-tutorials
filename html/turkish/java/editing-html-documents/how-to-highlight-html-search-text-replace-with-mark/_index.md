@@ -22,10 +22,6 @@ title: HTML'yi Vurgulama – Metni Ara ve <mark> ile Değiştir
 url: /tr/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Vurgulama – Metin Arama ve `<mark>` ile Değiştirme
 
 Belirli bir kelime birden çok kez göründüğünde **HTML'yi nasıl vurgulayacağınızı** hiç merak ettiniz mi? Belki bir dokümantasyon sitesi, bir blog motoru oluşturuyorsunuz ya da sadece statik bir sayfada bir marka adını vurgulamanız gerekiyor. İyi haber? HTML'de metin aramayı ve sonuçları bir `<mark>` öğesiyle sarmalamayı öğrendiğinizde oldukça basit.
@@ -192,8 +188,3 @@ Sonraki adımlar? Betiği şu şekilde genişletmeyi deneyin:
 Bu varyasyonlar, hem Aspose.HTML API'sini hem de genel metin‑işleme desenlerini daha derinlemesine anlamanızı sağlayacaktır.
 
 Herhangi bir sorunla karşılaşırsanız veya daha fazla geliştirme fikriniz olursa, aşağıya bir yorum bırakın. İyi vurgulamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

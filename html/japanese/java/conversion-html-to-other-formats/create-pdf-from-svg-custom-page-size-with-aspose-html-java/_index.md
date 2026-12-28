@@ -22,10 +22,6 @@ title: SVGからPDFを作成 – Aspose.HTML（Java）でカスタムページ�
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVGからPDFを作成 – Aspose.HTML（Java）でカスタムページサイズ
 
 SVGから**PDFを作成**し、各ページの正確なサイズを制御したいですか？このガイドでは、**SVGを変換する方法**を示す完全な実行可能サンプルを順に解説し、*カスタムPDFページサイズ*と余白を指定します。  
@@ -170,8 +166,3 @@ Aspose.HTML for Java を使って *custom pdf page size* で **SVGからPDFを�
 ここからは、さまざまなページサイズを試したり、フォントを埋め込んだり、複数のSVGを結合してマルチページドキュメントにしたりできます。Aspose.HTML の柔軟性により、これらの作業はまるでケーキを切るように簡単です。
 
 **how to convert svg** ファイルに関する質問や、横長レイアウト向けの *custom pdf page size* テクニックを知りたい場合はコメントを残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

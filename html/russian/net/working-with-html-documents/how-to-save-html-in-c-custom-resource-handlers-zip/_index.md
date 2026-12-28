@@ -23,10 +23,6 @@ title: Как сохранить HTML в C# – пользовательски�
 url: /ru/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML в C# – Пользовательские обработчики ресурсов и ZIP
 
 Когда‑нибудь задавались вопросом, **как сохранить HTML** в C# без обращения к файловой системе? Возможно, вам нужна разметка для шаблона письма, или вы хотите передать её напрямую в браузер. В любом случае проблема одна: у вас есть объект `HTMLDocument`, но вы не знаете, куда должен идти вывод.
@@ -285,8 +281,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## Заключение
 
 Теперь вы знаете **как сохранить HTML** в C# с помощью пользовательского `MemoryResourceHandler` и увидели конкретную реализацию **как создать ZIP**‑архивы с помощью `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

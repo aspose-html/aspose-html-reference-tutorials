@@ -50,10 +50,6 @@ title: Cara memilih elemen berdasarkan kelas di Java menggunakan querySelectorAl
 url: /id/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memilih elemen berdasarkan kelas di Java menggunakan querySelectorAll
 
 Jika Anda perlu **memilih elemen berdasarkan kelas** saat memproses file HTML di Java, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan belajar membaca HTML dari file, menggunakan `querySelectorAll` untuk menemukan tautan eksternal, dan mengiterasi `NodeList` yang dihasilkan dengan aman.
@@ -241,17 +237,10 @@ Anda kini tahu cara **memilih elemen berdasarkan kelas**, **membaca HTML dari fi
 
 Selanjutnya, jelajahi topik terkait seperti **parsing konten dinamis dengan HTMLUnit**, **menulis HTML yang telah dimodifikasi kembali ke disk**, atau **menggunakan stream Java untuk mengumpulkan URL tautan ke dalam list**. Semua ini dibangun di atas teknik seleksi berbasis kelas yang ditunjukkan di sini. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

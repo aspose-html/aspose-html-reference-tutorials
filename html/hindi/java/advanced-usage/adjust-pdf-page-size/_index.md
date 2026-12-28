@@ -57,10 +57,6 @@ url: /hi/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java के साथ PDF पेज आकार समायोजित करें
 
 HTML से PDF बनाना इनवॉइस, रिपोर्ट, ई‑बुक और अनुपालन दस्तावेज़ों के लिए अक्सर आवश्यक होता है। जब आप **adjust pdf page size** करते हैं तो आप सुनिश्चित करते हैं कि अंतिम PDF आपके HTML में डिज़ाइन किए गए लेआउट से मेल खाता है, जिससे कटे हुए कंटेंट या अनचाहा व्हाइटस्पेस नहीं रहता। इस ट्यूटोरियल में आप सीखेंगे कि HTML को PDF में कैसे रेंडर करें, कस्टम PDF आयाम कैसे सेट करें, और यह नियंत्रित करें कि पेज स्वचालित रूप से सबसे चौड़े एलिमेंट तक विस्तारित हो या नहीं। हम Aspose.HTML for Java का उपयोग करके एक पूर्ण, व्यावहारिक उदाहरण के माध्यम से चलेंगे, ताकि आप अपने प्रोजेक्ट्स में आत्मविश्वास के साथ PDF पेज आयाम बदल सकें।
@@ -235,10 +231,3 @@ A: बिलकुल – आप [Download Free Trial](https://releases.aspose.c
 - [Aspose Html Full Java गाइड के साथ PDF पेज आकार सेट करें](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Java में HTML को PDF में बदलें, PDF पेज आकार, रिज़ॉल्यूशन सेट करें और](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML को XPS में बदलें और Aspose.HTML for Java के साथ XPS पेज आकार समायोजित करें](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

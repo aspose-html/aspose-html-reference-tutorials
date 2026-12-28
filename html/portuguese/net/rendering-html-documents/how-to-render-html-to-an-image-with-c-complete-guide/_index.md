@@ -22,10 +22,6 @@ title: Como renderizar HTML em uma imagem com C# – Guia Completo
 url: /pt/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como renderizar html para uma imagem com C# – Guia Completo
 
 Já se perguntou **como renderizar html** em um bitmap sem precisar de um motor de navegador pesado? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de um PNG rápido de um trecho, de uma página completa ou até mesmo de um documento HTML compactado em ZIP. Neste tutorial vamos percorrer uma solução prática que **habilita antialiasing**, permite **carregar um arquivo HTML**, suporta **HTML a partir de string**, e mostra como aplicar um **estilo de fonte em negrito** — tudo em C# puro.
@@ -232,8 +228,3 @@ Próximos passos? Experimente trocar o `WebFontStyle.Bold` por `Italic` ou uma f
 Tem mais perguntas sobre renderização HTML, truques de antialiasing ou empacotamento ZIP? Deixe um comentário, e feliz codificação!
 
 ![Exemplo de como renderizar html](image-placeholder.png "Exemplo de como renderizar html – PNG renderizado com antialiasing e texto em negrito")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

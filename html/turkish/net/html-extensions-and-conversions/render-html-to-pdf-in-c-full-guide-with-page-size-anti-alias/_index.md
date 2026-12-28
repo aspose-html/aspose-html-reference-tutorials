@@ -24,10 +24,6 @@ title: C# ile HTML'yi PDF'ye Dönüştür – Sayfa Boyutu ve Anti‑Aliasing İ
 url: /tr/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştür – Tam C# Öğreticisi
 
 Hiç **HTML'yi PDF'ye dönüştürmek** gerekti, ancak hangi ayarların net, yazdırılabilir bir sonuç verdiğinden emin değildiniz mi? Tek başınıza değilsiniz. Birçok web‑to‑document projesinde çıktı bulanık, sayfalar yanlış boyutta ya da metin hizalanmamış olur. İyi haber? Aspose.Html ile sayfa boyutlarından anti‑aliasing'e kadar her detayı kontrol edebilirsiniz; böylece son PDF, tarayıcı görünümüyle tam aynı olur.
@@ -251,8 +247,3 @@ Az önce Aspose.Html kullanarak **HTML'yi PDF'ye dönüştürdük**, **PDF sayfa
 Sonraki adımda, **export html as pdf** işlemini filigran, şifreleme veya dijital imzalar gibi ek **özelliklerle** keşfedebilirsiniz—her biri az önce öğrendiğimiz aynı render pipeline'ına dayanır. Farklı sayfa boyutları, DPI ayarları veya metin‑render ipuçlarıyla **deney yapmaktan** çekinmeyin; bunların son belgeyi nasıl etkilediğini görebilirsiniz.
 
 Paylaşmak istediğiniz bir **farklı yaklaşım** var mı? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

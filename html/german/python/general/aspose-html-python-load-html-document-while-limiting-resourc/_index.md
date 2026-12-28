@@ -36,10 +36,6 @@ title: 'Aspose HTML Python: HTML‑Dokument laden und Ressourcen begrenzen'
 url: /de/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: HTML‑Dokument laden und Ressourcen begrenzen
 
 Wenn Sie **ein HTML‑Dokument mit Aspose HTML Python laden** müssen, zeigt Ihnen diese Anleitung eine komplette, sofort ausführbare Lösung. Sie sehen, wie Sie die Bibliothek so konfigurieren, dass verschachtelte Ressourcen nach einer definierten Tiefe gestoppt werden, was **unendliche Rekursion verhindert**, wenn eine Seite sich wiederholt selbst referenziert.
@@ -177,8 +173,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

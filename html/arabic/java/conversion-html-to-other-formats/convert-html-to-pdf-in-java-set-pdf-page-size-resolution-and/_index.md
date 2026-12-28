@@ -48,10 +48,6 @@ tags:
 title: تحويل HTML إلى PDF في Java – ضبط حجم صفحة pdf والدقة
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في Java – تعيين حجم صفحة PDF والدقة
 
 هل تساءلت يومًا كيف **تحويل HTML إلى PDF** في Java مع القدرة أيضًا على **تعيين حجم صفحة PDF** والتحكم في DPI؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى أبعاد صفحة دقيقة، وهوامش، أو دقة صورة للـ PDF القابلة للطباعة مثل الفواتير، التقارير، أو الكتب الإلكترونية.
@@ -284,10 +280,3 @@ public class ConvertWithOptions {
 - [كيفية تحويل HTML إلى PDF Java - تعيين هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [ضبط حجم صفحة PDF باستخدام Aspose.HTML للـ Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

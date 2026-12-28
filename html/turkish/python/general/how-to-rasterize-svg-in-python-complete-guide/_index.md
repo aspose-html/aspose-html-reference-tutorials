@@ -62,10 +62,6 @@ title: Python'da SVG'yi Rasterleştirme – Tam Kılavuz
 url: /tr/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da SVG'yi Rasterleştirme – Tam Kılavuz
 
 Web küçük resmi veya yazdırılabilir bir görüntü için bir bitmap gerektiğinde **Python'da SVG'yi nasıl rasterleştireceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Bu öğreticide bir SVG'yi yüklemeyi, boyutlarını değiştirmeyi ve sadece birkaç satır kodla PNG olarak dışa aktarmayı adım adım göstereceğiz.
@@ -271,8 +267,3 @@ Herhangi bir sorunla karşılaştıysanız veya ekleme fikirleriniz varsa, aşa�
 - [Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML ile .NET'te SVG Dokümanını PNG Olarak Render Etme](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML ile .NET'te SVG'yi PDF'e Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

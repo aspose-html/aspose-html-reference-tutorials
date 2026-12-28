@@ -21,10 +21,6 @@ title: 在 Java 中将 HTML 转换为 PDF – 完整批量转换指南
 url: /zh/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 HTML 创建 PDF – 完整批量转换指南
 
 是否曾经需要在运行时**从 HTML 创建 PDF**但又不确定如何扩展？你并不孤单——开发者经常询问如何将一个文件夹的网页转换为精美的 PDF，而不会导致 CPU 使用率飙升。  
@@ -239,8 +235,3 @@ queue.setMaxParallelism(Runtime.getRuntime().availableProcessors());
 准备好下一步了吗？尝试为并行度值添加命令行参数，或将其集成到 Spring Boot REST 接口，让用户上传 HTML 并即时返回 PDF。你也可以探索使用 Aspose.PDF 添加水印或密码保护——随你选择。
 
 祝编码愉快，愿你的 PDF 总是如你所愿完美渲染！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

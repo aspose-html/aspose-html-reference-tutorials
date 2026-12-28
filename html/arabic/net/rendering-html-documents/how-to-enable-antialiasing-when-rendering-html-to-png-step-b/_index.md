@@ -73,10 +73,6 @@ title: كيفية تمكين التنعيم عند تحويل HTML إلى PNG �
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم عند تحويل HTML إلى PNG – دليل كامل
 
 هل تساءلت يومًا **كيفية تمكين التنعيم** أثناء تحويل HTML إلى PNG؟ ربما جربت لقطة سريعة وظهر النص متعرجًا، أو كانت الخطوط غير ناعمة عند الحواف. هذه مشكلة شائعة، خاصة عندما تحتاج إلى رسومات واضحة للتقارير أو المواد التسويقية. في هذا الدرس سنستعرض طريقة نظيفة وجاهزة للإنتاج **لتحويل HTML إلى PNG** بحواف ناعمة، أبعاد مخصصة، وعملية حفظ بسطر واحد.
@@ -280,7 +276,6 @@ namespace HtmlToPngDemo
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "How to enable antialiasing when rendering HTML to PNG")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي استعرضناها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -288,8 +283,3 @@ namespace HtmlToPngDemo
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Come convertire un modello HTML in una pagina finale usando Java e Aspose
 url: /it/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire un modello HTML con Java – guida completa di programmazione
 
 Se hai bisogno di **convertire un modello HTML** in una pagina pronta all'uso, questa guida ti mostra esattamente come fare. Vedrai come caricare dati JSON in Java, unirli a un file HTML e infine **salvare il file HTML convertito** su disco. L'approccio funziona per corpi di email, report o qualsiasi contenuto web dinamico che generi al volo.
@@ -276,8 +272,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come convertire HTML in PDF con Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Come convertire HTML in MHTML con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Come usare Aspose – Conversione batch di HTML in PDF con Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: اختيار عنصر HTML حسب الفئة في جافا – دليل �
 url: /ar/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اختيار عنصر HTML حسب الفئة في Java – دليل شامل
 
 هل احتجت يوماً إلى **اختيار عنصر HTML حسب الفئة في Java** لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء برامج استخراج البيانات، اختبار مكونات الواجهة، أو إنشاء تقارير من صفحات ثابتة. في هذا الشرح سنقوم بتحميل ملف HTML، تحليل المستند، و**استخراج خاصية اللون CSS** لعنصر مستهدف، كل ذلك باستخدام كود Java خالص.
@@ -304,8 +300,3 @@ Computed color: rgb(34, 34, 34)
 - [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [كيفية تعديل شجرة مستند HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

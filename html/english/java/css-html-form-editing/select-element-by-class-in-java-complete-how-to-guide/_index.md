@@ -46,10 +46,6 @@ schemas:
       document loads in under 2 seconds on a typical 8 core server.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – select element by class – Complete How‑To Guide
 
 If you ever needed to **java load html file** and then pick a specific element by its CSS class, you’re in the right place. Whether you’re building a web scraper, an automated UI test, or a content‑analysis tool, Aspose.HTML lets you perform these tasks with just a few lines of Java. In this guide we’ll walk through loading the HTML document, querying the DOM, retrieving the computed style, and reading any CSS property you care about—like `font-size` or `color`. By the end you’ll have a self‑contained, copy‑paste‑ready example that runs on Java 17+.
@@ -292,8 +288,6 @@ You’ve just learned how to **java load html file**, select an element by its c
 
 ![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
 
-{{< blocks/products/products-backtop-button >}}
-
 **Last Updated:** 2026-06-09  
 **Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Author:** Aspose
@@ -303,8 +297,3 @@ You’ve just learned how to **java load html file**, select an element by its c
 - [Select Element By Class In Java Complete How To Guide](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

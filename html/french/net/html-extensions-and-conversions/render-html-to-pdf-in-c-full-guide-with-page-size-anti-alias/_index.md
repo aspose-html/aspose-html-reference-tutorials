@@ -24,10 +24,6 @@ title: Conversion du HTML en PDF en C# – Guide complet avec taille de page et 
 url: /fr/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu HTML en PDF – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **render HTML to PDF** mais vous n'étiez pas sûr des paramètres qui donnent un résultat net et imprimable ? Vous n'êtes pas le seul. Dans de nombreux projets web‑to‑document, le rendu est flou, les pages ont la mauvaise taille ou le texte n'est tout simplement pas aligné. La bonne nouvelle ? Avec Aspose.Html vous pouvez contrôler chaque détail — des dimensions de page à l'anti‑aliasing — afin que le PDF final ressemble exactement à la vue du navigateur.
@@ -251,8 +247,3 @@ Nous venons de **render HTML to PDF** avec Aspose.Html, **set PDF page size**, *
 Ensuite, vous pourriez explorer **export html as pdf** avec des fonctionnalités supplémentaires comme les filigranes, le chiffrement ou les signatures numériques — chacune s'appuyant sur le même pipeline de rendu que nous venons de maîtriser. N'hésitez pas à expérimenter différentes dimensions de page, paramètres DPI ou indices de rendu du texte pour voir comment ils affectent le document final.
 
 Vous avez une variante à partager ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#에서 Aspose.HTML를 사용하여 파일에서 HTML 문서를 로드�
 url: /ko/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용하여 C#에서 파일로부터 HTML 문서를 로드하는 방법
 
 파일에서 **HTML 문서를 로드**하고 렌더링을 제어해야 할 때, 이 튜토리얼은 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 이미지 렌더링 설정, 텍스트 힌팅 활성화, 외부 자산에 대해 빈 스트림을 반환하는 사용자 정의 리소스 핸들러 제공 방법을 확인할 수 있습니다. 가이드를 마치면 처리된 HTML을 메모리 스트림이나 원하는 다른 대상에 저장할 수 있습니다.
@@ -220,17 +216,10 @@ class MemoryResourceHandler : ResourceHandler
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

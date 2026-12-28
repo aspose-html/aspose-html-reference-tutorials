@@ -56,10 +56,6 @@ title: C#でカスタムハンドラを使用してHTMLをストリームに変�
 url: /ja/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のカスタムハンドラで HTML をストリームに変換する方法
 
 .NET アプリケーションで **HTML をストリームに変換** する必要がある場合、このガイドでは完全で実行可能なソリューションを示します。*カスタムリソースハンドラ* が生成された HTML 出力を直接 `MemoryStream` にキャプチャする推奨方法である理由が分かり、すぐにプロジェクトに貼り付けられる正確なコードが手に入ります。
@@ -287,8 +283,3 @@ Response.ContentType = "text/html";
 - [Aspose HTML のカスタムリソースハンドラ – ストリーム保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML 保存オプション: C# で HTML をストリームに保存](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [カスタムリソースハンドラを使用した C# での HTML 保存方法](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

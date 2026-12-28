@@ -54,10 +54,6 @@ title: 'How to Export Links: Convert HTML to Markdown with Aspose.Words'
 url: /python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Links: Convert HTML to Markdown with Aspose.Words
 
 Ever wondered **how to export links** from an HTML page without writing a custom parser? You're not alone. Many developers need to turn web content into clean Markdown, but they only want the hyperlinks and paragraph text—nothing else. In this tutorial we’ll show you exactly that, using Aspose.Words for Python. By the end you’ll know **html to markdown** conversion, how to **extract links from html**, and the full **convert document to markdown** workflow.
@@ -274,17 +270,10 @@ We answered **how to export links** by loading HTML with Aspose.Words, configuri
 
 Got a twist on this workflow? Maybe you need to keep tables or code blocks as well—just add the corresponding flags. Feel free to experiment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

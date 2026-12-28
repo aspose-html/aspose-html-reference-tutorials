@@ -22,10 +22,6 @@ title: Запуск нескольких потоков в Java – испол�
 url: /ru/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # запуск нескольких потоков java – использование try with resources java
 
 Когда‑то задумывались, как **запустить несколько потоков java** без взаимных конфликтов? Вы не одиноки — многие разработчики сталкиваются с тем же самым, пытаясь поделиться изменяемым объектом между потоками. Хорошая новость: существует чистый, современный способ сделать это, и он начинается с оператора `try‑with‑resources`.
@@ -250,8 +246,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - Добавить более продвинутую обработку ошибок или логику повторных попыток для нестабильного ввода‑вывода.
 
 Попробуйте, измените количество воркеров и наблюдайте упорядоченный вывод в консоли — без
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

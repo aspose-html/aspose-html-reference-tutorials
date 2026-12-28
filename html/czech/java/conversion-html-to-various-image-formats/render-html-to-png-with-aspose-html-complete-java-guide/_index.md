@@ -23,10 +23,6 @@ title: Vykreslení HTML do PNG pomocí Aspose.HTML – Kompletní Java průvodce
 url: /cs/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PNG – Kompletní Java průvodce
 
 Už jste někdy potřebovali **renderovat HTML do PNG**, ale nebyli jste si jisti, kterou API zvolit? Nejste sami. Mnoho vývojářů narazí na problém, když chtějí pixel‑dokonalý snímek webové stránky pro zprávy, náhledy nebo e‑mailové preview. Dobrá zpráva? S Aspose.HTML pro Java můžete **uložit HTML jako PNG** během několika řádků kódu – žádný headless prohlížeč, žádné externí služby.
@@ -138,8 +134,3 @@ Všechny tyto možnosti staví na stejném konceptu sandboxu, takže nebudete mu
 Prošli jsme celým pipelinem pro **renderování HTML do PNG** pomocí Aspose.HTML pro Java: definovali jsme velikost obrazovky, nastavili vlastní user agent, nakonfigurovali PNG save options a nakonec **konvertovali HTML do PNG** jediným voláním metody. Kompletní, spustitelný kód je uveden výše a nyní máte pevný základ pro generování obrázkových náhledů, e‑mailových miniatur nebo jakékoli jiné vizuální reprezentace webového obsahu.
 
 Vyzkoušejte to na svých HTML stránkách, experimentujte s různými rozměry viewportu a nechte sandbox udělat těžkou práci. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

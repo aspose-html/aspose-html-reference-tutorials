@@ -58,10 +58,6 @@ url: /vi/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML thành Chuỗi bằng Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -190,18 +186,11 @@ A: Sử dụng `document.save("output.pdf")` hoặc `document.save("output.png")
 ## Kết luận
 Bạn đã học cách **convert HTML to string**, quản lý inner HTML bằng `setInnerHTML`, và lấy outer HTML bằng `getOuterHTML` trong Aspose.HTML cho Java. Những khả năng này cho phép bạn xây dựng nội dung web động, tạo email, hoặc tiền xử lý HTML trước khi lưu trữ — tất cả đều được thực hiện một cách lập trình và hiệu quả. Tiếp theo, hãy khám phá các tính năng chuyển đổi của thư viện để biến HTML thành PDF, hình ảnh, hoặc thậm chí tài liệu Word chỉ với một lời gọi API duy nhất.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Chỉnh sửa tài liệu HTML trong Aspose.HTML cho Java](/html/java/editing-html-documents/)
 - [Hướng dẫn từng bước chuyển đổi HTML sang PDF trong Java với kích thước trang](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

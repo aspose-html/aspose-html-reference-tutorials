@@ -27,10 +27,6 @@ title: Hogyan állítsuk be a DPI-t SVG → PNG konvertálásakor az Aspose hasz
 url: /hu/java/advanced-usage/how-to-set-dpi-when-converting-svg-to-png-with-aspose-java-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t SVG PNG-re konvertálásakor az Aspose – Java útmutatóval
 
 Gondolkodtál már azon, **hogyan állítsuk be a DPI-t** egy kristálytiszta PNG-hez, amely egy SVG‑ből származik? Lehet, hogy egy márkaépítési folyamatot építesz, és a logót 600 dpi‑ben kell nyomtatni, vagy egyszerűen csak azt szeretnéd, hogy a raszteres kép éles legyen a nagy felbontású képernyőkön. A jó hír, hogy nem kell találgatni – az Aspose HTML for Java-val ez gyerekjáték.
@@ -206,8 +202,3 @@ Próbáld ki a következőket:
 - Más Aspose konverziós opciók használata, például a `setScaleX/Y` egyedi méretezéshez a DPI‑n túl.
 
 Boldog kódolást, és legyenek a PNG‑eid mindig olyan élesek, amilyenekre szükséged van!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

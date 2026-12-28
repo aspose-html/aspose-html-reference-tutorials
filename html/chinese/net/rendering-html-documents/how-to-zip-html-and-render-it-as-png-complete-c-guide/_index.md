@@ -48,10 +48,6 @@ title: 如何压缩HTML并将其渲染为PNG – 完整C#指南
 url: /zh/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何压缩 HTML 并将其渲染为 PNG – 完整 C# 指南
 
 有没有想过 **如何压缩 HTML** 文件的同时还能将其预览为图像？也许你正在构建一个报告引擎，需要将带样式的 HTML 与快速预览的 PNG 缩略图打包在一起。在本教程中，我们将一步步演示——创建一个带样式的 HTML 片段，应用 **粗体下划线** 格式，将整个内容保存为 ZIP 存档，最后将 HTML 渲染为 PNG，以便检查抗锯齿和字体提示效果。
@@ -238,8 +234,3 @@ using (var ms = new MemoryStream())
 - [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

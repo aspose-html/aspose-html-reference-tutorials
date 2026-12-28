@@ -23,10 +23,6 @@ title: MHTML से HTML निकालें – पूर्ण जावा 
 url: /hi/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML से HTML निकालें – पूर्ण Java गाइड
 
 क्या आपको **MHTML से HTML निकालने** की ज़रूरत पड़ी है लेकिन शुरू करने का तरीका नहीं पता था? शायद आपको एक आर्काइव्ड ईमेल (`.mht`) मिला और आप वेब प्रीव्यू के लिए साफ़ बॉडी चाहते हैं, या आप एक माइग्रेशन स्क्रिप्ट बना रहे हैं जो लेगेसी आर्काइव को आधुनिक HTML पेज़ में बदलती है। दोनों ही मामलों में समस्या एक ही है: आपके पास एक सिंगल‑फ़ाइल वेब आर्काइव है और आपको उससे कच्चा HTML मार्कअप चाहिए।
@@ -231,8 +227,3 @@ Files.writeString(
 - इसे **Apache POI** के साथ मिलाकर क्लीन HTML को Word या PDF दस्तावेज़ में एम्बेड करें।
 
 क्या आपके पास कोई विशेष किनारा केस है या आपने स्क्रिप्ट को कैसे विस्तारित किया, यह साझा करना चाहते हैं? नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

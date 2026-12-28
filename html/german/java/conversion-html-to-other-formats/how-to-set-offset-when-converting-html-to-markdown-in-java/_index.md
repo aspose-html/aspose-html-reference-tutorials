@@ -24,10 +24,6 @@ title: Wie man den Offset beim Konvertieren von HTML zu Markdown in Java festleg
 url: /de/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man beim Konvertieren von HTML zu Markdown in Java einen Offset festlegt
 
 Haben Sie sich schon einmal gefragt, **wie man einen Offset festlegt**, damit Ihre Überschriften nach dem *Konvertieren von HTML zu Markdown* genau richtig ausgerichtet sind? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn das erzeugte Markdown mit `#` statt mit `##` beginnt, besonders wenn das Quell‑HTML bereits Top‑Level‑Überschriften verwendet. In diesem Tutorial gehen wir den gesamten Prozess durch – das Laden einer HTML‑Datei, Anpassen des Überschriften‑Level‑Offsets, Konvertieren und schließlich **Speichern der Markdown‑Datei**.
@@ -180,8 +176,3 @@ Jedes dieser Themen erweitert den *html to markdown java* Workflow natürlich un
 ### TL;DR
 
 Wir haben **wie man den Offset festlegt** mit `MarkdownSaveOptions` behandelt, ein vollständiges *convert html to markdown* Beispiel demonstriert und gezeigt, wie man **die Markdown‑Datei** sicher **speichert**. Mit diesen Schritten können Sie HTML‑Inhalte zuverlässig in sauberes, hierarchie‑bewusstes Markdown direkt aus Java umwandeln. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

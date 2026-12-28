@@ -24,10 +24,6 @@ title: Cara Menyimpan HTML di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML di C# – Panduan Lengkap Langkah‑demi‑Langkah
 
 Pernah bertanya‑tanya **cara menyimpan html** dari sebuah `HTMLDocument` tanpa menyentuh sistem file? Mungkin Anda sedang membangun layanan web yang harus mengembalikan markup yang dihasilkan sebagai respons, atau Anda hanya ingin menyimpan semuanya di memori untuk pengujian. Bagaimanapun, Anda berada di tempat yang tepat.
@@ -239,8 +235,3 @@ Silakan bereksperimen: ganti string HTML dengan view Razor, sambungkan stream ke
 Punya skenario lain yang ingin Anda eksplorasi? Tinggalkan komentar, dan selamat coding! 
 
 ![Contoh cara menyimpan HTML](/images/save-html.png "ilustrasi cara menyimpan html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

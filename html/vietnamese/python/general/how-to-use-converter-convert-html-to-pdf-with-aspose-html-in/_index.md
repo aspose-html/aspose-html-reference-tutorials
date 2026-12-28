@@ -30,10 +30,6 @@ title: Cách Sử Dụng Bộ Chuyển Đổi – Chuyển Đổi HTML sang PDF 
 url: /vi/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Converter – Chuyển HTML sang PDF với Aspose.HTML trong Python
 
 Bạn đã bao giờ tự hỏi **how to use converter** để biến một trang HTML khổng lồ thành một tệp PDF gọn gàng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **convert html to pdf** nhưng không chắc các cài đặt API nào giữ cho quá trình nhanh và tiết kiệm bộ nhớ. Trong hướng dẫn này, tôi sẽ chỉ cho bạn **how to use converter** từ Aspose.HTML cho Python, hướng dẫn cách tải tài liệu HTML, tinh chỉnh việc xử lý tài nguyên, và cuối cùng lưu thành PDF. Khi hoàn thành, bạn sẽ có một script sẵn sàng chạy và hiểu rõ lý do mỗi tùy chọn quan trọng.
@@ -217,17 +213,10 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn sắc nét!
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Chuyển Đổi HTML sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách Sử Dụng Aspose.HTML Để Cấu Hình Phông Chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Chuyển Đổi HTML sang PDF trong Java – Hướng Dẫn Từng Bước với Cài Đặt Kích Thước Trang](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

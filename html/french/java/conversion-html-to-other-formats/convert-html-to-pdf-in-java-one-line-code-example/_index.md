@@ -49,10 +49,6 @@ title: Générer un PDF à partir de HTML en Java – exemple de code en une lig
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un PDF à partir de HTML en Java – exemple de code en une ligne
 
 Vous avez déjà eu besoin de **convertir HTML en PDF** mais avez trouvé l'API trop lourde ? Vous n'êtes pas seul. Dans de nombreux projets—pensez aux factures, rapports ou instantanés de sites statiques—la façon la plus rapide d'obtenir un PDF est de remettre le HTML à une bibliothèque et de la laisser faire le travail lourd.  
@@ -282,11 +278,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Convertir HTML en PDF Java – Configuration de l’environnement dans Aspose.HTML](/html/java/configuring-environment/)
 - [Définir la taille de page PDF avec le guide complet Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Comment convertir HTML en PDF avec le guide Aspose Html Async Java](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

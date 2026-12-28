@@ -47,10 +47,6 @@ tags:
 title: JavaでHTMLをPDFに変換 – pdfページサイズと解像度を設定
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換（Java） – PDF ページサイズと解像度の設定
 
 Java で **HTML を PDF に変換** しながら **PDF ページサイズ** を設定し、DPI を制御する方法を考えたことはありませんか？ あなたは一人ではありません。請求書、レポート、電子書籍など、印刷可能な PDF の正確なページサイズ、余白、画像解像度が必要になると、多くの開発者が壁にぶつかります。
@@ -297,11 +293,3 @@ public class ConvertWithOptions {
 - [HTML を PDF に変換する Java - Aspose.HTML でページ余白を設定する方法](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java で PDF ページサイズを調整する](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [HTML を PDF に変換する Java – Aspose.HTML for Java を使用する方法](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

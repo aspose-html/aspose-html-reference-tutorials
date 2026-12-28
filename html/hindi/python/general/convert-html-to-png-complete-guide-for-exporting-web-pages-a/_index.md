@@ -52,10 +52,6 @@ title: HTML को PNG में बदलें – वेब पेजों �
 url: /hi/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में बदलें – वेब पेज को इमेज के रूप में एक्सपोर्ट करने की पूरी गाइड
 
 क्या आपको **HTML को PNG में बदलने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन‑सा लाइब्रेरी बिना ढेर सारे डिपेंडेंसीज़ के काम करेगा? आप अकेले नहीं हैं। चाहे आप थंबनेल सर्विस बना रहे हों, वेब रसीदों से रसीदें जेनरेट कर रहे हों, या दस्तावेज़ीकरण के लिए जल्दी से स्क्रीनशॉट चाहिए, **HTML को इमेज में बदलना** किसी भी डेवलपर के टूलबॉक्स में एक उपयोगी कौशल है।
@@ -209,8 +205,3 @@ PNG लॉसलेस क्वालिटी देता है, जो स�
 - [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Aspose.HTML के साथ HTML को TIFF में बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Java में Aspose.HTML मैसेज हैंडलर्स के साथ HTML को PNG में बदलें](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

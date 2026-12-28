@@ -60,10 +60,6 @@ tags:
 title: "JavaScript에서 Java를 호출하는 방법, async fetch 및 JS engine"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript 비동기 fetch 및 JS 엔진에서 Java 호출 방법
 
 이 튜토리얼에서는 Aspose.HTML을 사용하여 **JavaScript에서 Java를 호출하는 방법**을 배우고, 최신 **fetch API**로 비동기 JavaScript를 실행하며, JSON 데이터를 Java로 다시 가져오는 방법을 알아봅니다. 예제는 Java 기반 HTML 문서 내부에서 완전히 실행되며 외부 웹 서버나 추가 라이브러리가 필요하지 않습니다. 끝까지 진행하면 Java와 JavaScript 사이의 깔끔한 브리지 역할을 하는 즉시 실행 가능한 스니펫을 얻을 수 있으며, 서버‑사이드 렌더링이나 맞춤 스크립팅 시나리오에 적합합니다.
@@ -310,9 +306,3 @@ Happy coding!
 - [Java에서 Javascript 호출, 호스트 객체 추가 및 Javascript 실행](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java에서 Javascript 실행 완전 가이드](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java에서 스크립트 실행 활성화 완전 Aspose HTML 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

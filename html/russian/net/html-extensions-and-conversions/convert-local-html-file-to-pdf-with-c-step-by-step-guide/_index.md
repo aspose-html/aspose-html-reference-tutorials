@@ -27,10 +27,6 @@ title: Конвертация локального HTML‑файла в PDF с �
 url: /ru/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать локальный HTML‑файл в PDF с помощью C# – Полный программный обзор
 
 Когда‑нибудь вам нужно было **конвертировать локальный HTML‑файл в PDF**, но вы не были уверены, какая библиотека сохранит ваши стили? Вы не одиноки — разработчики постоянно сталкиваются с задачами HTML‑to‑PDF, особенно при генерации счетов‑фактур или отчетов на лету.
@@ -246,8 +242,3 @@ Aspose предлагает временную оценочную лицензи
 - [Конвертировать HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Конвертировать EPUB в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Конвертировать SVG в PDF в .NET с Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

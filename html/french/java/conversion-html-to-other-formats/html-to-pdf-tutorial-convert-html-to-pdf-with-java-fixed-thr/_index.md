@@ -26,10 +26,6 @@ title: Tutoriel html vers pdf – Convertir HTML en PDF avec un pool de threads 
 url: /fr/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel html vers pdf – Conversion parallèle avec un pool de threads fixe Java
 
 Vous êtes‑vous déjà demandé comment convertir par lots des dizaines de pages HTML en PDF sans monopoliser votre CPU ? Dans un **html to pdf tutorial** vous découvrirez rapidement qu’une boucle naïve peut devenir un cauchemar de performance, surtout lorsque chaque conversion touche le disque et le moteur Aspose.  
@@ -242,8 +238,3 @@ Dans ce **html to pdf tutorial** nous avons démontré une méthode propre et pr
 Vous disposez maintenant d’un extrait de code réutilisable, d’une compréhension des **aspose pdf save options**, et d’une feuille de route pour faire évoluer la solution à des lots plus importants. Essayez de modifier la taille du pool, d’ajuster `PdfSaveOptions`, ou d’intégrer la logique dans un service web — votre prochain défi de génération de PDF n’est qu’à quelques lignes.
 
 *Bonne conversion, et n’hésitez pas à partager vos propres ajustements dans les commentaires !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

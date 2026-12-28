@@ -25,10 +25,6 @@ title: Load HTML Document Java – Complete Guide with XPath & CSS
 url: /java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML Document Java – Complete Guide with XPath & CSS
 
 Ever needed to **load HTML document Java** and then pull out specific elements without pulling your hair out? You're not the only one. Whether you're scraping a product page or building a lightweight crawler, mastering how to parse HTML file Java is a must‑have skill.  
@@ -220,8 +216,3 @@ We’ve just **load html document java** from disk, demonstrated both **query se
 Next steps? Try swapping the XPath expression for something like `//div[@id='content']//p` or experiment with more complex CSS combinators (`figure.photo img[data-large]`). You might also explore Aspose.HTML’s `HTMLDocument.save` method to write a cleaned‑up version of the source back to disk.
 
 Got a tricky selector you can’t crack? Drop a comment, and we’ll troubleshoot together. Happy parsing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

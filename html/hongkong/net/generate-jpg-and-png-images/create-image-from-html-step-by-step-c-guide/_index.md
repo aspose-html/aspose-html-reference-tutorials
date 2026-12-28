@@ -20,10 +20,6 @@ title: 從 HTML 產生圖片 – 步驟式 C# 教學
 url: /zh-hant/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立影像 – 完整 C# 教學
 
 是否曾需要 **從 HTML 建立影像**，卻不確定要使用哪個 API 呼叫？你並不孤單——許多開發者在需要取得小字體片段的 PNG 快照（例如縮圖或 PDF 水印）時，都會卡在這裡。好消息是，使用 Aspose.Html 只要幾行程式碼就能完成，同時你也會學會如何 **設定影像大小**、**將 HTML 轉換為 PNG**，以及 **啟用字型 hinting** 以獲得晶瑩剔透的效果。
@@ -236,8 +232,3 @@ class Program
 <img src="output/hinted.png" alt="create image from html example showing tiny text rendered with font hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

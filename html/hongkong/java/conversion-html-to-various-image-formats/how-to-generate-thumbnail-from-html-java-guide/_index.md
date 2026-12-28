@@ -22,10 +22,6 @@ title: 如何從 HTML 產生縮圖 – Java 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 HTML 產生縮圖 – 教學指南
 
 是否曾經需要在 Java 中 **產生縮圖** 從 HTML 頁面，但不知從何開始？你並非唯一面臨此問題的人。無論你是為 CMS 建立預覽服務，或是需要自動化測試的快速快照，將 HTML 轉換為 PNG 縮圖都是常見的痛點。
@@ -206,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 準備好進一步嘗試了嗎？可以試著變更 `ImageSaveOptions`（例如背景顏色或壓縮等級），或將池子整合至接受原始 HTML 並即時回傳縮圖的 REST 端點。掌握基礎後，未來的可能性無限。
 
 祝程式開發順利，願你的縮圖永遠保持清晰銳利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

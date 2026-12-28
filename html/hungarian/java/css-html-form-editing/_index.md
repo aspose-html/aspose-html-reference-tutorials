@@ -7,10 +7,6 @@ weight: 21
 url: /hu/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS és HTML űrlapszerkesztés Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -48,11 +44,6 @@ Ismerje meg, hogyan lehet Java-val HTML-t elemezni, CSS‑tulajdonságokat kinye
 Ismerje meg, hogyan tölthet be HTML-t Java-ban, használhat CSS szelektorokat, és nyerheti ki a címsorokat.
 ### [Számított stílus Java – Háttérszín kinyerése HTML-ből](./get-computed-style-java-extract-background-color-from-html/)
 Ismerje meg, hogyan nyerheti ki a háttérszínt egy HTML-elemből a Java GetComputedStyle metódusával.
-
-
-
-
-
 
 ### [Elem számított stílusának lekérése Java‑ban – Teljes lépésről‑lépésre útmutató](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Ismerje meg, hogyan kérheti le egy HTML elem számított CSS‑stílusát Java‑ban az Aspose.HTML segítségével, részletes példákkal.
@@ -128,10 +119,3 @@ Ismerje meg, hogyan olvashatja ki egy HTML elem CSS-stílusait Java segítségé
 
 ### [Hogyan olvassuk be a CSS-t, és nyerjük ki a háttérszínt egy HTML-fájlból Java-ban](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Hogyan olvassuk be a CSS-t Java-ban, és nyerjük ki egy elem háttérszínét. Tanulja meg, hogyan parse-oljon HTML-fájlt, szerezze meg az elem stílusát, és olvassa ki a háttérszínt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

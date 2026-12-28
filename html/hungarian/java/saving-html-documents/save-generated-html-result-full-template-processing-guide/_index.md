@@ -58,10 +58,6 @@ title: Generált HTML eredmény mentése – Teljes sablonfeldolgozási útmutat
 url: /hu/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generált HTML eredmény mentése – Teljes sablonfeldolgozási útmutató
 
 Gondolkodtál már azon, hogyan **mentheted el a generált HTML eredményt** anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár statikus weboldalgenerátort építesz, akár e‑mail sablonmotort, vagy csak adatot szeretnél szép formázott oldalra kiírni, a lépések meglepően egyszerűek, ha lebontod őket.
@@ -278,8 +274,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek tov�
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

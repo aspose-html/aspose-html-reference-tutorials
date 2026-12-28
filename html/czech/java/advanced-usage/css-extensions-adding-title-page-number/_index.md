@@ -51,10 +51,6 @@ url: /cs/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF v Javě: nastavení okrajů stránky pomocí Aspose.HTML
 
 V tomto tutoriálu objevíte **jak převést HTML na PDF v Javě**‑style pomocí Aspose.HTML pro Java a zároveň se naučíte nastavit vlastní okraje stránky, vložit čísla stránek a přidat název dokumentu. Provedeme vás jasnými, krok‑za‑krokem pokyny, které můžete zkopírovat do svého projektu, takže během několika minut můžete vytvářet profesionálně vypadající PDF přímo z HTML.
@@ -201,15 +197,8 @@ Pro podrobnější návod se podívejte na oficiální [dokumentaci Aspose.HTML 
 **Testováno s:** Aspose.HTML for Java 23.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Přidání číslování stránek s Aspose.HTML Java – Pokročilé použití](/html/java/advanced-usage/)
 - [Úprava velikosti PDF stránky s Aspose.HTML pro Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

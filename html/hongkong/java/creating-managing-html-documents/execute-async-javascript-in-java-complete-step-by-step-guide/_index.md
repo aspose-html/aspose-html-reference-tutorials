@@ -22,10 +22,6 @@ title: 在 Java 中執行非同步 JavaScript – 完整逐步指南
 url: /zh-hant/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中執行非同步 JavaScript – 完整步驟指南
 
 是否曾需要從 Java 應用程式 **執行非同步 JavaScript**，卻不知從何開始？你並非唯一遇到此問題的開發者；許多開發者在嘗試將伺服器端 Java 與客戶端腳本橋接時都會卡關。好消息是，使用 Aspose.HTML 你可以執行完整的 `fetch` 呼叫、讀取本機 JSON 檔案，並將結果回傳至你的 Java 程式碼——不需要瀏覽器。
@@ -215,8 +211,3 @@ public class JsExecution {
 所有這些延伸仍圍繞載入 HTML、讀取 JSON、執行 JavaScript fetch 的核心概念——因此你已具備進一步實驗的基礎。
 
 有任何問題或遇到卡關嗎？歡迎留言，祝 coding 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

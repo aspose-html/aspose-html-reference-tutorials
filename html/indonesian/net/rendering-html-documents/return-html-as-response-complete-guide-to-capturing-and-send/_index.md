@@ -52,10 +52,6 @@ title: Mengembalikan HTML sebagai Respons – Panduan Lengkap untuk Menangkap da
 url: /id/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kembalikan HTML sebagai Respons – Panduan Lengkap untuk Menangkap dan Mengirim HTML dengan Aspise.HTML
 
 Pernah bertanya-tanya bagaimana cara **mengembalikan HTML sebagai respons** dari endpoint .NET tanpa menulis file sementara ke disk? Anda tidak sendirian. Dalam banyak micro‑service atau fungsi serverless, Anda membutuhkan markup HTML secara instan, mungkin untuk disisipkan dalam email atau untuk di‑stream kembali ke browser.  
@@ -247,8 +243,3 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

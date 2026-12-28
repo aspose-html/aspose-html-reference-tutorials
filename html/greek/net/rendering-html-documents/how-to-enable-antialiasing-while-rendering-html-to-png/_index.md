@@ -54,10 +54,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση κα
 url: /el/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το antialiasing κατά τη μετατροπή HTML σε PNG
 
 Αν χρειάζεστε **πώς να ενεργοποιήσετε το antialiasing** όταν μετατρέπετε ιστοσελίδες σε αρχεία bitmap, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Στο τέλος του tutorial θα μπορείτε να **αποδώσετε HTML σε PNG**, να εφαρμόσετε έντονη‑και‑πλάγια στυλ γραμματοσειράς, και να δημιουργήσετε μια εικόνα υψηλής ποιότητας από οποιοδήποτε έγγραφο HTML.
@@ -239,8 +235,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Πώς να αποδώσετε HTML σε PNG – Πλήρης Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Πώς να ορίσετε DPI κατά τη μετατροπή HTML σε PNG – Πλήρης Οδηγός](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

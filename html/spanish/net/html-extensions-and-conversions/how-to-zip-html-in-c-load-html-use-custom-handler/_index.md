@@ -25,10 +25,6 @@ title: Cómo comprimir HTML en C# – Cargar HTML y usar un controlador personal
 url: /es/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo comprimir HTML en C# – Guía completa de extremo a extremo
 
 ¿Alguna vez te has preguntado **cómo comprimir HTML** mientras aún puedes editar el archivo original e incluso renderizarlo como una imagen? Tal vez estés construyendo una herramienta de informes que necesita empaquetar una página web con sus recursos, o simplemente quieras distribuir un sitio estático como un único archivo. De cualquier manera, has llegado al lugar correcto.
@@ -227,8 +223,3 @@ Hemos cubierto **cómo comprimir HTML** en C# de principio a fin: cargar un arch
 ¡Feliz codificación y disfruta de la simplicidad de empaquetar contenido web con C#!
 
 ![Diagrama que muestra el flujo desde la carga de HTML, la aplicación de un manejador personalizado, la compresión y la renderización a PNG](https://example.com/placeholder.png "diagrama de ejemplo de cómo comprimir html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

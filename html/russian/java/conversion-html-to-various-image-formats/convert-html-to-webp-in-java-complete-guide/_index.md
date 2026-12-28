@@ -22,10 +22,6 @@ title: Конвертировать HTML в WebP в Java – Полное ру�
 url: /ru/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать HTML в WebP на Java – Полное руководство
 
 Когда‑либо вам нужно было **convert HTML to WebP**, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с тем же, когда им нужен легковесный образ для веба. В этом руководстве мы пройдем практическое решение, которое позволяет **java convert html to image** и, да, **export html as webp** с использованием библиотеки Aspose.HTML for Java.
@@ -186,8 +182,3 @@ public class HtmlToWebP {
 * **Dynamic resizing** – Использовать `options.setWidth(800)` для генерации миниатюр для адаптивного дизайна.
 * **Integrate with Spring Boot** – Предоставить endpoint, принимающий сырой HTML и возвращающий поток WebP в режиме реального времени.
 * **Combine with PDF conversion** – Комбинировать с конвертацией в PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

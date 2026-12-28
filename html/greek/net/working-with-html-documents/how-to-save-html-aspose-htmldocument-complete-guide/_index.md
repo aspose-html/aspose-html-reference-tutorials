@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε HTML – Πλήρης οδηγός A
 url: /el/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε HTML – Ο πλήρης οδηγός Aspose HTMLDocument
 
 Αναρωτηθήκατε ποτέ **πώς να αποθηκεύσετε html** από έναν ζωντανό ιστότοπο χωρίς να τραβήξετε το πηγαίο κώδικα χειροκίνητα; Δεν είστε ο μόνος—οι προγραμματιστές συχνά χρειάζονται να αρχειοθετήσουν μια σελίδα, να την ενσωματώσουν σε ένα email ή να την στείλουν σε άλλη υπηρεσία. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια καθαρή, ολοκληρωμένη λύση που **φορτώνει html από url**, χρησιμοποιεί έναν **custom resource handler**, και τελικά **καταγράφει τα assets της ιστοσελίδας** σε ένα memory stream.
@@ -286,8 +282,3 @@ class Program
 ## Συμπέρασμα
 
 Τώρα έχετε ένα σταθερό, έτοιμο για παραγωγή πρότυπο για **πώς να αποθηκεύσετε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

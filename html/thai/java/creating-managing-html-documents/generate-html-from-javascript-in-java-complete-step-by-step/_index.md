@@ -24,10 +24,6 @@ title: สร้าง HTML จาก JavaScript ใน Java – คู่มื
 url: /th/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML จาก JavaScript – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **generate HTML from JavaScript** ขณะทำงานในสภาพแวดล้อม Java แท้หรือไม่? บางทีคุณอาจกำลังสร้าง headless scraper, PDF generator, หรือแค่ต้องการทดสอบโค้ดสั้น ๆ โดยไม่ต้องเปิดเบราว์เซอร์ ในบทแนะนำนี้เราจะพาคุณทำตามขั้นตอนนั้น—โดยใช้ Aspose.HTML for Java เพื่อรันสคริปต์แบบ async, ดึง JSON, แล้ว **save HTML document Java**‑style  
@@ -244,8 +240,3 @@ Timeout ที่เราตั้งไว้ (5 วินาที) ช่�
 - รวมกระบวนการนี้เข้าในเว็บ‑เซอร์วิสที่ส่งคืน HTML snapshots ที่เรนเดอร์ล่วงหน้า.  
 
 ลองใช้ดู ปรับค่า timeout เปลี่ยน endpoint ของ API หรือเพิ่ม CSS—ความเป็นไปได้ของคุณจำกัดแค่จินตนาการเท่านั้น ขอให้สนุกกับการเขียนโค้ด!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

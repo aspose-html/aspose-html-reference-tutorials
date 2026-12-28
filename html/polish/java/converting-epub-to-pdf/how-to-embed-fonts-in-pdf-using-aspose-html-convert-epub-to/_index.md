@@ -25,10 +25,6 @@ title: Jak osadzić czcionki w PDF przy użyciu Aspose HTML – przewodnik konwe
 url: /pl/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak osadzić czcionki w PDF przy użyciu Aspose HTML – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** w PDF bez psucia układu? Nie jesteś sam — programiści ciągle o to pytają, gdy potrzebują niezawodnego, gotowego do archiwizacji PDF. Dobre wiadomości są takie, że Aspose.HTML czyni to zaskakująco proste, i możesz to zrobić jednocześnie **konwertując epub do pdf** w jednym kroku.
@@ -192,8 +188,3 @@ Omówiliśmy **jak osadzić czcionki** w dokumencie PDF/A‑3 przy użyciu Aspos
 - Wykorzystaj ten sam wzorzec do innych zadań **aspose html conversion**.
 
 Gotowy na kolejny krok? Spróbuj konwertować wsadowo EPUBy, dodaj własny znak wodny lub eksperymentuj ze zgodnością PDF/A‑2. API Aspose.HTML jest na tyle elastyczne, że poradzi sobie ze wszystkim, a Ty masz już a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

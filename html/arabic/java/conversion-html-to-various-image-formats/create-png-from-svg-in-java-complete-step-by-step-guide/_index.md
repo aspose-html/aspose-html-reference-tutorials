@@ -22,10 +22,6 @@ title: إنشاء PNG من SVG في جافا – دليل خطوة بخطوة ك
 url: /ar/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من SVG في Java – دليل خطوة‑بخطوة كامل
 
 هل احتجت يومًا إلى **إنشاء PNG من SVG** لكنك لم تكن متأكدًا أي مكتبة ستحافظ على شفافية المتجه؟ لست وحدك. في العديد من خطوط الأنابيب من الويب إلى سطح المكتب، يجب أن يتحول شعار SVG إلى PNG نقطي للمتصفحات القديمة، النشرات البريدية، أو تقارير PDF.  
@@ -182,8 +178,3 @@ options.setWidth(800);                 // force width, height scales proportiona
 بعد ذلك، قد تستكشف مواضيع ذات صلة مثل **svg to png java** للمعالجة الدفعية، تضمين PNG في تقارير PDF، أو استخدام Aspose.HTML لتصوير SVGs بدقة متعددة لتناسب أصول الويب المتجاوبة. السماء هي الحد—جرّب، قس الأداء، ودمج الكود في خطوط أنابيبك الخاصة.  
 
 هل لديك تعديل على هذا سير العمل؟ اترك تعليقًا، شارك تجربتك، أو اسأل عن حالة خاصة معينة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

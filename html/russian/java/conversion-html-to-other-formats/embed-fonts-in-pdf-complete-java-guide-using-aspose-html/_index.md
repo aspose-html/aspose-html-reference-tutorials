@@ -56,10 +56,6 @@ title: Встраивание шрифтов в PDF – Полное руков
 url: /ru/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts in pdf – Полное руководство по Java с использованием Aspose HTML
 
 Нужно **embed fonts in PDF** при конвертации HTML с помощью Java? Вы попали в нужное место. Независимо от того, создаёте ли вы счета‑фактуры, отчёты или рекламные листовки, отсутствие шрифтов может превратить аккуратный документ в набор нечитаемых символов на компьютере получателя. В этом руководстве мы пройдём чистый, сквозной **aspose convert html to pdf** процесс, который гарантирует, что шрифты останутся там, где вы их разместили.
@@ -254,14 +250,8 @@ public class HtmlToPdfAExample {
         Converter.convertDocument(sourceHtml, destination
 ```
 
-
 ## Related Tutorials
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

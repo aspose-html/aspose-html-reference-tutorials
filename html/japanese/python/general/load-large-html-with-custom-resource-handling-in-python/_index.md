@@ -28,10 +28,6 @@ title: Pythonでカスタムリソース処理を行いながら大規模HTMLを
 url: /ja/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでカスタムリソースハンドリングを使用して大きなHTMLをロードする
 
 Pythonで **大きなHTML** ファイルを **ロード** する必要がある場合、このガイドでは Aspose.HTML を使用した方法を示します。 **カスタムリソースハンドリング** を使用すると、ネストされたリソースの深さを制限し、メモリ使用量を予測可能に保ち、ページが多数の外部アセットを参照する際の無限再帰を回避できます。
@@ -227,8 +223,3 @@ Happy coding, and enjoy the performance gains from precise **custom resource han
 - [Aspose HTML のカスタムリソースハンドラ – ストリームへ保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [C# で HTML を ZIP 圧縮 – HTML をロードしてカスタムハンドラを使用](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [.NET で URL を使用して HTML をロード – Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

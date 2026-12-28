@@ -24,10 +24,6 @@ title: Establecer el tamaño de página PDF en Java – Guía de Java HTML a PDF
 url: /es/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el tamaño de página PDF en Java – Guía de Java HTML a PDF
 
 ¿Alguna vez necesitaste **establecer el tamaño de página PDF** desde Java pero no estabas seguro de qué llamada de API usar? No estás solo. En muchos proyectos el PDF final se ve aplastado o estirado porque las dimensiones de página predeterminadas no coinciden con el diseño HTML original.
@@ -220,8 +216,3 @@ Ahora sabes cómo **establecer el tamaño de página PDF** en Java usando Aspose
 Si encuentras algún problema, deja un comentario abajo. ¡Feliz codificación y disfruta de tus PDFs con el tamaño perfecto! 
 
 ![Ejemplo de establecer tamaño de página PDF](https://example.com/images/set-pdf-page-size.png "establecer tamaño de página pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

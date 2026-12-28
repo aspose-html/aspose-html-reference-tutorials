@@ -22,10 +22,6 @@ title: Aspose.HTML로 HTML을 쿼리하는 방법 – 완전한 Java 가이드
 url: /ko/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML로 HTML 쿼리하기 – 완전한 Java 가이드
 
 특정 요소를 페이지에서 추출해야 할 때 **HTML을 어떻게 쿼리하는지** 궁금하셨나요? 스크래퍼를 만들거나 테스트 하네스를 구축하거나 내부 포털의 이미지 태그를 검증해야 할 때가 있을 겁니다. 제 경험상 가장 간편한 방법은 견고한 라이브러리에 무거운 작업을 맡기는 것이며, **Aspose.HTML for Java**가 바로 그 역할을 완벽히 수행합니다.  
@@ -175,8 +171,3 @@ Aspose.HTML을 사용해 Java에서 **HTML을 쿼리하는 방법**을 처음부
 이 가이드가 도움이 되었다면 공유하고, 댓글을 남기거나 DOM 수정, PDF 렌더링 등 다른 Aspose.HTML 주제도 탐색해 보세요. 즐거운 쿼리 작업 되세요!  
 
 ![HTML 쿼리 예시](/images/aspose-html-query.png "HTML 쿼리 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

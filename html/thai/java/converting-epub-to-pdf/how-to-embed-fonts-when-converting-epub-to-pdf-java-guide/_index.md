@@ -23,10 +23,6 @@ title: วิธีฝังฟอนต์เมื่อแปลง EPUB เ�
 url: /th/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อแปลง EPUB เป็น PDF – คู่มือ Java
 
 เคยสงสัย **วิธีฝังฟอนต์** เมื่อคุณต้องแปลงไฟล์ EPUB ให้เป็น PDF ที่ดูเป็นมืออาชีพหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา PDF ที่ออกมาดูเหมือนใช้ฟอนต์ระบบเริ่มต้นแทนการพิมพ์ที่สวยงามของ e‑book ดั้งเดิม  
@@ -200,8 +196,3 @@ public class ConvertEpubToPdf {
 - ทดลองค่าขอบกระดาษต่าง ๆ เพื่อให้พอดีกับขนาดกระดาษเป้าหมาย (`set pdf margins` ตามเครื่องพิมพ์)  
 
 อย่าลังเลที่จะแก้ไขโค้ด ทดลองฟอนต์ต่าง ๆ หรือผสานกับฟีเจอร์ Aspose อื่น ๆ เช่น การเข้ารหัส PDF ขอให้สนุกกับการเขียนโค้ดและ PDFs ของคุณมีการพิมพ์ดีไซน์ที่สมบูรณ์แบบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

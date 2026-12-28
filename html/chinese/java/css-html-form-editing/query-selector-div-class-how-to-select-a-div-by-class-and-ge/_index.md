@@ -21,10 +21,6 @@ title: 查询选择器 div 类 – 如何按类选择 div 并获取 Java 中的�
 url: /zh/java/css-html-form-editing/query-selector-div-class-how-to-select-a-div-by-class-and-ge/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # query selector div class – 完整 Java 指南
 
 是否曾经想过在 Java 中**query selector div class**而不抓狂？你并不是唯一的。许多开发者在需要*select element by class*并读取最终的 CSS 值（例如文字颜色）时会卡住。好消息是：使用 Aspose.HTML for Java，整个过程轻而易举。
@@ -240,8 +236,3 @@ for (int i = 0; i < allHighlights.getLength(); i++) {
 掌握**query selector div class**模式后，你在程序化检查或转换 HTML 时将拥有强大能力。无论是构建爬虫、UI 测试工具，还是动态邮件生成器，能够**get element computed style**并**retrieve text color**（或其他属性）都能让你在没有浏览器的情况下实现细粒度控制。
 
 试着运行代码，修改 CSS，观察控制台输出网页实际使用的颜色。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

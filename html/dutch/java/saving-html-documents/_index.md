@@ -7,10 +7,6 @@ weight: 30
 url: /nl/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-documenten opslaan in Aspose.HTML voor Java
 
 ## Invoering
@@ -58,10 +54,3 @@ Leer hoe u een webpagina opslaat als MHTML met Aspose HTML voor Java met deze st
 Leer hoe u SVG-documenten kunt opslaan met Aspose.HTML voor Java met deze eenvoudige stapsgewijze handleiding vol voorbeelden.
 ### [Gegenereerd HTML-resultaat opslaan – Volledige sjabloonverwerkingsgids](./save-generated-html-result-full-template-processing-guide/)
 Leer hoe u het gegenereerde HTML-resultaat kunt opslaan met een volledige sjabloonverwerking, inclusief voorbeeldcode en best practices.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

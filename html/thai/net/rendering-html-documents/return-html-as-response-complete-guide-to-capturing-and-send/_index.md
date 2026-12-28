@@ -50,10 +50,6 @@ title: ส่งคืน HTML เป็นการตอบกลับ – �
 url: /th/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งคืน HTML เป็นการตอบสนอง – คู่มือฉบับสมบูรณ์ในการจับและส่ง HTML ด้วย Aspise.HTML
 
 เคยสงสัยไหมว่า **return HTML as response** จาก endpoint ของ .NET ได้อย่างไรโดยไม่ต้องเขียนไฟล์ชั่วคราวลงดิสก์? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลาย micro‑services หรือฟังก์ชัน serverless คุณอาจต้องการ markup ของ HTML ทันที เพื่อฝังลงในอีเมลหรือสตรีมกลับไปยังเบราว์เซอร์  
@@ -243,8 +239,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [การจัดการข้อมูลและสตรีมใน Aspose.HTML สำหรับ Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: HTML को Markdown में परिवर्तित करें �
 url: /hi/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **HTML को markdown में कैसे बदलें** बिना इनलाइन चित्रों को खोए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके markdown फ़ाइलों में टूटे हुए इमेज लिंक या, और भी बुरा, पूरी तरह से चित्र गायब हो जाते हैं।  
@@ -271,14 +267,8 @@ A: `resource_opts.embed_images = False` सेट करें। कन्व�
 
 ![Convert HTML to Markdown example](/images/convert-html-to-markdown.png "Screenshot showing the conversion result with embedded images")
 
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

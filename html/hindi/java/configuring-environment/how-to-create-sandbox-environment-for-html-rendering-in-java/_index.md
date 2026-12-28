@@ -35,10 +35,6 @@ title: जावा में HTML रेंडरिंग के लिए स
 url: /hi/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create sandbox environment for HTML rendering in Java
 
 यदि आपको वेब पेज रेंडर करने के लिए **sandbox environment** बनाना है, तो यह गाइड आपको बिल्कुल वही दिखाता है। अंत तक आप **viewport का आकार सेट** कर पाएँगे, किसी भी स्थानीय HTML फ़ाइल को लोड कर पाएँगे, और रेंडरिंग प्रक्रिया को अपने एप्लिकेशन के बाकी हिस्सों से अलग रख पाएँगे।
@@ -197,8 +193,3 @@ Rendered image size: 1024×768
 - [Sandbox का उपयोग कैसे करें – User Agent सेट करें और Viewport Size प्राप्त करें](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Aspose sandbox java कैसे बनाएं – पूर्ण गाइड](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [HTML to PDF Java के लिए Sandbox का उपयोग – चरण‑दर‑चरण गाइड](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

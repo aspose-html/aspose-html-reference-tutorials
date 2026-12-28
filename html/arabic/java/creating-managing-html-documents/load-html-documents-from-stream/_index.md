@@ -66,10 +66,6 @@ url: /ar/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستندات HTML من تدفق باستخدام Aspose.HTML للـ Java
 
 ## مقدمة
@@ -173,12 +169,3 @@ The `save()` method writes the HTML document to a specified file name, in this c
 - [تحميل مستندات HTML من URL في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

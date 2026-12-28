@@ -33,10 +33,6 @@ title: Aspose.HTML を使用して Python で HTML をロードする方法
 url: /ja/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLを使用してHTMLをロードする方法
 
 If you need to **how to load html** in a Python application, this guide shows you the exact steps with Aspose.HTML. Whether you are parsing a web page, extracting data, or simply displaying content, you’ll see how to read an HTML file Python can process and how to create an `HTMLDocument` object from it.
@@ -239,8 +235,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML でハンドラを使用する方法 – HTML をロードし ZIP として保存](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [Aspose HTML で JavaScript を有効にする方法 – HTML をロードしてテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

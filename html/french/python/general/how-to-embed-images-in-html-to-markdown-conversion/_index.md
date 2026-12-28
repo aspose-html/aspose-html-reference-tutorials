@@ -43,10 +43,6 @@ title: Comment intégrer des images dans la conversion HTML‑vers‑Markdown
 url: /fr/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des images lors de la conversion HTML‑vers‑Markdown
 
 Vous êtes‑vous déjà demandé **comment intégrer des images** lorsque vous devez transformer une page Web en Markdown propre ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque le Markdown généré contient des liens d'images cassés au lieu des images elles‑mêmes.  
@@ -160,8 +156,6 @@ Ces astuces vous aident à affiner le pipeline de **conversion html vers markdow
 
 Voici le script complet et autonome qui intègre chaque étape abordée. Remplacez `YOUR_DIRECTORY` par le dossier réel où se trouve votre fichier HTML.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -169,8 +163,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML en Markdown avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

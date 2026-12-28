@@ -52,10 +52,6 @@ title: Απόδοση HTML σε PDF σε C# – Πλήρης Οδηγός Βήμ
 url: /el/net/html-extensions-and-conversions/render-html-as-pdf-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML ως PDF σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML ως PDF** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε για ένα έργο .NET; Δεν είστε μόνοι. Σε πολλές εφαρμογές γραμμής επιχειρήσεων θα βρείτε τον εαυτό σας να χρειάζεται να **μετατρέψετε HTML σε PDF C#** για τιμολόγια, αναφορές ή διαφημιστικά φυλλάδια—βασικά κάθε φορά που θέλετε μια εκτυπώσιμη έκδοση μιας ιστοσελίδας.
@@ -302,8 +298,3 @@ namespace HtmlToPdfDemo
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

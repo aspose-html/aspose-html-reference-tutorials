@@ -23,10 +23,6 @@ title: 從 URL 產生 PDF – 完整 C# 指南
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 從 URL – 完整 C# 教學
 
 是否曾經需要 **從 URL 建立 PDF**，卻不確定該選擇哪個函式庫？你並不孤單。許多開發者在想要封存網頁、從線上範本產生發票，或僅僅在網站上提供「下載為 PDF」按鈕時，都會碰到這個問題。
@@ -192,8 +188,3 @@ class CreatePdfFromUrlDemo
 - 使用 **Aspose.PDF** 將不同 URL 產生的多個 PDF 合併成單一報告。
 
 有問題嗎？在下方留言，我們一起討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

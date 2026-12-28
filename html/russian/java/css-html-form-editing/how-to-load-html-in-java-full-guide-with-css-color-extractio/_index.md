@@ -25,10 +25,6 @@ title: Как загрузить HTML в Java – полное руководс
 url: /ru/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML в Java – Полное руководство с извлечением цвета CSS
 
 Когда‑нибудь задавались вопросом **how to load html** в Java‑приложении и затем извлечь стиль, например цвет текста? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно прочитать HTML‑файл, пройтись по DOM и спросить «какой цвет я действительно вижу?», не открывая браузер.  
@@ -187,8 +183,3 @@ A: Конечно. После изменения `firstParagraph.getStyle().setP
 Не стесняйтесь экспериментировать — API достаточно гибок для почти любой задачи статического анализа, которую только можно представить.
 
 **Есть вопросы или интересный кейс?** Оставьте комментарий ниже или откройте issue в репозитории GitHub, где вы храните свои сниппеты. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

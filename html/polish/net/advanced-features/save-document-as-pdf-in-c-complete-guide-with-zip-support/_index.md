@@ -24,10 +24,6 @@ title: Zapisz dokument jako PDF w C# – Kompletny przewodnik z obsługą ZIP
 url: /pl/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz dokument jako pdf w C# – Kompletny przewodnik z obsługą ZIP
 
 Czy kiedykolwiek potrzebowałeś **zapisz dokument jako pdf** z aplikacji C#, ale nie byłeś pewien, które klasy połączyć? Nie jesteś jedyny — programiści ciągle pytają, jak przekształcić dane w pamięci w prawidłowy plik PDF i czasami umieścić ten plik od razu w archiwum ZIP.
@@ -286,8 +282,3 @@ namespace PdfZipDemo
 **Oczekiwany rezultat:**  
 - `output.pdf` zawiera jedną stronę z tekstem powitalnym.  
 - `output.zip` zawiera `Report.pdf`, który pokazuje to samo powitanie, ale
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

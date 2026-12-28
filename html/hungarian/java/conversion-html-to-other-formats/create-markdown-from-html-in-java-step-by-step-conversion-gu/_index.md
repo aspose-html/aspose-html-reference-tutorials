@@ -23,10 +23,6 @@ title: Markdown készítése HTML‑ből Java‑ban – Lépésről‑lépésre 
 url: /hu/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-ből markdown létrehozása Java-ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **HTML-ből markdown létrehozására**, de nem tudtad, hol kezdj hozzá Java-ban? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor web‑tartalmat szeretne betáplálni statikus‑oldal generátorokba vagy dokumentációs folyamatokba. A jó hír? Néhány kódsorral és a megfelelő könyvtárral pillanatok alatt átalakíthatod a HTML-t markdown‑ná.
@@ -190,8 +186,3 @@ Azzal a céllal indultunk, hogy **HTML‑ből markdown‑t hozzunk létre** egy 
 - **További információ az Aspose.HTML‑ről** – a hivatalos dokumentáció (https://docs.aspose.com/html/java/) tartalmaz fejlett beállításokat, például egyedi tagkezelőket és CSS‑tudatos renderelést.
 
 Van kérdésed a **java html → markdown** témában, vagy egy különös HTML‑részlettel akadtál el? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

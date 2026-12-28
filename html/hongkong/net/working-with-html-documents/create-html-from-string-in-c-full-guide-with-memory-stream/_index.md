@@ -21,10 +21,6 @@ title: 在 C# 中從字串建立 HTML – 完整指南（含 Memory Stream）
 url: /zh-hant/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從字串建立 HTML – 完整指南與記憶體串流
 
 有沒有曾經需要 **從字串建立 HTML**，且全部保存在記憶體中而不觸及檔案系統？你並不是唯一遇到這種情況的人。許多開發者在想即時產生動態標記（例如電子郵件範本或 PDF 轉換）時，都會碰到這個障礙，卻不想在磁碟上留下暫存檔。  
@@ -268,8 +264,3 @@ string html = new StreamReader(ms).ReadToEnd();
 此模式足夠彈性，可用於電子郵件範本、PDF 產生，或任何需要即時取得 HTML 標記的情境。接下來，你可以探索將圖片以 Base64 方式嵌入、調整 `HtmlSaveOptions` 以進行最小化，或將字串傳入 Aspose.PDF 進行 PDF 轉換。
 
 對資源處理、編碼或效能有更多疑問嗎？在下方留言吧——祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

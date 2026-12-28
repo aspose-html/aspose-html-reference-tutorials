@@ -26,10 +26,6 @@ title: HTML lekérdezése Java-ban – Képek URL-jeinek kinyerése
 url: /hu/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kérdezzük le a HTML-t Java-ban – Képek URL-jeinek kinyerése
 
 Gondolkodtál már azon, **hogyan kérdezzük le a HTML-t** Java-ban, hogy minden képet kinyerjünk egy oldalról? Nem vagy egyedül – a fejlesztőknek folyamatosan kell HTML fájlokat olvasniuk, képeket kaparniuk, majd valami hasznosat tenniük az URL-ekkel. Ebben a bemutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **kérdezzük le a HTML-t**, hogyan olvassuk be egy HTML fájlt Java stílusban, és hogyan szerezzük meg a képek URL-jeit Java‑ban.
@@ -187,8 +183,3 @@ Ebben az útmutatóban végigvettük, **hogyan kérdezzük le a HTML-t** Java-ba
 Nyugodtan módosítsd a kódot a saját kaparási igényeidhez – legyen szó más attribútumok lekéréséről, `<a>` elemek kezeléséről vagy az URL-ek letöltőbe való betáplálásáról. A minta mindig ugyanaz: betöltés, lekérdezés, bejárás, és akció.
 
 Van kérdésed vagy szeretnél egy izgalmas felhasználási esetet megosztani? Írj egy kommentet alul, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

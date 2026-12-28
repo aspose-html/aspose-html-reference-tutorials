@@ -27,10 +27,6 @@ title: Renderowanie wysokiego DPI w Javie – Tworzenie zrzutów ekranu stron in
 url: /pl/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie w wysokiej rozdzielczości DPI – Tworzenie zrzutów ekranu stron internetowych w Javie
 
 Kiedykolwiek potrzebowałeś **high dpi rendering** dla zrzutu ekranu strony, ale nie wiedziałeś, jak zasymulować wyświetlacz Retina w Javie? Nie jesteś sam. Wielu programistów napotyka problem, gdy wynik wygląda na rozmyty na monitorach o wysokiej rozdzielczości, szczególnie przy konwersji HTML do obrazu w Javie.  
@@ -236,8 +232,3 @@ Omówiliśmy wszystko, co potrzebne do wykonania **high dpi rendering** w Javie 
 Masz więcej pytań? zostaw komentarz, i powodzenia w kodowaniu!
 
 ![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

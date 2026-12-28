@@ -21,10 +21,6 @@ title: JavaでHTMLからタイトルを抽出する – 完全サンドボック
 url: /ja/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLからタイトルを抽出 – 完全サンドボックスガイド
 
 **HTMLからタイトルを抽出**したいことはありませんか？しかし、ページを安全に実行する方法が分からなかったり、リモートファイルを読み込もうとしてスクリプトが完了しないために `NullPointerException` が発生したりした経験はありませんか？
@@ -195,8 +191,3 @@ catch (com.aspose.html.environment.ScriptTimeoutException toe) {
 疑問や問題があればコメントを残すか、Aspose HTML for Java の公式ドキュメントを参照してください。フレームや SVG の取り扱い例も豊富にあります。
 
 Happy coding, and may your titles always be spot‑on!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

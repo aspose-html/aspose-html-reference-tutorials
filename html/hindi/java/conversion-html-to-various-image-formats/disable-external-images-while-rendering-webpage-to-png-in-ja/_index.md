@@ -48,10 +48,6 @@ title: जावा में वेबपेज को PNG में रें�
 url: /hi/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेबपेज को PNG में रेंडर करते समय बाहरी छवियों को अक्षम करें Java में
 
 क्या आपको कभी Java में वेबपेज को PNG में रेंडर करते समय **बाहरी छवियों को अक्षम** करने की आवश्यकता पड़ी है? शायद आप एक थंबनेल सेवा बना रहे हैं जिसे सार्वजनिक इंटरनेट से अलग रहना चाहिए, या आप बस यह सुनिश्चित करना चाहते हैं कि रूपांतरण के दौरान कोई थर्ड‑पार्टी इमेज लीक न हो। किसी भी स्थिति में, आप सही जगह पर आए हैं।
@@ -262,8 +258,3 @@ A: Selenium वास्तविक ब्राउज़र चलाता �
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने का चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [CSS को संपादित करना - Aspose.HTML for Java के साथ उन्नत बाहरी CSS संपादन](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

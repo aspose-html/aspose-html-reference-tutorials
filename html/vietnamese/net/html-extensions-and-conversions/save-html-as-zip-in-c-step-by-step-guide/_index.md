@@ -32,10 +32,6 @@ title: Lưu HTML dưới dạng ZIP trong C# – hướng dẫn từng bước
 url: /vi/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng ZIP trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **lưu HTML dưới dạng ZIP** trong một ứng dụng .NET, hướng dẫn này sẽ trình bày quy trình hoàn chỉnh. Bạn sẽ học cách **tải chuỗi HTML**, triển khai **bộ xử lý tài nguyên tùy chỉnh**, và tạo một tệp ZIP mà không cần ghi các tệp trung gian lên đĩa.
@@ -314,8 +310,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Lưu HTML dưới dạng ZIP – Hướng dẫn C# đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng bộ xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Tạo HTML từ chuỗi trong C# – Hướng dẫn bộ xử lý tài nguyên tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

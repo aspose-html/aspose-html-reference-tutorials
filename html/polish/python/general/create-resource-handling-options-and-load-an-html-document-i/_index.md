@@ -50,10 +50,6 @@ title: Utwórz opcje obsługi zasobów i załaduj dokument HTML w Pythonie
 url: /pl/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create resource handling options and load an HTML document in Python
 
 Jeśli potrzebujesz **create resource handling options** dla importu HTML, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Niezależnie od tego, czy masz do czynienia z niewielką stroną, czy *large HTML page*, która pobiera wiele zewnętrznych zasobów, poniższe kroki pozwolą Ci kontrolować głębokość, unikać odwołań cyklicznych i utrzymać przewidywalne zużycie pamięci.
@@ -225,8 +221,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

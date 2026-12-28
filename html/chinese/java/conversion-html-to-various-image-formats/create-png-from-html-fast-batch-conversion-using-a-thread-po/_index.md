@@ -20,10 +20,6 @@ title: 从HTML创建PNG – 使用线程池进行快速批量转换
 url: /zh/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PNG – 使用线程池的快速批量转换
 
 是否曾经需要**从 HTML 创建 PNG**，但感觉过程异常缓慢？你并非唯一——开发者在需要光栅化数十个页面时常常碰壁。好消息是，只需几行 Java 代码和强大的 Aspose.HTML 库，就可以并行**将 HTML 转换为 PNG**，显著**加快转换速度**并**批量转换 HTML 文件**，而无需编写自定义图像处理引擎。
@@ -225,8 +221,3 @@ Converter.convert(htmlPath, pngPath, options);
 祝编码愉快，愿你的转换总在咖啡变凉之前完成！ 
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

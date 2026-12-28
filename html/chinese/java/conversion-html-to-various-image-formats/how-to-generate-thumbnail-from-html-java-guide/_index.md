@@ -22,10 +22,6 @@ title: 如何从HTML生成缩略图 – Java指南
 url: /zh/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 生成 HTML 缩略图 – 指南
 
 是否曾需要在 Java 中 **生成缩略图** 来自 HTML 页面，却不知从何入手？你并不孤单。无论是为 CMS 构建预览服务，还是为自动化测试需要快速快照，将 HTML 转换为 PNG 缩略图都是常见的痛点。  
@@ -206,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 准备好下一步了吗？尝试不同的 `ImageSaveOptions`（如背景颜色或压缩级别），或将池集成到接受原始 HTML 并即时返回缩略图的 REST 接口中。一旦掌握基础，想象力就是唯一的限制。
 
 祝编码愉快，愿你的缩略图始终清晰锐利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

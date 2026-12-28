@@ -25,10 +25,6 @@ title: Применение стиля шрифта программно — К
 url: /ru/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение стиля шрифта программно – Краткое руководство C#
 
 Когда‑то вам нужно было **применить стиль шрифта** к элементу UI, но вы не знали, с чего начать? Вы не одиноки — большинство разработчиков сталкиваются с этим, когда впервые пробуют динамическое форматирование текста. Хорошая новость? Через несколько минут вы точно будете знать, как изменить внешний вид метки, убрать подчеркивание из текста и задать жирный шрифт программно, не копаясь в бесконечных документах.
@@ -234,8 +230,3 @@ namespace FontStyleDemo
 ---
 
 ![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

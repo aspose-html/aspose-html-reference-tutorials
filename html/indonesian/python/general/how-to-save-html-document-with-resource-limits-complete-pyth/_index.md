@@ -66,10 +66,6 @@ title: Cara Menyimpan Dokumen HTML dengan Batasan Sumber Daya – Panduan Python
 url: /id/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Dokumen HTML – Panduan Python Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyimpan dokumen html** sambil tetap mengontrol ukuran sumber daya yang terhubung? Mungkin Anda telah merayapi situs web yang sangat besar, tetapi HTML yang diekspor menjadi sangat besar karena setiap file CSS dan JavaScript menarik lebih banyak file, dan file tersebut lagi menarik lebih banyak lagi. Singkatnya, Anda memerlukan cara untuk memberi tahu penyimpan, “berhenti menggali setelah beberapa level.”  
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Mengompres HTML dalam C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Simpan Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

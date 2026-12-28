@@ -62,10 +62,6 @@ title: Python에서 Aspose.HTML를 사용하여 중첩 리소스 깊이 제한�
 url: /ko/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 Python에서 사용하여 중첩 리소스 깊이 제한하는 방법
 
 Aspose.HTML으로 HTML을 변환하면서 **중첩 리소스 깊이를 제한**해야 하는 경우, 이 가이드는 Python에서 정확히 수행하는 방법을 보여줍니다. `max_handling_depth` 속성을 제어하면 프레임이나 연결된 스타일시트와 같이 페이지에 깊게 중첩된 리소스가 포함될 때 발생할 수 있는 무한 재귀를 방지할 수 있습니다.
@@ -205,8 +201,3 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 - [Aspose HTML에서 사용자 정의 리소스 핸들러 – 스트림 저장 가이드](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Java용 Aspose.HTML의 메시지 처리 및 네트워킹](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

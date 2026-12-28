@@ -30,10 +30,6 @@ title: Pythonでリソース処理オプションを作成する方法
 url: /ja/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでリソースハンドリングオプションを作成する方法
 
 Markdownエクスポート用に**リソースハンドリングオプションを作成**する必要がある場合、このガイドが完全なソリューションを提供します。**max handling depthの設定方法**を正確に確認でき、ネストされたリソースが所定のレベルで処理を停止します。
@@ -181,8 +177,3 @@ viewer.set_logging(True)  # Enable detailed logs
 - [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#でHTMLをZIPする方法 – カスタムリソースハンドラチュートリアル](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Aspose.HTML for Javaでカスタムスキーマハンドラを作成する方法](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

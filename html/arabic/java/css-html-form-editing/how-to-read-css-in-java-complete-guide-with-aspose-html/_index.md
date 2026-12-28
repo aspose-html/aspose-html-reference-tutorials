@@ -23,10 +23,6 @@ title: كيفية قراءة CSS في جافا – دليل كامل مع Aspose
 url: /ar/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة css في Java – دليل كامل مع Aspose.HTML
 
 هل تساءلت يومًا **how to read css** من مستند HTML أثناء كتابة كود Java؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى القيمة الفعلية التي تم عرضها لخاصية ما—مثل اللون الدقيق لفقرة—بدلاً من نص ورقة الأنماط الخام.  
@@ -195,8 +191,3 @@ Computed color: rgb(255, 102, 0)
 هل أنت مستعد للتحدي التالي؟ جرّب استخراج خصائص أخرى مثل `font-size`، أو جرب عدة محددات لبناء أداة تدقيق أنماط كاملة. يمكنك أيضًا دمج هذا النهج مع توليد PDF، أو التقاط لقطات شاشة، أو اختبار UI تلقائي—أي سيناريو حيث يكون CSS المُعرض *فعليًا* مهمًا.
 
 هل لديك أسئلة أو حالة استخدام مختلفة؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

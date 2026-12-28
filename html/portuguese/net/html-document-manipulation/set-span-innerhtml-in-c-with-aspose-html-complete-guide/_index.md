@@ -45,10 +45,6 @@ title: Definir o innerHTML de span em C# com Aspose.HTML – Guia Completo
 url: /pt/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Defina o innerHTML de span em C# com Aspose.HTML – Guia Completo
 
 Já se perguntou como **definir o innerHTML de um span** enquanto cria HTML dinamicamente em C#? Talvez você esteja gerando um relatório, um modelo de e‑mail ou um trecho rápido de UI e precise que o texto apareça em negrito e itálico. A boa notícia? Com Aspose.HTML você pode fazer isso em apenas algumas linhas—sem precisar de concatenação de strings complicada.
@@ -255,7 +251,6 @@ Tem mais perguntas sobre Aspose.HTML ou manipulação de HTML em .NET? Deixe um 
 
 ![Exemplo de set span innerHTML em C# Aspose.HTML](set-span-innerhtml.png "Exemplo de set span innerHTML em C# Aspose.HTML")
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -263,8 +258,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Anexar Elemento ao Body com Aspose.HTML para Java usando um Observador de Mutação DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Como Adicionar CSS – CSS Inline a Documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Como Editar HTML Usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

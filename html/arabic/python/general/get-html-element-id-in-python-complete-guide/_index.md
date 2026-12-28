@@ -56,10 +56,6 @@ title: الحصول على معرف عنصر HTML في بايثون – دليل
 url: /ar/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على معرف عنصر HTML في بايثون – دليل كامل
 
 هل احتجت يومًا إلى **الحصول على معرف عنصر HTML في بايثون** لكن لم تكن متأكدًا من كيفية تحميل البايتات الخام كمستند؟ في هذا الدرس سنوضح لك كيفية **تحويل البايتات إلى HTML**، **استرجاع العنصر حسب المعرف**، و**عرض عنصر HTML** باستخدام مكتبة Aspose.HTML.  
@@ -245,8 +241,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [إضافة عنصر إلى الجسم باستخدام Aspose.HTML للـ Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

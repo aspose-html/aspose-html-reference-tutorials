@@ -23,10 +23,6 @@ title: JavaでJavaScriptからHTMLを生成する – 完全ステップバイ�
 url: /ja/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript から HTML を生成 – 完全ステップバイステップガイド
 
 純粋な Java 環境内で **generate HTML from JavaScript** が必要になったことはありませんか？ヘッドレススクレイパーや PDF ジェネレータを作成している、あるいはブラウザを開かずにスニペットをテストしたい、というケースかもしれません。このチュートリアルでは、Aspose.HTML for Java を使用して非同期スクリプトを実行し、JSON を取得し、そして **save HTML document Java** スタイルで保存する方法をステップバイステップで解説します。  
@@ -243,8 +239,3 @@ Error: <error message>
 - このフローをウェブサービスに組み込み、事前レンダリングされた HTML スナップショットを返す。
 
 ぜひ試してみて、タイムアウトを調整したり、API エンドポイントを差し替えたり、CSS を追加したりしてみてください。可能性は想像力次第です。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

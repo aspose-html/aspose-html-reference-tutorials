@@ -23,10 +23,6 @@ title: Comment enregistrer du HTML et écrire du HTML dans un fichier avec C#
 url: /fr/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment enregistrer du html et écrire du html dans un fichier avec C#
 
 Vous vous êtes déjà demandé **comment enregistrer du html** à partir d’une chaîne ou d’un objet DOM sans perdre patience ? Vous n’êtes pas le seul. Dans de nombreux projets de bureau ou côté serveur, nous devons persister un document HTML, éventuellement le modifier, puis le transmettre à un autre système. Bonne nouvelle ? Le fragment ci‑dessous montre une méthode propre et réutilisable pour **écrire du html dans un fichier**, et il vous guide même pour transformer ce même balisage en PDF.
@@ -241,8 +237,3 @@ Ensuite, vous pourriez explorer :
 Essayez-les, et vous disposerez d’une base solide pour tout flux d’automatisation de documents. Des questions ou un cas particulier difficile ? Laissez un commentaire—bon codage !  
 
 ![illustration comment enregistrer du html](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

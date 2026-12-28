@@ -54,10 +54,6 @@ title: Δημιουργία εγγράφου SVG – Οδηγός βήμα‑π�
 url: /el/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου SVG – Οδηγός Βήμα‑βήμα για Αρχάριους
 
 Έχετε αναρωτηθεί ποτέ πώς να **create SVG document** χωρίς να ανοίξετε έναν επεξεργαστή γραφικών; Δεν είστε ο μόνος. Είτε χρειάζεστε ένα μικρό εικονίδιο για μια ιστοσελίδα είτε ένα δυναμικό διάγραμμα που δημιουργείται επί τόπου, η δυνατότητα **create SVG document** προγραμματιστικά εξοικονομεί χρόνο και διατηρεί όλα υπό έλεγχο εκδόσεων.
@@ -280,8 +276,3 @@ def pretty_save(svg_doc, path):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

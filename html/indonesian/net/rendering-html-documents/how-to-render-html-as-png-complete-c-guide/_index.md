@@ -24,10 +24,6 @@ title: Cara Mengubah HTML menjadi PNG – Panduan Lengkap C#
 url: /id/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render HTML as PNG – Complete C# Guide
 
 Pernah bertanya-tanya **bagaimana cara merender HTML** langsung ke file gambar tanpa harus mengatur mesin peramban sendiri? Anda tidak sendirian. Banyak pengembang perlu **menyimpan HTML sebagai PNG** untuk laporan, thumbnail, atau pratinjau email, dan trik screenshot biasa tidak cukup untuk otomatisasi.  
@@ -211,8 +207,3 @@ Sekarang Anda dapat **menyimpan HTML sebagai PNG**, **mengonversi HTML ke gambar
 Langkah selanjutnya? Coba render ukuran halaman yang berbeda, bereksperimen dengan output JPEG, atau integrasikan logika ini ke dalam API ASP .NET sehingga layanan web Anda dapat mengembalikan pratinjau gambar secara langsung. Kemungkinannya tak terbatas, dan kode yang baru Anda pelajari dapat diskalakan dengan mudah.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

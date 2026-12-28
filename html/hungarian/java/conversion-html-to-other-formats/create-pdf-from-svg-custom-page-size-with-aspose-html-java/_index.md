@@ -24,10 +24,6 @@ title: PDF létrehozása SVG‑ből – Egyedi oldalméret az Aspose.HTML (Java)
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása SVG-ből – Egyedi oldalméret az Aspose.HTML (Java) segítségével
 
 Szükséged van **PDF létrehozására SVG-ből**, és arra, hogy pontosan szabályozd minden oldal méretét? Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, hogyan **konvertálhatod az SVG-t** PDF-be, miközben egy *egyedi PDF oldalméretet* és margókat adsz meg.  
@@ -172,8 +168,3 @@ Mindent áttekintettünk, ami ahhoz kell, hogy **PDF‑t hozz létre SVG‑ből*
 Innen már kísérletezhetsz különböző oldalméretekkel, betűtípusok beágyazásával, vagy több SVG egyesítésével többoldalas dokumentummá. Az Aspose.HTML rugalmassága miatt ezek a feladatok gyerekjátékok.
 
 További kérdéseid vannak a **how to convert svg** fájlokkal kapcsolatban, vagy szeretnél *custom pdf page size* trükköket felfedezni tájolásos elrendezésekhez? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

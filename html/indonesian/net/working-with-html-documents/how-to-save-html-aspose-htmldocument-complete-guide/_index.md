@@ -23,10 +23,6 @@ title: Cara Menyimpan HTML – Panduan Lengkap Aspose HTMLDocument
 url: /id/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML – Panduan Lengkap Aspose HTMLDocument
 
 Pernah bertanya‑tanya **bagaimana cara menyimpan html** dari situs yang sedang berjalan tanpa harus menyalin sumber secara manual? Anda bukan satu‑satunya—para pengembang sering perlu mengarsipkan sebuah halaman, menyematkannya dalam email, atau mengirimkannya ke layanan lain. Pada tutorial ini kami akan membahas solusi bersih end‑to‑end yang **memuat html dari url**, menggunakan **custom resource handler**, dan akhirnya **menangkap aset halaman web** ke dalam memory stream.
@@ -305,8 +301,3 @@ Jalankan program, dan Anda akan melihat bagian awal HTML yang ditangkap tercetak
 ## Kesimpulan
 
 Anda kini memiliki pola yang solid dan siap produksi untuk **bagaimana cara menyimpan html** secara efisien, lengkap dengan handler khusus, penangkapan aset, dan kemampuan memperluas ke format lain. Selamat mencoba!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

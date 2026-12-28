@@ -32,10 +32,6 @@ title: 姓と名の列がある動的HTMLテーブルへのデータバインド
 url: /ja/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 動的HTMLテーブルに名前（姓と名）列をバインドする方法
 
 レコードが追加されるたびに拡張されるテーブルに **データをバインドする方法** が必要な場合、このガイドでは完全なソリューションを示します。動的HTMLテーブルの生成方法、テーブル行の埋め込み方法、そして繰り返しのマークアップを書かずに各人物の名と姓を表示する方法が分かります。
@@ -314,8 +310,3 @@ if (items.length === 0) {
 - [Aspose.HTML for Java で CSS を追加する方法 – HTML ドキュメントへのインライン CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose HTML で JavaScript を有効化する方法 – HTML の読み込みとテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

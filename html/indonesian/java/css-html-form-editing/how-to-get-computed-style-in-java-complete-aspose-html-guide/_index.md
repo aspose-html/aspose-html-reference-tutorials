@@ -24,10 +24,6 @@ title: Cara Mendapatkan Computed Style di Java – Panduan Lengkap Aspose.HTML
 url: /id/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Computed Style di Java – Panduan Lengkap Aspose.HTML
 
 Pernah bertanya-tanya **how to get computed style** untuk sebuah node DOM ketika Anda bekerja dengan Java? Mungkin Anda sedang membuat generator PDF, web‑scraper, atau hanya perlu memvalidasi tampilan akhir sebuah halaman—apapun kasusnya, Anda akan membutuhkan nilai CSS yang tepat setelah cascade dijalankan.  
@@ -243,8 +239,3 @@ Selanjutnya, Anda mungkin ingin mengeksplor:
 - Menggabungkan Aspose.HTML dengan konversi PDF untuk menyematkan konten ber‑style langsung ke PDF.
 
 Cobalah, ubah selector, ambil properti yang berbeda, dan lihat bagaimana nilai computed menyesuaikan. Selamat coding, dan silakan tinggalkan komentar jika Anda menemui kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

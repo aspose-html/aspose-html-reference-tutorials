@@ -21,10 +21,6 @@ title: Cara Menyimpan HTML dengan Aspose.Html – Panduan Langkah demi Langkah
 url: /id/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML dengan Aspose.Html – Panduan Langkah‑demi‑Langkah
 
 Pernah bertanya-tanya **cara menyimpan html** dari aplikasi C# tanpa membuat pusing? Anda bukan satu-satunya. Banyak pengembang perlu menghasilkan halaman secara dinamis—mungkin faktur, laporan, atau templat email dinamis—dan kemudian menulis halaman tersebut ke disk. Kabar baiknya, Aspose.Html membuat seluruh proses ini terasa sangat mudah.
@@ -228,8 +224,3 @@ Siap bereksperimen? Coba ubah markup untuk menyertakan blok CSS, atau sesuaikan 
 Jika Anda menemukan panduan ini berguna, beri jempol, bagikan dengan rekan kerja, atau tinggalkan komentar dengan variasi Anda sendiri. Selamat coding!
 
 ![Diagram yang menunjukkan alur dari string HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (cara menyimpan html)](image-placeholder.png "diagram alur cara menyimpan html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# ile zip dosyası oluşturma – Bellekte HTML sıkıştırma için ad�
 url: /tr/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zip dosyası oluşturma C# – HTML Sıkıştırma Tam Kılavuzu
 
 Uygulamanızdan **HTML'i zip dosyasına** nasıl sıkıştıracağınızı hiç merak ettiniz mi? Dosya sistemine dokunmadan? Yalnız değilsiniz. Birçok geliştirici, web raporları, e‑posta ekleri veya geçici depolama için **create zip file C#** tarzı bir çözüm ihtiyacı duyuyor ve geleneksel “diskte kaydet → ziple” yöntemi hantal geliyor.  
@@ -327,8 +323,3 @@ Hepsi bu—geçici klasörler, harici zip araçları yok ve adlandırma ile sık
 - **Handler'ı genişleterek** HTML dışındaki ek dosyalar (ör. JSON manifest) da arşive ekleyin.  
 
 Deneyin: HTML'i değiştirin,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

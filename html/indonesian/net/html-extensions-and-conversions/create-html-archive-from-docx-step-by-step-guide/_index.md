@@ -22,10 +22,6 @@ title: Buat arsip HTML dari DOCX – Panduan Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Arsip HTML dari DOCX – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **create HTML archive from DOCX** tetapi tidak yakin bagaimana menggabungkan file hasil menjadi satu paket? Anda bukan satu-satunya. Baik Anda membangun fitur pratinjau web atau mengekspor dokumen untuk penggunaan offline, mengubah file Word menjadi HTML ZIP yang berdiri sendiri adalah kebutuhan yang umum.  
@@ -182,8 +178,3 @@ Kami baru saja membahas proses lengkap untuk **create HTML archive from DOCX** d
 Sekarang Anda dapat menyematkan potongan kode ini ke dalam aplikasi yang lebih besar—web API, layanan latar belakang, atau bahkan alat desktop. Selanjutnya, coba bereksperimen dengan CSS khusus, menyematkan font, atau menambahkan manifest JSON untuk integrasi yang lebih kaya.  
 
 Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

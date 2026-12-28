@@ -49,10 +49,6 @@ title: كيفية تحويل مستند HTML إلى PDF في بايثون باس
 url: /ar/python/general/how-to-convert-html-document-to-pdf-in-python-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل مستند HTML إلى PDF في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **تحويل مستند HTML إلى PDF** على خلفية بايثون، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعلم كيفية **حفظ HTML كملف PDF باستخدام بايثون**، التعامل مع الملفات المحلية، والتحقق من النتيجة المُولَّدة.
@@ -236,8 +232,3 @@ pdf_options.jpeg_quality = 80  # quality range: 0‑100
 
 - [تحويل html إلى pdf بايثون – تحويل html كبير إلى pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
 - [كيفية استخدام المحول – تحويل HTML إلى PDF/A في بايثون](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

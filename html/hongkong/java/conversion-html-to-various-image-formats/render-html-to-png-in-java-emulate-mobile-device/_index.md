@@ -22,10 +22,6 @@ title: 在 Java 中將 HTML 渲染為 PNG – 模擬行動裝置
 url: /zh-hant/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-emulate-mobile-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 HTML 渲染為 PNG – 模擬行動裝置
 
 Ever needed to **render HTML to PNG** but weren't sure how to get a true mobile look? You're not the only one. In many testing pipelines we have to snapshot a page exactly as it would appear on a phone, and doing it programmatically saves hours of manual effort.  
@@ -173,8 +169,3 @@ public class SandboxRendering {
         sandbox.setViewportHeight(667);
         sandbox
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: HTML mentése PDF-ként Pythonban az Aspose használatával
 url: /hu/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t PDF-ként Pythonban az Aspose segítségével
 
 Ha gyorsan **save HTML as PDF**-t szeretne menteni, az Aspose.HTML for Python egy tiszta, egy‑soros API-t biztosít. Akár jelentéskészítő szolgáltatást épít, akár weboldalakat szeretne archiválni, ez az útmutató pontosan megmutatja, hogyan konvertálja a HTML-t PDF-re Python‑stílusban, és hogyan kezeljen nagy dokumentumokat memóriahiány nélkül.
@@ -263,8 +259,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

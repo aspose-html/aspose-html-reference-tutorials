@@ -19,10 +19,6 @@ title: 如何在 Java 中將 HTML 轉換為 PDF – 完整指南
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 HTML 轉換為 PDF – 完整指南
 
 有沒有想過 **如何將 html 轉換為 pdf**，卻不想在無盡的論壇貼文中搜尋？你並不孤單。大多數開發者在需要可靠的方式將網頁轉成可列印的 PDF 時，都會卡住，尤其是當他們還想 **add page numbers pdf** 並保持版面不變時。
@@ -170,8 +166,3 @@ HTMLDocument htmlDoc = new HTMLDocument(rawHtml);
 試著跑跑程式碼，調整頁首/頁腳的 HTML，並嘗試不同的頁面尺寸。玩得越多，你對 Java PDF 產生的熟悉度就會越高。
 
 如果在實作過程中遇到問題，或有其他功能想法，歡迎在下方留言討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Aspose.HTML के साथ वेबपेज को ZIP के रू�
 url: /hi/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ वेबपेज को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल
 
 ऑफ़लाइन आर्काइविंग, ऑटोमेटेड टेस्टिंग, या सिर्फ साइट का स्नैपशॉट शिप करने के लिए **वेबपेज को ज़िप के रूप में सहेजना** है? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम **URL को ज़िप में बदलना**, **HTML को ज़िप में एक्सपोर्ट करना**, और यहाँ तक कि **वेबपेज को ज़िप के रूप में डाउनलोड करना** कैसे किया जाए, यह कई साफ़ C# लाइनों के साथ दिखाएंगे।
@@ -211,8 +207,3 @@ Console.WriteLine("✅ Webpage saved as ZIP! Check 'result.zip' in your project 
 
 - **`ZipHandler` को री‑यूज़ करें** जब आप बैच में कई पेज प्रोसेस कर रहे हों; प्रत्येक रन के बीच बेसिक `MemoryStream` को रीसेट कर दें।  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

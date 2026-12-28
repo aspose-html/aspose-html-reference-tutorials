@@ -28,10 +28,6 @@ title: 如何在 Aspose HTML for Python 中启用流式传输 – 完整指南
 url: /zh/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML for Python 中启用流式处理 – 完整指南
 
 是否曾想过 **如何在处理大型 HTML 文件时启用流式处理**？在许多实际项目中，一旦尝试加载或保存庞大的页面，就会触及内存限制，这时流式处理就能拯救局面。
@@ -159,8 +155,3 @@ save_opts.resource_handling_options = resource_opts
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

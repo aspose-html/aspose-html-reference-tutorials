@@ -50,10 +50,6 @@ title: เปลี่ยนข้อความขององค์ประ�
 url: /th/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนข้อความขององค์ประกอบใน HTML ด้วย Python – คู่มือขั้นตอน‑โดย‑ขั้นตอน
 
 หากคุณต้องการ **เปลี่ยนข้อความขององค์ประกอบ** ในเอกสาร HTML คู่มือนี้จะแสดงให้คุณเห็นวิธีทำด้วย Python อย่างแม่นยำ ไม่ว่าจะเป็นการแก้ไขแท็ก `<title>` ที่ล้าสมัยหรืออัปเดตองค์ประกอบอื่น ๆ คุณจะได้เรียนรู้วิธี **โหลดไฟล์ HTML**, แก้ไขข้อความ, และ **อัปเดตหัวเรื่อง HTML** (หรือองค์ประกอบใดก็ได้) อย่างปลอดภัย
@@ -221,8 +217,3 @@ doc.write(destination, encoding="utf-8")
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

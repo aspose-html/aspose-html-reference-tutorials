@@ -42,10 +42,6 @@ title: 'บทแนะนำ htmlsaveoptions: การบันทึกแล
 url: /th/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions tutorial – การบันทึกและส่งออก HTML แบบสตรีม
 
 เคยสงสัยไหมว่าจะใช้ **htmlsaveoptions tutorial** ผ่านไฟล์ HTML ขนาดใหญ่โดยไม่ทำให้หน่วยความจำพุ่งสูง? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ เมื่อคุณต้องการส่งออก HTML แบบสตรีม คำสั่ง `save()` ปกติอาจทำให้ระบบอัดอั้นกับหน้าเว็บขนาดหลายกิกะไบต์  
@@ -243,8 +239,3 @@ python stream_save_example.py
 - [บันทึก HTML เป็น ZIP – คู่มือ C# ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [วิธีการบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

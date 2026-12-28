@@ -22,10 +22,6 @@ title: C# में ZipArchive का उपयोग कैसे करें 
 url: /hi/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में ZipArchive का उपयोग कैसे करें – HTML को ZIP के रूप में सहेजें
 
 क्या आपने कभी सोचा है कि जब आपको एक HTML पेज को इमेजेज, CSS, और फ़ॉन्ट्स के साथ शिप करना हो तो C# में ZipArchive का उपयोग कैसे किया जाए? आप अकेले नहीं हैं। कई web‑to‑desktop परिदृश्यों में पूरे पेज को ले जाने का सबसे आसान तरीका सब कुछ एक ZIP फ़ाइल में पैक करना है।  
@@ -247,8 +243,3 @@ class Program
 अब आप इस पैटर्न को web‑to‑desktop एक्सपोर्टर्स, ऑफ़लाइन डॉक्यूमेंटेशन जेनरेटर्स, या किसी भी परिदृश्य में एकीकृत कर सकते हैं जहाँ HTML पेज को उसके एसेट्स के साथ बंडल करना आवश्यक है।  
 
 और आगे बढ़ना चाहते हैं? कई HTML पेजों को एक ही आर्काइव में कॉम्प्रेस करने की कोशिश करें, या एक मैनिफेस्ट फ़ाइल जोड़ें जो सभी एंट्रीज़ की सूची देती हो। आप एन्क्रिप्शन का भी अन्वेषण कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

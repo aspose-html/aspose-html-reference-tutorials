@@ -24,10 +24,6 @@ title: Konwertuj HTML na PDF – Niestandardowy rozmiar strony i marginesy w Jav
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja HTML do PDF – Niestandardowy Rozmiar Strony i Marginesy w Javie
 
 Kiedykolwiek potrzebowałeś **konwertować HTML do PDF** i zastanawiałeś się, jak kontrolować wymiary strony? W tym tutorialu przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które pokazuje, jak **konwertować HTML do PDF** z *niestandardowym rozmiarem strony PDF*, jak **ustawiać marginesy PDF**, a nawet jak **ustawiać szerokość strony PDF** przy użyciu Aspose.HTML for Java.  
@@ -233,8 +229,3 @@ public class PdfConversionAdvanced {
 ```
 
 Uruchomienie tego programu generuje `output.pdf` o dokładnych wymiarach i marginesach, które określiłeś, dając Ci
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Lấy Computed Style trong Java – Trích xuất màu nền từ HTML
 url: /vi/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Computed Style Java – Trích xuất màu nền từ HTML
 
 Bạn đã bao giờ cần **get computed style java** cho một phần tử cụ thể nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cố gắng đọc các giá trị CSS cuối cùng mà trình duyệt sẽ áp dụng. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải tài liệu HTML java, xác định phần tử mục tiêu, và sử dụng Aspose.HTML để lấy computed style, bao gồm cả màu nền khó nắm bắt.
@@ -219,8 +215,3 @@ Bây giờ bạn đã nắm vững nền tảng, hãy mở rộng ví dụ:
 - Kết hợp với Selenium để thực hiện kiểm thử UI end‑to‑end, nơi bạn xác minh các thuộc tính trực quan.
 
 Giới hạn chỉ là trí tưởng tượng, và mẫu vẫn giữ nguyên: load, locate, compute, extract. Chúc bạn lập trình vui vẻ, và hy vọng CSS luôn giải quyết đúng như bạn mong đợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

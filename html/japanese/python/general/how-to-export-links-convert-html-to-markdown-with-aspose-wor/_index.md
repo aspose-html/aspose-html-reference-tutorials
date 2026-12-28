@@ -53,10 +53,6 @@ title: リンクのエクスポート方法：Aspose.WordsでHTMLをMarkdownに�
 url: /ja/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リンクのエクスポート方法：Aspose.WordsでHTMLをMarkdownに変換
 
 HTMLページからカスタムパーサーを書かずに **リンクをエクスポートする方法** を考えたことはありませんか？ あなただけではありません。多くの開発者がウェブコンテンツをクリーンなMarkdownに変換したいと考えていますが、必要なのはハイパーリンクと段落テキストだけで、他は不要です。このチュートリアルでは、Aspose.Words for Python を使用してまさにそれを実演します。最後まで読むと、**html to markdown** 変換、**extract links from html** の方法、そして **convert document to markdown** の全体的なワークフローが分かります。
@@ -276,8 +272,3 @@ Aspose.Words でHTMLを読み込み、`MarkdownSaveOptions` を設定して `LIN
 - [Aspose.HTML for JavaでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTMLを使用した.NETでHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [MarkdownをHTMLに変換（Java） - Aspose.HTMLで変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

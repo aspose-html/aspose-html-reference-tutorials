@@ -46,10 +46,6 @@ title: Aspose.HTML का उपयोग करके C# में HTML को 
 url: /hi/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ C# में HTML को PNG में रेंडर कैसे करें
 
 यदि आपको .NET एप्लिकेशन में **HTML को PNG में रेंडर** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, प्रोडक्शन‑रेडी समाधान दिखाता है। आप देखेंगे कि **HTML को इमेज में कन्वर्ट** कैसे किया जाता है जबकि एंटीएलियासिंग, टेक्स्ट हिन्टिंग, और वेब‑फ़ॉन्ट स्टाइल्स को नियंत्रित किया जाता है। गाइड आपको हर आवश्यक चरण के माध्यम से ले जाता है, बताता है कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है, और एक तैयार‑चलाने‑योग्य कोड नमूना प्रदान करता है।
@@ -268,7 +264,6 @@ imageOptions.Resolution = 300; // DPI
 
 ![HTML को PNG में रेंडर करने की कार्यप्रणाली](/images/render-html-to-png-workflow.png "Aspose.HTML का उपयोग करके HTML को PNG में रेंडर करने की कार्यप्रणाली दिखाने वाला आरेख")
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
@@ -276,8 +271,3 @@ imageOptions.Resolution = 300; // DPI
 - [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML के साथ .NET में HTML को PNG के रूप में रेंडर करें](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [HTML से इमेज ट्यूटोरियल – C# में HTML को PNG में रेंडर करें](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Μετατροπή HTML σε PNG – Οδηγός Μαζικής Εξαγ
 url: /el/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή html σε png – Πλήρης Java Batch Export Tutorial
 
 Κάποτε χρειάστηκε να **μετατρέψετε html σε png** αλλά είχατε μόνο λίγα αρχεία και δεν είχατε χρόνο να τα τρέξετε ένα‑με‑ένα; Δεν είστε οι μόνοι. Σε πολλά pipelines αυτοματοποίησης—π.χ. δημιουργούς τιμολογίων, δημιουργούς μικρογραφιών ή στιγμιότυπα στατικών ιστοσελίδων—οι προγραμματιστές πρέπει να **μετατρέψουν πολλαπλά html αρχεία** σε μία ενέργεια. Τα καλά νέα; Με το Aspose.HTML for Java μπορείτε να δημιουργήσετε μια *παράλληλη ομάδα επεξεργασίας νήματος* και να **ορίσετε την ανάλυση εικόνας dpi** για κάθε εργασία, χωρίς να φύγετε από το IDE σας.
@@ -297,8 +293,3 @@ ConversionBatch batch = new ConversionBatch(Runtime.getRuntime().availableProces
 
 **Ε: Η ομάδα νημάτων σέβεται το hyper‑threading;**  
 Α: Από προεπιλογή, το μέγεθος της ομάδας ισούται με `Runtime.getRuntime().availableProcessors()`. Αυτό περιλαμβάνει λογικούς πυρήνες, οπότε το hyper‑threading αξιοποιείται αυτόματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

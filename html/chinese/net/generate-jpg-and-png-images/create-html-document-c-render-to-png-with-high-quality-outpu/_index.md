@@ -22,10 +22,6 @@ title: 使用 C# 创建 HTML 文档 – 渲染为高质量 PNG
 url: /zh/net/generate-jpg-and-png-images/create-html-document-c-render-to-png-with-high-quality-outpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 C# – 高质量输出渲染为 PNG
 
 是否曾经需要**create HTML document C#**并立即获得像素完美的 PNG？你并不孤单——构建电子邮件预览、报告缩略图或 PDF‑first 流程的开发者经常会遇到这个难题。好消息是，使用 Aspose.HTML 只需几行代码即可将 HTML 转换为图像，并且每次都能得到**high quality PNG**。
@@ -219,8 +215,3 @@ class Program
 ---
 
 *祝编码愉快！如果遇到任何问题，请在下方留言，我们一起排查。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

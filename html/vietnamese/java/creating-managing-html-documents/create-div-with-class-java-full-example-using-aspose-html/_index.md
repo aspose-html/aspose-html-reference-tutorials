@@ -45,10 +45,6 @@ title: Tạo div với lớp java – Ví dụ đầy đủ sử dụng Aspose.H
 url: /vi/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo div với class java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create div with class java** mà không phải vật lộn với việc nối chuỗi? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một thẻ dashboard, một widget có thể tái sử dụng, hay chỉ đang thử nghiệm việc tạo HTML, Fluent API từ Aspose.HTML khiến công việc trở nên nhẹ nhàng như đi dạo trong công viên.
@@ -286,8 +282,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

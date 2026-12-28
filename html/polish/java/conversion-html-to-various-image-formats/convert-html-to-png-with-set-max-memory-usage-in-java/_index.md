@@ -24,10 +24,6 @@ title: konwertuj HTML na PNG z ustawionym maksymalnym zużyciem pamięci w Javie
 url: /pl/java/conversion-html-to-various-image-formats/convert-html-to-png-with-set-max-memory-usage-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konwertuj html do png z ustawionym maksymalnym zużyciem pamięci w Javie
 
 Czy kiedykolwiek potrzebowałeś **convert html to png** ale obawiałeś się, że ogromna strona pochłonie całą Twoją pamięć RAM? Nie jesteś sam. Wielu programistów Java napotyka problem przy renderowaniu dużych plików HTML, ponieważ domyślna konwersja próbuje przydzielić pamięć bez ograniczeń, co często prowadzi do `OutOfMemoryError`.  
@@ -220,8 +216,3 @@ Kolejne kroki mogą obejmować:
 - Badanie eksportu PDF w Aspose.HTML dla sytuacji, gdy potrzebne są zarówno wersje PNG, jak i PDF tej samej strony.  
 
 Wypróbuj to, dostosuj limit pamięci i daj nam znać, jak działa w Twoim środowisku. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

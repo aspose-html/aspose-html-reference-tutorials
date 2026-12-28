@@ -52,10 +52,6 @@ title: ดึงองค์ประกอบตาม id ใน Python – ค
 url: /th/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงองค์ประกอบโดย id ใน Python – คู่มือการจัดการ HTML อย่างสมบูรณ์
 
 เคยต้อง **get element by id** จากหน้า HTML ขณะเขียนสคริปต์ Python อย่างรวดเร็วหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกันเมื่อต้องครอว์ลเว็บไซต์หรือปรับแต่งรายงานในเครื่อง ข่าวดีคือ ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถอ่านข้อความขององค์ประกอบ เปลี่ยนสีพื้นหลัง และแม้กระทั่งตั้งค่าแอตทริบิวต์ใหม่ได้ทั้งหมดโดยไม่ต้องออกจากโปรแกรมแก้ไขของคุณ
@@ -279,8 +275,3 @@ if __name__ == "__main__":
 - [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [วิธี Query HTML ใน Java – คู่มือฉบับสมบูรณ์](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

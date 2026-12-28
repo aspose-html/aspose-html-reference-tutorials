@@ -37,10 +37,6 @@ title: Wczytaj HTML z pliku w Pythonie – przewodnik krok po kroku
 url: /pl/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie HTML z pliku w Pythonie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **load html from file in Python**, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak **read html file using python**, ładować HTML z URL oraz **create htmldocument from string**, aby móc obsługiwać dowolne źródło treści HTML.
@@ -203,8 +199,3 @@ Teraz wiesz, jak **load html from file in Python** przy użyciu klasy `HTMLDocum
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

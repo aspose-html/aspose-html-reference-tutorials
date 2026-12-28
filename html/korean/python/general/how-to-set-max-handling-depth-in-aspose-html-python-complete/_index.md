@@ -56,10 +56,6 @@ title: Aspose.HTML Python에서 max_handling_depth 설정 방법 – 완전 가�
 url: /ko/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Python에서 max_handling_depth 설정 방법 – 완전 가이드
 
 대용량 HTML 파일을 Aspose.HTML을 사용해 Python에서 로드할 때 **max_handling_depth** 를 어떻게 설정해야 할지 궁금하셨나요? 당신만 그런 것이 아닙니다. 큰 페이지는 무한히 중첩된 iframe, 스타일 임포트, 스크립트‑생성 조각 등 깊게 중첩된 리소스를 포함할 수 있어 파서가 영원히 돌아가거나 메모리를 과도하게 사용할 수 있습니다.
@@ -259,17 +255,10 @@ Depth limit applied: 3
 
 행복한 코딩 되시고, HTML 처리 속도와 안전성을 유지하시길 바랍니다!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/english/java/message-handling-networking/)
 - [Aspose.HTML for Java에서 핸들러 추가 방법](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

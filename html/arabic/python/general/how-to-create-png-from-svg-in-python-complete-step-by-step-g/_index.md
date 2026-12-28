@@ -52,10 +52,6 @@ title: كيفية إنشاء PNG من SVG في بايثون – دليل خطو�
 url: /ar/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PNG من SVG في بايثون – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **إنشاء PNG من SVG** بسرعة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام بايثون. سواءً كنت تبني خدمة ويب تُقدم صورًا مصغرة أو تُعد أصولًا لتطبيق هاتف محمول، ستتعلم **تحويل SVG إلى PNG** في بضع أسطر من الشيفرة فقط.
@@ -244,8 +240,3 @@ Format: PNG, Size: (1500, 1500), Mode: RGBA
 - [svg to png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [إنشاء PNG من SVG في Java – دليل خطوة بخطوة كامل](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man kör skript i Java – Komplett guide för att köra JavaScript o
 url: /sv/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör skript i Java – Komplett guide för att exekvera JavaScript & extrahera data
 
 Har du någonsin undrat **hur man kör skript** som finns i en HTML-fil från ett vanligt Java‑program? Kanske har du skrapat en sida, men den data du behöver visas först efter att sidans JavaScript har körts. Det är ett vanligt problem, särskilt när man hanterar dynamiska webbplatser.  
@@ -248,8 +244,3 @@ Vill du gå längre? Prova:
 - Kombinera detta tillvägagångssätt med Selenium för visuell validering.
 
 Ge det ett försök, justera HTML‑koden, och se hur flexibel lösningen verkligen är. Om du stöter på problem, lämna en kommentar nedan – lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

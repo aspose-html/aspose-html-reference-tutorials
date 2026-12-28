@@ -43,10 +43,6 @@ title: كيفية استخراج SVG من HTML باستخدام بايثون –
 url: /ar/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج SVG من HTML باستخدام بايثون – دليل شامل
 
 هل تساءلت يومًا **كيف تستخرج SVG** من صفحة HTML فوضوية دون أن تفقد أعصابك؟ لست وحدك. سواءً كنت تبني أداة تجريف ويب، أو خط أنابيب تصميم، أو تحتاج فقط إلى تصدير أيقونات دفعةً، فإن معرفة **كيف تستخرج SVG** هي حيلة مفيدة توفر الوقت والجهد.
@@ -266,8 +262,3 @@ print("\n✅ Extraction complete. Check the", OUTPUT_DIR, "folder for your SVGs.
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

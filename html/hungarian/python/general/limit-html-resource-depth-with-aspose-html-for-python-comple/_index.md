@@ -58,10 +58,6 @@ title: Az HTML erőforrás mélységének korlátozása az Aspose.HTML for Pytho
 url: /hu/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML erőforrás mélység korlátozása Aspose.HTML for Python‑nal – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **korlátozhatod az HTML erőforrás mélységét** Pythonban weboldalak konvertálása vagy feldolgozása során? Nem vagy egyedül. Sok fejlesztő akad el, amikor a külső eszközök, mint a képek, szkriptek vagy stílusok, jóval messzebb terjednek, mint amire valójában szükség van, ami lassabb buildeket és túlbővített kimenetet eredményez.
@@ -251,8 +247,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Üzenetkezelés és hálózatkezelés Aspose.HTML for Java-ban](/html/english/java/message-handling-networking/)
 - [Adatkezelés és adatfolyam-kezelés Aspose.HTML for Java-ban](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

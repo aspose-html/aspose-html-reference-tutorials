@@ -58,10 +58,6 @@ title: Jak spakować HTML – Kompletny przewodnik po eksportowaniu stron intern
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML – Kompletny przewodnik po eksportowaniu stron internetowych jako ZIP
 
 Zastanawiałeś się kiedyś, **jak spakować HTML** bez ręcznego pobierania każdego zasobu? Nie jesteś sam. Niezależnie od tego, czy musisz zarchiwizować stronę internetową ze względu na wymogi, stworzyć offline'ową kopię zapasową, czy dostarczyć statyczną witrynę jako pojedynczy pakiet, opanowanie procesu „how to zip html” oszczędza czas i nerwy.
@@ -276,8 +272,3 @@ Feel free to experiment, adapt the `ZipResourceHandler` to your naming conventio
 - [Jak zipować HTML w C# – Zapisz HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Zapisz HTML jako ZIP – Kompletny tutorial C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

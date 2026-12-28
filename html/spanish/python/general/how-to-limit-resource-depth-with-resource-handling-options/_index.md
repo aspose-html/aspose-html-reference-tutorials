@@ -66,10 +66,6 @@ title: Cómo limitar la profundidad de los recursos con opciones de manejo de re
 url: /es/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo limitar la profundidad de recursos con opciones de manejo de recursos
 
 Si necesitas **limitar la profundidad de recursos** mientras procesas un archivo HTML masivo, esta guía te muestra exactamente cómo hacerlo. Al final del tutorial también sabrás cómo **aplicar el manejo de recursos** para que la operación de guardado respete el límite de profundidad y evite un procesamiento descontrolado.
@@ -188,8 +184,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo establecer max_handling_depth en Aspose.HTML Python – Guía completa](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Crear opciones de manejo de recursos y cargar un documento HTML en Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [Cómo guardar HTML con profundidad controlada – Guía paso a paso en Python](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

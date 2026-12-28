@@ -22,10 +22,6 @@ title: Aspose.HTML를 사용하여 HTML에서 이미지 만들기 – 완전한 
 url: /ko/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML로 HTML에서 이미지 만들기 – 완전 단계별 가이드
 
 HTML에서 **이미지를 만들** 필요가 있었지만 브라우저 엔진 없이 할 수 있는 라이브러리를 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 페이지의 작은 스냅샷을 PDF 보고서, 이메일, 혹은 데스크톱 위젯에 삽입하려 할 때 이 문제에 부딪힙니다.  
@@ -266,8 +262,3 @@ Aspose.HTML을 사용해 **HTML에서 이미지를 만들**는 전체 과정을 
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

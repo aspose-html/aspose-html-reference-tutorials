@@ -7,10 +7,6 @@ weight: 21
 url: /cs/net/html-document-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s HTML dokumenty
 
 Jste připraveni využít plný potenciál manipulace s HTML dokumenty v rámci .NET? S Aspose.HTML for .NET máte sílu transformovat, vylepšovat a manipulovat s HTML dokumenty jako nikdy předtím. Tento článek vás provede naším komplexním seznamem výukových programů a vybaví vás znalostmi a nástroji potřebnými k snadnému zvládnutí manipulace s HTML dokumenty.
@@ -107,10 +103,3 @@ Naučte se, jak v C# pomocí Aspose.HTML vytvořit písmo s tučným a kurzívn�
 Naučte se, jak pomocí Aspose.HTML vytvořit HTML dokument přímo v paměti a pracovat s ním bez souborového systému.
 ### [Vytvořte HTML dokument v C# – Kompletní programovací průvodce](./create-html-document-in-c-complete-programming-guide/)
 Naučte se, jak pomocí Aspose.HTML v C# vytvořit HTML dokument od začátku s podrobnými ukázkami a tipy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

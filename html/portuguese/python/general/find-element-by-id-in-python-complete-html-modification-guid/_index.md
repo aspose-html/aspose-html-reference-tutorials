@@ -46,10 +46,6 @@ title: Encontrar elemento por ID em Python – Guia completo de modificação de
 url: /pt/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # encontrar elemento por id em Python – Guia Completo de Modificação de HTML
 
 Ever needed to **find element by id** in an HTML file and instantly update the page title? You’re not the only one. Whether you’re automating a static site migration or tweaking a template before deployment, being able to **change html title** programmatically saves hours of manual copy‑pasting.
@@ -278,8 +274,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Salvar Documento HTML em Arquivo no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Carregamento Avançado de Arquivo para Documentos HTML no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

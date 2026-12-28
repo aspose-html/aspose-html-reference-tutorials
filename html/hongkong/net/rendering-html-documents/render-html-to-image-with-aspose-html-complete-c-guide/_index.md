@@ -42,10 +42,6 @@ title: 使用 Aspose.HTML 將 HTML 渲染為圖片 – 完整 C# 指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 將 HTML 渲染為圖像 – 完整 C# 指南
 
 有沒有想過直接在 .NET 應用程式中 **將 html 轉換為圖像**？你並不孤單——許多開發者都需要快速把複雜的網頁轉成 PNG 或 JPEG，用於報表、縮圖或電郵預覽。本教學將帶你一步步完成一個可執行的範例，除了將 HTML 渲染為圖像，還會示範 **如何將 html 轉換為 pdf**、將原始資源壓縮成 ZIP，並提供一些效能調校小技巧。
@@ -272,8 +268,3 @@ class ZipResourceHandler : ResourceHandler
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

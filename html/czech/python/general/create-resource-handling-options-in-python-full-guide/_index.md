@@ -53,10 +53,6 @@ title: Vytvořte možnosti správy zdrojů v Pythonu – Kompletní průvodce
 url: /cs/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření možností zpracování zdrojů v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit možnosti zpracování zdrojů** pro obrovskou HTML stránku, aniž byste přetížili paměť? Nejste v tom sami. Když načtete obrovský dokument do parseru, vnořené zdroje jako rámce, iframe nebo propojené CSS se mohou rychle vymknout kontrole.  
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního správce zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvoření sandboxu pro HTML v Javě – Krok za krokem průvodce](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

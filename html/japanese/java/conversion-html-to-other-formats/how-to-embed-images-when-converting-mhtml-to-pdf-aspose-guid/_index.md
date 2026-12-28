@@ -23,10 +23,6 @@ title: MHTML を PDF に変換する際の画像埋め込み方法 – Aspose �
 url: /ja/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML を PDF に変換する際の画像埋め込み方法 – Aspose ガイド
 
 Ever wondered **how to embed images** during an MHTML‑to‑PDF conversion and keep the resulting file lean? You're not the only one. Many developers hit a wall when their PDFs balloon because every resource—fonts, scripts, even tiny icons—gets tucked inside. The good news? With Aspose.HTML for Java you can tell the converter to embed **only the images**, leaving everything else as external references. That single tweak often slashes the PDF size dramatically.
@@ -234,8 +230,3 @@ Whether you’re building a reporting service, an email‑to‑PDF pipeline, or 
 レポートサービスの構築、メールから PDF へのパイプライン、あるいはアーカイブされたウェブページの整理など、何を埋め込むかを制御することは、パフォーマンスとコストの重要なレバーです。ぜひ試してオプションを調整し、PDF をできるだけ軽く保ちましょう。
 
 *ハッピーコーディング！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

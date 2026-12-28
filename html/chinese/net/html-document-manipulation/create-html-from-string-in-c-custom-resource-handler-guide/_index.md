@@ -22,10 +22,6 @@ title: 在 C# 中从字符串创建 HTML – 自定义资源处理程序指南
 url: /zh/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从字符串创建 HTML – 自定义资源处理程序指南
 
 是否曾经需要在 .NET 应用中 **从字符串创建 html**，但不确定如何在不写入临时文件的情况下获取输出？你并不孤单。在许多自动化场景中，你会想要 **将 html 转换为字符串**，直接将其写入内存缓冲区，并可能 **在控制台输出 html** 以便调试。  
@@ -234,8 +230,3 @@ class Program
 在你的下一个微服务、单元测试或快速脚本中尝试一下吧。该模式可扩展、性能优越，并能保持代码整洁。  
 
 如果你遇到任何问题或有扩展想法，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

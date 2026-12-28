@@ -52,10 +52,6 @@ tags:
 title: "Java में CompletableFuture के साथ JavaScript कैसे चलाएँ"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में CompletableFuture के साथ जावास्क्रिप्ट कैसे चलाएँ
 
 जावा एप्लिकेशन के भीतर जावास्क्रिप्ट चलाना पहले UI थ्रेड को ब्लॉक करने या बाहरी Node प्रक्रिया को स्पॉन करने का मतलब होता था। आज आप केवल कुछ पंक्तियों के कोड के साथ **run javascript in java** को सुरक्षित और असिंक्रोनस रूप से चला सकते हैं। इस ट्यूटोरियल में आप देखेंगे कि कैसे एक सैंडबॉक्स्ड `ScriptEngine` बनाते हैं, एक नॉन‑ब्लॉकिंग डिले जोड़ते हैं, और जावास्क्रिप्ट प्रॉमिस को जावा `CompletableFuture` से जोड़ते हैं। अंत तक आपके पास एक कॉपी‑एंड‑पेस्ट टेम्पलेट होगा जो किसी भी जावा प्रोजेक्ट में काम करता है, डेस्कटॉप टूल्स से लेकर माइक्रो‑सर्विसेज़ तक।
@@ -229,10 +225,3 @@ JS result: Hello from async JS!
 - [CompletableFuture का उपयोग करके जावास्क्रिप्ट को असिंक्रोनस रूप से चलाने का तरीका](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [जावा में स्क्रिप्ट निष्पादन सक्षम करें – पूर्ण Aspose HTML गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [जावा में जावास्क्रिप्ट निष्पादित करें – JS चलाने की पूर्ण गाइड](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

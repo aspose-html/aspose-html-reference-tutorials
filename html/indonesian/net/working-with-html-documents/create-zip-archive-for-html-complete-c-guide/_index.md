@@ -25,10 +25,6 @@ title: Buat Arsip Zip untuk HTML – Panduan Lengkap C#
 url: /id/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Arsip Zip untuk HTML – Panduan Lengkap C#
 
 Pernah perlu **membuat arsip zip** untuk sebuah halaman web tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini ketika mereka ingin mengirimkan laporan HTML, paket dokumentasi offline, atau snapshot situs statis. Kabar baiknya? Dengan beberapa baris C# dan Aspose.HTML Anda dapat **menyimpan HTML ke zip** dengan cara yang hampir terasa ajaib.
@@ -234,8 +230,3 @@ Jalankan program (`dotnet run` jika Anda menggunakan .NET CLI) dan Anda akan mel
 Kami baru saja membahas cara **membuat arsip zip** untuk halaman HTML menggunakan C# dan Aspose.HTML, memperlihatkan mekanisme **custom resource handler**, langkah‑langkah tepat untuk **menyimpan HTML ke zip**, serta beberapa tips praktis untuk skenario dunia nyata. Baik Anda membangun generator dokumentasi offline, mesin pelaporan, atau fitur sederhana “unduh halaman ini”, pola ini dapat diskalakan dengan baik.
 
 Next, you might explore **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

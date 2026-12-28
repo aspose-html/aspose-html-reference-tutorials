@@ -59,10 +59,6 @@ title: Aspose.HTML for Python을 사용하여 HTML을 처리할 때 중첩 리�
 url: /ko/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python으로 HTML을 처리할 때 중첩 리소스 제한하는 방법
 
 HTML을 렌더링하거나 변환할 때 **중첩 리소스를 제한**해야 한다면, 이 가이드는 Aspose.HTML for Python을 구성하는 정확한 단계를 보여줍니다. 리소스 처리 깊이를 제어하면 페이지에 CSS, JavaScript, 이미지 참조가 여러 계층으로 포함될 때 무한 재귀를 방지할 수 있습니다.
@@ -235,8 +231,3 @@ load_options.network_options = network_opts
 - [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/english/java/message-handling-networking/)
 - [Aspose.HTML for Java에서 사용자 정의 스키마 필터 및 메시지 처리](/html/english/java/custom-schema-message-handling/)
 - [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

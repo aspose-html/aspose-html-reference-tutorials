@@ -54,10 +54,6 @@ title: 'Cách xuất liên kết: Chuyển đổi HTML sang Markdown với Aspos
 url: /vi/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Liên Kết: Chuyển Đổi HTML sang Markdown với Aspose.Words
 
 Bạn đã bao giờ tự hỏi **cách xuất liên kết** từ một trang HTML mà không cần viết trình phân tích tùy chỉnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển nội dung web thành Markdown sạch sẽ, nhưng chỉ muốn các siêu liên kết và văn bản đoạn văn—không có gì khác. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thực hiện điều đó, sử dụng Aspose.Words cho Python. Khi kết thúc, bạn sẽ nắm vững việc **html to markdown**, cách **extract links from html**, và toàn bộ quy trình **convert document to markdown**.
@@ -276,14 +272,8 @@ Bạn có cách tiếp cận khác? Có thể bạn muốn giữ bảng hoặc k
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

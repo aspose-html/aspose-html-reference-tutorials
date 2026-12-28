@@ -43,10 +43,6 @@ title: 'руководство htmlsaveoptions: потоковое сохран�
 url: /ru/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions tutorial – Потоковое сохранение и экспорт HTML
 
 Задумывались ли вы когда‑нибудь, как **htmlsaveoptions tutorial** пройти через огромные HTML‑файлы, не переполняя память? Вы не одиноки. Когда нужно экспортировать HTML в потоковом режиме, обычный вызов `save()` может «запотеть» на гигабайтных страницах.  
@@ -228,8 +224,3 @@ python stream_save_example.py
 - [Сохранить HTML как ZIP – Полный урок C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Как упаковать HTML в ZIP на C# – Сохранить HTML в Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Как сохранить HTML на C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

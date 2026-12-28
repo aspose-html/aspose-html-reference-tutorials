@@ -58,10 +58,6 @@ title: Python में HTML दस्तावेज़ कैसे बना�
 url: /hi/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML दस्तावेज़ कैसे बनाएं और उसकी सामग्री संपादित करें
 
 यदि आपको **create html document** को शून्य से बनाना है और उसके तत्वों को प्रोग्रामेटिक रूप से बदलना है, तो यह गाइड आपको बिल्कुल वही दिखाता है। आप एक छोटा, चलाने योग्य स्क्रिप्ट देखेंगे जो फ़ाइल बनाता है, CSS सेलेक्टर के साथ एक पैराग्राफ चुनता है, टेक्स्ट अपडेट करता है, और परिणाम को डिस्क पर वापस लिखता है।
@@ -235,8 +231,3 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

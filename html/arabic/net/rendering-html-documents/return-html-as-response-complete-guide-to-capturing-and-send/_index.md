@@ -49,10 +49,6 @@ title: إرجاع HTML كاستجابة – دليل شامل لالتقاط و�
 url: /ar/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرجاع HTML كاستجابة – دليل كامل لالتقاط وإرسال HTML باستخدام Aspise.HTML
 
 هل تساءلت يومًا كيف **إرجاع HTML كاستجابة** من نقطة نهاية .NET دون كتابة ملفات مؤقتة على القرص؟ لست الوحيد. في العديد من الخدمات الصغيرة أو الدوال الخالية من الخادم تحتاج إلى علامة HTML على الفور، ربما لتضمينها في بريد إلكتروني أو لتدفقها مرة أخرى إلى المتصفح.  
@@ -244,8 +240,3 @@ namespace HtmlStreamingDemo.Controllers
 - [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تصوير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [معالجة البيانات وإدارة التدفق في Aspose.HTML للـ Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvořte PNG z Wordu – krok za krokem průvodce C#
 url: /cs/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z Wordu – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit PNG z Wordu**, ale nebyli jste si jisti, kterou API zvolit? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když potřebují miniaturu pro náhled dokumentu nebo rychlý obrázek pro e‑mail.  
@@ -190,8 +186,3 @@ Jste připraveni na další výzvu? Vyzkoušejte hromadné zpracování složky 
 Šťastné programování a ať jsou vaše PNG vždy ostré! 
 
 ![příklad vytvoření png z wordu](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

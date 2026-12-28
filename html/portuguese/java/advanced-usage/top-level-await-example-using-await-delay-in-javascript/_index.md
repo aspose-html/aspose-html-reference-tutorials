@@ -25,10 +25,6 @@ title: Exemplo de await de nível superior – Usando await delay em JavaScript
 url: /pt/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # exemplo de top level await – Usando await delay em JavaScript
 
 Já se perguntou como pausar a execução de um módulo sem envolver tudo em um IIFE async? É exatamente isso que um **top level await example** permite fazer. Neste tutorial vamos percorrer uma pequena página web que usa `await delay javascript` para adiar trabalho, e então cria uma `increment counter class` que aproveita **public class fields javascript**. Ao final você terá um trecho completo, pronto‑para‑copiar‑e‑colar, que roda em qualquer navegador moderno.
@@ -165,8 +161,3 @@ Você acabou de construir um **top level await example** que demonstra `await de
 A partir daqui você pode experimentar fluxos async mais complexos, trocar o atraso por uma chamada real a uma API, ou expandir a classe com métodos adicionais. Lembre‑se, o JavaScript moderno permite tratar módulos como entidades async de primeira classe — sem wrappers extras.
 
 Feliz codificação, e sinta‑se à vontade para compartilhar suas variações nos comentários. Se este guia foi útil, compartilhe com um colega que ainda está lutando com padrões async!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

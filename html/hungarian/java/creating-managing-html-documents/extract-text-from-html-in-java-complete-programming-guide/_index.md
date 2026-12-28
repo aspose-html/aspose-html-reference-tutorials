@@ -21,10 +21,6 @@ title: HTML-ből szöveg kinyerése Java-ban – Teljes programozási útmutató
 url: /hu/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑ből szöveg kinyerése Java‑ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **HTML‑ből szöveg kinyerésére**, de nem tudtad, melyik könyvtár ad tiszta, megbízható eredményt? Nem vagy egyedül – a legtöbb Java fejlesztő a „extract text from html” kifejezést googlizva végül törékeny reguláris kifejezésekkel vagy nehézkes böngészőkkel veszi fel a harcot.  
@@ -219,8 +215,3 @@ Kísérletezz ezekkel az ötletekkel, és engedd, hogy a kód a projekted igény
 A HTML‑ből szöveg kinyerése nem kell, hogy nehézkes feladat legyen. Az **loading the HTML document Java** Aspose.HTML‑el és az XPath használatával egy tömör, karbantartható megoldást kapsz, amely egy apró snippet‑től egészen vállalati szintű adatkinyerésig skálázható. Próbáld ki, finomítsd az XPath‑et a saját markup‑odra, és meglátod, milyen gyorsan tudsz rendezetlen weboldalakat tiszta, felhasználható adatokra átalakítani.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

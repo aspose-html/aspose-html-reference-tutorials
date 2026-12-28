@@ -46,10 +46,6 @@ title: Python’da ID ile öğe bulma – Tam HTML Değiştirme Rehberi
 url: /tr/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da id ile öğe bulma – Tam HTML Değiştirme Kılavuzu
 
 Hiç **find element by id** bir HTML dosyasında bulup sayfa başlığını anında güncellemek zorunda kaldınız mı? Tek başınıza değilsiniz. Statik site geçişi otomatikleştiriyor ya da dağıtıma hazırlık aşamasında bir şablonu ayarlıyor olun, **change html title** işlemini programlı bir şekilde yapmak saatler süren manuel kopyala‑yapıştır işini ortadan kaldırır.
@@ -268,17 +264,10 @@ Paylaşmak istediğiniz bir yaklaşım var mı? Aşağıya yorum bırakın, mutl
 
 ![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

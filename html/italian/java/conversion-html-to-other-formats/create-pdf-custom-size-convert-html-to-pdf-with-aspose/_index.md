@@ -26,10 +26,6 @@ title: Crea PDF di dimensioni personalizzate – Converti HTML in PDF con Aspose
 url: /it/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Dimensione Personalizzata – Converti HTML in PDF con Aspose
 
 Hai mai avuto bisogno di **creare PDF dimensione personalizzata** da un file HTML? In questo tutorial ti mostreremo come **convertire HTML in PDF** e impostare la dimensione della pagina PDF usando Aspose.HTML per Java.  
@@ -190,8 +186,3 @@ Ora sai come **creare PDF dimensione personalizzata** da una sorgente HTML usand
 Sentiti libero di sperimentare—sostituisci `PageSize.LETTER` con il formato legal, modifica i margini o incorpora i tuoi font. Successivamente potresti esplorare **l'aggiunta di filigrane**, **la crittografia del PDF**, o **l'elaborazione batch di più file HTML**. Tutti questi argomenti si basano sugli stessi concetti fondamentali appena trattati.
 
 Hai una domanda su un caso limite specifico? Lascia un commento qui sotto e ti aiuterò a risolverlo. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

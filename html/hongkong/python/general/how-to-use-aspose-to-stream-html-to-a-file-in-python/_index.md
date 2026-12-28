@@ -47,10 +47,6 @@ title: 如何在 Python 中使用 Aspose 將 HTML 串流至檔案
 url: /zh-hant/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose 將 HTML 串流至檔案
 
 如果您需要 **how to use aspose** 來處理大型 HTML 檔案，串流輸出是最節省記憶體的做法。在本教學中，您將看到如何將 HTML 串流至檔案、將 HTML 串流轉換為已儲存的文件，並避免將整個標記載入 RAM。
@@ -192,8 +188,3 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 - [如何在 Aspose HTML for Python 中啟用串流 – 完整指南](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [如何在 Aspose.HTML (Python) 中使用 SaveOptions](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

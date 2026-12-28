@@ -22,10 +22,6 @@ title: Rendera HTML till PNG i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera HTML till PNG i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **rendera HTML till PNG** men varit osäker på var du ska börja i ett .NET‑projekt? Du är inte ensam. Många utvecklare stöter på problem när de vill ha en pixel‑perfekt avbildning av en webbsida utan att starta en fullständig webbläsare.  
@@ -266,8 +262,3 @@ Redo för nästa steg? Prova att rendera flera sidor till en enda flersidig PDF,
 Happy coding, and may your screenshots always be crystal‑clear!  
 
 ![Rendered PNG preview showing the bold‑italic heading](/images/rendered-preview.png "render html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

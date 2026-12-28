@@ -24,10 +24,6 @@ title: Αποθήκευση HTML ως ZIP με προσαρμοσμένο δια
 url: /el/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση html ως zip – πλήρης οδηγός
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε html ως zip** ώστε να μπορείτε να στείλετε μια ολόκληρη σελίδα με τις εικόνες, το CSS και τα scripts της σε ένα μόνο, τακτοποιημένο πακέτο; Ίσως να δημιουργείτε έναν crawler που αρχειοθετεί άρθρα, ή απλώς θέλετε ένα γρήγορο κουμπί “κατέβασμα html ως zip” για τους χρήστες σας. Σε κάθε περίπτωση, πιθανότατα αναρωτιέστε πώς να το κάνετε χωρίς να γράψετε εκατομμύρια γραμμές κώδικα I/O.
@@ -233,8 +229,3 @@ class Program
 *Image alt text:* **save html as zip workflow diagram**
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, αφήστε ένα σχόλιο, μοιραστείτε το με έναν συνεργάτη, ή δώστε αστέρι στο repo όπου κρατάτε τα βοηθητικά scripts σας. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

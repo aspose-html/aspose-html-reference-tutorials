@@ -61,10 +61,6 @@ title: Maak een JPEG van Word – Complete C#‑gids
 url: /nl/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPEG maken vanuit Word – Complete C# Gids
 
 Heb je ooit moeten **JPEG maken vanuit Word** maar wist je niet welke API je moest kiezen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze een documentpreview op een website willen embedden of thumbnails voor een e‑mailcampagne willen genereren.  
@@ -280,17 +276,10 @@ Voel je vrij om te experimenteren—verwissel het JPEG‑formaat voor PNG, pas d
 
 Heb je meer vragen of een cool use‑case? Laat een reactie achter, en happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Convert HTML to JPEG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

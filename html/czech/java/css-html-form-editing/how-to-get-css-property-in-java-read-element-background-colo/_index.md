@@ -24,10 +24,6 @@ title: Jak získat CSS vlastnost v Javě – přečíst barvu pozadí elementu
 url: /cs/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat CSS vlastnost v Javě – Načtení barvy pozadí elementu
 
 Už jste se někdy zamýšleli **jak získat CSS vlastnost** konkrétního elementu při parsování HTML souboru v Javě? Možná vytváříte web‑scraper, konvertor do PDF nebo jen potřebujete ověřit stylovací pravidla před nasazením stránky. Dobrou zprávou je, že nemusíte spouštět prohlížeč ani psát vlastní parser — Aspose.HTML pro Javu udělá těžkou práci za vás.
@@ -249,8 +245,3 @@ Klidně experimentujte — vyměňte selektor `id` za selektor třídy, nebo
 Probrali jsme **jak získat CSS vlastnost** pro konkrétní element, ukázali **načtení HTML dokumentu v Javě**, demonstrovali **čtení barvy pozadí elementu** a dokonce **extrahování background‑color v Javě** v obou formátech `rgb` i hex. S těmito znalostmi můžete sebejistě kontrolovat styly, validovat implementaci designu nebo předávat CSS hodnoty do dalších zpracovatelských pipeline.
 
 Máte vlastní variantu tohoto příkladu? Možná potřebujete získat `color` odstavce nebo `border` tlačítka. Zanechte komentář a pojďme konverzaci posunout dál. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

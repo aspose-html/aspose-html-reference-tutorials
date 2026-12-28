@@ -48,10 +48,6 @@ title: Hogyan konvertáljunk sablont HTML-re egy Java sablonmotorral
 url: /hu/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a sablont HTML-re egy Java sablonmotorral
 
 Ha **hogyan konvertálja a sablont** egy kész‑kiszolgálható HTML oldalra, ez az útmutató teljes megoldást nyújt. Megmutatjuk, hogyan **generálhat HTML-t sablon** fájlokból, hogyan engedélyezhető a ciklus a **hogyan használja a foreach‑et** segítségével, és végigvezetünk egy **java template engine example**-en, amely XML vagy JSON adatforrásokkal működik.
@@ -337,7 +333,6 @@ class Template {
                                        Template
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -345,8 +340,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

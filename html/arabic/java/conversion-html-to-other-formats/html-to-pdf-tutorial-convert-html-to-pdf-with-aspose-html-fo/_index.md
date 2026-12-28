@@ -36,10 +36,6 @@ title: دليل تحويل HTML إلى PDF – تحويل HTML إلى PDF باس
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل html إلى pdf – تحويل HTML إلى PDF باستخدام Aspose HTML for Java
 
 هل تساءلت يومًا كيف يمكنك تحويل HTML إلى ملف PDF دون التعامل مع محركات العرض منخفضة المستوى؟ لست وحدك. في هذا **html to pdf tutorial**، سنستعرض حلًا كاملاً من البداية إلى النهاية يتيح لك إنشاء PDF من HTML وإنشاء PDF من HTML باستخدام مكتبة Aspose.HTML للغة Java.  
@@ -217,8 +213,3 @@ Converter.convert(dynamicHtml, pdfPath, new PdfSaveOptions());
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

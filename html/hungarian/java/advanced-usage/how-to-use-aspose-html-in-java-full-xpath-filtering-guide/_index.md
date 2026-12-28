@@ -68,10 +68,6 @@ title: Hogyan iteráljunk a NodeList-en Java-ban az Aspose HTML használatával
 url: /hu/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan iteráljunk a NodeList-en Java-ban az Aspose HTML használatával
 
 Gondoltad már valaha, **hogyan használjuk az Aspose-t** az HTML katalógus adatainak kinyerésére anélkül, hogy egyedi elemzőt írnál? Nem vagy egyedül. A legtöbb Java fejlesztő akadályba ütközik, amikor egy HTML fájlt kell lekérdezni XPath 3.1‑el, különösen, ha a cél a **get element text java** konkrét csomópontokhoz.  
@@ -300,10 +296,3 @@ Ha érdekel a **how to filter xml** a numerikus értékeken túl, nézd meg az A
 - [Iterálj Nodelist Java-ban HTML olvasás és kép src lekérése](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [XPath használata Java-ban HTML olvasás és szöveg kinyerése](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Aspose HTML használata Java-ban Teljes XPath szűrési útmutató](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

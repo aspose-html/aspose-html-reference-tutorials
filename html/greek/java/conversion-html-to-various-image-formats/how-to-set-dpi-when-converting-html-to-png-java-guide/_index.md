@@ -24,10 +24,6 @@ title: Πώς να ορίσετε DPI κατά τη μετατροπή HTML σε
 url: /el/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε DPI κατά τη μετατροπή HTML σε PNG – Οδηγός Java
 
 Η ρύθμιση DPI είναι συχνά το χαμένο κομμάτι όταν χρειάζεστε ένα εξαιρετικά καθαρό PNG από μια σελίδα HTML. Αντιμετωπίζετε δυσκολία να πάρετε μια θολή λήψη οθόνης; Η απάντηση είναι συνήθως τόσο απλή όσο η προσαρμογή των ρυθμίσεων DPI πριν την εξαγωγή. Σε αυτόν τον οδηγό θα μάθετε **πώς να ορίσετε DPI**, **να μετατρέψετε HTML σε PNG**, και ακόμη θα εξερευνήσετε μερικές παραλλαγές όπως **πώς να δημιουργήσετε αρχεία PNG** για αναφορές ή τεκμηρίωση.  
@@ -225,8 +221,3 @@ conversionOptions.setRenderOnDemand(true);
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του αστέρι στο GitHub, μοιραστείτε τον με συναδέλφους, ή δοκιμάστε να τροποποιήσετε τις τιμές DPI για να δείτε πώς επηρεάζουν την ποιότητα εκτύπωσης. Καλό προγραμματισμό!  
 
 ![how to set dpi example](example.png){alt="παράδειγμα ρύθμισης dpi"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

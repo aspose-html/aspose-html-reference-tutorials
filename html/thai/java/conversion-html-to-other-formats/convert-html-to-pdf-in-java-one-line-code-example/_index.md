@@ -48,10 +48,6 @@ title: สร้าง PDF จาก HTML ใน Java – ตัวอย่า�
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ใน Java – ตัวอย่างโค้ดบรรทัดเดียว
 
 เคยต้องการ **convert HTML to PDF** แต่รู้สึกว่า API หนักเกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น ใบแจ้งหนี้ รายงาน หรือสแนปช็อตของเว็บไซต์แบบคงที่—วิธีที่เร็วที่สุดในการได้ PDF คือส่ง HTML ให้ไลบรารีและให้มันทำงานหนักแทน  
@@ -197,8 +193,6 @@ A: ใช้ `PdfConversionOptions.setDpi(300)` ก่อนเรียก `con
 **ทดสอบด้วย:** Aspose HTML for Java 24.10  
 **ผู้เขียน:** Aspose  
 
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -270,11 +264,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [แปลง HTML เป็น PDF Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/java/configuring-environment/)
 - [ตั้งค่าขนาดหน้าของ PDF ด้วย Aspose Html Full Java Guide](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [วิธีแปลง Html เป็น Pdf ด้วย Aspose Html Async Java Guide](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

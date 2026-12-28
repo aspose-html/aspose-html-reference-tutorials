@@ -54,10 +54,6 @@ title: C# में HTML से PDF बनाएं – पूर्ण प्�
 url: /hi/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML से PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि **HTML से PDF बनाना** बिना दर्जनों कमांड‑लाइन टूल्स के झंझट के कैसे संभव है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स इस समस्या का सामना करते हैं जब उन्हें एक डायनेमिक वेब पेज को प्रिंटेबल रिपोर्ट, इनवॉइस, या डाउनलोडेबल ब्रोशर में बदलना होता है।
@@ -239,8 +235,3 @@ C# में आप HTML को सेक्शन में विभाजि�
 - [HTML से PDF बनाएं – C# चरण‑दर‑चरण गाइड](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [स्टाइल्ड टेक्स्ट के साथ HTML डॉक्यूमेंट बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

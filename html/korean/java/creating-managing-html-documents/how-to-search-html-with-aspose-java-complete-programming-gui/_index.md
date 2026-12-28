@@ -30,10 +30,6 @@ title: Aspose Java를 사용한 HTML 검색 방법 – 완전 프로그래밍 �
 url: /ko/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Java를 사용한 HTML 검색 방법 – 완전 프로그래밍 가이드
 
 특정 단어를 위해 **HTML을 검색하는 방법**을 직접 파서를 작성하지 않고 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 데이터 추출, 콘텐츠 검증, 자동 테스트 등 큰 HTML 파일 안에서 텍스트를 찾는 신뢰할 수 있는 방법이 지속적으로 필요합니다. 좋은 소식은 Aspose.HTML for Java가 이 작업을 거의 간단하게 만든다는 것입니다.
@@ -207,8 +203,3 @@ Match at node: div
 - [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java를 사용한 HTML을 PDF(Java)로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

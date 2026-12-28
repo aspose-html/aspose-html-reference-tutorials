@@ -24,10 +24,6 @@ title: जावा थ्रेड्स के साथ HTML से PDF ब�
 url: /hi/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाएं Java थ्रेड्स के साथ – पूर्ण गाइड
 
 क्या आपको कभी **HTML से PDF बनाना** पड़ा लेकिन एक-थ्रेडेड रूपांतरण को धीरे-धीरे चलते देख थक गए? आप अकेले नहीं हैं। कई वेब‑ऐप परिदृश्यों में आपके पास दर्जन भर HTML रिपोर्ट होते हैं जिन्हें तेज़ी से PDF में बदलना होता है, और एक ही रूपांतरण थ्रेड पर्याप्त नहीं है।
@@ -272,8 +268,3 @@ public class ParallelPdfConverter {
 ## निष्कर्ष
 
 हमने अभी दिखाया
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

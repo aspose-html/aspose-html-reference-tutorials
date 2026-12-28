@@ -48,10 +48,6 @@ title: Python으로 HTML을 PDF로 변환하는 튜토리얼
 url: /ko/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PDF로 변환하는 튜토리얼 수행 방법
 
 HTML을 PDF로 변환하는 튜토리얼이 필요하다면, 이 가이드는 Python을 사용하여 **html을 pdf로 저장**, **html을 pdf로 변환**, 그리고 **html을 pdf로 내보내기** 하는 방법을 보여줍니다. 또한 변환이 빠르고 안정적으로 유지되도록 **resource handling pdf** 옵션을 구성하는 방법도 배울 수 있습니다.
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [Java에서 HTML을 PDF로 변환 – PDF 페이지 크기, 해상도 설정 및 HTML 저장](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML to PDF 튜토리얼: Java로 웹 페이지를 PDF로 변환](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf 튜토리얼: Java에서 한 줄로 HTML을 PDF로 변환](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

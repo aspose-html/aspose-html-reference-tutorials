@@ -31,10 +31,6 @@ title: ResourceHandlingOptions‑instantie maken voor HTML‑laden
 url: /nl/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak ResourceHandlingOptions‑instance voor HTML‑laden
 
 Heb je je ooit afgevraagd hoe je een **ResourceHandlingOptions‑instance** kunt **maken** zodat je voorkomt dat een gigantische HTML‑pagina je parser overbelast? Je bent niet de enige—grote documenten met geneste scripts, frames of includes kunnen snel van een eenvoudige scrape een nachtmerrie maken.  
@@ -171,8 +167,3 @@ Als je deze gids nuttig vond, deel hem gerust, geef de repo een ster, of laat ee
 - [HTML maken vanuit string in C# – Gids voor aangepaste resource‑handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Stream‑provider maken in .NET met Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

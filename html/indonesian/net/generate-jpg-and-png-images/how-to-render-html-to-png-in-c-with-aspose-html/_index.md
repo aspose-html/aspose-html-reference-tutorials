@@ -31,10 +31,6 @@ title: Cara merender HTML ke PNG di C# dengan Aspose.HTML
 url: /id/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merender HTML ke PNG di C# dengan Aspose.HTML
 
 Jika Anda perlu **render HTML ke PNG** dalam aplikasi .NET, panduan ini akan memandu Anda melalui seluruh proses. Anda akan melihat cara **mengonversi HTML ke bitmap**, mengonfigurasi opsi rendering untuk output berkualitas tinggi, dan akhirnya **menyimpan bitmap sebagai PNG C#** dengan beberapa baris kode.
@@ -192,8 +188,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Konversi HTML ke PNG di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: java html to pdf – PDF/A‑2b 변환 가이드
 url: /ko/java/conversion-html-to-other-formats/java-html-to-pdf-pdf-a-2b-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – PDF/A‑2b 변환 가이드
 
 아카이브 등급의 PDF/A 파일을 바로 만들고 싶었지만 방법을 몰라 고민했던 적 있나요? 당신만 그런 것이 아닙니다. 수십 년 동안 품질을 유지해야 하는 PDF가 필요할 때 많은 개발자들이 이 장벽에 부딪히곤 합니다.  
@@ -183,8 +179,3 @@ Conversion to PDF/A‑2b completed.
 직접 만든 HTML 자산으로 한번 실행해 보고, CSS를 조정하거나 더 큰 문서 생성 파이프라인에 코드를 연결해 보세요. 가능성은 무한하고, Aspose.HTML과 함께라면 어떤 PDF/A 과제도 해결할 수 있습니다.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

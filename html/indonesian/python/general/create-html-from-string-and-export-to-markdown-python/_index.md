@@ -55,10 +55,6 @@ title: Buat HTML dari string dan ekspor ke Markdown (Python)
 url: /id/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat HTML dari string dan ekspor ke Markdown (Python)
 
 Jika Anda perlu **create HTML from string** dan kemudian **convert HTML to Markdown**, panduan ini akan memandu Anda melalui proses lengkap. Anda akan belajar cara mengekspor HTML ke Markdown sambil mengontrol fitur mana—seperti tautan dan paragraf—yang disertakan.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

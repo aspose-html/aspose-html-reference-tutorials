@@ -50,10 +50,6 @@ title: Buat opsi penanganan sumber daya dan muat dokumen HTML dengan Python
 url: /id/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat opsi penanganan sumber daya dan muat dokumen HTML di Python
 
 Jika Anda perlu **membuat opsi penanganan sumber daya** untuk impor HTML, panduan ini menunjukkan cara melakukannya secara tepat. Baik Anda menangani halaman sederhana maupun *halaman HTML besar* yang memuat banyak aset eksternal, langkah‑langkah di bawah ini memungkinkan Anda mengontrol kedalaman, menghindari referensi melingkar, dan menjaga penggunaan memori tetap dapat diprediksi.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

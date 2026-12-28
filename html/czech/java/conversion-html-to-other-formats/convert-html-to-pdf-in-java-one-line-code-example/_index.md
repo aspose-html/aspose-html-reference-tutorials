@@ -49,10 +49,6 @@ title: Generování PDF z HTML v Javě – jednořádkový příklad kódu
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML v Javě – příklad jednorázového kódu
 
 Už jste někdy potřebovali **převést HTML do PDF**, ale měli jste pocit, že API je příliš těžkopádné? Nejste v tom sami. V mnoha projektech – například fakturách, zprávách nebo snímcích statických stránek – nejrychlejší způsob, jak získat PDF, je předat HTML knihovně a nechat ji udělat těžkou práci.  
@@ -211,8 +207,6 @@ Pokud narazíte na nějaké potíže, zanechte komentář níže – šťastné 
 **Testováno s:** Aspose HTML for Java 24.10  
 **Autor:** Aspose  
 
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -284,11 +278,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Převod HTML do PDF Java – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Nastavení velikosti PDF stránky pomocí Aspose Html Full Java průvodce](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Jak převést HTML do PDF pomocí Aspose Html Async Java průvodce](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

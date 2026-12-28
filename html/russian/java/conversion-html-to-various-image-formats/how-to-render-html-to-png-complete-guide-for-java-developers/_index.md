@@ -24,10 +24,6 @@ title: Как преобразовать HTML в PNG – полное руко�
 url: /ru/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рендерить HTML в PNG – Полное руководство для Java‑разработчиков
 
 Когда‑нибудь задумывались **как отрендерить HTML** и получить идеальный PNG‑скриншот без открытия браузера? Вы не одиноки. Многие разработчики нуждаются в **захвате скриншота веб‑страницы** для отчётов, писем или автоматизированного тестирования, но запуск полного стека браузера – излишняя нагрузка. В этом руководстве мы пройдёмся по лаконичному, сквозному решению, которое **конвертирует HTML в PNG**, **сохраняет HTML как PNG**, и в конечном итоге **генерирует изображение из HTML** с помощью библиотеки Aspose.HTML.
@@ -223,8 +219,3 @@ renderOptions.setPageSize(htmlDocument.getDocumentElement().getScrollWidth(),
 Попробуйте, экспериментируйте с разной разметкой и позвольте библиотеке выполнить тяжёлую работу. Если возникнут сложности, обратитесь к FAQ выше или изучите официальную документацию Aspose — там вас ждёт целый мир возможностей рендеринга.
 
 Счастливого кодинга и наслаждайтесь чёткими скриншотами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

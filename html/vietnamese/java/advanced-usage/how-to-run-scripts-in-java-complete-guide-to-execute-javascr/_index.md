@@ -24,10 +24,6 @@ title: Cách chạy script trong Java – Hướng dẫn đầy đủ để th�
 url: /vi/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chạy Script trong Java – Hướng Dẫn Toàn Diện để Thực Thi JavaScript & Trích Xuất Dữ Liệu
 
 Bạn đã bao giờ tự hỏi **cách chạy script** nằm trong một tệp HTML từ một chương trình Java thuần? Có thể bạn đã thu thập một trang, nhưng dữ liệu bạn cần chỉ xuất hiện sau khi JavaScript của trang được thực thi. Đó là một vấn đề phổ biến, đặc biệt khi làm việc với các trang động.  
@@ -250,8 +246,3 @@ Muốn tiến xa hơn? Hãy thử:
 - Kết hợp cách tiếp cận này với Selenium để kiểm tra trực quan.
 
 Hãy thử nghiệm, tùy chỉnh HTML, và cảm nhận sự linh hoạt của giải pháp. Nếu gặp bất kỳ khó khăn nào, để lại bình luận bên dưới – chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

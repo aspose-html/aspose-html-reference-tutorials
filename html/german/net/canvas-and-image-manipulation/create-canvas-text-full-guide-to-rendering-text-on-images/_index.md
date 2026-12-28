@@ -25,10 +25,6 @@ title: Canvas-Text erstellen – Vollständiger Leitfaden zur Textdarstellung au
 url: /de/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canvas-Text erstellen – Vollständiger Rendering-Leitfaden
 
 Haben Sie jemals **create canvas text** erstellen müssen, waren sich aber nicht sicher, wie Sie auf jeder Plattform gestochen scharfe Glyphen erhalten? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn ihr Text unter Linux unscharf aussieht, besonders beim Konvertieren von HTML in ein Bild.  
@@ -227,8 +223,3 @@ Wenn Sie auf irgendwelche Eigenheiten gestoßen sind oder Ideen für Erweiterung
 ---  
 
 *Bild, das ein Canvas mit scharfem Text illustriert (Alt‑Text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

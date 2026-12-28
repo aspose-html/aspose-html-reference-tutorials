@@ -38,10 +38,6 @@ url: /nl/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe berichten filteren met Aspose.HTML voor Java
 
 ## Inleiding
@@ -121,15 +117,8 @@ A: Een commerciële Aspose.HTML voor Java‑licentie is vereist voor inzet buite
 **Getest met:** Aspose.HTML for Java 23.12 (latest)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een custom schema handler te maken met Aspose.HTML voor Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Gegevensverwerking en streambeheer in Aspose.HTML voor Java](/html/java/data-handling-stream-management/)
 - [Berichtverwerking en netwerken in Aspose.HTML voor Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

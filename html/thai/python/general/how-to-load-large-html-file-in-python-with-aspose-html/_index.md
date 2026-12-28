@@ -57,10 +57,6 @@ title: วิธีโหลดไฟล์ HTML ขนาดใหญ่ใน 
 url: /th/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดไฟล์ HTML ขนาดใหญ่ใน Python ด้วย Aspose.HTML
 
 หากคุณต้องการ **load large HTML file** ใน Python, Aspose.HTML มอบวิธีที่เร็วและใช้หน่วยความจำน้อยในการแยกวิเคราะห์และประมวลผลเอกสาร tutorial นี้แสดงขั้นตอนทั้งหมด ตั้งแต่การติดตั้ง SDK ไปจนถึงการกำหนดค่าการจัดการทรัพยากรเพื่อให้คุณรู้ **how to set max depth** สำหรับการแยกวิเคราะห์ที่ปลอดภัย
@@ -266,8 +262,3 @@ python load_large_html_file.py
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

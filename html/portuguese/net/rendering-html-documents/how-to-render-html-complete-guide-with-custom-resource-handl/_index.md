@@ -24,10 +24,6 @@ title: Como Renderizar HTML – Guia Completo com Manipulador de Recursos Person
 url: /pt/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Renderizar HTML – Guia Completo com Manipulador de Recursos Personalizado
 
 Já se perguntou **como renderizar HTML** em um bitmap sem precisar lidar com um motor de navegador? Você não está sozinho. Muitos desenvolvedores se deparam com a necessidade de uma captura rápida de uma página dinâmica para e‑mails, relatórios ou miniaturas. A boa notícia? Com Aspose.HTML você pode transformar qualquer string HTML em uma imagem — sem UI, sem Chrome headless, apenas código C# puro.
@@ -223,8 +219,3 @@ Cobremos **como renderizar HTML** em um bitmap totalmente em memória, exploramo
 Pronto para o próximo passo? Experimente trocar a saída PNG por JPEG, teste diferentes tamanhos de página ou conecte o manipulador a uma camada de cache para que renderizações repetidas sejam instantâneas. O céu é o limite quando você controla cada recurso.
 
 Tem perguntas ou um caso de uso interessante que gostaria de compartilhar? Deixe um comentário abaixo e boa renderização!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: HTML mentése ZIP-be egy egyéni erőforráskezelővel C#-ban
 url: /hu/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be egy egyedi erőforráskezelővel C#-ban
 
 Ha **HTML-t ZIP-be kell menteni**, miközben szabályozni szeretné, hogyan tárolódnak a hivatkozott erőforrások, ez az útmutató teljes megoldást nyújt. Megtanulja, hogyan hozhat létre egy egyedi erőforráskezelőt, hogyan konfigurálja az Aspose.HTML mentési beállításait, és hogyan generál egy hordozható ZIP-archívumot, amely tartalmazza a HTML-fájlt és annak eszközeit.
@@ -312,8 +308,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

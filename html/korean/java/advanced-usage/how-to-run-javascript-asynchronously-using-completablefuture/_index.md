@@ -50,10 +50,6 @@ tags:
 title: "CompletableFuture로 Java에서 JavaScript 실행하는 방법"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CompletableFuture를 사용하여 Java에서 JavaScript 실행하기
 
 Java 애플리케이션 내부에서 JavaScript를 실행한다는 것은 이전에 UI 스레드를 차단하거나 외부 Node 프로세스를 생성하는 것을 의미했습니다. 오늘날에는 **run javascript in java**를 몇 줄의 코드만으로 안전하고 비동기적으로 실행할 수 있습니다. 이 튜토리얼에서는 샌드박스화된 `ScriptEngine`을 생성하고, 논블로킹 지연을 추가하며, JavaScript 프로미스를 Java `CompletableFuture`와 연결하는 방법을 보여줍니다. 최종적으로 데스크톱 도구부터 마이크로서비스까지 모든 Java 프로젝트에서 사용할 수 있는 복사‑붙여넣기 템플릿을 얻게 됩니다.
@@ -229,10 +225,3 @@ A: 네. 평가 전에 `scriptEngine.put("myObject", javaObject)`를 호출하면
 - [CompletableFuture를 사용하여 JavaScript를 비동기적으로 실행하는 방법](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Java에서 스크립트 실행 활성화 – Aspose HTML 전체 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java에서 JavaScript 실행 완전 가이드](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hogyan rasterizáljunk SVG-t Pythonban – Teljes útmutató
 url: /hu/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rasterizáljunk SVG-t Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan rasterizáljunk SVG-t Pythonban**, amikor egy bitmapre van szükséged egy webes bélyegképhez vagy nyomtatható képhez? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk az SVG betöltésén, a méretek módosításán és a PNG‑ként való exportáláson – mindezt csak néhány kódsorral.
@@ -270,8 +266,3 @@ Ha bármilyen problémába ütköztél, vagy van ötleted a bővítésekhez, hag
 - [Hogyan konvertáljunk SVG-t képpé az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [SVG konvertálása PDF‑be .NET‑ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

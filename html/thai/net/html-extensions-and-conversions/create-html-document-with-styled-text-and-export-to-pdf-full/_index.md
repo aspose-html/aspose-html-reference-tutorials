@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML พร้อมข้อควา�
 url: /th/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML พร้อมข้อความที่มีสไตล์และส่งออกเป็น PDF
 
 เคยต้อง **สร้างเอกสาร HTML** แบบทันทีและแปลงเป็น PDF โดยไม่ต้องออกจากโค้ด C# ของคุณหรือไม่? ไม่ว่าจะเป็นการสร้างเครื่องมือรายงาน, ตัวสร้างใบแจ้งหนี้, หรือเพียงการแสดงตัวอย่างอย่างรวดเร็วให้ผู้ใช้ ข่าวดีคือคุณทำได้ในไม่กี่บรรทัดด้วย Aspose.HTML และคุณจะได้ควบคุมฟอนต์, ขนาดฟอนต์, รวมถึงสไตล์ตัวหนา‑เอียงอย่างเต็มที่
@@ -186,8 +182,3 @@ class Program
 - สำรวจการทำ PDF/A หากต้องการเอกสารระดับการเก็บถาวร  
 
 ปรับเปลี่ยนฟอนต์, ขนาด, หรือสีตามที่คุณต้องการ — ไม่มีขีดจำกัดในการสร้างไฟล์ PDF ด้วยโปรแกรมของคุณเอง ขอให้เขียนโค้ดสนุกและ PDF ของคุณแสดงผลตามที่คุณคาดหวังเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

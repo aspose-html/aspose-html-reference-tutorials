@@ -25,10 +25,6 @@ title: Jak spakować HTML w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak spakować html w C# – Kompletny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **spakować html** pliki, aby móc dostarczyć stronę wraz z jej CSS, obrazami i skryptami jako pojedynczy pakiet? Nie jesteś jedyny. W wielu scenariuszach wdrażania stron internetowych chcesz przenośny pakiet, który współpracownik może wrzucić do folderu i od razu otworzyć. Dobra wiadomość jest taka, że przy kilku linijkach C# i bibliotece Aspose.HTML możesz **zapisać html z css**, osadzić obrazy i **utworzyć archiwum zip c#** bez żadnych folderów tymczasowych.
@@ -264,8 +260,3 @@ Gotowy na kolejne wyzwanie? Spróbuj spakować wiele stron HTML w jednym ZIP, lu
 Jeśli ten przewodnik okazał się pomocny, udostępnij go, zostaw komentarz z własnymi modyfikacjami lub zapoznaj się z dokumentacją Aspose.HTML, aby poznać bardziej zaawansowane scenariusze, takie jak konwersja PDF czy renderowanie HTML do obrazu. Szczęśliwego kodowania! 
 
 ![jak spakować html](/images/how-to-zip-html.png){: .center-image alt="ilustracja jak spakować html"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

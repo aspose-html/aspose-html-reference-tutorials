@@ -53,10 +53,6 @@ title: Stel afbeeldingsbreedte en -hoogte in bij het converteren van Word naar P
 url: /nl/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel afbeeldingsbreedte en -hoogte in bij het converteren van Word naar PNG – Complete gids
 
 Heb je je ooit afgevraagd hoe je **afbeeldingsbreedte en -hoogte** kunt **instellen terwijl je Word naar PNG converteert**? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de standaardexport een wazige afbeelding of de verkeerde afmetingen oplevert, en vervolgens besteden ze uren aan het zoeken naar een oplossing die echt werkt.
@@ -264,14 +260,8 @@ namespace WordToPngDemo
 
 **Uitvoeren:** Bouw het project, plaats een geldig `input.docx` op het opgegeven pad, en start het. Je zou een `output.png` moeten zien van exact **1024 × 768** pixel, gerenderd met vloeiende randen.
 
-
 ## Gerelateerde tutorials
 
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

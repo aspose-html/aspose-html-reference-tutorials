@@ -21,10 +21,6 @@ title: 頂層 await 範例 – 在 JavaScript 中使用 await 延遲
 url: /zh-hant/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # top level await 範例 – 在 JavaScript 中使用 await delay
 
 有沒有想過在不把所有程式碼包在 async IIFE 裡的情況下，暫停模組執行？這正是 **top level await 範例** 能做到的事。在本教學中，我們會一步步示範一個小型網頁，使用 `await delay javascript` 來延遲工作，接著建立一個利用 **public class fields javascript** 的 **increment counter class**。完成後，你將得到一段可直接複製貼上的程式碼，能在任何現代瀏覽器中執行。
@@ -161,8 +157,3 @@ A: 對計數器本身不是必須，但 static 區塊是一個方便的方式，
 接下來，你可以嘗試更複雜的 async 流程、把 delay 換成真實的 API 呼叫，或為 class 加入更多方法。記住，現代 JavaScript 讓模組本身就能作為第一級的 async 實體——不需要額外的包裝。
 
 祝開發順利，歡迎在留言區分享你的變化。如果本教學對你有幫助，別忘了分享給仍在與 async 模式奮戰的同事！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

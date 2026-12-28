@@ -23,10 +23,6 @@ title: Nastavte uživatelský agent pro bezhlavé renderování HTML – komplet
 url: /cs/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení User Agent pro headless HTML rendering – Kompletní průvodce
 
 Už jste někdy potřebovali **nastavit user agent** při scrapování webu, ale nebyli jste si jisti, jak to ovlivňuje vykreslenou stránku? Nejste v tom sami. V mnoha headless scénářích server rozhoduje, jaký HTML pošle na základě UA řetězce, takže jeho správné nastavení může být rozdíl mezi prázdnou stránkou a obsahem, který skutečně potřebujete.  
@@ -189,8 +185,3 @@ Nyní víte, jak **nastavit user agent** pro spolehlivé **headless HTML renderi
 Dále zkuste vyměnit URL za stránku, která na základě UA řetězce podává odlišný obsah, nebo experimentujte s vyššími DPI hodnotami a sledujte, jak se mění CSS rozvržení. Můžete také prozkoumat přetížení `HTMLDocument.save` v knihovně pro generování PDF – další užitečný způsob, jak archivovat vykreslené stránky.
 
 Šťastné programování a ať vaše scrapers zůstávají neodhaleni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

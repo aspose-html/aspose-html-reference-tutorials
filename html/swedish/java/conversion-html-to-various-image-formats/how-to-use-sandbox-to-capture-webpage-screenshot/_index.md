@@ -24,10 +24,6 @@ title: Hur du använder Sandbox för att ta en skärmdump av en webbsida
 url: /sv/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Sandbox för att fånga en webbsideskärmdump
 
 Att använda sandbox för att fånga en webbsideskärmdump är ett vanligt behov när du behöver en pixel‑perfekt förhandsgranskning av en responsiv sida. I den här guiden visar vi också hur du **sparar HTML som PNG** med Aspose.HTML för Java, och täcker allt från *html till bildkonvertering* till *html till png konvertering* i ett enda, reproducerbart exempel.
@@ -197,8 +193,3 @@ Du vet nu **hur man använder sandbox** för att fånga en webbsideskärmdump, s
 Vad blir nästa steg? Prova att byta PNG‑utdata mot en PDF, experimentera med olika device‑pixel‑ratio‑värden för att efterlikna Retina‑skärmar, eller automatisera batch‑behandling av dussintals URL:er. Samma sandbox‑teknik kan också återanvändas för **html till png konvertering** i CI‑pipelines, visuell regressions‑testning eller för att generera miniatyrer för ett innehållshanteringssystem.
 
 Känn dig fri att lämna en kommentar om du stöter på problem, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

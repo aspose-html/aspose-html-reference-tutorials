@@ -25,10 +25,6 @@ title: Criar PDF a partir de EPUB – Guia Java passo a passo
 url: /pt/java/converting-epub-to-pdf/create-pdf-from-epub-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de EPUB – Tutorial Completo em Java  
 
 Já precisou **criar PDF a partir de EPUB** mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores encontram esse obstáculo ao construir leitores de e‑books, pipelines de gerenciamento de conteúdo ou ferramentas de publicação automatizadas.  
@@ -242,8 +238,3 @@ Todas essas opções se enquadram no tema mais amplo de **como configurar PDF** 
 Acabamos de cobrir tudo o que você precisa para **criar PDF a partir de EPUB** usando Aspose.HTML para Java: desde a configuração do projeto, passando pela definição da contagem e tamanho de página, até o tratamento de erros e verificação da saída. O trecho de código completo acima funciona imediatamente, e as dicas opcionais ajudam a escalar a solução para cargas de trabalho reais.
 
 Experimente — troque os caminhos dos arquivos, brinque com `setPageCount` e veja como o PDF muda. Quando estiver confortável, explore as opções avançadas de configuração e transforme  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

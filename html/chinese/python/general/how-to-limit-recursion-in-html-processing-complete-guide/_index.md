@@ -52,10 +52,6 @@ title: 如何在 HTML 处理时限制递归——完整指南
 url: /zh/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何限制 HTML 处理中的递归 – 完整指南
 
 有没有想过在解析巨大的 HTML 文件时 **如何限制递归**？很可能你已经遇到过栈溢出错误，或者脚本因为资源不断拉取更多资源而永远卡住。简而言之，失控的递归深度会把一次简单的转换变成噩梦。
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Establecer el tamaño de página del PDF e incrustar fuentes para EPUB a 
 url: /es/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer tamaño de página PDF e incrustar fuentes para EPUB a PDF en Java
 
 Si necesitas **establecer el tamaño de página PDF** mientras **conviertes EPUB a PDF** y garantizar que el documento resultante se vea exactamente como el original, estás en el lugar correcto. En este tutorial recorreremos un ejemplo completo y listo para producción en Java que muestra cómo **incrustar fuentes en PDF**, elegir un **tamaño de página PDF personalizado** y ejecutar la conversión con Aspose.HTML. Al final tendrás un programa listo para ejecutar que produce un PDF fiel cada vez.
@@ -219,10 +215,3 @@ Ahora sabes **cómo establecer el tamaño de página PDF** y **incrustar fuentes
 **Última actualización:** 2026-04-12  
 **Probado con:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

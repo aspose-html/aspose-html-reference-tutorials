@@ -56,10 +56,6 @@ title: Penangan Sumber Daya Kustom di C# – Render Halaman Web menjadi Gambar
 url: /id/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penangkap Sumber Daya Kustom di C# – Render Halaman Web ke Gambar
 
 Pernah bertanya‑tanya bagaimana cara **custom resource handler** untuk mendapatkan screenshot sempurna dari situs mana pun? Anda bukan satu‑satunya. Mengambil screenshot halaman web secara programatik dapat terasa seperti mengejar target yang bergerak, terutama ketika Anda membutuhkan gambar dan font disimpan tepat di tempat yang Anda inginkan.
@@ -243,8 +239,3 @@ Jangan ragu meninggalkan komentar jika Anda menemukan kendala atau menemukan tri
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Buat HTML dari String di C# – Panduan Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cara Merender HTML menjadi PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ schemas:
       back, minimizing I/O.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to remove files from zip with Aspose.HTML for Java
 
 ## Introduction
@@ -89,7 +85,7 @@ When you need to inspect or extract data, the handler lets you **read zip archiv
 
 The `ZIP Archive Message Handler` is Aspose.HTML's high‑performance component that manages ZIP entries in memory. It supports **50+** file formats and can process archives with hundreds of megabytes without loading the whole file into RAM.  
 
-Want to get started? [Read more about ZIP Archive Message Handler]({{< relref "zip-archive-message-handler/_index.md" >}}) and see how simple it can be to integrate this feature into your projects.
+Want to get started? [Read more about ZIP Archive Message Handler](zip-archive-message-handler/) and see how simple it can be to integrate this feature into your projects.
 
 ## ZIP File Schema Handler in Aspose.HTML for Java
 
@@ -97,16 +93,16 @@ The `ZIP File Schema Handler` lets you define a virtual file‑system layout ins
 
 What’s cool is that you can adjust the content dynamically, ensuring users always receive the latest version of your data without hassle. The step‑by‑step guide makes it easy to implement this handler, no matter your skill level.  
 
-Curious about how to implement it? [Read more about ZIP File Schema Handler]({{< relref "zip-file-schema-handler/_index.md" >}}) and become a pro at ZIP file handling with Aspose.HTML for Java.
+Curious about how to implement it? [Read more about ZIP File Schema Handler](zip-file-schema-handler/) and become a pro at ZIP file handling with Aspose.HTML for Java.
 
 ## Why remove files from zip with Aspose.HTML?
 
 Removing files directly from a ZIP reduces disk I/O by up to **70 %** compared with extracting and re‑zipping the entire archive. It also lowers memory consumption because only the modified sections are rewritten. For large enterprise deployments, this translates to faster deployment cycles and lower infrastructure costs.
 
 ## Handling ZIP Files in Aspose.HTML for Java Tutorials
-### [ZIP Archive Message Handler in Aspose.HTML for Java]({{< relref "zip-archive-message-handler/_index.md" >}})
+### [ZIP Archive Message Handler in Aspose.HTML for Java](zip-archive-message-handler/)
 Learn how to create a ZIP Archive Message Handler using Aspose.HTML for Java. This guide breaks down each step to help you efficiently manage and serve files from ZIP archives.
-### [ZIP File Schema Handler in Aspose.HTML for Java]({{< relref "zip-file-schema-handler/_index.md" >}})
+### [ZIP File Schema Handler in Aspose.HTML for Java](zip-file-schema-handler/)
 Master ZIP file handling in Java with Aspose.HTML. Learn how to implement a ZIP file schema handler, serving files directly from ZIP archives with detailed, step‑by‑step guidance.
 
 ## Frequently asked questions
@@ -132,17 +128,8 @@ A: The operation is performed in‑memory and writes only the modified parts bac
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [ZIP Archive Message Handler in Aspose.HTML for Java]({{< relref "/html/java/handling-zip-files/zip-archive-message-handler/_index.md" >}})
-- [Read ZIP Entry Java – ZIP Handler in Aspose.HTML]({{< relref "/html/java/handling-zip-files/zip-file-schema-handler/_index.md" >}})
-- [Convert ZIP to PDF with Aspose.HTML for Java]({{< relref "/html/java/message-handling-networking/zip-to-pdf/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [ZIP Archive Message Handler in Aspose.HTML for Java](../../html/java/handling-zip-files/zip-archive-message-handler/)
+- [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](../../html/java/handling-zip-files/zip-file-schema-handler/)
+- [Convert ZIP to PDF with Aspose.HTML for Java](../../html/java/message-handling-networking/zip-to-pdf/)

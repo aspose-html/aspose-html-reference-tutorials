@@ -24,10 +24,6 @@ title: Převod HTML do PDF pomocí Javy – kompletní průvodce
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF pomocí Javy – Kompletní průvodce
 
 Potřebujete **převést HTML do PDF** pomocí Javy? Jste na správném místě. V tomto tutoriálu vás provedeme převodem HTML do PDF pomocí knihovny Aspose.HTML a také se podíváme na to, jak **povolit JavaScript v PDF**, vytvořit **PDF s vysokým rozlišením**, **nastavit DPI PDF** a použít **jednotné okraje stránky**—vše v jednom jednoduchém příkladu.
@@ -193,8 +189,3 @@ Právě jsme probrali vše, co potřebujete k **převodu HTML do PDF** v Javě p
 Co dál? Zkuste změnit DPI na 600 pro kvalitu tisku, experimentujte s orientací na šířku, nebo spojte více HTML souborů do jednoho PDF pomocí třídy `PdfDocument` od Aspose. Knihovna je dostatečně flexibilní pro hromadné zpracování, vodoznaky nebo dokonce digitální podepisování.
 
 Pokud narazíte na problém, zkontrolujte, že JAR Aspose.HTML odpovídá vaší verzi JDK, a ujistěte se, že HTML soubor a jeho zdroje jsou dostupné. Šťastné programování a ať se vaše PDF vždy vykreslí přesně tak, jak jste si představovali!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

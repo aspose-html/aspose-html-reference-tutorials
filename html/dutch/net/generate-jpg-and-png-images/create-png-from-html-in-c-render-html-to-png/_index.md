@@ -24,10 +24,6 @@ title: Maak PNG van HTML in C# – Render HTML naar PNG
 url: /nl/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG van HTML in C# – Render HTML naar PNG
 
 Heb je ooit **PNG van HTML maken** nodig gehad in een .NET‑applicatie? Je bent niet de enige—HTML‑fragmenten omzetten naar scherpe PNG‑afbeeldingen is een veelvoorkomende taak voor rapportage, miniatuur‑generatie of e‑mail‑voorbeelden. In deze tutorial lopen we het volledige proces door, van het installeren van de bibliotheek tot het renderen van de uiteindelijke afbeelding, zodat je **HTML naar PNG renderen** met slechts een paar regels code.
@@ -213,8 +209,3 @@ Vervolgens kun je custom lettertypen toevoegen, multi‑page PDF's genereren van
 Heb je meer vragen? Laat een reactie achter, experimenteer met de opties, en happy coding! 
 
 ![create png from html example](placeholder-image.png "create png from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน JavaScript เมื่อแ�
 url: /th/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน JavaScript เมื่อแปลง HTML เป็น PDF ใน Java
 
 เคยสงสัย **วิธีเปิดใช้งาน JavaScript** ระหว่างการแปลง HTML‑to‑PDF หรือไม่? บางครั้งคุณอาจพยายามเรนเดอร์แดชบอร์ด แต่กราฟยังคงเป็นค่าว่างเพราะสคริปต์ของหน้าไม่เคยทำงาน นี่เป็นปัญหาที่พบบ่อย—JavaScript จะถูกปิดโดยค่าเริ่มต้นเพื่อความปลอดภัย ทำให้เนื้อหาแบบไดนามิกหายไป  
@@ -147,8 +143,3 @@ Aspose.HTML ไม่ได้จำกัดแค่ PDF คุณสามา
 ---
 
 ![how to enable javascript in Aspose HTML to PDF conversion](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

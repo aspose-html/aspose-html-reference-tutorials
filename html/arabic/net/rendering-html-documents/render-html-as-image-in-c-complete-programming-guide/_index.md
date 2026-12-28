@@ -21,10 +21,6 @@ title: تحويل HTML إلى صورة في C# – دليل برمجي شامل
 url: /ar/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة في C# – دليل برمجة شامل
 
 هل احتجت يومًا إلى **render html as image** لكنك لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك—فالعديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى صورة مصغرة لصفحة ويب، أو معاينة PDF، أو بانر بريد إلكتروني يتم إنشاؤه في الوقت الفعلي.  
@@ -275,8 +271,3 @@ class Program
 - التلاعب بـ `ImageRenderingOptions.BackgroundColor` لإنشاء صور بخلفيات مخصصة.  
 
 إذا واجهت أي مشاكل—مثل الخطوط المفقودة أو الموارد الخارجية—ارجع إلى قسم “أسئلة شائعة” أو اترك تعليقًا أدناه. نتمنى لك تحويلًا سعيدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

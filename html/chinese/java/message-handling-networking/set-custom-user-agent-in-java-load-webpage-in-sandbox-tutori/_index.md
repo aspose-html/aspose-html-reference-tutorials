@@ -20,10 +20,6 @@ title: 在 Java 中设置自定义用户代理 – 沙箱加载网页教程
 url: /zh/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置自定义用户代理 – 在沙箱中加载网页
 
 是否曾经需要**在 Java 中设置自定义用户代理**，但不确定如何让目标站点认为你是移动浏览器？你并非唯一遇到这种情况的人。许多站点会根据 *User‑Agent* 头部的不同返回不同的 HTML，甚至在头部不熟悉时直接阻止请求。好消息是？使用 Aspose.HTML，你可以在沙箱中**设置自定义用户代理**，加载页面，并像真实设备渲染一样操作 DOM。
@@ -186,8 +182,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 随意尝试不同的设备字符串、屏幕尺寸，甚至自定义头部。你玩得越多，就越能理解服务器对各种代理的响应——这是一项对网页自动化、测试和数据提取至关重要的技能。
 
 祝编码愉快，愿你的请求总能被接受！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

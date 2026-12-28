@@ -24,10 +24,6 @@ title: Как преобразовать HTML в PNG с помощью Aspose.Ht
 url: /ru/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как преобразовать html в PNG с помощью Aspose.Html – пошаговое руководство
 
 Когда‑нибудь задавались вопросом, **как преобразовать html** в файл растрового изображения? В этом руководстве мы покажем, как **преобразовать html** в PNG с помощью Aspose.Html для .NET. Независимо от того, создаёте ли вы сервис отчётности, генерируете миниатюры для писем или просто хотите быстро увидеть визуализацию фрагмента, преобразование HTML в изображение — полезный приём.
@@ -216,8 +212,3 @@ class Program
 Что дальше? Попробуйте заменить формат PNG на JPEG, если важен размер файла, поэкспериментируйте с более высоким DPI для печатного качества или передайте сгенерированный PNG в генератор PDF для полного документооборота. API достаточно гибок, чтобы поддержать все эти сценарии.
 
 Если столкнётесь с проблемами — например, отсутствующим шрифтом или неожиданным макетом — оставьте комментарий ниже. Приятного рендеринга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

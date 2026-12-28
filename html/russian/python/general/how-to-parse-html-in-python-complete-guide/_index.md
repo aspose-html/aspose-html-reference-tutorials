@@ -52,10 +52,6 @@ title: Как парсить HTML в Python — Полное руководст�
 url: /ru/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как парсить HTML в Python – Полное руководство
 
 Когда‑то задавались вопросом, **как парсить HTML** в скрипте Python без тяжёлого браузера? Вы не одиноки. Большинству из нас достаточно **загрузить HTML‑файл**, собрать несколько заголовков и, возможно, вытащить пару ссылок для скачивания. В этом руководстве я покажу именно это — используя крошечную библиотеку, CSS‑селектор и пример XPath contains для **получения значений атрибута href**.
@@ -253,8 +249,3 @@ if __name__ == "__main__":
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

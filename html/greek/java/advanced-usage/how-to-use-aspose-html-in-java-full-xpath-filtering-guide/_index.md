@@ -68,10 +68,6 @@ title: Πώς να επαναλάβετε το NodeList στη Java χρησιμ
 url: /el/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επαναλάβετε το NodeList σε Java χρησιμοποιώντας το Aspose HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να εξάγετε δεδομένα από έναν HTML κατάλογο χωρίς να γράψετε έναν προσαρμοσμένο parser; Δεν είστε ο μόνος. Οι περισσότεροι προγραμματιστές Java συναντούν δυσκολίες όταν πρέπει να ερωτήσουν ένα αρχείο HTML με XPath 3.1, ειδικά όταν ο στόχος είναι να **λάβετε το κείμενο του στοιχείου java** για συγκεκριμένους κόμβους.  
@@ -289,10 +285,3 @@ A: Ναι. Μετά την επανάληψη της `NodeList`, μπορείτ�
 - [Επανάληψη Nodelist Java Ανάγνωση Html Λήψη Πηγής Εικόνας](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Πώς να χρησιμοποιήσετε Xpath σε Java Ανάγνωση Html και Εξαγωγή Κειμένου](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Πώς να χρησιμοποιήσετε Aspose Html σε Java Οδηγός Πλήρους Φιλτραρίσματος Xpath](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

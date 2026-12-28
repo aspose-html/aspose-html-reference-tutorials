@@ -29,10 +29,6 @@ title: C#でHTMLをPDFにレンダリング – HTML文字列からPDFへのガ�
 url: /ja/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PDF にレンダリング – 完全ガイド
 
 文字列から **HTML を PDF にレンダリング** したいが、ファイルシステムに触れたくないことはありませんか？ あなただけではありません。多くのマイクロサービスやサーバーレスシナリオでは、**物理的なファイルを一切作成せずに** PDF を生成する必要があり、そこで **カスタムリソースハンドラ** が救世主となります。
@@ -287,8 +283,3 @@ A: `Open` 呼び出し時にベース URI を指定します。例: `doc.Open(ht
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

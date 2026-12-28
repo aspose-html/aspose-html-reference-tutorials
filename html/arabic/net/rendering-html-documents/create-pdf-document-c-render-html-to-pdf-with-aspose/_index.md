@@ -22,10 +22,6 @@ title: إنشاء مستند PDF باستخدام C# – تحويل HTML إلى 
 url: /ar/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF C# – تحويل HTML إلى PDF باستخدام Aspose
 
 هل احتجت يومًا إلى **إنشاء مستند PDF C#** من سلسلة HTML ديناميكية وتساءلت لماذا يبدو النص غير واضح على لينكس؟ لست الوحيد الذي يحك رأسه. الخبر السار هو أن Aspose HTML يجعل من السهل **تحويل HTML إلى PDF**، ومع بضع خيارات إضافية يمكنك الحصول على حروف حادة كالموس حتى على الخوادم بدون واجهة.
@@ -219,8 +215,3 @@ return File(pdfBytes, "application/pdf", "report.pdf");
 - اجمع هذا التحويل مع طابور مهام خلفية (مثل Hangfire) لتوليد PDFs عند الطلب.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا واضحة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: วิธีเรนเดอร์ HTML ใน C# – คู่มื�
 url: /th/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเรนเดอร์ HTML ใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยสงสัย **วิธีการเรนเดอร์ HTML** ในแอปพลิเคชัน .NET โดยไม่ต้องดึงเอาเอนจินเบราว์เซอร์เต็มรูปแบบเข้ามาไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างตัวสร้างภาพย่อ, ตัวอย่างอีเมล, หรือแค่ต้องการภาพหน้าจอของหน้าเว็บอย่างรวดเร็ว การเชี่ยวชาญเทคนิคนี้สามารถช่วยคุณประหยัดเวลาหลายชั่วโมงได้
@@ -280,8 +276,3 @@ class Program
 - [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [วิธีเรนเดอร์ HTML เป็น PNG – คู่มือ C# เต็มรูปแบบ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [วิธีเรนเดอร์ HTML ไปเป็น PNG ด้วย Aspose – คู่มือเต็ม](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

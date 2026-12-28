@@ -47,10 +47,6 @@ title: طريقة set_license في Aspose HTML – كيفية تفعيل Aspos
 url: /ar/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طريقة set_license في aspose html – تفعيل Aspose.HTML في بايثون
 
 إذا كنت بحاجة إلى استخدام **set_license method aspose html** لفتح مجموعة الميزات الكاملة لـ Aspose.HTML في مشروع بايثون، فإن هذا الدليل سيرشدك عبر الخطوات الدقيقة. ستتعرف على سبب أهمية الطريقة، وكيفية العثور على ملف الترخيص الخاص بك، وما يجب فعله عندما تظهر المشكلات الشائعة.
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [تطبيق ترخيص مقاس في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [دروس وأمثلة كاملة لـ Aspose.HTML لـ .NET](/html/indonesian/net/)
 - [دروس كاملة وأمثلة لـ Aspose.HTML لـ .NET](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cara merasterkan SVG di Python – konversi SVG ke PNG dengan mudah
 url: /id/python/general/how-to-rasterize-svg-in-python-convert-svg-to-png-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merasterisasi SVG di Python – konversi SVG ke PNG dengan mudah
 
 Jika Anda perlu **cara merasterisasi svg** untuk aplikasi web, laporan, atau proses build otomatis, panduan ini memberikan solusi siap‑jalankan. Anda akan melihat cara **konversi svg ke png** dengan hanya beberapa baris Python, dan hasilnya adalah PNG tajam yang dapat Anda simpan atau layani secara langsung.
@@ -222,7 +218,6 @@ if __name__ == "__main__":
 
 Menjalankan `python svg_to_png
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -230,8 +225,3 @@ Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan
 - [How to Rasterize SVG in Python – Complete Guide](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
 - [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Create SVG Document in Python – Convert SVG to PNG Guide](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

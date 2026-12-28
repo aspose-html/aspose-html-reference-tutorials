@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/rendering-html-documents/render-mhtml-as-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất MHTML dưới dạng XPS trong .NET với Aspose.HTML
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ Bạn có thể tìm kiếm sự hỗ trợ và trợ giúp từ cộng đồng 
 
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.HTML dành cho .NET không?
  Có, bạn có thể lấy giấy phép tạm thời từ trang mua hàng[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

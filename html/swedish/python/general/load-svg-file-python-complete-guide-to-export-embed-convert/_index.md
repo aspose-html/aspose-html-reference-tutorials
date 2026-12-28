@@ -35,10 +35,6 @@ title: Läs in SVG-fil i Python – Komplett guide för export, inbäddning och 
 url: /sv/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda SVG-fil i Python – Komplett guide för export, inbäddning & konvertering
 
 Har du någonsin undrat hur man **load SVG file python** och sedan göra något användbart med den? Du är inte ensam—utvecklare behöver ständigt hämta en SVG till ett skript, justera den eller omvandla den till en rasterbild. I den här handledningen går vi igenom exakt det, samt hur man **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG**, och till och med **convert SVG to PNG** med Aspose .HTML-biblioteket.
@@ -241,8 +237,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Konvertera SVG till bild i .NET med Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Konvertera SVG till PDF i .NET med Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Konvertera SVG till XPS i .NET med Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

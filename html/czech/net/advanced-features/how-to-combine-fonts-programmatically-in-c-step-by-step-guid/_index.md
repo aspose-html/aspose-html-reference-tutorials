@@ -22,10 +22,6 @@ title: Jak programově kombinovat fonty v C# – krok za krokem průvodce
 url: /cs/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak programově kombinovat písma v C#
 
 Už jste se někdy zamýšleli **jak kombinovat písma** v jediném řádku C# kódu? Možná vytváříte webový editor, generátor PDF nebo herní UI a potřebujete text, který je zároveň **tučný** *a* *kurzíva*. Dobrou zprávou je, že nemusíte psát desítky samostatných volání – stačí malý bitový trik a máte hotovo.
@@ -226,8 +222,3 @@ Probrali jsme **jak kombinovat písma** v C# od základů: definování výčtu 
 Teď, když znáte tento trik, můžete experimentovat – přidat podtržení, přeškrtnutí nebo dokonce vlastní příznaky pro stín či reliéf. Vzor se skvěle škáluje a umožňuje udržet váš UI kód čistý a výmluvný.
 
 Pokud se vám tento průvodce hodil, zvažte jeho sdílení s kolegy nebo přidání hvězdičky do repozitáře, kde uchováváte své grafické utility. Šťastné kódování a ať váš text vždy vypadá přesně tak, jak si představujete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

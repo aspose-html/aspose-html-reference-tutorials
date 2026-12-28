@@ -52,10 +52,6 @@ title: HTML visszaküldése válaszként – Teljes útmutató a HTML rögzíté
 url: /hu/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML visszaküldése válaszként – Teljes útmutató a HTML rögzítéséhez és küldéséhez az Aspise.HTML segítségével
 
 Gondolkodtál már azon, hogyan **adhatsz vissza HTML-t válaszként** egy .NET végpontról anélkül, hogy ideiglenes fájlokat írnál a lemezre? Nem vagy egyedül. Sok mikro‑szolgáltatásban vagy serverless funkcióban azonnal szükség van a HTML jelölőnyelvre, akár egy e‑mailbe ágyazva, akár visszaadva egy böngészőnek.  
@@ -247,8 +243,3 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
 - [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML PNG‑re renderelése Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Adatkezelés és adatfolyam-kezelés az Aspose.HTML‑ben Java‑hoz](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

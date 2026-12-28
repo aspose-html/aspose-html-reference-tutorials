@@ -25,10 +25,6 @@ title: Obtener la versión del ensamblado en C# – Guía rápida para recuperar
 url: /es/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la versión del ensamblado en C# – Guía rápida
 
 ¿Alguna vez necesitaste **obtener la versión del ensamblado** de una DLL de terceros pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con ese obstáculo al depurar o registrar detalles de bibliotecas. La buena noticia es que .NET incluye una API de reflexión ordenada que te permite **cómo obtener la versión** sin añadir paquetes extra.
@@ -241,8 +237,3 @@ Hemos cubierto todo lo que necesitas para **obtener la versión del ensamblado**
 Con estos fragmentos puedes responder con confianza a “**cómo obtener la versión**” de cualquier biblioteca .NET, ya sea Aspose.HTML, Newtonsoft.Json o un plugin personalizado que hayas creado. ¿Próximos pasos? Intenta registrar la versión al iniciar la aplicación, o crea una pequeña página de diagnóstico que liste todos los ensamblados cargados y sus versiones—ideal para tickets de soporte y auditorías de cumplimiento.
 
 ¡Feliz codificación, y recuerda: una llamada rápida a reflexión suele ser todo lo que necesitas para **recuperar la versión de la biblioteca** y mantener tu software transparente! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

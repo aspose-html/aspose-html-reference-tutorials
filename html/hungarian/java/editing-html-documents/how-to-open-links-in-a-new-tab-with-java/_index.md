@@ -35,10 +35,6 @@ title: Hogyan nyissunk meg linkeket új lapon Java-val
 url: /hu/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyissunk meg linkeket új lapon Java-val
 
 Ha **új lapon szeretnél megnyitni linkeket** egy statikus HTML fájlból, ez az útmutató pontosan megmutatja, hogyan teheted ezt. Megtanulod, hogyan **parse-olod a HTML-t Java-ban**, **keresd meg a külső linkeket**, **add hozzá a target="_blank" attribútumot**, és **mentsd el a módosított HTML-t** anélkül, hogy elhagynád az IDE-det.
@@ -224,8 +220,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjunk CSS-t Java-ban – HTML betöltése, linkek számlálása és XPath kiértékelése](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Hogyan parse-oljuk a HTML-t Java-ban – Szöveg kinyerése HTML cikkekből](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Új HTML elem létrehozása Java-val – Teljes Aspose.HTML útmutató](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

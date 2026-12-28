@@ -33,10 +33,6 @@ title: जावा में CSS बैकग्राउंड प्राप
 url: /hi/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में CSS बैकग्राउंड प्राप्त करें – पूर्ण Aspose.HTML गाइड
 
 क्या आपको कभी सर्वर साइड पर HTML प्रोसेस करते समय किसी एलिमेंट का **CSS बैकग्राउंड** प्राप्त करने की जरूरत पड़ी है? शायद आप PDF जेनरेटर, वेब‑स्क्रैपर बना रहे हैं, या सिर्फ स्टाइलिंग वैलिडेट करना चाहते हैं। Java में, Aspose.HTML लाइब्रेरी इसे आसान बनाती है। इस ट्यूटोरियल में हम **load HTML document Java** करेंगे, computed style निकालेंगे, और **background color** तथा **font size** को **retrieve** करेंगे—सभी कुछ लाइनों में।
@@ -266,7 +262,6 @@ Font size (computed): 18px
 
 ---
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -274,8 +269,3 @@ Font size (computed): 18px
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

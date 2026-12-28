@@ -54,10 +54,6 @@ title: Dapatkan elemen berdasarkan ID di Python – Panduan Lengkap Manipulasi H
 url: /id/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan elemen berdasarkan id di Python – Panduan Lengkap Manipulasi HTML
 
 Pernah perlu **mendapatkan elemen berdasarkan id** dari sebuah halaman HTML saat menulis skrip Python cepat? Anda tidak sendirian—banyak pengembang mengalami kendala yang sama ketika mulai merayapi situs atau mengutak‑atik laporan lokal. Kabar baiknya? Dengan beberapa baris kode Anda dapat membaca teks elemen, mengubah warna latar belakangnya, dan bahkan menambahkan atribut baru, semua tanpa meninggalkan editor Anda.
@@ -281,8 +277,3 @@ Setelah menguasai dasar‑dasarnya, pertimbangkan langkah selanjutnya berikut:
 - [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

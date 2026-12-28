@@ -65,10 +65,6 @@ title: EPUB PDF-re konvertálása Pythonban – Teljes lépésről lépésre út
 url: /hu/python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása PDF-re Pythonban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **konvertálhatod az EPUB-ot PDF-re** anélkül, hogy végtelen pluginok után kutatnál? Nem vagy egyedül. Akár személyes könyvtár‑eszközt építesz, akár jelentéskészítést automatizálsz, egy e‑könyv nyomtatható PDF‑re alakítása gyakori igény. A jó hír? Néhány Python sorral megteheted – manuális másolás‑beillesztés nélkül.
@@ -268,8 +264,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egyedi PDF oldalméret - PDF Save Options megadása EPUB‑ról PDF‑re](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
 - [Hogyan ágyazz be betűtípusokat EPUB‑ról PDF‑re konvertáláskor Java‑ban](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [EPUB konvertálása PDF‑re és képekre Aspose.HTML for Java‑val](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

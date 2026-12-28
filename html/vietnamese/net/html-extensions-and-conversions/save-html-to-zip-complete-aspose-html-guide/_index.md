@@ -48,10 +48,6 @@ title: Lưu HTML thành ZIP – Hướng dẫn toàn diện Aspose.Html
 url: /vi/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML thành ZIP – Hướng dẫn đầy đủ Aspose.Html
 
 Bạn đã bao giờ cần **lưu HTML thành ZIP** nhưng không chắc nên dùng API nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn gói một trang HTML cùng với hình ảnh, CSS và script vào một tệp nén duy nhất. Tin tốt? Aspose.Html làm cho việc này trở nên đơn giản, và với một `ResourceHandler` tùy chỉnh nhỏ, bạn có thể **tạo luồng lưu trữ zip** ngay trong quá trình.
@@ -274,14 +270,8 @@ Tiếp theo bạn nên làm gì? Hãy thử nén nhiều trang vào một archiv
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

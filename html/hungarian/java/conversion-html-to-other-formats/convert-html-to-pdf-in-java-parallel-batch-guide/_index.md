@@ -54,10 +54,6 @@ title: HTML konvertálása PDF-re Java-ban – Párhuzamos kötegelt útmutató
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-be Java-ban – Párhuzamos kötegelt útmutató
 
 Gondolkodtál már azon, hogyan **konvertálj HTML-t PDF-be Java-ban** anélkül, hogy leterhelnéd a CPU-t? Lehet, hogy van egy mappa tele jelentésekkel, számlákkal vagy marketingoldalakkal, és gyorsan PDF‑ekre kell őket átalakítanod. A jó hír? **Több HTML fájlt is konvertálhatsz PDF-be** párhuzamosan, perceket takarítva meg, amit egy unalmas, egy‑szálas ciklus igényelne.
@@ -278,8 +274,3 @@ A: Yes. Just add the dependency to your `module-info.java` if you’re using the
 
 **Q: What if I need to convert to other formats, like PNG?**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: HTML Dosyasını Python’da Yükle – Maksimum Derinliği Ayarla ve Bü
 url: /tr/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Dosyasını Python ile Yükleme – Maksimum Derinliği Ayarla ve Büyük Dosyaları Ayrıştır
 
 Ever wondered how to **load html file python** while keeping memory usage in check? You’re not alone—many developers hit a wall when a gigantic HTML page blows up their parser or crashes the script. The good news is that by configuring a *max handling depth* you can tell the parser to stop digging too deep, letting you **parse large html file** without blowing up your machine.
@@ -222,7 +218,6 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -230,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java'da HTML Belgeleri için Gelişmiş Dosya Yükleme](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Aspose.HTML for Java'da HTML Belgesini Dosyaya Kaydetme](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

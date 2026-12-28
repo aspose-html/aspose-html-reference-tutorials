@@ -51,10 +51,6 @@ title: Převod docx na markdown – Kompletní průvodce krok za krokem
 url: /cs/python/general/convert-docx-to-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na markdown – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **převést docx na markdown** bez toho, abyste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů potřebuje *exportovat word do markdown* pro generátory statických stránek, dokumentační pipeline nebo jen pro udržení lehké verze smlouvy. V tomto tutoriálu vás provedeme čistým, reprodukovatelným způsobem, jak **převést docx na markdown** pomocí Aspose.Words pro Python / .NET, a podíváme se na drobné úskalí, která lidem často způsobují potíže.
@@ -302,8 +298,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown na HTML Java - Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [převod docx na png – vytvoření zip archivu c# tutoriál](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

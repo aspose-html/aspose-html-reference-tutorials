@@ -55,10 +55,6 @@ title: 使用 Aspose.Html 從 HTML 產生 PNG – 完整 C# 指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Html 從 HTML 建立 PNG – 完整 C# 指南
 
 有沒有想過如何在不與大量命令列工具搏鬥的情況下 **從 HTML 建立 PNG**？你並不孤單。許多開發人員需要將動態網頁片段轉換為清晰的 PNG 圖像，用於報告、電郵或縮圖，且希望有可靠的程式化方式。於本指南中，我們將把 HTML 轉換為 PNG、將 HTML 儲存為 PNG，甚至在單一、乾淨的 C# 解決方案中 **結合字型樣式**（斜體 + 粗體）。
@@ -271,8 +267,3 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 - [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [如何將 HTML 渲染為 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [從 HTML 建立 PNG – 完整 C# 渲染指南](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

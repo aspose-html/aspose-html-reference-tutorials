@@ -67,10 +67,6 @@ title: Maak een in‑memory HTML‑document met Aspose.HTML – Complete gids
 url: /nl/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een In‑Memory HTML‑document met Aspose.HTML – Complete gids
 
 Heb je ooit moeten **een in‑memory HTML‑document maken** maar wilde je je schijf niet vervuilen met tijdelijke bestanden? Je bent niet de enige. Of je nu een e‑mail‑templating‑engine, een PDF‑converter of een headless browser bouwt, het verwerken van HTML uitsluitend in het geheugen houdt alles snel en netjes. In deze gids lopen we de exacte stappen door om **een in‑memory HTML‑document te maken** met Aspose.HTML voor .NET en vervolgens **HTML naar stream te converteren** zodat je het direct kunt doorgeven aan een andere API—geen bestands‑I/O nodig.
@@ -203,8 +199,6 @@ Door `resource.Type` te controleren kun je beslissen om een `MemoryStream` terug
 
 Hieronder staat een zelf‑containend programma dat je kunt copy‑pasten in een console‑app. Het maakt een in‑memory HTML‑document, converteert het naar een stream, en print het resultaat naar de console.
 
-
-
 ## Wat je hierna zou moeten leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -212,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Memory Stream Provider in .NET met Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Stream Provider maken in .NET met Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – Volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'HTML till PDF-handledning: Konvertera webbsidor till PDF med Java'
 url: /sv/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML till PDF‑handledning – Gör om vilken webbsida som helst till en PDF med Java
 
 Har du någonsin behövt en **HTML till PDF‑handledning** eftersom du vill leverera en utskrivbar version av en rapport, faktura eller marknadsföringssida? Du är inte ensam. I många projekt är det snabbaste sättet att dela ett stylat dokument att konvertera en webbsida direkt till PDF. Som tur är gör Aspose HTML for Java den konverteringen med ett enda kodrad.
@@ -244,8 +240,3 @@ Har du frågor, eller stött på ett märkligt edge‑case? Lämna en kommentar 
 ---
 
 ![HTML till PDF‑handledning skärmbild](image.png "HTML till PDF‑handledning"){: alt="HTML till PDF‑handledning"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

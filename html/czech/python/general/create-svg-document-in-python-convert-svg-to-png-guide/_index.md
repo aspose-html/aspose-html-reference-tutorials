@@ -30,10 +30,6 @@ title: Vytvoření SVG dokumentu v Pythonu – Průvodce převodem SVG na PNG
 url: /cs/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření SVG dokumentu v Pythonu – Průvodce převodem SVG na PNG
 
 Už jste někdy potřebovali **create SVG document** v Pythonu, ale nebyli jste si jisti, kde začít? Nejste jediní — vývojáři se neustále ptají: „Jak převést vektorový výkres na PNG, aniž bychom se museli zabývat externími nástroji?“ Dobrou zprávou je, že s Aspose.HTML pro Python můžete vytvořit SVG, **save SVG file**, a **export SVG as PNG** během několika řádků kódu.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložení SVG dokumentu v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Renderování SVG dokumentu jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

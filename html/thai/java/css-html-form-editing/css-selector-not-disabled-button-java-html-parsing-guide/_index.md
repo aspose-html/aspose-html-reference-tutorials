@@ -34,10 +34,6 @@ title: ตัวเลือก CSS สำหรับปุ่มที่ไ�
 url: /th/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – Complete Java HTML Parsing Tutorial
 
 เคยสงสัยไหมว่า **css selector not disabled button** ทำอย่างไรเมื่อคุณกำลังทำการแยกวิเคราะห์ไฟล์ HTML ด้วย Java? คุณไม่ได้เป็นคนเดียวที่หัวเราะกับปัญหานี้ ไม่ว่าคุณจะกำลังสร้างเว็บ‑สคราเปอร์, ทดสอบส่วน UI, หรือแค่ต้องการดึงข้อมูลจากหน้าเว็บแบบคงที่ การเชี่ยวชาญทั้ง XPath และ CSS selector ใน Java จะช่วยเพิ่มประสิทธิภาพการทำงานอย่างมาก
@@ -189,8 +185,3 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

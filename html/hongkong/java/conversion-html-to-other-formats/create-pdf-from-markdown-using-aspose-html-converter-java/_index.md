@@ -23,10 +23,6 @@ title: 使用 Aspose HTML Converter（Java）從 Markdown 建立 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose HTML Converter（Java）從 Markdown 建立 PDF
 
 是否曾需要 **從 markdown 建立 PDF**，卻不確定哪個函式庫能完成繁重的工作？你並不孤單——許多開發者在嘗試自動化文件流程時都會碰到這個問題。好消息是？使用 Aspose HTML for Java，你只需幾行程式碼就能把 `.md` 檔案轉換成精美的 PDF。
@@ -171,8 +167,3 @@ public class BatchMdToPdf {
 歡迎自行嘗試：自訂頁面尺寸、加入封面頁，或在轉換前合併多個 Markdown 檔案。可能性無限，而你剛寫的程式碼則是所有想法的堅實基礎。
 
 如果在實作過程中遇到問題，或有有趣的使用案例想分享，歡迎在下方留言。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

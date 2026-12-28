@@ -24,10 +24,6 @@ title: HTML naar PDF converteren – Aangepaste paginagrootte en marges in Java
 url: /nl/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren – Aangepaste paginagrootte en marges in Java
 
 Heb je ooit **HTML naar PDF moeten converteren** en je afgevraagd hoe je de paginadimensies kunt regelen? In deze tutorial lopen we je stap voor stap door een complete, kant‑klaar oplossing die laat zien hoe je **HTML naar PDF kunt converteren** met een *aangepaste PDF-paginagrootte*, hoe je **PDF-marges kunt instellen**, en zelfs hoe je **PDF-paginabreedte kunt instellen** met behulp van Aspose.HTML voor Java.  
@@ -231,8 +227,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

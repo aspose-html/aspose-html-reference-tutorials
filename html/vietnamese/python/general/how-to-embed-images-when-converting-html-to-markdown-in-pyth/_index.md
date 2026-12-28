@@ -62,10 +62,6 @@ title: Cách chèn ảnh khi chuyển HTML sang Markdown trong Python
 url: /vi/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh khi chuyển đổi HTML sang Markdown trong Python
 
 Nếu bạn cần **cách nhúng hình ảnh** trong quá trình chuyển đổi HTML‑to‑Markdown, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sử dụng Aspose.HTML cho Python, bạn có thể nhúng hình ảnh dưới dạng chuỗi Base‑64 để tệp Markdown kết quả chứa các hình ảnh trực tiếp. Điều này loại bỏ các liên kết bị hỏng và làm cho tài liệu di động.
@@ -218,8 +214,3 @@ Những hướng dẫn sau đây bao phủ các chủ đề liên quan chặt ch
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

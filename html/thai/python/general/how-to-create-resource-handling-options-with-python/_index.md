@@ -32,10 +32,6 @@ title: วิธีสร้างตัวเลือกการจัดก�
 url: /th/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างตัวเลือกการจัดการทรัพยากรด้วย Python
 
 หากคุณต้องการ **สร้างตัวเลือกการจัดการทรัพยากร** สำหรับการส่งออกเป็น Markdown คู่มือนี้จะให้วิธีแก้ไขที่ครบถ้วน คุณจะได้เห็นอย่างชัดเจน **วิธีตั้งค่าความลึกสูงสุดของการจัดการ** เพื่อให้ทรัพยากรที่ซ้อนกันหยุดการประมวลผลหลังจากระดับที่ต้องการ
@@ -183,8 +179,3 @@ viewer.set_logging(True)  # Enable detailed logs
 - [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [วิธีบีบอัด HTML ใน C# – บทเรียนตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [วิธีสร้างตัวจัดการสคีมาที่กำหนดเองด้วย Aspose.HTML สำหรับ Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

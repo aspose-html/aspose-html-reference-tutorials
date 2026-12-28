@@ -22,10 +22,6 @@ title: Body에 요소 추가 – Aspose.HTML와 함께하는 완전 C# 가이드
 url: /ko/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 본문에 요소 추가 – Aspose.HTML을 활용한 완전한 C# 가이드
 
 C#에서 HTML 문서의 **append element to body**가 필요했지만 예제들이 항상 반쯤 완성된 것처럼 보이는 경우가 있나요? 혼자가 아닙니다. 많은 빠른 시작 스니펫에서는 단락이 추가되는 것을 볼 수 있지만, 텍스트를 **set font weight bold**로 만들거나 **set font family arial**를 사용하는 등 스타일링 세부 사항은 생략됩니다.  
@@ -258,8 +254,3 @@ paragraph.SetAttribute("data-id", "12345");
 시도해 본 독특한 방법이 있나요? 댓글에 공유해 주세요. 즐거운 코딩 되세요!  
 
 <img src="append-element-to-body.png" alt="append element to body example" width="600">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

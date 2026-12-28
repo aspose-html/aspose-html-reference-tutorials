@@ -21,10 +21,6 @@ title: フォントスタイルをプログラムで適用する – 簡単C#ガ
 url: /ja/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントスタイルをプログラムで適用する – クイック C# ガイド
 
 UI 要素に **apply font style** を適用したいけど、どこから始めればいいか分からないことはありませんか？ あなただけではありません—多くの開発者が動的テキストフォーマットに手を出したときに同じ壁にぶつかります。良いニュースは、数分でラベルの外観を変更したり、テキストの下線を削除したり、プログラムで太字テキストを設定したりする方法が正確に分かるようになることです。
@@ -230,8 +226,3 @@ namespace FontStyleDemo
 ---
 
 ![C# でラベルにフォントスタイルを適用する方法を示すスクリーンショット](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

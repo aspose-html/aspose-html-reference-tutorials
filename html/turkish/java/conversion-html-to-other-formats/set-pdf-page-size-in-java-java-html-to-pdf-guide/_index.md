@@ -24,10 +24,6 @@ title: Java'da PDF Sayfa Boyutunu Ayarlama – Java HTML'den PDF Rehberi
 url: /tr/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da PDF Sayfa Boyutunu Ayarlama – Java HTML’den PDF’ye Rehberi
 
 Java’dan **PDF sayfa boyutunu** ayarlamanız gerektiğinde ama hangi API çağrısını kullanacağınızdan emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok projede, varsayılan sayfa boyutları orijinal HTML düzeniyle eşleşmediği için son PDF sıkışık ya da uzatılmış görünür.
@@ -218,8 +214,3 @@ Bir sonraki adıma hazır mısınız? **A4** boyutunu **letter** ile değiştiri
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Kodlamanın tadını çıkarın ve mükemmel boyutlu PDF'lerinizin keyfini çıkarın! 
 
 ![PDF sayfa boyutu ayarlama örneği](https://example.com/images/set-pdf-page-size.png "pdf sayfa boyutu ayarla")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

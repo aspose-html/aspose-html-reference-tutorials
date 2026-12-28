@@ -22,10 +22,6 @@ title: Cách đọc CSS trong Java – Lấy kiểu đã tính toán
 url: /vi/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc CSS trong Java – Lấy Computed Style
 
 Bạn đã bao giờ tự hỏi **cách đọc CSS** từ một tệp HTML khi đang viết mã Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi họ cần logic nhận thức về kiểu dáng hoặc tạo báo cáo phản ánh giao diện của trang. Tin tốt là với một vài API hiện đại, bạn có thể lấy các giá trị đã tính toán chính xác mà bạn cần, chẳng hạn như màu nền của một div, mà không phải tự phân tích các stylesheet thô.
@@ -188,8 +184,3 @@ public class CssReader {
 ```
 
 **Expected output** (assuming `sample.html` contains `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

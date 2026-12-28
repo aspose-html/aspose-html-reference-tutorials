@@ -7,10 +7,6 @@ weight: 28
 url: /zh/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中编辑 HTML 文档
 
 ## 介绍
@@ -91,10 +87,3 @@ url: /zh/java/editing-html-documents/
 
 ### [如何使用 Java 在新标签页中打开链接](./how-to-open-links-in-a-new-tab-with-java/)
 学习如何通过在 Java 中解析 HTML、查找外部链接并添加 target="_blank" 来在新标签页打开链接。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

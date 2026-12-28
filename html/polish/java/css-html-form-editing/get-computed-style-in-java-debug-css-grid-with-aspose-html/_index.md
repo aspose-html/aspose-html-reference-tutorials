@@ -65,10 +65,6 @@ title: Pobierz obliczony styl w Javie – debuguj siatkę CSS z Aspose.HTML
 url: /pl/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz obliczony styl w Javie – Debugowanie CSS Grid przy użyciu Aspose.HTML
 
 Czy kiedykolwiek potrzebowałeś **get computed style** elementu CSS Grid podczas debugowania układu? To powszechny problem — szczególnie gdy narzędzia deweloperskie przeglądarki nie wystarczają do automatycznych sprawdzeń. W tym samouczku przeprowadzimy Cię przez ładowanie dokumentu HTML, pobranie elementu po jego ID oraz ostateczne wyświetlenie linii siatki, odstępów i pozycji bezpośrednio w konsoli.
@@ -275,8 +271,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

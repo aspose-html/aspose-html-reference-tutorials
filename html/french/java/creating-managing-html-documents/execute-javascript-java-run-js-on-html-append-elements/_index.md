@@ -23,10 +23,6 @@ title: Exécuter JavaScript Java – Exécuter du JS sur HTML et ajouter des él
 url: /fr/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter JavaScript Java – Exécuter du JS sur du HTML et ajouter des éléments
 
 Vous vous êtes déjà demandé comment **exécuter JavaScript Java** sans lancer de navigateur ? Peut-être avez‑vous un rapport HTML que vous devez ajuster à la volée, ou vous voulez simplement ajouter programmétiquement une balise `<p>` depuis votre backend Java. La bonne nouvelle, c’est que vous n’avez pas besoin d’un moteur lourd comme Node.js — Aspose.HTML vous fournit un `ScriptEngine` léger qui exécute du JavaScript directement sur un `HTMLDocument`.  
@@ -210,8 +206,3 @@ Nous venons de démontrer comment **execute JavaScript Java** du code qui **run 
 Si vous êtes prêt à aller plus loin, essayez de charger une URL distante, de manipuler des classes CSS, ou même d’évaluer un script externe complet. Le même schéma—charger → lier → évaluer → vérifier—vous servira pour toute tâche d’automatisation centrée sur le DOM.  
 
 Vous avez d’autres questions sur **run js from java** ou besoin d’aide pour faire évoluer cette approche ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

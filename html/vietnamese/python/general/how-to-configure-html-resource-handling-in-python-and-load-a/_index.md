@@ -33,10 +33,6 @@ title: Cách cấu hình xử lý tài nguyên HTML trong Python và tải tài 
 url: /vi/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cấu hình xử lý tài nguyên HTML trong Python và tải tài liệu HTML
 
 Nếu bạn cần **configure HTML resource handling** khi làm việc với các tệp HTML trong Python, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn cũng sẽ học cách tốt nhất để **load HTML document python** bằng thư viện Aspose.HTML cho Python, để có thể xử lý các tài nguyên lồng nhau một cách an toàn và hiệu quả.
@@ -191,8 +187,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Render HTML – Hướng dẫn đầy đủ với Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn từng bước](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Tạo HTML từ chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

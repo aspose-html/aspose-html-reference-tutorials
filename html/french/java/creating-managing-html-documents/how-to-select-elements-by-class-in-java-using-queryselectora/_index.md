@@ -50,10 +50,6 @@ title: Comment sélectionner des éléments par classe en Java avec querySelecto
 url: /fr/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment sélectionner des éléments par classe en Java avec querySelectorAll
 
 Si vous devez **sélectionner des éléments par classe** lors du traitement d'un fichier HTML en Java, ce guide vous montre exactement comment le faire. Vous apprendrez à lire le HTML depuis un fichier, à utiliser `querySelectorAll` pour trouver les liens externes, et à parcourir en toute sécurité le `NodeList` résultant.
@@ -246,8 +242,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment interroger le HTML en Java – Sélectionner des éléments, filtrer par attribut et obtenir le texte](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Parcourir NodeList Java – Lire le HTML et obtenir le src des images](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

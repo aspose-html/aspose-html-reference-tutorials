@@ -61,10 +61,6 @@ url: /vi/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng aspose: Kỹ thuật mở rộng CSS nâng cao với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -218,11 +214,3 @@ Bạn đã biết **cách sử dụng Aspose.HTML cho Java** để áp dụng c�
 - [Cách chỉnh sửa CSS - Chỉnh sửa CSS bên ngoài nâng cao với Aspose.HTML cho Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Tạo PDF từ HTML – Đặt User Style Sheet trong Aspose.HTML cho Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

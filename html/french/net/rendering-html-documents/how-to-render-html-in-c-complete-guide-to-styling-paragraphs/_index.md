@@ -24,10 +24,6 @@ title: Comment rendre le HTML en C# – Guide complet du style des paragraphes
 url: /fr/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML en C# – Guide complet pour le style des paragraphes
 
 Vous vous êtes déjà demandé **how to render html** directement depuis C# sans lancer de navigateur ? Peut‑être avez‑vous besoin d’une vignette d’un rapport, ou vous voulez générer une image pour une pièce jointe d’e‑mail. En bref, vous avez besoin d’une méthode fiable pour transformer du balisage en bitmap. Bonne nouvelle ? Aspose.HTML rend cela aussi simple que tout, et vous pouvez également **how to style paragraph** des éléments, **set font size**, **set font weight**, et **set font style** en même temps.
@@ -210,8 +206,3 @@ Ensuite, vous pourriez explorer :
 - Ajouter des images d’arrière‑plan ou des dégradés pour des visuels plus riches
 
 N’hésitez pas à expérimenter—changez les couleurs, remplacez la police, ou ajustez la taille du canevas. L’API est suffisamment flexible pour des prototypes rapides et des solutions de production. Bon codage, et que votre HTML rendu soit toujours pixel‑parfait !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

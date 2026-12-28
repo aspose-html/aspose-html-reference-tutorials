@@ -52,10 +52,6 @@ title: Hur man bäddar in teckensnitt i PDF i Java – Komplett guide
 url: /sv/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts pdf i Java – Komplett guide
 
 Har du någonsin undrat **how to embed fonts pdf** så att dina dokument ser identiska ut på varje maskin? Om du skriver Java‑kod och behöver omvandla HTML‑rapporter till snygga PDF‑filer, är du på rätt plats. I den här handledningen visar vi också hur du **convert HTML to PDF Java**, väljer rätt sidmått och gör den resulterande PDF/A‑1b‑kompatibel – allt med Aspose.HTML.
@@ -193,8 +189,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man använder Aspose.HTML för att konfigurera teckensnitt för HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Justera PDF‑sidstorlek med Aspose.HTML för Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

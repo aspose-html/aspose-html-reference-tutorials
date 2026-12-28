@@ -24,10 +24,6 @@ title: Převod Wordu na PNG – Kompletní průvodce pro vývojáře
 url: /cs/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Wordu na PNG – Kompletní průvodce pro vývojáře
 
 Už jste někdy potřebovali **convert Word to PNG**, ale nebyli jste si jisti, který API volání to provede? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku při tvorbě funkcí náhledu dokumentů. Dobrou zprávou je, že s několika řádky C# můžete přímo vykreslit `.docx` do bitmapy, ovládat její rozměry a zapnout antialiasing pro hladký výsledek.
@@ -179,8 +175,3 @@ Vše bylo provedeno pomocí několika řádků C# a tento přístup funguje jak 
 Neváhejte experimentovat s různými šířkami, výškami a nastaveními antialiasingu, abyste zjistili, co vypadá nejlépe pro vaši aplikaci. Pokud narazíte na problémy, dokumentace Aspose.Words je solidním pomocníkem, ale výše uvedený kód by měl fungovat ihned v většině scénářů.
 
 Šťastné programování a užívejte si převod těchto Word souborů na ostré PNG!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

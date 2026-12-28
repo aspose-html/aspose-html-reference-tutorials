@@ -25,10 +25,6 @@ title: Jak stworzyć HTML i dodać element stylu CSS – Przewodnik krok po krok
 url: /pl/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć HTML i dodawać element stylu CSS – Kompletny samouczek C#
 
 Tworzenie HTML w C# przy użyciu Aspose.Html to powszechne zadanie, gdy trzeba generować strony internetowe w locie. W tym samouczku zobaczysz **jak dodać element stylu CSS**, **jak modyfikować CSS** oraz **zastosować styl czcionki** programowo — bez konieczności manipulacji fizycznym plikiem.
@@ -212,8 +208,3 @@ Teraz wiesz **jak tworzyć HTML**, **jak dodawać CSS**, **jak modyfikować CSS*
 Gotowy na kolejne wyzwanie? Spróbuj zamienić `WebFontStyle.BoldItalic` na `WebFontStyle.Normal` i zobacz, jak zmieni się strona, lub poeksperymentuj z dodatkowymi selektorami, takimi jak `.subtitle`. Możesz także dynamicznie generować cały arkusz stylów w oparciu o preferencje użytkownika, a następnie dołączyć go przy użyciu tego samego wzorca `CreateElement("style")`.
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim z kolegami, zostaw komentarz z własnymi modyfikacjami lub zgłęb tematy pokrewne, takie jak **jak modyfikować css w czasie działania** i **jak dodać element stylu css** w scenariuszach złożonego tematyzowania. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

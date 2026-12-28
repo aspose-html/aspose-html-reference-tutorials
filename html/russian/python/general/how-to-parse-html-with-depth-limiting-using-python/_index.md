@@ -47,10 +47,6 @@ title: Как парсить HTML с ограничением глубины с 
 url: /ru/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как парсить HTML с ограничением глубины с помощью Python
 
 Если вам нужно **how to parse html** из большого отчёта, первым шагом является загрузка HTML‑документа с защитой, которая останавливает глубокое вложение. В этом руководстве показано, как загрузить HTML‑документ, установить максимальную глубину обработки и **prevent infinite recursion**, когда ресурсы ссылаются друг на друга.
@@ -217,8 +213,3 @@ python parse_report.py
 - [Как парсить HTML на Java – загрузка, запрос и подсчёт элементов](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [как запросить html в Java – загрузка HTML, CSS‑селектор и извлечение заголовков](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 如何使用 Aspose.HTML for Python 限制嵌套资源
 url: /zh/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Python 限制嵌套资源
 
 如果您需要在加载大型 HTML 页面时**限制嵌套资源**，本指南将向您展示一种使用 Aspose.HTML for Python 停止深度递归的可靠方法。通过配置 `ResourceHandlingOptions`，您可以防止解析器不断追踪无限的 frames、iframes 或 CSS 导入，从而避免内存使用激增。
@@ -197,8 +193,3 @@ Applied nesting limit: 5
 您现在已经了解如何在使用 Aspose.HTML for Python 加载 HTML 时**限制嵌套资源**。通过创建 `ResourceHandlingOptions` 对象、设置 `max_handling_depth` 并将其传递给 `HTMLDocument`，您可以防止应用程序出现失控的递归，同时仍然处理所需的资源。根据性能和完整性需求调整深度，并将此技术与其他 Aspose.HTML 功能结合使用，以构建功能完整的 HTML 处理流水线。
 
 准备好处理更多 HTML 了吗？尝试使用 `ResourceLoadingMode` 来控制图像和脚本的获取方式，或将加载后的文档链入 PDF 转换 API，实现自动化报告生成。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

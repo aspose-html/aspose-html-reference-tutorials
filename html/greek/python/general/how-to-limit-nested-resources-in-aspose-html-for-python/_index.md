@@ -52,10 +52,6 @@ title: Πώς να περιορίσετε τους ένθετους πόρους
 url: /el/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε τους ένθετους πόρους στο Aspose.HTML για Python
 
 Εάν χρειάζεται να **περιορίσετε τους ένθετους πόρους** κατά τη φόρτωση ενός εγγράφου HTML με το Aspose.HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Ο έλεγχος του βάθους διαχείρισης πόρων επίσης **αποτρέπει την άπειρη επανάληψη** όταν μια σελίδα παραπέμπει στον εαυτό της μέσω CSS, scripts ή εικόνων.
@@ -235,8 +231,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

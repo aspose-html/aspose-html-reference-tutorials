@@ -22,10 +22,6 @@ title: HTML ملف واحد – حفظ صفحة ويب كملف HTML واحد ف
 url: /ar/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملف HTML واحد – حفظ صفحة ويب كملف HTML واحد في C#
 
 هل احتجت يوماً إلى **single file html** يمكنك إرفاقه في بريد إلكتروني أو تضمينه في تقرير دون الحاجة لتتبع الموارد الخارجية؟ لست وحدك. معظم المتصفحات تقسم الصفحة إلى HTML وCSS وصور وخطوط، مما يجعل المشاركة صعبة. لحسن الحظ، باستخدام Aspose.Html يمكنك تحميل صفحة من URL، دمج جميع CSS والصور داخلها، وكتابة النتيجة في ملف واحد—كل ذلك في بضع أسطر من C#.
@@ -220,8 +216,3 @@ namespace SingleFileHtmlDemo
 - استكشف خيارات Aspose.Html لتصدير PDF أو صور إذا كنت تحتاج إلى صيغة أرشفة غير HTML.
 
 برمجة سعيدة، واستمتع ببساطة **single file html** الحقيقية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

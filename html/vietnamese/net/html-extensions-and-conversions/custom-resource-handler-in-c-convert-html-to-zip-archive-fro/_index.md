@@ -26,10 +26,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi HT
 url: /vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình Xử Lý Tài Nguyên Tùy Chỉnh – Chuyển Đổi HTML thành Tập Tin ZIP từ Bộ Nhớ
 
 Bạn đã bao giờ cần một **trình xử lý tài nguyên tùy chỉnh** để lấy mọi hình ảnh, tệp CSS hoặc script mà một trang HTML tải về, rồi nén tất cả lại mà không chạm tới đĩa cứng? Bạn không phải là người duy nhất. Trong nhiều kịch bản tự động hoá web hoặc tạo mẫu email, bạn muốn toàn bộ trang được đóng gói thành một gói duy nhất, di động, và bạn muốn giữ mọi thứ trong RAM để tăng tốc và bảo mật.
@@ -266,8 +262,3 @@ Hãy thử ngay—thay `YOUR_DIRECTORY/input.html` bằng bất kỳ trang nào 
 ---
 
 *Bạn đã sẵn sàng nâng cấp?* Tiếp theo, khám phá cách **chuyển đổi HTML thành PDF** bằng Aspose.HTML, hoặc thử mã hoá ZIP để tăng bảo mật. Khi bạn thành thạo streaming trong bộ nhớ bằng C#, giới hạn chỉ là trí tưởng tượng của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 如何在 Java 中使用 Aspose.HTML 对 JavaScript 进行沙箱化 – �
 url: /zh/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对 JavaScript 进行沙箱化 – 完整的 Aspose.HTML 指南
 
 是否曾经想过 **如何对 JavaScript 进行沙箱化**，以防止恶意脚本在系统中留下漏洞？你并不孤单。在许多网页自动化或 HTML 处理流水线中，你需要让页面运行自己的脚本，但必须将这些脚本限制在范围内——不允许网络请求、不允许无限循环，也不出现意外的屏幕尺寸。本教程正是为此而写，并且它还回答了相关问题 **如何在沙箱中运行 JavaScript**，使用 Aspose.HTML for Java 库。
@@ -245,9 +241,3 @@ Happy coding, and remember—sandboxing isn’t just a safety net; it’s a powe
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

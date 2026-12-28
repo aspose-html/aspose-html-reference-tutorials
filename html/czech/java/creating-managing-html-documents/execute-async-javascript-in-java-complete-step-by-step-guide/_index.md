@@ -23,10 +23,6 @@ title: Spuštění asynchronního JavaScriptu v Javě – kompletní krok‑za�
 url: /cs/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spuštění asynchroního JavaScriptu v Javě – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **spustit asynchronní JavaScript** z Java aplikace, ale nevíte, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku při pokusu propojit server‑side Java s client‑side skripty. Dobrou zprávou je, že s Aspose.HTML můžete spustit plnohodnotný `fetch` požadavek, načíst lokální JSON soubor a získat výsledek zpět do vašeho Java kódu—bez prohlížeče.
@@ -234,8 +230,3 @@ Dále můžete zkoumat:
 Všechny tyto rozšíření stále stojí na jádru – načítání HTML, čtení JSON a spouštění JavaScript fetch – takže už máte základ pro hlubší experimenty.
 
 Máte otázky nebo narazíte na problém? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

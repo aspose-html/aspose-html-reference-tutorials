@@ -24,10 +24,6 @@ title: Jak uložit HTML v C# s vlastním správcem zdrojů
 url: /cs/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML v C# s vlastním Resource Handlerem
 
 Už jste se někdy zamysleli nad **jak uložit html** přímo ze stringu, aniž byste se dotkli disku? Nejste sami — mnoho vývojářů narazí na tento problém, když potřebují generovat zprávy za běhu nebo streamovat obsah do prohlížeče. Dobrou zprávou je, že Aspose.HTML dělá celý proces hračkou a můžete dokonce připojit vlastní logiku úložiště pomocí vlastního resource handleru.
@@ -235,8 +231,3 @@ Otevřete `result.html` v libovolném prohlížeči a uvidíte nadpis “Hello, 
 
 - **Mohu změnit kódování?**  
   Ano — nastavte `saveOptions.Encoding = Encoding.UTF8` (nebo jiné)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

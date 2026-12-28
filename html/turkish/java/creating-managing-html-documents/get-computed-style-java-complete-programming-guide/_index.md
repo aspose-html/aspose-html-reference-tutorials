@@ -42,10 +42,6 @@ title: Java’da Hesaplanmış Stili Al – Tam Programlama Rehberi
 url: /tr/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java'ı Al – Tam Programlama Rehberi
 
 Hiç **get computed style java**'yı belirli bir öğe için Java uygulamasında HTML ayrıştırırken nasıl alacağınızı merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, tarayıcının uygulayacağı son CSS değerlerini okumaya çalışırken aynı engelle karşılaşıyor. Bu öğreticide bir HTML belgesi java'yı yüklemeyi, id ile öğe java'yı almayı ve sonunda Aspose.HTML kullanarak hesaplanmış arka‑plan‑rengini çekmeyi adım adım göstereceğiz. Sonunda çalıştırmaya hazır bir programınız ve her adımın neden önemli olduğuna dair sağlam bir anlayışınız olacak.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Διαμόρφωση διαχείρισης πόρων κατά τη φό
 url: /el/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση διαχείρισης πόρων κατά τη φόρτωση HTML σε Python
 
 Αν χρειάζεται να **διαμορφώσετε τη διαχείριση πόρων** για μια αλυσίδα μετατροπής HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Python χρησιμοποιώντας το Aspose.HTML. Θα μάθετε επίσης τον πιο αξιόπιστο τρόπο για **φόρτωση ενός εγγράφου HTML σε Python**, ώστε ο κώδικάς σας να εκτελείται με ασφάλεια ακόμη και όταν η πηγή περιέχει πολλούς εξωτερικούς πόρους.
@@ -182,8 +178,3 @@ print("HTML processing complete. Output saved to output.html")
 - [Πώς να χρησιμοποιήσετε τις επιλογές πόρων με Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [Πώς να αποθηκεύσετε έγγραφο HTML με περιορισμούς πόρων – Πλήρης οδηγός Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Πώς να ορίσετε max_handling_depth στο Aspose.HTML Python – Πλήρης οδηγός](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: แปลง HTML เป็น PNG ใน Java – คู่มือข�
 url: /th/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PNG – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **convert HTML to PNG** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่พิกเซล‑เพอร์เฟคหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากต้องต่อสู้กับการเรนเดอร์หน้าเว็บเป็นภาพที่ดูเหมือนกับในเบราว์เซอร์—โดยเฉพาะเมื่อทรัพยากรภายนอกเช่นฟอนต์หรือโฆษณาอาจทำให้ผลลัพธ์ผิดพลาด  
@@ -193,8 +189,3 @@ Aspose.HTML รองรับส่วนย่อยของ JavaScript. ห�
 ขอให้สนุกกับการเขียนโค้ด, และอย่ากลัวที่จะทดลอง—บางครั้งผลลัพธ์ที่ดีที่สุดมาจากการปรับขนาด sandbox หรือการตั้งค่า DPI. หากคุณเจอปัญหาใด ๆ, แสดงความคิดเห็นด้านล่าง; ฉันยินดีช่วยเหลือ!  
 
 ![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

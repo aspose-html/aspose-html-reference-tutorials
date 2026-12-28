@@ -21,10 +21,6 @@ title: 將 EPUB 轉換為 PDF（自訂字型大小）– Java 指南
 url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 EPUB 轉換為 PDF 並自訂字型大小 – Java 指南
 
 有沒有遇過需要 **convert epub to pdf**，但產生的 PDF 在螢幕上顯得非常細小？這是常見的抱怨——EPUB 通常內建極小的預設字型，而轉換函式庫會直接保留這個設定。好消息是，你可以在轉換前介入，注入 CSS 規則，強制使用較大的基礎字型大小。在本指南中，我們會逐步說明完整步驟，展示全部 Java 程式碼，並解釋 *為何* 每個環節重要，讓你最終得到一份真正易讀的 PDF。
@@ -194,8 +190,3 @@ A: 將程式碼包在迴圈中，於每次迭代調整輸入/輸出路徑，並�
 我們剛剛示範了一個乾淨、端對端的方式，透過 CSS 控制視覺外觀，同時 **convert epub to pdf**。透過將 EPUB 載入為 `HTMLDocument`、注入 `<style>` 元素以 **set base font size**，再呼叫 `Converter.convertEpubToPdf`，即可取得符合排版偏好的 PDF。此模式可重複使用，支援任何 Aspose.HTML 相容版本，且可延伸至頁邊距、顏色，甚至浮水印等設定。
 
 試著用自己的 EPUB 集合執行一次，調整 `font-size` 直到滿意為止，然後再探索更進階的樣式設定。祝開發愉快，願你的 PDF 永遠易於閱讀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

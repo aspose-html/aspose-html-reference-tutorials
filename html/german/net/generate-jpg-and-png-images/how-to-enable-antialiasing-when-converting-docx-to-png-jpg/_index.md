@@ -24,10 +24,6 @@ title: Wie man Antialiasing beim Konvertieren von DOCX in PNG/JPG aktiviert
 url: /de/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Antialiasing beim Konvertieren von DOCX zu PNG/JPG aktiviert
 
 Haben Sie sich jemals gefragt **wie man Antialiasing aktiviert**, damit Ihre konvertierten DOCX‑Bilder scharf statt gezackt aussehen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie ein Word‑Dokument in ein PNG‑ oder JPG‑Bild umwandeln und dabei unscharfe Kanten bei Linien und Text erhalten. Die gute Nachricht? Mit ein paar Zeilen C# können Sie diese grobe Ausgabe in pixelperfekte Grafiken verwandeln – ohne Drittanbieter‑Bildeditoren.
@@ -253,8 +249,3 @@ class Program
 ## Fazit
 
 Wir haben **wie man Antialiasing aktiviert** behandelt, wenn Sie **DOCX zu PNG oder JPG konvertieren**, die genauen Schritte zu **convert docx to png**, **convert docx to jpg** durchgegangen und sogar einen Einblick in **how to render docx** für individuelle Anforderungen gegeben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: JavaでHTMLからテキストを抽出する – 完全ステップバイ
 url: /ja/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからテキストを抽出 – 完全ステップバイステップガイド
 
 HTMLから**テキストを抽出**したいと思ったことはありますか、でもどの API を選べばいいか分からなかったことはありませんか？ あなたは一人ではありません。多くの Java 開発者が巨大な `<div>` を見つめ、特にドキュメントがページ分割されている場合、読みやすい文字だけをどうやって取得するか悩んでいます。  
@@ -205,8 +201,3 @@ A: 特にありませんが、極端に大きなページはメモリ使用量�
 ぜひ試してみて、設定を調整し、レンダリングされたテキストを次の大きなプロジェクトに活かしてください。  
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 在 Java 中使用 Aspose HTML 抓取 JSON JavaScript – 完整指南
 url: /zh-hant/java/message-handling-networking/fetch-json-javascript-in-java-with-aspose-html-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript in Java with Aspose HTML – 完整指南
 
 有沒有曾經需要 **fetch json javascript** 從遠端 API 取得資料，同時在 Java 中處理 HTML 檔案？你並不孤單。許多開發者在嘗試將客戶端 JavaScript 的 `fetch` 與伺服器端 HTML 解析結合時會卡關。好消息是？使用 Aspose.HTML for Java，你可以執行與瀏覽器中相同的非同步腳本，然後將產生的 DOM 拉回 Java 程式碼中。
@@ -224,8 +220,3 @@ Injected JSON: {"userId":1,"id":1,"title":"delectus aut autem","completed":false
 *準備好試試看了嗎？取得 Aspose.HTML 的 Maven 套件，將程式碼貼入 IDE，即可在主控台看到 JSON。若遇到任何問題，歡迎留言——祝開發愉快！*
 
 ![fetch json javascript example](/images/fetch-json-javascript-demo.png "fetch json javascript demonstration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

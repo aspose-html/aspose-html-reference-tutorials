@@ -23,10 +23,6 @@ title: Cara Membuat Thumbnail dari HTML – Panduan Java
 url: /id/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Thumbnail dari HTML – Panduan Java
 
 Pernah perlu **membuat thumbnail** dari sebuah halaman HTML di Java tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Baik Anda membangun layanan preview untuk CMS atau membutuhkan snapshot cepat untuk pengujian otomatis, mengubah HTML menjadi thumbnail PNG adalah masalah umum.  
@@ -207,8 +203,3 @@ Kami telah membahas **cara membuat thumbnail** dari file HTML di Java, mendemons
 Siap melangkah ke tahap berikutnya? Cobalah bereksperimen dengan `ImageSaveOptions` yang berbeda (seperti warna latar atau tingkat kompresi), atau integrasikan pool ke endpoint REST yang menerima HTML mentah dan mengembalikan thumbnail secara langsung. Langit adalah batasnya setelah Anda menguasai dasar‑dasarnya.
 
 Selamat coding, semoga thumbnail Anda selalu tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

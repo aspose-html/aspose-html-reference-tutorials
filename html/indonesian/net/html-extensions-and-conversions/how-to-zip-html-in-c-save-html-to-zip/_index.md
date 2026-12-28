@@ -25,10 +25,6 @@ title: Cara Mengompres HTML menjadi Zip di C# – Simpan HTML ke Zip
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML menjadi Zip di C# – Menyimpan HTML ke Zip
 
 Mengompres HTML menjadi Zip di C# adalah kebutuhan umum ketika Anda ingin mengemas halaman web untuk penggunaan offline. Baik Anda menggabungkan satu halaman beserta gambarnya atau mengekspor seluruh situs, **menyimpan HTML ke zip** membuat semuanya rapi dan dapat dipindahkan. Dalam tutorial ini kami akan membimbing Anda melalui solusi lengkap yang siap dijalankan, yang tidak hanya mengompres markup HTML tetapi juga menyalurkan setiap sumber daya yang direferensikan langsung ke dalam arsip.
@@ -223,8 +219,3 @@ image.png
 Jika Anda mengekstrak file tersebut dan membuka `index.html` di browser, gambar akan tampil dengan benar karena jalur relatifnya tetap terjaga.
 
 ## Pertanyaan yang Sering Diajukan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Wie man eine Aspose Sandbox in Java erstellt – vollständige Anleitung
 url: /de/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Aspose Sandbox Java erstellt – vollständige Anleitung
 
 Haben Sie jemals **einen Aspose HTML Sandbox erstellen** müssen, waren sich aber nicht sicher, wie Sie die geladene Seite von Ihrer Haupt‑JVM isolieren können? Vielleicht bauen Sie einen Web‑Scraper, ein Test‑Framework oder möchten einfach mit entfernten Seiten experimentieren, ohne Nebenwirkungen zu riskieren. In diesem Tutorial gehen wir genau darauf ein und zeigen Ihnen außerdem, **wie Sie den Seitentitel in Java** aus dem Sandbox‑Umfeld abrufen.  
@@ -245,8 +241,6 @@ A: Sie können den `User-Agent`‑String in `SandboxOptions` anpassen oder Cooki
 **F: Gibt es eine Möglichkeit, einen Screenshot der geladenen Seite zu erstellen?**  
 A: Ja. Nach dem Laden des Dokuments rufen Sie `document.save("snapshot.png", SaveFormat.Png);` auf, um ein PNG‑Bild der gerenderten Seite zu exportieren.
 
-
-
 **Zuletzt aktualisiert:** 2026-09-03  
 **Getestet mit:** Aspose.HTML für Java 23.1  
 **Autor:** Aspose
@@ -256,11 +250,3 @@ A: Ja. Nach dem Laden des Dokuments rufen Sie `document.save("snapshot.png", Sav
 - [How To Use Sandbox For Html To Pdf Java Step By Step Guide](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PDF maken van HTML in C# – Complete stap‑voor‑stap gids
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML in C# – Complete stap‑voor‑stap gids
 
 Heb je je ooit afgevraagd hoe je **PDF maken van HTML** kunt doen zonder te worstelen met rommelige externe tools? Je bent niet de enige. Of je nu een factureringssysteem, een rapportagedashboard of een statische sitegenerator bouwt, het omzetten van HTML naar een gepolijste PDF is een veelvoorkomende behoefte. In deze tutorial lopen we een schone, hoogwaardige oplossing door die **convert html to pdf** gebruikt met Aspose.HTML voor .NET.
@@ -149,8 +145,3 @@ We hebben zojuist een volledig, productie‑klaar voorbeeld doorgenomen van hoe 
 Voel je vrij om te experimenteren met de renderopties; een kleine aanpassing kan een groot visueel verschil maken. Als je ergens tegenaan loopt, laat dan een reactie achter of raadpleeg de Aspose.HTML‑documentatie voor meer verdieping.
 
 Veel programmeerplezier, en geniet van die scherpe PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn từng bướ
 url: /vi/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **create html document** một cách lập trình và tự hỏi tại sao kết quả lại trông đơn giản? Bạn không phải là người duy nhất. Trong nhiều dự án, chúng ta phải tạo các đoạn mã nhanh chóng—như mẫu email, báo cáo động, hoặc các widget UI nhỏ. Tin tốt là Aspose.HTML giúp bạn dễ dàng **create html document**, định dạng nó, và chèn vào trang mà không cần viết chuỗi thô.
@@ -217,8 +213,3 @@ Bây giờ bạn đã biết cách **create html document** với Aspose.HTML, *
 Sẵn sàng cho bước tiếp theo? Hãy thử thay `<span>` bằng `<p>` có nhiều lớp CSS, hoặc render cùng DOM thành PDF bằng `Document` → `PdfSaveOptions`. Các nguyên tắc vẫn áp dụng, và bạn sẽ thấy Aspose.HTML là đối tác đáng tin cậy cho bất kỳ nhiệm vụ tạo HTML phía server nào.
 
 Có câu hỏi, hoặc phát hiện cách hay? Để lại bình luận bên dưới—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

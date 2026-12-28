@@ -25,12 +25,6 @@ title: Итерация по NodeList в Java – Полное руководс
 url: /ru/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Итерация по NodeList Java – Полное руководство
 
 Нужно **iterate over NodeList Java**, чтобы извлечь URL‑адреса ссылок? В этом руководстве мы пошагово покажем реальный пример, который делает именно это. Независимо от того, создаёте ли вы crawler, скрипт миграции данных или просто хотите собрать несколько тегов‑якорей, нижеописанные шаги превратят сырой HTML‑файл в список значений `href` за считанные секунды.
@@ -145,8 +139,3 @@ https://example.com/page2
 Что дальше? Попробуйте заменить селектор на другие элементы (`x|div`, `x|span[data-id]`) или экспортировать собранные URL в CSV‑файл. Можно также поэкспериментировать с асинхронной загрузкой, если обрабатываете десятки файлов параллельно.
 
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемой, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

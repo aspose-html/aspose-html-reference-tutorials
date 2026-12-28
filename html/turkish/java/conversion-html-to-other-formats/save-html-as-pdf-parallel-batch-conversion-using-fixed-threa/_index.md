@@ -27,10 +27,6 @@ title: HTML'yi PDF olarak kaydet – Sabit İş Parçacığı Havuzu Kullanarak 
 url: /tr/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html'yi pdf olarak kaydet – Sabit İş Parçacığı Havuzu Java ile Paralel Toplu Dönüştürme
 
 Ever needed to **save html as pdf** but found the single‑threaded approach painfully slow? You're not the only one—developers often hit a wall when converting dozens of pages one after another. The good news is that you can **convert html to pdf** in parallel, letting your CPU do the heavy lifting while you sip coffee.
@@ -206,8 +202,3 @@ Artık **save html as pdf** işlemini **batch html to pdf** tarzında, **fixed t
 Sonraki adımlar? Programı bir dizin taraması (`Files.list(Paths.get("YOUR_DIRECTORY"))`) ile besleyerek otomatik keşif yapmayı deneyin, ya da sıkıştırma ve meta verileri ayarlamak için `PdfSaveOptions` ile deneyler yapın. Bu mantığı bir Spring Boot REST uç noktasına entegre ederek servisinizi isteğe bağlı HTML‑to‑PDF API'sine dönüştürebilirsiniz.
 
 Kodu istediğiniz gibi değiştirin, günlük ekleyin ya da Aspose.HTML'ı başka bir kütüphane ile değiştirin—temel fikir aynı kalır: yeniden kullanılabilir bir belge edinin, dönüşümleri paralel çalıştırın ve her zaman executor'ınızı temizleyin. Kodlamaktan keyif alın ve hız artışının tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

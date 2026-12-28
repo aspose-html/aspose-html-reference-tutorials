@@ -24,10 +24,6 @@ title: สร้างองค์ประกอบ HTML ใหม่ด้ว�
 url: /th/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างองค์ประกอบ html ใหม่ด้วย Java – คู่มือเต็ม Aspose.HTML
 
 เคยสงสัยไหมว่า **how to create new html element** จาก Java โดยไม่ต้องต่อสู้กับตัวแยกวิเคราะห์ระดับต่ำ? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้อง **modify html with java** แบบเรียลไทม์—เช่น การสร้างเทมเพลตอีเมล, การสร้างรายงานแบบไดนามิก, หรือการปรับแต่งเนื้อหาอย่างง่าย ในบทแนะนำนี้เราจะโหลดไฟล์ HTML, แทรกแท็ก `<p>` ใหม่, และบันทึกผลลัพธ์, ทั้งหมดโดยใช้ Aspose.HTML สำหรับ Java.
@@ -209,8 +205,3 @@ paragraph.setAttribute("style", "color:#0066CC;font-weight:bold;");
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น, ทดลองกับโค้ด, และขอให้สนุกกับการเขียนโค้ด!
 
 ![create new html element example](image.png "Screenshot showing a new paragraph added to the HTML page – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

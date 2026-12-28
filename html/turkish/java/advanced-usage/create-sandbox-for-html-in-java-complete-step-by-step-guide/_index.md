@@ -65,10 +65,6 @@ title: Java’da HTML için sandbox oluşturun – Tam Adım Adım Kılavuz
 url: /tr/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML için sandbox oluşturma – Tam Adım‑Adım Kılavuz
 
 Ever needed to **create sandbox for HTML** in a Java application but weren’t sure how to keep malicious scripts at bay? You’re not the only one. In modern web‑centric Java apps, loading third‑party HTML without proper isolation is a recipe for trouble.  
@@ -266,8 +262,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java için Aspose.HTML’de HTML’den PDF Oluşturma – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Java için Aspose.HTML’de Boş HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Java için Aspose.HTML’de Dizeden HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

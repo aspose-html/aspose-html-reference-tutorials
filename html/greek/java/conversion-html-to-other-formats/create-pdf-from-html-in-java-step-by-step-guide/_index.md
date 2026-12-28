@@ -23,10 +23,6 @@ title: Δημιουργία PDF από HTML σε Java – Οδηγός βήμα�
 url: /el/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML σε Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε PDF από HTML** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα κάνει τη βαριά δουλειά; Δεν είστε μόνοι. Είτε δημιουργείτε έναν γεννήτρια αναφορών, μια υπηρεσία τιμολόγησης, είτε απλώς χρειάζεστε να αρχειοθετήσετε μια ιστοσελίδα, η μετατροπή HTML σε αρχείο PDF είναι ένα συχνό εμπόδιο για τους προγραμματιστές Java.
@@ -237,8 +233,3 @@ Converter.convert(htmlStream, pdfFilePath, pdfOptions);
 <img src="https://example.com/assets/create-pdf-from-html.png" alt="Διάγραμμα παραδείγματος δημιουργίας PDF από HTML" width="600"/>
 
 *Image: Οπτική επισκόπηση της αλυσίδας μετατροπής — από πηγή HTML σε έξοδο PDF.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

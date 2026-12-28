@@ -57,10 +57,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong C# – Kết xuất trang
 url: /vi/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình Xử Lý Tài Nguyên Tùy Chỉnh trong C# – Render Trang Web thành Hình Ảnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để **custom resource handler** (trình xử lý tài nguyên tùy chỉnh) tạo ra một ảnh chụp màn hình hoàn hảo của bất kỳ trang web nào chưa? Bạn không phải là người duy nhất. Việc chụp ảnh màn hình trang web bằng chương trình có thể giống như việc đuổi theo một mục tiêu đang di chuyển, đặc biệt khi bạn cần các hình ảnh và phông chữ được lưu đúng vị trí bạn muốn.
@@ -244,8 +240,3 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn hoặc p
 - [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cách Render HTML thành PNG – Hướng Dẫn C# Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

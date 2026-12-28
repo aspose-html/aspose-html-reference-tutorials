@@ -70,10 +70,6 @@ url: /hu/java/conversion-html-to-other-formats/convert-html-to-mhtml/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t MHTML-re az Aspose.HTML for Java
 
 A HTML MHTML-re konvertálása gyakori igény, amikor egyetlen, hordozható fájlra van szükség, amely egy HTML oldalt tartalmaz az összes erőforrásával (képek, CSS, szkriptek). Ebben az útmutatóban megtanulja, hogyan **konvertálja a HTML-t MHTML-re** az Aspose.HTML for Java segítségével, megtekintheti, hogyan **HTML mentése MHTML-ként**, és felfedezheti a legjobb módot a **HTML dokumentum betöltése Java‑stílusban**. Akár weboldalakat archivál, akár e‑mail‑kész tartalmat generál, vagy jelentéskészítő folyamatot épít, az alábbi lépések gyorsan eljuttatják Önt a célhoz.
@@ -227,10 +223,3 @@ Most már rendelkezik egy teljes, termelés‑kész útmutatóval arra, hogy **h
 - [HTML dokumentum mentése Aspose.HTML for Java-ban](/html/java/saving-html-documents/save-html-document/)
 - [HTML konvertálása PDF-re Java-ban lépésről lépésre útmutatóval](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [HTML dokumentumok betöltése URL-ről Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

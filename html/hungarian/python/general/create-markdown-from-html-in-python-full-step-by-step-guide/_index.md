@@ -61,10 +61,6 @@ title: Markdown létrehozása HTML‑ből Pythonban – Teljes lépésről‑lé
 url: /hu/python/general/create-markdown-from-html-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown létrehozása HTML‑ből Pythonban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **markdown létrehozására html‑ből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a falba, amikor a dokumentációs folyamatokat szeretné automatizálni. A jó hír, hogy néhány Python sorral megbízhatóan **html‑t markdown‑dé konvertálhatsz**, és teljes kontrollt kapsz az olyan széljegyek felett, mint a táblázatok, kódrészletek és Unicode karakterek.
@@ -324,8 +320,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása Markdown‑re Aspose.HTML Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown‑re .NET‑ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown HTML‑re Java - Konvertálás Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

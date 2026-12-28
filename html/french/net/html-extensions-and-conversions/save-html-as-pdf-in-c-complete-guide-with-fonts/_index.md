@@ -24,10 +24,6 @@ title: Enregistrer HTML en PDF avec C# – Guide complet avec les polices
 url: /fr/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer du HTML en PDF en C# – Guide complet avec polices
 
 Vous avez déjà eu besoin d'**enregistrer du HTML en PDF** depuis une application C# sans savoir quelle bibliothèque choisir ? Vous n'êtes pas seul. De nombreux développeurs rencontrent ce problème lorsqu'ils souhaitent générer des factures, rapports ou reçus imprimables directement à partir de contenu web.  
@@ -269,8 +265,3 @@ En suivant ce guide, vous pouvez également **convertir du HTML en PDF**, **gén
 - Intégrer ce flux de travail dans une API ASP.NET Core afin que votre service web puisse renvoyer des PDFs à la demande.  
 
 Des questions sur des cas particuliers ou besoin d'aide pour ajuster le pipeline de rendu ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

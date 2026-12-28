@@ -24,10 +24,6 @@ title: Buat PDF dari HTML dengan Ukuran Halaman Kustom dan Font yang Disematkan
 url: /id/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML dengan Ukuran Halaman Kustom dan Font Tertanam
 
 Pernahkah Anda perlu **create PDF from HTML** tetapi merasa terhambat pada tahap styling? Anda bukan satu-satunya. Baik Anda mengubah halaman landing pemasaran menjadi brosur yang dapat dicetak atau mengarsipkan faktur yang dihasilkan dalam aplikasi web, Anda kemungkinan menginginkan PDF yang cocok dengan dimensi tepat merek Anda dan menjaga setiap font tetap tajam.  
@@ -191,8 +187,3 @@ Ingin melangkah lebih jauh? Coba bereksperimen dengan:
 Setiap hal tersebut dibangun di atas fondasi yang sama yang baru saja kami jelaskan, sehingga Anda siap menanganinya tanpa hambatan.
 
 Selamat coding, dan nikmati mengubah halaman web Anda menjadi PDF dengan gaya yang sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

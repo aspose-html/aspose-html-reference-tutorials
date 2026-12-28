@@ -25,10 +25,6 @@ title: Ustaw rozmiar strony PDF w Aspose HTML – Kompletny przewodnik Java
 url: /pl/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw rozmiar strony PDF przy użyciu Aspose HTML – Pełny przewodnik Java
 
 Kiedykolwiek potrzebowałeś **ustawić rozmiar strony PDF**, przekształcając żywą stronę internetową w dokument do wydruku? Nie jesteś jedyny — programiści nieustannie zmagają się z marginesami, DPI i wymiarami stron, gdy **konwertują stronę internetową na PDF** dla raportów, faktur lub archiwizacji.  
@@ -205,8 +201,3 @@ Od tego momentu możesz eksperymentować z dodawaniem nagłówków/stopki, znak�
 Masz więcej pytań dotyczących **aspose html to pdf** lub potrzebujesz pomocy w konkretnym przypadku brzegowym? zostaw komentarz poniżej lub zajrzyj do oficjalnej dokumentacji Aspose po szczegółowe informacje. Szczęśliwego kodowania i niech Twoje PDF‑y zawsze renderują się dokładnie tak, jak sobie wyobrażasz!  
 
 ![Ilustracja ustawiania rozmiaru strony PDF](set-pdf-page-size.png "Przykład ustawiania rozmiaru strony PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

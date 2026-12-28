@@ -25,10 +25,6 @@ title: Cách chuyển đổi HTML sang PNG với viewport tùy chỉnh
 url: /vi/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách render html thành PNG với viewport tùy chỉnh
 
 Bạn đã bao giờ tự hỏi **cách render html** và nhận được một PNG pixel‑perfect cho thiết kế mobile‑first chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng các bài kiểm tra hồi quy hình ảnh tự động, tạo thumbnail cho CMS, hay chỉ cần một ảnh chụp nhanh của trang responsive, khả năng **chuyển đổi html sang png** ngay lập tức thực sự tăng năng suất.
@@ -153,8 +149,3 @@ Chúng ta đã bao phủ **cách render html** thành tệp PNG bằng Aspose.HT
 Sẵn sàng cho thử thách tiếp theo? Hãy thử render PDF thay vì PNG, hoặc thử nghiệm các media query CSS để chụp cả chế độ dọc và ngang. Cơ chế sandbox vẫn áp dụng, vì vậy bạn đã sẵn sàng cho một loạt nhiệm vụ tạo ảnh.
 
 Nếu gặp khó khăn, hãy kiểm tra lại rằng bạn đang dùng các JAR Aspose.HTML mới nhất và môi trường Java của bạn đáp ứng yêu cầu của thư viện. Chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

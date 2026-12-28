@@ -12,10 +12,6 @@ url: /zh-hant/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.HTML 設定字元集
 
 ## 介紹
@@ -159,10 +155,3 @@ A: 從 [Aspose releases page](https://releases.aspose.com/) 下載試用版。
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

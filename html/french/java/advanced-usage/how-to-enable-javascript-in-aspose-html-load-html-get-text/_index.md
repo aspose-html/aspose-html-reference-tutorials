@@ -52,10 +52,6 @@ title: Comment extraire du texte à partir de HTML en Java avec la bibliothèque
 url: /fr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir du texte à partir de HTML en Java avec la bibliothèque Aspose HTML
 
 Dans ce tutoriel, vous apprendrez **comment obtenir du texte à partir de HTML en Java** avec la bibliothèque Aspose.HTML. Nous parcourrons l'activation de JavaScript, le chargement d'un fichier HTML contenant des scripts, et enfin l'extraction du texte d'un élément depuis le DOM rendu. À la fin, vous comprendrez également comment **charger du html avec js**, **extraire le texte d'un élément java**, et garder le bac à sable sécurisé.
@@ -208,11 +204,6 @@ R : Utilisez `HtmlLoadOptions.setPageLoadMode(PageLoadMode.Streaming)` pour di
 **Testé avec** : Aspose.HTML for Java 24.12 (latest)  
 **Auteur** : Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.scripting.*;
@@ -307,11 +298,3 @@ public class JsSandbox {
 - [Comment activer JavaScript dans Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Charger des documents HTML depuis un fichier dans Aspose.HTML pour Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Gérer les événements de chargement de document dans Aspose.HTML pour Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

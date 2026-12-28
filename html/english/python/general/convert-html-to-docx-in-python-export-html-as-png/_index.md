@@ -50,10 +50,6 @@ title: convert html to docx in Python – Export HTML as PNG
 url: /python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to docx in Python – Export HTML as PNG
 
 Ever needed to **convert html to docx** but weren't sure how to do it in Python? You're not alone—many developers also want to **export html as png** for quick thumbnails or email previews. In this tutorial we'll walk through the complete, runnable solution using Aspose.HTML, covering everything from installing the library to handling edge‑cases like missing images or large files.
@@ -195,17 +191,10 @@ options = ConversionOptions()
 options.page_width = 595  # points (≈8.27 in)
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

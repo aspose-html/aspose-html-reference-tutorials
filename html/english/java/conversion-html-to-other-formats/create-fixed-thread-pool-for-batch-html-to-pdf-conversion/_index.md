@@ -22,10 +22,6 @@ title: Create Fixed Thread Pool for Batch HTML to PDF Conversion
 url: /java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Fixed Thread Pool for Batch HTML to PDF Conversion
 
 Ever wondered how to **create fixed thread pool** that turns a pile of HTML files into PDFs without choking your CPU? You're not the only one. When you have dozens—or even hundreds—of pages to process, running them one‑by‑one is a drag, but firing up an unbounded thread pool can quickly exhaust memory.  
@@ -153,8 +149,3 @@ try {
 - `shutdownNow()` attempts to cancel running tasks—useful for a forced stop.
 
 If any conversion fails, the `RuntimeException` we threw bubbles up to the executor, which logs it to the console by default. In production you’d attach a custom `ThreadPoolExecutor` with an overridden `afterExecute` method to log to a file or monitoring system.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: كيفية استخدام HtmlSaveOptions في C# مع Aspose.HTML
 url: /ar/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام HtmlSaveOptions في C# مع Aspose.HTML
 
 إذا كنت بحاجة إلى التحكم في طريقة حفظ Aspose.HTML لمستند HTML، فإن **تعلم كيفية استخدام HtmlSaveOptions أمر أساسي**. يوضح لك هذا الدليل خطوة بخطوة كيفية استخدام HtmlSaveOptions لتمكين أنماط خطوط الويب الغامقة والمائلة أثناء حفظ المستند.
@@ -303,8 +299,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [كيفية حفظ HTML باستخدام Aspose.Html – دليل C# كامل](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG في C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

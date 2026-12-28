@@ -18,10 +18,6 @@ title: 如何在 Java 中阻止 HTML – 建立沙盒並取得標題
 url: /zh-hant/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中阻止 HTML – 完整教學
 
 如果你曾經在 Java 應用程式中處理第三方頁面時需要 **how to block HTML**，就會體會到意外的網路呼叫和腳本執行帶來的困擾。在本教學中，我們將會示範如何建立沙盒、**open HTML file sandbox** 安全地開啟 HTML 檔案，以及 **retrieve HTML title Java**，而不讓任何外部資源滲入。步驟簡潔、程式碼可直接執行，且你會了解每個設定的原因。
@@ -176,8 +172,3 @@ A: 如範例所示，將 `sandbox.open()` 包在 try‑catch 區塊中；例外�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

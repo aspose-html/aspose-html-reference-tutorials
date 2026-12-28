@@ -60,10 +60,6 @@ title: Crear PNG a partir de HTML con Aspose.HTML – Guía paso a paso
 url: /es/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PNG a partir de HTML con Aspose.HTML – Guía Paso‑a‑Paso
 
 ¿Alguna vez necesitaste **crear PNG a partir de HTML** pero no estabas seguro de qué biblioteca te daría resultados píxel‑perfectos? No estás solo. En muchos proyectos de automatización web, convertir una página con estilo en una imagen de alta resolución es una tarea diaria, y hacerlo bien a la primera ahorra horas de depuración.
@@ -291,14 +287,8 @@ Si encuentras algún problema o tienes ideas para extensiones, deja un comentari
 
 ![crear png a partir de html ejemplo](/images/create-png-from-html.png "Ilustración de un PNG generado a partir de HTML usando Aspose.HTML")
 
-
 ## Tutoriales relacionados
 
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía Paso‑a‑Paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-forms/convert-html-to-jpeg/)
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

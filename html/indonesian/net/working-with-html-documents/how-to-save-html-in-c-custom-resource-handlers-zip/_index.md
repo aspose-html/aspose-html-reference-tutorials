@@ -23,10 +23,6 @@ title: Cara Menyimpan HTML di C# – Penangan Sumber Daya Kustom & ZIP
 url: /id/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML di C# – Penangan Sumber Daya Kustom & ZIP
 
 Pernah bertanya‑tanya **bagaimana cara menyimpan HTML** di C# tanpa menyentuh sistem file? Mungkin Anda membutuhkan markup untuk templat email, atau Anda ingin mengalirkannya langsung ke browser. Bagaimanapun, masalahnya tetap sama: Anda memiliki objek `HTMLDocument`, tetapi tidak tahu ke mana output harus ditempatkan.
@@ -285,8 +281,3 @@ Saat Anda menggunakan `MemoryResourceHandler`, semuanya berada di RAM, yang coco
 ## Kesimpulan
 
 Anda kini tahu **bagaimana cara menyimpan HTML** di C# menggunakan `MemoryResourceHandler` kustom, dan Anda telah melihat implementasi konkret **bagaimana cara membuat ZIP** dengan sebuah `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

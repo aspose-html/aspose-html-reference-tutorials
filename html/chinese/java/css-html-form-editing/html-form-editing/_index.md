@@ -95,10 +95,6 @@ url: /zh/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提交 HTML 表单 Java – 编辑、提交以及使用 Aspose.HTML for Java 检查表单提交
 
 ## 介绍
@@ -267,10 +263,3 @@ A: `result.isSuccess()` 将返回 `false`；您可以使用 `result.getStatusCod
 - [检查表单提交 - 使用 Aspose.HTML for Java 编辑和提交 HTML 表单](/html/java/css-html-form-editing/html-form-editing/)
 - [使用 Aspose.HTML for Java 自动化 HTML 表单填充](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [使用 Aspose.HTML for Java 进行 CSS 与 HTML 表单编辑](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan olvassunk be XHTML fájlt Java-ban – XPath névtér példa
 url: /hu/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk be XHTML fájlt Java‑ban – XPath névtér példa
 
 Volt már szükséged **XHTML fájl beolvasására** és minden hivatkozás kinyerésére, de az XML névtér állandóan akadályozott? Nem vagy egyedül. A napi web‑kaparás és dokumentumfeldolgozás során az `xmlns` attribútum gyakran akadály, különösen, ha csak egy gyors listára van szükséged a `href` értékekből.  
@@ -253,8 +249,3 @@ Innen továbbfejlesztheted a megoldást – tárolhatod az URL‑eket listában,
 Boldog kódolást, és ne engedd, hogy a névterek lelassítsanak!  
 
 ![Diagram, amely bemutatja, hogyan olvassa be a Java program az XHTML fájlt, alkalmaz namespace‑érzékeny XPath‑ot, és kiírja a href értékeket – hogyan olvassunk be xhtml fájlt](https://example.com/images/xhtml-read-diagram.png "hogyan olvassunk be xhtml fájlt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

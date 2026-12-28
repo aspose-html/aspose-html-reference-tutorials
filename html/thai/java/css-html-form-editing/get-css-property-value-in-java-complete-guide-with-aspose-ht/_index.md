@@ -73,10 +73,6 @@ title: ดึงค่า CSS Property ใน Java – คู่มือฉบ�
 url: /th/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่า CSS Property ใน Java – คู่มือฉบับสมบูรณ์กับ Aspose.HTML
 
 เคยต้อง **get CSS property value** ใน Java แต่ไม่แน่ใจว่าจะใช้ API ตัวไหนหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเว็บ‑สคราเปอร์, ตัวแปลง PDF, หรือชุดทดสอบ UI การดึงสไตล์ที่คำนวณแล้วเช่นความกว้างขององค์ประกอบสามารถช่วยลดการคาดเดาได้มาก ในบทแนะนำนี้เราจะทำตามตัวอย่างเชิงปฏิบัติที่แสดงอย่างชัดเจนว่า **get element width java** ทำอย่างไร, อ่าน CSS properties, และทำงานกับวัตถุ computed style ด้วย Aspose.HTML
@@ -288,8 +284,3 @@ Background color: rgb(255, 255, 0)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

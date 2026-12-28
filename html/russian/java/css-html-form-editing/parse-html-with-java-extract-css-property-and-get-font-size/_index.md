@@ -24,10 +24,6 @@ title: 'Разбор HTML с помощью Java: извлечение свой�
 url: /ru/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разбор HTML с помощью Java – Полное руководство по извлечению CSS‑свойств и получению размера шрифта
 
 Когда‑нибудь задавались вопросом, как **parse HTML with Java** и извлечь точные стили элемента? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно прочитать цвет абзаца или его размер шрифта прямо из разметки, особенно если страница использует внешние таблицы стилей или встроенные правила.
@@ -250,8 +246,3 @@ A: Каждый экземпляр `HtmlDocument` изолирован, поэт
 ## Заключение
 
 Мы рассмотрели полный, готовый к запуску пример, демонстрирующий, как **parse HTML with Java**, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

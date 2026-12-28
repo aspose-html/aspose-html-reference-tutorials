@@ -57,10 +57,6 @@ title: HTML-pagina opslaan als PNG met Java – Complete gids
 url: /nl/java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-pagina opslaan als PNG met Java – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **HTML-pagina als PNG** kunt opslaan met Java zonder te worstelen met headless browsers? Je bent niet de enige. In deze tutorial lopen we door het renderen van een webpagina als afbeelding met behulp van Aspose.HTML, en we laten je zelfs zien hoe je de **device pixel ratio** kunt **configureren** voor scherpe mobiele screenshots. Aan het einde weet je precies hoe je **HTML naar afbeelding Java** kunt converteren, zonder giswerk.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Hoe HTML naar JPEG converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

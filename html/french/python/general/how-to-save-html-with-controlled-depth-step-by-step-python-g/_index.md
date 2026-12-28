@@ -30,10 +30,6 @@ title: Comment enregistrer du HTML avec une profondeur contrôlée – Guide Pyt
 url: /fr/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML avec une profondeur contrôlée – Guide Python étape par étape
 
 Enregistrer du HTML peut sembler délicat lorsque vous vous battez avec des pages massives qui chargent des dizaines d'images, de scripts et de feuilles de style. Dans ce tutoriel, nous vous guiderons à travers le chargement d'un document HTML, la configuration de la gestion des ressources, et **comment limiter la profondeur** afin que le processus ne tourne jamais en récursion infinie.
@@ -231,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer un document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Enregistrer un document HTML dans un fichier dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Comment modifier l'arborescence d'un document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

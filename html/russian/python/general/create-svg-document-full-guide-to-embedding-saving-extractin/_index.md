@@ -49,10 +49,6 @@ title: Создание SVG‑документа – Полное руковод
 url: /ru/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание SVG‑документа – Полное руководство по внедрению, сохранению и извлечению SVG
 
 Когда‑нибудь задумывались, как **создать SVG‑документ** программно, не открывая графический редактор? Вы не одиноки. Нужен ли вам динамический логотип для веб‑приложения или быстрый график для отчёта, генерация SVG «на лету» может сэкономить часы ручной работы. В этом руководстве мы пройдёмся по созданию SVG‑документа, внедрению этого SVG в HTML‑страницу, сохранению SVG‑файла и, наконец, извлечению SVG обратно — всё с помощью Aspose.HTML for Python.
@@ -283,8 +279,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

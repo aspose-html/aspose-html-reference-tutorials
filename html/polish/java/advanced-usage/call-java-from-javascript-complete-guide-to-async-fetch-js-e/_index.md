@@ -62,10 +62,6 @@ tags:
 title: "Jak wywołać Javę z JavaScript async fetch i silnika JS"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wywołać Javę z JavaScript przy użyciu async fetch i silnika JS
 
 W tym samouczku odkryjesz **jak wywołać Javę z JavaScript** przy użyciu Aspose.HTML, uruchomisz asynchroniczny JavaScript za pomocą nowoczesnego **fetch API** i pobierzesz dane JSON z powrotem do Javy. Przykład działa w pełni wewnątrz dokumentu HTML obsługiwanego przez Javę — nie wymaga zewnętrznego serwera WWW ani dodatkowych bibliotek. Po zakończeniu będziesz mieć gotowy fragment kodu, który demonstruje czyste połączenie między Javą a JavaScript, idealne do renderowania po stronie serwera lub niestandardowych scenariuszy skryptowych.
@@ -310,9 +306,3 @@ Happy coding!
 - [Wywołaj Javę z JavaScript, dodaj obiekt hosta i uruchom JavaScript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Jak uruchomić JavaScript w Javie – kompletny przewodnik](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Włącz wykonywanie skryptów w Javie – kompletny przewodnik Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

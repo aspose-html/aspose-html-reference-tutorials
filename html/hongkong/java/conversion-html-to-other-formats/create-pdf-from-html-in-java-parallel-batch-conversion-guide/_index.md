@@ -21,10 +21,6 @@ title: 在 Java 中從 HTML 產生 PDF – 平行批次轉換指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – 使用 Java 的平行批次轉換
 
 有沒有曾經需要 **create PDF from HTML**，卻因為一次只能處理少量檔案而感到卡住？你並不孤單。在許多專案——發票產生器、靜態網站封存工具，或自動化報告管線——將大量 HTML 頁面轉換成 PDF 是日常工作。  
@@ -231,8 +227,3 @@ Conversion.convert(htmlPath, pdfPath, options);
 準備好進一步了嗎？試著加入自訂的 `PdfSaveOptions`、實驗動態目錄掃描，或將此程式碼片段整合到接受 HTML 上傳的 Spring Boot 微服務中。只要你想得到，皆有可能，而你現在已擁有堅實的基礎。
 
 祝程式開發愉快，願你的 PDF 總是完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

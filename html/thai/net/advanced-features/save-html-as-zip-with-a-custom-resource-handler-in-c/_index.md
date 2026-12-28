@@ -52,10 +52,6 @@ title: บันทึก HTML เป็น ZIP ด้วยตัวจัด�
 url: /th/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ด้วยตัวจัดการทรัพยากรแบบกำหนดเองใน C#
 
 หากคุณต้องการ **บันทึก HTML เป็น ZIP** พร้อมควบคุมวิธีการจัดเก็บทรัพยากรที่เชื่อมโยงไว้ คู่มือนี้จะให้วิธีแก้ไขที่ครบถ้วน คุณจะได้เรียนรู้วิธีสร้างตัวจัดการทรัพยากรแบบกำหนดเอง, ตั้งค่าตัวเลือกการบันทึกของ Aspose.HTML, และสร้างไฟล์ ZIP พกพาที่บรรจุไฟล์ HTML พร้อมทรัพยากรทั้งหมด
@@ -310,8 +306,3 @@ HTML saved as ZIP at: C:\path\to\YOUR_DIRECTORY\output.zip
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

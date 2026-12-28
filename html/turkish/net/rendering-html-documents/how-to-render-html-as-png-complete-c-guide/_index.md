@@ -25,10 +25,6 @@ title: HTML'yi PNG Olarak Render Etme – Tam C# Rehberi
 url: /tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG Olarak Render Etme – Tam C# Rehberi
 
 Hiç **HTML'yi nasıl render edeceğinizi** bir tarayıcı motoru ile uğraşmadan doğrudan bir görüntü dosyasına dönüştürmeyi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici raporlar, küçük resimler veya e‑posta ön izlemeleri için **HTML'yi PNG olarak kaydetmeye** ihtiyaç duyuyor ve geleneksel ekran görüntüsü yöntemleri otomasyon için yeterli olmuyor.  
@@ -210,8 +206,3 @@ Artık **HTML'yi PNG olarak kaydedebilir**, **HTML'yi görüntüye dönüştüre
 Sonraki adımlar? Farklı sayfa boyutlarını render etmeyi deneyin, JPEG çıktısıyla oynayın veya bu mantığı bir ASP .NET API'ye entegre edin; böylece web hizmetiniz anında görüntü ön izlemeleri döndürebilir. Olanaklar sınırsızdır ve yeni öğrendiğiniz kod güzel bir şekilde ölçeklenir.
 
 Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

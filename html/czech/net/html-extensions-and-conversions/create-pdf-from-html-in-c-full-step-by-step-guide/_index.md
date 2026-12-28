@@ -22,10 +22,6 @@ title: Vytvoření PDF z HTML v C# – Kompletní krok‑za‑krokem průvodce
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-html-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML v C# – Kompletní průvodce krok za krokem
 
 Potřebujete **vytvořit PDF z HTML v C#**? Nejste v tom sami—mnoho vývojářů narazí na tento problém, když musí převést dynamické webové stránky na tisknutelné faktury, zprávy nebo e‑knihy. Dobrou zprávou je, že s Aspose.HTML můžete **převést HTML na PDF** během několika řádků a také se naučíte, jak **uložit HTML jako PDF** s plnou kontrolou nad možnostmi vykreslování.
@@ -225,8 +221,3 @@ Další kroky? Zkuste experimentovat s funkcemi **html to pdf c#** jako:
 Všechny tyto funkce staví na stejném základu, který jsme vytvořili, takže jste připraveni čelit jakémukoli výzvě v generování PDF.
 
 Šťastné kódování a ať se vaše PDF vždy vykreslují přesně tak, jak zamýšlíte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

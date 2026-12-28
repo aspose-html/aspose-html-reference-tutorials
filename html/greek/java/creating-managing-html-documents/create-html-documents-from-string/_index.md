@@ -14,10 +14,6 @@ url: /el/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από Κώδικα με Aspose.HTML για Java και Αποθήκευση
 
 ## Εισαγωγή
@@ -123,10 +119,3 @@ A: Το `HTMLDocument` υλοποιεί το `AutoCloseable`, έτσι μπορ�
 **Τελευταία ενημέρωση:** 2026-04-08  
 **Δοκιμάστηκε με:** Aspose.HTML for Java 23.12 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

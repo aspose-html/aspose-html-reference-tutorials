@@ -56,10 +56,6 @@ title: HTML को ज़िप कैसे करें – वेब पे�
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP कैसे करें – वेब पेज को ZIP के रूप में एक्सपोर्ट करने की पूरी गाइड
 
 क्या आपने कभी **HTML को ZIP कैसे करें** के बारे में सोचा है बिना प्रत्येक एसेट को मैन्युअली डाउनलोड किए? आप अकेले नहीं हैं। चाहे आपको अनुपालन के लिए वेब पेज को आर्काइव करना हो, ऑफ़लाइन बैकअप बनाना हो, या एक स्थैतिक साइट को एक ही पैकेज के रूप में भेजना हो, “HTML को ZIP कैसे करें” वर्कफ़्लो में महारत हासिल करने से आपका समय और झंझट दोनों बचते हैं।
@@ -276,8 +272,3 @@ Feel free to experiment, adapt the `ZipResourceHandler` to your naming conventio
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

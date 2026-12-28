@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML باستخدام Aspose – دليل خطوة ب
 url: /ar/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML باستخدام Aspose – دليل كامل
 
 هل تحتاج إلى **إنشاء PDF من HTML** لكنك غير متأكد من كيفية تنسيق المحتوى في الوقت الفعلي؟ في هذا الدرس سنوضح لك كيفية **تحميل HTML من سلسلة نصية**، **إضافة سمة style**، ثم **تحويل HTML إلى PDF** باستخدام Aspose.HTML لـ .NET. سواء كنت تبني مولد فواتير أو محرك تقارير ديناميكي، فإن النهج يعمل بنفس الطريقة—بدون خدمات خارجية، فقط كود نقي.
@@ -197,8 +193,3 @@ class Program
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع وثائق Aspose.HTML للحصول على تفاصيل أعمق حول API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

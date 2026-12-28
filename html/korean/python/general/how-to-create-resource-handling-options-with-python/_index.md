@@ -32,10 +32,6 @@ title: Python을 사용하여 리소스 처리 옵션을 만드는 방법
 url: /ko/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 리소스 처리 옵션 만들기
 
 Markdown 내보내기를 위해 **리소스 처리 옵션을 생성**해야 하는 경우, 이 가이드는 완전한 솔루션을 제공합니다. **max handling depth를 설정하는 방법**을 정확히 확인하여 중첩된 리소스가 원하는 수준 이후에 처리를 중단하도록 할 수 있습니다.
@@ -183,8 +179,3 @@ viewer.set_logging(True)  # Enable detailed logs
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

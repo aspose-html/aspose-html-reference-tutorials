@@ -66,10 +66,6 @@ url: /ru/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент style в HTML‑документ на Java с Aspose.HTML
 
 ## Введение
@@ -205,11 +201,3 @@ A: Сложные макеты и тяжёлый CSS могут увеличит
 - [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Добавить CSS в HTML‑документы с Aspose.HTML для Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Сохранить HTML‑документ в файл в Aspose.HTML для Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

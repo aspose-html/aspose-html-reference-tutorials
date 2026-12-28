@@ -24,10 +24,6 @@ title: 'HTML feldolgozása Java-val: CSS tulajdonság kinyerése és betűméret
 url: /hu/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elemzés Java-val – Teljes útmutató a CSS tulajdonságok kinyeréséhez és a betűméret lekéréséhez
 
 Gondolkodtál már azon, hogyan **parse HTML with Java** és nyerheted ki egy elem pontos stílusát? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy bekezdés színét vagy betűméretét akarja közvetlenül a markupból kiolvasni, különösen, ha az oldal külső stíluslapokat vagy beágyazott szabályokat használ.
@@ -252,8 +248,3 @@ Ezek a kiterjesztések mind a bemutatott alaptechnikára épülnek, szóval bát
 ## Összegzés
 
 Áttekintettünk egy teljes, futtatható példát, amely bemutatja, hogyan **parse HTML with Java**, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Hogyan használjuk az erőforrás-beállításokat az Aspose.HTML for Pyt
 url: /hu/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az erőforrás opciókat az Aspose.HTML for Python‑nal
 
 Ha kíváncsi vagy **hogyan használjuk az erőforrás** kezelési opciókat az Aspose.HTML for Python‑nal, ez a tutorial egy teljes, azonnal futtatható megoldást nyújt. Megtanulod, hogyan konfigurálod a `ResourceHandlingOptions`‑t, korlátozd a maximális kezelési mélységet, és tölts be egy nagy HTML oldalt anélkül, hogy a memória kimerülne.
@@ -241,8 +237,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan mentsünk HTML-t C#‑ban – Teljes útmutató egy egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Hogyan adjunk hozzá kezelőt az Aspose.HTML for Java‑val](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java‑ban](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

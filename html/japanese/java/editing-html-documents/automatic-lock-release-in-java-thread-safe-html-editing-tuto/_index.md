@@ -22,10 +22,6 @@ title: Javaにおける自動ロック解除 ― スレッドセーフなHTML編
 url: /ja/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java における自動ロック解除 – スレッドセーフな HTML 編集チュートリアル
 
 同じ HTML ファイルにアクセスする複数のスレッドを扱っているときに、**自動ロック解除**が必要になったことはありませんか？ これはよくある頭痛の種で、コードが自分自身の足を踏んでしまい、マークアップが壊れたりランダムな例外が発生したりします。このガイドでは、HTML ドキュメントを Java でロードし、HTML 要素を Java で作成し、HTML に段落を安全に追加する方法を正確に示します。さらに、**run multiple threads java** を手動でアンロックせずに実行できます。
@@ -173,8 +169,3 @@ new Thread(imageTask, "ImgThread").start();
 - 追加した段落のスタイル設定のために、Aspose.HTML の CSS 操作 API を探ってみてください。
 
 問題が発生した場合や、このパターンを自分のプロジェクトに適用した方法を共有したい場合は、遠慮なくコメントを残してください。スレッド処理を楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

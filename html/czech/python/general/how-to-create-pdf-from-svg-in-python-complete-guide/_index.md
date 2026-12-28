@@ -47,10 +47,6 @@ title: Jak vytvořit PDF ze SVG v Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF ze SVG v Pythonu – kompletní průvodce
 
 Pokud potřebujete **create PDF from SVG** rychle, tento tutoriál vám přesně ukáže, jak na to. Provedeme vás převodem souboru SVG na PDF pomocí populárního konvertoru SVG‑to‑PDF, abyste mohli vkládat vektorovou grafiku do zpráv, faktur nebo e‑knih, aniž byste opustili svůj Python kód.
@@ -264,8 +260,6 @@ Spuštěním skriptu získáte operaci **save SVG as PDF**, kterou můžete vlo�
 
 ### Očekávaný výstup v konzoli
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy implementace ve vašich projektech.
@@ -273,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod SVG na PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Generování PDF ze SVG s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Convierte SVG a PDF en .NET con Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

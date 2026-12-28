@@ -75,10 +75,6 @@ title: Jak převést HTML na PDF s custom pdf page size v Javě
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF s vlastní velikostí stránky PDF v Javě
 
 Už jste někdy potřebovali **převést HTML na PDF s vlastní velikostí stránky PDF**, ale nebyli jste si jisti, která knihovna vám poskytne čistý, připravený k tisku výsledek? Nejste v tom sami. Mnoho vývojářů Java se dívá na stránku vykreslenou v prohlížeči a přemýšlí, jak převést tento markup na přenosný dokument, aniž by ztratil CSS stylování.  
@@ -293,10 +289,3 @@ A: Ano, předávejte vzdálenou URL jako zdrojový `URI` metodě `Converter.conv
 - [Převod HTML na PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak převést HTML na PDF v Javě – Nastavení okrajů stránky s Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

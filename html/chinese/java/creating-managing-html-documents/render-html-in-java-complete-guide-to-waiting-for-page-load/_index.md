@@ -20,10 +20,6 @@ title: 在 Java 中渲染 HTML – 完整指南：等待页面加载与查询选
 url: /zh/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中渲染 HTML – 完整指南
 
 是否曾经需要 **在 Java 中渲染 HTML**，但页面因为异步脚本一直加载不完？你并不是唯一遇到这个问题的人。现代站点依赖 `async/await`、fetch 调用和客户端模板化，所以普通的 `HttpURLConnection` 只能得到骨架，而不是你真正关心的最终 DOM。
@@ -159,8 +155,3 @@ System.out.println("Background color: " + bgColor);
 随意尝试不同的选择器、捕获截图（`htmlDoc.save("page.png")`），甚至在调用 `waitForLoad()` 前注入自定义 JavaScript。可能性如同网络本身一样无限。
 
 有问题或遇到奇怪的 bug？在下方留言，我们一起排查。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /tr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML ile HTML'yi PDF'ye Dönüştür
 
 Eğer **Aspose.HTML ile HTML'yi PDF'ye dönüştürmek** istiyor ve bunu hızlı ve güvenilir bir şekilde yapmak istiyorsanız doğru yerdesiniz. Aspose.HTML, HTML sayfalarını kusursuz PDF'lere dönüştürmenin yanı sıra **HTML'yi görüntü olarak render et**, **HTML'den JPG oluştur** ve hatta EPUB dosyalarıyla çalışmanıza olanak tanıyan güçlü, çapraz‑platform bir API sunar. Bu rehberde .NET ve Java için en faydalı eğitimleri inceleyecek, bu yeteneklerin neden önemli olduğunu açıklayacak ve ihtiyacınız olan tam kodu nerede bulabileceğinizi göstereceğiz.
@@ -95,9 +91,8 @@ HTML'yi PDF'ye dönüştürmek, bir web sayfasını veya herhangi bir HTML işar
 - HTML/CSS ve seçtiğiniz geliştirme dili hakkında temel bilgi.
 
 ## .NET için Aspose.HTML Eğitimleri
-{{% alert color="primary" %}}
-Aspose.HTML'in .NET üzerindeki yeteneklerini kullanmak için kapsamlı eğitimler ve örnekler keşfedin. Aspose.HTML'in tam potansiyelini ortaya çıkarmak ve .NET geliştirme becerilerinizi yeni seviyelere taşımak için zengin kaynaklara dalın. HTML'yi parse etmek, manipüle etmek veya **HTML'yi PDF'ye dönüştürmek** istiyorsanız, eğitimlerimiz geliştirme projelerinizde başarılı olmanız için gereken bilgi ve rehberliği sunar.  
-{{% /alert %}}
+> [!NOTE]
+> Aspose.HTML'in .NET üzerindeki yeteneklerini kullanmak için kapsamlı eğitimler ve örnekler keşfedin. Aspose.HTML'in tam potansiyelini ortaya çıkarmak ve .NET geliştirme becerilerinizi yeni seviyelere taşımak için zengin kaynaklara dalın. HTML'yi parse etmek, manipüle etmek veya **HTML'yi PDF'ye dönüştürmek** istiyorsanız, eğitimlerimiz geliştirme projelerinizde başarılı olmanız için gereken bilgi ve rehberliği sunar.  
 
 Bu kaynaklara yönlendiren bazı faydalı bağlantılar:
 
@@ -117,9 +112,8 @@ Bu kaynaklara yönlendiren bazı faydalı bağlantılar:
 “HTML Uzantıları ve Dönüşümler” bölümüne bakın – EPUB paketlerini PDF raporlarına veya PNG/JPG sayfa serilerine dönüştürmek için adım‑adım kod içerir; **convert epub to pdf** ve **convert epub to image** senaryolarını kapsar.
 
 ## Java için Aspose.HTML Eğitimleri
-{{% alert color="primary" %}}
-Aspose.HTML'in Java sürümü için kapsamlı bir eğitim koleksiyonunu keşfedin; bu eğitimler güçlü kütüphanenin çok yönlü özelliklerine derinlemesine rehberlik ve içgörüler sunar. HTML sayfa kenar boşluklarını özelleştirmek, DOM Mutation Observer uygulamak, HTML5 Canvas manipüle etmek, HTML form doldurmayı otomatikleştirmek veya EPUB'u görüntü ve PDF'ye dönüştürmek gibi konularda adım‑adım talimatlar ve kod örnekleri bulacaksınız. Aspose.HTML for Java'un tam potansiyelini ortaya çıkarın ve web geliştirme ve belge dönüşüm görevlerinizi kolaylıkla yönetin.  
-{{% /alert %}}
+> [!NOTE]
+> Aspose.HTML'in Java sürümü için kapsamlı bir eğitim koleksiyonunu keşfedin; bu eğitimler güçlü kütüphanenin çok yönlü özelliklerine derinlemesine rehberlik ve içgörüler sunar. HTML sayfa kenar boşluklarını özelleştirmek, DOM Mutation Observer uygulamak, HTML5 Canvas manipüle etmek, HTML form doldurmayı otomatikleştirmek veya EPUB'u görüntü ve PDF'ye dönüştürmek gibi konularda adım‑adım talimatlar ve kod örnekleri bulacaksınız. Aspose.HTML for Java'un tam potansiyelini ortaya çıkarın ve web geliştirme ve belge dönüşüm görevlerinizi kolaylıkla yönetin.  
 
 Bu kaynaklara yönlendiren bazı faydalı bağlantılar:
 
@@ -188,10 +182,3 @@ C: Ticari bir lisans, tüm değerlendirme sınırlamalarını kaldırır ve çö
 **Last updated:** 2026-08-28  
 **Tested with:** Aspose.HTML 24.11 for .NET & Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

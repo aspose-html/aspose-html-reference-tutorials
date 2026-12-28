@@ -29,10 +29,6 @@ title: C#'ta Özel Kaynak İşleyicisi – HTML'yi Akışa Dönüştür
 url: /tr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Özel Kaynak İşleyici – HTML'yi Akıma Dönüştürme
 
 HTML dönüşümünü bellekte tutarak **custom resource handler**'ı nasıl kullanabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle bulut‑yerel veya sandbox ortamlarında dosya sistemine dokunmadan *convert HTML to stream* yapmaları gerektiğinde bir duvara çarpar.
@@ -248,14 +244,8 @@ HTML saved to MemoryStream and written to output.html
 
 ## Sonraki Öğrenme Adımlarınız Neler Olmalı?
 
-
 Aşağıdaki eğitimler, bu rehberde gösterilen teknikleri temel alarak yakın konuları ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

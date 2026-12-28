@@ -22,10 +22,6 @@ title: 在 Java 中将 EPUB 转换为 PDF – 添加目录及完整指南
 url: /zh/java/converting-epub-to-pdf/convert-epub-to-pdf-in-java-add-toc-and-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 EPUB 转换为 PDF（Java） – 完整编程指南
 
 是否曾经需要**convert epub to pdf**但不知从何入手？你并不孤单；许多开发者在构建电子阅读应用或自动化出版流水线时都会遇到这个难题。好消息是，只需几行 Java 代码和 Aspose.HTML，你就可以将 EPUB 文件转换为精美的 PDF——并带有可点击的目录。  
@@ -190,8 +186,3 @@ A: 可以——在构建 `ConversionOptions` 时使用 `PdfOptions.setEmbedFonts
 准备好迎接下一个挑战了吗？尝试批量转换电子书，使用自定义 CSS 进行样式实验，或将此流程集成到按需提供 PDF 的 Spring Boot 服务中。可能性无限，借助 Aspose.HTML 你可以应对一切。
 
 祝编码愉快，愿你的 PDF 永远拥有完美的目录！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

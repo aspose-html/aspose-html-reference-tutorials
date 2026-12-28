@@ -50,10 +50,6 @@ title: 如何在 Python 中將 HTML 轉換為 PNG – 逐步指南
 url: /zh-hant/python/general/how-to-convert-html-to-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 將 HTML 轉換為 PNG – 完整程式指南
 
 如果你需要 **將 HTML 轉換為 PNG**，本指南會示範如何使用純 Python 以可靠的方式完成。無論是匯出靜態報告、為相簿產生縮圖，或是自動化測試截圖，你都能在幾分鐘內得到完整、可直接執行的解決方案。
@@ -290,7 +286,6 @@ verify_png(png_path)
 
 祝開發順利，享受像素完美的截圖吧！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步延伸所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -298,8 +293,3 @@ verify_png(png_path)
 - [將 HTML 轉換為 PNG – 完整 Python 教程](/html/english/python/general/convert-html-to-png-complete-python-guide/)
 - [在 Python 中將 HTML 轉換為 PNG – 完整串流儲存指南](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
 - [使用 Aspose.HTML 在 Python 中將 SVG 轉換為 PNG](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Загрузка HTML в Python — Полное руководств
 url: /ru/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML в Python – Полное руководство по извлечению SVG‑изображений
 
 Когда‑то вам нужно было **загрузить HTML в Python**, чтобы вытащить все SVG‑графики со страницы? Вы не одиноки. Будь то создание веб‑скрейпера, генерация отчёта об ассетах или просто интерес к иконкам, которые использует сайт, умение **извлекать SVG‑изображения** экономит кучу ручной работы.
@@ -242,8 +238,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – Конвертация SVG в изображение с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

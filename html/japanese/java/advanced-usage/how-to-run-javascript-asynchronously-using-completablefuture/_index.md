@@ -50,10 +50,6 @@ tags:
 title: "CompletableFuture を使用して Java で JavaScript を実行する方法"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CompletableFuture を使用した Java での JavaScript 実行方法
 
 Java アプリケーション内で JavaScript を実行することは、UI スレッドをブロックしたり外部の Node プロセスを起動したりすることを意味していました。現在では、数行のコードだけで **run javascript in java** を安全かつ非同期に実行できます。このチュートリアルでは、サンドボックス化された `ScriptEngine` の作成方法、ノンブロッキング遅延の追加方法、そして JavaScript の Promise を Java の `CompletableFuture` に橋渡しする方法を紹介します。最後まで読むと、デスクトップツールからマイクロサービスまで、あらゆる Java プロジェクトで動作するコピー＆ペースト用テンプレートが手に入ります。
@@ -231,10 +227,3 @@ A: はい。評価前に `scriptEngine.put("myObject", javaObject)` を使用す
 - [CompletableFuture を使用した JavaScript の非同期実行方法](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Java でのスクリプト実行を有効化 – 完全 Aspose HTML ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java で JavaScript を実行する完全ガイド](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

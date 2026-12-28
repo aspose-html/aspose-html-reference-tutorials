@@ -23,10 +23,6 @@ title: Hoe HTML te zippen in C# – Tutorial voor aangepaste resourcehandler
 url: /nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te zippen in C# – Custom Resource Handler Tutorial
 
 Heb je je ooit afgevraagd **hoe je HTML kunt zippen** direct vanuit je .NET‑app zonder het bestandssysteem aan te raken? Je bent niet de enige. Veel ontwikkelaars moeten een HTML‑document samen met zijn bronnen—afbeeldingen, CSS, scripts—verpakken in één ZIP‑bestand voor gemakkelijke transport of opslag.  
@@ -233,8 +229,3 @@ Je beschikt nu over een solide **how to zip HTML**‑recept dat een **custom res
 Klaar voor de volgende stap? Probeer de handler uit te breiden met extra compressie via `System.IO.Compression.GZipStream`, of integreer hem in een ASP.NET Core‑controller die de ZIP direct naar de browser retourneert. De mogelijkheden zijn eindeloos, en nu heb je de basis om verder op te bouwen.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: XPath के साथ Java में HTML तत्वों की ग�
 url: /hi/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में XPath के साथ HTML तत्वों की गणना कैसे करें
 
 यदि आपको Java एप्लिकेशन से वेब पेज में **how to count HTML elements** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान प्रदान करता है। पहले दो वाक्यों के अंत तक आप बिल्कुल जान जाएंगे कि HTML दस्तावेज़ को कैसे लोड करें, XPath के साथ नोड्स को कैसे चुनें, और एक नोड सूची को कैसे प्राप्त करें जिसे आप गिन सकते हैं।
@@ -210,8 +206,3 @@ Found 0 logo images.
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

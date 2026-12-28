@@ -23,10 +23,6 @@ title: Afbeelding maken van HTML – Stapsgewijze C#‑gids
 url: /nl/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak afbeelding van HTML – Complete C# Tutorial
 
 Heb je ooit **een afbeelding van HTML moeten maken** maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze een PNG‑snapshot van een mini‑lettertype‑fragment nodig hebben voor een thumbnail of een PDF‑watermerk. Het goede nieuws is dat je met Aspose.Html het in een handvol regels kunt doen, en je leert ook hoe je **afbeeldingsgrootte instelt**, **HTML rendert naar PNG**, en **lettertype‑hinting inschakelt** voor kristalheldere resultaten.
@@ -237,8 +233,3 @@ Als je deze tutorial nuttig vond, deel hem, laat een reactie achter met je eigen
 <img src="output/hinted.png" alt="voorbeeld van afbeelding maken van html met kleine tekst gerenderd met lettertype‑hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

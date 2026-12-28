@@ -79,10 +79,6 @@ url: /zh-hant/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Java 中儲存 HTML 文件
 
 ## 簡介
@@ -217,15 +213,8 @@ document.save(documentPath);
 **測試於：** Aspose.HTML for Java 23.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.HTML for Java 中建立空的 HTML 文件](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [在 Aspose.HTML for Java 中從字串建立 HTML 文件](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中從 URL 載入 HTML 文件](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

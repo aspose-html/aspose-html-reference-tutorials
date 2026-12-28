@@ -23,10 +23,6 @@ title: 在 Java 中从 HTML 提取 CSS – 步骤指南
 url: /zh/java/css-html-form-editing/extract-css-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 HTML 提取 CSS – 完整教程
 
 是否曾在编写 Java 代码时需要 **从 HTML 中提取 CSS**？从 HTML 中提取 CSS 可能像大海捞针，尤其是当你还需要在层叠计算后得到最终的计算值时。好消息是，使用 Aspose.HTML，你只需几行代码，就能完成此操作，使用熟悉的 `query selector java` 语法和直接的属性获取器。  
@@ -266,8 +262,3 @@ Computed margin-top: 0px
 ## 结论
 
 你现在已经掌握了如何使用 Aspose.HTML 在 Java 中 **从 HTML 提取 CSS**，利用 `query selector java` 精准定位元素，然后对 *指定* 和
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

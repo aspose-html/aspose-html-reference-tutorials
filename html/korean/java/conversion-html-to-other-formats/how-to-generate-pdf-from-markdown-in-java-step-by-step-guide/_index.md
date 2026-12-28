@@ -51,10 +51,6 @@ title: Java에서 markdown으로 pdf 만들기 – 완전 튜토리얼
 url: /ko/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 마크다운으로 PDF 만들기 – 완전 가이드
 
 서드파티 도구를 사용하지 않고 **마크다운에서 PDF 만들기**가 필요하다면, 여기가 바로 적합한 곳입니다. 많은 Java 개발자들이 문서, 보고서, 혹은 README 파일을 마크다운 형태로 받고 이를 이해관계자에게 깔끔한 PDF로 제공해야 합니다. Aspose.HTML for Java는 이러한 변환을 원활하게 수행합니다: 마크다운을 파싱하고, 깔끔한 HTML을 렌더링한 뒤, 선택적인 front‑matter에서 파생된 제목 페이지를 포함한 PDF를 순수 Java 코드만으로 생성합니다.
@@ -320,10 +316,3 @@ A: 예—`PdfSaveOptions.setEmbedFonts(true)`를 사용하고 `setFontFolderPath
 - [Markdown to HTML Java - Aspose.HTML로 변환](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML을 PDF로 변환 Java – Aspose.HTML에서 환경 구성](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

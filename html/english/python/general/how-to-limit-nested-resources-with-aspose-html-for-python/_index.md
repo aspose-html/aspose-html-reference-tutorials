@@ -36,10 +36,6 @@ title: How to limit nested resources with Aspose.HTML for Python
 url: /python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to limit nested resources with Aspose.HTML for Python
 
 If you need to **limit nested resources** while loading a large HTML page, this guide shows you a reliable way to stop deep recursion using Aspose.HTML for Python. By configuring `ResourceHandlingOptions` you can prevent the parser from chasing endless frames, iframes, or CSS imports that would otherwise blow up memory usage.
@@ -199,8 +195,3 @@ If the file cannot be found or another error occurs, the script prints the excep
 You now know how to **limit nested resources** when loading HTML with Aspose.HTML for Python. By creating a `ResourceHandlingOptions` object, setting `max_handling_depth`, and passing it to `HTMLDocument`, you protect your application from runaway recursion while still handling the resources you need. Adjust the depth to suit your performance and completeness requirements, and combine this technique with other Aspose.HTML features for full‑featured HTML processing pipelines.
 
 Ready to process more HTML? Try experimenting with `ResourceLoadingMode` to control how images and scripts are fetched, or chain the loaded document into the PDF conversion API for automated report generation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

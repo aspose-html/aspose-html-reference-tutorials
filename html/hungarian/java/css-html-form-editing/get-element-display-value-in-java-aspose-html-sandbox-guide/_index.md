@@ -32,10 +32,6 @@ title: Elem megjelenítési értékének lekérése Java-ban – Aspose HTML San
 url: /hu/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elem megjelenítési érték lekérése Java-ban – Aspose HTML Sandbox útmutató
 
 Valaha is elgondolkodtál azon, hogyan **kapd meg egy elem megjelenítési értékét** egy élő HTML oldalról, miközben úgy teszed, mintha telefonon néznéd? Nem vagy egyedül. Sok tesztelési vagy automatizálási helyzetben tudni kell, hogy egy navigációs sáv rejtve, látható vagy a CSS média lekérdezések által váltott állapotban van-e. Ez az útmutató pontosan ezt mutatja be – az Aspose.HTML for Java sandbox funkciójának használatával HTML dokumentum betöltése, mobil‑szerű felhasználói ügynök beállítása, elem lekérdezése selectorral, és végül a számított stílus kiolvasása.
@@ -215,8 +211,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Pythonを使用してHTMLを画像付きのMarkdownに変換する方法
 url: /ja/python/general/how-to-convert-html-to-markdown-with-images-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して画像付き HTML を Markdown に変換する方法
 
 HTML を **Markdown に変換** し、すべてのリンク画像を保持したい場合、このガイドは実行可能な完全なソリューションを提供します。ブログの移行、ドキュメントの抽出、静的サイトジェネレータの構築など、以下の手順で **HTML を Markdown としてエクスポート** でき、数秒で完了します。
@@ -221,8 +217,3 @@ Conversion complete! Markdown saved to: YOUR_DIRECTORY/page.md
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

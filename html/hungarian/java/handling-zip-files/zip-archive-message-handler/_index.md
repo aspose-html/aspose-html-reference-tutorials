@@ -65,10 +65,6 @@ url: /hu/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvasd a zip fájlt Java – Aspose.HTML üzenetkezelő
 
 ## Bevezetés
@@ -217,11 +213,3 @@ Most már egy teljes, termelésre kész megoldással rendelkezel a **read zip fi
 - [ZIP bejegyzés olvasása Java – ZIP kezelő az Aspose.HTML-ben](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Hogyan távolítsunk el fájlokat a zipből az Aspose.HTML for Java segítségével](/html/java/handling-zip-files/)
 - [Üzenetkezelés és hálózat az Aspose.HTML for Java-ban](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

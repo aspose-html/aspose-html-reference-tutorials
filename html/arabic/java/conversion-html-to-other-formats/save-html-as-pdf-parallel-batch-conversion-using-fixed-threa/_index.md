@@ -25,10 +25,6 @@ title: حفظ HTML كملف PDF – تحويل دفعي متوازي باستخ�
 url: /ar/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ html كـ pdf – التحويل المتوازي للدفعات باستخدام مجموعة خيوط ثابتة في Java
 
 هل احتجت يومًا إلى **save html as pdf** لكن وجدت أن النهج أحادي‑الخيط بطيئًا جدًا؟ لست وحدك—غالبًا ما يواجه المطورون جدارًا عندما يحولون العشرات من الصفحات واحدة تلو الأخرى. الخبر السار هو أنه يمكنك **convert html to pdf** بشكل متوازي، مما يسمح للمعالج بأداء العمل الشاق بينما تحتسي القهوة.
@@ -221,8 +217,3 @@ public class ParallelConversionDemo {
 ما الخطوة التالية؟ جرّب أن تجعل البرنامج يقرأ مسارًا باستخدام فحص الدليل (`Files.list(Paths.get("YOUR_DIRECTORY"))`) لتلقائيًا اكتشاف الملفات، أو جرب تعديل `PdfSaveOptions` لضبط الضغط والبيانات الوصفية. يمكنك أيضًا دمج هذه المنطق في نقطة نهاية REST باستخدام Spring Boot، لتحوّل خدمتك إلى واجهة API للتحويل عند الطلب من HTML إلى PDF.
 
 لا تتردد في تعديل الكود، إضافة سجلات، أو استبدال Aspose.HTML بمكتبة أخرى—الفكرة الأساسية تبقى نفسها: احصل على مستند قابل لإعادة الاستخدام، نفّذ التحويلات بالتوازي، وتأكد دائمًا من تنظيف الـ executor. برمجة سعيدة، واستمتع بزيادة السرعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

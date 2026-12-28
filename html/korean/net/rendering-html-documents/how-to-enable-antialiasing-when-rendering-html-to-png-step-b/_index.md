@@ -73,10 +73,6 @@ title: HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법 – 완전 가이드
 
 HTML을 PNG로 렌더링할 때 **안티앨리어싱을 활성화하는 방법**이 궁금하셨나요? 빠른 스크린샷을 시도했는데 텍스트가 들쭉날쭉하거나 선이 가장자리가 거칠게 보였을 수도 있습니다. 이는 특히 보고서나 마케팅 자산에 선명한 그래픽이 필요할 때 흔히 겪는 문제입니다. 이 튜토리얼에서는 **HTML을 PNG로 렌더링**하면서 부드러운 가장자리, 사용자 정의 차원, 한 줄 저장 작업을 제공하는 깔끔하고 프로덕션 수준의 방법을 단계별로 안내합니다.
@@ -278,7 +274,6 @@ A: PNG는 기본적으로 투명도를 지원합니다. HTML에 배경색이 설
 
 ![HTML 렌더링에서 안티앨리어싱된 PNG 출력 스크린샷 – 안티앨리어싱 활성화 방법](assets/antialiasing-demo.png "HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -286,8 +281,3 @@ A: PNG는 기본적으로 투명도를 지원합니다. HTML에 배경색이 설
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose로 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Aspose.HTML로 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

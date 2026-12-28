@@ -26,10 +26,6 @@ title: Cách Nén HTML từ DOCX – Hướng Dẫn C# Đầy Đủ
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML từ DOCX – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **how to zip html** mà bạn tạo ra từ một tài liệu Word chưa? Có thể bạn cần một tệp lưu trữ duy nhất để gửi cho khách hàng hoặc lưu trữ trên đám mây, và bạn không muốn một thư mục đầy các tệp rời rạc. Trong hướng dẫn này, chúng ta sẽ đi qua quá trình chuyển đổi tệp .docx sang HTML, đóng gói kết quả vào một tệp ZIP, và sau đó render cùng tài liệu đó thành ảnh PNG với kích thước tùy chỉnh và văn bản in đậm. Trong quá trình này, chúng ta cũng sẽ đề cập đến *convert docx to html*, *set image size*, *export word to png*, và *how to set bold font*—tất cả trong một ví dụ thống nhất.
@@ -287,8 +283,3 @@ Hoàn toàn có. Aspose.Words hỗ trợ đa nền tảng; chỉ cần đảm b�
 | `OutOfMemoryException` during PNG render | Very large document or huge image dimensions | Reduce `Width`/`Height` or render pages individually (`ImageRenderer.Render(pageIndex)`). |
 | ZIP contains empty `document_files` folder | `MyResourceHandler` returned a different file name or threw | Ensure `ResourceSaving` does not cancel the save (`args.Cancel = false`). |
 | Văn bản không in đậm trong PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

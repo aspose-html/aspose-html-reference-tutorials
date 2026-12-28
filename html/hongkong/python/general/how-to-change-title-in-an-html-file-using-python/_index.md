@@ -31,10 +31,6 @@ title: 如何使用 Python 更改 HTML 檔案的標題
 url: /zh-hant/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 更改 HTML 檔案的標題
 
 如果您需要在 HTML 文件中以程式方式 **how to change title**，Python 讓這項工作變得簡單。在本教學中，您將讀取 HTML 檔案、更新 `<title>` 元素，並將修改後的 HTML 儲存回磁碟——全部使用清晰、可執行的程式碼。
@@ -251,8 +247,3 @@ python change_title.py
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

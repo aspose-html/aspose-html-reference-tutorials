@@ -34,10 +34,6 @@ title: Python'da HTML kaynak işleme nasıl yapılandırılır ve bir HTML belge
 url: /tr/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML kaynak işleme yapılandırması ve bir HTML belgesi yükleme
 
 Python'da HTML dosyalarıyla çalışırken **configure HTML resource handling** yapılandırmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Ayrıca Aspose.HTML for Python kütüphanesini kullanarak **load HTML document python**'ın en iyi yolunu öğrenecek ve iç içe kaynakları güvenli ve verimli bir şekilde işleyebileceksiniz.
@@ -190,8 +186,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [HTML Render Etme – Özel Kaynak İşleyici ile Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Aspose.HTML ile HTML Belgesi Oluşturma – Adım‑Adım Kılavuz](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Αποθήκευση του παραγόμενου αποτελέσματ
 url: /el/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Παραγόμενου HTML Αποτελέσματος – Οδηγός Πλήρους Επεξεργασίας Προτύπου
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε το παραγόμενο αποτέλεσμα HTML** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν στατικό γεννήτρια ιστοσελίδων, μια μηχανή προτύπων email, είτε απλώς χρειάζεστε να αποτυπώσετε κάποια δεδομένα σε μια καλοσχεδιασμένη σελίδα, τα βήματα είναι εκπληκτικά απλά μόλις τα αναλύσετε.
@@ -276,8 +272,3 @@ public class TemplateRunner {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách Thêm Phần Tử Con vào Java DOM – Hướng Dẫn Đầy Đủ
 url: /vi/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Node Con (Append Child) trong Java DOM – Hướng Dẫn Đầy Đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách thêm node con** vào tài liệu HTML bằng Java chưa? Có thể bạn đã nhìn một trang tĩnh và nghĩ, “Tôi cần chèn một `<div>` mới mà không phải viết lại toàn bộ file.” Bạn không đơn độc. Trong hướng dẫn này, chúng ta sẽ đi qua một kịch bản thực tế nơi chúng ta **thêm phần tử div**, sửa nội dung của nó bằng **set inner html**, gán **set element class**, và thậm chí **xóa phần tử theo id** khi không còn cần thiết.
@@ -210,8 +206,3 @@ Nếu bạn muốn khám phá sâu hơn các thủ thuật DOM—như duyệt l�
 ---
 
 Chúc bạn lập trình vui vẻ! Đừng ngại để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cách bạn đã tùy biến ví dụ này cho dự án của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

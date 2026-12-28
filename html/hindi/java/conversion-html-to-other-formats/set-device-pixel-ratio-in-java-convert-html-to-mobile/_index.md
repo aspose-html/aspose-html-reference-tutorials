@@ -24,10 +24,6 @@ title: जावा में डिवाइस पिक्सेल अनु
 url: /hi/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Set Device Pixel Ratio सेट करें – HTML को Mobile में Convert करें
 
 क्या आपने कभी सोचा है कि Java में **set device pixel ratio** कैसे सेट करें ताकि आपका HTML वास्तव में फोन पर जैसा दिखे? आप अकेले नहीं हैं। कई डेवलपर्स को वास्तविक डिवाइस के बिना **convert HTML to mobile** करने की कोशिश में दिक्कत आती है, और वे यह अनुमान लगाने लगते हैं कि उनका लेआउट वास्तव में काम करता है या नहीं।  
@@ -168,8 +164,3 @@ A: अपने HTML में वेब‑फ़ॉन्ट लिंक श�
 ## समापन
 
 अब आपके पास एक ठोस, **set device pixel ratio** वर्कफ़्लो है जो आपको **convert HTML to mobile** करने देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

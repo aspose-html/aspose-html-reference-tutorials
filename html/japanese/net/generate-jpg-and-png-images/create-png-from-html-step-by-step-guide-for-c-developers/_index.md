@@ -20,10 +20,6 @@ title: HTMLからPNGを作成する – C#開発者向けステップバイス�
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからPNGを作成 – 完全なC#レンダリングチュートリアル
 
 HTMLからPNGを作成する必要があったが、どのライブラリが鮮明でアンチエイリアスされた結果を提供するか分からなかったことはありませんか？ あなたは一人ではありません。多くのWebから画像へのパイプラインで最大の課題は、テキストやグラフィックをブラウザ上と同じようにシャープに見せることです。  
@@ -229,8 +225,3 @@ A: 直接はできません—各 `ImageRenderer` 呼び出しは単一のラス
 ここからは、より高いDPIや透明背景、数十のHTMLスニペットをバッチ処理するなどを試してみても良いでしょう。同じパターンは、サムネイルサービス、PDF生成パイプライン、静的サイトプレビュー工具を構築する際にも適用できます。  
 
 レンダリングを楽しんで、問題があれば遠慮なくコメントしてください！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

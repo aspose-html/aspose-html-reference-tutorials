@@ -25,10 +25,6 @@ title: Πώς να ενεργοποιήσετε τη JavaScript στο Aspose HT
 url: /el/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε τη JavaScript στο Aspose HTML to PDF (Java)
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε τη javascript** ενώ μετατρέπετε μια ιστοσελίδα σε PDF με Java; Ίσως έχετε έναν πίνακα ελέγχου που δημιουργεί πίνακες σε πραγματικό χρόνο, ή μια φόρμα που επικυρώνεται με scripts στην πλευρά του πελάτη. Χωρίς υποστήριξη JavaScript, ο μετατροπέας θα απλώς αποδίδει το ακατέργαστο HTML και θα χάσετε όλο αυτό το δυναμικό περιεχόμενο.  
@@ -208,8 +204,3 @@ A: Μπορείτε να συνδέσετε έναν προσαρμοσμένο 
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να μετατρέψετε έναν πολυ‑σελίδων ιστότοπο, πειραματιστείτε με λειτουργίες ασφαλείας PDF ή ενσωματώστε τη μετατροπή σε μικροϋπηρεσία Spring Boot. Οι ίδιες αρχές—ενεργοποίηση JavaScript, διαχείριση timeouts και διαχείριση πόρων—ισχύουν και σε αυτά τα σενάρια.
 
 Καλή κωδικοποίηση, και τα PDFs σας να αποδίδονται πάντα όπως τα φανταζόσασταν!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

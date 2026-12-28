@@ -22,10 +22,6 @@ title: วิธีบันทึก HTML – คู่มือฉบับเ
 url: /th/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML – คู่มือฉบับสมบูรณ์ของ Aspose HTMLDocument
 
 เคยสงสัย **how to save html** จากเว็บไซต์ที่ใช้งานอยู่โดยไม่ต้องดึงซอร์สโค้ดด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องการเก็บสำเนาหน้าเว็บ, ฝังลงในอีเมล, หรือส่งต่อให้บริการอื่น ในบทเรียนนี้เราจะพาไปผ่านโซลูชันที่สะอาดและครบวงจรที่ **loads html from url**, ใช้ **custom resource handler**, และสุดท้าย **captures webpage assets** ลงใน memory stream.
@@ -284,8 +280,3 @@ class Program
 ## สรุป
 
 ตอนนี้คุณมีรูปแบบที่มั่นคงและพร้อมใช้งานใน production สำหรับ **how to save
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

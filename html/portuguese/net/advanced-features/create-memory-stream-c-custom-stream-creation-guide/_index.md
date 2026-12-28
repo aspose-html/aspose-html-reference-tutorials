@@ -24,10 +24,6 @@ title: Criar stream de memória C# – Guia de criação de streams personalizad
 url: /pt/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar memory stream c# – Guia de criação de stream personalizado
 
 Já precisou **criar memory stream c#** mas não tinha certeza de qual API escolher? Você não está sozinho. Em muitos projetos legados você encontrará `IOutputStorage`, enquanto bases de código mais recentes preferem `ResourceHandler`. De qualquer forma, o objetivo é o mesmo: produzir um `Stream` que seu framework possa consumir.
@@ -259,8 +255,3 @@ A: O `ResourceHandler` moderno adiciona um pequeno overhead devido à lógica da
 Acabamos de cobrir **criar memory stream c#** de todos os ângulos que você pode encontrar no mundo real. Agora você sabe **como criar stream** usando tanto o padrão legado `IOutputStorage` quanto a nova classe `ResourceHandler`, além de ter visto dicas práticas para **como manipular recursos** de forma responsável e estender o padrão com **criação de stream personalizada** para arquivos grandes ou cenários async.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

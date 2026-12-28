@@ -23,10 +23,6 @@ title: Tạo HTML từ chuỗi trong C# – Hướng dẫn Trình xử lý tài 
 url: /vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Xử Lý Tài Nguyên Tùy Chỉnh
 
 Bạn đã bao giờ cần **tạo html từ chuỗi** trong một ứng dụng .NET nhưng không chắc làm sao để lấy kết quả mà không phải ghi vào file tạm? Bạn không phải là người duy nhất. Trong nhiều kịch bản tự động hoá, bạn sẽ muốn **chuyển đổi html sang chuỗi**, truyền thẳng vào bộ nhớ đệm, và có thể **in html ra console** để gỡ lỗi.  
@@ -235,8 +231,3 @@ Chúng ta đã bao quát toàn bộ vòng đời chuyển một đoạn HTML th�
 Hãy thử áp dụng trong microservice, unit test, hoặc script nhanh của bạn. Mẫu này mở rộng, hiệu năng cao, và giữ cho codebase của bạn gọn gàng.  
 
 Nếu bạn gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

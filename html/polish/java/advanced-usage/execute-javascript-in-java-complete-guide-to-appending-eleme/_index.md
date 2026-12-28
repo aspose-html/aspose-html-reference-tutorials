@@ -25,10 +25,6 @@ title: Wykonywanie JavaScript w Javie – Kompletny przewodnik dodawania element
 url: /pl/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonywanie JavaScript w Javie – Kompletny przewodnik po dodawaniu elementów do elementu body
 
 Czy kiedykolwiek potrzebowałeś **wykonać JavaScript w Javie**, ale nie wiedziałeś, jak połączyć te dwa światy? Nie jesteś sam. Wielu programistów Javy napotyka trudności, gdy chcą wykonać **manipulację DOM przy użyciu JavaScript** bez uruchamiania pełnej przeglądarki. Dobra wiadomość? Dzięki Aspose.HTML możesz uruchomić skrypt, **dodać element do body**, i zapisać zmodyfikowany kod – wszystko z czystego kodu Java.
@@ -199,8 +195,3 @@ Teraz, gdy wiesz, jak **wykonać JavaScript w Javie**, możesz zgłębić bardzi
 Jeśli interesuje Cię **uruchamianie JavaScript z Javy** w celach testowych lub renderowania po stronie serwera, rozważ opakowanie logiki w klasę pomocniczą i ponowne wykorzystanie jej w różnych mikroserwisach.
 
 *Miłego kodowania! Śmiało zostaw komentarz, jeśli napotkasz problemy lub chcesz podzielić się tym, jak rozbudowałeś ten przykład.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

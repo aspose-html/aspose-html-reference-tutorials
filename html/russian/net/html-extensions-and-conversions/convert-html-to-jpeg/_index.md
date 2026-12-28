@@ -7,12 +7,7 @@ weight: 17
 url: /ru/net/html-extensions-and-conversions/convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте HTML в JPEG в .NET с помощью Aspose.HTML
-
 
 В мире веб-разработки Aspose.HTML для .NET — это мощный и универсальный инструмент, позволяющий разработчикам с легкостью манипулировать HTML-документами. Это всеобъемлющее руководство проведет вас через процесс импорта пространств имен и разбиения примеров на несколько шагов с помощью Aspose.HTML для .NET. Независимо от того, являетесь ли вы опытным разработчиком или новичком, это руководство поможет вам раскрыть потенциал этой библиотеки.
 
@@ -135,9 +130,3 @@ Aspose.HTML для .NET — ценный инструмент для разра�
 
 ### Подходит ли Aspose.HTML для .NET для веб-скрапинга?
    Хотя Aspose.HTML для .NET в первую очередь предназначен для обработки документов, его можно использовать для веб-скрапинга путем извлечения данных из HTML-документов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan zipeljünk HTML-t az Aspose.HTML használatával – Teljes útmut
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk ZIP-be a HTML-t az Aspose.HTML segítségével – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan zip‑eljük** a HTML fájlokat, amelyek külső erőforrásokat, például képeket, CSS‑t vagy JavaScript‑et tartalmaznak? Nem vagy egyedül. Sok projektben egyetlen csomagra van szükség, amely megőrzi az oldal elrendezését, és a HTML és az erőforrásai ZIP‑be csomagolása a legegyszerűbb megoldás.
@@ -273,8 +269,3 @@ Próbáld ki, finomhangold a kezelőt a saját mappaszerkezetedhez, és hagyd, h
 ---  
 
 ![HTML zip példája](/images/how-to-zip-html.png "Ábra, amely bemutatja, hogyan zip‑eljük a HTML‑t az Aspose.HTML‑vel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

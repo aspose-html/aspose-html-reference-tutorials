@@ -23,10 +23,6 @@ title: Cara merender HTML ke PNG – Panduan Lengkap C#
 url: /id/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara merender html ke png – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara merender html** menjadi gambar PNG yang tajam tanpa berurusan dengan API grafis tingkat‑rendah? Anda bukan satu-satunya. Baik Anda membutuhkan thumbnail untuk pratinjau email, snapshot untuk rangkaian pengujian, atau aset statis untuk mock‑up UI, mengonversi HTML ke bitmap adalah trik berguna yang dapat Anda miliki di kotak peralatan Anda.  
@@ -205,8 +201,3 @@ Dalam panduan ini kami telah menjawab pertanyaan inti **how to render html** men
 Siap untuk tantangan berikutnya? Cobalah merender laporan multi‑halaman, bereksperimen dengan font berbeda, atau ubah format output ke JPEG atau BMP. Pola yang sama berlaku, sehingga Anda akan dengan mudah memperluas solusi ini.
 
 Selamat coding, dan semoga screenshot Anda selalu pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Tạo Markdown từ HTML – Chuyển HTML sang Markdown với Định d�
 url: /vi/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Markdown từ HTML – Hướng Dẫn Nhanh Chuyển Đổi HTML sang Markdown
 
 Cần **tạo markdown từ html** nhanh chóng? Trong hướng dẫn này bạn sẽ học cách **chuyển đổi html sang markdown** đồng thời giữ nguyên định dạng in đậm, liên kết và cấu trúc danh sách. Dù bạn đang xây dựng một static site generator hay chỉ cần một lần chuyển đổi, các bước dưới đây sẽ giúp bạn thực hiện mà không gặp rắc rối.
@@ -254,8 +250,3 @@ Có thêm câu hỏi về việc chuyển đổi các cấu trúc HTML phức t�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

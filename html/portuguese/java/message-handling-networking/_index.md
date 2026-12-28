@@ -7,10 +7,6 @@ weight: 25
 url: /pt/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento de mensagens e rede em Aspose.HTML para Java
 
 ## Introdução
@@ -64,9 +60,3 @@ Aprenda a definir um agente de usuário personalizado ao carregar páginas web e
 
 ### [Buscar dados de API em Java com Aspose.HTML - Guia Completo](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Aprenda a buscar dados de APIs usando Aspose.HTML em Java, passo a passo, para integrar conteúdo externo em seus documentos HTML.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

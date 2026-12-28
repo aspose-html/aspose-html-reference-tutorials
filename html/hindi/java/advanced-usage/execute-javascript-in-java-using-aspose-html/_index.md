@@ -52,10 +52,6 @@ title: Aspose.HTML का उपयोग करके जावा में �
 url: /hi/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में जावास्क्रिप्ट निष्पादित करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **जावा में जावास्क्रिप्ट निष्पादित करने** की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि HTML स्ट्रिंग के अंदर मौजूद स्क्रिप्ट को कैसे चलाया जाए? आप अकेले नहीं हैं। कई जावा डेवलपर्स इस समस्या का सामना करते हैं जब वे वेब‑पेजों को ऑटोमेट करना, डायनामिक कंटेंट स्क्रैप करना, या बिना ब्राउज़र के क्लाइंट‑साइड लॉजिक टेस्ट करना चाहते हैं।  
@@ -217,8 +213,3 @@ public class JsExecutionExample {
 - [जावा में जावास्क्रिप्ट चलाने का पूर्ण गाइड](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Aspose.HTML for Java में फ़ाइल से HTML डॉक्यूमेंट लोड करना](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java में HTML डॉक्यूमेंट ट्री को एडिट करना](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

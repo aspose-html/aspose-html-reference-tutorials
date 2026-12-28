@@ -67,10 +67,6 @@ title: Cara menggunakan opsi sumber daya dengan Aspose.HTML untuk Python
 url: /id/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan opsi sumber daya dengan Aspose.HTML untuk Python
 
 Jika Anda bertanya‑tanya **bagaimana cara menggunakan opsi** penangan sumber daya dengan Aspose.HTML untuk Python, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan belajar cara mengonfigurasi `ResourceHandlingOptions`, membatasi kedalaman penangan maksimum, dan memuat halaman HTML besar tanpa menghabiskan memori.
@@ -236,17 +232,10 @@ J: Tidak. Sumber daya inline merupakan bagian dari HTML asli dan selalu diproses
 
 **
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Menambahkan Penangan dengan Aspose.HTML untuk Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Penanganan Data dan Manajemen Stream dalam Aspose.HTML untuk Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

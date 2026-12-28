@@ -35,10 +35,6 @@ title: HTML mentése ZIP-fájlként az Aspose.HTML segítségével C#-ban
 url: /hu/net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t ZIP-ként az Aspose.HTML segítségével C#-ban
 
 Ha **HTML-t ZIP-ként** kell mentenie egy .NET alkalmazásban, ez az útmutató végigvezet egy teljes, memória‑alapú megoldáson az Aspose.HTML használatával. Akár web‑PDF szolgáltatást épít, e‑mail sablonokat archivál, vagy statikus erőforrásokat készít letöltésre, pontosan megmutatjuk, hogyan **konvertálja a HTML-t ZIP‑be** anélkül, hogy ideiglenes fájlokat írna a lemezre.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse el a HTML‑t C#‑ban – Egyedi erőforrás‑kezelők & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [HTML mentése ZIP‑be C#‑ban – Teljes memória‑alapú példa](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [HTML ZIP‑elése C#‑ban – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

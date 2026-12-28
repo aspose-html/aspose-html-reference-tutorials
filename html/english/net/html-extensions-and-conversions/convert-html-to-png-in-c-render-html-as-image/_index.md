@@ -22,10 +22,6 @@ title: Convert HTML to PNG in C# – Render HTML as Image
 url: /net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PNG in C# – Render HTML as Image
 
 Ever needed to **convert HTML to PNG** in C# but weren’t sure which library would give you a crisp result? You’re not alone. Whether you’re exporting a dynamic chart, turning an email template into a thumbnail, or just need a static snapshot of a web page, the ability to **render HTML as image** is a handy trick in any developer’s toolbox.
@@ -209,8 +205,3 @@ Run the program, and you’ll see a confirmation message followed by the image d
 ## Conclusion
 
 You now have a solid,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

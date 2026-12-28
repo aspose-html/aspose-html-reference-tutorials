@@ -24,10 +24,6 @@ title: Đếm ký tự HTML trong Java – Hướng dẫn đầy đủ với Asp
 url: /vi/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đếm ký tự HTML trong Java – Hướng dẫn đầy đủ với Aspose HTML
 
 Bạn đã bao giờ cần **đếm ký tự HTML** trong một tệp lớn nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn này khi lần đầu phân tích nội dung thu thập từ web. Tin tốt là với Aspose HTML cho Java, bạn có thể thực hiện chỉ trong vài dòng, đồng thời học cách *extract text from html*, thực hiện **case insensitive search java** và **retrieve character index** cho bất kỳ thuật ngữ nào bạn quan tâm.
@@ -169,8 +165,3 @@ Chúng tôi vừa trình diễn cách **count html characters** trong Java bằn
 Bước tiếp theo? Hãy thử thay “Aspose” bằng một từ khóa do người dùng cung cấp động, hoặc mở rộng vòng lặp để thu thập *tất cả* các kết quả. Bạn cũng có thể đưa số ký tự vào bảng điều khiển SEO, hoặc dùng chỉ số để làm nổi bật các kết quả tìm kiếm trong giao diện web.
 
 Nếu bạn thích hướng dẫn này, hãy xem các chủ đề liên quan như **getting plain html text without tags**, **streaming large HTML files**, hoặc **building a simple full‑text search engine with Java**. Chúc lập trình vui vẻ, và hy vọng số ký tự của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

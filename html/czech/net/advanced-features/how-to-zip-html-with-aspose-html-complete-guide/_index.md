@@ -23,10 +23,6 @@ title: Jak zkomprimovat HTML pomocí Aspose HTML – kompletní průvodce
 url: /cs/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML pomocí Aspose HTML – Kompletní průvodce
 
 Už jste někdy potřebovali **zkomprimovat HTML** spolu se všemi obrázky, soubory CSS a skripty, na které odkazuje? Možná vytváříte balíček ke stažení pro offline nápovědní systém, nebo jen chcete distribuovat statický web jako jeden soubor. V každém případě je naučit se **jak zkomprimovat HTML** užitečná dovednost v nástrojové sadě .NET vývojáře.
@@ -247,8 +243,3 @@ Právě jsme ukázali **jak zkomprimovat HTML** pomocí Aspose.HTML, **vlastníh
 Nyní můžete sebejistě vytvářet zip balíčky pro statické weby, exportovat dokumentační balíčky nebo dokonce automatizovat offline zálohy – vše s několika řádky C#.
 
 Máte nějaký tip, který byste chtěli sdílet? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

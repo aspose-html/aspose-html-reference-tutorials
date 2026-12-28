@@ -43,10 +43,6 @@ title: 'htmlsaveoptions öğreticisi: Akış HTML Kaydetme ve Dışa Aktarma'
 url: /tr/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions öğretici – HTML Kaydetme ve Dışa Aktarma Akışı
 
 Hiç büyük HTML dosyalarıyla belleği tüketmeden **htmlsaveoptions tutorial** yapmayı düşündünüz mü? Tek başınıza değilsiniz. HTML'i akış‑stilinde dışa aktarmanız gerektiğinde, normal `save()` çağrısı gigabayt‑boyutundaki sayfalarda tıkanabilir.  
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [HTML'yi ZIP olarak kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีไฮไลท์ HTML – ค้นหาข้อควา
 url: /th/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการไฮไลท์ HTML – ค้นหาข้อความ & แทนที่ด้วย `<mark>`
 
 เคยสงสัย **วิธีการไฮไลท์ HTML** เมื่อคำบางคำปรากฏหลายครั้งหรือไม่? บางทีคุณอาจกำลังสร้างเว็บไซต์เอกสาร, ระบบบล็อก, หรือแค่ต้องการเน้นชื่อแบรนด์ในหน้าเว็บแบบคงที่ ข่าวดีคือ? มันค่อนข้างง่ายเมื่อคุณรู้วิธีค้นหาข้อความใน HTML และห่อผลลัพธ์ด้วยแท็ก `<mark>`.
@@ -191,8 +187,3 @@ public class HighlightAspose {
 การเปลี่ยนแปลงเหล่านี้จะทำให้คุณเข้าใจลึกซึ้งยิ่งขึ้นเกี่ยวกับ Aspose.HTML API และรูปแบบการประมวลผลข้อความทั่วไป
 
 หากคุณเจอปัญหาใดหรือมีไอเดียสำหรับการปรับปรุงเพิ่มเติม ฝากคอมเมนต์ด้านล่างได้เลย ขอให้สนุกกับการไฮไลท์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: แปลง HTML เป็น Markdown – บันทึก HTML เ�
 url: /th/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown – บันทึก HTML เป็น Markdown พร้อมการกรองฟีเจอร์
 
 เคยสงสัยไหมว่าจะ **แปลง HTML เป็น Markdown** อย่างไรโดยไม่ต้องดึงแท็กที่ไม่จำเป็นเข้ามา? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการเวอร์ชัน Markdown ที่สะอาดและเบาของหน้าเว็บ—อาจใช้สำหรับ static site generators, pipelines ของเอกสาร, หรือการจดบันทึกอย่างรวดเร็ว ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถ **บันทึก HTML เป็น markdown** และเลือกเฉพาะองค์ประกอบที่คุณต้องการได้อย่างแม่นยำ.
@@ -230,8 +226,3 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

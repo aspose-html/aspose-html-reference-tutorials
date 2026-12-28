@@ -31,10 +31,6 @@ title: Nagy HTML betöltése egyedi erőforráskezeléssel Pythonban
 url: /hu/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagy HTML betöltése egyedi erőforrás-kezeléssel Pythonban
 
 Ha **nagy HTML** fájlokat kell betöltenie Pythonban, ez az útmutató megmutatja, hogyan teheti ezt az Aspose.HTML segítségével. **Egyedi erőforrás-kezeléssel** korlátozhatja a beágyazott erőforrások mélységét, előre láthatóvá teheti a memóriahasználatot, és elkerülheti a végtelen rekurziót, amikor egy oldal sok külső elemet hivatkozik.
@@ -230,8 +226,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egyedi erőforrás-kezelő az Aspose HTML‑ben – Mentés streambe útmutató](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [HTML tömörítése C#‑ban – HTML betöltése és egyedi kezelő használata](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [HTML betöltése URL‑ről .NET‑ben az Aspose.HTML‑el](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: HTML ไฟล์เดียว – บันทึกหน้าเว
 url: /th/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – บันทึกหน้าเว็บเป็นไฟล์ HTML เดียวใน C#
 
 เคยต้องการ **single file html** ที่คุณสามารถแทรกลงในอีเมลหรือฝังในรายงานโดยไม่ต้องตามหาแอสเซ็ตภายนอกหรือไม่? คุณไม่ได้เป็นคนเดียว ส่วนใหญ่ของเบราว์เซอร์จะแยกหน้าออกเป็น HTML, CSS, รูปภาพ, และฟอนต์ ซึ่งทำให้การแชร์เป็นเรื่องยุ่งยาก โชคดีที่ด้วย Aspose.Html คุณสามารถโหลดหน้าเว็บจาก URL, ฝัง CSS และรูปภาพทั้งหมดในบรรทัดเดียว, และเขียนผลลัพธ์เป็นไฟล์เดียว—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -224,8 +220,3 @@ namespace SingleFileHtmlDemo
 - สำรวจตัวเลือกการเรนเดอร์ PDF หรือภาพของ Aspose.Html หากคุณต้องการรูปแบบเก็บข้อมูลที่ไม่ใช่ HTML
 
 Happy coding, and enjoy the simplicity of a true **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

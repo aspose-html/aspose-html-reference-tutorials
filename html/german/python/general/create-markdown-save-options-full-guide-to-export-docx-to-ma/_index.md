@@ -61,10 +61,6 @@ title: Markdown‑Speicheroptionen erstellen – Vollständige Anleitung zum Exp
 url: /de/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown‑Speicheroptionen erstellen – DOCX nach Markdown exportieren
 
 Haben Sie sich jemals gefragt, wie man **Markdown‑Speicheroptionen erstellen** kann, ohne endlos durch API‑Dokumente zu wühlen? Sie sind nicht allein. Wenn Sie eine Word‑`.docx`‑Datei in sauberes, Git‑freundliches Markdown umwandeln müssen, machen die richtigen Speicheroptionen den Unterschied.
@@ -233,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Festlegen von Aspose HTML‑Speicheroptionen für die EPUB‑zu‑XPS‑Konvertierung](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [HTML in Markdown konvertieren mit Aspose.HTML für Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML in Markdown konvertieren mit Aspose.HTML für .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

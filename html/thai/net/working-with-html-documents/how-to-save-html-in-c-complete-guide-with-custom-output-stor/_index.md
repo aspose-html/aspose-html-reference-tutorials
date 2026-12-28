@@ -53,10 +53,6 @@ title: วิธีบันทึก HTML ใน C# – คู่มือค�
 url: /th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์พร้อมการจัดเก็บผลลัพธ์แบบกำหนดเอง
 
 เคยสงสัย **วิธีบันทึก HTML** จากแอปพลิเคชัน C# โดยไม่ต้องเจอไฟล์หลงเหลือหรือสตรีมที่ล็อกอยู่หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นเทมเพลตอีเมล, การสร้างรายงานแบบเรียลไทม์, หรือ CMS ขนาดเล็ก—คุณต้องแปลงสตริงหรือไฟล์ HTML ให้เป็นผลลัพธ์ที่สะอาดและพกพาได้ ข่าวดีคือ Aspose.HTML ทำให้เรื่องนี้ง่ายดาย และด้วย `ResourceHandler` ที่กำหนดเอง คุณจะควบคุมได้ทั้งหมดว่าผลลัพธ์จะถูกเก็บไว้ที่ไหน
@@ -238,8 +234,3 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 - [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

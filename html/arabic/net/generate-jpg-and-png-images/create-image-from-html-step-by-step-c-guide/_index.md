@@ -22,10 +22,6 @@ title: إنشاء صورة من HTML – دليل C# خطوة بخطوة
 url: /ar/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة من HTML – دليل C# الكامل
 
 هل احتجت يوماً إلى **إنشاء صورة من HTML** لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحتاجون إلى لقطة PNG لمقتطف نص بحجم خط صغير لاستخدامه كصورة مصغرة أو كعلامة مائية في PDF. الخبر السار هو أنه باستخدام Aspose.Html يمكنك القيام بذلك ببضع أسطر فقط، وستتعلم أيضًا كيفية **تحديد حجم الصورة**، **تحويل HTML إلى PNG**، و**تمكين تحسين الخط** للحصول على نتائج واضحة تمامًا.
@@ -238,8 +234,3 @@ class Program
 <img src="output/hinted.png" alt="create image from html example showing tiny text rendered with font hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

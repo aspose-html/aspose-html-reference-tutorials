@@ -24,10 +24,6 @@ title: Simpan HTML ke ZIP dan Render HTML ke PNG – Panduan Lengkap C#
 url: /id/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan HTML ke ZIP dan Render HTML ke PNG – Panduan Lengkap C#
 
 Pernah perlu **menyimpan HTML ke ZIP** tetapi tidak yakin bagaimana melakukannya sepenuhnya di‑memori dan tetap menghasilkan arsip yang rapi? Anda tidak sendirian. Banyak pengembang menemui kendala ini saat mencoba mengemas aset‑web tanpa menulis ke disk dua kali.  
@@ -263,8 +259,3 @@ Jika Anda membuka `output.zip` Anda akan melihat `input.html` di dalamnya; membu
 | **Bisakah saya menambahkan beberapa file HTML ke ZIP yang sama?** | Tentu. Buat instance `HTMLDocument` tambahan dan panggil `Save(zipHandler)` untuk masing‑masing. Setiap pemanggilan membuat entri baru dengan nama file asli dokumen. |
 | **Bagaimana jika HTML saya merujuk gambar eksternal?** | Pastikan gambar‑gambar tersebut dapat diakses via jalur relatif dan salin ke dalam zip sebelum rendering, atau sematkan sebagai data URI berbasis base‑64. |
 | **Apakah kelas `Font` lintas‑platform?** | |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

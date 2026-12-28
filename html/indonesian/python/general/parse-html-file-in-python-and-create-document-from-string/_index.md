@@ -54,10 +54,6 @@ title: Mengurai file HTML dengan Python dan membuat dokumen dari string
 url: /id/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai file HTML di Python dan membuat dokumen dari string
 
 Jika Anda perlu **parse HTML file in Python**, panduan ini menunjukkan secara tepat cara membaca file HTML lokal, memuat dokumen HTML dari file, dan juga **create HTML document from string**. Baik Anda melakukan scraping data, menguji templat, atau menghasilkan konten dinamis, langkah‑langkah di bawah ini memberi Anda solusi lengkap yang dapat dijalankan.
@@ -212,8 +208,6 @@ Anda kini dapat memanggil `safe_load_html("index.html")` dan mendapatkan objek `
 
 Berikut adalah skrip mandiri yang mendemonstrasikan setiap langkah yang dibahas. Simpan sebagai `html_demo.py` dan jalankan `python html_demo.py`.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -221,8 +215,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

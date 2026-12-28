@@ -39,8 +39,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -51,10 +51,6 @@ tags:
 title: Python के साथ HTML को Markdown में बदलें – HTML से Markdown लाइब्रेरी
 url: /hi/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # html को markdown में बदलें – पूर्ण Python वॉकथ्रू
 
@@ -254,8 +250,3 @@ elif keep_tables and stripped.startswith("|"):
 `markdownify` स्वचालित रूप से `<strong>` → `**bold**` और `<em>` → `*italic*` में बदल देता है। यदि आप केवल लिंक और पैराग्राफ चाहते हैं, तो ये लाइन्स हमारे फ़िल्टर द्वारा हटा दी जाएँगी, लेकिन आप फ़िल्टर को ढीला करके इन्हें रख सकते हैं।
 
 ### 3. क्या कन्वर्ज़न Unicode‑सेफ़ है?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

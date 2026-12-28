@@ -24,10 +24,6 @@ title: Automatyczne zwalnianie blokady w Javie – Poradnik edycji HTML wątkowo
 url: /pl/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne zwalnianie blokady w Javie – Samouczek edycji HTML w trybie wątkowo‑bezpiecznym
 
 Kiedykolwiek potrzebowałeś **automatycznego zwalniania blokady**, gdy jednocześnie obsługujesz kilka wątków pracujących na tym samym pliku HTML? To powszechny problem – Twój kod może łatwo „nastąpić na własne nogi”, powodując uszkodzony znacznik lub losowe wyjątki. W tym przewodniku pokażemy dokładnie, jak **load html document java**, **create html element java**, oraz **append paragraph to html** w bezpieczny sposób, jednocześnie **run multiple threads java** bez ręcznego odblokowywania.
@@ -195,8 +191,3 @@ We started by **load html document java**, then showed how to **create html elem
 - Explore Aspose.HTML’s CSS manipulation APIs to style the paragraphs you just added.
 
 Feel free to drop a comment if you hit any snags, or share how you’ve adapted this pattern to your own projects. Happy threading!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

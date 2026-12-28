@@ -24,10 +24,6 @@ title: C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Rehberi
 url: /tr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu
 
 Bir .NET uygulamasında **dizeden html oluşturma** ihtiyacı duyup çıktıyı geçici bir dosya yazmadan nasıl yakalayacağınızı merak ettiniz mi? Yalnız değilsiniz. Birçok otomasyon senaryosunda **html’i dizeye dönüştürme**, doğrudan bir bellek tamponuna yönlendirme ve belki **html’i konsola çıktı** alma ihtiyacınız olur.  
@@ -236,8 +232,3 @@ Ham bir HTML parçacığını C# ile basılabilir bir dizeye dönüştürmenin t
 Bir sonraki mikroservisinizde, birim testinizde ya da hızlı bir betikte bu deseni deneyin. Ölçeklenebilir, performanslı ve kod tabanınızı temiz tutar.  
 
 Herhangi bir sorunla karşılaştıysanız ya da ek fikirleriniz varsa, aşağıya yorum bırakın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

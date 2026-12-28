@@ -9,10 +9,6 @@ url: /it/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare l'albero del documento HTML in Aspose.HTML per Java
 
 ## Introduzione
@@ -173,10 +169,3 @@ R: Java 11 o versioni successive offrono il runtime più stabile per Aspose.HT
 **Ultimo aggiornamento:** 2026-02-12  
 **Testato con:** Aspose.HTML per Java 24.11 (ultima al momento della stesura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

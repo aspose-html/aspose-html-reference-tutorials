@@ -57,10 +57,6 @@ title: Jak převést HTML na PDF a HTML na Markdown v Pythonu s Aspose.HTML
 url: /cs/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-python-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF a HTML na Markdown v Pythonu s Aspose.HTML
 
 Pokud potřebujete **convert HTML to PDF** rychle, tento průvodce vám ukáže čistý, jednorázový přístup pomocí Aspose.HTML pro Python. Současně uvidíte, jak **convert HTML to Markdown** (html to markdown python) bez zanechání vodoznaků. Na konci tutoriálu budete mít znovupoužitelný skript, který zvládá hloubku zdrojů, odstraňuje výchozí vodoznak Aspose a umožňuje vám vybrat mezi výstupem PDF a Markdown pomocí jen několika řádků kódu.
@@ -278,8 +274,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Convert HTML to PDF in Python – complete guide with Markdown export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
 - [Convert HTML to PDF in Python using Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: HTML dokumentum betöltése fájlból az Aspose.HTML segítségével C#-b
 url: /hu/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML dokumentumot fájlból az Aspose.HTML használatával C#-ban
 
 Ha **HTML dokumentumot szeretne betölteni fájlból** és irányítani a megjelenítését, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. Megtudja, hogyan konfigurálja a képek megjelenítését, engedélyezi a szöveg hintelést, és hogyan adjon meg egy egyedi erőforráskezelőt, amely üres adatfolyamokat ad vissza a külső elemekhez. A útmutató végére a feldolgozott HTML‑t memóriában vagy bármely más, Ön által preferált célba mentheti.
@@ -230,8 +226,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

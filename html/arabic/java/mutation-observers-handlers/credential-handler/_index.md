@@ -7,10 +7,6 @@ weight: 11
 url: /ar/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام Credential Handler في Aspose.HTML لـ Java
 
 ## مقدمة
@@ -98,9 +94,3 @@ Aspose.HTML for Java هي مكتبة مصممة للتعامل مع ملفات H
  بالتأكيد! يمكنك العثور على الدعم والتواصل مع المجتمع على[منتديات اسبوس](https://forum.aspose.com/c/html/29).
 ###  ما هو الغرض من ذلك؟`setPreAuthenticate(true)` method?  
 تضمن هذه الطريقة استخدام بيانات الاعتماد تلقائيًا في رأس الطلب للمصادقة دون مطالبة المستخدم.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

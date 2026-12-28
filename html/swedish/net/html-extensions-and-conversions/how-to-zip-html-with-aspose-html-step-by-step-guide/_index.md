@@ -23,10 +23,6 @@ title: Hur man zippar HTML med Aspose.HTML – Steg‑för‑steg‑guide
 url: /sv/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man zippar HTML med Aspose.HTML – Steg‑för‑steg guide
 
 Har du någonsin funderat på **hur man zippar HTML**‑filer utan att behöva använda ett kommandoradsverktyg eller skriva en massa boiler‑plate‑kod? Du är inte ensam. Många utvecklare behöver paketera en HTML‑sida tillsammans med dess bilder, CSS och skript så att de kan levereras som ett enda arkiv – tänk på ett portabelt webbsidapaket som du kan e‑posta eller lagra i molnet.
@@ -181,8 +177,3 @@ Om någon resurs saknas, kontrollera att den ursprungliga HTML‑filen använder
 | **Filnamnskollisioner** | Två resurser har samma namn i olika mappar, men ZIP‑posten använder bara filnamnet. | Bevara hela den relativa sökvägen (`info.Url.AbsolutePath`) när du skapar posten (som vi gör). |
 | **Stora filer ger minnesbelastning** | Strömmar öppnas sekventiellt, men ZIP‑filen hålls i uppdateringsläge. | För enorma tillgångar, överväg att streama direkt till en `FileStream` utanför ZIP‑filen, och lägg sedan till den senare med `CreateEntryFromFile`. |
 | **Unicode‑filnamn går sönder** | Icke‑ASCII‑tecken kodas inte korrekt. | Säkerställ att projektet använder UTF‑8 och sätt `entry.NameEncoding = Encoding.UTF8`. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

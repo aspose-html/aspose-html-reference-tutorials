@@ -24,10 +24,6 @@ title: Aspose.HTML के साथ HTML को ज़िप करने का
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML को ज़िप कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **HTML को ज़िप कैसे करें** उन फ़ाइलों को जिनमें बाहरी संसाधन जैसे इमेज, CSS, या JavaScript हों? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में हमें एक ही पैकेज भेजना पड़ता है जो पेज लेआउट को बरकरार रखे, और HTML को उसके एसेट्स के साथ ज़िप करना सबसे अच्छा समाधान है।  
@@ -273,8 +269,3 @@ class Program
 ---  
 
 ![how to zip html example](/images/how-to-zip-html.png "Illustration showing how to zip html with Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

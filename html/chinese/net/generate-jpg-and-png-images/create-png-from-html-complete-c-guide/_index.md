@@ -22,10 +22,6 @@ title: 从HTML创建PNG – 完整C#指南
 url: /zh/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PNG – 完整 C# 指南
 
 是否曾经需要**从 HTML 创建 PNG**但不确定该选哪个库？你并非唯一。在许多 web‑to‑desktop 场景——比如电子邮件缩略图、报告快照或 PDF 预览——将 HTML 页面转换为 PNG 图像是一个常见但出乎意料地棘手的任务。  
@@ -186,8 +182,3 @@ foreach (var file in htmlFiles)
 * 使用 `ImageDevice` 方法为画廊视图生成缩略图。
 
 如果有任何疑问，请在下方留言。祝编码愉快，尽情把 HTML 转换成精美的 PNG！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

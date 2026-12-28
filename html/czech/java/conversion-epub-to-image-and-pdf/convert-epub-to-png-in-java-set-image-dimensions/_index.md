@@ -23,10 +23,6 @@ title: Převod EPUB na PNG v Javě – Nastavení rozměrů obrázku
 url: /cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-png-in-java-set-image-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB na PNG v Javě – Nastavení rozměrů obrázku
 
 Už jste se někdy zamýšleli, jak **převést EPUB na PNG** bez tahání těžké grafické knihovny? Nejste v tom sami. Mnoho vývojářů potřebuje rychlý způsob, jak vygenerovat obrázek obálky nebo miniaturu z e‑knihy, ale naráží na to, že API vyžaduje další kroky pro výběr stránky a nastavení velikosti.  
@@ -177,8 +173,3 @@ Nyní máte solidní, samostatný recept na **převod EPUB na PNG** v Javě, **n
 Klidně experimentujte – změňte rozměry, vyzkoušejte jinou číslici stránky nebo integrujte tento úryvek do většího nástroje pro správu e‑knih. Pokud narazíte na problémy, dokumentace Aspose.HTML for Java je dobrým průvodcem, ale výše uvedený kód by měl fungovat „out‑of‑the‑box“ ve většině scénářů.
 
 Šťastné kódování a užijte si ostré PNG obálky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

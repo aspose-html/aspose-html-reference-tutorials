@@ -43,10 +43,6 @@ title: Chuyển đổi HTML sang PNG – Hướng dẫn toàn diện với các 
 url: /vi/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Hướng Dẫn Đầy Đủ với Trình Xử Lý Tùy Chỉnh & Các Tùy Chọn
 
 Bạn đã bao giờ cần **render HTML to PNG** nhưng không biết phải gọi API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi xây dựng newsletter, thumbnail, hoặc bản preview dạng PDF. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể **convert HTML to image** ngay lập tức, và thậm chí còn tùy chỉnh *image rendering options* để có kết quả sắc nét.
@@ -280,14 +276,8 @@ Chúng ta đã bao quát mọi thứ cần thiết để **render HTML to PNG** 
 
 Hãy thử, điều chỉnh các cài đặt, và để những hình ảnh đã render nói lên câu chuyện trong chiến dịch email, dashboard, hoặc công cụ báo cáo tiếp theo của bạn. Got
 
-
 ## Related Tutorials
 
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

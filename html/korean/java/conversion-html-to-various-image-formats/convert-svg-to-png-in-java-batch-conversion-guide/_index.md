@@ -22,10 +22,6 @@ title: Java에서 SVG를 PNG로 변환 – 배치 변환 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 SVG를 PNG로 변환하기 – 배치 변환 가이드
 
 한 번에 수십 개의 파일을 처리하는 방법을 몰라 **SVG를 PNG로 변환**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 벡터 아이콘이 가득한 폴더를 가지고 각각을 수동으로 열지 않고도 선명한 래스터 이미지를 원할 때 같은 문제에 부딪힙니다.  
@@ -231,8 +227,3 @@ A: Aspose.HTML는 시스템 폰트를 자동으로 로드합니다. 맞춤 폰�
 - **Spring Boot REST 서비스에 변환 로직을 삽입**하여 다른 애플리케이션이 실시간으로 PNG를 요청할 수 있게 함.  
 - `PngOptions`를 사용해 압축 수준을 조정하여 **PNG 출력 크기 최적화** – 웹에 자산을 배포할 때 유용.  
 - Maven 또는 Gradle 플러그인을 사용해 **이미지 자산 파이프라인 자동화** – 호출하는 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

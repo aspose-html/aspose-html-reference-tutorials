@@ -24,10 +24,6 @@ title: Wie man XPath in Java mit Aspose abfragt – Schritt‑für‑Schritt‑A
 url: /de/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XPath in Java mit Aspose abfragt – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man XPath** in einem Java‑Programm abfragt, ohne eine schwere DOM‑Bibliothek zu verwenden? Sie sind nicht allein. Viele Entwickler müssen eine HTML‑Datei java lesen, bestimmte Elemente finden und dann Links zählen oder über eine NodeList java iterieren – alles auf saubere, typsichere Weise.  
@@ -217,8 +213,3 @@ Sie wissen jetzt, **wie man XPath** in Java mit der Aspose HTML‑API abfragt, w
 Nächste Schritte? Versuchen Sie, andere Attribute (wie `data-id`) zu extrahieren, wechseln Sie den Selektor, um `<section>`‑Elemente zu targetieren, oder experimentieren Sie mit XPath‑Funktionen wie `position()`, um Ergebnisse zu paginieren. Das gleiche Muster skaliert von kleinen Snippets bis hin zu vollwertigen Web‑Scraping‑Utilities.
 
 Haben Sie eine eigene Variante, die Sie teilen möchten? Hinterlassen Sie einen Kommentar oder forken Sie das Snippet auf GitHub und senden Sie einen Pull‑Request ein. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

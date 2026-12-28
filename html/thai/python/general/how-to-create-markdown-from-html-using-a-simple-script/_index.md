@@ -33,10 +33,6 @@ title: วิธีสร้าง Markdown จาก HTML ด้วยสคร
 url: /th/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง markdown จาก html ด้วยสคริปต์ง่าย ๆ
 
 หากคุณต้องการ **สร้าง markdown จาก html** คู่มือนี้จะให้วิธีแก้ที่ครบถ้วนและพร้อมใช้งาน ไม่ว่าคุณจะกำลังทำเอกสารสำหรับเว็บไซต์แบบสแตติก, ย้ายบล็อกโพสต์, หรืออัตโนมัติขั้นตอนการจัดการเนื้อหา คุณจะได้เห็นวิธีแปลง html ไปเป็น markdown เพียงสามบรรทัดของโค้ด
@@ -192,8 +188,3 @@ for filename in os.listdir(input_dir):
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [แปลง markdown เป็น html – คำแนะนำ Java พร้อมผลลัพธ์ PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

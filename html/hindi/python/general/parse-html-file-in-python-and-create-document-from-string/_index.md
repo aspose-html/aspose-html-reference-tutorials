@@ -54,10 +54,6 @@ title: Python में HTML फ़ाइल को पार्स करें
 url: /hi/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML फ़ाइल को पार्स करें और स्ट्रिंग से दस्तावेज़ बनाएं
 
 यदि आपको **parse HTML file in Python** की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक दिखाता है कि स्थानीय HTML फ़ाइल को कैसे पढ़ें, फ़ाइल से HTML दस्तावेज़ कैसे लोड करें, और साथ ही **create HTML document from string** कैसे करें। चाहे आप डेटा स्क्रैप कर रहे हों, टेम्पलेट्स का परीक्षण कर रहे हों, या डायनामिक कंटेंट जेनरेट कर रहे हों, नीचे दिए गए चरण आपको एक पूर्ण, चलाने योग्य समाधान प्रदान करते हैं।
@@ -212,8 +208,6 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 
 नीचे एक स्व-निहित स्क्रिप्ट है जो चर्चा किए गए सभी चरणों को दर्शाती है। इसे `html_demo.py` के रूप में सेव करें और `python html_demo.py` चलाएँ।
 
-
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकट-संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
@@ -221,8 +215,3 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

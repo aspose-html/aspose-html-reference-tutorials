@@ -52,10 +52,6 @@ title: Returnera HTML som svar – Fullständig guide för att fånga och skicka
 url: /sv/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Returnera HTML som svar – Komplett guide för att fånga och skicka HTML med Aspise.HTML
 
 Har du någonsin undrat hur man **returnerar HTML som svar** från en .NET-endpoint utan att skriva temporära filer till disk? Du är inte ensam. I många mikrotjänster eller serverlösa funktioner behöver du HTML-markupen omedelbart, kanske för att bädda in i ett e‑postmeddelande eller för att strömma tillbaka till en webbläsare.  
@@ -247,8 +243,3 @@ Lycka till med kodandet, och känn dig fri att lämna en kommentar om du stöter
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Datahantering och strömhantering i Aspose.HTML för Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

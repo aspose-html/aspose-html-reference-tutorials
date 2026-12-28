@@ -54,10 +54,6 @@ title: Erőforrás-kezelési opciók létrehozása Pythonban – Teljes útmutat
 url: /hu/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrás‑kezelési beállítások létrehozása Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre erőforrás‑kezelési beállításokat** egy hatalmas HTML‑oldalhoz anélkül, hogy a memóriád kifogyna? Nem vagy egyedül. Amikor egy óriási dokumentumot adsz egy elemzőnek, a beágyazott erőforrások, mint a frame‑ek, iframe‑ek vagy a hivatkozott CSS, gyorsan kicsúszhatnak az irányítás alól.  
@@ -242,8 +238,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

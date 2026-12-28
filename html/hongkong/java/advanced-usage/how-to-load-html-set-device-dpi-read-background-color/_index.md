@@ -80,10 +80,6 @@ title: 如何在 Java 中將 HTML 轉換為 PDF 並讀取 background color
 url: /zh-hant/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 HTML 轉換為 PDF 並讀取背景顏色
 
 如果您需要 **在 Java 中將 HTML 轉換為 PDF**，同時以程式方式檢查 CSS 值，您來對地方了。本教學示範如何使用 Aspose.HTML 載入 HTML 檔案、模擬特定裝置 DPI、定義虛擬螢幕尺寸，最後讀取任意元素的計算後背景顏色——非常適合 PDF 產生、螢幕截圖自動化或 UI 測試。完成後您將擁有一段可直接執行的 Java 程式碼，會在主控台印出精確的背景顏色值。
@@ -254,11 +250,6 @@ A: 需要。商業授權會移除評估限制，並開放全部功能。
 **測試環境：** Aspose.HTML for Java 23.9  
 **作者：** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -268,11 +259,3 @@ Computed background color: rgba(255,255,255,1)
 - [如何使用 Aspose.HTML 設定頁邊距將 HTML 轉換為 PDF（Java）](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [在 Java 中將 HTML 轉換為 PDF 並設定 PDF 頁面尺寸與解析度](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [在 Aspose.HTML 中設定環境以轉換 HTML 為 PDF（Java）](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

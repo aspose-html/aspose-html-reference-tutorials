@@ -23,10 +23,6 @@ title: 在 Java 中加载 HTML 文档 – 包含 XPath 与 CSS 的完整指南
 url: /zh/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 HTML 文档 Java – 使用 XPath 与 CSS 的完整指南
 
 是否曾经需要 **load HTML document Java**，然后提取特定元素却让人抓狂？你并不是唯一的遇到这种情况的人。无论是抓取商品页面还是构建轻量级爬虫，掌握如何解析 HTML 文件 Java 都是必备技能。
@@ -218,8 +214,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 下一步？尝试将 XPath 表达式换成 `//div[@id='content']//p`，或使用更复杂的 CSS 组合符（如 `figure.photo img[data-large]`）。你也可以探索 Aspose.HTML 的 `HTMLDocument.save` 方法，将清理后的源文件写回磁盘。
 
 遇到难以破解的选择器？在评论区留言，我们一起排查。祝你解析愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

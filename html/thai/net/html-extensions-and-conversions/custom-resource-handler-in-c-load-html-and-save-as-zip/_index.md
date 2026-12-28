@@ -22,10 +22,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเอง – โหลด HTML จาก URL และบันทึก HTML เป็น ZIP
 
 เคยต้องการ **custom resource handler** เพื่อดึงหน้าเว็บสด เก็บภาพ, สคริปต์, และสไตล์ชีตทั้งหมด แล้วส่งออกเป็นไฟล์ ZIP ที่เรียบร้อยหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติ—เช่น ตัวอ่านแบบออฟไลน์, เครื่องมือเก็บถาวร, หรือชุดทดสอบ—คุณต้องการ **load HTML from URL**, จับทุกแอสเซ็ตภายนอก, แล้ว **save HTML as ZIP** โดยไม่ต้องเขียนลงดิสก์เลย  
@@ -210,8 +206,3 @@ class Program
 ขั้นตอนต่อไป? ลองเปลี่ยน `MemoryStream` เป็นสตรีมที่บันทึกไฟล์เพื่อรองรับไซต์ขนาดใหญ่, หรือทดลองใช้ `HtmlSaveOptions` เพื่อปรับแต่งรูปแบบผลลัพธ์ คุณอาจสนใจความสามารถแปลง PDF ของ Aspose.HTML หากต้องการ **download HTML with resources** เป็น PDF แทน ZIP  
 
 ขอให้สนุกกับการเขียนโค้ดและขอให้คลังเก็บของคุณเป็นระเบียบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'de Anti-Aliasing'i Nasıl Etkinleştiririz – Pürüzsüz Kenarlar
 url: /tr/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Antialiasing Nasıl Etkinleştirilir – Pürüzsüz Kenarlar
 
 C# çizim rutininde **antialiasing nasıl etkinleştirilir** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler UI‑ağırlıklı grafikler oluştururken sürekli keskin hatlar ve bulanık metinlerle mücadele ediyor. İyi haber şu ki, birkaç özellik ayarı bu pürüzlü kenarları ipeksi‑pürüzsüz görsellere dönüştürebilir ve **metin render kalitesini iyileştirme** konusunda belirgin bir artış elde edersiniz.
@@ -220,8 +216,3 @@ Bir sonraki adıma hazır mısınız? Farklı kalem genişlikleri, özel fontlar
 Keyifli kodlamalar ve tereyağı‑pürüzsüz görsellerin tadını çıkarın! 
 
 ![antialias_demo.png’nin pürüzsüz kenarlar ve net metin gösteren ekran görüntüsü – antialiasing nasıl etkinleştirilir]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

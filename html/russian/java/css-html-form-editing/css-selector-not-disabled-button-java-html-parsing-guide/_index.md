@@ -33,10 +33,6 @@ title: CSS‑селектор не отключённой кнопки – Ру�
 url: /ru/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – Полный учебник по парсингу HTML на Java
 
 Когда‑нибудь задумывались, как **css selector not disabled button** при парсинге HTML‑файла на Java? Вы не одиноки в этом. Независимо от того, создаёте ли вы веб‑скрейпер, тестируете UI‑компоненты или просто нужно извлечь данные со статической страницы, освоение XPath и CSS‑селекторов в Java действительно повышает продуктивность.
@@ -186,8 +182,3 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 - [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Создать html document java с внутренним CSS с помощью Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

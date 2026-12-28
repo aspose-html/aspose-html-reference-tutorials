@@ -69,10 +69,6 @@ title: Render HTML to PDF in C# – Improve PDF Text Quality
 url: /net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF in C# – Improve PDF Text Quality
 
 Ever needed to **render HTML to PDF** but worried the resulting text looks fuzzy? You're not alone—many developers hit that snag when they first try to convert web pages into printable documents. The good news? With a few tiny tweaks you can get razor‑sharp glyphs, thanks to subpixel rendering, and the whole process stays a single, clean C# call.
@@ -241,17 +237,10 @@ A: For multi‑page HTML, the library automatically paginates. However, you may 
 
 - **Add Images & Vector Graphics:** Explore `PdfImage` and `PdfGraphics` for richer PDFs.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

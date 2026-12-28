@@ -20,10 +20,6 @@ title: HTMLドキュメントを作成し、ZIPとして保存 – 完全C#ガ�
 url: /ja/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML ドキュメントを作成して ZIP として保存 – 完全 C# ガイド
 
 **create html document** をその場で作成し、ZIP ファイルにまとめて転送したことはありますか？レポートサービスで自己完結型の HTML パッケージを出力したり、生成したページと画像・CSS・フォントを一緒にアーカイブしたりしたい場合に便利です。どちらの場合でも、ここが正しい場所です。
@@ -212,8 +208,3 @@ ZIP created successfully. Contents:
 次のステップとして、空の `MemoryStream` を実際の画像に置き換えたり、CDN から CSS を取得したり、フォントを埋め込んだりしてみてください。同じパターンは大規模レポート、メールテンプレート、自己完結型 HTML バンドルが必要なあらゆるシナリオで活用できます。
 
 Happy coding, and may your ZIPs always be tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

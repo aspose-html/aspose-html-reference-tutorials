@@ -69,10 +69,6 @@ title: Преобразование HTML в PDF на C# – улучшение 
 url: /ru/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF на C# – Улучшение качества текста в PDF
 
 Когда‑то вам нужно **преобразовать HTML в PDF**, но вы боитесь, что полученный текст будет размытым? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые пытаются конвертировать веб‑страницы в печатные документы. Хорошая новость: с несколькими небольшими настройками вы можете получить чёткие глифы благодаря субпиксельному рендерингу, и весь процесс остаётся одним чистым вызовом C#.
@@ -243,14 +239,8 @@ namespace HtmlToPdfDemo
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

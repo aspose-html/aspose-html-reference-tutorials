@@ -23,10 +23,6 @@ title: जावा के साथ SVG को PDF/A‑2b में कैस�
 url: /hi/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ SVG को PDF/A‑2b में कैसे बदलें – पूर्ण गाइड  
 
 क्या आप कभी **SVG को कैसे बदलें** इस बात पर विचार किया है कि वह एक ऐसे PDF में परिवर्तित हो जो सख्त PDF/A‑2b अभिलेखीय मानक को पूरा करता हो? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब उन्हें SVG डायग्राम से एक भरोसेमंद, दीर्घकालिक तैयार PDF चाहिए होता है। अच्छी खबर? कुछ ही Java लाइनों और Aspose.HTML लाइब्रेरी के साथ, पूरी प्रक्रिया आसान हो जाती है।  
@@ -182,8 +178,3 @@ public class SvgToPdfA {
 ---  
 
 ![How to convert SVG diagram to PDF/A‑2b](/images/how-to-convert-svg.png "How to convert SVG to PDF/A‑2b")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

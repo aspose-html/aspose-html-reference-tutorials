@@ -53,10 +53,6 @@ title: Jak uložit HTML v C# – Kompletní průvodce s vlastním úložištěm 
 url: /cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML v C# – Kompletní průvodce s vlastním úložištěm výstupu
 
 Už jste se někdy zamýšleli **jak uložit HTML** z aplikace v C# bez toho, aby vám zůstaly zbytečné soubory nebo zamčené proudy? Nejste v tom sami. V mnoha projektech – například e‑mailové šablony, generování reportů za běhu nebo malý CMS – potřebujete převést řetězec nebo soubor HTML na čistý, přenosný výstup. Dobrá zpráva? Aspose.HTML to udělá bez problémů a s vlastním `ResourceHandler` získáte úplnou kontrolu nad tím, kam výsledek skončí.
@@ -237,7 +233,6 @@ Klidně experimentujte – měňte úložiště, upravujte DOM nebo řetězte v�
 
 *Šťastné programování! Pokud narazíte na podivnosti nebo máte nápady, jak tento vzor rozšířit, zanechte komentář níže. Společně najdeme nejlepší způsob, jak **how to save HTML**.*
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -245,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním Resource Handlerem](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak použít Aspose k renderování HTML do PNG – Průvodce krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

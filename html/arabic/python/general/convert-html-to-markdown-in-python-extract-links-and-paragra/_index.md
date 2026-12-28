@@ -63,10 +63,6 @@ title: تحويل HTML إلى Markdown في بايثون – استخراج ال
 url: /ar/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown في بايثون – استخراج الروابط والفقرات بسهولة
 
 إذا كنت بحاجة إلى **تحويل HTML إلى Markdown** مع الاحتفاظ بالأجزاء المفيدة فقط، يوضح لك هذا الدليل كيفية القيام بذلك ببضع أسطر من بايثون. سواءً كنت تقوم بجمع مشاركات المدونات، أو أرشفة الوثائق، أو تنظيف محتوى رسائل البريد الإلكتروني، ستتعلم طريقة موثوقة لاستخراج الروابط من HTML وحفظ HTML كـ Markdown.
@@ -261,8 +257,3 @@ md_options.features = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | Mar
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [كيفية ضبط الإزاحة عند تحويل HTML إلى Markdown في Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

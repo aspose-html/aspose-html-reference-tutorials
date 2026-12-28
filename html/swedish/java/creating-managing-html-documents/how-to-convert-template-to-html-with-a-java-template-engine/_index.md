@@ -47,10 +47,6 @@ title: Hur man konverterar en mall till HTML med en Java‑mallmotor
 url: /sv/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar mall till HTML med en Java-mallmotor
 
 Om du behöver **how to convert template** till en färdig‑att‑servas HTML‑sida, ger den här guiden en komplett lösning. Du kommer att se hur du **generate HTML from template** filer, aktiverar loopning med **how to use foreach**, och går igenom ett **java template engine example** som fungerar med XML‑ eller JSON‑datakällor.
@@ -332,7 +328,6 @@ class Template {
                                        Template
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -340,8 +335,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Konvertera HTML till String med Aspose.HTML för Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

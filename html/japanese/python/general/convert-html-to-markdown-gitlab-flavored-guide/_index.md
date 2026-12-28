@@ -30,10 +30,6 @@ title: HTML を Markdown に変換 – GitLab フレーバー ガイド
 url: /ja/python/general/convert-html-to-markdown-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – GitLab フレーバー ガイド
 
 髪の毛が抜けそうになることなく **HTML を Markdown に変換** したいと思ったことはありませんか？ あなただけではありません。ドキュメントサイトを GitLab に移行する場合でも、単にウェブページのきれいなプレーンテキスト版が必要な場合でも、HTML を Markdown に変換することは、欠けたピースがあるパズルを解くように感じられます。
@@ -192,8 +188,3 @@ with open(output_path, "r", encoding="utf-8") as f:
 - [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java 用 Aspose.HTML で Markdown を HTML に変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

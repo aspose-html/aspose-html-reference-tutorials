@@ -46,10 +46,6 @@ title: Criar GIF animado a partir de SVG – Guia Java passo a passo
 url: /pt/java/conversion-html-to-various-image-formats/create-animated-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gif animado a partir de svg – Tutorial Java Completo
 
 Já se perguntou como **criar gif animado a partir de svg** sem lidar com dezenas de ferramentas de linha de comando? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de uma animação leve para um banner web ou assinatura de e‑mail, embora sua arte esteja em um vetor SVG nítido. A boa notícia? Com algumas linhas de Java e a biblioteca Aspose.HTML, você pode **converter svg para gif animado** num instante.
@@ -261,8 +257,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [svg para png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Criar e Gerenciar Documentos SVG no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Como criar gif a partir de html usando Aspose.HTML para Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

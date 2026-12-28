@@ -29,10 +29,6 @@ title: كيفية تمكين التنعيم عند تحويل HTML إلى PNG �
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم عند تحويل HTML إلى PNG – دليل كامل
 
 هل تساءلت يومًا **كيفية تمكين التنعيم** في خط أنابيب HTML‑to‑PNG الخاص بك؟ لست الوحيد. عندما تقوم بتحويل صفحة HTML إلى صورة، يمكن أن تفسد الحواف المتعرجة والنص الضبابي مظهرًا أنيقًا. الخبر السار؟ ببضع أسطر من كود Aspose.HTML يمكنك تنعيم تلك الخطوط، تحسين قابلية القراءة، وحتى تطبيق أنماط الخط العريض‑المائل دفعة واحدة.
@@ -233,7 +229,6 @@ namespace HtmlToPngDemo
 
 ![Rendered PNG showing antialiased heading and clear paragraph – how to enable antialiasing when rendering HTML to PNG](rendered-output.png "how to enable antialiasing when rendering HTML to PNG")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -241,8 +236,3 @@ namespace HtmlToPngDemo
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

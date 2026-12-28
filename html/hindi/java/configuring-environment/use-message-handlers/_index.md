@@ -15,10 +15,6 @@ url: /hi/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG रूपांतरण Aspose.HTML संदेश हैंडलर्स के साथ Java में
 
 ## HTML को PNG रूपांतरण का परिचय
@@ -156,10 +152,3 @@ A: कोड Aspose.HTML for Java 22.10 और बाद के संस्क�
 **अंतिम अपडेट:** 2026-05-04  
 **परीक्षण किया गया:** Aspose.HTML for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

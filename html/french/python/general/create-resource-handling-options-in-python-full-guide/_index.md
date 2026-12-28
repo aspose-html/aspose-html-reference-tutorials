@@ -54,10 +54,6 @@ title: Créer des options de gestion des ressources en Python – Guide complet
 url: /fr/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des options de gestion des ressources en Python – Guide complet
 
 Vous êtes-vous déjà demandé comment **créer des options de gestion des ressources** pour une page HTML massive sans exploser votre mémoire ? Vous n'êtes pas le seul. Lorsque vous alimentez un document gigantesque à un analyseur, les ressources imbriquées comme les frames, les iframes ou les CSS liés peuvent rapidement devenir incontrôlables.  
@@ -235,17 +231,10 @@ N’hésitez pas à expérimenter : essayez de régler la profondeur à `0` et
 
 Des questions ou une page difficile qui vous bloque encore ? Laissez un commentaire ci‑dessous, et je vous aiderai volontiers à affiner les paramètres. Bon parsing !
 
-
 ## Qu’allez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

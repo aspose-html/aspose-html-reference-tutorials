@@ -71,10 +71,6 @@ url: /tr/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML yüklenirken Java JSON ayrıştırması – form doldurmayı otomatikleştirin
 
 Modern Java back‑end hizmetlerinde, bir web sayfasıyla programlı olarak etkileşime girdikten sonra genellikle **Java'da JSON ayrıştırmanız** gerekir. Aspose.HTML for Java kullanarak bir HTML belgesi yükleyebilir, `<form>` öğelerini doldurabilir, isteği gönderebilir ve ardından sunucunun JSON yükünü **json parsing java**—tüm bunları başsız bir tarayıcı olmadan yapabilirsiniz. Bu öğretici, sayfayı yüklemekten JSON yanıtını çıkarmaya kadar her adımı size gösterir, böylece form otomasyonunu doğrudan Java uygulamalarınıza entegre edebilirsiniz.
@@ -226,11 +222,3 @@ C: Teknik destek için Aspose.HTML destek forumunu ziyaret edin **[Aspose.HTML d
 - [Aspose.HTML for Java'da URL'den HTML Belgeleri Yükleme](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Form Gönderimini Kontrol Et - Aspose.HTML for Java ile HTML Form Düzenleme ve Gönderme](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

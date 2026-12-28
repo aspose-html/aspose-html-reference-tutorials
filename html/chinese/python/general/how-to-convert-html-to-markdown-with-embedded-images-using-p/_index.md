@@ -33,10 +33,6 @@ title: 如何使用 Python 将 HTML 转换为带嵌入图像的 Markdown
 url: /zh/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 将 HTML 转换为带嵌入图像的 Markdown
 
 如果您需要在**将 HTML 转换为 markdown**的同时保留所有图像，本指南将准确展示如何操作。通过将转换引擎配置为以 Base64 形式嵌入图像，您可以得到一个单一的、独立的 `.md` 文件，可在任何地方使用——从 GitHub README 到静态站点生成器。
@@ -195,7 +191,6 @@ code YOUR_DIRECTORY/page.md   # VS Code preview
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -203,8 +198,3 @@ code YOUR_DIRECTORY/page.md   # VS Code preview
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [使用 Aspose HTML Converter (Java) 从 Markdown 创建 PDF](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

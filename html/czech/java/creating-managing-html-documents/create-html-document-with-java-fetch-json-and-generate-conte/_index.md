@@ -23,10 +23,6 @@ title: Vytvořte HTML dokument v Javě – načtěte JSON a generujte obsah
 url: /cs/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **create HTML document** za běhu, ale nebyli jste si jisti, jak do něj načíst vzdálená data? Nejste v tom sami. V mnoha projektech budete chtít načíst JSON pomocí JavaScriptu, vložit výsledek do stránky a poté uložit finální značkování jako statický soubor. Tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.HTML pro Java.
@@ -219,8 +215,3 @@ Nyní víte, jak programově v Javě **create HTML document**, **fetch JSON Java
 Dále zkuste rozšířit skript tak, aby procházel pole objektů, přidal CSS stylování nebo vytvořil více stránek pomocí stejné techniky. Můžete také nahradit URL v `fetch` svou vlastní API, abyste proměnili dynamická data na statické snímky – ideální pro SEO‑přátelské předrenderování.
 
 Šťastné programování a neváhejte sdílet své experimenty v komentářích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

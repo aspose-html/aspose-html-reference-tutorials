@@ -23,10 +23,6 @@ title: Obtenir le titre HTML en Java – Rendu de la page dans un bac à sable a
 url: /fr/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir le titre HTML Java – Rendre la page dans un bac à sable avec largeur d'écran
 
 Vous avez déjà eu besoin de **get HTML title java** mais vous ne saviez pas comment éviter les surprises réseau ou un rendu incohérent ? Vous n'êtes pas seul. Dans de nombreux projets d'automatisation, le titre de la page est la première donnée que l'on recherche, pourtant l'extraire de manière fiable peut être un casse‑tête—surtout lorsque la page dépend d’une taille de fenêtre d’affichage spécifique.  
@@ -174,8 +170,3 @@ Nous vous avons montré comment **get HTML title java** de manière fiable en cr
 Faites‑le tourner, ajustez les dimensions de l’écran, et observez comment les titres changent selon les points de rupture. Une fois à l’aise, étendez le modèle pour extraire les méta‑descriptions, les balises Open Graph, ou même des fragments DOM complets. Bon codage, et que vos titres soient toujours précis ! 
 
 ![Exemple de sortie Get HTML title Java](https://example.com/images/get-html-title-java.png "Get HTML title Java – sortie console affichant le titre extrait")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Převod HTML na PDF v Javě pomocí hromadného zpracování Java NIO
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Javě pomocí hromadného zpracování Java NIO
 
 Pokud potřebujete **převést HTML do PDF v Javě** pro desítky nebo i stovky souborů, provádění po jednom se rychle stane úzkým místem výkonu. Většina reálných projektů ukládá HTML stránky do složky a vyžaduje PDF verzi každé stránky pro archivaci, reportování nebo offline distribuci. Kombinací **Java NIO** pro rychlé procházení souborů s možností **parallel processing** v Aspose.HTML můžete proměnit pomalý dávkový úkol na výkonný pipeline, který dokončí práci během zlomku času.
@@ -345,11 +341,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [Převod HTML do PDF Java – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Převod Html Do Pdf V Javě – Průvodce paralelním fixním thread pool](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Vytvoření fixního thread poolu pro paralelní převod Html Do Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

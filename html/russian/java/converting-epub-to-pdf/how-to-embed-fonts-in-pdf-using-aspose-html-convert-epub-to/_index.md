@@ -24,10 +24,6 @@ title: Как встроить шрифты в PDF с помощью Aspose HTML
 url: /ru/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как встраивать шрифты в PDF с помощью Aspose HTML – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to embed fonts** в PDF без нарушения макета? Вы не одиноки — разработчики постоянно задают этот вопрос, когда им нужен надёжный, готовый к архивированию PDF. Хорошая новость в том, что Aspose.HTML делает это удивительно просто, и вы можете сделать это одновременно с **convert epub to pdf**.
@@ -191,8 +187,3 @@ public class EpubToPdfA3 {
 - Используйте тот же шаблон для других задач **aspose html conversion**.
 
 Готовы к следующему шагу? Попробуйте конвертировать пакет EPUB‑файлов, добавить пользовательский водяной знак или поэкспериментировать с соответствием PDF/A‑2. API Aspose.HTML достаточно гибок, чтобы справиться со всем этим, и теперь у вас есть a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

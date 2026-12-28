@@ -26,10 +26,6 @@ title: Задайте размер страницы PDF в Java – Полно�
 url: /ru/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить размер страницы PDF в Java – Полное руководство по конвертации HTML в PDF
 
 Когда‑нибудь вам нужно было **установить размер страницы PDF** при преобразовании HTML‑файла в PDF с помощью Java? Вы не одиноки. Большинство разработчиков сталкиваются с той же проблемой: размеры страницы по умолчанию не соответствуют макету, разработанному в браузере, и результат выглядит сжатым или выходит за пределы.
@@ -230,8 +226,3 @@ license.setLicense("Aspose.Total.Java.lic");
 Есть ещё вопросы о конвертации **html file to pdf**, или хотите увидеть, как встраивать шрифты? Оставьте комментарий, и давайте продолжать обсуждение. Счастливого кодинга!
 
 ![Diagram showing the conversion flow with set pdf page size](/images/set-pdf-page-size.png "set pdf page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

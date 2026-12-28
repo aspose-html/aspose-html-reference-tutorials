@@ -51,10 +51,6 @@ title: HTML과 Handlebars를 사용하여 데이터로부터 테이블 생성하
 url: /ko/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML과 Handlebars로 데이터에서 테이블 생성하기
 
 웹 페이지에서 **데이터에서 테이블을 생성**해야 할 경우, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 간단한 Handlebars 루프를 사용하면 **JSON에서 테이블을 채우고**, **테이블 행을 반복**하며, 소스가 변경될 때마다 자동으로 업데이트되는 **동적 HTML 테이블**을 만들 수 있습니다.
@@ -376,8 +372,3 @@ fetch('/api/persons')
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

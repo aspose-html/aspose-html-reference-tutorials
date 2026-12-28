@@ -21,10 +21,6 @@ title: ヘッドレスHTMLレンダリングのためのユーザーエージェ
 url: /ja/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッドレスHTMLレンダリングのためのユーザーエージェント設定 – 完全ガイド
 
 サイトをスクレイピングする際に **ユーザーエージェントを設定** したいが、レンダリングされたページにどのように影響するか分からないことはありませんか？ あなたは一人ではありません。多くのヘッドレスシナリオでは、サーバーは UA 文字列に基づいて送信する HTML を決定するため、正しく設定するかどうかが空白ページと実際に必要なコンテンツの違いを生むことがあります。  
@@ -191,8 +187,3 @@ Title: Example Domain
 次は、UA 文字列に応じてコンテンツを切り替えるサイトで URL を差し替えてみたり、DPI 値を上げて CSS レイアウトの変化を確認してみてください。また、ライブラリの `HTMLDocument.save` オーバーロードを活用して PDF を生成すれば、レンダリングページのアーカイブ手段としても便利です。
 
 Happy coding, and may your scrapers stay undetected!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: รับค่าการแสดงผลขององค์ปร�
 url: /th/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่า display ขององค์ประกอบใน Java – Aspose HTML Sandbox Guide
 
 เคยสงสัยไหมว่า **get element display value** จากหน้า HTML ที่ทำงานจริงขณะทำตัวเหมือนอยู่บนโทรศัพท์? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายสถานการณ์การทดสอบหรืออัตโนมัติ คุณต้องการทราบว่าบาร์นำทาง (navigation bar) ถูกซ่อน แสดง หรือสลับโดย media queries ของ CSS บทเรียนนี้จะพาคุณทำตามขั้นตอนนั้นโดยใช้คุณสมบัติ sandbox ของ Aspose.HTML for Java เพื่อโหลดเอกสาร HTML ตั้งค่า user‑agent ให้เหมือนมือถือ ค้นหาองค์ประกอบด้วย selector และสุดท้ายอ่านค่า style ที่คำนวณแล้ว
@@ -231,8 +227,3 @@ public class CustomSandboxDemo {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 'HTML을 PDF로 변환 튜토리얼: 한 줄 Aspose 변환기'
 url: /ko/java/conversion-html-to-other-formats/html-to-pdf-tutorial-one-line-aspose-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF 튜토리얼: 원라인 Aspose 변환기
 
 정적 HTML 페이지를 수백 줄의 코드를 작성하지 않고도 깔끔한 PDF로 변환하는 방법이 궁금하셨나요? 바로 이 **html to pdf tutorial**이 해결합니다. Java 한 줄만으로 **generate pdf from html**을 수행하고 디스크에 바로 공유할 수 있는 문서를 만들 수 있습니다.
@@ -243,8 +239,3 @@ PDF를 열면 설계한 대로 HTML이 정확히 렌더링된 것을 확인할 �
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML 환경 구성](/html/english/java/configuring-environment/)
 - [HTML을 PDF로 변환 – Aspose.HTML for Java에서 웹 요청 실행](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan használjuk a getComputedStyle-t Java-ban – Háttérszín és eg
 url: /hu/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk a getcomputedstyle-t Java-ban – Háttérszín és egyéb CSS tulajdonságok kinyerése
 
 Valaha is elgondolkodtál már azon, **hogyan használjuk a getcomputedstyle-t**, hogy elolvassuk a pontos színeket, amelyeket a böngésző egy elemre alkalmaz? Lehet, hogy egy vizuális regressziós tesztkészletet építesz, vagy csak a végső betűméretet kell kinyerned egy PDF exporthoz. Bármelyik eset is legyen, a kihívás ugyanaz: van egy HTML fájlod, és a *számított* CSS-re van szükséged, nem csak a nyers stíluslap szabályokra.
@@ -279,8 +275,3 @@ Next steps? Try extending the helper to:
 - Integrate with a headless browser for full‑featured media‑query handling.
 
 Feel free to experiment, and let us know
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Crie HTML a partir de Markdown em Java – Guia Completo Passo a Passo
 url: /pt/java/creating-managing-html-documents/create-html-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar HTML a partir de Markdown em Java – Guia Completo Passo a Passo
 
 Já precisou **criar HTML a partir de markdown** mas não tinha certeza de qual biblioteca permitiria fazer isso em Java puro? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao tentar mover conteúdo de uma marcação leve para um formato pronto para a web. A boa notícia é que o Aspose.HTML torna o trabalho muito fácil, e você ainda pode injetar seu próprio CSS enquanto isso.
@@ -232,8 +228,3 @@ Agora você sabe como **criar HTML a partir de markdown** em Java usando Aspose.
 Pronto para o próximo desafio? Tente converter uma pasta inteira de documentação ou experimente diferentes temas CSS para combinar com sua marca. Se precisar converter markdown em outras linguagens, a lógica permanece a mesma—basta trocar as APIs específicas de Java pelas equivalentes em .NET ou Python.
 
 Feliz codificação, e que seu markdown sempre se transforme em belos HTML sem esforço!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

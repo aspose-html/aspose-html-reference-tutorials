@@ -25,10 +25,6 @@ title: Java-ban JavaScript futtatása – Teljes útmutató az elemek a body-hoz
 url: /hu/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása – Teljes útmutató az elemek body-hoz való hozzáfűzéséhez
 
 Szükséged volt már **JavaScript futtatására Java-ban**, de nem tudtad, hogyan hidalhatod át a két világot? Nem vagy egyedül. Sok Java fejlesztő elakad, amikor **JavaScript DOM manipulációt** szeretne végrehajtani anélkül, hogy teljes böngészőt indítana. A jó hír? Az Aspose.HTML segítségével futtathatsz egy szkriptet, **hozzáadhatsz egy elemet a body-hoz**, és elmentheted a módosított markupot – mindezt tisztán Java kódból.
@@ -201,8 +197,3 @@ Ha érdekel a **Java‑ból JavaScript futtatása** tesztelés vagy szerver‑ol
 ---
 
 *Boldog kódolást! Nyugodtan hagyj kommentet, ha elakadsz, vagy szeretnéd megosztani, hogyan bővítetted ezt a példát.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

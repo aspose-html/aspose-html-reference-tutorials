@@ -52,10 +52,6 @@ title: Hogyan állítsuk be a PDF oldalméretet HTML PDF-re konvertáláskor Jav
 url: /hu/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PDF oldalméretet HTML‑ról PDF‑re konvertáláskor Java‑ban
 
 Valaha is szükséged volt **PDF egyedi méretű** fájlok létrehozására egy HTML forrásból, de nem tudtad, hogyan szabályozd a méreteket vagy a kép élességét? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor az alapértelmezett A4 kimenet nem megfelelő a számlasablonjaikhoz vagy marketing szórólapjaikhoz.  
@@ -230,11 +226,3 @@ A: Egy kereskedelmi Aspose.HTML licenc szükséges a termeléshez; fejlesztéshe
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert Canvas to PDF with Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 在 Java 中将 HTML 渲染为图像 – 完整的 Aspose.HTML 指南
 url: /zh/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 HTML 渲染为图像 – 完整的 Aspose.HTML 指南
 
 是否曾经需要**将 HTML 渲染为图像**，但不确定哪款 Java 库能够在不使用浏览器的情况下完成？你并不孤单。在许多项目中——比如自动化截图服务、电子邮件缩略图生成器或 PDF‑first 工作流——将实时网页转换为 PNG 是日常需求。  
@@ -215,8 +211,3 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

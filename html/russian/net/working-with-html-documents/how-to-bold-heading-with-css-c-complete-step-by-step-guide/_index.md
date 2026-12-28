@@ -24,10 +24,6 @@ title: Как сделать заголовок жирным с помощью C
 url: /ru/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сделать заголовок жирным – Полное руководство по CSS и C#
 
 Когда‑то задавались вопросом **как сделать заголовок жирным** на веб‑странице, не копаясь в бесконечных документах? Вы не одиноки. Большинство разработчиков сталкиваются с этой проблемой, когда им нужен быстрый визуальный правка, особенно при сочетании HTML, CSS и небольшого кода C# для управления UI.  
@@ -287,8 +283,3 @@ h1 {
 ## Заключение
 
 Мы рассмотрели всё, что нужно знать о **том, как сделать заголовок жирным** и **как применить курсив**, а также трюк, позволяющий **применить жирный и курсив одновременно** и **установить толщину шрифта заголовка** программно из C#. Используя крошечную HTML‑страницу, хост WinForms WebView2 и несколько вызовов `ExecuteScriptAsync`,  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

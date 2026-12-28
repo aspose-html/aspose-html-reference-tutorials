@@ -78,10 +78,6 @@ title: إنشاء ملف PDF من Markdown في Java – دليل كامل خط�
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من Markdown في جافا – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا كيف **تنشئ PDF من Markdown** باستخدام جافا؟ في هذا الدرس سنستعرض حلًا نظيفًا من البداية إلى النهاية يحول *ملف markdown* إلى مستند PDF مصقول. سواءً كنت تبني مولد توثيق أو تحتاج إلى إرسال تقارير كملفات PDF، فإن تعلم **تحويل markdown إلى PDF** مهارة مفيدة تُؤتي ثمارها بسرعة.
@@ -234,8 +230,3 @@ PdfConversionOptions pdfOptions = new PdfConversionOptions()
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لـ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

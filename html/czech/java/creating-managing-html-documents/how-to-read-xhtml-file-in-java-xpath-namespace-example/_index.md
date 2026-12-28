@@ -23,10 +23,6 @@ title: Jak načíst soubor XHTML v Javě – Příklad s prostorem názvů XPath
 url: /cs/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst soubor XHTML v Javě – příklad s namespace v XPath
 
 Už jste někdy potřebovali **číst soubor XHTML** a vytáhnout z něj všechny odkazy, ale XML namespace vám stále dělal problémy? Nejste v tom sami. V mé každodenní práci s web‑scrapingem a zpracováním dokumentů je naraz na atribut `xmlns` častou překážkou – zejména když chcete jen rychlý seznam hodnot `href`.  
@@ -236,8 +232,3 @@ Odtud můžete řešení rozšířit – uložit URL do seznamu, filtrovat podle
 Šťastné kódování a nenechte namespace vás zpomalovat!  
 
 ![Diagram ukazující, jak Java program čte soubor XHTML, aplikuje namespace‑aware XPath a vypisuje hodnoty href – jak číst soubor xhtml](https://example.com/images/xhtml-read-diagram.png "jak číst soubor xhtml")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

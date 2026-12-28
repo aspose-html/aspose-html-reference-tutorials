@@ -48,10 +48,6 @@ title: How to select elements by class in Java using Aspose.HTML for Java queryS
 url: /java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to select elements by class in Java using querySelectorAll
 
 If you need to **select elements by class** while processing an HTML file in Java, this guide shows you exactly how to do it. You’ll learn to read HTML from file, use `querySelectorAll` to find external links, and iterate the resulting `NodeList` safely.
@@ -239,17 +235,10 @@ You now know how to **select elements by class**, **read HTML from file**, **fin
 
 Next, explore related topics such as **parsing dynamic content with HTMLUnit**, **writing modified HTML back to disk**, or **using Java streams to collect link URLs into a list**. Each of these builds on the core technique of class‑based selection demonstrated here. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

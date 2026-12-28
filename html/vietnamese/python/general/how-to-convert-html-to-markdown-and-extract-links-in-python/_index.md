@@ -50,10 +50,6 @@ title: Cách chuyển đổi HTML sang Markdown và trích xuất liên kết tr
 url: /vi/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang Markdown và trích xuất liên kết trong Python
 
 Nếu bạn cần **chuyển đổi HTML sang Markdown**, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách trích xuất liên kết từ HTML, chọn bộ định dạng Markdown kiểu GitLab, và lưu kết quả chỉ với vài dòng mã.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang Markdown Python – trích xuất liên kết & đoạn văn](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Chuyển đổi HTML sang Markdown trong Python – Hướng dẫn kiểu GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Chuyển đổi HTML sang Markdown với Python – Hướng dẫn đầy đủ](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

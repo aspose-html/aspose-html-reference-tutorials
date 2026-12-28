@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PDF – Πλήρης Οδηγός για τ�
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF – Πλήρης Οδηγός για Αποθήκευση PDF σε Azure Blob
 
 Κάποτε χρειάστηκε να **μετατρέψετε HTML σε PDF** και να αποθηκεύσετε το PDF απευθείας σε Azure Blob storage; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ακριβές εμπόδιο όταν δημιουργούν pipelines αναφορών, γεννήτριες τιμολογίων ή εξαγωγείς στατικών ιστοτόπων. Τα καλά νέα; Με το Aspose HTML Cloud μπορείτε να το κάνετε με λίγες γραμμές Java — χωρίς τοπικές βιβλιοθήκες PDF.
@@ -177,8 +173,3 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 Τι έπεται; Δοκιμάστε να αντικαταστήσετε τις `PdfSaveOptions` με `ImageSaveOptions` για δημιουργία PNG αντί PDF, ή συνδέστε τη λειτουργία με ένα trigger Azure Event Grid ώστε κάθε νέο αρχείο HTML να μετατρέπεται αυτόματα. Ο ουρανός είναι το όριο όταν συνδυάζετε cloud storage με μετατροπή κατά ζήτηση.
 
 Καλή προγραμματιστική δουλειά, και μη διστάσετε να αφήσετε ένα σχόλιο αν συναντήσετε κάποιο πρόβλημα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

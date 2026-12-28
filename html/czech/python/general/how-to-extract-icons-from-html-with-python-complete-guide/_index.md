@@ -45,10 +45,6 @@ title: Jak extrahovat ikony z HTML pomocí Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat ikony z HTML pomocí Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak extrahovat ikony** z webové stránky bez otevření prohlížeče? Možná vytváříte katalog stránek, nástroj pro SEO audit, nebo jste jen zvědaví na ty malé favikony, které se objevují na kartách. Dobrou zprávou je, že to můžete udělat v několika řádcích Pythonu – žádný Selenium, žádný headless Chrome, jen obyčejný textový soubor HTML.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Buat penangan sumber daya khusus di C# untuk memuat HTML
 url: /id/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat custom resource handler di C# untuk pemuatan HTML
 
 Jika Anda perlu **create custom resource handler** untuk file HTML, panduan ini menunjukkan secara tepat caranya. Anda akan belajar cara menyela gambar, CSS, dan aset lainnya saat memuat dokumen HTML, menggunakan `HTMLLoadOptions` dan aliran berbasis memori.
@@ -293,8 +289,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

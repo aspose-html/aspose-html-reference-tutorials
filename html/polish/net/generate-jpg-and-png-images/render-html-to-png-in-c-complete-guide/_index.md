@@ -72,10 +72,6 @@ title: Renderowanie HTML do PNG w C# – kompletny przewodnik
 url: /pl/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie html do png w C# – kompletny przewodnik
 
 Jeśli potrzebujesz szybko i niezawodnie **renderować html do png**, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.HTML dla .NET. Zobaczysz także, jak **konwertować html na obraz** kontrolując styl czcionki, antyaliasing i hinting tekstu, tak aby końcowy PNG wyglądał ostro na każdym ekranie.
@@ -333,8 +329,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Jak renderować HTML do PNG przy użyciu Aspose – kompletny przewodnik](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Konwertowanie HTML do PNG w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hoe geneste resources te beperken in Aspose.HTML voor Python
 url: /nl/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geneste resources te beperken in Aspose.HTML voor Python
 
 Als je **geneste resources** wilt beperken tijdens het laden van een HTML‑document met Aspose.HTML, laat deze gids je precies zien hoe je dat doet. Het beheersen van de diepte van resource‑verwerking **voorkomt ook oneindige recursie** wanneer een pagina zichzelf verwijst via CSS, scripts of afbeeldingen.
@@ -227,17 +223,10 @@ Voel je vrij om met verschillende diepte‑waarden te experimenteren en deel je 
 
 ![Diagram dat de instelling voor het beperken van geneste resources in Aspose.HTML illustreert](limit_nested_resources.png "diagram van beperking van geneste resources")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Aangepaste resource‑handler in Aspose HTML – Opslaan naar stream‑gids](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Hoe JavaScript te sandboxen – Complete Aspose.HTML‑gids](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [HTML renderen naar PDF met Aspose.HTML – Stapsgewijze gids](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

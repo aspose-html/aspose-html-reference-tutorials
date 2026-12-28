@@ -22,10 +22,6 @@ title: Cara Menggunakan querySelectorAll di Java – Memfilter Berdasarkan Kelas
 url: /id/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan querySelectorAll di Java – Filter berdasarkan Kelas
 
 Cara menggunakan querySelectorAll di Java adalah kunci ketika Anda perlu mengambil elemen tertentu dari dokumen HTML. Dalam tutorial ini kami akan memfilter elemen berdasarkan kelas, membaca nilai atribut, dan mengiterasi NodeList untuk mengambil harga produk dari halaman katalog.  
@@ -211,8 +207,3 @@ Simpan file, kompilasi, dan jalankan—saksikan harga mengalir keluar. 🎉
 | *Apakah `querySelectorAll` sensitif huruf besar/kecil?* | Ya—CSS selector memperlakukan nama kelas dan atribut sebagai sensitif huruf besar/kecil dalam HTML5. |
 | *Bagaimana cara menangani file HTML yang sangat besar?* | Aspose.HTML melakukan streaming dokumen, tetapi Anda juga dapat membatasi selector ke subtree (`someElement.querySelectorAll(...)`). |
 | *Apa | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

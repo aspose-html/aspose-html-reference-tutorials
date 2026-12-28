@@ -7,12 +7,7 @@ weight: 23
 url: /pt/net/working-with-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com documentos HTML
-
 
 Você é um desenvolvedor web procurando mergulhar no reino da criação e manipulação de documentos HTML usando .NET? Não procure mais! Nesta série abrangente de tutoriais, exploraremos o poder do Aspose.HTML e como ele pode simplificar suas tarefas. Seja você um novato ou um desenvolvedor experiente, você encontrará insights valiosos e dicas práticas para impulsionar suas habilidades.
 
@@ -60,10 +55,3 @@ Antes de mergulharmos nas especificidades da criação e edição de documentos 
 ### [Criar manipulador de recursos personalizado em C# para carregamento de HTML](./create-custom-resource-handler-in-c-for-html-loading/)
 ### [Como usar HtmlSaveOptions em C# com Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
 ### [Como carregar documento HTML a partir de arquivo com Aspose.HTML em C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

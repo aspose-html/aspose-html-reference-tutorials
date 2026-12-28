@@ -51,10 +51,6 @@ title: converti html in docx in Python – Esporta HTML come PNG
 url: /it/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to docx in Python – Export HTML as PNG
 
 Ti è mai capitato di dover **convertire html in docx** ma non sapevi come farlo in Python? Non sei solo: molti sviluppatori vogliono anche **esportare html come png** per creare rapidamente miniature o anteprime email. In questo tutorial percorreremo la soluzione completa e funzionante usando Aspose.HTML, coprendo tutto, dall'installazione della libreria alla gestione di casi particolari come immagini mancanti o file di grandi dimensioni.
@@ -191,8 +187,6 @@ Aspose.HTML offre un ricco insieme di parametri che puoi regolare:
 
 Puoi combinare qualsiasi di queste opzioni in una singola chiamata:
 
-
-
 ## What Should You Learn Next?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
@@ -200,8 +194,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

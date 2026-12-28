@@ -22,10 +22,6 @@ title: tek dosya html – Bir Web Sayfasını C# ile Tek HTML Dosyası Olarak Ka
 url: /tr/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tek dosya html – Bir Web Sayfasını C#'ta Tek HTML Dosyası Olarak Kaydet
 
 Hiç **tek dosya html**'ye ihtiyacınız oldu mu? Bu dosyayı bir e-postaya ekleyebilir veya rapora gömebilirsiniz, dış varlıkları takip etmeden. Tek başınıza değilsiniz. Çoğu tarayıcı bir sayfayı HTML, CSS, görseller ve yazı tipleri olarak bölerek paylaşımı zorlaştırır. Neyse ki, Aspose.Html ile bir sayfayı bir URL'den yükleyebilir, tüm CSS ve görselleri satıriçi (inline) hâle getirebilir ve sonucu tek bir dosyaya yazabilirsiniz—bunun için sadece birkaç satır C# kodu yeterli.
@@ -224,8 +220,3 @@ Bu, erişilebilen herhangi bir sayfayı taşınabilir, kendine yeter bir HTML do
 - Aspose.Html’in PDF veya görüntü render seçeneklerini inceleyin; eğer HTML dışı bir arşiv formatına ihtiyacınız varsa.
 
 Happy coding, and enjoy the simplicity of a true **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

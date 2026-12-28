@@ -65,10 +65,6 @@ title: Převod HTML šablony – krok za krokem průvodce pro Java vývojáře
 url: /cs/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod html šablony – kompletní průvodce pro vývojáře Java
 
 Pokud potřebujete **convert html template** s dynamickými daty, tento tutoriál vám přesně ukáže, jak to provést v Javě. Naučíte se **generate html from xml**, připojit XML zdroj k šabloně a provést spolehlivou **html to html conversion** během několika řádků kódu.
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

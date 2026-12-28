@@ -7,10 +7,6 @@ weight: 28
 url: /ko/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.HTML에서 HTML 문서 편집
 
 ## 소개
@@ -85,10 +81,3 @@ Java로 DOM을 조작하는 방법과 Java에서 JavaScript를 실행하여 Aspo
 
 ### [Java로 새 탭에서 링크 열기](./how-to-open-links-in-a-new-tab-with-java/)
 Java에서 HTML을 파싱하고 외부 링크를 찾아 `target="_blank"`을 추가하여 새 탭에서 링크를 여는 방법을 배우세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

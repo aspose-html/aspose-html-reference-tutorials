@@ -50,10 +50,6 @@ title: Αποθήκευση ιστοσελίδας ως mhtml με το Aspose H
 url: /el/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση ιστοσελίδας ως mhtml – Πλήρης Java Tutorial
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε μια ιστοσελίδα ως mhtml** αλλά δεν ήξερες ποια βιβλιοθήκη θα κάνει τη σκληρή δουλειά; Δεν είσαι μόνος. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν θέλουν ένα στιγμιότυπο ενός ζωντανού ιστότοπου σε ένα μόνο αρχείο—ιδιαίτερα όταν χρειάζονται όλες τις εικόνες, τα CSS και τα scripts ενσωματωμένα.
@@ -238,7 +234,6 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 
 ![save webpage as mhtml example](images/save-webpage-as-mhtml.png "Εικονογράφηση ενός αποθηκευμένου αρχείου MHTML ανοιγμένου σε περιηγητή")
 
-
 ## Τι Πρέπει Να Μάθεις Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσεις επιπλέον δυνατότητες του API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου έργα.
@@ -246,8 +241,3 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 - [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

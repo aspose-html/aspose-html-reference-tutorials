@@ -91,10 +91,6 @@ url: /zh/java/message-handling-networking/message-handler-pipeline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 从 ZIP 生成 PDF
 
 ## 介绍
@@ -245,11 +241,3 @@ A: 实现 `IMessageHandler` 接口，然后在管道配置中使用 `handlers.ad
 - [在 .NET 中使用 PdfDevice 生成加密 PDF（Aspose.HTML）](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [.NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [.NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

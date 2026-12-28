@@ -24,10 +24,6 @@ title: jak dotazovat HTML v Javě – načíst HTML, CSS selektor a extrahovat n
 url: /cs/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak dotazovat html v Javě – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak dotazovat html** z lokálního souboru pomocí čisté Javy? Možná vytváříte sledovač cen, scraper obsahu, nebo jen potřebujete získat názvy kapitol z e‑knihy. Z mé zkušenosti je největší překážkou ne knihovna – je to najít správnou kombinaci načítání, výběru a extrakce dat, aniž byste si roztrhali vlasy.  
@@ -200,8 +196,3 @@ Pokud se vám tento průvodce líbil, vyzkoušejte další kroky:
 * **Kombinace se Selenium** pro dynamické stránky, které vyžadují vykonání JavaScriptu.
 
 Šťastné programování a ať vaše HTML dotazy vždy vrací potřebná data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

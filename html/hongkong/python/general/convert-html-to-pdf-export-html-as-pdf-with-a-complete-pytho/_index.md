@@ -42,10 +42,6 @@ title: 將 HTML 轉換為 PDF – 使用完整的 Python 指南匯出 HTML 為 P
 url: /zh-hant/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 PDF – 使用完整的 Python 指南匯出 HTML 為 PDF
 
 有沒有想過 **how to convert HTML** 成為一個精美的 PDF，而不必與命令列工具搏鬥？你並不是唯一有此疑問的人。無論你是需要將網頁文章存檔、從範本產生發票，或是為客戶打包報告，*convert html to pdf* 都是常常會出現的需求。
@@ -222,8 +218,3 @@ merged.save("final_output.pdf")
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET 使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

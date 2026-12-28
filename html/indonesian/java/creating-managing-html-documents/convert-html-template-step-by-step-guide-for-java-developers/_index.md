@@ -66,10 +66,6 @@ title: Mengonversi template HTML – panduan langkah demi langkah untuk pengemba
 url: /id/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi template html – panduan lengkap untuk pengembang Java
 
 Jika Anda perlu **convert html template** dengan data dinamis, tutorial ini menunjukkan secara tepat cara melakukannya di Java. Anda akan belajar **generate html from xml**, melampirkan sumber XML ke sebuah template, dan melakukan **html to html conversion** yang dapat diandalkan hanya dalam beberapa baris kode.
@@ -288,8 +284,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Mengonversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man Schriftarten beim Konvertieren von EPUB zu PDF einbettet – Java
 url: /de/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten einbettet, wenn man EPUB in PDF konvertiert – Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten einbettet**, wenn Sie eine EPUB‑Datei in ein professionelles PDF umwandeln müssen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn das resultierende PDF wie ein Durcheinander von Standardsystemschriftarten aussieht, anstatt die schöne Typografie des ursprünglichen E‑Books zu zeigen.  
@@ -202,8 +198,3 @@ Als Nächstes könnten Sie Folgendes erkunden:
 - Experimentieren mit verschiedenen Randwerten, um bestimmte Seitengrößen anzupassen (`set pdf margins` pro Ziel‑Drucker).  
 
 Passen Sie den Code gerne an, probieren Sie verschiedene Schriftarten aus oder kombinieren Sie dies mit anderen Aspose‑Funktionen wie PDF‑Verschlüsselung. Viel Spaß beim Programmieren und möge Ihre PDFs stets die perfekte Typografie bewahren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

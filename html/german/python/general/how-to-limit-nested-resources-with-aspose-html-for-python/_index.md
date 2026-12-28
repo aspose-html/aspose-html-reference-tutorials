@@ -36,10 +36,6 @@ title: Wie man verschachtelte Ressourcen mit Aspose.HTML für Python begrenzt
 url: /de/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man verschachtelte Ressourcen mit Aspose.HTML für Python begrenzt
 
 Wenn Sie **verschachtelte Ressourcen** beim Laden einer großen HTML‑Seite begrenzen müssen, zeigt Ihnen dieser Leitfaden eine zuverlässige Methode, um tiefe Rekursionen mit Aspose.HTML für Python zu stoppen. Durch die Konfiguration von `ResourceHandlingOptions` können Sie verhindern, dass der Parser endlose Frames, Iframes oder CSS‑Imports verfolgt, die sonst den Speicherverbrauch in die Höhe treiben würden.
@@ -199,8 +195,3 @@ Kann die Datei nicht gefunden werden oder tritt ein anderer Fehler auf, gibt das
 Sie wissen jetzt, wie Sie **verschachtelte Ressourcen** beim Laden von HTML mit Aspose.HTML für Python begrenzen. Durch das Erstellen eines `ResourceHandlingOptions`‑Objekts, das Setzen von `max_handling_depth` und das Übergeben an `HTMLDocument` schützen Sie Ihre Anwendung vor unkontrollierter Rekursion, während Sie dennoch die benötigten Ressourcen verarbeiten. Passen Sie die Tiefe an Ihre Leistungs‑ und Vollständigkeitsanforderungen an und kombinieren Sie diese Technik mit anderen Aspose.HTML‑Funktionen für vollwertige HTML‑Verarbeitungspipelines.
 
 Bereit, mehr HTML zu verarbeiten? Experimentieren Sie mit `ResourceLoadingMode`, um zu steuern, wie Bilder und Skripte abgerufen werden, oder verketten Sie das geladene Dokument mit der PDF‑Konvertierungs‑API für automatisierte Berichtserstellung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

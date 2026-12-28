@@ -24,10 +24,6 @@ title: Buat PNG dari HTML – Panduan Lengkap Rendering C#
 url: /id/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari HTML – Panduan Rendering C# Lengkap  
 
 Pernah perlu **membuat PNG dari HTML** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika mereka menginginkan snapshot pixel‑perfect dari sebuah halaman web untuk laporan, email, atau thumbnail.  
@@ -240,8 +236,3 @@ Dari sini Anda mungkin ingin menjelajahi:
 * Menambahkan watermark atau overlay setelah rendering.  
 
 Cobalah, sesuaikan opsi, dan biarkan pustaka melakukan pekerjaan berat. Jika Anda menemukan keanehan, tinggalkan komentar—selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hur man begränsar djupet för nästlade resurser med Aspose.HTML i Pytho
 url: /sv/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man begränsar djupet för nästlade resurser med Aspose.HTML i Python
 
 Om du behöver **begränsa djupet för nästlade resurser** när du konverterar HTML med Aspose.HTML, visar den här guiden exakt hur du gör det i Python. Att kontrollera egenskapen `max_handling_depth` förhindrar okontrollerad rekursion när en sida innehåller djupt nästlade resurser såsom ramar eller länkade stilmallar.
@@ -207,8 +203,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Anpassad resurs‑hanterare i Aspose HTML – Spara till ström‑guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Meddelandehantering och nätverk i Aspose.HTML för Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hoe HTML op te slaan – Complete gids voor Aspose HTMLDocument
 url: /nl/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan – Aspose HTMLDocument Complete Gids
 
 Heb je je ooit afgevraagd **hoe je html kunt opslaan** van een live site zonder handmatig de bron te halen? Je bent niet de enige—ontwikkelaars moeten vaak een pagina archiveren, in een e‑mail insluiten, of naar een andere service sturen. In deze tutorial lopen we een schone, end‑to‑end oplossing door die **html van url laadt**, een **aangepaste resource‑handler** gebruikt, en uiteindelijk **webpagina‑assets vastlegt** in een geheugen‑stream.
@@ -305,8 +301,3 @@ Voer het programma uit, en je ziet het begin van de vastgelegde HTML in de conso
 ## Conclusie
 
 Je hebt nu een solide, productie‑klaar patroon voor **hoe je html kunt opslaan**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

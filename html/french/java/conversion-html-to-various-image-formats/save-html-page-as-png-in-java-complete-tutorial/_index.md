@@ -24,10 +24,6 @@ title: Enregistrer une page HTML en PNG avec Java – Tutoriel complet
 url: /fr/java/conversion-html-to-various-image-formats/save-html-page-as-png-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer une page HTML en PNG avec Java – Tutoriel complet
 
 Vous avez déjà eu besoin d'**enregistrer une page HTML en PNG** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils ont besoin d'une capture d'écran rapide d'une page web pour des rapports, des miniatures ou des tests. Dans ce guide, nous allons parcourir **comment rendre du HTML en PNG** avec Aspose.HTML pour Java, et nous vous montrerons également comment **définir la taille du viewport Java** afin que le résultat corresponde exactement à vos attentes.
@@ -227,8 +223,3 @@ Dans ce tutoriel, nous vous avons montré **comment enregistrer une page HTML en
 N'hésitez pas à modifier le code, partager vos résultats ou poser des questions dans les commentaires. Bon rendu !  
 
 ![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

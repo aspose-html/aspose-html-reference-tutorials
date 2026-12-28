@@ -25,10 +25,6 @@ title: 'Tutorial de multithreading em Java: Executar tarefas em paralelo com poo
 url: /pt/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de multithreading em java – Execução Paralela Simplificada
 
 Já se perguntou como **executar tarefas em paralelo** em Java sem se afogar na gestão de threads de baixo nível? Neste **tutorial de multithreading em java** vamos mostrar exatamente isso: usando um **fixed thread pool java**, imprimindo o nome de cada thread e encerrando o **shutdown executorservice** de forma limpa quando o trabalho terminar.  
@@ -141,8 +137,3 @@ Agora você tem um **tutorial de multithreading em java** sólido que demonstra 
 O que vem a seguir? Experimente substituir `HTMLDocument` pelo seu próprio cliente HTTP, teste diferentes tamanhos de pool ou integre um `CompletionService` para coletar resultados à medida que terminam. Você também pode explorar `java.util.concurrent.Flow` para streams reativas se precisar de controle de back‑pressure além de uma fila simples.
 
 Boa codificação, e lembre‑se: com a estratégia correta de thread‑pool, a concorrência se torna um *pedaço de bolo*, não uma fonte de bugs. Se tiver dúvidas, deixe um comentário — estou sempre disponível para conversar sobre concorrência em Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

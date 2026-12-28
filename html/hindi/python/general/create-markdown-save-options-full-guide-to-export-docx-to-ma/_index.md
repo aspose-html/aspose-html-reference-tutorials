@@ -61,10 +61,6 @@ title: मार्कडाउन सहेजने के विकल्प 
 url: /hi/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्कडाउन सेव विकल्प बनाएं – DOCX को मार्कडाउन में एक्सपोर्ट करें
 
 क्या आपने कभी सोचा है कि **मार्कडाउन सेव विकल्प** कैसे बनाएं बिना अनगिनत API दस्तावेज़ों में खोजे? आप अकेले नहीं हैं। जब आपको एक Word `.docx` फ़ाइल को साफ़, Git‑फ्रेंडली मार्कडाउन में बदलना हो, तो सही सेव विकल्प सभी अंतर बनाते हैं।
@@ -233,8 +229,3 @@ if __name__ == "__main__":
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

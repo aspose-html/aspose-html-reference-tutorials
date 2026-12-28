@@ -26,10 +26,6 @@ title: Ορισμός κεφαλίδας εξουσιοδότησης σε Java 
 url: /el/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Κεφαλίδας Authorization – Φόρτωση HTML από URL με Aspose.HTML
 
 Έχετε ποτέ χρειαστεί να **set authorization header** όταν ανακτάτε μια προστατευμένη ιστοσελίδα σε Java; Ίσως να ανακτάτε μια αναφορά από ένα εσωτερικό API, ή να κάνετε scraping σε έναν πίνακα ελέγχου που μόνο το token της υπηρεσίας σας μπορεί να ξεκλειδώσει. Τα καλά νέα είναι ότι δεν χρειάζεται να συνθέσετε χαμηλού επιπέδου κώδικα `HttpURLConnection`. Με το Aspose.HTML μπορείτε να συνδέσετε προσαρμοσμένες HTTP κεφαλίδες—*συμπεριλαμβανομένης* της πολύ σημαντικής κεφαλίδας `Authorization`—απευθείας στον φορτωτή εγγράφου.
@@ -210,8 +206,3 @@ public class UrlWithHeaders {
 Στη συνέχεια, ίσως θελήσετε να **add HTTP headers Java** για αιτήματα POST, να αναλύσετε το ανακτημένο DOM, ή να ενσωματώσετε αυτό το απόσπασμα σε ένα μεγαλύτερο πλαίσιο web‑scraping. Ό,τι και να επιλέξετε, το μοτίβο παραμένει το ίδιο: δημιουργήστε έναν χάρτη κεφαλίδων, συνδέστε τον μέσω `HTMLDocumentLoadOptions`, και αφήστε το Aspose.HTML να κάνει το σκληρό έργο.
 
 Καλό κώδικα, και εύχομαι οι κλήσεις HTTP σας να επιστρέφουν πάντα τα δεδομένα που χρειάζεστε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

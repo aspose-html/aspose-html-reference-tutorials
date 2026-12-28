@@ -65,10 +65,6 @@ title: Ottieni lo stile calcolato in Java – Debug della griglia CSS con Aspose
 url: /it/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottenere lo Stile Calcolato in Java – Debug CSS Grid con Aspose.HTML
 
 Ti è mai capitato di dover **ottenere lo stile calcolato** di un elemento CSS Grid mentre fai il debug di un layout? È un problema comune—soprattutto quando gli strumenti di sviluppo del browser non sono sufficienti per controlli automatizzati. In questo tutorial vedremo come caricare un documento HTML, recuperare un elemento tramite il suo ID e infine visualizzare le linee della griglia, gli spazi e le posizioni direttamente nella console.
@@ -275,8 +271,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Come Modificare l'Albero del Documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Come Modificare CSS - Modifica Avanzata di CSS Esterno con Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

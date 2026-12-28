@@ -23,10 +23,6 @@ title: C# 사용자 정의 리소스 핸들러 – 메모리에서 HTML을 ZIP �
 url: /ko/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤 리소스 핸들러 – 메모리에서 HTML을 ZIP 아카이브로 변환
 
 HTML 페이지가 가져오는 모든 이미지, CSS 파일, 스크립트를 잡아내고, 디스크에 쓰지 않고 모든 것을 압축해야 할 **맞춤 리소스 핸들러**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹 자동화 또는 이메일 템플릿 시나리오에서 전체 페이지를 하나의 휴대 가능한 패키지로 묶고 싶으며, 속도와 보안을 위해 모든 것을 RAM에 보관하고 싶을 것입니다.
@@ -263,8 +259,3 @@ ZIP 내부의 `index.html`을 브라우저에서 열면 파일 시스템에 있�
 ---
 
 *레벨업 준비가 되셨나요?* 다음으로 Aspose.HTML을 사용해 **HTML을 PDF로 변환**하는 방법을 살펴보거나, ZIP을 암호화해 보안성을 높이는 실험을 해보세요. C#에서 인‑메모리 스트리밍을 마스터하면 가능성은 무한합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

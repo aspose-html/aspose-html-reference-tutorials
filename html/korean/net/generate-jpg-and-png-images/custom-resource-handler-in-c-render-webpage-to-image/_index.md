@@ -54,10 +54,6 @@ title: C#에서 사용자 정의 리소스 핸들러 – 웹페이지를 이미�
 url: /ko/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 커스텀 리소스 핸들러 – 웹페이지를 이미지로 렌더링
 
 완벽한 사이트 스크린샷을 만들기 위해 **커스텀 리소스 핸들러**를 사용하고 싶으신가요? 여러분만 그런 것이 아닙니다. 웹페이지 스크린샷을 프로그래밍으로 캡처하는 일은 특히 이미지와 폰트를 정확히 원하는 위치에 저장해야 할 때 움직이는 목표를 쫓는 느낌일 수 있습니다.
@@ -241,8 +237,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

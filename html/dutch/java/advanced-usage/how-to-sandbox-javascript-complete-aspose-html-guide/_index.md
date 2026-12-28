@@ -46,10 +46,6 @@ title: Hoe JavaScript sandboxen – Complete Aspose.HTML-gids
 url: /nl/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JavaScript te sandboxen – volledige Aspose.HTML gids
 
 Heb je je ooit afgevraagd **hoe je JavaScript kunt sandboxen** zodat kwaadaardige scripts geen gaten in je systeem kunnen slaan? Je bent niet de enige. In veel web‑automatisering- of HTML‑verwerkingspijplijnen moet je een pagina zijn eigen scripts laten uitvoeren, maar moet je die scripts beperkt houden — geen netwerkverzoeken, geen eindeloze lussen en geen verrassingen qua schermgrootte. Deze tutorial laat je precies dat zien, en beantwoordt ook de gerelateerde vraag **hoe je JavaScript in een sandbox kunt uitvoeren** met de Aspose.HTML bibliotheek voor Java.
@@ -248,9 +244,3 @@ Veel plezier met coderen, en onthoud — sandboxing is niet alleen een veilighei
 - [Sandbox maken voor HTML in Java stap‑voor‑stap gids](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Scriptuitvoering inschakelen in Java volledige Aspose HTML gids](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Hoe JavaScript uit te voeren in Java volledige gids](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية استخدام XPath في Java – قراءة HTML واستخ�
 url: /ar/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام XPath في Java – قراءة HTML واستخراج النص
 
 هل تساءلت يومًا **how to use xpath** عندما تحتاج إلى قراءة ملف HTML في Java؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة بالضبط عند محاولة استخراج العناوين أو العناوين الفرعية أو أي عقدة أخرى من صفحة تم إنشاؤها عبر الويب. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك استعلام الـ DOM بنفس الطريقة التي تستخدمها في المتصفح، ثم الحصول على النص الذي تحتاجه.
@@ -199,8 +195,3 @@ Aspose.HTML يتجاهل تلقائيًا مساحات أسماء HTML، ولك�
 بعد ذلك، قد تستكشف **xpath select element java** لمزيد من الاستعلامات المعقدة، أو تجمع هذا النهج مع **java extract element text** من عدة عقد لبناء زاحف صغير. الاحتمالات لا حصر لها، والكود الذي كتبته للتو سيعمل ككتلة بناء موثوقة.
 
 هل لديك أسئلة حول التعامل مع السمات، أو المساحات الاسمية، أو تحسينات الأداء؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

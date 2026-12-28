@@ -43,10 +43,6 @@ title: Aspose.HTML के साथ HTML को इमेज में रें
 url: /hi/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML को इमेज में रेंडर करें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **render html to image** को सीधे .NET एप्लिकेशन से कैसे किया जाए? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्ट, थंबनेल या ईमेल प्रीव्यू के लिए जटिल वेब पेज को PNG या JPEG में बदलने का तेज़ तरीका चाहिए। इस ट्यूटोरियल में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाएंगे जो न केवल HTML को इमेज में रेंडर करता है बल्कि आपको **how to convert html to pdf** भी दिखाता है, मूल संसाधनों को ज़िप करता है, और साथ ही कुछ प्रदर्शन‑ट्यूनिंग टिप्स भी देता है।
@@ -273,8 +269,3 @@ class ZipResourceHandler : ResourceHandler
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [.NET में Aspose.HTML के साथ HTML को PNG के रूप में रेंडर करें](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

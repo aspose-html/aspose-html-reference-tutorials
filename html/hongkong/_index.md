@@ -53,10 +53,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 將 HTML 轉換為 PDF
 
 如果您需要 **使用 Aspose.HTML 快速且可靠地將 HTML 轉換為 PDF**，您已經來到正確的地方。Aspose.HTML 為您提供功能強大的跨平台 API，不僅能將 HTML 頁面轉換為完美的 PDF，還能 **將 HTML 渲染為圖片**、**從 HTML 產生 JPG**，甚至處理 EPUB 檔案。在本指南中，我們將逐步說明 .NET 與 Java 最實用的教學，解釋這些功能為何重要，並告訴您在哪裡可以找到所需的完整程式碼。
@@ -93,9 +89,8 @@ Aspose.HTML 是一套獨立的函式庫，讓您在不依賴瀏覽器引擎的�
 - 基本的 HTML/CSS 知識以及您選擇的開發語言。
 
 ## Aspose.HTML for .NET 教學
-{{% alert color="primary" %}}
-探索完整的 Aspose.HTML for .NET 教學與範例，充分發揮 Aspose.HTML 的功能，提升您的 .NET 開發技能。無論您想解析、操作，或 **將 HTML 轉換為 PDF**，本教學都提供您在開發專案中取得成功所需的知識與指引。  
-{{% /alert %}}
+> [!NOTE]
+> 探索完整的 Aspose.HTML for .NET 教學與範例，充分發揮 Aspose.HTML 的功能，提升您的 .NET 開發技能。無論您想解析、操作，或 **將 HTML 轉換為 PDF**，本教學都提供您在開發專案中取得成功所需的知識與指引。  
 
 以下是一些實用資源的連結：
 
@@ -115,9 +110,8 @@ Aspose.HTML 是一套獨立的函式庫，讓您在不依賴瀏覽器引擎的�
 請參考「HTML Extensions and Conversions」章節——其中提供了將 EPUB 套件轉換為 PDF 報表或一系列 PNG/JPG 頁面的逐步程式碼，涵蓋 **convert epub to pdf** 與 **convert epub to image** 的情境。
 
 ## Aspose.HTML for Java 教學
-{{% alert color="primary" %}}
-深入探索 Aspose.HTML for Java 的完整教學集合，提供深入的指導與見解，協助您掌握此強大函式庫的多元功能。無論您是想自訂 HTML 頁面邊距、實作 DOM Mutation Observer、操作 HTML5 Canvas、自動填寫 HTML 表單，或精通將 EPUB 轉換為圖片與 PDF 等格式，這些教學都提供逐步說明與程式碼範例，提升您的 HTML 處理技能。釋放 Aspose.HTML for Java 的全部潛能，輕鬆簡化您的網頁開發與文件轉換工作。  
-{{% /alert %}}
+> [!NOTE]
+> 深入探索 Aspose.HTML for Java 的完整教學集合，提供深入的指導與見解，協助您掌握此強大函式庫的多元功能。無論您是想自訂 HTML 頁面邊距、實作 DOM Mutation Observer、操作 HTML5 Canvas、自動填寫 HTML 表單，或精通將 EPUB 轉換為圖片與 PDF 等格式，這些教學都提供逐步說明與程式碼範例，提升您的 HTML 處理技能。釋放 Aspose.HTML for Java 的全部潛能，輕鬆簡化您的網頁開發與文件轉換工作。  
 
 以下是一些實用資源的連結：
 
@@ -188,10 +182,3 @@ A: 商業授權會移除所有評估限制，並允許您在生產環境中完�
 **最後更新：** 2026-08-28  
 **測試環境：** Aspose.HTML 24.11 for .NET & Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

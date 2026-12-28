@@ -20,10 +20,6 @@ title: 如何将HTML渲染为PNG——完整的分步指南
 url: /zh/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 HTML 渲染为 PNG – 完整分步指南
 
 如果您正在寻找 **how to render html**（如何将 HTML 渲染为图像），那么您来对地方了。无论您是需要 **convert webpage to image**（将网页转换为图像）用于缩略图、将页面存档为 PNG，还是实时生成社交媒体预览，只要使用合适的库，这个过程其实出奇地简单。
@@ -218,8 +214,3 @@ public IActionResult RenderHtml(string url)
 尝试使用您自己的 URL，实验不同的尺寸，甚至为产品目录自动生成缩略图。一旦掌握了 **render html to png** 的基础，您就可以无限发挥想象。
 
 *准备升级了吗？* 获取 NuGet 包，将代码放入项目中，立即开始将网页转换为图像。如果遇到任何问题，欢迎留言——祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

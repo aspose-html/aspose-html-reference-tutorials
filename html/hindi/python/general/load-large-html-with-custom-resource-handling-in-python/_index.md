@@ -31,10 +31,6 @@ title: Python में कस्टम संसाधन हैंडलिं
 url: /hi/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कस्टम रिसोर्स हैंडलिंग के साथ बड़े HTML को लोड करें
 
 यदि आपको Python में **बड़े HTML** फ़ाइलें लोड करनी हैं, तो यह गाइड Aspose.HTML के साथ इसे करने का तरीका दिखाता है। **कस्टम रिसोर्स हैंडलिंग** का उपयोग करके आप नेस्टेड रिसोर्स की गहराई को सीमित कर सकते हैं, मेमोरी उपयोग को पूर्वानुमानित रख सकते हैं, और जब कोई पेज कई बाहरी एसेट्स को संदर्भित करता है तो अनंत पुनरावृत्ति से बच सकते हैं।
@@ -230,8 +226,3 @@ print(f"Processed HTML saved to {output_path}")
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

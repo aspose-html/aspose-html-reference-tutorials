@@ -20,10 +20,6 @@ title: 建立記憶體串流 C# – 自訂串流建立指南
 url: /zh-hant/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 memory stream c# – 自訂串流建立指南
 
 有沒有曾經需要 **create memory stream c#** 但不確定該選哪個 API？你並非唯一遇到這個問題的人。在許多舊有專案中會看到 `IOutputStorage`，而較新的程式碼庫則偏好使用 `ResourceHandler`。不論哪種方式，目標都相同：產生一個可供你的框架使用的 `Stream`。
@@ -255,8 +251,3 @@ A: 現代的 `ResourceHandler` 會因額外的基底類別邏輯產生少量開�
 我們剛剛從各個可能遇到的角度說明了 **create memory stream c#**。現在你已了解如何使用舊版的 `IOutputStorage` 模式與新版的 `ResourceHandler` 類別來 **how to create stream**，同時也掌握了負責任地 **how to handle resources** 的實用技巧，並能以 **custom stream creation** 方式擴充至大型檔案或非同步情境。
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

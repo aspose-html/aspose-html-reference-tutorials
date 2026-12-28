@@ -45,10 +45,6 @@ title: Cách chỉnh sửa HTML – Thay đổi tiêu đề trang và cập nh�
 url: /vi/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chỉnh Sửa HTML – Thay Đổi Header Trang và Cập Nhật Tiêu Đề
 
 Bạn đã bao giờ tự hỏi **cách chỉnh sửa HTML** mà không cần mở một trình soạn thảo cồng kềnh chưa? Có thể bạn muốn thay đổi header trang một cách lập trình, cập nhật tiêu đề HTML, hoặc chỉ đơn giản là thay thế một đoạn văn bản trong hàng chục tệp. Tin tốt là: chỉ với vài dòng Python, bạn đã có thể làm được, và bạn sẽ thấy **cách chỉnh sửa HTML** một cách đáng tin cậy và dễ bảo trì.
@@ -288,17 +284,10 @@ Hãy thử nghiệm, điều chỉnh các tham số, và để tự động hoá
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh kèm theo giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cách Chỉnh Sửa HTML Sử Dụng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

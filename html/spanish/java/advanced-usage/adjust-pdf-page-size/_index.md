@@ -58,10 +58,6 @@ url: /es/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar el tamaño de página pdf con Aspose.HTML para Java
 
 Generar PDFs a partir de HTML es una necesidad frecuente para facturas, informes, libros electrónicos y documentos de cumplimiento. Cuando **ajustas el tamaño de página pdf** garantizas que el PDF final coincida con el diseño que creaste en HTML, evitando contenido recortado o espacios en blanco no deseados. En este tutorial aprenderás a renderizar HTML a PDF, establecer dimensiones pdf personalizadas y controlar si la página se expande automáticamente al elemento más ancho. Recorreremos un ejemplo completo y práctico usando Aspose.HTML para Java, para que puedas cambiar con confianza las dimensiones de página PDF en tus propios proyectos.
@@ -238,11 +234,3 @@ Ahora sabes cómo **ajustar el tamaño de página pdf**, **renderizar html a pdf
 - [Establecer tamaño de página PDF con la guía completa de Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Convertir HTML a PDF en Java: establecer resolución y tamaño de página PDF](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Convertir HTML a XPS y ajustar tamaño de página XPS con Aspose.HTML para Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

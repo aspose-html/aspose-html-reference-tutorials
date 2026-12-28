@@ -24,10 +24,6 @@ title: Compter les caractères HTML en Java – Guide complet avec Aspose HTML
 url: /fr/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comptage des caractères html en Java – Guide complet avec Aspose HTML
 
 Vous avez déjà eu besoin de **comptage des caractères html** dans un fichier volumineux sans savoir par où commencer ? Vous n'êtes pas seul — la plupart des développeurs rencontrent cet obstacle lorsqu'ils analysent du contenu récupéré sur le web. La bonne nouvelle, c'est qu'avec Aspose HTML pour Java, vous pouvez le faire en quelques lignes, tout en apprenant à *extraire du texte depuis html*, à effectuer une **recherche insensible à la casse java**, et à **récupérer l'index du caractère** pour tout terme qui vous intéresse.
@@ -169,8 +165,3 @@ Nous venons de démontrer comment **comptage des caractères html** en Java avec
 Prochaines étapes ? Essayez de remplacer « Aspose » par un mot‑clé fourni dynamiquement par l'utilisateur, ou étendez la boucle pour collecter *toutes* les correspondances. Vous pourriez également injecter le comptage de caractères dans un tableau de bord SEO, ou utiliser l'index pour mettre en évidence les résultats de recherche dans une interface web.
 
 Si ce guide vous a plu, consultez les sujets associés comme **obtenir le texte HTML brut sans balises**, **streaming de gros fichiers HTML**, ou **construire un moteur de recherche plein texte simple avec Java**. Bon codage, et que vos comptages de caractères soient toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

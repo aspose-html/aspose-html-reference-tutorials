@@ -61,10 +61,6 @@ title: Markdown mentési beállítások létrehozása – Teljes útmutató a DO
 url: /hu/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown mentési beállítások létrehozása – DOCX exportálása Markdownba
 
 Gondolkodtál már azon, hogyan **hozhatsz létre markdown mentési beállításokat** anélkül, hogy végtelen API dokumentációt kellene átböngészni? Nem vagy egyedül. Amikor egy Word `.docx` fájlt szeretnél tiszta, Git‑barát Markdownra konvertálni, a megfelelő mentési beállítások minden különbséget jelentenek.
@@ -233,8 +229,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

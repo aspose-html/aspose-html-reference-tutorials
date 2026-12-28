@@ -23,10 +23,6 @@ title: ตัวอย่าง top‑level await – การใช้ await d
 url: /th/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง top level await – การใช้ await delay ใน JavaScript
 
 เคยสงสัยไหมว่าจะหยุดการทำงานของโมดูลโดยไม่ต้องห่อทุกอย่างใน async IIFE? นั่นคือสิ่งที่ **top level await example** ทำให้คุณทำได้ ในบทเรียนนี้เราจะเดินผ่านหน้าเว็บขนาดเล็กที่ใช้ `await delay javascript` เพื่อเลื่อนการทำงาน แล้วสร้าง `increment counter class` ที่ใช้ **public class fields javascript** เมื่อจบคุณจะได้สแนปช็อตที่พร้อมคัดลอก‑วางและทำงานในเบราว์เซอร์สมัยใหม่ใดก็ได้
@@ -163,8 +159,3 @@ A: ไม่จำเป็นสำหรับตัวนับเอง, แ
 จากนี้คุณสามารถทดลองกับ flow async ที่ซับซ้อนขึ้น, เปลี่ยน delay ให้เป็นการเรียก API จริง, หรือขยายคลาสด้วยเมธอดเพิ่มเติม จำไว้ว่า JavaScript สมัยใหม่ทำให้โมดูลเป็น async entity ชั้นแรก—ไม่ต้องห่อเพิ่มเติม
 
 ขอให้สนุกกับการโค้ด, และอย่าลืมแชร์เวอร์ชันของคุณในคอมเมนต์ หากบทความนี้เป็นประโยชน์, แชร์ให้เพื่อนร่วมทีมที่ยังต่อสู้กับ async pattern กันอยู่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

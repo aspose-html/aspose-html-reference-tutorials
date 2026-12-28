@@ -24,10 +24,6 @@ title: Загрузка HTML‑документа с помощью Aspose.HTML 
 url: /ru/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML‑документа с помощью Aspose.HTML – Полное руководство на C#
 
 Когда‑нибудь вам нужно было **load HTML document** в приложении .NET, но вы не знали, как сохранить все ресурсы — CSS, изображения, даже встроенные шрифты — именно там, где они нужны? Вы не одиноки. В этом руководстве мы пройдем процесс загрузки HTML‑документа, использования **custom resource handler**, встраивания шрифтов, перемотки потока памяти и, наконец, вызова **aspose html save**, чтобы результат был готов к дальнейшему использованию.
@@ -221,8 +217,3 @@ Aspose.HTML поддерживает TrueType (`.ttf`) и OpenType (`.otf`). Ф�
 - **Implement a caching layer** для часто используемых ресурсов, уменьшающего I/O при последующих сохранениях.
 
 Не стесняйтесь экспериментировать, ломать вещи, а затем возвращаться к этому руководству для быстрого обновления знаний. Приятного кодинга, и пусть ваш HTML всегда отображается точно так, как вы задумали!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

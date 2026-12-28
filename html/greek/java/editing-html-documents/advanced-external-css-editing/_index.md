@@ -41,10 +41,6 @@ url: /el/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επεξεργαστείτε CSS: Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -179,10 +175,3 @@ A: Απόλυτα. Δημιουργήστε τη συμβολοσειρά CSS σ
 - [Προσθήκη CSS σε Έγγραφα HTML με Aspose.HTML για Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Πώς να Προσθέσετε CSS – Ενσωματωμένο CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Προχωρημένες Τεχνικές Επέκτασης CSS με Aspose.HTML για Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

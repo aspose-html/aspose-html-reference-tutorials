@@ -58,10 +58,6 @@ title: Jak načíst velký HTML soubor v Pythonu pomocí Aspose.HTML
 url: /cs/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst velký HTML soubor v Pythonu s Aspose.HTML
 
 Pokud potřebujete **load large HTML file** v Pythonu, Aspose.HTML vám poskytuje rychlý, paměťově úsporný způsob, jak dokument analyzovat a zpracovat. Tento tutoriál ukazuje kompletní workflow, od instalace SDK až po konfiguraci zpracování zdrojů, abyste věděli **how to set max depth** pro bezpečné parsování.
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Jak nastavit timeout – Správa síťového timeoutu v Aspose.HTML pro Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

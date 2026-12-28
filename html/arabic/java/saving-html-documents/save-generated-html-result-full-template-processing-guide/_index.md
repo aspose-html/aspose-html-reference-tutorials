@@ -56,10 +56,6 @@ title: حفظ نتيجة HTML المُولَّدة – دليل كامل لمع�
 url: /ar/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ نتيجة HTML المُولَّدة – دليل معالجة القالب الكامل
 
 هل تساءلت يومًا كيف **تحفظ نتيجة HTML المُولَّدة** دون أن تشعر بالإحباط؟ لست وحدك. سواء كنت تبني مولِّد مواقع ثابتة، أو محرك قوالب بريد إلكتروني، أو تحتاج فقط إلى تفريغ بعض البيانات في صفحة منسقة بشكل جميل، فإن الخطوات بسيطة بشكل مفاجئ بمجرد تقسيمها.
@@ -274,8 +270,3 @@ public class TemplateRunner {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

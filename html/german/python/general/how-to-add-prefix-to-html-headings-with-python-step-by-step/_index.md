@@ -43,10 +43,6 @@ title: Wie man HTML‑Überschriften mit Python ein Präfix hinzufügt – Schri
 url: /de/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Präfix zu HTML‑Überschriften mit Python hinzufügt – Komplettes Tutorial
 
 Ein Präfix zu HTML‑Überschriften mit Python hinzuzufügen ist ein häufiges Bedürfnis, wenn Sie eine Website pflegen, die häufig aktualisiert wird. In diesem Leitfaden führen wir Sie durch das Auswählen mehrerer Überschriften, das Ändern von HTML‑Titeln und das Speichern des modifizierten HTML – alles ohne den Editor zu verlassen.  
@@ -267,8 +263,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML mit Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Wie man CSS – Inline‑CSS zu HTML‑Dokumenten in Aspose.HTML für Java hinzufügt](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Wie man HTML in Java abfragt – Komplettes Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

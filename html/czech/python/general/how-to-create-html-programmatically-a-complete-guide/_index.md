@@ -35,10 +35,6 @@ title: Jak programově vytvořit HTML – kompletní průvodce
 url: /cs/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak programově vytvořit HTML – kompletní průvodce
 
 Pokud potřebujete **how to create html** od nuly, tento tutoriál vám přesně ukáže, jak na to. Také se dozvíte **how to add body**, **how to insert paragraph**, **how to set text** a **how to append child** pomocí standardní knihovny Pythonu. Na konci průvodce budete mít plně vytvořený HTML dokument, který můžete uložit na disk nebo vložit do webové odpovědi.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit HTML a přidat CSS stylový element – krok za krokem průvodce](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak připojit podřízený element v Java DOM – kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

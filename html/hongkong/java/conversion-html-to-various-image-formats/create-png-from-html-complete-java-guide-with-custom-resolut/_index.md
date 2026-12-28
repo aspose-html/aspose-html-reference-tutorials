@@ -43,10 +43,6 @@ title: 從 HTML 產生 PNG – 完整 Java 指南（自訂解析度）
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG – 完整 Java 指南與自訂解析度
 
 曾經需要 **create PNG from HTML** 但不確定哪個函式庫能提供像素完美的結果嗎？你並不孤單。無論是產生產品縮圖、電子郵件預覽，或是可列印的圖形，將網頁轉換成高解析度 PNG 都是常見需求。  
@@ -247,8 +243,3 @@ A: Aspose 提供 30 天完整功能的免費試用版。正式使用時，付費
 - [HTML to PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [在 Java 中使用 Aspose.HTML 訊息處理程式將 HTML 轉換為 PNG](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉換為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

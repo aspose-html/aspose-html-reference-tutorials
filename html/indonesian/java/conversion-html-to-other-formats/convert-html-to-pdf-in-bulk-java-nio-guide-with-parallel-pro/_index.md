@@ -48,10 +48,6 @@ title: Konversi HTML ke PDF di Java menggunakan pemrosesan massal Java NIO
 url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF di Java menggunakan pemrosesan massal Java NIO
 
 Jika Anda perlu **mengonversi HTML ke PDF di Java** untuk puluhan atau bahkan ratusan file, melakukannya satu per satu akan dengan cepat menjadi bottleneck kinerja. Sebagian besar proyek dunia nyata menyimpan halaman HTML dalam sebuah folder dan memerlukan versi PDF dari setiap halaman untuk pengarsipan, pelaporan, atau distribusi offline. Dengan menggabungkan **Java NIO** untuk enumerasi file yang cepat dengan kemampuan **parallel processing** Aspose.HTML, Anda dapat mengubah pekerjaan batch yang lambat menjadi pipeline berkecepatan tinggi yang selesai dalam sebagian kecil waktu.
@@ -335,11 +331,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [Mengonversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/java/configuring-environment/)
 - [Panduan Thread Pool Tetap Paralel untuk Mengonversi Html ke Pdf di Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Membuat Thread Pool Tetap untuk Konversi Paralel Html ke Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

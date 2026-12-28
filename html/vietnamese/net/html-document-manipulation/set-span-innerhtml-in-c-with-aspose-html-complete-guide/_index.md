@@ -44,10 +44,6 @@ title: Thiết lập innerHTML cho thẻ span trong C# với Aspose.HTML – Hư
 url: /vi/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập span innerHTML trong C# với Aspose.HTML – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi cách **set span innerHTML** khi tạo HTML động trong C# chưa? Có thể bạn đang tạo báo cáo, mẫu email, hoặc một đoạn UI nhanh và cần văn bản hiển thị **đậm và nghiêng**. Tin tốt là gì? Với Aspose.HTML, bạn có thể làm điều này chỉ trong vài dòng code—không cần ghép chuỗi rườm rà.
@@ -261,8 +257,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

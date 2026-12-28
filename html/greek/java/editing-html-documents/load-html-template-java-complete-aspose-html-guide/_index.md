@@ -49,10 +49,6 @@ title: Φόρτωση προτύπου HTML Java – Πλήρης οδηγός A
 url: /el/java/editing-html-documents/load-html-template-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Προτύπου HTML Java – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **load HTML template java** και να αρχίσετε να το τροποποιείτε άμεσα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να επεξεργαστούν προγραμματιστικά ένα υπάρχον αρχείο HTML—ιδιαίτερα όταν το αρχείο βρίσκεται σε φάκελο resources και θέλετε να διατηρήσετε τις αλλαγές στη μνήμη πριν τις αποθηκεύσετε.
@@ -311,8 +307,3 @@ try (InputStream is = Files.newInputStream(Paths.get("template.html"))) {
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

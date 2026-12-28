@@ -41,10 +41,6 @@ url: /de/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man CSS bearbeitet: Fortgeschrittenes externes CSS-Editing mit Aspose.HTML für Java
 
 ## Einführung
@@ -181,11 +177,3 @@ Sie haben nun ein vollständiges End‑zu‑End‑Beispiel, wie man **wie man CS
 - [CSS zu HTML-Dokumenten hinzufügen mit Aspose.HTML für Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Wie man CSS – Inline-CSS zu HTML-Dokumenten in Aspose.HTML für Java hinzufügt](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Fortgeschrittene CSS-Erweiterungstechniken mit Aspose.HTML für Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

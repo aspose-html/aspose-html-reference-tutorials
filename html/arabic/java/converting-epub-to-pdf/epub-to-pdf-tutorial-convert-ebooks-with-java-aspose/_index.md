@@ -23,10 +23,6 @@ title: 'دليل تحويل epub إلى pdf: تحويل الكتب الإلكت�
 url: /ar/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل epub إلى pdf – تحويل ملف EPUB إلى PDF مع خطوط مدمجة
 
 هل تبحث عن **دليل epub إلى pdf** يعمل فعلاً؟ في هذا الدليل سنستعرض **كيفية تحويل epub** إلى PDF مع تضمين جميع الخطوط باستخدام Aspose HTML for Java.  
@@ -180,8 +176,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - تعمق في صيغ Aspose الأخرى، مثل تحويل HTML أو SVG إلى PDF، لتوسيع مجموعة أدوات أتمتة المستندات الخاصة بك.
 
 برمجة سعيدة، واستمتع بحرية تحويل أي كتاب إلكتروني إلى PDF خالٍ من العيوب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

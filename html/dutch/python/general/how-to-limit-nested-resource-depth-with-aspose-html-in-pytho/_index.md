@@ -62,10 +62,6 @@ title: Hoe de diepte van geneste resources te beperken met Aspose.HTML in Python
 url: /nl/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de diepte van geneste resources beperken met Aspose.HTML in Python
 
 Als je **de diepte van geneste resources wilt beperken** tijdens het converteren van HTML met Aspose.HTML, laat deze gids je precies zien hoe je dat doet in Python. Het regelen van de eigenschap `max_handling_depth` voorkomt ongecontroleerde recursie wanneer een pagina diep geneste resources bevat, zoals frames of gekoppelde stylesheets.
@@ -200,17 +196,10 @@ Klaar om meer te ontdekken? Probeer de dieptelimiet te combineren met `max_resou
 *Afbeelding die de instelling voor het beperken van de diepte van geneste resources in Python toont:*  
 ![Schermafbeelding die de instelling voor het beperken van de diepte van geneste resources in Python toont](placeholder.png "limit nested resource depth")
 
-
 ## Wat je hierna moet leren
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Aangepaste resource‑handler in Aspose HTML – Opslaan naar stream‑gids](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Berichtenafhandeling en netwerken in Aspose.HTML voor Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

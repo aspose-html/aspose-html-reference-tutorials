@@ -36,10 +36,6 @@ title: Δημιουργία επιλογών διαχείρισης πόρων �
 url: /el/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επιλογών διαχείρισης πόρων για τη φόρτωση μεγάλων σελίδων HTML
 
 Αν χρειάζεστε να **δημιουργήσετε επιλογές διαχείρισης πόρων** για ένα τεράστιο αρχείο HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς να τις ρυθμίσετε και στη συνέχεια να **φορτώσετε περιεχόμενο μεγάλης σελίδας HTML** με ασφάλεια. Οι μεγάλες σελίδες συχνά περιέχουν βαθιά ενσωματωμένα scripts, εικόνες ή εξωτερικούς πόρους που μπορούν να προκαλέσουν τον parser να επαναλαμβάνει ατέρμονα. Περιορίζοντας το αυτόματο βάθος φόρτωσης διατηρείτε τη χρήση μνήμης προβλέψιμη και αποφεύγετε τα time‑outs.
@@ -187,8 +183,3 @@ Root children count: 42
 - [Πώς να αποδώσετε HTML – Πλήρης οδηγός με προσαρμοσμένο διαχειριστή πόρων](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου διαχειριστή πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Προσαρμοσμένος διαχειριστής πόρων στο Aspose HTML – Οδηγός αποθήκευσης σε ροή](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

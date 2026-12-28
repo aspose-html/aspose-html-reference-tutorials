@@ -24,10 +24,6 @@ title: 在 Java 中从 JavaScript 生成 HTML – 完整的逐步指南
 url: /zh/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 JavaScript 生成 HTML – 完整分步指南
 
 是否曾需要在纯 Java 环境中 **从 JavaScript 生成 HTML**？也许你在构建无头爬虫、PDF 生成器，或只是想在不打开浏览器的情况下测试代码片段。在本教程中，我们将一步步演示——使用 Aspose.HTML for Java 运行异步脚本、获取 JSON，然后 **以 Java 方式保存 HTML 文档**。
@@ -244,8 +240,3 @@ Error: <error message>
 - 将此流程集成到返回预渲染 HTML 快照的 Web 服务中。
 
 试试看，调整超时，替换 API 端点，或添加 CSS——你的可能性仅受想象力限制。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

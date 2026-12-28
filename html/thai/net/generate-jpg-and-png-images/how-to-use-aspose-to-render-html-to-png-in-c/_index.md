@@ -51,10 +51,6 @@ title: วิธีใช้ Aspose เพื่อแปลง HTML เป็�
 url: /th/net/generate-jpg-and-png-images/how-to-use-aspose-to-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose เพื่อแปลง HTML เป็น PNG ใน C#
 
 หากคุณต้องการ **วิธีใช้ Aspose** เพื่อแปลงหน้าเว็บเป็นรูปภาพ คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้การแปลง HTML เป็นรูปภาพ, แปลง HTML เป็น PNG, และบันทึก HTML เป็น PNG ด้วยเพียงไม่กี่บรรทัดของโค้ด C# เท่านั้น
@@ -194,8 +190,3 @@ renderingOptions.FullPage = true;
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

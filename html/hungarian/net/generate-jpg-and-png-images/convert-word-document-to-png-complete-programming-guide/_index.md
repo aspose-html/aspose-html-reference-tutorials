@@ -37,10 +37,6 @@ title: Word-dokumentum PNG-re konvertálása – Teljes programozási útmutató
 url: /hu/net/generate-jpg-and-png-images/convert-word-document-to-png-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum konvertálása PNG-re – Teljes programozási útmutató
 
 Valaha is szükséged volt **Word dokumentum PNG-re konvertálására**, de nem tudtad, melyik könyvtárat vagy beállítást válaszd? Nem vagy egyedül. Sok irodai automatizálási projektben szükség van egy `.docx` fájl raszteres képére – legyen szó bélyegkép előnézetről, e‑mail beágyazásról vagy gyors vizuális ellenőrzésről. A jó hír, hogy néhány C# sorral **elmentheted a Word dokumentumot PNG‑ként** manuális beavatkozás nélkül.
@@ -225,8 +221,3 @@ Jó kódolást, és nyugodtan írj kommentet, ha elakadsz!
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

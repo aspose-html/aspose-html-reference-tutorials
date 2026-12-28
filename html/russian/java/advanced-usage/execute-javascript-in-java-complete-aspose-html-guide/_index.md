@@ -33,10 +33,6 @@ title: Выполнение JavaScript в Java – Полное руковод�
 url: /ru/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение JavaScript в Java – Полное руководство Aspose.HTML
 
 Когда‑нибудь задавались вопросом, как **выполнять JavaScript в Java** без перехода в браузер? Во многих сценариях автоматизации вам нужно оценить скрипт, прочитать значение или просто вывести что‑то в журнал со стороны Java. Хорошая новость в том, что Aspose.HTML делает это проще простого.
@@ -207,8 +203,3 @@ java -cp "out:libs/*" JsEngineDemo
 - [Как выполнить JavaScript в Java – Полное руководство](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Как добавить обработчик с Aspose.HTML для Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

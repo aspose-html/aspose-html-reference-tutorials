@@ -25,10 +25,6 @@ title: Δημιουργία σταθερού pool νημάτων για παρά
 url: /el/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σταθερού Πισίνας Νημάτων για Παράλληλη Μετατροπή HTML σε PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να **create fixed thread pool** που μπορεί να *convert HTML to PDF* χωρίς να κατακλύζει τον CPU σας; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να **process multiple files** γρήγορα. Τα καλά νέα είναι ότι το `ExecutorService` της Java το κάνει παιχνιδάκι, ειδικά όταν συνδυάζεται με το Aspose.HTML. Σε αυτό το tutorial θα περάσουμε από τη ρύθμιση μιας σταθερής πισίνας νημάτων, τη φόρτωση κάθε αρχείου HTML, **add paragraph HTML** για να σηματοδοτήσουμε την επεξεργασία, και τέλος **save HTML as PDF**. Στο τέλος θα έχετε ένα πλήρες, έτοιμο για παραγωγή παράδειγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Java.
@@ -208,8 +204,3 @@ public class ParallelConversion {
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε ένα φύλλο στυλ CSS πριν τη μετατροπή, ή πειραματιστείτε με διαφορετικές στρατηγικές πισίνας νημάτων όπως το `ForkJoinPool`. Η βάση που δημιουργήσατε εδώ θα σας εξυπηρετήσει σε οποιαδήποτε εργασία batch‑processing που χρειάζεται να επεξεργαστεί γρήγορα έγγραφα HTML.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα αστέρι, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο με τις δικές σας προσαρμογές. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

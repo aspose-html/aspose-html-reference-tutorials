@@ -7,10 +7,6 @@ weight: 11
 url: /ru/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование обработчика учетных данных в Aspose.HTML для Java
 
 ## Введение
@@ -98,9 +94,3 @@ Aspose.HTML для Java — это библиотека, предназначе�
  Конечно! Вы можете найти поддержку и пообщаться с сообществом на[Форумы Aspose](https://forum.aspose.com/c/html/29).
 ###  Какова цель`setPreAuthenticate(true)` method?  
 Этот метод гарантирует, что учетные данные будут автоматически использоваться в заголовке запроса для аутентификации без запроса пользователя.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /hu/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni PDF oldalméret: PDF mentési beállítások megadása EPUB-ból PDF-be
 
 ## Bevezetés
@@ -207,10 +203,3 @@ A: Válaszokat és támogatást találhat a [Aspose.HTML fórumon](https://forum
 - [PDF oldalméret módosítása Aspose.HTML for Java segítségével](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Hogyan konvertáljunk EPUB-et PDF-be Java‑val – Aspose.HTML használatával](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [EPUB konvertálása PDF‑be és képekké Aspose.HTML for Java segítségével](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

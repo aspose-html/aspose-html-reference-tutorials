@@ -35,10 +35,6 @@ title: Hoe resources te beperken bij het converteren van HTML naar PDF in Python
 url: /nl/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe resources te beperken bij het converteren van HTML naar PDF in Python
 
 Als je **hoe resources te beperken** tijdens een HTML‑naar‑PDF transformatie nodig hebt, biedt deze gids een complete, kant‑klaar oplossing. Door resource handling te configureren voorkom je het ophalen van dieplinks, grote afbeeldingsdownloads of eindeloze scriptuitvoering, waardoor de conversie snel en voorspelbaar blijft.
@@ -199,8 +195,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – Volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

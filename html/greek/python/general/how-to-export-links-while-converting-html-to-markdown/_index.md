@@ -36,10 +36,6 @@ title: Πώς να εξάγετε συνδέσμους κατά τη μετατ�
 url: /el/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε συνδέσμους κατά τη μετατροπή HTML σε Markdown
 
 Αν χρειάζεστε **how to export links** από μια σελίδα HTML και θέλετε να μετατρέψετε το αποτέλεσμα σε ένα καθαρό **html to markdown file**, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα ανακαλύψετε επίσης **how to extract paragraphs** ώστε η έξοδος markdown να περιέχει το κύριο περιεχόμενο που σας ενδιαφέρει. Στο τέλος του οδηγού μπορείτε να απαντήσετε στην ερώτηση “**how to convert html** to markdown” με ένα έτοιμο‑για‑εκτέλεση script.
@@ -250,8 +246,3 @@ Visit [our site](https://example.com) for more info.
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

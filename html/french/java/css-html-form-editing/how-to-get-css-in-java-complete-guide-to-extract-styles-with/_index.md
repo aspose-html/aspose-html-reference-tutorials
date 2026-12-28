@@ -25,10 +25,6 @@ title: Comment obtenir le CSS en Java – Guide complet pour extraire les styles
 url: /fr/java/css-html-form-editing/how-to-get-css-in-java-complete-guide-to-extract-styles-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir le CSS en Java – Guide complet pour extraire les styles avec Aspose.HTML
 
 Vous êtes‑vous déjà demandé **comment obtenir le CSS** à partir d’un fichier HTML pendant que vous écrivez du code Java ? Vous n’êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu’ils doivent lire une propriété CSS en Java, surtout lorsque le style est le résultat de règles en cascade plutôt qu’une simple valeur en ligne.  
@@ -222,8 +218,3 @@ Si vous êtes prêt pour le prochain défi, essayez d’extraire plusieurs propr
 - Approfondir les options de **charger un document HTML java**, comme la définition d’une URL de base personnalisée ou la gestion de l’exécution de scripts.
 
 N’hésitez pas à expérimenter, à casser des choses, puis à les réparer — c’est ainsi que vous comprenez réellement **comment obtenir le CSS** dans un environnement Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

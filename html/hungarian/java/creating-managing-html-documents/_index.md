@@ -7,12 +7,6 @@ weight: 27
 url: /hu/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -123,16 +117,8 @@ Ismerje meg, hogyan számolhatja meg a HTML elemeket Java-ban XPath használatá
 ### [HTML generálása sablonból az Aspose.HTML for Java-val](./generate-html-from-a-template-with-aspose-html-for-java/)
 Ismerje meg, hogyan hozhat létre HTML-t előre definiált sablonok alapján az Aspose.HTML for Java segítségével.
 
-
-
 ### [HTML generálása JavaScriptből Java-ban – Teljes lépésről‑lépésre útmutató](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Ismerje meg, hogyan generálhat HTML-t JavaScript kódból Java alkalmazásban, részletes, lépésről‑lépésre útmutatóval.
-
-
-
-
-
-
 
 ### [Hogyan konvertáljon sablont HTML-re Java sablonmotorral](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Ismerje meg, hogyan alakíthatja át a sablonokat HTML-re Java sablonmotor segítségével, lépésről‑lépésre útmutató.
@@ -196,10 +182,3 @@ Tanulja meg, hogyan hozhat létre és menthet HTML-t Java-ban az Aspose.HTML seg
 
 ### [Java XPath útmutató: képek src attribútumának kinyerése egy HTML-fájlból](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 A Java XPath oktató bemutatja, hogyan olvassunk be HTML-fájlt Java-val, hogyan töltsünk be HTML-dokumentumot Java-val, és hogyan nyerjük ki a kép src attribútumát Java-val XPath használatával. Teljes, futtatható példa mellékelve.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

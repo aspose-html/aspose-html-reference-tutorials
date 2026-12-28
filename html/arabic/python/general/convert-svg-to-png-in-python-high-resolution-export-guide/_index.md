@@ -51,10 +51,6 @@ title: تحويل SVG إلى PNG في بايثون – دليل التصدير �
 url: /ar/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل SVG إلى PNG في بايثون – دليل التصدير عالي الدقة
 
 هل تساءلت يومًا كيف **convert SVG to PNG** دون فقدان جودة المتجهات الحادة؟ لست وحدك—المصممون، وعلماء البيانات، ومطورو الويب يواجهون هذه المشكلة عندما يحتاجون إلى صورة نقطية مثالية للتقارير، ولوحات التحكم، أو للطباعة.  
@@ -241,14 +237,8 @@ $ python convert_svg_to_png.py ./assets/vector_image.svg ./output/vector_image.p
 
 رسم نقطي سعيد، ولا تتردد بترك تعليق إذا واجهت أي صعوبات! 🚀
 
-
 ## دروس ذات صلة
 
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

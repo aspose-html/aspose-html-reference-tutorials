@@ -51,10 +51,6 @@ title: HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링할 때 안티앨리어싱 활성화 방법
 
 웹 페이지를 비트맵 파일로 변환할 때 **안티앨리어싱을 활성화하는 방법**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. 튜토리얼이 끝나면 **HTML을 PNG로 렌더링**하고, 굵게‑기울임 글꼴 스타일을 적용하며, 모든 HTML 문서에서 고품질 이미지를 생성할 수 있게 됩니다.
@@ -236,8 +232,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [Aspose를 사용한 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML을 PNG로 렌더링하는 방법 – 완전 단계별 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [HTML을 PNG로 변환할 때 DPI 설정하는 방법 – 완전 가이드](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Выполнение JavaScript в Java — Полное руковод�
 url: /ru/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение JavaScript в Java – Полное руководство по добавлению элементов в body
 
 Когда‑нибудь вам нужно было **execute JavaScript in Java**, но вы не знали, как соединить эти два мира? Вы не одиноки. Многие разработчики Java сталкиваются с проблемой, когда хотят выполнить **JavaScript DOM manipulation** без запуска полноценного браузера. Хорошая новость? С Aspose.HTML вы можете выполнить скрипт, **append element to body**, и сохранить изменённую разметку — всё из чистого кода Java.
@@ -198,8 +194,3 @@ Document saved.
 Если вы интересуетесь **run JavaScript from Java** для тестирования или сервер‑сайд рендеринга, рассмотрите возможность обернуть логику в утилитный класс и переиспользовать её в разных микросервисах.
 
 *Счастливого кодинга! Не стесняйтесь оставить комментарий, если столкнётесь с проблемами или захотите поделиться, как расширили этот пример.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

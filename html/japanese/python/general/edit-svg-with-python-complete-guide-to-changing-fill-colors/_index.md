@@ -26,10 +26,6 @@ title: PythonでSVGを編集 – 塗りつぶしカラー変更の完全ガイ�
 url: /ja/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGを編集 – 塗りつぶし色を変更する完全ガイド
 
 SVGをPythonで編集したいけど、どこから始めればいいか分からないことはありませんか？ロゴの色をブランドリフレッシュのために調整したり、アイコンをその場で生成したりする際に、**load SVG document python**して属性を操作できるスキルは非常に便利です。このチュートリアルでは、**change SVG fill programmatically**し、**set SVG fill attribute**する短く実用的な例を通して、スクリプトから離れることなく作業を完了する方法を解説します。
@@ -227,7 +223,6 @@ for svg_file in svg_folder.glob("*.svg"):
 
 ![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用できる関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
@@ -235,8 +230,3 @@ for svg_file in svg_folder.glob("*.svg"):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

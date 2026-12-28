@@ -47,10 +47,6 @@ title: Jak načíst HTML pomocí Aspose.HTML v Pythonu
 url: /cs/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML pomocí Aspose.HTML v Pythonu
 
 Pokud potřebujete **jak načíst html** rychle a bezpečně v projektu Python, tento průvodce vám ukáže přesné kroky. Do konce dvou úvodních vět budete vědět, jak nastavit zpracování zdrojů, načíst soubor a připravit proces na další **HTML conversion** nebo úpravy.
@@ -266,17 +262,10 @@ V tomto tutoriálu jsme probrali **jak načíst html** pomocí **Aspose.HTML for
 * Experimentujte s různými hodnotami `max_handling_depth` pro vyvážení úplnosti a výkonu.  
 * Zkuste konverzi dokumentu do
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

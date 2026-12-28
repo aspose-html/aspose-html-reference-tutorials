@@ -27,10 +27,6 @@ title: 在 Python 中将 HTML 转换为 PNG – 完整的流式保存指南
 url: /zh/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中将 HTML 转换为 PNG – 完整流式保存指南
 
 是否曾想过 **如何在 Python 中将 HTML 转换为 PNG**，而不在磁盘上创建临时文件？在本教程中，我们将逐步演示使用 **流式保存** 功能 **将 HTML 转换为 PNG** 的完整步骤，让你能够 **快速、干净地将 PNG 写入文件**。无论是将大型报告页面转换为图像，还是为网页预览生成缩略图，这种技术都适用于任何大小的 HTML 文档。
@@ -218,8 +214,3 @@ file YOUR_DIRECTORY/huge-page.png
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

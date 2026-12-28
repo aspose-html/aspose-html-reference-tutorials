@@ -22,10 +22,6 @@ title: Převod HTML na PNG v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PNG – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **převést HTML na PNG**, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑dokonalé výsledky? Nejste v tom sami. Mnoho vývojářů bojuje s vykreslením webové stránky do obrázku, který vypadá přesně tak, jako v prohlížeči — zejména když externí zdroje jako fonty nebo reklamy mohou výstup narušit.
@@ -211,8 +207,3 @@ Dále můžete zkusit **vykreslit webovou stránku do obrázku** v jiných form�
 Šťastné programování a nebojte se experimentovat — někdy nejlepší výsledky přicházejí úpravou rozměrů sandboxu nebo nastavením DPI. Pokud narazíte na problémy, zanechte komentář níže; rád pomohu! 
 
 ![příklad převodu html na png](https://example.com/placeholder-image.png "výsledek převodu html na png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Come evidenziare HTML – Cerca testo e sostituisci con <mark>
 url: /it/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come evidenziare HTML – Cerca testo e sostituisci con `<mark>`
 
 Ti sei mai chiesto **come evidenziare HTML** quando una certa parola compare più volte? Forse stai creando un sito di documentazione, un motore di blog, o semplicemente devi enfatizzare il nome di un brand in una pagina statica. La buona notizia? È abbastanza semplice una volta che sai come cercare testo in HTML e avvolgere i risultati con un elemento `<mark>`.
@@ -193,8 +189,3 @@ Passi successivi? Prova a estendere lo script per:
 Queste varianti approfondiranno la tua comprensione sia dell'API Aspose.HTML sia dei pattern generali di elaborazione del testo.
 
 Se incontri difficoltà o hai idee per ulteriori miglioramenti, lascia un commento qui sotto. Buona evidenziazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

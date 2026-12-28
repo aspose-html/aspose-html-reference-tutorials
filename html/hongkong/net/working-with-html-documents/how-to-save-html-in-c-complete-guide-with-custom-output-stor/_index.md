@@ -51,10 +51,6 @@ title: 如何在 C# 中儲存 HTML – 完整指南與自訂輸出儲存
 url: /zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 HTML – 使用自訂輸出儲存的完整指南
 
 有沒有想過 **如何儲存 HTML** 從 C# 應用程式中，而不會產生零散的檔案或被鎖定的串流？你並不是唯一有此疑問的人。在許多專案中——例如電子郵件範本、即時報表產生，或小型 CMS——你需要將 HTML 字串或檔案轉換成乾淨、可攜帶的輸出。好消息是？Aspose.HTML 讓這一切變得輕鬆，搭配自訂的 `ResourceHandler`，即可完全掌控結果的儲存位置。
@@ -242,8 +238,3 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 - [如何在 C# 中儲存 HTML – 使用自訂 Resource Handler 的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何在 C# 中壓縮 HTML 為 Zip – 儲存 HTML 為 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

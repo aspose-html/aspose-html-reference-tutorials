@@ -30,10 +30,6 @@ title: Python에서 HTML을 PDF로 만들기 – 완전한 단계별 가이드
 url: /ko/python/general/create-pdf-from-html-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PDF로 만들기 – 완전 단계별 가이드
 
 파일 시스템을 건드리지 않고 **HTML에서 PDF 만들기**가 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 영수증을 이메일로 보내거나 웹 앱에 보고서를 삽입해야 할 때, HTML을 즉시 PDF로 변환하는 것은 유용한 트릭입니다.  
@@ -224,8 +220,3 @@ print(f"✅ PDF saved to {output_path}")
 - [Aspose.HTML을 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [HTML에서 PDF 만들기 – C# 단계별 가이드](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Převod HTML na Markdown v Pythonu – snadno extrahujte odkazy a odstavc
 url: /cs/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown v Pythonu – snadné získávání odkazů a odstavců
 
 Pokud potřebujete **convert HTML to Markdown** a zachovat jen užitečné části, tento průvodce vám ukáže, jak to provést pomocí několika řádků Pythonu. Ať už scrapujete blogové příspěvky, archivujete dokumentaci nebo čistíte těla e‑mailů, naučíte se spolehlivý způsob, jak extract links from HTML a save HTML as Markdown.
@@ -259,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Jak nastavit offset při převodu HTML na Markdown v Javě](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

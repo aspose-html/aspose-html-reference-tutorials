@@ -25,10 +25,6 @@ title: जावा में जावास्क्रिप्ट निष�
 url: /hi/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में JavaScript निष्पादित करें – HTML से JS चलाएँ
 
 क्या आपने कभी सोचा है कि **Java में JavaScript निष्पादित** कैसे किया जाए बिना ब्राउज़र खोले? आप अकेले नहीं हैं। कई डेवलपर्स को एक छोटा स्क्रिप्ट चलाने की आवश्यकता होती है जो एक HTML फ़ाइल के भीतर रहता है—शायद किसी मान की गणना करने के लिए, डेटा को मान्य करने के लिए, या बस एक वेरिएबल को अपने Java लॉजिक में ले जाने के लिए।
@@ -254,8 +250,3 @@ Expression result: 134.0
 - इस तकनीक को Selenium के साथ मिलाकर हेडलेस UI टेस्टिंग करना जहाँ आपको गणना किए गए मानों को निरीक्षण करना हो।  
 
 इसे आज़माएँ, स्निपेट्स को समायोजित करें, और JavaScript इंजन को भारी काम करने दें जबकि आपका Java कोड साफ़ और टाइप‑सेफ़ बना रहे। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

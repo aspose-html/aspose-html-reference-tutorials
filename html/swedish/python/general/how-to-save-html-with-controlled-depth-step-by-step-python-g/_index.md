@@ -27,10 +27,6 @@ title: Hur man sparar HTML med kontrollerad djup – Steg‑för‑steg Python�
 url: /sv/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du HTML med kontrollerad djup – Steg‑för‑steg Python‑guide
 
 Att spara html kan kännas knepigt när du hanterar massiva sidor som laddar in dussintals bilder, skript och stilmallar. I den här handledningen går vi igenom hur du laddar ett HTML‑dokument, konfigurerar resurshantering och **hur du begränsar djupet** så att processen aldrig spårar ur i oändlig rekursion.
@@ -233,17 +229,10 @@ Känn dig fri att justera skriptet, lägga till loggning eller paketera det i et
 
 Happy coding!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: How to configure HTML resource handling in Python and load an HTML docume
 url: /zh-hant/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中配置 HTML 資源處理並載入 HTML 文件
 
 如果您在 Python 中處理 HTML 檔案時需要 **configure HTML resource handling**，本指南將逐步說明。您還將學習使用 Aspose.HTML for Python 的最佳 **load HTML document python** 方法，從而安全且高效地處理巢狀資源。
@@ -189,8 +185,3 @@ python configure_html_resource_handling_example.py
 - [如何渲染 HTML – 完整指南與自訂資源處理器](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [使用 Aspose.HTML 建立 HTML 文件 – 步驟指南](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [從字串建立 HTML（C#） – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

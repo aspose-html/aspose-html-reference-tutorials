@@ -49,10 +49,6 @@ title: 워드에서 PNG로 변환할 때 이미지 가로·세로 크기 설정 
 url: /ko/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PNG로 변환할 때 이미지 너비와 높이 설정 – 완전 가이드
 
 Word를 PNG로 **변환**하면서 **이미지 너비와 높이 설정** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 기본 내보내기가 흐릿한 이미지나 잘못된 크기를 제공할 때 많은 개발자들이 난관에 부딪히고, 실제로 작동하는 해결책을 찾기 위해 몇 시간을 소비합니다.
@@ -265,8 +261,3 @@ namespace WordToPngDemo
 - [DOCX를 PNG/JPG로 변환할 때 안티앨리어싱 활성화 방법](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [docx를 png로 변환 – zip 아카이브 생성 C# 튜토리얼](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

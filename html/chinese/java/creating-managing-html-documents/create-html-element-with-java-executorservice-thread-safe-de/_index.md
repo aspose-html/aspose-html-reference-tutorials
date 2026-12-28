@@ -20,10 +20,6 @@ title: 使用 Java ExecutorService 创建 HTML 元素 – 线程安全演示
 url: /zh/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java ExecutorService 创建 HTML 元素 – 线程安全示例
 
 是否曾需要在多个线程同时处理同一文档时从 Java **create HTML element**？当涉及 DOM 操作的线程安全时，你并不是唯一感到困惑的人。好消息是 Aspose.HTML 库为你处理繁重的工作，让你专注于逻辑，而无需担心竞争条件。
@@ -195,8 +191,3 @@ public class ThreadSafeDemo {
 准备好下一步了吗？尝试将段落替换为更复杂的结构（例如包含嵌套 `<span>` 的 `<div>`），或使用更大的线程池实验性能扩展。你也可以将此模式集成到实时修改模板的 Web 服务中——只需记得控制线程池大小。
 
 如果你觉得本教程有帮助，请点赞、分享给团队成员，或留下评论分享你的变体。祝编码愉快，享受构建线程安全 HTML 生成器的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

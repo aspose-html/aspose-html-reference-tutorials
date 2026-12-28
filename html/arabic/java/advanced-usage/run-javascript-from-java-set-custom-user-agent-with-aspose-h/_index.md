@@ -22,10 +22,6 @@ title: تشغيل JavaScript من Java – تعيين وكيل مستخدم مخ
 url: /ar/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل جافا سكريبت من جافا – تعيين وكيل مستخدم مخصص باستخدام Aspose.HTML
 
 هل احتجت يومًا إلى **تشغيل جافا سكريبت من جافا** مع التظاهر بأنك متصفح حقيقي؟ ربما تقوم بجمع بيانات من موقع يحظر الوكلاء غير المعروفين، أو تريد ببساطة اختبار سكريبت دون فتح Chrome. في هذا الدرس سنوضح لك بالضبط كيفية القيام بذلك، وسنغطي أيضًا **كيفية تعيين وكيل المستخدم** بحيث يعتقد الخادم البعيد أنه يتعامل مع متصفح سطح مكتب عادي.
@@ -256,8 +252,3 @@ public class JsEngineFullDemo {
 ## ## الخلاصة
 
 لقد استعرضنا مثالًا كاملًا قابلًا للتنفيذ يوضح لك كيفية **تشغيل جافا سكريبت من جافا**، وتعيين وكيل مستخدم مخصص، وتكوين **إعدادات النافذة** بالكامل لمحاكاة سلوك **المتصفح في جافا**. النهج خفيف الوزن
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

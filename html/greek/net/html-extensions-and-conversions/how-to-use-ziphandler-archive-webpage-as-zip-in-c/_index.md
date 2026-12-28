@@ -56,10 +56,6 @@ title: Πώς να χρησιμοποιήσετε το ZipHandler – Αρχει
 url: /el/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το ZipHandler – Αρχειοθέτηση Ιστοσελίδας ως ZIP σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το ZipHandler** για να αποθηκεύσετε μια ολόκληρη ιστοσελίδα σε ένα κομψό αρχείο ZIP; Δεν είστε οι μόνοι. Είτε δημιουργείτε ένα εργαλείο αντιγράφων ασφαλείας, μια υπηρεσία προσωρινής αποθήκευσης περιεχομένου, είτε απλώς χρειάζεστε έναν γρήγορο τρόπο για να κατεβάσετε μια σελίδα για ανάγνωση εκτός σύνδεσης, η εξοικείωση με αυτό το μοτίβο μπορεί να σας εξοικονομήσει ώρες χειροκίνητης εργασίας.
@@ -244,8 +240,3 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 - [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

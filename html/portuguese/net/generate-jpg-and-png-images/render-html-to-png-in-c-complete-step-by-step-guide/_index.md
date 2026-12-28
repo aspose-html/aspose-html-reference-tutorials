@@ -24,10 +24,6 @@ title: Renderizar HTML para PNG em C# – Guia Completo Passo a Passo
 url: /pt/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML para PNG em C# – Guia Completo Passo a Passo
 
 Já precisou **renderizar HTML para PNG** mas não tinha certeza de qual biblioteca escolher? Você não está sozinho — muitos desenvolvedores enfrentam esse obstáculo quando querem gerar miniaturas, pré‑visualizações de e‑mail ou PDFs a partir de uma página web ao vivo. A boa notícia? Com Aspose.HTML você pode converter uma página web em uma imagem em apenas algumas linhas, e ainda obtém controle detalhado sobre a cor de fundo, dimensões da imagem e renderização de texto.
@@ -181,8 +177,3 @@ Agora você tem uma receita sólida e pronta para produção para **renderizar H
 Experimente: ajuste as dimensões, teste uma URL diferente ou gere um JPEG em vez disso. O mesmo padrão funciona para PDFs, SVGs ou até TIFFs de múltiplas páginas — basta trocar a classe do renderizador.
 
 Se encontrar algum problema ou quiser explorar cenários avançados como execução de JavaScript sem interface, consulte a documentação oficial da Aspose ou deixe um comentário abaixo. Boa renderização!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

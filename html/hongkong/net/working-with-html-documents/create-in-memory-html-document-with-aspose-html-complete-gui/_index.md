@@ -64,10 +64,6 @@ title: 使用 Aspose.HTML 建立記憶體內 HTML 文件 – 完整指南
 url: /zh-hant/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 建立記憶體內 HTML 文件 – 完整指南
 
 有沒有曾經需要**在記憶體中建立 HTML 文件**，卻不想在磁碟上留下暫存檔？你並不孤單。無論你是在打造電郵範本引擎、PDF 轉換器，或是無頭瀏覽器，純粹在記憶體中處理 HTML 都能讓流程更快、更整潔。本指南將逐步說明如何使用 Aspose.HTML for .NET **在記憶體中建立 HTML 文件**，以及**將 HTML 轉換為串流**，讓你直接將結果傳入其他 API——無需檔案 I/O。
@@ -200,8 +196,6 @@ By checking `resource.Type` you can decide to return a `MemoryStream` for HTML b
 
 Below is a self‑contained program you can copy‑paste into a console app. It creates an in‑memory HTML document, converts it to a stream, and prints the result to the console.
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -209,8 +203,3 @@ The following tutorials cover closely related topics that build on the technique
 - [在 .NET 中使用 Aspose.HTML 的記憶體串流提供者](/html/english/net/advanced-features/memory-stream-provider/)
 - [在 .NET 中使用 Aspose.HTML 建立串流提供者](/html/english/net/advanced-features/create-stream-provider/)
 - [建立帶樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

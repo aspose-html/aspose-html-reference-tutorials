@@ -19,10 +19,6 @@ title: HTML を ZIP に保存 – 完全 C# チュートリアル
 url: /ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP として保存 – 完全 C# チュートリアル
 
 サードパーティツールを使わずに **HTML を ZIP として保存** したいと思ったことはありませんか？ 同じ悩みを抱える開発者は多いです。画像、CSS、スクリプトを含む完全なウェブページをアーカイブして、配布したり、保存したり、後で解析したりしたいことがよくあります。朗報です！ Aspose.HTML を使えばプログラムで実現でき、その鍵となるのが **カスタムリソースハンドラ** で、取得した各アセットを直接 ZIP エントリに書き込むことができます。
@@ -212,8 +208,3 @@ using (var zip = ZipFile.OpenRead(zipPath))
 次のステップは、`FileStream` を `MemoryStream` に置き換えて ASP.NET Core API エンドポイントから直接 ZIP を返すことです。また、抽出した CSS をミニファイしてからアーカイブに保存するなど、ポストプロセッシングにも挑戦してみてください。可能性はほぼ無限で、基本コンセプトは変わりません：Aspose.HTML に取得させ、ハンドラに書き込ませるだけです。
 
 問題が発生したらコンソール出力の警告を確認し、上記のヒントを活用してください。アーカイブ作業、楽しんでください！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

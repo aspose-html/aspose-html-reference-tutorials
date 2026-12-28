@@ -25,10 +25,6 @@ title: Java'da CSS Nasıl Okunur – Mobil Ekranı Simüle Et ve Medya Sorgular�
 url: /tr/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da CSS Nasıl Okunur – Mobil Ekranı Simüle Et & Media Query’leri Test Et
 
 Canlı bir HTML belgesinden **CSS nasıl okunur** diye hiç merak ettiniz mi, sanki bir telefondasınız gibi? Belki duyarlı bir hero banner’ı ayarlıyorsunuz ve bir media query’nin ürettiği arka plan rengini doğrulamanız gerekiyor. Bu öğreticide, **mobil ekranı simüle etmenizi**, **cihaz piksel oranını ayarlamanızı**, **eleman stilini almanızı** ve **media query’leri test etmenizi** sağlayan, Aspose HTML for Java ile tam, çalıştırılabilir bir çözüm göstereceğiz.
@@ -203,8 +199,3 @@ Artık **CSS nasıl okunur** sorusuna, **mobil ekranı simüle ederek**, **cihaz
 Bir sonraki adıma hazır mısınız? Diğer hesaplanmış özellikleri (font size, margin vb.) çıkarın, bir dizi seçici üzerinde döngü kurun veya bu mantığı bir JUnit test paketine gömün. Aynı desen, doğrulamanız gereken herhangi bir duyarlı bileşen için çalışır.
 
 İyi kodlamalar, ve media query’leriniz daima istediğiniz gibi davransın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

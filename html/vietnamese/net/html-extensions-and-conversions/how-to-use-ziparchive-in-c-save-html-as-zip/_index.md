@@ -22,10 +22,6 @@ title: Cách sử dụng ZipArchive trong C# – Lưu HTML dưới dạng ZIP
 url: /vi/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng ZipArchive trong C# – Lưu HTML dưới dạng ZIP
 
 Bạn đã bao giờ thắc mắc làm thế nào để sử dụng ZipArchive trong C# khi cần đóng gói một trang HTML cùng với hình ảnh, CSS và phông chữ chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản web‑to‑desktop, cách dễ nhất để di chuyển một trang hoàn chỉnh là nén mọi thứ vào một file ZIP.  
@@ -247,8 +243,3 @@ Chúng ta vừa trình bày **cách sử dụng ZipArchive** để **lưu HTML d
 Bây giờ bạn có thể tích hợp mẫu này vào các công cụ xuất web‑to‑desktop, trình tạo tài liệu offline, hoặc bất kỳ kịch bản nào cần đóng gói một trang HTML cùng các tài nguyên của nó.  
 
 Muốn tiến xa hơn? Hãy thử nén nhiều trang HTML vào một archive duy nhất, hoặc thêm một file manifest liệt kê tất cả các entry. Bạn cũng có thể khám phá việc mã hoá...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

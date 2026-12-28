@@ -21,10 +21,6 @@ title: 使用 Java 解析 HTML：提取 CSS 屬性並取得字型大小
 url: /zh-hant/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 解析 HTML – 完整指南：提取 CSS 屬性與取得字體大小
 
 有沒有想過如何 **parse HTML with Java** 並取得元素的精確樣式？你並不是唯一有此疑問的人。許多開發者在需要直接從標記中讀取段落的顏色或字體大小時會卡關，尤其是當頁面使用外部樣式表或內聯規則時。
@@ -245,8 +241,3 @@ A: 每個 `HtmlDocument` 實例都是獨立的，只要不在多執行緒間共�
 ## 結論
 
 我們已示範一個完整且可執行的範例，說明如何 **parse HTML with Java**，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

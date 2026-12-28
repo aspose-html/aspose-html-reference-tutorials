@@ -25,10 +25,6 @@ title: Gyermek elem hozzáadása a Java DOM-hoz – Teljes Aspose.HTML útmutat�
 url: /hu/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet gyermekelemet hozzáfűzni a Java DOM-hoz – Teljes Aspose.HTML útmutató
 
 Gondolkodtál már azon, **hogyan lehet gyermekelemet hozzáfűzni** egy HTML dokumentumhoz Java‑val? Talán egy statikus oldalt néztél, és azt gondoltad: „Szükségem van egy friss `<div>`‑re anélkül, hogy újraírnám az egész fájlt.” Nem vagy egyedül. Ebben az útmutatóban egy valós példán keresztül mutatjuk be, hogyan **adunk hozzá div elemet**, módosítjuk a tartalmát **set inner html**‑lel, **set element class**‑ot adunk neki, és még **remove element by id**‑t is végrehajtunk, ha már nincs rá szükség.
@@ -207,8 +203,3 @@ Ha mélyebb DOM‑trükkök érdekelnek – például szülők bejárása, e
 ---
 
 Boldog kódolást! Ha elakadsz, nyugodtan hagyj megjegyzést, vagy oszd meg, hogyan testre szabtad a példát a saját projektjeidhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

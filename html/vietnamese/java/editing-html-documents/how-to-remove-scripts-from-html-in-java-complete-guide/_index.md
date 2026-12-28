@@ -23,10 +23,6 @@ title: Cách loại bỏ script khỏi HTML trong Java – Hướng dẫn đầy
 url: /vi/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xóa Script khỏi HTML trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xóa script** khỏi một trang mà bạn vừa lấy về chưa? Có thể bạn đang thu thập dữ liệu cho một trình tổng hợp tin tức, hoặc bạn cần một bản sao sạch của một trang web để phân tích ngoại tuyến. Tin tốt là với vài dòng Java và thư viện Aspose.HTML, bạn có thể loại bỏ JavaScript khỏi HTML, tải HTML từ một URL, và duyệt qua mọi nút trong một NodeList mà không làm hỏng cấu trúc tài liệu.
@@ -177,8 +173,3 @@ Chúng ta đã trình bày **cách xóa script** khỏi tài liệu HTML bằng 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử mở rộng ví dụ để xóa các trình xử lý sự kiện nội tuyến, hoặc kết hợp nó với danh sách trắng các thẻ được phép để thực hiện việc làm sạch HTML toàn diện. Không giới hạn gì cả, và giờ bạn đã có nền tảng vững chắc để xây dựng.
 
 Chúc lập trình vui vẻ, và hy vọng HTML của bạn luôn không có script!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

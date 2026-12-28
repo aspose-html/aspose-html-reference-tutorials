@@ -63,10 +63,6 @@ title: 在 C# 中加载 HTML 字符串——完整指南及自定义处理程序
 url: /zh/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加载 HTML 字符串 – 使用自定义处理程序的完整指南
 
 如果您需要在 C# 应用程序中 **加载 html 字符串**，本教程将准确展示如何操作以及如何 **创建自定义处理程序** 来进行资源管理。您还将学习 **如何使用自定义资源处理** 来 **保存 htmldocument**，从而使每个图像、CSS 文件或脚本都写入您指定的位置。
@@ -322,8 +318,3 @@ Console.WriteLine(resultHtml);
 - [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

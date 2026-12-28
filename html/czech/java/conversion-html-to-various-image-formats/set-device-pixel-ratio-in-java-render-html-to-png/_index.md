@@ -22,10 +22,6 @@ title: Nastavit poměr pixelů zařízení v Javě – renderovat HTML do PNG
 url: /cs/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nastavení poměru pixelů zařízení v Javě – Renderování HTML do PNG
 
 Už jste někdy potřebovali **set device pixel ratio** při generování snímku webové stránky v Javě? Možná vytváříte službu pro náhledy na mobilních zařízeních, nebo jen chcete ostrý miniaturu, která vypadá správně na Retina displeji. Ať už je to jakkoli, jste na správném místě. V tomto tutoriálu projdeme celý proces **html to png conversion** a ukážeme vám přesně, jak **save webpage as png** pomocí knihovny Aspose.HTML.
@@ -204,8 +200,3 @@ Nyní máte pevné pochopení, jak **set device pixel ratio** v Javě, provést 
 Jste připraveni na další krok? Zkuste vyměnit URL za dynamickou stránku, experimentujte s různými hodnotami `devicePixelRatio`, nebo integrujte tento úryvek do Spring Boot endpointu, který vrací PNG na požádání. Možnosti jsou neomezené a s pevnými základy vám rozšíření tohoto řešení půjde jako po másle.
 
 Šťastné kódování a neváhejte zanechat komentář
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

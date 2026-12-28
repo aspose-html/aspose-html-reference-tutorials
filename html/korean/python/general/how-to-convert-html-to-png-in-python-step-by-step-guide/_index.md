@@ -52,10 +52,6 @@ title: Python에서 HTML을 PNG로 변환하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-convert-html-to-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PNG로 변환 – 완전 프로그래밍 가이드
 
 HTML을 **PNG로 변환**해야 한다면, 이 가이드는 순수 Python만으로 신뢰할 수 있는 방법을 보여줍니다. 정적 보고서를 내보내거나, 갤러리용 썸네일을 생성하거나, 테스트용 스크린샷을 자동화하든, 몇 분 안에 실행 가능한 완전한 솔루션을 얻을 수 있습니다.
@@ -292,7 +288,6 @@ PNG가 이러한 검사를 통과하면 PDF 생성, 이메일 첨부, 머신러�
 
 코딩을 즐기시고, 픽셀‑정확한 스크린샷을 마음껏 활용하세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 확장하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 제공해 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -300,8 +295,3 @@ PNG가 이러한 검사를 통과하면 PDF 생성, 이메일 첨부, 머신러�
 - [Convert HTML to PNG – Complete Python Guide](/html/english/python/general/convert-html-to-png-complete-python-guide/)
 - [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: HTML szerkesztése – Oldalfejléc módosítása és cím frissítése
 url: /hu/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a HTML‑t – Fejléc módosítása és cím frissítése
 
 Gondolkodtál már azon, **hogyan szerkesszük a HTML‑t** anélkül, hogy egy nehézkes szerkesztőt nyitnál meg? Lehet, hogy programozottan kell módosítanod az oldal fejlécét, frissítened a HTML‑címkét, vagy egyszerűen csak egy szövegrészt kell kicserélned tucatnyi fájlban. A jó hír? Néhány Python‑sor megteszi helyetted, és pontosan láthatod, **hogyan szerkesszük a HTML‑t** egy megbízható és könnyen karbantartható módon.
@@ -287,7 +283,6 @@ Próbáld ki, finomítsd a paramétereket, és hagyd, hogy az automatizálás v�
 
 ![Ábra, amely bemutatja a HTML‑szerkesztés munkafolyamatát – hogyan szerkesszük a HTML‑t betöltéssel, elem azonosítóval történő kereséssel, fejléc módosításával, cím frissítésével és mentésével](workflow-diagram.png "HTML‑szerkesztés munkafolyamat diagramja
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
@@ -295,8 +290,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan szerkesszük a HTML‑dokumentum fát Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hogyan szerkesszük a HTML‑t Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS‑t HTML‑dokumentumokhoz Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Lấy tiêu đề HTML bằng Java – Render trang trong Sandbox với �
 url: /vi/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Tiêu Đề HTML Java – Render Trang trong Sandbox với Độ Rộng Màn Hình
 
 Bạn đã bao giờ cần **lấy tiêu đề HTML java** nhưng không chắc cách tránh các bất ngờ mạng hoặc render không nhất quán? Bạn không đơn độc. Trong nhiều dự án tự động hoá, tiêu đề trang là dữ liệu đầu tiên bạn tìm kiếm, nhưng việc lấy nó một cách đáng tin cậy có thể gây đau đầu—đặc biệt khi trang phụ thuộc vào kích thước viewport cụ thể.  
@@ -171,8 +167,3 @@ Chúng ta đã chỉ cho bạn cách **lấy tiêu đề HTML java** một cách
 Hãy thử chạy, thay đổi kích thước màn hình, và quan sát cách tiêu đề thay đổi qua các breakpoint. Khi đã quen, mở rộng mẫu này để thu thập meta description, thẻ Open Graph, hoặc thậm chí toàn bộ fragment DOM. Chúc lập trình vui vẻ, và mong tiêu đề của bạn luôn chính xác! 
 
 ![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

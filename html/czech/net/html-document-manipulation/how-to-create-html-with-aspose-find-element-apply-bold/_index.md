@@ -21,10 +21,6 @@ title: Jak vytvořit HTML s Aspose – najít prvek, použít tučné písmo
 url: /cs/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit HTML pomocí Aspose – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **jak vytvořit html** pomocí knihovny, která se postará o špinavé detaily za vás? Nejste sami. V tomto tutoriálu si projdeme, jak najít prvek podle id a **jak použít tučné** formátování pomocí Aspose.HTML pro .NET API, abyste mohli generovat čisté, stylované stránky bez zápasu s řetězcovým spojováním.
@@ -174,8 +170,3 @@ Probrali jsme **jak vytvořit html** s Aspose od nuly, ukázali **jak najít ele
 Neváhejte experimentovat – zaměňte text, změňte styl nebo řetězte více `Style` vlastností. API Aspose.HTML je navrženo tak, aby bylo intuitivní, a s vzory v tomto průvodci jste připraveni generovat sofistikované HTML programově.
 
 Máte otázky ohledně **jak používat aspose** pro pokročilejší scénáře? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Создать фиксированный пул потоков для п
 url: /ru/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание фиксированного пула потоков для параллельного преобразования HTML в PDF
 
 Когда‑нибудь задумывались, как **create fixed thread pool**, который может *convert HTML to PDF* без перегрузки процессора? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда нужно быстро **process multiple files**. Хорошая новость в том, что `ExecutorService` в Java делает это проще простого, особенно в сочетании с Aspose.HTML. В этом руководстве мы пройдёмся по настройке фиксированного пула потоков, загрузке каждого HTML‑файла, **add paragraph HTML** для пометки обработки и, наконец, **save HTML as PDF**. К концу у вас будет полностью готовый к продакшн пример, который можно вставить в любой Java‑проект.
@@ -205,8 +201,3 @@ public class ParallelConversion {
 Готовы к следующему шагу? Попробуйте добавить CSS‑таблицу стилей перед конвертацией или поэкспериментировать с различными стратегиями пулов потоков, например `ForkJoinPool`. Основа, которую вы создали, будет полезна для любой пакетной обработки, требующей быстрой обработки HTML‑документов.
 
 Если этот гид оказался полезным, поставьте звёздочку, поделитесь им с коллегами или оставьте комментарий со своими улучшениями. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: บันทึก HTML เป็น ZIP ใน C# – คู่มือ
 url: /th/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ใน C# – คู่มือเต็มสำหรับการจัดเก็บแบบกำหนดเอง
 
 ต้องการ **บันทึก HTML เป็น ZIP** ในแอปพลิเคชัน .NET หรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องต่อสู้กับปัญหานี้ ในบทแนะนำนี้เราจะอธิบายขั้นตอนการ **บันทึก HTML เป็น ZIP** อย่างละเอียดโดยการสร้างคลาสจัดเก็บแบบกำหนดเองขนาดเล็ก เชื่อมต่อกับ pipeline HTML‑to‑ZIP และใช้ `MemoryStream` สำหรับการจัดการในหน่วยความจำ
@@ -281,8 +277,3 @@ class Program
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

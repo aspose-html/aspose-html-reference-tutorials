@@ -23,10 +23,6 @@ title: Java에서 JavaScript 실행 – HTML에서 JS 실행
 url: /ko/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 – HTML에서 JS 실행
 
 브라우저를 띄우지 않고 **Java에서 JavaScript를 실행**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 파일 안에 있는 작은 스크립트를 실행해야 합니다—값을 계산하거나, 데이터를 검증하거나, 단순히 변수를 Java 로직으로 가져오기 위해서 말이죠.  
@@ -252,8 +248,3 @@ Expression result: 134.0
 - 이 기법을 Selenium과 결합해 계산된 값을 검사해야 하는 헤드리스 UI 테스트 수행하기.
 
 한 번 실행해 보고, 스니펫을 조정해 보세요. JavaScript 엔진이 무거운 작업을 담당하고 Java 코드는 깔끔하고 타입‑안전하게 유지됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Lưu HTML thành ZIP trong C# – Ví dụ hoàn chỉnh trong bộ nhớ
 url: /vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML thành ZIP trong C# – Ví dụ Toàn bộ trong Bộ nhớ
 
 Bạn đã bao giờ cần **save HTML to ZIP** nhưng không chắc làm sao để giữ mọi thứ trong bộ nhớ? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải khó khăn này khi muốn gói một trang HTML được tạo ra cùng với các tài nguyên của nó mà không chạm tới đĩa cho đến thời điểm cuối cùng.  
@@ -254,8 +250,3 @@ Chúc lập trình vui vẻ, và mong các archive của bạn luôn zip‑tasti
 ![Sơ đồ mô tả quy trình lưu HTML thành ZIP trong bộ nhớ](placeholder-image.png){alt="sơ đồ lưu html thành zip"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Aspose.HTML for Python के साथ HTML संसाधन गहर
 url: /hi/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python के साथ HTML रिसोर्स डेप्थ को सीमित करें – पूर्ण गाइड
 
 क्या आपने कभी **HTML रिसोर्स डेप्थ को सीमित** करने के बारे में सोचा है जब आप Python में वेब पेज को कनवर्ट या प्रोसेस कर रहे हों? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि बाहरी एसेट्स जैसे इमेज, स्क्रिप्ट या स्टाइल्स बहुत अधिक लेवल तक फॉलो हो जाते हैं, जिससे बिल्ड धीमा हो जाता है और आउटपुट बॉल्ड हो जाता है।  
@@ -249,8 +245,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

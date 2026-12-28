@@ -19,10 +19,6 @@ title: C#'ta HTML'yi ZIP'e Dönüştür – Tam Adım Adım Kılavuz
 url: /tr/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP'e Dönüştürme C#'ta – Tam Adım‑Adım Kılavuz
 
 HTML'yi ZIP'e **convert HTML to ZIP** yapmanız gerektiğinde ama hangi API'yi kullanmanız gerektiğinden emin olmadığınız oldu mu? Tek başınıza değilsiniz—birçok geliştirici, bir web sayfasını resimleri, CSS'i ve betikleriyle tek bir indirilebilir paket olarak göndermeye çalıştığında bu engelle karşılaşıyor.  
@@ -278,8 +274,3 @@ Aspose.HTML kullanarak **convert HTML to ZIP** yapmak için gereken her şeyi el
 Bir sonraki meydan okumaya hazır mısınız? `ZipOutputStorage`'ı doğrudan bir HTTP yanıtına yazan özel bir `Stream` ile değiştirin ya da son arşivi küçültmek için görselleri anında sıkıştırmayı deneyin. Bu genişletmeler, daha zorlu senaryolarda **create ZIP from HTML** yapmanızı sağlayacak.
 
 Sorularınız mı var ya da bu deseni nasıl uyarladığınızı paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

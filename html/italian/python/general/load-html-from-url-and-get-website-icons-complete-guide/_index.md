@@ -31,10 +31,6 @@ title: Carica HTML da URL e ottieni le icone del sito web – Guida completa
 url: /it/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica HTML da URL e Ottieni le Icone del Sito – Guida Completa
 
 Ti è mai capitato di **caricare HTML da URL** solo per estrarre il piccolo logo di un sito? Non sei l'unico. Che tu stia costruendo un gestore di segnalibri, una dashboard SEO o semplicemente un progetto personale, ottenere le icone dei siti è un piccolo ma fondamentale tassello del puzzle.
@@ -204,8 +200,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Carica documenti HTML da file in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Carica documenti HTML da stream con Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Gestisci gli eventi di caricamento del documento in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

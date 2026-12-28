@@ -47,10 +47,6 @@ title: إنشاء ملف PDF من HTML في بايثون باستخدام Aspose
 url: /ar/python/general/create-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **إنشاء PDF من HTML** في مشروع بايثون، فإن هذا الدليل يمرّ بك عبر العملية بالكامل. سواءً كنت تُولّد فواتير، تقارير، أو وثائق ثابتة، ستشاهد حلاً جاهزًا للإنتاج يحول ملف HTML إلى ملف PDF ببضع أسطر من الشيفرة فقط.
@@ -250,8 +246,6 @@ Converter.convert(html_doc, "output.pdf")
 
 فيما يلي نسخة مختصرة يمكنك نسخها ولصقها في ملف واحد. تتضمن معالجة الرخصة، إعداد base‑URL، وإعدادات PDF مخصّصة — جميع المكوّنات التي تحتاجها لحل **html to pdf python** قوي.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -259,8 +253,3 @@ Converter.convert(html_doc, "output.pdf")
 - [إنشاء PDF من HTML في جافا – دليل خطوة بخطوة كامل](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [إنشاء PDF من HTML – دليل خطوة بخطوة لـ C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PDF في جافا – باستخدام Aspose.HTML للجافا](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

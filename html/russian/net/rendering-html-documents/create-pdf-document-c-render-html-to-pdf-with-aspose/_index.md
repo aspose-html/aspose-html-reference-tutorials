@@ -23,10 +23,6 @@ title: Создание PDF‑документа C# – Преобразован
 url: /ru/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа C# – Преобразование HTML в PDF с помощью Aspose
 
 Когда‑нибудь вам нужно было **create PDF document C#** из динамической строки HTML и вы задавались вопросом, почему текст выглядит размытым в Linux? Вы не одиноки в этом. Хорошая новость в том, что Aspose HTML упрощает **render HTML to PDF**, и с парой дополнительных опций вы можете получить кристально‑четкие глифы даже на безголовых серверах.
@@ -220,8 +216,3 @@ return File(pdfBytes, "application/pdf", "report.pdf");
 - Объедините эту конверсию с очередью фоновых задач (например, Hangfire) для генерации PDF по запросу.
 
 Счастливого кодинга, и пусть ваши PDF всегда остаются чёткими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

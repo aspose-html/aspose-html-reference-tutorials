@@ -37,10 +37,6 @@ title: 'Java XPath tutorial: εξαγωγή του src της εικόνας α�
 url: /el/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath tutorial – εξαγωγή του src της εικόνας από αρχείο HTML
 
 Αν χρειάζεστε ένα **java xpath tutorial**, αυτός ο οδηγός σας δείχνει πώς να διαβάσετε ένα αρχείο HTML, να φορτώσετε το έγγραφο HTML και να εξάγετε το χαρακτηριστικό `src` κάθε εικόνας χρησιμοποιώντας XPath. Θα δείτε ένα πλήρες, έτοιμο για μεταγλώττιση πρόγραμμα και θα κατανοήσετε γιατί κάθε βήμα είναι σημαντικό.
@@ -206,8 +202,3 @@ public class XPathQuery {
 - [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Επανάληψη NodeList Java – Ανάγνωση HTML & Λήψη src εικόνας](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Πώς να χρησιμοποιήσετε XPath σε Java – Ανάγνωση HTML και εξαγωγή κειμένου](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

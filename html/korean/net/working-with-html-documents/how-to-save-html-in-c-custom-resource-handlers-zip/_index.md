@@ -23,10 +23,6 @@ title: C#에서 HTML 저장하기 – 사용자 정의 리소스 핸들러 및 Z
 url: /ko/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 저장하기 – 사용자 정의 리소스 핸들러 및 ZIP
 
 파일 시스템을 건드리지 않고 C#에서 **HTML을 저장하는 방법**을 궁금해 본 적 있나요? 이메일 템플릿용 마크업이 필요하거나 브라우저로 바로 스트리밍하고 싶을 수도 있습니다. 어느 쪽이든 문제는 동일합니다: `HTMLDocument` 객체는 있지만 출력이 어디로 가야 할지 모릅니다.
@@ -285,8 +281,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## Conclusion
 
 이제 **C#에서 HTML을 저장하는 방법**을 사용자 정의 `MemoryResourceHandler`로 이해했으며, `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

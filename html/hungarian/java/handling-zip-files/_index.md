@@ -41,10 +41,6 @@ url: /hu/java/handling-zip-files/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsunk el fájlokat a zipből az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -123,15 +119,8 @@ A: A művelet memóriában történik, és csak a módosított részeket írja v
 **Tesztelve ezzel:** Aspose.HTML for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [ZIP Archive Message Handler az Aspose.HTML for Java-ban](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [ZIP bejegyzés olvasása Java – ZIP Handler az Aspose.HTML-ben](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [ZIP konvertálása PDF-re az Aspose.HTML for Java segítségével](/html/java/message-handling-networking/zip-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

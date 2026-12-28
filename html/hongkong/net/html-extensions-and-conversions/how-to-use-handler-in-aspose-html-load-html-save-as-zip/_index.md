@@ -20,10 +20,6 @@ title: 如何在 Aspose.HTML 中使用 handler – 載入 HTML，另存為 ZIP
 url: /zh-hant/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML 中使用處理程式 – 載入 HTML，儲存為 ZIP
 
 有沒有想過在將網頁拉入 .NET 應用程式時 **如何使用處理程式**？也許你已嘗試 `HtmlDocument.Open` 並取得了 HTML，但圖片、CSS 與字型卻消失不見。這是常見的問題——資源會遺失，除非你告訴 Aspose.HTML 該如何處理它們。  
@@ -177,8 +173,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **探索其他 Aspose.HTML 功能：** PDF 轉換、DOM 操作或無頭渲染。
 
 對特定使用情境有疑問——例如需要保留 JavaScript 或處理需要驗證的頁面？歡迎在下方留言，我會進一步說明。祝 coding 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

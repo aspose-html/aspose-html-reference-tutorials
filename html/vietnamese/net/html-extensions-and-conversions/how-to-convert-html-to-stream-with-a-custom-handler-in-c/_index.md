@@ -59,10 +59,6 @@ title: Cách chuyển đổi HTML thành luồng với trình xử lý tùy ch�
 url: /vi/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML thành stream với bộ xử lý tùy chỉnh trong C#
 
 Nếu bạn cần **convert HTML to stream** trong một ứng dụng .NET, hướng dẫn này cung cấp một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy tại sao một *custom resource handler* là cách được khuyến nghị để nắm bắt đầu ra HTML được tạo ra trực tiếp vào một `MemoryStream`, và bạn sẽ nhận được đoạn mã chính xác mà bạn có thể dán vào dự án của mình ngay hôm nay.
@@ -290,8 +286,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn lưu vào Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Lưu HTML vào Stream trong C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [Cách lưu HTML trong C# với Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

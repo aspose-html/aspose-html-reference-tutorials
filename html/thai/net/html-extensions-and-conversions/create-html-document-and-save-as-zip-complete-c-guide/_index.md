@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML และบันทึกเป�
 url: /th/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร html และบันทึกเป็น zip – คู่มือ C# ฉบับเต็ม
 
 เคยต้อง **สร้างเอกสาร html** แบบไดนามิกแล้วบรรจุเป็นไฟล์ ZIP เพื่อส่งต่อหรือไม่? บางทีคุณอาจกำลังสร้างบริการรายงานที่ส่งออกแพคเกจ HTML ที่รวมทุกอย่างไว้ในตัวเอง, หรือคุณแค่ต้องการเก็บหน้าที่สร้างขึ้นพร้อมกับรูปภาพ, CSS, และฟอนต์ไว้ในไฟล์เดียว. ไม่ว่ากรณีใดก็ตาม คุณมาถูกที่แล้ว.
@@ -214,8 +210,3 @@ ZIP created successfully. Contents:
 พร้อมก้าวต่อไหม? ลองเปลี่ยน `MemoryStream` ว่างเป็นรูปภาพจริง, ดึง CSS จาก CDN, หรือแม้กระทั่งฝังฟอนต์. รูปแบบเดียวกันนี้ใช้ได้กับรายงานขนาดใหญ่, เทมเพลตอีเมล, หรือสถานการณ์ใด ๆ ที่ต้องการ HTML bundle ที่รวมทุกอย่างไว้ในไฟล์เดียว.
 
 ขอให้สนุกกับการเขียนโค้ด, และขอให้ ZIP ของคุณเป็นระเบียบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

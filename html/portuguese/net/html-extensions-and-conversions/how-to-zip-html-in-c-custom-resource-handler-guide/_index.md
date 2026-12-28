@@ -25,10 +25,6 @@ title: como compactar html em C# – guia de manipulador de recursos personaliza
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como compactar html em C# – guia de manipulador de recursos personalizado
 
 Já se perguntou **como compactar html** diretamente do seu código C# sem precisar gravar arquivos no disco primeiro? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam empacotar uma página HTML junto com seu CSS, imagens e fontes para distribuição offline, e acabam escrevendo código ad‑hoc de sistema de arquivos que rapidamente se torna um pesadelo de manutenção.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Variações Comuns & Casos de Borda
 
 | Cenário
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

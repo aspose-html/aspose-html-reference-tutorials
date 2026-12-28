@@ -51,10 +51,6 @@ title: SVG dokumentum létrehozása – Teljes útmutató az SVG beágyazásáho
 url: /hu/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG dokumentum létrehozása – Teljes útmutató a beágyazáshoz, mentéshez és kinyeréshez
 
 Gondolkodtál már azon, hogyan **hozhatsz létre SVG dokumentumot** programozottan anélkül, hogy grafikai szerkesztőt nyitnál meg? Nem vagy egyedül. Akár egy dinamikus logóra van szükséged egy webalkalmazásban, akár egy gyors diagramra egy jelentéshez, a SVG helyben generálása órákat takaríthat meg a kézi munkából. Ebben az útmutatóban végigvezetünk egy SVG dokumentum létrehozásán, annak HTML oldalba ágyazásán, az SVG fájl mentésén, és végül a SVG visszakinyerésén – mindezt az Aspose.HTML for Python segítségével.
@@ -278,7 +274,6 @@ Kísérletezz nyugodtan – az SVG XML, így a lehetőségek szinte korlátlanok
 
 Boldog vektorkódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
@@ -286,8 +281,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Limit HTML processing depth in Python with Aspose.HTML
 url: /python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limit HTML processing depth in Python with Aspose.HTML
 
 If you need to **limit HTML processing depth in Python**, Aspose.HTML provides a simple way to do it. Controlling the depth of CSS and JavaScript handling prevents deep‑nested resource chains from consuming excess memory, which is essential for large pages or server‑side batch jobs.
@@ -185,17 +181,10 @@ You now know how to **limit HTML processing depth in Python** using Aspose.HTML�
 
 Happy coding, and keep your HTML pipelines lean!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

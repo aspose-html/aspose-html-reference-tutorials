@@ -25,10 +25,6 @@ title: Aspose HTML में कस्टम रिसोर्स हैं�
 url: /hi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम रिसोर्स हैंडलर – Aspose HTML के साथ HTML आउटपुट कैप्चर करें
 
 क्या आपको कभी **custom resource handler** की जरूरत पड़ी है ताकि Aspose HTML द्वारा रूपांतरण के दौरान लिखी गई हर फ़ाइल को इंटरसेप्ट किया जा सके? शायद आप HTML, images, या CSS को सीधे मेमोरी में पाइप करना चाहते थे न कि डिस्क में। यह बहुत सामान्य स्थिति है जब आप एक वेब‑सर्विस बना रहे हैं जिसे स्टेटलेस रहना चाहिए या जब आप बस **save HTML to stream** करना चाहते हैं बाद में प्रोसेसिंग के लिए।
@@ -281,8 +277,3 @@ class SaveToStreamTutorial
 - **Streaming directly to an HTTP response** ASP.NET Core में तुरंत डाउनलोड के लिए।
 
 इनको आज़माएँ, और आप देखेंगे कि एक टेलर्ड **custom resource handler** वास्तविक‑दुनिया के परिदृश्यों में कितना शक्तिशाली हो सकता है। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

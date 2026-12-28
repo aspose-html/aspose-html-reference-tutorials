@@ -47,10 +47,6 @@ title: Python में HTML को PDF में बदलें – पूर�
 url: /hi/python/general/convert-html-to-pdf-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML को PDF में बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको Python प्रोजेक्ट में **HTML को PDF में बदलना** है, तो यह गाइड आपको तैयार‑से‑चलाने वाला समाधान दिखाता है। हम व्यूअर लाइब्रेरी को इंस्टॉल करने, **html to pdf options** को कॉन्फ़िगर करने, और अंत में केवल कुछ लाइनों के कोड से **HTML को PDF के रूप में सहेजना** दिखाएंगे।
@@ -206,8 +202,3 @@ A: GroupDocs.Viewer स्थैतिक HTML को रेंडर करत�
 - [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML को PDF में बदलने का तरीका Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
 - [HTML को PDF में बदलने का तरीका – Aspose.HTML for Java में वेब अनुरोध निष्पादन](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

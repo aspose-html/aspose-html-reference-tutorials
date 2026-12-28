@@ -25,10 +25,6 @@ title: HTML renderen naar PNG en ZIP in het geheugen – Complete C#-gids
 url: /nl/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML naar PNG en ZIP in geheugen – Complete C#‑gids
 
 Heb je ooit **HTML naar PNG moeten renderen** on‑the‑fly en de bron samen met de assets verpakt? Misschien bouw je een thumbnail‑service, een e‑mail‑previewgenerator of een rapportagetool die een zelf‑containende HTML‑pakket levert. Hoe het scenario ook is, het pijnpunt is meestal hetzelfde: je hebt een string met markup, je wilt deze stylen, je hebt een rasterafbeelding nodig, en je wilt alles zippen zonder het bestandssysteem aan te raken.
@@ -230,8 +226,3 @@ class Program
 We hebben een volledige **render html to png**‑workflow doorlopen terwijl we tegelijkertijd **create zip in memory**, **load html from string**, **add bold style html**, en **save html as zip** hebben uitgevoerd. De code is zelf‑voorzienend, gebruikt alleen Aspose.HTML en de .NET‑basisbibliotheek, en demonstreert zowel raster‑ als archiveringsoutput.
 
 Volgende stappen? Probeer de PNG te vervangen door een JPEG, experimenteer met CSS‑transformaties, of stream de ZIP direct naar een HTTP‑response voor een download‑endpoint. Je kunt ook meerdere HTML‑pagina’s in hetzelfde archief opnemen—maak gewoon extra `Document`‑objecten aan en roep `doc.Save` aan met dezelfde `resourceHandler
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

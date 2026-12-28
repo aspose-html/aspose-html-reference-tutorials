@@ -11,10 +11,6 @@ url: /hu/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF‑re – Webkérések végrehajtása az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -164,10 +160,3 @@ A: Licencet az [vásárlási oldalon](https://purchase.aspose.com/buy) vásárol
 **Legutóbb frissítve:** 2026-02-23  
 **Tesztelve a következővel:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

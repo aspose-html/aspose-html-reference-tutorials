@@ -71,10 +71,6 @@ title: สร้าง PDF จาก HTML ด้วย Python – คู่ม�
 url: /th/python/general/create-pdf-from-html-with-python-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ด้วย Python – คู่มือ Aspose.HTML ฉบับเต็ม
 
 เคยสงสัยไหมว่า **สร้าง PDF จาก HTML** อย่างไรโดยไม่ต้องต่อสู้กับเครื่องมือภายนอกหรือเล่นกับเทคนิคบรรทัดคำสั่ง? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแปลงหน้าเว็บไดนามิกให้เป็น PDF ที่พิมพ์ได้ โดยเฉพาะเมื่อโปรเจกต์ใช้ Python  
@@ -284,8 +280,3 @@ Converter.convert(input_path, output_path, SaveOptions(pdf_options), load_opts)
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าฟอนต์สำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تحويل HTML إلى PNG باستخدام Aspose.HTML Sandbox – دل�
 url: /ar/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html to png with Aspose.HTML Sandbox – دليل Java كامل
 
 هل احتجت يوماً إلى **render html to png** لكن لم تكن متأكدًا أي مكتبة ستعطيك نتائج دقيقة بالبكسل؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تحويل صفحة ويب حية إلى صورة ثابتة للصور المصغرة، أو معاينات البريد الإلكتروني، أو إنشاء ملفات PDF.  
@@ -212,8 +208,3 @@ renderingOptions.setOutputFile("output/example.jpeg");
 ما الخطوة التالية؟ جرّب استبدال URL بلوحة تحكم ديناميكية، جرب أبعاد نافذة عرض مختلفة لقطات الهواتف المحمولة، أو اربط هذا الكود مع خط أنابيب لإنشاء PDF. الاحتمالات لا حدود لها، ومع عزل الـ sandbox لن تقلق بشأن تأثيرات جانبية على تطبيقك الرئيسي.
 
 هل لديك أسئلة أخرى؟ اترك تعليقًا، جرب، ورسم سعيد!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

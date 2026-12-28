@@ -53,10 +53,6 @@ title: Simpan HTML sebagai ZIP di C# – Panduan Lengkap Penyimpanan Kustom
 url: /id/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan HTML sebagai ZIP di C# – Panduan Lengkap Penyimpanan Kustom
 
 Perlu **menyimpan HTML sebagai ZIP** dalam aplikasi .NET? Anda bukan satu-satunya yang bergumul dengan masalah itu. Dalam tutorial ini kami akan menjelaskan secara tepat cara **menyimpan HTML sebagai ZIP** dengan mengimplementasikan kelas penyimpanan kustom kecil, menghubungkannya ke pipeline HTML‑to‑ZIP, dan menggunakan `MemoryStream` untuk penanganan dalam memori.
@@ -283,8 +279,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Meng-zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

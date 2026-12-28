@@ -58,10 +58,6 @@ title: Aspose ile HTML'den PNG oluştur – HTML'yi PNG'ye renderla
 url: /tr/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html'den png oluşturma – Aspose.HTML ile Tam C# Rehberi
 
 Komut satırı araçlarıyla uğraşmadan **html'den png oluşturmayı** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir HTML parçasının hızlı bir görüntü anlık görüntüsüne ihtiyaç duyduğunda—belki bir e-posta küçük resmi, bir rapor önizlemesi veya bir sosyal medya kartı için—bir engelle karşılaşıyor. İyi haber? Aspose.HTML ile **html'yi png'ye render** edebilirsiniz, sadece birkaç satır kodla ve .NET ekosistemi içinde kalırsınız.
@@ -226,14 +222,8 @@ class Program
         var renderingOptions =
 ```
 
-
 ## İlgili Eğitimler
 
 - [Aspose'u HTML'den PNG'ye Render Etmek İçin Nasıl Kullanılır – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose ile HTML'yi PNG'ye Render Etmek – Tam Rehber](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML ile .NET'te HTML'yi PNG'ye Render Et](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

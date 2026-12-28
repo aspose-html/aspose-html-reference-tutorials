@@ -22,15 +22,6 @@ title: Как сгенерировать миниатюру из HTML — рук
 url: /ru/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать миниатюру из HTML – руководство на Java
 
 Когда‑то вам нужно **создать миниатюру** из HTML‑страницы в Java, но вы не знали, с чего начать? Вы не одиноки. Будь то сервис предварительного просмотра для CMS или быстрые снимки для автоматизированного тестирования, преобразование HTML в PNG‑миниатюру — распространённая проблема.  
@@ -211,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 Готовы к следующему шагу? Поэкспериментируйте с различными `ImageSaveOptions` (например, цвет фона или уровень сжатия) или интегрируйте пул в REST‑endpoint, принимающий сырой HTML и возвращающий миниатюру «на лету». Возможности безграничны, как только вы освоите основы.
 
 Счастливого кодинга, и пусть ваши миниатюры всегда остаются чёткими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

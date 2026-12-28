@@ -31,10 +31,6 @@ title: Criar Instância de ResourceHandlingOptions para Carregamento de HTML
 url: /pt/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Instância de ResourceHandlingOptions para Carregamento de HTML
 
 Já se perguntou como **criar uma instância de ResourceHandlingOptions** para evitar que uma página HTML gigante sobrecarregue seu analisador? Você não está sozinho — documentos grandes com scripts, frames ou inclusões aninhados podem rapidamente transformar uma simples raspagem em um pesadelo.  
@@ -171,8 +167,3 @@ Se você achou este guia útil, sinta‑se à vontade para compartilhá‑lo, da
 - [Criar HTML a partir de String em C# – Guia de Manipulador de Recursos Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Criar Stream Provider no .NET com Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

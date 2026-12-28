@@ -21,10 +21,6 @@ title: How to Extract HTML in Java – Extract Text & Highlight Words
 url: /java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract HTML in Java – Extract Text & Highlight Words
 
 Ever wondered **how to extract html** from a massive file without pulling your hair out? You're not the only one. When you need to pull plain text from specific pages, flag every occurrence of a term, and then save a highlighted version, the process can feel like juggling knives.  
@@ -201,8 +197,3 @@ Being aware of these nuances makes your **how to extract html** workflow robust 
 We’ve just covered **how to extract html** with Aspose.HTML for Java, shown you how to **extract text from html**, demonstrated a clean way to **highlight word in html**, and explained **how to search html** for any term you care about. The complete example ties everything together, so you can copy, paste, and run it right now.
 
 Next steps? Try swapping the red
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

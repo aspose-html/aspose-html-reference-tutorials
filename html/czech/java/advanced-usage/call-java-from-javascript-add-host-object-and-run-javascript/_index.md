@@ -52,10 +52,6 @@ title: Volání java z javascriptu – přidání host objektu a spuštění jav
 url: /cs/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Volání Java z JavaScriptu – přidání host objektu a spuštění JavaScriptu v Javě
 
 Už jste někdy potřebovali **call java from javascript** uvnitř Java aplikace? Možná vytváříte dynamický HTML reportovací engine nebo chcete jednoduše zpřístupnit Java logger skriptu, který ovládáte. V tomto tutoriálu uvidíte přesně, jak přidat host objekt, spustit JavaScript v Javě a dokonce **log from JavaScript** zpět do JVM — vše pomocí Aspose.HTML.
@@ -326,10 +322,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Povolení spouštění skriptů v Javě – kompletní průvodce Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Spuštění Javascriptu v Javě – kompletní průvodce spouštěním Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Jak sandboxovat Javascript – kompletní průvodce Aspose Html Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

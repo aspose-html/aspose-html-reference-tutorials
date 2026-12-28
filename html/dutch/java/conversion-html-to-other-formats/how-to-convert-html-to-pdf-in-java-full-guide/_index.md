@@ -21,10 +21,6 @@ title: Hoe HTML naar PDF te converteren in Java – Volledige gids
 url: /nl/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML naar PDF converteren in Java – Volledige gids
 
 Heb je je ooit afgevraagd **hoe je html naar pdf kunt converteren** zonder eindeloos door forumthreads te zoeken? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer ze een betrouwbare manier nodig hebben om een webpagina om te zetten naar een afdrukbare PDF, vooral wanneer ze ook **pagina nummers pdf willen toevoegen** en de lay-out intact willen houden.  
@@ -172,8 +168,3 @@ Je hebt nu een solide, end‑to‑end antwoord op **hoe je html naar pdf kunt co
 Probeer de code uit, pas de header/footer‑HTML aan, en experimenteer met verschillende paginagroottes. Hoe meer je speelt, hoe comfortabeler je wordt met PDF‑generatie in Java.  
 
 Als je tegen problemen aanloopt of ideeën hebt voor verdere verbeteringen, laat dan gerust een reactie achter. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

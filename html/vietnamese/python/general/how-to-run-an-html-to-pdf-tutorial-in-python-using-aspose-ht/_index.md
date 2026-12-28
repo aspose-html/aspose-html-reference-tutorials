@@ -34,10 +34,6 @@ title: Cách chạy hướng dẫn chuyển HTML sang PDF trong Python bằng As
 url: /vi/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn HTML sang PDF trong Python – hướng dẫn nhanh với Aspose.HTML
 
 Nếu bạn cần một **html to pdf tutorial**, bài viết này sẽ hướng dẫn bạn qua toàn bộ quá trình. Bạn sẽ học cách **generate pdf from html** bằng Python và bộ chuyển đổi Aspose HTML, mà không cần rời khỏi IDE của mình.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

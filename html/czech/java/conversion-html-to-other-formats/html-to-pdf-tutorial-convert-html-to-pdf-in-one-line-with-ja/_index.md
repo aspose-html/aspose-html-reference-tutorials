@@ -23,10 +23,6 @@ title: HTML na PDF tutoriál – Převod HTML do PDF v jednom řádku pomocí Ja
 url: /cs/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutoriál – Převod HTML na PDF v jednom řádku pomocí Javy
 
 Už jste někdy potřebovali **html to pdf tutoriál**, který skutečně funguje na první pokus? Nejste sami—mnoho vývojářů zírá do dokumentace a přemýšlí, proč se jednoduchý převod zdá jako raketová věda. Dobrou zprávou je, že s Aspose.HTML pro Javu můžete **vytvořit pdf z html** pomocí jediného řádku kódu.  
@@ -213,8 +209,3 @@ Právě jste dokončili **html to pdf tutoriál**, který vás provede tvorbou P
 Další kroky? Zkuste převést dynamický HTML report generovaný servletu, nebo experimentujte s kompatibilitou PDF/A úpravou `PdfSaveOptions`. Stejný vzor funguje pro hromadné převody—zabalte jednorázový řádek do smyčky a získáte výkonný pipeline pro generování PDF.  
 
 Máte otázky ohledně okrajových případů nebo licencování? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

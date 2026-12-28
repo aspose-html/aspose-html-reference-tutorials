@@ -24,10 +24,6 @@ title: HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz
 url: /tr/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Render Etme – Tam C# Öğreticisi
 
 Hiç **HTML'yi nasıl render edeceğinizi** bir tarayıcıyı manuel olarak açmadan bir resim dosyasına dönüştürmeyi merak ettiniz mi? Belki e‑postalar için küçük resimler oluşturmanız, uyumluluk için bir sayfayı arşivlemeniz ya da dinamik bir raporu paylaşılabilir bir görüntüye dönüştürmeniz gerekir. Nedeni ne olursa olsun, iyi haber şu ki, bunu birkaç satır C# kodu ile programatik olarak yapabilirsiniz.
@@ -252,8 +248,3 @@ C: Evet, SVG öğeleri yerel olarak render edilir. Son PNG içinde diğer vektö
 Sonraki adımlar? Daha küçük bir dosya boyutu için `ImageFormat.Jpeg`'e geçin, yüksek çözünürlüklü sosyal ön izlemeler için `Width = 1200` ile deney yapın veya bu rutini, talep üzerine ekran görüntüsü dönen bir ASP.NET uç noktasına entegre edin. Temelleri kavradığınızda sınır yoktur.
 
 Daha fazla sorunuz veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın—mutlu render'lar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

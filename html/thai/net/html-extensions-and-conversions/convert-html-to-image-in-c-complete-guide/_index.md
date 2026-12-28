@@ -22,10 +22,6 @@ title: แปลง HTML เป็นภาพใน C# – คู่มือ�
 url: /th/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็นรูปภาพใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **convert HTML to image** สำหรับภาพย่อของแดชบอร์ด, ตัวอย่างอีเมล, หรือรายงาน PDF หรือไม่? นี่เป็นสถานการณ์ที่เกิดขึ้นบ่อยกว่าที่คุณคาดคิด, โดยเฉพาะเมื่อคุณต้องจัดการกับเนื้อหาเว็บแบบไดนามิกที่ต้องฝังไว้ที่อื่น.  
@@ -180,8 +176,3 @@ Aspose.HTML จะดำเนินการ JavaScript แบบ synchronous �
 ตั้งแต่การจับภาพหน้าจอแบบง่ายจนถึงการสร้างรายงานอัตโนมัติ, เทคนิคนี้สามารถขยายได้ดี. ต่อไปลองทดลองรูปแบบเอาต์พุตอื่น ๆ เช่น JPEG หรือ BMP, หรือผสานโค้ดเข้ากับ ASP.NET Core API ที่ส่งคืน PNG โดยตรงให้ผู้เรียก. ความเป็นไปได้แทบไม่มีที่สิ้นสุด.  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ภาพที่เรนเดอร์ของคุณดูพิกเซล‑เพอร์เฟ็กต์เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

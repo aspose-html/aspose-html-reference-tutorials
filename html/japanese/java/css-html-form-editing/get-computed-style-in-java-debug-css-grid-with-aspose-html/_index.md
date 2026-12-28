@@ -63,10 +63,6 @@ title: Javaで計算済みスタイルを取得 – Aspose.HTMLでCSSグリッ�
 url: /ja/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style in Java – Debug CSS Grid with Aspose.HTML
 
 レイアウトをデバッグしているときに、CSS Grid 要素の **computed style** を取得したくなることはありませんか？ブラウザのデベロッパーツールだけでは自動チェックが不十分な場合に特に悩ましいポイントです。このチュートリアルでは、HTML ドキュメントを読み込み、ID で要素を取得し、コンソールにグリッドライン、ギャップ、位置情報を表示するまでの手順を解説します。
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

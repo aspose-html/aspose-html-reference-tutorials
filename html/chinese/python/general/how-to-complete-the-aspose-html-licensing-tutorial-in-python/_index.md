@@ -47,10 +47,6 @@ title: 如何在 Python 中完成 Aspose HTML 许可教程
 url: /zh/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中完成 Aspose HTML 许可教程
 
 如果您在寻找 **aspose html licensing tutorial**，本指南将逐步带您完成在 Python 环境中解锁 Aspose.HTML 完整功能的所有步骤。您将学习如何导入正确的类、指向您的 **Aspose.HTML .NET license file**，以及验证库是否已正确授权。
@@ -199,8 +195,3 @@ print("License active:", lic.is_license_set)  # Should output True
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Using HTML Templates in .NET with Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

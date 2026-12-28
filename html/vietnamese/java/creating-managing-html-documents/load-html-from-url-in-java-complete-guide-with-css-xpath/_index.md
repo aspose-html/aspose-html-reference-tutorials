@@ -47,10 +47,6 @@ title: Tải HTML từ URL trong Java – Hướng dẫn đầy đủ với CSS 
 url: /vi/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải HTML từ URL trong Java – Hướng dẫn đầy đủ với CSS & XPath
 
 Bạn đã bao giờ cần **tải HTML từ URL** trong một ứng dụng Java và lấy ra các liên kết cụ thể mà không phải viết một trình thu thập web đầy đủ? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một trình quản lý tải xuống, một công cụ tổng hợp nội dung, hay chỉ đơn giản là tò mò về các trang bạn truy cập, khả năng lấy một trang, **tìm kiếm HTML bằng CSS**, và sau đó **đếm các nút XPath** là một kỹ năng hữu ích.
@@ -297,8 +293,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

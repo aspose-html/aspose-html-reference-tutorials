@@ -23,10 +23,6 @@ title: जावा में कई थ्रेड चलाएँ – जा�
 url: /hi/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में कई थ्रेड्स चलाएँ – try‑with‑resources का उपयोग करें
 
 क्या आप कभी सोचते थे कि **run multiple threads java** को बिना एक‑दूसरे के रास्ते में आए कैसे चलाया जाए? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को वही समस्या आती है जब वे थ्रेड्स के बीच mutable ऑब्जेक्ट साझा करने की कोशिश करते हैं। अच्छी खबर? इसे करने का एक साफ़, आधुनिक तरीका है, और यह `try‑with‑resources` स्टेटमेंट से शुरू होता है।
@@ -235,8 +231,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - फ्लैकी I/O के लिए अधिक परिष्कृत एरर हैंडलिंग या रीट्राई लॉजिक जोड़ना।
 
 इसे चलाएँ, वर्कर्स की संख्या को समायोजित करें, और देखें कि कंसोल आउटपुट व्यवस्थित रहता है—कोई
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

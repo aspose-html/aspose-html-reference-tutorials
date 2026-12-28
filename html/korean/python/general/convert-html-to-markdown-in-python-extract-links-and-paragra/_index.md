@@ -63,10 +63,6 @@ title: Python에서 HTML을 Markdown으로 변환 – 링크와 문단을 쉽게
 url: /ko/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 Markdown으로 변환 – 링크와 단락을 쉽게 추출
 
 HTML을 **Markdown으로 변환**하면서 필요한 부분만 남기고 싶다면, 이 가이드는 몇 줄의 Python 코드만으로 방법을 알려줍니다. 블로그 글을 스크래핑하든, 문서를 아카이브하든, 이메일 본문을 정리하든, HTML에서 링크를 추출하고 HTML을 Markdown으로 저장하는 신뢰할 수 있는 방법을 배울 수 있습니다.
@@ -261,8 +257,3 @@ Happy converting!
 - [Aspose.HTML를 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Java에서 HTML을 Markdown으로 변환할 때 오프셋 설정 방법](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

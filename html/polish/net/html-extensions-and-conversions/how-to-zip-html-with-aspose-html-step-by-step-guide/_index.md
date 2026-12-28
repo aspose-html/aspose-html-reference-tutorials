@@ -24,10 +24,6 @@ title: Jak spakować HTML przy użyciu Aspose.HTML – Przewodnik krok po kroku
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML do ZIP przy użyciu Aspose.HTML – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, **jak spakować HTML** do pliku ZIP bez użycia narzędzia wiersza poleceń lub pisania mnóstwa kodu szablonowego? Nie jesteś sam. Wielu programistów musi połączyć stronę HTML wraz z jej obrazami, CSS i skryptami, aby móc wysłać ją jako jedną archiwum — pomyśl o przenośnym pakiecie strony internetowej, który możesz wysłać mailem lub przechowywać w chmurze.
@@ -202,8 +198,3 @@ Jeśli jakiś zasób brakuje, upewnij się, że oryginalny HTML używa poprawnyc
 | **Nazwy plików Unicode przerywają** | Znaki nie‑ASCII nie są prawidłowo kodowane. | Upewnij się, że projekt używa UTF‑8 i ustaw `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

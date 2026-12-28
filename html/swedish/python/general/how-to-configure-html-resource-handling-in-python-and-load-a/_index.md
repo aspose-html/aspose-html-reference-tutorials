@@ -33,10 +33,6 @@ title: Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML�
 url: /sv/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument
 
 Om du behöver **configure HTML resource handling** medan du arbetar med HTML‑filer i Python, visar den här guiden exakt hur. Du får också lära dig det bästa sättet att **load HTML document python** med Aspose.HTML för Python‑biblioteket, så att du kan bearbeta nästlade resurser säkert och effektivt.
@@ -191,8 +187,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

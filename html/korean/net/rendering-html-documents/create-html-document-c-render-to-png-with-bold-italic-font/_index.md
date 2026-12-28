@@ -22,10 +22,6 @@ title: HTML 문서 생성 C# – 굵은 이탤릭체 폰트로 PNG 렌더링
 url: /ko/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 C# 만들기 – 굵은 이탤릭체 폰트로 PNG 렌더링
 
 HTML 문서 C#를 **만들고** 즉시 PNG로 변환하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 이메일 썸네일, 보고서 대시보드, 혹은 간단한 미리보기 등을 위해 **HTML을 PNG로 렌더링**해야 할 때 많은 개발자들이 난관에 부딪히곤 합니다.  
@@ -159,8 +155,3 @@ class FontStyleDemo
 다음 단계는? `<div>`를 전체 HTML 페이지로 교체해 보거나, 고해상도 출력을 위해 다양한 `DpiX/DpiY` 값을 실험해 보세요. 혹은 코드를 ASP.NET 엔드포인트에 연결해 실시간으로 PNG를 반환하도록 할 수도 있습니다. 가능성은 사실상 무한합니다.
 
 문제가 발생하거나 확장 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

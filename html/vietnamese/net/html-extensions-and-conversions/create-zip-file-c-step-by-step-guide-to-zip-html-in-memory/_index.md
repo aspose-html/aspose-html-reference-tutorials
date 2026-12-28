@@ -23,10 +23,6 @@ title: Tạo file zip C# – Hướng dẫn từng bước để nén HTML trong
 url: /vi/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo file zip C# – Hướng dẫn đầy đủ về nén HTML
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** trực tiếp từ ứng dụng C# của mình mà không cần chạm tới hệ thống tệp? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **tạo zip file C#**‑style cho báo cáo web, tệp đính kèm email, hoặc lưu trữ tạm thời, và quy trình “lưu vào đĩa → zip” thường cảm thấy cồng kềnh.  
@@ -326,8 +322,3 @@ Vậy là xong — không thư mục tạm, không công cụ zip bên ngoài, v
 - **Mở rộng handler** để bao gồm các tệp bổ sung (ví dụ: manifest JSON) cùng với HTML.  
 
 Hãy thoải mái thử nghiệm: thay đổi HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

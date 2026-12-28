@@ -63,10 +63,6 @@ title: Java에서 계산된 스타일 가져오기 – Aspose.HTML로 CSS Grid �
 url: /ko/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Computed Style 가져오기 – Aspose.HTML으로 CSS Grid 디버깅
 
 레이아웃을 디버깅하면서 CSS Grid 요소의 **computed style**을 가져와야 했던 적이 있나요? 브라우저 개발자 도구만으로는 자동화된 검증이 어려울 때 흔히 겪는 문제입니다. 이번 튜토리얼에서는 HTML 문서를 로드하고, ID로 요소를 가져온 뒤, 콘솔에 그리드 라인, 간격, 위치를 표시하는 과정을 단계별로 살펴보겠습니다.
@@ -275,8 +271,3 @@ A: Aspose.HTML 은 파일 시스템이나 네트워크 위치에서 접근 가�
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

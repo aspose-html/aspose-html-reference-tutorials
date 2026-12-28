@@ -26,10 +26,6 @@ title: Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion
 url: /fr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestionnaire de ressources personnalisé – Convertir HTML en ZIP en C#
 
 Vous êtes-vous déjà demandé comment **gestionnaire de ressources personnalisé** vous permet de passer d’un HTML brut directement à un fichier ZIP ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils doivent regrouper une page HTML avec ses actifs sans encombrer le disque avec des fichiers temporaires. Bonne nouvelle : avec Aspose.HTML, vous pouvez tout faire en mémoire, et le secret réside dans un gestionnaire de ressources personnalisé.
@@ -239,8 +235,3 @@ Prêt pour l’étape suivante ? Essayez d’incorporer du CSS et des images d
 *Image illustrant le flux d’un gestionnaire de ressources personnalisé transformant du HTML en fichier ZIP.*
 
 ![flux du gestionnaire de ressources personnalisé](https://example.com/placeholder-image.png "flux du gestionnaire de ressources personnalisé")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

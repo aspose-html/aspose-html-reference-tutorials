@@ -20,10 +20,6 @@ title: 如何使用沙盒 – 設定使用者代理與取得視口大小
 url: /zh-hant/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Sandbox – 設定 User Agent 及取得 Viewport 大小
 
 有沒有想過在使用 Aspose.HTML for Java 渲染 HTML 時 **如何使用 sandbox**？也許你在嘗試模擬特定螢幕尺寸或需要偽造 user‑agent 字串，使頁面表現得像是從行動瀏覽器存取。
@@ -199,8 +195,3 @@ sandbox 的虛擬螢幕尺寸同時影響 CSS 版面配置與 JavaScript 的 `wi
 絕對會。較高的 DPI 會讓一個 CSS 像素對應更多裝置像素，從而使高解析度圖片看起來更銳利。若在測試 Retina 風格的資源，建議使用 `sandbox.setDeviceDpi(144)`。
 
 ### 如何處理自簽的 HTTPS 憑證
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

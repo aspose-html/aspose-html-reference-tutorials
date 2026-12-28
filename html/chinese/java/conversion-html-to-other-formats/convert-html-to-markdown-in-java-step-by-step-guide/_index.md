@@ -23,10 +23,6 @@ title: 在 Java 中将 HTML 转换为 Markdown – 步骤指南
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 HTML 转换为 Markdown – 步骤指南
 
 是否曾经需要在 Java 中 **将 HTML 转换为 markdown**？将 HTML 转换为 markdown 是在需要轻量文档、静态站点内容或更简洁的文本格式时的常见需求。在本教程中，你将看到如何使用 Aspose.HTML 库 **java convert html file**，并最终得到一个整洁的 *.md* 文件，方便提交到 Git。
@@ -261,8 +257,3 @@ Aspose.HTML 提供 Android 兼容的 JAR，只需在 Maven 依赖中添加 `andr
 尝试这些思路，玩转选项设置，你很快就会成为团队中 **html to markdown java** 转换的首选专家。
 
 祝编码愉快，愿你的 markdown 永远保持整洁！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

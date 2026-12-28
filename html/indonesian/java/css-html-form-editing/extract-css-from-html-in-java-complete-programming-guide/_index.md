@@ -30,10 +30,6 @@ title: Ekstrak CSS dari HTML di Java – Panduan Pemrograman Lengkap
 url: /id/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak CSS dari HTML di Java – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **ekstrak CSS dari HTML** saat Anda membangun scraper berbasis Java atau alat UI‑testing? Anda tidak sendirian—banyak pengembang menemui kesulitan membaca style yang telah dihitung tanpa browser. Kabar baik? Dengan Aspose.HTML untuk Java Anda dapat memuat file HTML, menjalankan kueri **query selector Java**, dan langsung **get computed style Java**. Dalam tutorial ini kami akan membahas seluruh proses, mulai dari parsing dokumen hingga mencetak satu properti CSS.
@@ -211,8 +207,3 @@ Got questions or a tricky HTML snippet you can’t crack? Drop a comment below, 
 - [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

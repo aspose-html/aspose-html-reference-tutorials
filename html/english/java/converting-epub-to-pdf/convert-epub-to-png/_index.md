@@ -55,10 +55,6 @@ schemas:
     answer: Using `ImageSaveOptions`, you can export to JPEG, BMP, TIFF, and GIF. Just change the `format` property to the desired `ImageFormat` enum value.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert EPUB to PNG with Aspose.HTML for Java
 
 In today's digital age, the need to **convert epub to png** is quite common. EPUB is a popular eBook format, while PNG is a widely‑used raster image format. Converting EPUB files to PNG images gives you static snapshots that work everywhere—from web previews to printable PDFs. Aspose.HTML for Java handles this conversion quickly and reliably, letting you focus on your application instead of low‑level rendering details.
@@ -173,17 +169,8 @@ A: Using `ImageSaveOptions`, you can export to JPEG, BMP, TIFF, and GIF. Just ch
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [epub to pdf java - Convert EPUB to PDF with Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [convert epub image to TIFF with Aspose.HTML for Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
 - [Convert EPUB to BMP with Aspose.HTML for Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

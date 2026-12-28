@@ -23,10 +23,6 @@ title: Vytvořit HTML dokument v C# – Vykreslit do PNG s tučným kurzívním 
 url: /cs/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu v C# – Renderování do PNG s tučným kurzívovým písmem
 
 Už jste se někdy zamýšleli, jak **vytvořit HTML dokument v C#** a okamžitě získat PNG? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují **renderovat HTML do PNG** pro náhledy e‑mailů, řídicí panely reportů nebo jen rychlé ukázky.  
@@ -160,8 +156,3 @@ Ukázali jsme, jak **vytvořit HTML dokument v C#**, nakonfigurovat renderovací
 Co dál? Vyzkoušejte nahradit `<div>` kompletní HTML stránkou, experimentujte s různými hodnotami `DpiX/DpiY` pro vysoké rozlišení, nebo zapojte kód do ASP.NET endpointu, který na požádání vrací PNG. Možnosti jsou prakticky neomezené.
 
 Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Renderování ve vysokém DPI v Javě – Zachycení snímků webových s
 url: /cs/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vysoké DPI vykreslování – Pořízení snímků webových stránek v Javě
 
 Už jste někdy potřebovali **high dpi rendering** pro snímek webové stránky, ale nebyli jste si jisti, jak napodobit Retina displej v Javě? Nejste v tom sami. Mnoho vývojářů narazí na problém, když výstup vypadá rozmazaně na monitorech s vysokým rozlišením, zejména při převodu HTML na obrázek pomocí Javy.  
@@ -235,8 +231,3 @@ Klidně experimentujte – změňte URL, upravte DPI nebo přepněte výstupní 
 Máte další otázky? Zanechte komentář a šťastné programování!
 
 ![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása JPG-re az Aspose.HTML for Java segítségével
 
 ## Gyors válaszok
@@ -139,10 +135,3 @@ Ha bármilyen problémába ütközöl vagy további kérdésed van, ne habozz se
 **Utoljára frissítve:** 2026-03-24  
 **Tesztelve ezzel:** Aspose.HTML for Java 23.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

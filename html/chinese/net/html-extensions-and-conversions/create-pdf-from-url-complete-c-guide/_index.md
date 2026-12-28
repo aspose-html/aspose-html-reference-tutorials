@@ -23,10 +23,6 @@ title: 从 URL 创建 PDF – 完整 C# 指南
 url: /zh/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 URL 创建 PDF – 完整 C# 指南
 
 是否曾经需要 **从 URL 创建 PDF**，却不确定该选哪个库？你并不孤单。许多开发者在想要归档网页、从在线模板生成发票，或仅仅在站点上提供一个 “下载为 PDF” 按钮时，都会遇到这个难题。
@@ -192,8 +188,3 @@ class CreatePdfFromUrlDemo
 - 使用 **Aspose.PDF** 将来自不同 URL 的多个 PDF 合并为单个报告。
 
 有问题吗？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

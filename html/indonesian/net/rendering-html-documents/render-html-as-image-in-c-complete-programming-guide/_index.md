@@ -23,10 +23,6 @@ title: Render HTML menjadi Gambar di C# – Panduan Pemrograman Lengkap
 url: /id/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML as Image in C# – Panduan Pemrograman Lengkap
 
 Pernah perlu **render html as image** tetapi tidak yakin library mana yang harus dipilih? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mereka membutuhkan thumbnail halaman web, preview PDF, atau banner email yang dihasilkan secara dinamis.  
@@ -277,8 +273,3 @@ Kami baru saja menunjukkan cara **render html as image** menggunakan Aspose.HTML
 - Mainkan `ImageRenderingOptions.BackgroundColor` untuk menghasilkan gambar dengan latar belakang khusus.  
 
 Jika Anda menemukan kejanggalan—seperti font yang hilang atau sumber eksternal yang tidak terload—kembali ke bagian “Pertanyaan Umum” atau tinggalkan komentar di bawah. Selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

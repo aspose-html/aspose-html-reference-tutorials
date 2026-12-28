@@ -40,8 +40,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -52,10 +52,6 @@ tags:
 title: Converti HTML in Markdown con Python – libreria HTML to Markdown
 url: /it/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # converti html in markdown – Guida completa Python
 
@@ -255,8 +251,3 @@ Aggiungi un flag `keep_tables` alla firma della funzione e impostalo su `True` q
 `markdownify` traduce automaticamente `<strong>` → `**bold**` e `<em>` → `*italic*`. Se desideri solo link e paragrafi, quelle righe verranno rimosse dal nostro filtro, ma puoi allentare il filtro per mantenerle.
 
 ### 3. La conversione è sicura per Unicode?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

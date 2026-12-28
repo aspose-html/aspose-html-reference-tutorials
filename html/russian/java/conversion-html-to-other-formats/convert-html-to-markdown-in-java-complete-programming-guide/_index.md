@@ -51,10 +51,6 @@ title: Преобразование HTML в Markdown на Java – Полн�
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать HTML в Markdown в Java – Полное руководство по программированию
 
 Когда‑нибудь задавались вопросом **как конвертировать html** в чистый Markdown без написания собственного парсера? Вы не одиноки. Во многих проектах — генераторах статических сайтов, конвейерах документации или миграциях контента — **конвертировать html в markdown** быстро и надёжно является ежедневной проблемой.
@@ -241,8 +237,3 @@ public class HtmlToMarkdownDemo {
 - [Markdown в HTML Java — конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Конвертация HTML в PDF в Java — пошаговое руководство с настройками размеров страниц](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Конвертация HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: บันทึก HTML เป็นไฟล์ ZIP ใน C# – คู
 url: /th/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **บันทึก HTML เป็น ZIP** แต่ไม่แน่ใจว่าจะใช้คลาสไหนบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อพวกเขาต้องการไฟล์เก็บข้อมูลเดียวที่มีหน้า HTML พร้อมกับรูปภาพ, CSS, หรือสคริปต์ที่อ้างอิงทั้งหมด  
@@ -268,8 +264,3 @@ foreach (var (html, name) in pages)
 ---
 
 ## สรุป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

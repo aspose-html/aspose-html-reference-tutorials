@@ -45,10 +45,6 @@ title: 'HTML إلى PDF Java: دليل كامل لتحويل صفحة الويب
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – تحويل صفحة ويب إلى PDF بسطر واحد
 
 هل تساءلت يومًا كيف تقوم بـ **html to pdf java** دون كتابة العشرات من أسطر الشيفرة المتكررة؟ لست وحدك. سواء كنت تحتاج إلى أرشفة صفحة تسويقية، أو أتمتة إنشاء الفواتير، أو مجرد توفير نسخة قابلة للتنزيل من تقرير للمستخدمين، فإن تحويل ملف HTML إلى PDF هو طلب شائع.
@@ -269,8 +265,3 @@ public class ConvertHtmlToPdfOneLine {
 - [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة مع إعدادات حجم الصفحة](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

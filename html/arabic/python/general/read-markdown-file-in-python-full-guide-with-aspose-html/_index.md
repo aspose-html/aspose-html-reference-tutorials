@@ -49,10 +49,6 @@ title: قراءة ملف ماركداون في بايثون – دليل كام�
 url: /ar/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ملف markdown في Python – دليل كامل مع Aspose.HTML
 
 هل احتجت يوماً **لقراءة ملف markdown** من سكريبت واستخراج العنوان تلقائيًا؟ لست وحدك. سواء كنت تبني مولّد مواقع ثابتة، أو أداة فحص توثيق، أو مجرد أداة سريعة، فإن استخراج أول `<h1>` يمكن أن يوفر عليك الكثير من العمل اليدوي.
@@ -266,8 +262,3 @@ First heading: My Awesome Project
 - [تحويل Markdown إلى HTML في Java - باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

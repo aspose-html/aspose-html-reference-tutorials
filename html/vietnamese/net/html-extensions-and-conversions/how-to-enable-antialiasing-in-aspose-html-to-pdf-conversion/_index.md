@@ -74,10 +74,6 @@ title: Cách bật khử răng cưa trong chuyển đổi HTML sang PDF của As
 url: /vi/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật Antialiasing trong chuyển đổi Aspose HTML sang PDF (C#)
 
 Bạn đã bao giờ tự hỏi **cách bật antialiasing** khi **chuyển đổi HTML sang PDF** trên máy chủ Linux hoặc workstation có DPI cao chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, văn bản mặc định trông răng cưa, đặc biệt khi kết quả được xem trên các màn hình hiện đại.  
@@ -273,8 +269,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn thao tác đầy đủ](/html/english/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

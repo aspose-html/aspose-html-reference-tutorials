@@ -60,10 +60,6 @@ url: /ko/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 사용 방법: Java용 Aspose.HTML의 고급 CSS 확장 기술
 
 ## 소개
@@ -207,10 +203,3 @@ A: 아니요, 하나의 Aspose.HTML 라이선스로 모든 지원 형식(PDF, XP
 - [CSS 편집 방법 - Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Aspose.HTML를 사용한 내부 CSS가 포함된 Java HTML 문서 만들기](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 'บทเรียน Java XPath: ดึงค่า src ของรู
 url: /th/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำ Java XPath – ดึงค่า src ของรูปภาพจากไฟล์ HTML
 
 หากคุณต้องการ **java xpath tutorial** คู่มือนี้จะแสดงวิธีอ่านไฟล์ HTML, โหลดเอกสาร HTML, และดึงแอตทริบิวต์ `src` ของแต่ละรูปภาพโดยใช้ XPath คุณจะได้เห็นโปรแกรมที่พร้อมคอมไพล์เต็มรูปแบบและเข้าใจเหตุผลของแต่ละขั้นตอน
@@ -204,8 +200,3 @@ Happy coding!
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

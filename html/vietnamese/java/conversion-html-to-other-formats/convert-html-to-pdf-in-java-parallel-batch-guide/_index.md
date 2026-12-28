@@ -54,10 +54,6 @@ title: Chuyển đổi HTML sang PDF trong Java – Hướng dẫn xử lý batc
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – Hướng dẫn xử lý batch song song
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert HTML to PDF in Java** mà không làm nghẹt CPU? Có thể bạn có một thư mục đầy các báo cáo, hoá đơn hoặc trang marketing và bạn cần chuyển chúng thành PDF nhanh chóng. Tin tốt? Bạn có thể **convert multiple HTML files to PDF** một cách song song, tiết kiệm vài phút so với việc thực hiện vòng lặp đơn luồng tẻ nhạt.
@@ -278,8 +274,3 @@ A: Có. Chỉ cần thêm dependency vào `module-info.java` nếu bạn dùng h
 
 **Q: Nếu tôi cần chuyển đổi sang định dạng khác, như PNG thì sao?**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Comment rechercher du HTML avec Aspose Java – Guide complet de programm
 url: /fr/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rechercher du HTML avec Aspose Java – Guide de programmation complet
 
 Vous vous êtes déjà demandé **comment rechercher du HTML** pour un mot spécifique sans écrire de parseur personnalisé ? Vous n'êtes pas seul — les développeurs ont constamment besoin d'une méthode fiable pour localiser du texte dans de gros fichiers HTML, que ce soit pour l'extraction de données, la validation de contenu ou les tests automatisés. La bonne nouvelle, c'est qu'Aspose.HTML pour Java rend cette tâche presque triviale.
@@ -211,8 +207,3 @@ Si vous avez des questions, laissez un commentaire — bon codage !
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

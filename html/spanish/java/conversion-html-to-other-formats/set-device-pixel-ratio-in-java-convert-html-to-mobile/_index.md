@@ -26,10 +26,6 @@ title: Establecer la relación de píxeles del dispositivo en Java – Convertir
 url: /es/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la relación de píxeles del dispositivo en Java – Convertir HTML a móvil
 
 ¿Alguna vez te has preguntado cómo **establecer la relación de píxeles del dispositivo** en Java para que tu HTML realmente se vea como en un teléfono? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando intentan **convertir HTML a móvil** sin un dispositivo real, y terminan adivinando si su diseño funciona realmente.  
@@ -170,8 +166,3 @@ R: Incluye enlaces a fuentes web en tu HTML o incrusta las fuentes usando `@font
 ## Conclusión
 
 Ahora tienes un flujo de trabajo sólido, **estableciendo la relación de píxeles del dispositivo**, que te permite **convertir HTML a móvil**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

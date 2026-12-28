@@ -29,10 +29,6 @@ title: Crear fuente negrita cursiva en C# – Guía completa
 url: /es/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear fuente en negrita cursiva en C# – Guía completa
 
 ¿Alguna vez necesitaste **crear fuente en negrita cursiva** en un proyecto de renderizado web con C# pero no sabías qué API llamar? No eres el único: muchos desarrolladores se topan con ese obstáculo cuando empiezan a trabajar con Aspose.Html. La buena noticia es que puedes **crear fuente en negrita cursiva** en solo dos líneas de código, y también aprenderás a **aplicar múltiples estilos de fuente** y **establecer la familia y el tamaño de la fuente** mientras lo haces.
@@ -177,17 +173,10 @@ Siéntete libre de ajustar el ejemplo, incorporarlo a una canalización de gener
 
 ![Captura de pantalla que muestra el texto Arial en negrita‑cursiva creado por el tutorial – ejemplo de crear fuente en negrita cursiva](https://example.com/images/create-font-bold-italic.png "ejemplo de crear fuente en negrita cursiva")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo combinar fuentes programáticamente en C# – Guía paso a paso](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cómo incrustar fuentes al convertir EPUB a PDF en Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

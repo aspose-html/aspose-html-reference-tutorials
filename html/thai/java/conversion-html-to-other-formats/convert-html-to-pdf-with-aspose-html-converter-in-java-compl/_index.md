@@ -65,8 +65,8 @@ schemas:
       - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
       - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Can I convert multiple HTML files into a single PDF?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: แปลง HTML เป็น PDF ด้วย Aspose HTML Converter ใน Java – คู่มือฉบับสมบูรณ์
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-converter-in-java-compl/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # แปลง HTML เป็น PDF ด้วย Aspose HTML Converter ใน Java – คู่มือครบถ้วน
 
@@ -306,8 +302,3 @@ license.setLicense("Aspose.HTML.Java.lic"); // place the .lic file in resources
 
 **ถาม: ฉันสามารถแปลงหลายไฟล์ HTML เป็น PDF ไฟล์เดียวได้หรือไม่?**  
 ตอบ: ได้. สร้างอ็อบเจกต์ `Document` โหลดแต่ละ HTML เป็น `Page` แล้วบันทึกครั้งเดียว. The
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

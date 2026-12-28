@@ -38,10 +38,6 @@ url: /id/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyaring Pesan Menggunakan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -125,15 +121,8 @@ Pelajari cara membuat penangan pesan skema kustom menggunakan Aspose.HTML untuk 
 **Tested With:** Aspose.HTML for Java 23.12 (latest)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara membuat penangan skema kustom dengan Aspose.HTML untuk Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Penangan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/java/data-handling-stream-management/)
 - [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

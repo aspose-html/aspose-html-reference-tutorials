@@ -48,10 +48,6 @@ title: C#에서 HTML을 이미지로 변환하기 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 이미지로 변환 – 완전 가이드
 
 실제 사이트를 PNG로 바꾸는 것이 도구 상자에 있으면 유용한 트릭이라는 것을 알고 계셨나요? 썸네일 서비스를 구축하든, 웹 페이지를 아카이브하든, 소셜 미디어 미리보기를 생성하든, **HTML을 이미지로 변환**해야 할 때 어느 라이브러리가 픽셀 단위로 완벽한 결과를 제공하는지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 실시간 사이트를 PNG로 바꾸는 것은 도구 상자에 있으면 유용한 트릭입니다.
@@ -293,8 +289,3 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 - [HTML to PNG Java - Aspose.HTML으로 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [.NET에서 Aspose.HTML으로 HTML을 PNG로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Aspose로 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

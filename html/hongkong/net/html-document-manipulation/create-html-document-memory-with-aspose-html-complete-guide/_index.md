@@ -27,10 +27,6 @@ title: 使用 Aspose.HTML 建立 HTML 文件記憶體 – 完整指南
 url: /zh-hant/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 建立 HTML 文件記憶體 – 完整指南
 
 有沒有想過在 C# 中 **建立 HTML 文件記憶體** 而不必觸碰檔案系統？你並不是唯一有這個需求的人。許多開發者需要即時產生 HTML、調整資源，然後以串流的形式傳送——這對於 Web API、電子郵件內容或記憶體內處理管線來說是完美的解決方案。  
@@ -195,8 +191,3 @@ Generated HTML:
 - [在 .NET 中使用 Aspose.HTML 建立 Stream Provider](/html/english/net/advanced-features/create-stream-provider/)
 - [在 .NET 中使用 Aspose.HTML 的記憶體串流提供者](/html/english/net/advanced-features/memory-stream-provider/)
 - [使用 Aspose.HTML for Java 從 Stream 載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

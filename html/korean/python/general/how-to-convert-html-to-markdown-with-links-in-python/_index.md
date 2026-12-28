@@ -49,10 +49,6 @@ title: Python에서 링크가 포함된 HTML을 Markdown으로 변환하는 방�
 url: /ko/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Python에서 링크와 함께 Markdown으로 변환하는 방법
 
 HTML을 빠르게 **Markdown으로 변환**해야 한다면, 이 가이드는 하이퍼링크와 단락 구조를 보존하면서 수행하는 정확한 단계를 보여줍니다. 또한 **링크를 포함하는 방법**을 알아보게 되어 결과 Markdown이 자연스럽게 읽히게 됩니다.  
@@ -239,8 +235,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [Aspose 사용 방법 – HTML을 Markdown으로 변환하고 링크 추출하기](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [링크 내보내기: Aspose.Words로 HTML을 Markdown으로 변환](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Aspose로 HTML을 Markdown으로 변환 – 완전한 Python 가이드](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

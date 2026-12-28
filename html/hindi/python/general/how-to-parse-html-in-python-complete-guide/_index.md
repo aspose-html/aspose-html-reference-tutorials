@@ -53,10 +53,6 @@ title: Python में HTML को कैसे पार्स करें �
 url: /hi/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML को पार्स कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **HTML को कैसे पार्स करें** Python स्क्रिप्ट में बिना भारी ब्राउज़र को लाए? आप अकेले नहीं हैं। हममें से अधिकांश को सिर्फ **HTML फ़ाइल लोड** करनी होती है, कुछ हेडलाइन स्क्रैप करनी होती हैं, और शायद एक‑दो डाउनलोड लिंक निकालने होते हैं। इस ट्यूटोरियल में मैं आपको बिल्कुल वही दिखाऊँगा—एक छोटे लाइब्रेरी, एक CSS सेलेक्टर, और एक XPath contains उदाहरण का उपयोग करके **href attribute** मान प्राप्त करने के लिए।
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को संपादित कैसे करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java में CSS – इनलाइन CSS को HTML दस्तावेज़ों में कैसे जोड़ें](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

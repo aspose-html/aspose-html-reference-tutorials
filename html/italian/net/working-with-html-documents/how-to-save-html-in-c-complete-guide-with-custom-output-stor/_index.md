@@ -53,10 +53,6 @@ title: Come salvare HTML in C# – Guida completa con archiviazione personalizza
 url: /it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare HTML in C# – Guida completa con archiviazione personalizzata dell'output
 
 Ti sei mai chiesto **come salvare HTML** da un'applicazione C# senza ritrovarti con file sparsi o stream bloccati? Non sei l'unico. In molti progetti—pensa a modelli di email, generazione di report al volo o a un piccolo CMS—hai bisogno di trasformare una stringa o un file HTML in un output pulito e portabile. La buona notizia? Aspose.HTML lo rende indolore, e con un `ResourceHandler` personalizzato ottieni il controllo totale su dove finisce il risultato.
@@ -242,8 +238,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare HTML in C# – Guida completa usando un Resource Handler personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Come comprimere HTML in C# – Salva HTML in Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

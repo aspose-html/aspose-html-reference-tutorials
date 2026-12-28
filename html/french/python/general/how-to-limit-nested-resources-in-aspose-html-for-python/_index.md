@@ -52,10 +52,6 @@ title: Comment limiter les ressources imbriquées dans Aspose.HTML pour Python
 url: /fr/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources imbriquées dans Aspose.HTML pour Python
 
 Si vous devez **limiter les ressources imbriquées** lors du chargement d'un document HTML avec Aspose.HTML, ce guide vous montre exactement comment le faire. Contrôler la profondeur du traitement des ressources permet également **d'éviter les récursions infinies** lorsqu'une page se référence elle‑même via CSS, scripts ou images.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Gestionnaire de ressources personnalisé dans Aspose HTML – Guide d’enregistrement en flux](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Comment sandboxer JavaScript – Guide complet Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Rendre le HTML en PDF avec Aspose.HTML – Guide étape par étape](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

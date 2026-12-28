@@ -24,10 +24,6 @@ title: Hur man skapar HTML – Lägg till element och styla text
 url: /sv/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar HTML – Lägg till element och formatera text
 
 Har du någonsin undrat **hur man skapar HTML** från C# utan att behöva använda en string builder? Du är inte ensam. I många web‑automatiserings‑ eller e‑post‑genereringsscenarier behöver du ett rent, DOM‑baserat tillvägagångssätt som låter dig lägga till element i body, formatera dem och hålla allt typ‑säkert.  
@@ -220,8 +216,3 @@ Om du är bekväm med detta mönster kan du expandera det för att generera full
 - **Export Options:** Skicka `HTMLDocument` direkt till Aspose.PDF eller Aspose.Words för att producera PDF‑ eller DOCX‑filer utan en mellanliggande sträng.
 
 Känn dig fri att experimentera, bryta saker och sedan fixa dem—det är det snabbaste sättet att internalisera DOM‑programmering i C#. Har du frågor eller ett annat användningsfall? Lämna en kommentar nedanför, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

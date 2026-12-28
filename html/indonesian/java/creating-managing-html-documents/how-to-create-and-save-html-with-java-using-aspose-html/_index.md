@@ -37,10 +37,6 @@ title: Cara membuat dan menyimpan HTML dengan Java menggunakan Aspose.HTML
 url: /id/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dan menyimpan HTML dengan Java menggunakan Aspose.HTML
 
 Jika Anda perlu **membuat dan menyimpan HTML** dari aplikasi Java, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara menambahkan teks ke HTML, menghasilkan dokumen HTML penuh, dan menyisipkan elemen paragraf—semua dengan pustaka Aspose.HTML untuk Java.
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat HTML dari Kode dengan Aspose.HTML untuk Java dan Simpan](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Cara Menyimpan Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Buat elemen HTML baru dengan Java – Panduan Lengkap Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

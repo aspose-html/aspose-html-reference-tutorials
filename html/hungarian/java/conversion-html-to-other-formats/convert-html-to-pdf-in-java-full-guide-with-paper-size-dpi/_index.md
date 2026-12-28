@@ -74,10 +74,6 @@ title: PDF papírméret és DPI beállítása HTML‑to‑PDF konvertáláshoz J
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF papírméret és DPI beállítása HTML‑to‑PDF konverzióhoz Java-ban
 
 Ha Java alkalmazásban **convert HTML to PDF**-t kell végrehajtania, és pontos irányítást szeretne a lapméretek és a képek élessége felett, jó helyen jár. Akár számlázó motor, jelentéskészítő mikro‑szolgáltatás, vagy egy webes irányítópult nyomtatható változatát építi, a PDF papírméret és DPI beállítása garantálja, hogy a létrehozott dokumentum pontosan úgy nézzen ki, ahogy azt bármely nyomtatón elvárja.
@@ -252,8 +248,3 @@ Boldog kódolást, és legyenek a PDF‑jei mindig úgy megjelenítve, ahogy azt
 - [HTML konvertálása PDF‑re Java‑ban – Környezet beállítása az Aspose.HTML‑ben](/html/java/configuring-environment/)
 - [HTML konvertálása PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [HTML konvertálása PDF‑re Java‑ban – Aspose.HTML for Java használata](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

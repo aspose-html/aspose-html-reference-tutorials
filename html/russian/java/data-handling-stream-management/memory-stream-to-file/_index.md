@@ -65,10 +65,6 @@ url: /ru/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в JPEG и сохранение потока памяти в файл с помощью Aspose.HTML для Java
 
 ## Введение
@@ -178,18 +174,11 @@ CODE_BLOCK_PLACEHOLDER_6_END
 **Тестировано с:** Aspose.HTML 23.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Обработка данных и управление потоками в Aspose.HTML для Java](/html/java/data-handling-stream-management/)
 - [Преобразование HTML в PNG с помощью обработчиков сообщений Aspose.HTML в Java](/html/java/configuring-environment/use-message-handlers/)
 - [Сохранение HTML‑документа в файл в Aspose.HTML для Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

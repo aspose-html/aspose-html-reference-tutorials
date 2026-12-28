@@ -58,10 +58,6 @@ title: สร้าง PNG จาก HTML ด้วย Aspose.HTML – คู่
 url: /th/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก HTML ด้วย Aspose.HTML – คู่มือขั้นตอน
 
 เคยต้อง **สร้าง PNG จาก HTML** แต่ไม่แน่ใจว่าคลังไหนจะให้ผลลัพธ์ที่พิกเซล‑เพอร์เฟคหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอัตโนมัติเว็บ การแปลงหน้าที่มีสไตล์ให้เป็นภาพความละเอียดสูงเป็นงานประจำวัน และทำให้สำเร็จตั้งแต่ครั้งแรกจะช่วยประหยัดเวลาการดีบักหลายชั่วโมง
@@ -287,14 +283,8 @@ if __name__ == "__main__":
 
 ![create png from html example](/images/create-png-from-html.png "Illustration of a PNG generated from HTML using Aspose.HTML")
 
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

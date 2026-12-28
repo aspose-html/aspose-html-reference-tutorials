@@ -24,10 +24,6 @@ title: Text in C# fett und kursiv formatieren – Schnellleitfaden zur HTML-Stil
 url: /de/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text fett kursiv in C# – Schnellleitfaden zum Stylen von HTML
 
 Haben Sie jemals **Text fett kursiv** in einer HTML-Datei aus einer C#‑Anwendung erstellen müssen? Sie sind nicht allein; das ist eine häufige Anforderung beim Erstellen von Berichten, E‑Mails oder dynamischen Web‑Snippets. Die gute Nachricht? Sie können dies mit nur wenigen Zeilen mithilfe von Aspose.HTML erreichen.
@@ -226,8 +222,3 @@ Ab hier können Sie mit anderen Styling‑Optionen experimentieren, mehrere Knot
 Haben Sie weitere Fragen zur HTML‑Manipulation in C#? Schauen Sie sich gern verwandte Themen wie *load html document c#*, *use GetElementsByTagName* oder *set font style programmatically* für tiefere Einblicke an. Viel Spaß beim Coden!
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

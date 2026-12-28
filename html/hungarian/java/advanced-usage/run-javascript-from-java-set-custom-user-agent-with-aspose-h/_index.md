@@ -24,10 +24,6 @@ title: JavaScript futtatása Java-ból – Egyedi User-Agent beállítása az As
 url: /hu/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java‑ból JavaScript futtatása – Egyedi User-Agent beállítása az Aspose.HTML‑el
 
 Volt már szükséged **Java‑ból JavaScript futtatására**, miközben úgy teszel, mintha valódi böngésző lennél? Lehet, hogy egy olyan oldalt kapargatsz, amely blokkolja az ismeretlen ügynököket, vagy egyszerűen csak egy szkriptet szeretnél tesztelni anélkül, hogy megnyitnád a Chrome‑ot. Ebben az útmutatóban pontosan megmutatjuk, hogyan teheted ezt, és azt is bemutatjuk, **hogyan állíts be user-agent‑et**, hogy a távoli szerver úgy gondolja, egy szokásos asztali böngészővel van dolga.
@@ -236,8 +232,3 @@ Ezek a témák mind a itt lefektetett alapokra épülnek: **java‑ból javascri
 ## ## Következtetés
 
 Végigvezettünk egy teljes, futtatható példán, amely megmutatja, hogyan **Java‑ból JavaScript‑et futtathatsz**, állíts be egy egyedi user‑agent‑et, és teljesen **konfiguráld a window beállításokat**, hogy **a böngésző java** viselkedést szimuláld. A megközelítés könnyűsúlyú
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

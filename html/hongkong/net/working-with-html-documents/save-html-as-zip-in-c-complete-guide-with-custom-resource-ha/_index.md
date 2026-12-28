@@ -18,10 +18,6 @@ title: 將 HTML 儲存為 ZIP（C#）— 完整指南與自訂資源處理程式
 url: /zh-hant/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 保存為 ZIP – 完整指南與自訂資源處理程式
 
 有沒有想過如何在 C# 中 **將 HTML 保存為 ZIP** 而不讓自己抓狂？你並不是唯一遇到這個問題的人——許多開發者在需要將 HTML 頁面與圖片、CSS 或 JavaScript 檔案一起打包時會卡住。好消息是？使用 Aspose.HTML 只要幾個簡潔步驟就能完成，而 **自訂資源處理程式** 讓整個過程變得輕鬆無痛。
@@ -215,8 +211,3 @@ dotnet run
 ### 最後的想法
 
 您剛剛看到，當使用 Aspose.HTML 時，將 HTML **保存為 ZIP** 在 C# 中是多麼簡單。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

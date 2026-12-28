@@ -23,10 +23,6 @@ title: Jak číst CSS v Javě – krok za krokem extrahovat vypočítané styly
 url: /cs/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst CSS v Javě – krok za krokem extrahovat vypočítané styly
 
 Už jste se někdy zamýšleli **jak číst CSS** z HTML souboru během psaní Java kódu? Možná potřebujete získat barvu pozadí zvýrazněného odstavce nebo budujete motivační engine, který se přizpůsobuje uživatelem definovaným stylům. Zkrátka, chcete **select element by class**, získat jeho vypočítaný styl a pak **extract CSS properties** pro další zpracování.  
@@ -224,8 +220,3 @@ Dále můžete zkoumat **extract css properties java** pro složitější scén�
 Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte komentář níže a šťastné programování!
 
 ![Diagram showing how Java reads CSS, selects an element by class, and extracts computed style – how to read css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

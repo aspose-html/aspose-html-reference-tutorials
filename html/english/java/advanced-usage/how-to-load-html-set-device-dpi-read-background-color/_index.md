@@ -83,9 +83,6 @@ tags:
 - convert html to pdf
 title: How to use Aspose.HTML for Java to convert HTML to PDF and read background color
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # How to convert HTML to PDF in Java and read background color
 
@@ -257,25 +254,12 @@ A: Yes, a commercial Aspose.HTML license removes evaluation limits and enables f
 **Tested With:** Aspose.HTML for Java 23.9  
 **Author:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
 
 ## Related Tutorials
 
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML]({{< relref "html/java/advanced-usage/css-extensions-adding-title-page-number" >}})
-- [Convert Html To Pdf In Java Set Pdf Page Size Resolution And]({{< relref "html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and" >}})
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML]({{< relref "html/java/configuring-environment" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](../css-extensions-adding-title-page-number/)
+- [Convert Html To Pdf In Java Set Pdf Page Size Resolution And](../../conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](../../configuring-environment/)

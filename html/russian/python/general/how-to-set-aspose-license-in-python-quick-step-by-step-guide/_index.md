@@ -31,10 +31,6 @@ title: Как установить лицензию Aspose в Python – бы�
 url: /ru/python/general/how-to-set-aspose-license-in-python-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить лицензию Aspose в Python – Полное руководство
 
 Установить лицензию Aspose в Python — распространённое препятствие, когда вы начинаете автоматизировать преобразования HTML‑в‑PDF. Если вы когда‑либо сталкивались с загадочной ошибкой «License not found», вы не одиноки. В этом руководстве мы пройдем пошагово процесс применения вашей лицензии Aspose.HTML, проверим её работу и устраним типичные проблемы — без догадок.
@@ -205,8 +201,3 @@ apply_license_from_env()
 
 - [Применение лицензии с измерением в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

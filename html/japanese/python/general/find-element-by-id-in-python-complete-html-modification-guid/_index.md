@@ -44,10 +44,6 @@ title: PythonでIDによる要素検索 – 完全HTML改変ガイド
 url: /ja/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでidで要素を検索 – 完全なHTML変更ガイド
 
 HTMLファイル内で **find element by id** を使って要素を検索し、すぐにページタイトルを更新したことがありますか？ あなただけではありません。静的サイトの移行を自動化したり、デプロイ前にテンプレートを微調整したりする際に、**change html title** をプログラムで行えることは、手作業のコピー＆ペーストに費やす時間を何時間も節約します。
@@ -269,7 +265,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 ![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -277,8 +272,3 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

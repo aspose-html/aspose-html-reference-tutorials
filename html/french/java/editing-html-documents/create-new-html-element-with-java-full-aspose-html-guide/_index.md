@@ -24,10 +24,6 @@ title: Créer un nouvel élément HTML avec Java – Guide complet d’Aspose.HT
 url: /fr/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouvel élément HTML avec Java – Guide complet Aspose.HTML
 
 Vous êtes-vous déjà demandé **comment créer un nouvel élément html** depuis Java sans vous battre avec des analyseurs bas‑niveau ? Vous n'êtes pas seul. De nombreux développeurs doivent **modifier html avec java** à la volée — pensez aux modèles d'e‑mail, à la génération dynamique de rapports ou à de simples ajustements de contenu. Dans ce tutoriel, nous chargerons un fichier HTML, injecterons une nouvelle balise `<p>`, puis enregistrerons le résultat, le tout avec Aspose.HTML pour Java.
@@ -209,8 +205,3 @@ Prochaines étapes ? Essayez de charger un document HTML depuis une URL, de ma
 Des questions supplémentaires ? Laissez un commentaire, expérimentez avec le code, et bon codage !
 
 ![exemple de création d'un nouvel élément html](image.png "Capture d'écran montrant un nouveau paragraphe ajouté à la page HTML – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

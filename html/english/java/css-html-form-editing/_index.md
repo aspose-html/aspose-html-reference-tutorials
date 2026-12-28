@@ -7,10 +7,6 @@ weight: 21
 url: /java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS and HTML Form Editing with Aspose.HTML for Java
 
 ## Introduction
@@ -137,10 +133,3 @@ Learn how to retrieve CSS styles from an HTML element using Aspose.HTML for Java
 
 ### [How to read CSS and extract background color from an HTML file in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 How to read CSS in Java and extract background color from an element. Learn to parse HTML file, get element style, and read background color.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

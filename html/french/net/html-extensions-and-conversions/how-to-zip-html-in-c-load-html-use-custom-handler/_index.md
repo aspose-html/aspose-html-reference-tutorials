@@ -27,16 +27,6 @@ title: Comment compresser du HTML en C# – Charger le HTML et utiliser un gesti
 url: /fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment zipper du HTML en C# – Guide complet de bout en bout
 
 Vous vous êtes déjà demandé **comment zipper du HTML** tout en pouvant modifier le fichier original et même le rendre sous forme d’image ? Peut‑être créez‑vous un outil de reporting qui doit regrouper une page web avec ses ressources, ou vous voulez simplement livrer un site statique sous forme d’une archive unique. Dans les deux cas, vous êtes au bon endroit.
@@ -253,8 +243,3 @@ Prochaines étapes ? Essayez de compresser plusieurs pages dans une même arch
 Bon codage, et profitez de la simplicité d’empaqueter du contenu web avec C# ! 
 
 ![Diagramme montrant le flux depuis le chargement du HTML, l’application d’un gestionnaire personnalisé, la compression, et le rendu en PNG](https://example.com/placeholder.png "diagramme d’exemple de comment zipper du html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

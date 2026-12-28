@@ -45,10 +45,6 @@ title: Převod HTML na WebP v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na WebP v Javě – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **convert html to webp** provést, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují *save html as webp* pro responzivní stránky nebo e‑mailové newslettery s nízkou šířkou pásma.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [HTML na obrázek Java – Převod HTML na TIFF s Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg na png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Převod EPUB na obrázek pomocí Aspose.HTML pro Java – Nastavení vlastní velikosti stránky](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

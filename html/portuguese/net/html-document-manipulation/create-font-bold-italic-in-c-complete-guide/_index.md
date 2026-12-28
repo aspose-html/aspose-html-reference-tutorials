@@ -29,10 +29,6 @@ title: Criar Fonte Negrito Itálico em C# – Guia Completo
 url: /pt/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Fonte Negrito Itálico em C# – Guia Completo
 
 Já precisou **criar fonte negrito itálico** em um projeto de renderização web em C# mas não sabia qual API chamar? Você não está sozinho — muitos desenvolvedores encontram esse obstáculo ao começar a usar o Aspose.Html. A boa notícia é que você pode **criar fonte negrito itálico** em apenas duas linhas de código, e também aprenderá a **aplicar múltiplos estilos de fonte** e **definir a família e tamanho da fonte** ao mesmo tempo.
@@ -177,7 +173,6 @@ Sinta‑se à vontade para ajustar o exemplo, inseri‑lo em um pipeline maior d
 
 ![Captura de tela mostrando o texto Arial negrito‑itálico criado pelo tutorial – exemplo de criar fonte negrito itálico](https://example.com/images/create-font-bold-italic.png "exemplo de criar fonte negrito itálico")
 
-
 ## What Should You Learn Next?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -185,8 +180,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Como combinar fontes programaticamente em C# – Guia passo a passo](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Criar PDF a partir de HTML – Definir folha de estilo do usuário no Aspose.HTML para Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Como incorporar fontes ao converter EPUB para PDF em Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

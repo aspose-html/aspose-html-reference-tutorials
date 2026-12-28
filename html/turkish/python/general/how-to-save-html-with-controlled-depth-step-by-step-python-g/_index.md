@@ -28,10 +28,6 @@ title: Kontrollü Derinlikle HTML Nasıl Kaydedilir – Adım Adım Python Rehbe
 url: /tr/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Kontrol Edilen Derinlikle Kaydetme – Adım Adım Python Rehberi
 
 HTML'yi kaydetmek, onlarca resim, betik ve stil sayfası çeken devasa sayfalarla uğraşırken zorlayıcı görünebilir. Bu öğreticide bir HTML belgesini yüklemeyi, kaynak yönetimini yapılandırmayı ve **derinliği nasıl sınırlayacağınızı** adım adım göstereceğiz, böylece işlem sonsuz bir özyinelemeye dönüşmez.
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

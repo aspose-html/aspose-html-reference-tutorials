@@ -60,10 +60,6 @@ title: HTML'yi PDF'ye Dönüştür – Derinlik Sınırlamasıyla Tam Rehber
 url: /tr/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştür – Derinlik Sınırlamalı Tam Kılavuz
 
 Hiç **HTML'yi PDF'ye dönüştürmek** istediğinizde, sonsuz bağlı kaynakların dosya boyutunuzu şişirmesinden endişe ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, **web sayfasını PDF olarak kaydetmeye** çalıştığında, dış CSS, JavaScript ve hatta orada olmaması gereken resimlerle dolu devasa bir belgeyle karşılaşıyor.
@@ -287,8 +283,3 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın – yardı
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

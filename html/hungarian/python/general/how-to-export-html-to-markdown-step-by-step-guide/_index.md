@@ -66,10 +66,6 @@ title: Hogyan exportáljunk HTML‑t Markdown‑be – Lépésről lépésre út
 url: /hu/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk HTML‑t Markdown‑ba – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk html**‑t egy tiszta, olvasható Markdown fájlba? Lehet, hogy egy örökölt weboldalad tele van `<a>` címkékkel és bekezdésblokkokkal, és át kell helyezned ezt a tartalmat egy statikus weboldalkészítőbe. Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába a tartalom migrálásakor.
@@ -263,8 +259,3 @@ Boldog kódolást, és legyen a Markdown‑od mindig tiszta!
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

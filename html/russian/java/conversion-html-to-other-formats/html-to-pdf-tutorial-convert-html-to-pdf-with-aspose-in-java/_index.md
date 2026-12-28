@@ -32,10 +32,6 @@ title: Учебник по преобразованию HTML в PDF – Конв
 url: /ru/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Convert HTML to PDF with Aspose in Java
 
 Когда‑нибудь задумывались, как работает **html to pdf tutorial** в реальном Java‑проекте? Возможно, у вас есть статическая веб‑страница, и вам нужен печатный PDF для счетов, отчетов или электронных книг. В этом руководстве мы пройдем все шаги по **create pdf from html**, **save html as pdf** и **generate pdf from html** с использованием Aspose.HTML for Java. Никаких расплывчатых ссылок — только полностью готовый пример, который можно сразу вставить в IDE.
@@ -212,14 +208,8 @@ my-pdf-project/
 
 Счастливого кодинга, и пусть ваши PDF всегда выглядят точно так, как вы задумали! 🚀
 
-
 ## What Should You Learn Next?
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

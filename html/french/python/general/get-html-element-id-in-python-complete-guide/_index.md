@@ -58,10 +58,6 @@ title: Obtenir l'ID d'un élément HTML en Python – Guide complet
 url: /fr/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir l'ID d'un élément HTML en Python – Guide complet
 
 Vous avez déjà eu besoin d'**obtenir l'ID d'un élément HTML en Python** mais vous ne saviez pas comment charger des octets bruts en tant que document ? Dans ce tutoriel, nous vous montrerons comment **convertir des octets en HTML**, **récupérer un élément par son ID**, et **afficher un élément HTML** en utilisant la bibliothèque Aspose.HTML.  
@@ -252,8 +248,3 @@ Vous avez un extrait HTML difficile à analyser ? Laissez un commentaire ci‑
 - [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

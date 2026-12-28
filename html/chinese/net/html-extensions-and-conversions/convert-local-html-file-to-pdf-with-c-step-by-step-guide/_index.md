@@ -26,10 +26,6 @@ title: 使用 C# 将本地 HTML 文件转换为 PDF – 逐步指南
 url: /zh/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将本地 HTML 文件转换为 PDF（使用 C#）——完整编程演练
 
 是否曾经需要**将本地 HTML 文件转换为 PDF**，但不确定哪个库能够保持样式完整？你并不是唯一的——开发者经常需要处理 HTML 到 PDF 的转换，尤其是在实时生成发票或报告时。
@@ -243,8 +239,3 @@ Aspose 提供带水印的临时评估许可证。生产环境请购买正式许�
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

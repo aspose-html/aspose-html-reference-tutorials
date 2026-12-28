@@ -7,10 +7,6 @@ weight: 22
 url: /de/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenverarbeitung und Stream-Verwaltung in Aspose.HTML für Java
 
 ## Einführung
@@ -28,9 +24,3 @@ Lassen Sie uns zunächst darüber sprechen, was Speicherströme sind. Stellen Si
 Konvertieren Sie HTML mit Aspose.HTML für Java unter Verwendung von Speicherströmen in JPEG. Folgen Sie dieser Schritt-für-Schritt-Anleitung für die nahtlose Konvertierung von HTML in Bilder.
 ### [Java Fixed Thread Pool: Bilder in parallelen Dateien zählen](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Verwenden Sie einen festen Thread-Pool, um Bilder in mehreren Dateien parallel zu zählen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

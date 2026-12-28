@@ -24,10 +24,6 @@ title: HTML mentése PDF-ként C#-ban – Teljes útmutató betűtípusokkal
 url: /hu/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése PDF‑ként C#‑ban – Teljes útmutató betűtípusokkal
 
 Szükséged volt már **HTML PDF‑ként mentésére** egy C# alkalmazásból, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő ütközik ebbe a helyzetbe, amikor számlákat, jelentéseket vagy nyomtatható nyugtákat szeretne közvetlenül a webes tartalomból előállítani.  
@@ -269,8 +265,3 @@ Ezzel az útmutatóval **konvertálhatsz HTML‑t PDF‑re**, **generálhatsz PD
 - Integráld ezt a munkafolyamatot egy ASP.NET Core API‑ba, hogy a webszolgáltatásod kérésre PDF‑eket adjon vissza.  
 
 Van kérdésed a speciális esetekkel kapcsolatban, vagy segítségre van szükséged a renderelési csővezeték finomhangolásához? Írj egy kommentet alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

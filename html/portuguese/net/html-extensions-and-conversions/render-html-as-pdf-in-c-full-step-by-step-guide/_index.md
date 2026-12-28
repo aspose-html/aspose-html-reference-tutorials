@@ -52,10 +52,6 @@ title: Renderizar HTML como PDF em C# – Guia Completo Passo a Passo
 url: /pt/net/html-extensions-and-conversions/render-html-as-pdf-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML como PDF em C# – Guia Completo Passo a Passo
 
 Já precisou **renderizar HTML como PDF** mas não tinha certeza de qual biblioteca escolher para um projeto .NET? Você não está sozinho. Em muitos aplicativos corporativos você vai se deparar com a necessidade de **converter HTML para PDF C#** para faturas, relatórios ou folhetos de marketing — basicamente sempre que quiser uma versão imprimível de uma página web.
@@ -288,8 +284,3 @@ Tem dúvidas ou encontrou algum problema? Deixe um comentário abaixo e vamos so
 - [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

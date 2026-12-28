@@ -24,10 +24,6 @@ title: cara men‑query HTML di Java – memuat HTML, selector CSS, dan mengekst
 url: /id/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengquery html di Java – Tutorial Lengkap
 
 Pernah bertanya-tanya **how to query html** dari file lokal menggunakan Java biasa? Mungkin Anda sedang membuat price‑watcher, content scraper, atau hanya perlu mengambil judul bab dari e‑book. Menurut pengalaman saya, hambatan terbesar bukanlah pustaka—melainkan menemukan kombinasi yang tepat antara memuat, memilih, dan mengekstrak data tanpa membuat Anda frustasi.  
@@ -184,8 +180,3 @@ Jika Anda menikmati panduan ini, coba langkah selanjutnya:
 * **Combine with Selenium** untuk halaman dinamis yang memerlukan eksekusi JavaScript.
 
 Selamat coding, semoga query HTML Anda selalu mengembalikan data yang Anda butuhkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Keskin Görüntüler İçin Antialiasing'i Nasıl Devre Dışı Bırakıl
 url: /tr/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Antialiasing'i Devre Dışı Bırakarak Daha Keskin Görüntüler – Adım Adım Kılavuz
 
 HTML'yi bir görüntüye render ederken **antialiasing'i nasıl devre dışı bırakacağınızı** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, simgeleri veya şemaları bulanıklaştığında duvara çarpar çünkü renderlayıcı varsayılan olarak her kenarı yumuşatır. İyi haber? Antialiasing'i kapatmak tek satırlık bir işlem ve piksel‑tam senaryolar için **görüntü keskinliğini anında artırır**.
@@ -224,8 +220,3 @@ Bu kılavuzu faydalı bulduysanız, beğenin, bir ekip arkadaşınızla paylaş�
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

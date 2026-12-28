@@ -24,10 +24,6 @@ title: C#'de anti-aliasing nasıl etkinleştirilir – Tam Font‑Stil Rehberi
 url: /tr/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta anti‑aliasing nasıl etkinleştirilir – Tam Font‑Stil Kılavuzu
 
 Hiç **C#’ta metin çizerken anti‑aliasing’i nasıl etkinleştireceğinizi** merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, UI’lerinin yüksek DPI ekranlarda tırtıklı görünmesi sorunuyla karşılaşıyor ve çözüm genellikle birkaç özellik değişikliğiyle gizli kalıyor. Bu öğreticide anti‑aliasing’i açma adımlarını, **kalın (bold) nasıl uygulanır** ve hatta **düşük çözünürlüklü ekranlarda keskin kalması için hinting nasıl kullanılır** konularını ele alacağız. Sonunda **font stilini programatik olarak ayarlayabilecek** ve **birden fazla font stilini** sorunsuz bir şekilde birleştirebileceksiniz.
@@ -253,8 +249,3 @@ Sırada ne var? Şunları keşfedebilirsiniz:
 - **Kullanıcı‑kontrollü UI** (anti‑aliasing/hinting için onay kutuları) ekleyerek etkileri gerçek zamanlı görme.
 
 `TextOptions` sınıfını özelleştirmekten, fontları değiştirmekten veya bu mantığı bir WPF ya da WinUI uygulamasına entegre etmekten çekinmeyin. İlkeler aynı kalır: ayarlayın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

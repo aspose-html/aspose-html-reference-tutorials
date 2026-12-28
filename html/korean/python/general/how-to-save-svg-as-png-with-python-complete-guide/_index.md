@@ -58,10 +58,6 @@ title: Python으로 SVG를 PNG로 저장하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 SVG를 PNG로 저장하는 방법 – 완전 가이드
 
 래스터 이미지로 **SVG를 저장하는 방법**이 필요하다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 보여줍니다. 벡터 SVG 파일을 로드하고, 필요에 따라 이미지 저장 설정을 조정하며, 단 3줄의 코드로 PNG로 내보내는 방법을 배울 수 있습니다.
@@ -251,8 +247,3 @@ PNG size: (1024, 768), mode: RGBA
 - [svg to png java – Aspose.HTML for Java를 사용한 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML을 사용하여 .NET에서 SVG 문서를 PNG로 렌더링](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Java로 SVG를 PNG로 변환할 때 DPI 설정 방법](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

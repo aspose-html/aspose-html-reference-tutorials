@@ -50,10 +50,6 @@ title: Fixed Thread Pool Java를 사용한 HTML을 PDF로 변환 – 단계별 �
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환하기 - 고정 스레드 풀 Java – 전체 튜토리얼
 
 Ever needed to **convert HTML to PDF** but felt your single‑threaded approach was a bottleneck? You're not alone. In many batch‑processing scenarios—think newsletters, invoices, or static site builds—speed matters, and a fixed thread pool can give you the boost you need.  
@@ -311,11 +307,6 @@ A: 예, 각 테넌트의 변환이 독립된 작업으로 실행되고 테넌트
 **테스트 환경:** Aspose.HTML 24.12 for Java  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- Maven -->
 <dependency>
@@ -330,11 +321,3 @@ A: 예, 각 테넌트의 변환이 독립된 작업으로 실행되고 테넌트
 - [고정 스레드 풀을 사용한 병렬 HTML → PDF 변환 만들기](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [스레드 풀을 사용한 Java 완전 가이드로 HTML을 PDF로 저장](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Java에서 HTML을 PDF로 변환하고 PDF 페이지 크기 및 해상도 설정](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/converting-epub-to-xps/convert-epub-to-xps-specify-custom-stream-p
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk EPUB-ot XPS-re egy egyedi adatfolyam-szolgáltatóval
 
 A mai digitális kiadói világban a **how to convert EPUB to XPS** gyakori követelmény—akár nyomtatáshoz, archiváláshoz vagy Windows eszközök közötti megosztáshoz szükséges rögzített elrendezésű ábrázolásra van szükség. Az Aspose.HTML for Java egyszerűvé teszi ezt a konverziót, és egy egyedi memória adatfolyam-szolgáltató használatával a teljes folyamat memóriában marad, ami tökéletes felhőalapú vagy nagy teljesítményű forgatókönyvekhez. Az alábbiakban mindent megtalál, ami a kezdéshez szükséges, a követelményektől egy teljes, futtatható példáig.
@@ -172,10 +168,3 @@ A dokumentációért és támogatásért látogassa meg a [Aspose.HTML for Java 
 **Utoljára frissítve:** 2026-03-29  
 **Tesztelve ezzel:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

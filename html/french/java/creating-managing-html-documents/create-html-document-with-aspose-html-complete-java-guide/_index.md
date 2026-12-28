@@ -32,10 +32,6 @@ title: Créer un document HTML avec Aspose.HTML - Guide complet Java
 url: /fr/java/creating-managing-html-documents/create-html-document-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML avec Aspose.HTML – Guide complet Java
 
 Vous vous êtes déjà demandé comment **créer un document HTML avec Aspose.HTML** sans jongler avec un moteur de navigateur complet ? Vous n'êtes pas seul. De nombreux développeurs Java ont besoin d'une méthode légère pour générer ou modifier du HTML côté serveur, et Aspose.HTML rend cela étonnamment simple.
@@ -210,8 +206,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Comment modifier l'arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

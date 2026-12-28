@@ -21,10 +21,6 @@ title: 顶层 await 示例 – 在 JavaScript 中使用 await 延迟
 url: /zh/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # top level await 示例 – 在 JavaScript 中使用 await delay
 
 你是否曾想过如何在不将所有代码包装在 async IIFE 中的情况下暂停模块执行？这正是 **top level await example** 能做到的。在本教程中，我们将演示一个使用 `await delay javascript` 延迟工作的 tiny web page，然后创建一个利用 **public class fields javascript** 的 `increment counter class`。完成后，你将拥有一个完整的、可直接复制粘贴的代码片段，可在任何现代浏览器中运行。
@@ -161,8 +157,3 @@ A: 对计数器本身不是必需的，但静态块是演示代码在加载时 *
 接下来，你可以尝试更复杂的 async 流程，用真实的 API 调用替代 delay，或为类添加更多方法。记住，现代 JavaScript 允许你将模块视为一等的 async 实体——无需额外的包装器。
 
 祝编码愉快，欢迎在评论中分享你的变体。如果你觉得本指南有帮助，请分享给仍在与 async 模式搏斗的同事！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

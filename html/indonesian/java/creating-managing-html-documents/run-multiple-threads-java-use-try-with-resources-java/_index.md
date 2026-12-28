@@ -23,10 +23,6 @@ title: menjalankan beberapa thread java – gunakan try with resources java
 url: /id/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jalankan beberapa thread java – gunakan try with resources java
 
 Pernah bertanya-tanya bagaimana cara **menjalankan beberapa thread java** tanpa saling mengganggu? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika mencoba berbagi objek yang dapat diubah di antara thread. Kabar baik? Ada cara yang bersih dan modern untuk melakukannya, dan dimulai dengan pernyataan `try‑with‑resources`.
@@ -249,8 +245,3 @@ Dari sini Anda mungkin ingin menjelajahi:
 - Menambahkan penanganan error yang lebih canggih atau logika retry untuk I/O yang tidak stabil.
 
 Cobalah, ubah jumlah pekerja, dan lihat output konsol tetap teratur—tidak
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

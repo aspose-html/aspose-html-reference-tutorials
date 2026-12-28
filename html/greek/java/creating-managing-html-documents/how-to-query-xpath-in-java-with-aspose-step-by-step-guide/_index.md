@@ -25,10 +25,6 @@ title: Πώς να κάνετε ερώτημα xpath σε Java με το Aspose 
 url: /el/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε ερώτημα xpath σε Java με το Aspose – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε ερώτημα xpath** μέσα σε ένα πρόγραμμα Java χωρίς να προσθέσετε μια βαριά βιβλιοθήκη DOM; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να διαβάσουν ένα αρχείο HTML java, να εντοπίσουν συγκεκριμένα στοιχεία, και στη συνέχεια να μετρήσουν συνδέσμους ή να επαναλάβουν έναν NodeList java—όλα με έναν καθαρό, τύπο‑ασφαλή τρόπο.  
@@ -218,8 +214,3 @@ NodeList matches = htmlDoc.querySelectorAll(
 Επόμενα βήματα; Δοκιμάστε να εξάγετε άλλα χαρακτηριστικά (όπως `data-id`), αλλάξτε τον επιλογέα ώστε να στοχεύει στοιχεία `<section>`, ή πειραματιστείτε με συναρτήσεις XPath όπως `position()` για σελιδοποίηση αποτελεσμάτων. Το ίδιο μοτίβο κλιμακώνεται από μικρά αποσπάσματα κώδικα μέχρι πλήρη εργαλεία web‑scraping.
 
 Έχετε μια ιδέα που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο, ή κάντε fork το απόσπασμα στο GitHub και υποβάλετε ένα pull request. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Python에서 임베디드 리소스 파일 읽기 – 완전 가이드
 url: /ko/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 임베디드 리소스 파일 읽기 – 완전 가이드
 
 Python에서 **임베디드 리소스 파일 읽기**가 필요했지만 어떤 모듈을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 라이선스, 이미지 또는 작은 데이터 파일을 휠에 포함시킬 때, 런타임에 해당 리소스를 추출하는 일은 퍼즐을 푸는 듯한 느낌을 줄 수 있습니다.  
@@ -308,14 +304,8 @@ Python에서 **임베디드 리소스 파일 읽기**에 필요한 모든 과정
 
 ![Read embedded resource file example diagram](read-embedded-resource.png "Diagram showing the flow of reading an embedded resource file in Python")
 
-
 ## Related Tutorials
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

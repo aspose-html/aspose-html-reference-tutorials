@@ -21,10 +21,6 @@ title: Uložení HTML jako ZIP v C# – Kompletní průvodce s vlastním správc
 url: /cs/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP v C# – Kompletní průvodce s vlastním manipulátorem zdrojů
 
 Už jste se někdy zamysleli, jak **uložit HTML jako ZIP** v C# bez toho, abyste si trhali vlasy? Nejste v tom sami – mnoho vývojářů narazí na problém, když potřebují distribuovat HTML stránku spolu s obrázky, CSS nebo JavaScript soubory. Dobrá zpráva? S Aspose.HTML to můžete provést v několika přehledných krocích a **vlastní manipulátor zdrojů** proces učiní bezbolestným.
@@ -218,8 +214,3 @@ Všechny tyto scénáře staví na stejném **custom resource handler** vzoru a 
 ### Závěrečné myšlenky
 
 Právě jste viděli, jak snadné je **uložit HTML jako ZIP** v C#, když použijete Aspose.HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

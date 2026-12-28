@@ -23,10 +23,6 @@ title: C#에서 HTML‑to‑PDF에 대한 안티앨리어싱 활성화 방법
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML‑to‑PDF에 대한 안티앨리어싱 활성화 방법
 
 HTML 페이지를 PDF로 변환할 때 **안티앨리어싱을 어떻게 활성화할지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 출력이 들쭉날쭉하게 보이는 문제에 직면합니다, 특히 Linux 기반 CI 파이프라인에서 그렇습니다. 좋은 소식은? Aspose.Html 코드를 몇 줄만 추가하면 가장자리를 부드럽게 만들고, 굵은 스타일을 적용하며, 손쉽게 깔끔한 PDF를 얻을 수 있다는 것입니다.
@@ -185,8 +181,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 우리는 C#에서 **HTML PDF를 렌더링**할 때 **안티앨리어싱을 활성화하는 방법**, **굵은 스타일을 적용하는 방법**, 그리고 Aspose.Html을 사용해 **HTML을 변환하는 방법**을 모두 다루었습니다. 위의 완전한 코드 스니펫은 어떤 .NET 프로젝트에도 바로 삽입할 수 있으며, 선택적인 변형들을 통해 스트리밍이나 Docker 기반 빌드와 같은 복잡한 시나리오에도 견고한 기반을 제공합니다.
 
 다음 단계는? `PdfSaveOptions`를 `PngSaveOptions`로 교체해 고해상도 스크린샷을 생성하거나, 맞춤 CSS를 실험해 동적 브랜딩을 구현해 보세요. 다른 출력에 대해 궁금하다면
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

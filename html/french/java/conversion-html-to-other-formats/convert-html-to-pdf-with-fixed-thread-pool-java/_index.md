@@ -61,10 +61,6 @@ title: Convertir HTML en PDF avec un pool de threads fixe en Java
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec un pool de threads fixe Java
 
 Vous êtes‑vous déjà demandé comment **convertir HTML en PDF** à une vitesse fulgurante sans saturer votre CPU ? Vous n'êtes pas seul — de nombreux développeurs se heurtent à un mur lorsqu'ils essaient de traiter des dizaines de rapports HTML d'un seul coup. Bonne nouvelle ? Un **fixed thread pool java** peut transformer ce goulot d'étranglement en un pipeline fluide et parallèle.
@@ -220,8 +216,6 @@ Ceci constitue le flux complet **convert HTML to PDF**, encapsulé dans une appl
 
 ## Code source complet (prêt à copier‑coller)
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -229,8 +223,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/english/java/configuring-environment/)
 - [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – Nettoyage parallèle de HTML avec ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

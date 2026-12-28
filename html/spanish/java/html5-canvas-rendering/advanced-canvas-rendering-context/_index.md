@@ -85,10 +85,6 @@ url: /es/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un degradado en Canvas con Aspose.HTML para Java
 
 ## Introducción
@@ -233,15 +229,8 @@ Ahora sabes **cómo dibujar un degradado** en un Canvas HTML5 usando Aspose.HTML
 **Probado con:** Aspose.HTML para Java (última versión)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Convertir HTML a PDF Java – Configurar entorno en Aspose.HTML](/html/java/configuring-environment/)
 - [Crear PDF desde Canvas usando Aspose.HTML para Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Cómo usar Aspose.HTML para Java - Dominar el renderizado de Canvas HTML5](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

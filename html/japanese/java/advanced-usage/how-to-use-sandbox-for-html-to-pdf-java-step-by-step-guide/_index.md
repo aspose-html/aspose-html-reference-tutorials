@@ -22,16 +22,6 @@ title: HTMLからPDFへのJava用サンドボックスの使い方 – ステッ
 url: /ja/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Java のサンドボックス使用方法 – 完全ガイド
 
 HTMLページをJavaでPDFに変換する際に **サンドボックスの使い方** を疑問に思ったことはありませんか？ あなただけではありません—HTMLがスクリプトや特定のブラウザフィンガープリントに依存していると、多くの開発者が壁にぶつかり、変換結果が元のページと全く違って見えてしまいます。  
@@ -240,8 +230,3 @@ public class SandboxExample {
 基本を超えてさらに進みたい場合は、デバイスサイズを変更したり、ネットワークアクセスを有効にしたり、圧縮レベルなどの異なる PDF オプションを試したりしてください。同じパターンは、バッチで複数の HTML ファイルを変換したり、動的に生成されたレポートをレンダリングしたりする場合にも有効です。  
 
 エッジケースに関する質問や、国際化 PDF のためのフォント埋め込み方法を見たい場合は、下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

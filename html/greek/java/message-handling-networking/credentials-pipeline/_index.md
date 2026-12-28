@@ -77,10 +77,6 @@ url: /el/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαχειριστείτε διαπιστευτήρια στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -200,10 +196,3 @@ A: Προσθέστε έναν χειριστή καταγραφής (π.χ., `n
 - [Φόρτωση εγγράφων HTML με διαπιστευτήρια σε .NET με Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Ασύγχρονη φόρτωση εγγράφων HTML σε .NET με Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

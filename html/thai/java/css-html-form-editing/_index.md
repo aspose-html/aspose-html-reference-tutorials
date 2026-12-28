@@ -7,10 +7,6 @@ weight: 21
 url: /th/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแก้ไขแบบฟอร์ม CSS และ HTML ด้วย Aspose.HTML สำหรับ Java
 
 ## การแนะนำ
@@ -46,12 +42,6 @@ url: /th/java/css-html-form-editing/
 เรียนรู้วิธีโหลดไฟล์ HTML, ใช้ตัวเลือก CSS เพื่อดึงหัวข้อใน Java อย่างง่ายดาย
 ### [รับ Computed Style ด้วย Java – ดึงสีพื้นหลังจาก HTML](./get-computed-style-java-extract-background-color-from-html/)
 เรียนรู้วิธีดึงสีพื้นหลังจาก HTML ด้วยการใช้ Computed Style ของ Aspose.HTML สำหรับ Java
-
-
-
-
-
-
 
 ### [วิธีอ่าน CSS จาก HTML ด้วย Aspose.HTML ใน Java](./how-to-read-css-from-html-with-aspose-html-in-java/)
 เรียนรู้วิธีอ่านไฟล์ CSS จาก HTML ด้วย Aspose.HTML สำหรับ Java อย่างละเอียด
@@ -133,9 +123,3 @@ url: /th/java/css-html-form-editing/
 
 ### [วิธีอ่าน CSS และดึงสีพื้นหลังจากไฟล์ HTML ด้วย Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 วิธีอ่าน CSS ใน Java และดึงสีพื้นหลังจากองค์ประกอบ เรียนรู้การแยกวิเคราะห์ไฟล์ HTML, รับสไตล์ขององค์ประกอบ, และอ่านสีพื้นหลัง.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

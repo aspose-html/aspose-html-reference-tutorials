@@ -64,10 +64,6 @@ title: Converti EPUB in PDF con Python – Guida completa passo‑passo
 url: /it/python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert EPUB to PDF in Python – Guida Completa Passo‑Passo
 
 Ti sei mai chiesto come **convertire EPUB in PDF** senza dover cercare infiniti plugin? Non sei il solo. Che tu stia creando uno strumento per la tua libreria personale o automatizzando la generazione di report, trasformare un e‑book in un PDF stampabile è una necessità comune. La buona notizia? Con poche righe di Python puoi farlo—senza copiare‑incollare manualmente.
@@ -271,8 +267,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Custom PDF Page Size - Specifying PDF Save Options for EPUB to PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
 - [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

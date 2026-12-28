@@ -23,10 +23,6 @@ title: دليل تحويل HTML إلى PDF – تحويل HTML إلى PDF بسط
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل HTML إلى PDF – تحويل HTML إلى PDF بسطر واحد باستخدام Java
 
 هل احتجت يوماً إلى **html to pdf tutorial** يعمل فعلاً من المحاولة الأولى؟ لست وحدك—العديد من المطورين يحدقون في الوثائق ويتساءلون لماذا تبدو عملية التحويل البسيطة كأنها علم صواريخ. الخبر السار هو أنه مع Aspose.HTML for Java يمكنك **create pdf from html** بسطر واحد من الشيفرة.  
@@ -213,8 +209,3 @@ java -Xmx2g -cp yourapp.jar ConvertHtmlToPdfOneLine
 الخطوات التالية؟ جرّب تحويل تقرير HTML ديناميكي يُنشئه servlet، أو جرب توافق PDF/A بتعديل `PdfSaveOptions`. نفس النمط يعمل للتحويلات الدفعة — ضع السطر الواحد داخل حلقة وستحصل على خط أنابيب قوي لإنشاء PDF.  
 
 هل لديك أسئلة حول الحالات الخاصة أو الترخيص؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

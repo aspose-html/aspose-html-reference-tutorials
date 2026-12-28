@@ -28,10 +28,6 @@ title: HTML 轉圖教學：使用 Aspose 將 HTML 轉換為 PNG
 url: /zh-hant/java/conversion-html-to-various-image-formats/html-to-image-tutorial-convert-html-to-png-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html to Image Tutorial – Turning Web Pages into PNGs with Aspose
 
 有沒有想過如何將 **html to image tutorial** 風格的網頁內容轉換成清晰的 PNG 檔案？你並不是唯一有這個疑問的人。許多開發者在需要取得 HTML 頁面的像素完美快照時會卡關——可能是為了電子郵件縮圖、報告或自動化測試。
@@ -212,8 +208,3 @@ public class HtmlToImageTutorial {
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

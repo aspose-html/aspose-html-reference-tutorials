@@ -23,10 +23,6 @@ title: Tạo PDF từ HTML – Hướng dẫn đầy đủ với Aspose.Html
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-html-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Hướng Dẫn Toàn Diện với Aspose.Html
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng không chắc thư viện nào sẽ cho bạn văn bản sắc nét và việc hiển thị đáng tin cậy? Bạn không phải là người duy nhất. Nhiều nhà phát triển phải vật lộn với mê cung *html to pdf conversion*, đặc biệt khi kết quả bị mờ hoặc bố cục bị dịch chuyển.  
@@ -204,8 +200,3 @@ Mỗi chủ đề này có thể được giải quyết bằng một vài dòng
 Chúng tôi đã hướng dẫn **cách tạo PDF từ HTML** bằng Aspose.Html, trình bày **render html to pdf** với hinting được bật, và giải thích lý do phía sau **cải thiện chất lượng văn bản pdf**. Đoạn mã hoàn chỉnh, có thể sao chép‑dán ở trên cung cấp cho bạn một điểm khởi đầu vững chắc cho bất kỳ dự án .NET nào cần **html to pdf conversion** đáng tin cậy.  
 
 Hãy thoải mái thử nghiệm—thay đổi HTML, bật/tắt `UseHinting`, hoặc chèn CSS của riêng bạn. Khi bạn sẵn sàng cho thử thách tiếp theo, khám phá việc nhúng phông chữ hoặc tạo báo cáo đa trang. Chúc lập trình vui vẻ, và chúc PDF của bạn luôn sắc nét như lưỡi dao!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

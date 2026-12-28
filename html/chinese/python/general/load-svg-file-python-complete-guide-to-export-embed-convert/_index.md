@@ -33,10 +33,6 @@ title: 在 Python 中加载 SVG 文件 – 导出、嵌入与转换完整指南
 url: /zh/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 SVG 文件 Python – 完整指南：导出、嵌入和转换
 
 是否曾想过如何 **load SVG file python**，然后对其进行有用的操作？你并不是唯一的开发者——大家经常需要在脚本中读取 SVG，进行修改，或将其转换为光栅图像。在本教程中，我们将一步步演示这些操作，并介绍如何使用 Aspose .HTML 库 **export SVG from HTML**、**embed SVG in HTML**、**convert HTML to SVG**，以及 **convert SVG to PNG**。
@@ -239,8 +235,3 @@ Resized PNG saved.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

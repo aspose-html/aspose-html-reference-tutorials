@@ -51,10 +51,6 @@ title: PythonでSVGをPNGに保存する方法 – ステップバイステッ�
 url: /ja/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGをPNGとして保存する方法 – ステップバイステップガイド
 
 SVGをすばやく **PNGとして保存** したい場合、このガイドは完全で実行可能なソリューションを提供します。**SVGをPNGに変換** する方法、オプションのエクスポートパラメータの設定方法、Python が動作する任意のプラットフォームでスクリプトを実行する方法がわかります。  
@@ -237,7 +233,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -245,8 +240,3 @@ Image size: (800, 600) (pixels), mode: RGB
 - [PythonでSVGをPNGに変換 – 高解像度エクスポートガイド](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [PythonでSVGをPNGに変換 – 完全ステップバイステップガイド](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Aspose.HTML を使用した Python での SVG から PNG への変換](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

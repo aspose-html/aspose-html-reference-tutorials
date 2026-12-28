@@ -21,10 +21,6 @@ title: 如何在 Java 中提取 HTML – 提取文本并高亮显示单词
 url: /zh/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中提取 HTML – 提取文本并高亮单词
 
 是否曾经想过 **如何提取 html**，却因为文件庞大而抓狂？你并不是唯一的困惑者。当你需要从特定页面中提取纯文本、标记每一次出现的词汇，然后保存一个带高亮的版本时，这个过程往往像在玩刀叉杂耍。
@@ -201,8 +197,3 @@ public class TextDemo {
 我们已经展示了使用 Aspose.HTML for Java **如何提取 html**，并演示了 **从 html 中提取文本**、**在 html 中高亮单词** 以及 **如何搜索 html** 的完整流程。完整示例将所有步骤串联起来，复制、粘贴并运行即可。
 
 下一步？尝试将红色边框换成其他样式，或扩展搜索逻辑，以满足你的业务需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

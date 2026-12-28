@@ -23,10 +23,6 @@ title: HTML képpé renderelése C#-val – Teljes útmutató
 url: /hu/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése képpé C#-ban – Teljes útmutató
 
 Gondoltad már, **hogyan renderelj html** egy bitmapre anélkül, hogy nehézkes böngészőmotort kellene betölteni? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors PNG-re van szüksége egy kódrészletből, egy teljes oldalból, vagy akár egy ZIP‑be csomagolt HTML dokumentumból. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk végig, amely **antialiasinget engedélyez**, lehetővé teszi **HTML fájl betöltését**, támogatja a **HTML stringből** történő használatot, és megmutatja, hogyan alkalmazz **félkövér betűstílust** – mindezt tiszta C#-ban.
@@ -233,8 +229,3 @@ Következő lépések? Próbáld ki a `WebFontStyle.Bold` helyett `Italic` vagy 
 További kérdéseid vannak a HTML rendereléssel, antialiasing trükkökkel vagy ZIP csomagolással kapcsolatban? Hagyj megjegyzést, és jó kódolást!
 
 ![HTML renderelés példája](image-placeholder.png "HTML renderelés példája – antialiasinggel és félkövér szöveggel renderelt PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe DPI in te stellen bij het converteren van HTML naar PNG
 url: /nl/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DPI in te stellen bij het converteren van HTML naar PNG
 
 Heb je je ooit afgevraagd **hoe je DPI instelt** voor een rasterafbeelding die je van een webpagina genereert? Misschien bouw je een rapportagetool, een miniatuurservice of een print‑klaar asset‑pipeline—elk van deze scenario's begint meestal met een HTML‑document dat een high‑resolution PNG moet worden.  
@@ -199,8 +195,3 @@ We hebben **hoe je DPI instelt** behandeld wanneer je **HTML naar PNG converteer
 Volgende stappen? Probeer het PNG‑formaat te vervangen door JPEG om te zien hoe compressie samenwerkt met DPI, of experimenteer met batchverwerking om **convert HTML to PNG** op schaal te doen. Je kunt ook watermerken of aangepaste metadata toevoegen—beide worden ondersteund door de rijke API van Aspose.HTML.
 
 Heb je een lastig scenario dat niet behandeld is? Laat een reactie achter, en we lossen het samen op. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

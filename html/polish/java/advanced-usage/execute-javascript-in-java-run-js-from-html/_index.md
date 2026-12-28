@@ -25,10 +25,6 @@ title: Wykonaj JavaScript w Javie – Uruchom JS z HTML
 url: /pl/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj JavaScript w Javie – Uruchom JS z HTML
 
 Zastanawiałeś się kiedyś, jak **execute JavaScript in Java** bez uruchamiania przeglądarki? Nie jesteś sam. Wielu programistów potrzebuje uruchomić mały skrypt znajdujący się w pliku HTML — być może w celu obliczenia wartości, walidacji danych lub po prostu pobrania zmiennej do logiki Java.
@@ -254,8 +250,3 @@ If you’re curious about the next steps, try:
 - Combining this technique with Selenium for headless UI testing where you need to inspect computed values.
 
 Give it a spin, tweak the snippets, and let the JavaScript engine do the heavy lifting while your Java code stays clean and type‑safe. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

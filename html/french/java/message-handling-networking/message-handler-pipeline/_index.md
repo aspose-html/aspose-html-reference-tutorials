@@ -93,10 +93,6 @@ url: /fr/java/message-handling-networking/message-handler-pipeline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un PDF à partir d'un ZIP avec Aspose.HTML pour Java
 
 ## Introduction
@@ -247,11 +243,3 @@ Vous savez maintenant **comment générer des PDF** à partir d'archives ZIP en 
 - [Générer un PDF chiffré avec PdfDevice en .NET avec Aspose.HTML](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

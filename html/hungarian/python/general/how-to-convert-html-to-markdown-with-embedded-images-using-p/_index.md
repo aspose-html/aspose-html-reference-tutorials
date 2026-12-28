@@ -37,10 +37,6 @@ title: Hogyan konvertáljunk HTML-t markdownra beágyazott képekkel Python hasz
 url: /hu/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t markdownra beágyazott képekkel Python segítségével
 
 Ha **convert HTML to markdown**-t szeretnél végrehajtani, miközben minden képet megőrzöl, ez az útmutató pontosan megmutatja, hogyan teheted meg. A konverziós motor beállításával, hogy a képeket Base64-ként ágyazza be, egyetlen, önálló `.md` fájlt kapsz, amely mindenhol működik – a GitHub README‑kban és a statikus weboldalkészítőkben egyaránt.
@@ -206,8 +202,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása Markdownra .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML konvertálása Markdownra Aspose.HTML Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [PDF létrehozása Markdownból az Aspose HTML Converter (Java) használatával](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

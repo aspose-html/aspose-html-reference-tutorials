@@ -21,10 +21,6 @@ title: 在 Java 中从 HTML 提取标题 – 完整沙盒指南
 url: /zh/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 HTML 提取标题 – 完整沙箱指南
 
 是否曾需要 **从 HTML 提取标题**，但不确定如何安全地运行页面？  
@@ -196,8 +192,3 @@ sandbox 默认阻止网络请求，因此这些脚本根本不会运行。如果
 如果遇到奇怪的情况，欢迎留言或查阅 Aspose HTML for Java 文档——其中有大量关于处理 frames、SVG 等的示例。
 
 祝编码愉快，愿你的标题始终精准无误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

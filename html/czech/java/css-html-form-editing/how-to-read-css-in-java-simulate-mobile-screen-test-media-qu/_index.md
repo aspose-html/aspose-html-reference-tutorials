@@ -23,10 +23,6 @@ title: Jak číst CSS v Javě – simulovat mobilní obrazovku a testovat mediá
 url: /cs/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst CSS v Javě – Simulovat mobilní obrazovku a testovat media queries
 
 Už jste se někdy zamýšleli **jak číst CSS** z živého HTML dokumentu, přičemž předstíráte, že jste na telefonu? Možná ladíte responzivní hero banner a potřebujete ověřit barvu pozadí, kterou vytvoří media query. V tomto tutoriálu vám ukážeme kompletní, spustitelný řešení, které vám umožní **simulovat mobilní obrazovku**, **nastavit poměr pixelů zařízení**, **získat styl elementu** a **testovat media queries** — vše s Aspose HTML for Java.
@@ -205,8 +201,3 @@ Nyní máte pevný, end‑to‑end postup pro **jak číst CSS** z HTML dokument
 Jste připraveni na další krok? Zkuste extrahovat další vypočtené vlastnosti (velikost písma, okraj atd.), projít seznam selektorů nebo vložit tuto logiku do JUnit testovací sady. Stejný vzor funguje pro jakýkoli responzivní komponent, který potřebujete ověřit.
 
 Šťastné kódování a ať se vaše media queries vždy chovají podle očekávání!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

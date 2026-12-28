@@ -98,10 +98,6 @@ url: /de/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Formular in Java einreichen – Bearbeiten, Absenden und Überprüfen der Formularübermittlung mit Aspose.HTML für Java
 
 ## Einführung
@@ -281,10 +277,3 @@ A: `result.isSuccess()` gibt `false` zurück; Sie können den HTTP‑Statuscode 
 - [Formularübermittlung prüfen – HTML‑Formularbearbeitung und -Einreichung mit Aspose.HTML für Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automatisieren des Ausfüllens von Aspose HTML‑Formularen mit Aspose.HTML für Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS‑ und HTML‑Formularbearbeitung mit Aspose.HTML für Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

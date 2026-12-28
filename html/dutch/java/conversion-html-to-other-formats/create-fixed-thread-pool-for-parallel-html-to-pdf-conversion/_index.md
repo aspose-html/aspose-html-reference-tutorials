@@ -23,10 +23,6 @@ title: Maak een vaste threadpool voor parallelle HTML-naar-PDF-conversie
 url: /nl/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een vaste thread‑pool voor parallelle HTML‑naar‑PDF‑conversie
 
 Heb je je ooit afgevraagd hoe je een **vaste thread‑pool** kunt **maken** die *HTML naar PDF* converteert zonder je CPU te overbelasten? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze **meerdere bestanden** snel moeten **verwerken**. Het goede nieuws is dat Java’s `ExecutorService` het een fluitje van een cent maakt, vooral in combinatie met Aspose.HTML. In deze tutorial lopen we stap voor stap door het opzetten van een vaste thread‑pool, het laden van elk HTML‑bestand, **voeg alinea‑HTML toe** om de verwerking te markeren, en uiteindelijk **sla HTML op als PDF**. Aan het einde heb je een compleet, productie‑klaar voorbeeld dat je in elk Java‑project kunt gebruiken.
@@ -208,8 +204,3 @@ We hebben laten zien hoe je een **vaste thread‑pool** in Java **maakt**, vervo
 Klaar voor de volgende stap? Probeer een CSS‑stylesheet toe te voegen vóór de conversie, of experimenteer met andere thread‑pool‑strategieën zoals `ForkJoinPool`. De basis die je hier hebt gelegd, zal je goed van pas komen bij elke batch‑verwerkingstaak die snel door HTML‑documenten moet gaan.
 
 Als je deze gids nuttig vond, geef hem een ster, deel hem met collega's, of laat een reactie achter met je eigen tweaks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

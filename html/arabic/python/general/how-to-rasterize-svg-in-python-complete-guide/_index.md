@@ -61,10 +61,6 @@ title: كيفية تحويل SVG إلى رستر في بايثون – دليل 
 url: /ar/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل SVG إلى صورة نقطية في بايثون – دليل شامل
 
 هل تساءلت يومًا **كيف تقوم بتحويل SVG إلى صورة نقطية في بايثون** عندما تحتاج إلى صورة bitmap لصورة مصغرة على الويب أو صورة للطباعة؟ لست وحدك. في هذا الدرس سنستعرض كيفية تحميل ملف SVG، تغيير أبعاده، وتصديره كملف PNG—كل ذلك ببضع أسطر من الشيفرة فقط.
@@ -271,8 +267,3 @@ print(f"✅ Done! SVG edited at {OUTPUT_SVG} and rasterized PNG saved at {OUTPUT
 - [How to Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

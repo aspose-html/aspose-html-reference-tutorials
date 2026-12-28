@@ -64,10 +64,6 @@ title: 如何在 Java 中使用 Aspose.HTML 從 HTML 產生 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-quick-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.HTML 從 HTML 產生 PDF
 
 如果您需要在 Java 應用程式中 **從 HTML 產生 PDF**，可能已經遇到需要大型瀏覽器或複雜設定的函式庫。這類解決方案會增加延遲與維護成本，尤其當您只想把發票範本或網頁報表轉成可攜式 PDF 時。使用 **Aspose.HTML for Java**，只需幾行程式碼即可完成可靠的 HTML‑to‑PDF 轉換，且不需任何外部瀏覽器。
@@ -309,10 +305,3 @@ A: 完全可以。使用 `ByteArrayOutputStream` 作為目的地串流，直接�
 ```groovy
 implementation 'com.aspose:aspose-html:23.10'
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

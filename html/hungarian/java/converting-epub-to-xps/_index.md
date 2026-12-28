@@ -54,10 +54,6 @@ url: /hu/java/converting-epub-to-xps/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk EPUB-ot XPS-re az Aspose HTML for Java segítségével
 
 Ebben az oktatóanyagban megtanulja, hogyan teszi a **Aspose HTML for Java** az EPUB fájlok XPS (XML Paper Specification) formátumba történő konvertálását gyors, megbízható és kódfüggetlen módon. Akár nyomtatható e‑könyvekre, archiválási szintű dokumentumokra vagy digitális aláírásokhoz szükséges rögzített elrendezésű változatra van szüksége, az alábbi lépések végigvezetik a teljes folyamaton – a forrás EPUB betöltésétől az XPS kimenet finomhangolásáig.
@@ -158,8 +154,3 @@ V: Nyissa meg a létrehozott XPS-t egy nézőprogrammal, például a Windows XPS
 - [Aspose HTML mentési beállítások megadása EPUB‑XPS konverzióhoz](/html/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Hogyan konvertáljunk EPUB-ot PDF-re Java‑val – Az Aspose.HTML használatával](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [HTML konvertálása XPS-re az Aspose.HTML for Java segítségével](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

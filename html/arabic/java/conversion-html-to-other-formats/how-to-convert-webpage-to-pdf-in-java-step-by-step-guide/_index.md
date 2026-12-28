@@ -24,10 +24,6 @@ title: كيفية تحويل صفحة الويب إلى PDF في جافا – د
 url: /ar/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل صفحة ويب إلى PDF في جافا – دليل كامل
 
 هل تساءلت يومًا **how to convert webpage to pdf** دون الحاجة إلى التعامل مع خدمات خارجية أو العبث بالمتصفحات بدون رأس؟ لست وحدك. في العديد من المشاريع—سواء كنت تبني محرك تقارير، مولد فواتير، أو زر بسيط “تحميل كـ PDF”—ستواجه الحاجة لتحويل صفحة HTML إلى ملف PDF محمول.
@@ -230,8 +226,3 @@ Verification passed – page count: 3
 لقد عرضنا نهجًا كاملًا وجاهزًا للإنتاج لـ **how to convert webpage to pdf** في Java باستخدام محرك التصيير الـ sandbox في Aspose.HTML. يغطي الدليل السبب وكيفية كل خطوة، ويقدم مثالًا كاملاً قابلًا للتنفيذ، ويسلط الضوء على نصائح عملية لـ **save pdf file java**, **generate pdf from url java**, **convert html to pdf java**, و **convert html document to pdf**. جرّبه، وعدّل إعدادات الـ sandbox لتطابق أجهزتك المستهدفة، وستحصل على خط أنابيب موثوق لتوليد PDF في دقائق.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات أو كان لديك أفكار لتحسينات إضافية. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

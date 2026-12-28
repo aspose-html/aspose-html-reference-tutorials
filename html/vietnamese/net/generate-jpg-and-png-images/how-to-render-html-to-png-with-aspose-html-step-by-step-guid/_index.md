@@ -24,10 +24,6 @@ title: Cách chuyển đổi HTML sang PNG với Aspose.Html – Hướng dẫn 
 url: /vi/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PNG với Aspose.Html – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi **cách render html** thành một tệp bitmap chưa? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách render html** sang PNG bằng Aspose.Html cho .NET. Dù bạn đang xây dựng dịch vụ báo cáo, tạo thumbnail cho email, hay chỉ cần một hình ảnh nhanh của một đoạn mã, việc chuyển HTML thành hình ảnh là một mẹo hữu ích.
@@ -216,8 +212,3 @@ Chúng tôi đã hướng dẫn **cách render html** thành hình ảnh PNG b�
 Tiếp theo? Hãy thử đổi định dạng PNG sang JPEG nếu kích thước tệp quan trọng, thử nghiệm với cài đặt DPI cao hơn cho đầu ra chất lượng in, hoặc đưa PNG đã tạo vào trình tạo PDF cho quy trình tài liệu đầy đủ. API đủ linh hoạt để đáp ứng tất cả các kịch bản này.
 
 Nếu bạn gặp bất kỳ vấn đề nào — có thể là thiếu font hoặc bố cục không như mong đợi — hãy để lại bình luận bên dưới. Chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

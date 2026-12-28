@@ -52,10 +52,6 @@ title: Anropa java från javascript – lägg till host object och kör javascri
 url: /sv/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anropa java från javascript – lägg till värdobjekt och kör javascript i java
 
 Har du någonsin behövt **call java from javascript** i en Java‑applikation? Kanske bygger du en dynamisk HTML‑rapportmotor eller vill helt enkelt exponera en Java‑logger för ett skript du kontrollerar. I den här handledningen kommer du att se exakt hur du lägger till ett värdobjekt, kör JavaScript i Java och till och med **log from JavaScript** tillbaka till JVM — allt med Aspose.HTML.
@@ -327,10 +323,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [How To Sandbox Javascript Complete Aspose Html Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

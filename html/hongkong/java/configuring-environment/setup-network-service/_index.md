@@ -15,10 +15,6 @@ url: /zh-hant/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 檔案 Java 並設定網路服務 (Aspose.HTML)
 
 ## 介紹
@@ -154,10 +150,3 @@ A: 請參閱 Aspose.HTML for Java 文件與官方 GitHub 範例頁面，裡面�
 **最後更新：** 2026-04-23  
 **測試環境：** Aspose.HTML for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

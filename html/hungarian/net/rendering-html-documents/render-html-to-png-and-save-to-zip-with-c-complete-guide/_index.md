@@ -25,10 +25,6 @@ title: HTML renderelése PNG-be és mentése ZIP-be C#‑al – Teljes útmutat�
 url: /hu/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG‑be és mentése ZIP‑be C#‑vel – Teljes útmutató
 
 Valaha is szükséged volt **render HTML to PNG**‑re, de nem tudtad, hogyan tartsd együtt a képet és az eredeti markup‑ot? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába jelentéskészítő eszközök, e‑mail bélyegképek vagy offline dokumentációs csomagok építésekor.  
@@ -274,8 +270,3 @@ A: A beépített `ZipArchive` nem támogat titkosítást. Ehhez használj egy ha
 ## Összegzés
 
 Most már
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání číslování stránek pomocí Aspose.HTML Java – Pokročilé použití
 
 V moderním vývoji webu může jemné doladění vzhledu výstupu HTML výrazně ovlivnit čitelnost a profesionalitu. **S Aspose.HTML pro Java můžete snadno přidat číslování stránek, nastavit okraje a ovládat rozvržení dokumentu** – vše bez opuštění Javy. V tomto průvodci projdeme několik pokročilých scénářů, od přizpůsobení okrajů stránky po sledování změn DOM, manipulaci s HTML5 Canvas, automatizaci vyplňování formulářů a úpravu velikosti stránek PDF/XPS.
@@ -113,7 +109,6 @@ A: Ne. Jedna licence Aspose.HTML pro Java pokrývá všechny výstupní formáty
 
 ## Pokročilé použití tutoriálů Aspose.HTML Java
 
-
 ### [Přizpůsobení okrajů HTML stránky s Aspose.HTML](./css-extensions-adding-title-page-number/)
 
 Naučte se přizpůsobit okraje stránky, přidat číslování stránek a titulky do HTML dokumentů pomocí Aspose.HTML pro Java.
@@ -209,12 +204,6 @@ Naučte se, jak spouštět JavaScript v Javě s Aspose.HTML, včetně integrace,
 **Testováno s:** Aspose.HTML pro Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ### [Extrahování HTML z MHTML – Kompletní průvodce pro Javu](./extract-html-from-mhtml-complete-java-guide/)
 Naučte se, jak pomocí Aspose.HTML pro Java extrahovat HTML obsah z MHTML souborů a pracovat s ním.
 
@@ -224,12 +213,6 @@ Naučte se, jak pomocí Aspose.HTML pro Java extrahovat HTML obsah z MHTML soubo
 **Testováno s:** Aspose.HTML pro Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ### [Spuštění JavaScriptu v Javě – Kompletní průvodce spouštěním JS z Javy](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Naučte se, jak spouštět JavaScript kód přímo z Javy pomocí Aspose.HTML, včetně integrace, ladění a správy skriptů.
 
@@ -238,12 +221,6 @@ Naučte se, jak spouštět JavaScript kód přímo z Javy pomocí Aspose.HTML, v
 **Poslední aktualizace:** 2025-11-29  
 **Testováno s:** Aspose.HTML pro Java 24.11  
 **Autor:** Aspose  
-
-
-
-
-
-
 
 ### [Jak používat Sandbox pro HTML do PDF v Javě – krok za krokem průvodce](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Naučte se, jak využít sandbox prostředí pro bezpečnou konverzi HTML do PDF v Javě pomocí Aspose.HTML.
@@ -258,10 +235,3 @@ Naučte se, jak spustit JavaScript kód v Javě pomocí Aspose.HTML, včetně na
 **Poslední aktualizace:** 2025-11-29  
 **Testováno s:** Aspose.HTML pro Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

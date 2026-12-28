@@ -53,10 +53,6 @@ title: 如何在 Aspose.HTML Python 中限制资源
 url: /zh/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML Python 中限制资源
 
 有没有想过在加载巨大的 HTML 文件时**如何限制资源**？你并不是唯一的。当一个页面嵌套了数十个图像、脚本和样式表时，默认的加载器会像孩子吃糖一样快速耗尽内存。好消息是？Aspose.HTML 为你提供细粒度的控制，本指南将一步步展示**如何限制资源**。
@@ -207,8 +203,3 @@ print(f"Loaded pages: {len(doc.pages)}")
 - [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/english/java/message-handling-networking/network-timeout/)
 - [在 Aspose.HTML for Java 运行时服务中设置超时](/html/english/java/configuring-environment/configure-runtime-service/)
 - [在 Aspose.HTML for Java 中设置字符集](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

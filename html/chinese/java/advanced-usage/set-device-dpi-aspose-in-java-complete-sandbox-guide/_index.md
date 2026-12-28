@@ -38,10 +38,6 @@ title: 在 Java 中设置 Aspose 设备 DPI – 完整沙盒指南
 url: /zh/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置设备 DPI Aspose – Java 沙盒教程
 
 是否曾想过在 Java 中渲染网页时 **设置设备 DPI Aspose**？你并不是唯一遇到这个问题的人。许多开发者在需要渲染页面看起来与真实屏幕完全一致时会卡住——尤其是 DPI 对布局计算至关重要时。
@@ -196,7 +192,6 @@ public class SandboxExample {
 
 ![设置设备 DPI Aspose 沙盒示意图](https://example.com/images/set-device-dpi-aspose.png "展示 Aspose.HTML 沙盒中 DPI 与视口配置的示意图")
 
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展所学技术。每篇资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -204,8 +199,3 @@ public class SandboxExample {
 - [使用 Aspose.HTML for Java 创建 PDF – 沙盒](/html/english/java/configuring-environment/implement-sandboxing/)
 - [使用 Aspose.HTML for Java 创建 PDF – 设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [如何在 Aspose.HTML for Java 中设置字符集](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

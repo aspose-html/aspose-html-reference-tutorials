@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/java/saving-html-documents/convert-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown
 
 ## 介紹
@@ -71,9 +67,3 @@ Aspose.HTML for Java 附帶各種授權選項。在決定購買或申請臨時�
 您可以向以下機構尋求協助[Aspose 支援論壇](https://forum.aspose.com/c/html/29)您可以在其中提出問題並從社區獲得幫助。
 ### 我可以在 Web 應用程式中使用 Aspose.HTML for Java 嗎？
 絕對地！ Aspose.HTML 可以無縫整合到 Java Web 應用程式中，使其能夠滿足各種開發需求。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

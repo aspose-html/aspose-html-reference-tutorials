@@ -29,10 +29,6 @@ title: 컨버터 사용 방법 – Python에서 Aspose.HTML으로 HTML을 PDF �
 url: /ko/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 변환기 사용 방법 – Aspose.HTML을 이용한 Python HTML → PDF 변환
 
 대용량 HTML 페이지를 깔끔한 PDF 파일로 **변환기 사용 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **html을 pdf로 변환**해야 할 때 어떤 API 설정이 빠르고 메모리 친화적인지 몰라 난관에 봉착합니다. 이 튜토리얼에서는 Aspose.HTML for Python의 **변환기 사용 방법**을 정확히 보여드리고, HTML 문서를 로드하고, 리소스 처리를 조정한 뒤 PDF로 저장하는 과정을 단계별로 안내합니다. 끝까지 따라오시면 바로 실행 가능한 스크립트와 각 옵션이 왜 중요한지에 대한 명확한 이해를 얻으실 수 있습니다.
@@ -216,17 +212,10 @@ A: `convert_html` 호출 전에 `pdf_opt.password = "yourPassword"` 를 설정�
 
 ---
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련된 주제를 깊이 있게 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

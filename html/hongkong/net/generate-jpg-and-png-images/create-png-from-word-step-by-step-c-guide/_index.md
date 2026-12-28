@@ -21,10 +21,6 @@ title: 從 Word 建立 PNG – C# 步驟教學
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Word 建立 PNG – 完整 C# 教學
 
 是否曾經需要 **從 Word 建立 PNG**，卻不確定該選擇哪個 API？你並非唯一遇到這個問題的開發者——許多開發者在需要文件預覽的縮圖或電郵的快速預覽圖像時，都會碰到這個障礙。  
@@ -203,8 +199,3 @@ HTML 渲染器能處理大多數版面特性，但對於非常複雜的圖形，
 祝程式開發順利，願你的 PNG 永遠保持清晰！ 
 
 ![create png from word example](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java에서 디바이스 픽셀 비율 설정 – 모바일 시뮬레이�
 url: /ko/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 디바이스 픽셀 비율 설정 – 모바일 시뮬레이션 가이드
 
 레티나 디스플레이가 적용된 폰에서 페이지가 어떻게 보이는지 **디바이스 픽셀 비율을 설정**해야 할 때가 있나요? 당신만 그런 것이 아닙니다. Aspose.HTML을 사용하면 샌드박스를 생성하고 **커스텀 사용자 에이전트**를 설정하며 **요소 배경 색상**을 가져올 수 있습니다—IDE를 떠날 필요 없이 말이죠.
@@ -158,8 +154,3 @@ Java에서 **디바이스 픽셀 비율을 설정**하고, **커스텀 사용자
 뷰포트 크기를 조정하거나 다른 URL을 시도하거나 `font-size`, `margin` 같은 다른 CSS 속성을 실험해 보세요. 동일한 패턴을 사용하면 검사하고 싶은 모든 요소에 적용할 수 있어 웹 테스트 도구함에서 다재다능한 활용이 가능합니다.
 
 이 가이드가 도움이 되었다면 팀원과 공유하거나 GitHub에서 Aspose.HTML 저장소에 ⭐를 눌러 주세요. 즐거운 코딩 되시고, 픽셀‑완벽 테스트가 언제나 성공하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

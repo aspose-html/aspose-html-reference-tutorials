@@ -22,10 +22,6 @@ title: 將 EPUB 轉換為 PDF 時如何嵌入字型 – Java 指南
 url: /zh-hant/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 EPUB 轉換為 PDF 時嵌入字型 – Java 指南
 
 有沒有想過在需要將 EPUB 檔案轉換成精美 PDF 時，**如何嵌入字型**？你並不是唯一有此疑問的人。許多開發者在轉換後的 PDF 看起來像是系統預設字型的雜亂，卻失去了原始電子書的美觀排版。
@@ -189,8 +185,3 @@ public class ConvertEpubToPdf {
 - 嘗試不同的邊距值以符合特定紙張尺寸（針對目標印表機的 `set pdf margins`）。  
 
 歡迎自行調整程式碼、嘗試不同字型，或結合其他 Aspose 功能（如 PDF 加密）。祝開發順利，願您的 PDF 永遠保持完美排版！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

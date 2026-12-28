@@ -34,10 +34,6 @@ title: Defina o caminho da licença aspose.html no Python – guia completo
 url: /pt/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Defina o caminho da licença aspose.html no Python – guia completo
 
 Se você precisa **definir o caminho da licença aspose.html** para seu projeto Python, este guia mostra exatamente como carregar o arquivo de licença Aspose.HTML. Você evitará restrições do modo de avaliação e desbloqueará todo o conjunto de recursos do **Aspose.HTML Python** SDK.
@@ -184,17 +180,10 @@ Sinta‑se à vontade para experimentar diferentes locais de licença e integrar
 
 ![diagrama de exemplo de set license path aspose.html](license_path_diagram.png)
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

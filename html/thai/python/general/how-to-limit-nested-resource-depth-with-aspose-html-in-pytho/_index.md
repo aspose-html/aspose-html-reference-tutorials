@@ -62,10 +62,6 @@ title: วิธีจำกัดความลึกของทรัพย�
 url: /th/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดความลึกของทรัพยากรซ้อนกันด้วย Aspose.HTML ใน Python
 
 หากคุณต้อง **จำกัดความลึกของทรัพยากรซ้อนกัน** ขณะแปลง HTML ด้วย Aspose.HTML คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดใน Python การควบคุมคุณสมบัติ `max_handling_depth` จะช่วยป้องกันการทำซ้ำแบบไม่สิ้นสุดเมื่อหน้าเว็บมีทรัพยากรซ้อนกันลึก เช่น เฟรมหรือสไตล์ชีตที่เชื่อมโยงกัน
@@ -202,14 +198,8 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
-
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

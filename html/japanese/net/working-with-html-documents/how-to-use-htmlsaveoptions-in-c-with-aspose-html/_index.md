@@ -56,10 +56,6 @@ title: Aspose.HTML を使用した C# での HtmlSaveOptions の使い方
 url: /ja/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.HTML で HtmlSaveOptions を使用する方法
 
 Aspose.HTML が HTML ドキュメントを保存する方法を制御する必要がある場合、**HtmlSaveOptions の使い方を学ぶことは必須です**。このチュートリアルでは、ドキュメントを保存する際に太字と斜体のウェブフォントスタイルを有効にするための HtmlSaveOptions の使用方法をステップバイステップで示します。
@@ -301,8 +297,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [Aspose.Html で HTML を保存する方法 – 完全 C# ガイド](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法（C#）](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Aspose を使用して HTML を PNG にレンダリングする – ステップバイステップ ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

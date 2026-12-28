@@ -23,10 +23,6 @@ title: 使用 Aspose.HTML 将 HTML 转换为 Markdown – 完整 Java 指南
 url: /zh/java/conversion-html-to-other-formats/create-markdown-from-html-with-aspose-html-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 Markdown – 完整 Java 指南
 
 是否曾经需要**从 html 创建 markdown**，却不确定哪个库能够完成繁重的工作？你并不孤单。许多开发者在尝试自动化文档流水线或将遗留的网页内容迁移到支持 markdown 的平台时都会遇到瓶颈。
@@ -187,8 +183,3 @@ for (File htmlFile : dir.listFiles((d, name) -> name.endsWith(".html"))) {
 准备好下一步了吗？尝试将此转换器与静态站点生成器链式调用，或进行批量处理以迁移整个文档站点。你也可以探索 `MarkdownSaveOptions` 的各类标志，微调表格、代码块和脚注等细节。
 
 如果本指南对你有帮助，欢迎分享、给 Aspose.HTML 仓库加星，或在评论中留下你的经验。祝编码愉快，享受将 HTML 转换为简洁 markdown 的轻松体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

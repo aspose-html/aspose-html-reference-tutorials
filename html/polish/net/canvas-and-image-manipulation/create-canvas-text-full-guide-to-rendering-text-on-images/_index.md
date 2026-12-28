@@ -26,10 +26,6 @@ title: Tworzenie tekstu na płótnie – Kompletny przewodnik po renderowaniu te
 url: /pl/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie tekstu na płótnie – Kompletny przewodnik renderowania
 
 Kiedykolwiek potrzebowałeś **create canvas text**, ale nie byłeś pewien, jak uzyskać wyraźne glify na każdej platformie? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich tekst wygląda rozmycie na Linuksie, szczególnie przy konwertowaniu HTML na obraz.  
@@ -230,8 +226,3 @@ Jeśli napotkałeś jakiekolwiek problemy lub masz pomysły na rozszerzenia, zos
 ---  
 
 *Obraz ilustrujący płótno z wyraźnym tekstem (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

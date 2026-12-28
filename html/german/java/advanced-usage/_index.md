@@ -10,10 +10,6 @@ url: /de/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenzahlen mit Aspose.HTML Java hinzufügen – Erweiterte Nutzung
 
 In der modernen Webentwicklung kann das Feintuning des Aussehens Ihrer HTML‑Ausgabe einen großen Unterschied in Lesbarkeit und Professionalität ausmachen. **Mit Aspose.HTML für Java können Sie ganz einfach Seitenzahlen hinzufügen, Ränder festlegen und das Dokumentlayout steuern** – und das alles ohne Java zu verlassen. In diesem Leitfaden gehen wir mehrere erweiterte Szenarien durch, von der Anpassung von Seitenrändern über die Überwachung von DOM‑Änderungen, die Manipulation von HTML5‑Canvas, die Automatisierung von Formularausfüllungen bis hin zur Anpassung von PDF/XPS‑Seitengrößen.
@@ -202,12 +198,6 @@ Erfahren Sie, wie Sie JavaScript in Java-Anwendungen mit Aspose.HTML ausführen 
 **Getestet mit:** Aspose.HTML für Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ### [HTML aus MHTML extrahieren – Vollständiger Java-Leitfaden](./extract-html-from-mhtml-complete-java-guide/)
 Erfahren Sie, wie Sie HTML‑Inhalte aus MHTML‑Dateien extrahieren und weiterverarbeiten mit Aspose.HTML für Java.
 
@@ -216,12 +206,6 @@ Erfahren Sie, wie Sie HTML‑Inhalte aus MHTML‑Dateien extrahieren und weiterv
 **Zuletzt aktualisiert:** 2025-11-29  
 **Getestet mit:** Aspose.HTML für Java 24.11  
 **Autor:** Aspose  
-
-
-
-
-
-
 
 ### [JavaScript in Java ausführen – Komplett‑Guide zum Ausführen von JS aus Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Erfahren Sie, wie Sie JavaScript‑Code aus Java heraus ausführen, Skripte einbinden und Ergebnisse verarbeiten – Schritt für Schritt.
@@ -234,10 +218,3 @@ Erfahren Sie, wie Sie JavaScript-Code in Java-Anwendungen mit Aspose.HTML ausfü
 **Zuletzt aktualisiert:** 2025-11-29  
 **Getestet mit:** Aspose.HTML für Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

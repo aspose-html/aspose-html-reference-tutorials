@@ -25,10 +25,6 @@ title: Hoe HTML te queryen in Java – Selecteer elementen, filter op attribuut 
 url: /nl/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te queryen in Java – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je HTML kunt queryen** wanneer je gegevens uit een statische pagina moet halen? Misschien bouw je een prijs‑monitoringtool of scrape je productlijsten voor een catalogus. In beide gevallen zul je al snel ontdekken dat het selecteren van de juiste nodes en het extraheren van hun tekst de kern van de taak is.  
@@ -203,8 +199,3 @@ Probeer de code, pas de selector aan op jouw eigen markup, en zie hoe de data ui
 ![voorbeeld hoe html te queryen](/images/query-html-example.png "voorbeeld hoe html te queryen")
 
 *Afbeelding toont console‑output van het programma, waarin de geëxtraheerde producttitels en prijzen worden geïllustreerd.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

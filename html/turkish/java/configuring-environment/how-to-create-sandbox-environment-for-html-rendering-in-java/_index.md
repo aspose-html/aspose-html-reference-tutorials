@@ -36,10 +36,6 @@ title: Java'da HTML renderleme için sandbox ortamı nasıl oluşturulur
 url: /tr/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML render’ı için sandbox ortamı nasıl oluşturulur
 
 Web sayfalarını render etmek için **sandbox ortamı oluşturmanız** gerektiğinde, bu kılavuz tam olarak nasıl yapılacağını gösterir. Sonunda **görünüm alanı (viewport) boyutunu ayarlayabilecek**, herhangi bir yerel HTML dosyasını yükleyebilecek ve render sürecini uygulamanızın geri kalanından izole edebileceksiniz.
@@ -191,17 +187,10 @@ Artık **sandbox ortamı oluşturmayı**, **viewport boyutunu ayarlamayı** ve *
 
 Sonraki adımda, **cihaz‑piksel oranlarına** göre **viewport’u dinamik olarak ayarlama**, ya da daha karmaşık etkileşimler için **Playwright** gibi bir başsız tarayıcı entegrasyonu gibi ilgili konuları keşfedin. Farklı viewport boyutlarıyla deney yapın, JavaScript’i etkinleştirip devre dışı bırakın ve sandbox’ı otomatik UI testleriyle birleştirerek güvenilir, tekrarlanabilir render boru hatları oluşturun.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

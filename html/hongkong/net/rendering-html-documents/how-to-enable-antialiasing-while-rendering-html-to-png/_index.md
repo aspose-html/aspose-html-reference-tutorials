@@ -50,10 +50,6 @@ title: 在將 HTML 渲染為 PNG 時如何啟用抗鋸齒
 url: /zh-hant/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在渲染 HTML 為 PNG 時啟用抗鋸齒
 
 如果您需要在將網頁轉換為位圖檔案時 **啟用抗鋸齒**，本指南將向您展示具體步驟。完成本教學後，您將能夠 **將 HTML 渲染為 PNG**、套用粗斜體字型樣式，並從任何 HTML 文件產生高品質的圖像。
@@ -235,8 +231,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [如何渲染 HTML 為 PNG – 完整步驟指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [如何在將 HTML 轉換為 PNG 時設定 DPI – 完整指南](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

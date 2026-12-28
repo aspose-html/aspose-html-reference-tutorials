@@ -26,10 +26,6 @@ title: DOCX से HTML को ज़िप कैसे करें – पू
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX से HTML को ज़िप करने का तरीका – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to zip html** जो आप Word दस्तावेज़ से बनाते हैं? शायद आपको एक ही आर्काइव चाहिए जिसे क्लाइंट को भेजा जा सके या क्लाउड में स्टोर किया जा सके, और आप फाइलों के बिखरे फ़ोल्डर नहीं चाहते। इस ट्यूटोरियल में हम .docx फ़ाइल को HTML में बदलने, परिणाम को ZIP फ़ाइल में बंडल करने, और फिर उसी दस्तावेज़ को कस्टम आकार और बोल्ड टेक्स्ट के साथ PNG इमेज में रेंडर करने की प्रक्रिया देखेंगे। साथ ही हम *convert docx to html*, *set image size*, *export word to png*, और *how to set bold font* को एक ही समेकित उदाहरण में कवर करेंगे।
@@ -289,8 +285,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | `OutOfMemoryException` during PNG render | बहुत बड़ा दस्तावेज़ या अत्यधिक इमेज डाइमेंशन | `Width`/`Height` घटाएँ या पेज‑वाइज़ रेंडर करें (`ImageRenderer.Render(pageIndex)`)। |
 | ZIP contains empty `document_files` folder | `MyResourceHandler` ने अलग फ़ाइल नाम लौटाया या एक्सेप्शन फेंका | सुनिश्चित करें `ResourceSaving` सेव को कैंसल न करे (`args.Cancel = false`)। |
 | Text not bold in PNG | ` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Obter o estilo computado em Java – Guia completo
 url: /pt/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter Estilo Computado em Java – Guia Completo
 
 Já precisou **obter o estilo computado** de um elemento, mas não sabia qual API chamar? Você não está sozinho — muitos desenvolvedores Java enfrentam esse problema ao trabalhar com HTML dinâmico.  
@@ -209,8 +205,3 @@ Em seguida, você pode querer:
 Sinta-se à vontade para experimentar — troque o seletor, altere o CSS ou conecte o resultado a um pipeline de processamento maior. A API é flexível o suficiente para scripts rápidos ou aplicações completas.
 
 Feliz codificação, e que seus estilos sempre sejam computados corretamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

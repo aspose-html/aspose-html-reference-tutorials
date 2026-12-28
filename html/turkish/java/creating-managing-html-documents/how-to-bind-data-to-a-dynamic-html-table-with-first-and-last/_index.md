@@ -36,10 +36,6 @@ title: İlk ve soyad sütunları bulunan dinamik bir HTML tabloya verileri nası
 url: /tr/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İlk ve soyad sütunlarıyla dinamik bir HTML tabloya verileri bağlama
 
 Eğer **verileri bağlama** ihtiyacınız varsa ve tablo her kayıtla büyüyorsa, bu rehber eksiksiz bir çözüm sunar. Dinamik bir HTML tablo oluşturmayı, tablo satırlarını doldurmayı ve her kişinin ilk ve soyadını tekrarlayan işaretleme yazmadan nasıl görüntüleyeceğinizi göreceksiniz.
@@ -318,8 +314,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [CSS Nasıl Eklenir – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS Ekleme](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose HTML'de JavaScript Nasıl Etkinleştirilir – HTML Yükle & Metin Al](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

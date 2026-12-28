@@ -26,10 +26,6 @@ title: Как сжать HTML в C# – руководство по польз�
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как упаковать html в zip в C# – руководство по пользовательскому обработчику ресурсов
 
 Когда‑то задавались вопросом **как упаковать html** напрямую из кода C# без предварительного сохранения файлов на диск? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно собрать HTML‑страницу вместе с её CSS, изображениями и шрифтами для офлайн‑распространения, и в итоге пишут ad‑hoc код работы с файловой системой, который быстро превращается в кошмар по обслуживанию.
@@ -241,8 +237,3 @@ namespace ZipHtmlDemo
 ## Common Variations & Edge Cases
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

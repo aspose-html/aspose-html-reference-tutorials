@@ -22,10 +22,6 @@ title: كيفية تمكين التنعيم – تحويل HTML إلى PNG في 
 url: /ar/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم – تحويل HTML إلى PNG في C#
 
 هل تساءلت يومًا **كيف يتم تمكين التنعيم** عندما تحول صفحة ويب إلى صورة؟ لست وحدك—المطورون يطلبون باستمرار لقطات شاشة أكثر وضوحًا، خاصةً عندما يكون الناتج PNG يُعرض على شاشات عالية الدقة. الخبر السار هو أنه باستخدام Aspose.Html يمكنك تفعيل علم واحد والحصول على حواف ناعمة دون أي حيل إضافية لمعالجة الصور.
@@ -189,8 +185,3 @@ class AntialiasDemo
 إذا كنت مستعدًا للتحدي التالي، جرّب **تحويل HTML إلى صورة** على نطاق واسع، جرب صيغ إخراج مختلفة، أو دمج هذا الكود في واجهة ويب API تُقدم لقطات شاشة عند الطلب. المبادئ نفسها تنطبق، ومفتاح التنعيم سيحافظ على مظهر رسوماتك احترافيًا في كل مرة.
 
 برمجة سعيدة، ولتظل بكسلاتك دائمًا ناعمة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

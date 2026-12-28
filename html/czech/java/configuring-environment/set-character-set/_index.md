@@ -13,10 +13,6 @@ url: /cs/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit znakovou sadu v Javě s Aspose.HTML
 
 ## Úvod
@@ -161,10 +157,3 @@ Nyní víte, **jak nastavit charset v java** s Aspose.HTML a jak **převést HTM
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.HTML for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

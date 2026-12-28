@@ -45,10 +45,6 @@ title: تحويل HTML إلى Markdown باستخدام بايثون – حفظ 
 url: /ar/python/general/convert-html-to-markdown-python-save-markdown-file-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown باستخدام Python – دليل شامل
 
 هل تساءلت يومًا **كيف تحول html إلى markdown python** دون أن تشعر بالإحباط؟ لست وحدك. يحتاج العديد من المطورين إلى أخذ جزء من HTML — ربما تدوينة مدونة، قالب بريد إلكتروني، أو صفحة تم استخراجها — وتحويله إلى Markdown نظيف لتوليد المواقع الثابتة أو خطوط أنابيب التوثيق.  
@@ -261,8 +257,3 @@ python convert_html_to_markdown.py
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown إلى HTML في Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

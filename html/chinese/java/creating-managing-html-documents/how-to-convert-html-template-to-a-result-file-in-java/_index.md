@@ -42,10 +42,6 @@ title: 如何在 Java 中将 HTML 模板转换为结果文件
 url: /zh/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 HTML 模板转换为结果文件
 
 如果您需要**将 HTML 模板**转换为最终的 HTML 文件，本指南将向您展示如何操作。我们将演示加载 JSON 数据源、将其附加到模板，以及使用几行 Java 代码**从模板生成 HTML**。
@@ -275,7 +271,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -283,8 +278,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [使用 Java 创建 HTML 文档 – 获取 JSON 并生成内容](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [如何使用 Java 将 HTML 转换为 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为字符串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

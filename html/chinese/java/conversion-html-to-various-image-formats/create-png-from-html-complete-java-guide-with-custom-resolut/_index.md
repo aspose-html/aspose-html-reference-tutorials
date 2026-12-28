@@ -43,10 +43,6 @@ title: 从HTML生成PNG – 完整的Java指南，带自定义分辨率
 url: /zh/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 完整指南创建 PNG（自定义分辨率）
 
 是否曾经需要 **从 HTML 创建 PNG**，却不确定哪个库能提供像素级完美的效果？你并不孤单。无论是生成产品缩略图、电子邮件预览，还是可打印的图形，将网页转换为高分辨率 PNG 都是常见需求。
@@ -242,7 +238,6 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 
 ![展示 HTML 输入 → Aspose 渲染引擎 → PNG 输出（300 DPI）的示意图](image-placeholder.png "创建 PNG from HTML 工作流 – 高分辨率转换")
 
-
 ## 接下来你可以学习什么？
 
 以下教程与本指南紧密相关，进一步深化所演示的技术。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -250,8 +245,3 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [HTML to PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [使用 Aspose.HTML 消息处理器在 Java 中转换 HTML 为 PNG](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

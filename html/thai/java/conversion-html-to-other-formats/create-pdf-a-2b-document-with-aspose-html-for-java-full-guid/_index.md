@@ -46,10 +46,6 @@ title: สร้างเอกสาร PDF/A-2b ด้วย Aspose HTML ส�
 url: /th/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF/A-2b ด้วย Aspose HTML for Java – คู่มือเต็ม
 
 เคยต้องการ **สร้างเอกสาร PDF/A-2b** จากใบแจ้งหนี้ HTML แต่ไม่แน่ใจว่าห้องสมุดใดจะทำให้คุณสอดคล้องกับมาตรฐานการเก็บรักษา? คุณไม่ได้เป็นคนเดียว ในหลายอุตสาหกรรมที่มีการควบคุม—เช่น การเงิน, การดูแลสุขภาพ, หรือกฎหมาย—การปฏิบัติตาม PDF/A‑2b ไม่ใช่ตัวเลือก; เป็นข้อกำหนดที่เข้มงวด  
@@ -224,8 +220,6 @@ verapdf --format text YOUR_DIRECTORY/invoice_pdfa2b.pdf
 
 ด้านล่างเป็นไฟล์ Java เดียวที่คุณสามารถคอมไพล์และรันได้ แทนที่ `YOUR_DIRECTORY` ด้วยพาธเต็มบนเครื่องของคุณ
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
@@ -233,8 +227,3 @@ verapdf --format text YOUR_DIRECTORY/invoice_pdfa2b.pdf
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [สร้าง PDF จาก HTML ด้วย Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

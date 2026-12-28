@@ -22,10 +22,6 @@ title: 如何在 C# 中將 HTML 渲染為 PNG – 步驟指南
 url: /zh-hant/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將 HTML 轉換為 PNG – 步驟說明指南
 
 有沒有想過 **如何直接將 html 轉換成圖像檔**，而不需要操作瀏覽器？也許你需要為電子郵件產生縮圖、為 CMS 製作預覽，或是為報表儀表板提供快速檢視。無論是哪種情況，你都不是唯一的需求者——開發者常常詢問如何將 html 轉換為可儲存為 PNG 的位圖。
@@ -199,8 +195,3 @@ class Program
 我們已完整說明如何使用 Aspose.HTML for .NET **將 html 轉換為 PNG**。只要遵循六個步驟——安裝套件、啟用文字 hinting、設定圖像尺寸、載入 HTML、渲染為位圖、最後儲存為 PNG——即可在任何 C# 專案中可靠地 **將 html 轉換為圖像**、**將 html 匯出為 png**，以及 **將位圖儲存為 png**。
 
 試著自行調整尺寸、玩弄 CSS，你會快速發現此方法的彈性。需要更進階的情境嗎？請參考 Aspose 官方文件，了解 PDF 渲染、SVG 支援或伺服器端圖像處理等功能。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

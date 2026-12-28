@@ -25,10 +25,6 @@ title: Как упаковать HTML в ZIP в C# – Полное пошаг�
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заархивировать HTML в C# – Полное пошаговое руководство
 
 Когда‑то задавались вопросом **как заархивировать HTML** напрямую из вашего C#‑приложения без привлечения внешних утилит сжатия? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно собрать HTML‑файл вместе с его ресурсами (CSS, изображения, скрипты) в один архив для удобной транспортировки.  
@@ -238,8 +234,3 @@ HTML successfully saved as zip.
 Теперь вы можете интегрировать этот паттерн в веб‑API, настольные утилиты или сборочные конвейеры, автоматически упаковывающие документацию для офлайн‑использования. Хотите пойти дальше? Попробуйте добавить шифрование в ZIP или объединить несколько HTML‑страниц в один архив для создания электронных книг.
 
 Есть дополнительные вопросы о зиповании HTML, особых случаях или интеграции с другими .NET‑библиотеками? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

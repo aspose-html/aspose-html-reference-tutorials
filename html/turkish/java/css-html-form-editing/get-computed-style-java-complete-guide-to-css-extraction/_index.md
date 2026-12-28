@@ -32,10 +32,6 @@ title: Hesaplanmış Stil Java – CSS Çıkarma İçin Tam Rehber
 url: /tr/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Hesaplanmış Stili Al – CSS Çıkarma Tam Kılavuzu
 
 Hiç bir öğe için **get computed style java** almanız gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler, Java kullanarak canlı bir HTML sayfasından son piksel değerlerini çekmeye çalışırken sık sık bir duvara çarpıyor.  
@@ -218,17 +214,10 @@ Bu kılavuzu faydalı bulduysanız paylaşın, yorum bırakın ya da **load html
 
 ![Screenshot of console output showing get computed style java results](images/computed-style-output.png "get computed style java output")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

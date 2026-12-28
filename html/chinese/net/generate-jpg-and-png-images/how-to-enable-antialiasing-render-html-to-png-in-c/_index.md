@@ -20,10 +20,6 @@ title: 如何启用抗锯齿 – 在 C# 中将 HTML 渲染为 PNG
 url: /zh/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何启用抗锯齿 – 在 C# 中将 HTML 渲染为 PNG
 
 有没有想过在将网页转换为图片时**如何启用抗锯齿**？你并不是唯一的——开发者经常要求更清晰的截图，尤其是当输出是将在高 DPI 屏幕上显示的 PNG 时。好消息是，使用 Aspose.Html 只需切换一个标志，就能获得平滑的边缘，而无需任何额外的图像处理技巧。
@@ -187,8 +183,3 @@ class AntialiasDemo
 如果你已经准备好迎接下一个挑战，可以尝试批量**将 HTML 转换为图像**，实验不同的输出格式，或将此代码集成到按需提供截图的 Web API 中。相同的原理适用于所有场景，抗锯齿开关将始终让你的视觉效果保持专业。
 
 祝编码愉快，愿你的像素永远保持平滑！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

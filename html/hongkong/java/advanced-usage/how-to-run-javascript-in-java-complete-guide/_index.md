@@ -47,10 +47,6 @@ title: 如何在 Java 中執行 JavaScript – 完整指南
 url: /zh-hant/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行 JavaScript – 完整指南
 
 如果你需要 **在 Java 中執行 JavaScript** 而不必啟動完整的瀏覽器，那麼你來對地方了。伺服器端的 HTML 操作、動態電子郵件產生以及自動化測試常常需要在 Java 程序內執行 JavaScript。本教學將帶你一步步建立 Java 風格的 HTML 文件、附加輕量級腳本引擎、執行一段 **modify html java** 程式碼，最後取得 **get outer html java** 結果以供後續使用。
@@ -353,11 +349,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hoe SaveOptions in Python te gebruiken – HTML‑pagina’s bijsnijden
 url: /nl/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SaveOptions te gebruiken in Python – HTML-pagina's inkorten
 
 Heb je je ooit afgevraagd **hoe je SaveOptions kunt gebruiken** om een enorm HTML‑bestand te verkleinen zonder iets te breken? Je bent niet de enige. Wanneer je een pagina ophaalt die tientallen geneste bronnen bevat—denk aan CSS, JS of zelfs andere HTML‑fragmenten—kan je output uit de hand lopen.  
@@ -234,8 +230,3 @@ Probeer het, experimenteer met verschillende `max_handling_depth`‑waarden, en 
 - [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Hoe HTML renderen als PNG – Complete C#‑gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Hoe HTML zippen in C# – HTML opslaan in zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

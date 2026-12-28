@@ -25,10 +25,6 @@ title: Uložení HTML do ZIP v C# – Kompletní příklad v paměti
 url: /cs/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML do ZIP v C# – Kompletní příklad v paměti
 
 Už jste někdy potřebovali **save HTML to ZIP**, ale nebyli jste si jisti, jak vše udržet v paměti? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí zabalit vygenerovanou HTML stránku spolu s jejími prostředky, aniž by se dotkli disku až do poslední chvíle.  
@@ -250,8 +246,3 @@ Klidně experimentujte – vyměňte HTML řetězec, přidejte obrázky nebo dok
 ![Diagram znázorňující tok ukládání HTML do ZIP v paměti](placeholder-image.png){alt="diagram ukládání html do zip v paměti"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

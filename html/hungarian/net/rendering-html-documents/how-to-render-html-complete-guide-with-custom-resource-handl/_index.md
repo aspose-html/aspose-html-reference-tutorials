@@ -24,10 +24,6 @@ title: HTML megjelenítése – Teljes útmutató egyedi erőforráskezelővel
 url: /hu/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése – Teljes útmutató egyedi erőforráskezelővel
 
 Gondolkodtál már azon, **hogyan renderelj HTML-t** egy bitmapre anélkül, hogy magadnak kellene kezelni egy böngészőmotort? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors képernyőképre van szüksége egy dinamikus oldalról e-mailekhez, jelentésekhez vagy bélyegképekhez. A jó hír? Az Aspose.HTML segítségével bármely HTML karakterláncot képpé alakíthatsz – nincs UI, nincs headless Chrome, csak tiszta C# kód.
@@ -213,8 +209,3 @@ pdf.Save("output.pdf");
 Készen állsz a következő lépésre? Próbáld meg a PNG kimenetet JPEG-re cserélni, kísérletezz különböző oldalméretekkel, vagy csatlakoztasd a kezelőt egy cache réteghez, hogy az ismételt renderelések azonnaliak legyenek. A lehetőségek határtalanok, ha minden erőforrást saját magad irányítasz.
 
 Van kérdésed vagy egy klassz felhasználási eset, amit meg szeretnél osztani? Hagyj egy megjegyzést alább, és jó renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

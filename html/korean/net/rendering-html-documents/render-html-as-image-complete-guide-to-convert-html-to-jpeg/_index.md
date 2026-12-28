@@ -22,10 +22,6 @@ title: HTML을 이미지로 렌더링 – HTML을 JPEG로 변환하는 완전 �
 url: /ko/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 이미지로 렌더링 – 전체 C# 튜토리얼
 
 웹 페이지 조각을 이메일 썸네일, PDF 또는 보고서 대시보드용 JPEG으로 변환하고 싶지만 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 페이지를 이미지로 바꾸는 과정에서 막히곤 합니다. 좋은 소식은? Aspose.HTML을 사용하면 **몇 줄의 C# 코드**만으로 **HTML을 이미지로 렌더링**할 수 있으며, **HTML을 JPEG로 변환**, **HTML을 JPG로 저장**, **HTML 문서에서 이미지 생성** 방법도 배울 수 있습니다.
@@ -212,8 +208,3 @@ Aspose.HTML for .NET을 사용해 **HTML을 이미지로 렌더링**하는 전�
 다음 단계는? 출력 형식을 PNG로 바꾸어 보거나, 다양한 DPI 설정을 실험해 보세요. 혹은 코드를 ASP.NET Core 엔드포인트에 통합해 웹 앱에서 JPEG 미리보기를 실시간으로 반환하도록 해보세요. 가능성은 무한하며, 이제 여러분은 바로 실행할 준비가 되었습니다.
 
 행복한 코딩 되시고, 이미지가 언제나 선명하게 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

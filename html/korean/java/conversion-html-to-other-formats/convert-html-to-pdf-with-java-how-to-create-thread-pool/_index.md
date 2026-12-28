@@ -64,10 +64,6 @@ title: HTML을 PDF로 변환하기 위한 thread pool java 생성 방법
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환하기 위한 Java 스레드 풀 생성 방법
 
 한 번에 수십 개의 문서를 처리하는 서버에서 **HTML을 PDF로 변환**해야 하는 경우, 메모리를 소모하지 않고 확장 가능한 솔루션이 필요합니다. 이 튜토리얼에서는 표준 `ExecutorService`를 사용하여 **Java 스레드 풀 생성** 방법을 보여주고, HTML 파일 목록을 제공한 뒤 모든 변환이 완료되면 실행자를 깔끔하게 종료하는 방법을 설명합니다. 또한 Aspose HTML for Java가 고품질로 대량 HTML‑to‑PDF 변환을 처리하는 방식을 확인할 수 있습니다.
@@ -291,10 +287,3 @@ All conversions completed.
 - [Java 병렬 고정 스레드 풀 가이드: HTML을 PDF 변환](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [고정 스레드 풀 Java 단계별 HTML을 PDF로 변환](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [병렬 HTML을 PDF 변환을 위한 고정 스레드 풀 생성](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

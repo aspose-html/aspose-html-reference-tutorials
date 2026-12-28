@@ -64,10 +64,6 @@ url: /vi/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc zip file java – Trình xử lý tin nhắn Aspose.HTML
 
 ## Giới thiệu
@@ -216,11 +212,3 @@ Bây giờ bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho sả
 - [Đọc mục ZIP Java – Trình xử lý ZIP trong Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Cách xóa tệp khỏi zip với Aspose.HTML cho Java](/html/java/handling-zip-files/)
 - [Xử lý tin nhắn và mạng trong Aspose.HTML cho Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

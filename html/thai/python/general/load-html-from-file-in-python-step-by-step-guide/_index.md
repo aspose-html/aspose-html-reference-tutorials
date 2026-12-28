@@ -35,10 +35,6 @@ title: โหลด HTML จากไฟล์ใน Python – คู่มื�
 url: /th/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด html จากไฟล์ใน Python – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **load html from file in Python** คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณยังจะได้เรียนรู้วิธี **read html file using python**, โหลด html จาก url, และ **create htmldocument from string** เพื่อให้คุณจัดการกับแหล่งที่มาของเนื้อหา HTML ใด ๆ ได้
@@ -203,8 +199,3 @@ print("String heading:", string_doc.find("h2").text)
 - [โหลดเอกสาร HTML จาก URL ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [โหลดเอกสาร HTML จากสตรีมด้วย Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

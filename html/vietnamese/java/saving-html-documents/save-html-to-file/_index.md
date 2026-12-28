@@ -75,10 +75,6 @@ url: /vi/java/saving-html-documents/save-html-to-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp HTML aspose với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -195,11 +191,3 @@ document.save("save-with-linked-file_out.html", options);
 - [Tạo Tài liệu HTML Trống trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Tạo Tài liệu HTML từ Chuỗi trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Lưu Tài liệu HTML trong Aspose.HTML cho Java](/html/java/saving-html-documents/save-html-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

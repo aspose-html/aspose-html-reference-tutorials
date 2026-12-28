@@ -32,10 +32,6 @@ title: Comment démarrer un thread en Java – Guide complet
 url: /fr/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment démarrer un thread en Java – Guide complet
 
 Vous vous êtes déjà demandé **comment démarrer un thread** en Java sans vous noyer dans du code boilerplate ? Vous n'êtes pas seul. Que vous construisiez un crawler web, un rafraîchisseur d'interface, ou que vous ayez simplement besoin de déléguer un calcul lourd, maîtriser la création de threads est une compétence indispensable pour tout développeur Java.
@@ -233,17 +229,10 @@ N’hésitez pas à expérimenter : changez le chemin du fichier, augmentez le
 
 Des questions sur la sécurité des threads, les executor services, ou les bibliothèques de parsing HTML ? Laissez un commentaire ci‑dessous, et bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

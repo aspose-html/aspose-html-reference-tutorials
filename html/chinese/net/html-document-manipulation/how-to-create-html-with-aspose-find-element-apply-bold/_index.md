@@ -19,10 +19,6 @@ title: 如何使用 Aspose 创建 HTML – 查找元素，应用粗体
 url: /zh/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 创建 HTML – 完整分步指南
 
 是否曾经需要一个能够帮你处理繁琐细节的库来 **how to create html**？你并不孤单。在本教程中，我们将演示如何通过 id 查找元素以及使用 Aspose.HTML for .NET API **how to apply bold** 样式，这样你就可以生成干净、带样式的页面，而无需与字符串拼接作斗争。我们将覆盖你需要了解的所有内容：可以直接复制粘贴的完整代码、每行代码为何重要，以及可能遇到的一些坑。无需外部引用——只需一个 .NET 环境、Aspose.HTML NuGet 包，以及一点好奇心。完成后，你将拥有一个可运行的 `styled.html` 文件，显示加粗斜体的 “Hello, world!”。
@@ -170,8 +166,3 @@ using (var ms = new MemoryStream())
 随意尝试——更换文本、修改样式，或链式设置多个 `Style` 属性。Aspose.HTML API 旨在直观易用，凭借本指南中的模式，你已经可以以编程方式生成复杂的 HTML。
 
 对 **how to use aspose** 的更高级场景有疑问吗？留下评论吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

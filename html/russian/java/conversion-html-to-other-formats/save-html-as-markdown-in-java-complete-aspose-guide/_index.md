@@ -76,10 +76,6 @@ title: Сохранить HTML как Markdown в Java – Полное рук�
 url: /ru/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить HTML как Markdown в Java – Полное руководство Aspose
 
 Когда‑нибудь задумывались, как **сохранить HTML как markdown** без потери волос? Вы не одиноки. Будь то миграция блога, резервное копирование документации или просто необходимость чистой копии Markdown для контроля версий, преобразование HTML в Markdown может ощущаться как расшифровка секретного языка.  
@@ -267,17 +263,10 @@ public class HtmlToMdExample {
 
 ![Диаграмма, показывающая HTML → Aspose.HTML → Markdown в стиле GitHub](https://example.com/diagram.png "рабочий процесс сохранения html как markdown")
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Конвертация HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

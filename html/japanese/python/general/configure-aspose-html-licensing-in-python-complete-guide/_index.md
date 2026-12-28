@@ -57,10 +57,6 @@ title: PythonでAspose HTMLのライセンスを設定する – 完全ガイド
 url: /ja/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose HTMLライセンスを設定する – 完全ガイド
 
 Pythonプロジェクト（.NETランタイム上で動作）で **Aspose HTML ライセンスを設定** する方法を考えたことはありますか？ あなただけではありません。最初のPDFやHTML変換でライセンス例外が発生し、壁にぶつかる開発者は多く、解決策は実はとてもシンプルです。
@@ -266,8 +262,3 @@ A: `.lic` ファイルを差し替えて `set_license` を再実行するだけ�
 - [Aspose.HTMLで.NETのメーターライセンスを適用する](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Asposeを使用してHTMLをPNGにレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML for .NET の完全チュートリアルとサンプル](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

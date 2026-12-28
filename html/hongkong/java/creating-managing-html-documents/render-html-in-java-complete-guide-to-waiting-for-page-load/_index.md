@@ -20,10 +20,6 @@ title: 在 Java 中渲染 HTML – 完整指南：等待頁面載入與 Query Se
 url: /zh-hant/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中渲染 HTML – 完整指南
 
 是否曾需要 **在 Java 中渲染 HTML**，卻因為 async 腳本而讓頁面一直卡住不斷載入？你並不是唯一遇到這種情況的人。現代網站大量使用 `async/await`、fetch 呼叫以及客戶端模板化，單純的 `HttpURLConnection` 只能拿到骨架，無法取得最終的 DOM。
@@ -159,8 +155,3 @@ System.out.println("Background color: " + bgColor);
 歡迎嘗試不同的 selector、截圖 (`htmlDoc.save("page.png")`) 或在呼叫 `waitForLoad()` 前自行注入 JavaScript。網路的可能性無窮無盡。
 
 有問題或遇到奇怪的錯誤嗎？在下方留言，我們一起除錯。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

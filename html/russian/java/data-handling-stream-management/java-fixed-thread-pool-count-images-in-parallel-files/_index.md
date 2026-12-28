@@ -23,10 +23,6 @@ title: 'Java фиксированный пул потоков: подсчёт и
 url: /ru/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Параллельный подсчёт изображений
 
 Задумывались ли вы когда‑нибудь, как **java fixed thread pool** пройтись по десяткам HTML‑файлов и быстро посчитать изображения? Может быть, вы смотрели на каталог страниц, думали «Мне нужно знать, сколько тегов `<img>` в каждом файле», а затем поняли, что однопоточный цикл займет вечность.  
@@ -250,8 +246,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 Попробуйте, поиграйте с количеством потоков и, возможно, добавьте экспорт результатов в CSV. Возможности безграничны, когда у вас есть прочный фундамент конкурентности и удобная библиотека, такая как Aspose.HTML. Happy coding!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

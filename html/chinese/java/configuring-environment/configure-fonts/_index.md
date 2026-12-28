@@ -14,10 +14,6 @@ url: /zh/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 配置 HTML‑to‑PDF Java 的字体使用 Aspose.HTML
 
 ## 介绍
@@ -187,10 +183,3 @@ if (configuration != null) {
 **最后更新：** 2026-04-05  
 **测试环境：** Aspose.HTML for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,14 +21,6 @@ title: استخراج النص من HTML باستخدام Java – دليل خط
 url: /ar/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من HTML – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **استخراج النص من HTML** لكن لم تكن متأكدًا أي API تختار؟ لست وحدك. العديد من مطوري Java يحدقون في `<div>` ضخم ويتساءلون كيف يمكنهم استخراج الكلمات القابلة للقراءة فقط، خاصةً عندما يكون المستند مقسمًا إلى صفحات.  
@@ -231,8 +223,3 @@ System.out.println(allText);
 جرّبه، عدّل الإعدادات، ودع النص المعروض يتدفق إلى مشروعك الكبير التالي.  
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

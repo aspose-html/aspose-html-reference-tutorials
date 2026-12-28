@@ -22,10 +22,6 @@ title: docx를 png로 내보내기 – 완전한 C# 가이드
 url: /ko/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 png로 내보내기 – 완전한 C# 가이드
 
 Word 파일을 썸네일, 이메일 미리보기 또는 보관용으로 빠르게 스냅샷해야 할 때 **docx를 png로 내보내기**가 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 이 문제에 부딪히곤 합니다.  
@@ -233,8 +229,3 @@ class ExportDocxAsPng
 
 *이미지 예시 (설명용 only):*  
 ![Export docx as png 예시](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

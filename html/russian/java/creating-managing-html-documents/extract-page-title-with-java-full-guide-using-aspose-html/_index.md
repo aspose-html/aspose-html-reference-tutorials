@@ -55,10 +55,6 @@ title: Извлечение заголовка страницы с помощь�
 url: /ru/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение заголовка страницы с помощью Java – Полное руководство по использованию Aspose.HTML
 
 Когда‑нибудь вам нужно было **извлечь заголовок страницы** с удалённого сайта, но вы не хотели, чтобы ваше приложение загружало каждый лишний CSS‑файл, скрипт или изображение? Вы не одиноки. Во многих сценариях автоматизации — например, SEO‑аудитах или мониторинге контента — нас интересуют только метаданные страницы, а не её полное визуальное отображение.  
@@ -235,17 +231,10 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 ![Скриншот, показывающий вывод в консоли при извлечении заголовка страницы с помощью песочницы Aspose.HTML](extract-page-title.png "extract page title using Aspose.HTML sandbox")
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Μετατροπή Word σε PNG – Πλήρης Οδηγός για Π�
 url: /el/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Word σε PNG – Πλήρης Οδηγός για Προγραμματιστές
 
 Έχετε χρειαστεί ποτέ να **μετατρέψετε Word σε PNG** αλλά δεν ήξερες ποια κλήση API κάνει τη δουλειά; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν λειτουργίες προεπισκόπησης εγγράφων. Τα καλά νέα είναι ότι με λίγες γραμμές C# μπορείτε να αποδώσετε ένα `.docx` απευθείας σε bitmap, να ελέγξετε τις διαστάσεις του και να ενεργοποιήσετε το antialiasing για ομαλή εμφάνιση.
@@ -179,8 +175,3 @@ renderOptions.BackgroundColor = System.Drawing.Color.Transparent;
 Πειραματιστείτε με διαφορετικά πλάτη, ύψη και ρυθμίσεις antialiasing για να δείτε τι ταιριάζει καλύτερα στην εφαρμο σας. Αν συναντήσετε δυσκολίες, η τεκμηρίωση του Aspose.Words είναι ένας αξιόπιστος σύντροφος, αλλά ο παραπάνω κώδικας θα πρέπει να λειτουργεί αμέσως για τις περισσότερες περιπτώσεις.
 
 Καλή προγραμματιστική δουλειά και απολαύστε τη μετατροπή των αρχείων Word σε καθαρά PNG!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

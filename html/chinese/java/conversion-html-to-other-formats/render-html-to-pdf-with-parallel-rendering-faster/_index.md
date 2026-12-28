@@ -21,10 +21,6 @@ title: 使用并行渲染将 HTML 渲染为 PDF – 更快
 url: /zh/java/conversion-html-to-other-formats/render-html-to-pdf-with-parallel-rendering-faster/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用并行渲染将 HTML 渲染为 PDF – 更快
 
 是否曾经需要 **render html to pdf**，但感觉转换速度很慢？你并不是唯一遇到这种情况的人——许多开发者在处理大型或复杂的 HTML 页面时都会碰到同样的瓶颈。好消息是？Aspose HTML for Java 现在提供了 **parallel rendering engine**，可以显著 **improve rendering performance**，而且只需一行代码即可启用。
@@ -260,8 +256,3 @@ Parallel rendering enabled: true
 如果你准备好迈出下一步，考虑探索以下相关主题：
 
 - **Convert HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

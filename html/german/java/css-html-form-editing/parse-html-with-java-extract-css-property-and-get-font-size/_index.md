@@ -24,10 +24,6 @@ title: 'HTML mit Java parsen: CSS‑Eigenschaft extrahieren und Schriftgröße e
 url: /de/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mit Java parsen – Vollständige Anleitung zum Extrahieren von CSS-Eigenschaften und Ermitteln der Schriftgröße
 
 Haben Sie sich jemals gefragt, wie man **HTML mit Java parst** und das genaue Styling eines Elements herauszieht? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie die Farbe eines Absatzes oder dessen Schriftgröße direkt aus dem Markup auslesen müssen, besonders wenn die Seite externe Stylesheets oder Inline-Regeln verwendet.
@@ -248,8 +244,3 @@ Jede dieser Erweiterungen baut auf der Kerntechnik auf, die wir behandelt haben 
 ## Fazit
 
 Wir haben ein vollständiges, ausführbares Beispiel durchgegangen, das zeigt, wie man **HTML mit Java parst**,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: how to get style in Java – load HTML & query selector
 url: /id/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mendapatkan style di Java – memuat HTML & query selector
 
 Pernah bertanya-tanya **cara mendapatkan style** sebuah elemen saat Anda mem-parsing HTML dengan Java? Mungkin Anda sedang membangun scraper, alat pengujian, atau hanya perlu memverifikasi petunjuk visual pada halaman yang dihasilkan. Kabar baiknya, Aspose.HTML membuat ini menjadi sangat mudah. Dalam tutorial ini kami akan membahas cara memuat dokumen HTML, menggunakan **contoh query selector**, dan akhirnya membaca **properti background-color** dari elemen `<div>`. Tidak ada sulap, hanya kode Java yang jelas yang dapat Anda salin‑tempel dan jalankan.
@@ -178,8 +174,3 @@ Jika `<div>` tidak memiliki background color yang diatur, output akan berupa bar
 Anda sekarang tahu **cara mendapatkan style** dari elemen apa pun ketika Anda **load html document** dengan Aspose.HTML, menjalankan **query selector example**, dan mengekstrak **background-color property**. Kode ini berdiri sendiri, berjalan pada JDK terbaru, dan menangani elemen yang hilang atau style yang tidak terdefinisi dengan elegan. Dari sini Anda dapat memperluas pendekatan untuk mengambil ukuran font, margin, atau bahkan nilai yang dihitung setelah eksekusi JavaScript (Aspose.HTML juga mendukung evaluasi skrip).  
 
 Cobalah, ubah selector, dan lihat harta CSS lain yang dapat Anda temukan. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

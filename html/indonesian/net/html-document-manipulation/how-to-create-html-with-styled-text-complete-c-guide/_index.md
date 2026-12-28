@@ -24,10 +24,6 @@ title: Cara Membuat HTML dengan Teks Bergaya – Panduan Lengkap C#
 url: /id/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat HTML dengan Teks Bergaya – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara membuat HTML** dari C# tanpa berurusan dengan penggabungan string? Anda tidak sendirian. Dalam banyak proyek Anda perlu menghasilkan potongan markup kecil—mungkin isi email atau laporan dinamis—sementara menjaga gaya tetap bersih dan dapat dipelihara. Kabar baik? Dengan Aspose.HTML Anda dapat melakukannya secara programatis, dan Anda akan melihat secara tepat **cara menerapkan font** settings, **style text bold italic**, dan **add paragraph element** tanpa meninggalkan IDE Anda.
@@ -209,8 +205,3 @@ Cobalah, ubah keluarga font, mainkan flag `WebFontStyle` lainnya, dan lihat beta
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="how to create html screenshot"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

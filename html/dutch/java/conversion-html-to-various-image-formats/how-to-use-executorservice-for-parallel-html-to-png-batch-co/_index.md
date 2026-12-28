@@ -23,10 +23,6 @@ title: Hoe ExecutorService te gebruiken voor parallelle HTML‑naar‑PNG batchc
 url: /nl/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ExecutorService te gebruiken voor parallelle HTML‑naar‑PNG batchconversie
 
 Heb je je ooit afgevraagd **hoe je ExecutorService kunt gebruiken** wanneer je een map vol HTML‑pagina's hebt die PNG‑afbeeldingen moeten worden? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer hun web‑reporting‑pipeline vastloopt in een single‑threaded conversielus.  
@@ -223,8 +219,3 @@ Klaar voor de volgende uitdaging? Probeer `Converter.convert` te vervangen door 
 Veel plezier met coderen, en moge je threads altijd levend blijven! 
 
 ![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

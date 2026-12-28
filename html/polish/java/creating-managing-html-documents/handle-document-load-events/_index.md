@@ -15,10 +15,6 @@ url: /pl/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz zewnętrzny HTML i obsłuż zdarzenia ładowania w Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -126,10 +122,3 @@ O: Możesz poprosić o tymczasową licencję, odwiedzając [stronę tymczasowej 
 **Ostatnia aktualizacja:** 2026-04-23  
 **Testowano z:** Aspose.HTML for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

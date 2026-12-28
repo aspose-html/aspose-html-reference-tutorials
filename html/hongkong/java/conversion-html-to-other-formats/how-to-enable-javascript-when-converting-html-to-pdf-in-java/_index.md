@@ -21,10 +21,6 @@ title: 如何在 Java 中將 HTML 轉換為 PDF 時啟用 JavaScript
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 HTML 轉換為 PDF 時啟用 JavaScript
 
 有沒有想過在 HTML 轉 PDF 的過程中 **如何啟用 JavaScript**？也許你嘗試渲染儀表板，但圖表仍是空白，因為頁面的腳本根本沒有執行。這是常見的問題——出於安全考量，JavaScript 預設是關閉的，導致動態內容遺失。
@@ -150,8 +146,3 @@ A: 當然可以。只要在每次呼叫轉換前調整 `loadOptions.setScriptTim
 ---
 
 ![how to enable javascript in Aspose HTML to PDF conversion](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

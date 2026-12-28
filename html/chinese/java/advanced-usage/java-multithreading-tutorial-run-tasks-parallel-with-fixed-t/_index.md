@@ -20,10 +20,6 @@ title: Java 多线程教程：使用固定线程池并行运行任务
 url: /zh/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – 并行执行简易指南
 
 是否曾想过在 Java 中 **并行运行任务**，却不想陷入底层线程管理的泥潭？在本 **java multithreading tutorial** 中，我们将手把手教你如何使用 **fixed thread pool java**，打印每个线程的名称，并在工作完成后干净利落地 **shutdown executorservice**。
@@ -136,8 +132,3 @@ pool-1-thread-4 – Example D
 接下来可以尝试将 `HTMLDocument` 换成自己的 HTTP 客户端，实验不同的池大小，或使用 `CompletionService` 在任务完成时收集结果。若需要更高级的背压处理，还可以探索 `java.util.concurrent.Flow` 进行响应式流编程。
 
 祝编码愉快，记住：选对线程池策略， 并发就会变成 **轻而易举**，而不是 bug 的温床。如有疑问，欢迎留言——我随时乐于聊聊 Java 并发！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

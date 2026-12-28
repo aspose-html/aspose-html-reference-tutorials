@@ -27,10 +27,6 @@ title: Helyi HTML fájl PDF-re konvertálása C#-al – lépésről‑lépésre 
 url: /hu/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # helyi html fájl PDF-re konvertálása C#‑vel – Teljes programozási útmutató
 
 Valaha szükséged volt **helyi html fájl PDF-re konvertálására**, de nem tudtad, melyik könyvtár tartja meg a stílusokat? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek a HTML‑PDF átalakítási igényekkel, különösen számlák vagy jelentések valós időben történő generálásakor.
@@ -240,8 +236,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

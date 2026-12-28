@@ -24,10 +24,6 @@ title: Crear PNG a partir de HTML – Guía completa de renderizado en C#
 url: /es/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PNG a partir de HTML – Guía completa de renderizado en C#
 
 ¿Alguna vez necesitaste **crear PNG a partir de HTML** pero no sabías qué biblioteca elegir? No estás solo. Muchos desarrolladores se topan con el mismo obstáculo cuando quieren una captura pixel‑perfecta de una página web para informes, correos electrónicos o miniaturas.
@@ -244,8 +240,3 @@ A partir de aquí podrías explorar:
 * Añadir marcas de agua o superposiciones después del renderizado.
 
 ¡Pruébalo, ajusta las opciones y deja que la biblioteca haga el trabajo pesado! Si encuentras alguna anomalía, deja un comentario — ¡feliz renderizado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

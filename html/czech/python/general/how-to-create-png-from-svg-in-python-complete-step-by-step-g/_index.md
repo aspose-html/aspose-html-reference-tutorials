@@ -53,10 +53,6 @@ title: Jak vytvořit PNG ze SVG v Pythonu – kompletní krok‑za‑krokem prů
 url: /cs/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PNG ze SVG v Pythonu – kompletní průvodce krok za krokem
 
 Pokud potřebujete rychle **vytvořit PNG ze SVG**, tento průvodce vám přesně ukáže, jak to provést v Pythonu. Ať už vytváříte webovou službu, která poskytuje miniatury, nebo připravujete assety pro mobilní aplikaci, naučíte se **převádět SVG na PNG** během několika řádků kódu.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Vytvořit PNG ze SVG v Java – Kompletní průvodce krok za krokem](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [Renderovat SVG dokument jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

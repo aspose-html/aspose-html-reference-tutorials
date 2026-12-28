@@ -64,10 +64,6 @@ title: Hogyan engedélyezzük az antialiasingot HTML PNG-re történő renderel�
 url: /hu/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasing-et HTML PNG-re rendereléskor
 
 Gondolkodtál már azon, **hogyan engedélyezzük az antialiasing-et**, amikor egy weboldalt éles PNG képpé alakítunk? Nem vagy egyedül – sok fejlesztő akad el, ha a kimenet lépcsőzetes vagy homályos. A jó hír, hogy az Aspose.HTML segítségével néhány sor kóddal kisimíthatod ezeket a széleket. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan rendereljük a HTML-t PNG-re, hogyan konvertáljuk a HTML-t képre, és végül **mentjük a HTML-t PNG-ként** antialiasing bekapcsolásával.
@@ -203,8 +199,6 @@ Most már bárhonnan a projektedben meghívhatod a `SaveHtmlAsPng("<html>…</ht
 
 Az alábbi önálló konzolalkalmazás mindent egy helyre gyűjt. Másold be, állítsd be a `YOUR_DIRECTORY` helyőrzőt, és futtasd .NET 6 vagy újabb verzióval.
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel a saját projektjeidben.
@@ -212,8 +206,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML renderelése PNG-re Aspose-szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML renderelése PNG-ként .NET-ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

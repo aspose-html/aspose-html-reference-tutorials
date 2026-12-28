@@ -30,10 +30,6 @@ title: Aspose HTML в Markdown на Java – Полное пошаговое р
 url: /ru/java/conversion-html-to-other-formats/aspose-html-to-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML в Markdown на Java – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **aspose html to markdown** без потери волос? Вы не одиноки. Многие разработчики на Java нуждаются в **convert html to markdown java** для статических генераторов сайтов, блоговых платформ или конвейеров документации, и часто сталкиваются с проблемой поиска надёжной библиотеки.
@@ -208,8 +204,3 @@ tags:
 - [Markdown в HTML на Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Конвертация HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown в HTML Java — Convertir con Aspose.HTML](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

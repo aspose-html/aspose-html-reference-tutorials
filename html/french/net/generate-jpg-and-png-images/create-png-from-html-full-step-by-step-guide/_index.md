@@ -55,10 +55,6 @@ title: Créer un PNG à partir de HTML – Guide complet étape par étape
 url: /fr/net/generate-jpg-and-png-images/create-png-from-html-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG à partir de HTML – Guide complet étape par étape
 
 Vous vous êtes déjà demandé comment **créer un PNG à partir de HTML** sans jongler avec une multitude d'outils tiers ? Vous n'êtes pas le seul. Que vous construisiez un générateur d'aperçu d'e‑mail, un tableau de bord de reporting ou un service de vignettes, transformer du code HTML en une image PNG nette est un besoin fréquent. Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui **rend le HTML en PNG**, vous montre comment **convertir du HTML en PNG** avec Aspose.HTML, et explique même **comment gérer les ressources** telles que les images, le CSS et les polices.
@@ -303,8 +299,3 @@ Des questions sur **rendre le HTML en PNG** ou besoin d’aide pour ajuster la g
 - [Comment utiliser Aspose pour rendre le HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Comment rendre le HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Rendre le HTML en PNG dans .NET avec Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

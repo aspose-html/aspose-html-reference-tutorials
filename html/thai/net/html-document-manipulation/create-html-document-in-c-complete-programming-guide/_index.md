@@ -30,10 +30,6 @@ title: สร้างเอกสาร HTML ด้วย C# – คู่ม�
 url: /th/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document in C# – Complete Programming Guide
 
 เคยต้องการ **create html document** ใน C# แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อพยายามจัดการ HTML บนฝั่งเซิร์ฟเวอร์เป็นครั้งแรก ในคู่มือนี้เราจะอธิบายวิธี **load html string**, ค้นหาโหนดด้วย **get element by id**, และจากนั้น **set font style** หรือ **modify paragraph style** โดยไม่ต้องดึงเอาเอนจินเบราว์เซอร์ที่หนักหน่วงเข้ามา
@@ -268,8 +264,3 @@ class Program
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

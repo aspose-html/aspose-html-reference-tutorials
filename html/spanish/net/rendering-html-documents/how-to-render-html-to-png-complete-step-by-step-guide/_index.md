@@ -22,10 +22,6 @@ title: Cómo renderizar HTML a PNG – Guía completa paso a paso
 url: /es/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo renderizar HTML a PNG – Guía completa paso a paso
 
 Si buscas **how to render html** en una imagen, has llegado al lugar correcto. Ya sea que necesites **convert webpage to image** para miniaturas, archivar una página como PNG, o generar vistas previas para redes sociales al instante, el proceso puede ser sorprendentemente simple con la biblioteca adecuada.
@@ -216,8 +212,3 @@ Hemos cubierto todo lo que necesitas saber sobre **how to render html** en un ar
 Pruébalo con tus propias URLs, experimenta con diferentes dimensiones y quizá automatiza la generación de miniaturas para tu catálogo de productos. El cielo es el límite una vez que domines los conceptos básicos de **render html to png**.
 
 *¿Listo para subir de nivel?* Obtén el paquete NuGet, inserta el código en tu proyecto y comienza a convertir páginas web en imágenes hoy. Si encuentras algún problema, no dudes en dejar un comentario—¡feliz renderizado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

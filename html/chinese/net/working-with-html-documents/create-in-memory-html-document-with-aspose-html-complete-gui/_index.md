@@ -64,10 +64,6 @@ title: 使用 Aspose.HTML 创建内存中的 HTML 文档 – 完整指南
 url: /zh/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建内存中的 HTML 文档 – 完整指南
 
 Ever needed to **create in-memory HTML document** but didn’t want to litter your disk with temporary files? You’re not alone. Whether you’re building an email templating engine, a PDF converter, or a headless browser, handling HTML purely in memory keeps things fast and tidy. In this guide we’ll walk through the exact steps to **create in-memory HTML document** using Aspose.HTML for .NET and then **convert HTML to stream** so you can feed it directly into another API—no file I/O required.
@@ -200,8 +196,6 @@ Console.WriteLine(resultHtml);
 
 下面是一个可直接复制到控制台应用的完整程序。它创建内存中的 HTML 文档、将其转换为流，并将结果打印到控制台。
 
-
-
 ## 接下来你可以学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每篇资源均包含完整可运行的代码示例和逐步解释。
@@ -209,8 +203,3 @@ Console.WriteLine(resultHtml);
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

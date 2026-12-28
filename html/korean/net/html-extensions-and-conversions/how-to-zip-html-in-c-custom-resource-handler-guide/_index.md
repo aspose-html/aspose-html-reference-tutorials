@@ -23,10 +23,6 @@ title: C#에서 HTML을 압축하는 방법 – 맞춤 리소스 핸들러 가�
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 ZIP으로 압축하는 방법 – 커스텀 리소스 핸들러 가이드
 
 HTML 페이지와 그 CSS, 이미지, 폰트를 오프라인 배포용으로 패키징해야 할 때, 파일을 먼저 디스크에 풀어놓고 압축하는 번거로운 작업을 해본 적 있나요? 많은 개발자들이 이 문제에 부딪히고, 유지보수가 어려운 임시 파일 시스템 코드를 작성하게 됩니다.
@@ -238,8 +234,3 @@ namespace ZipHtmlDemo
 ## Common Variations & Edge Cases
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

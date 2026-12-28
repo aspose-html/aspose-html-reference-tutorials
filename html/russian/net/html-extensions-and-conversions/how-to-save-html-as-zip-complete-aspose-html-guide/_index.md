@@ -34,10 +34,6 @@ title: Как сохранить HTML в ZIP – Полное руковод
 url: /ru/net/html-extensions-and-conversions/how-to-save-html-as-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML в ZIP – Полное руководство по Aspose.HTML
 
 Когда‑нибудь задумывались **как сохранить html** в один переносимый пакет? Возможно, вам нужно отправить веб‑страницу со всеми её ресурсами, или вы хотите архивировать сгенерированные отчёты, не разбросав файлы. В любом случае решение проще, чем кажется, когда вы используете Aspose.HTML.
@@ -289,8 +285,3 @@ class Program
 - [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Как заархивировать HTML в C# – Сохранить HTML в Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Сохранить HTML как ZIP – Полный C#‑урок](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

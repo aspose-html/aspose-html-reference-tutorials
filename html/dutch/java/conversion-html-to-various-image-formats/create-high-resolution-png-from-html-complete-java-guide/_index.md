@@ -73,10 +73,6 @@ title: Maak een PNG met hoge resolutie van HTML – Complete Java-gids
 url: /nl/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak High Resolution PNG van HTML – Complete Java-gids
 
 Heb je je ooit afgevraagd hoe je **high resolution png** afbeeldingen rechtstreeks vanuit een HTML‑bestand kunt maken zonder scherpte te verliezen? Je bent niet de enige. Of je nu facturen, miniaturen voor een galerij of afdrukbare assets genereert, een scherpe PNG kan het verschil maken.
@@ -288,8 +284,3 @@ We hebben zojuist alles behandeld wat je nodig hebt om **high resolution png** b
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

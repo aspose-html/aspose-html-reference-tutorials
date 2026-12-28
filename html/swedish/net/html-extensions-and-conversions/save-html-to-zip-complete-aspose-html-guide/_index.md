@@ -48,10 +48,6 @@ title: Spara HTML till ZIP – Komplett Aspose.Html-guide
 url: /sv/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara HTML till ZIP – Komplett Aspose.Html-guide
 
 Har du någonsin behövt **spara HTML till ZIP** men varit osäker på vilket API du ska välja? Du är inte ensam. Många utvecklare stöter på problem när de försöker paketera en HTML‑sida tillsammans med dess bilder, CSS och skript i ett enda arkiv. Den goda nyheten? Aspose.Html gör det enkelt, och med en liten anpassad `ResourceHandler` kan du **skapa zip‑arkivström** i farten.
@@ -279,8 +275,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Spara HTML som ZIP – Komplett C#‑handledning](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Spara HTML till ZIP i C# – Komplett exempel i minnet](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

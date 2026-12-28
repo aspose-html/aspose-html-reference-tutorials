@@ -57,10 +57,6 @@ title: كيفية استخدام المحول – تحويل HTML إلى PDF/A �
 url: /ar/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام المحول – تحويل HTML إلى PDF/A في بايثون
 
 هل تساءلت يومًا **كيفية استخدام المحول** لتحويل صفحة ويب إلى ملف PDF/A‑2b؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة موثوقة **لتحويل html إلى pdf** للأرشفة أو الامتثال أو ببساطة لمشاركة لقطة ثابتة من الصفحة. في هذا الدرس سنستعرض الخطوات الدقيقة، نعرض لك الكود الكامل، ونشرح لماذا كل جزء مهم—حتى تتمكن من **حفظ html كـ pdf** دون أي مشاكل.
@@ -244,8 +240,3 @@ Converter.convert(doc, pdf_options, "report_a2b.pdf")
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML‑to‑PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

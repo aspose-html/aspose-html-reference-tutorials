@@ -44,10 +44,6 @@ title: 如何在 Java 中获取 HTML 元素的 CSS – 完整指南
 url: /zh/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中从 HTML 元素获取 CSS – 完整指南
 
 如何从 HTML 元素获取 CSS 是许多 Java 开发者在需要以编程方式检查样式时面临的问题。在本教程中，我们将通过一个具体示例演示 **如何获取 CSS**，无需打开浏览器，并且您将看到结果直接打印到控制台。
@@ -196,8 +192,6 @@ public class CssInspector {
 
 将所有内容组合在一起，这就是完整的、可直接运行的程序。将其粘贴到名为 `CssInspector.java` 的文件中，添加 `jsoup` 依赖，并确保 JavaFX 在模块路径上（或使用已捆绑 JavaFX 的 JDK）。
 
-
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每个资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -205,8 +199,3 @@ public class CssInspector {
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Get CSS Property Value in Java – Complete Guide with Aspose.HTML
 url: /java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get CSS Property Value in Java – Complete Guide with Aspose.HTML
 
 Ever needed to **get CSS property value** in Java but weren't sure which API to reach for? You're not the only one. Whether you're building a web‑scraper, a PDF renderer, or a UI test harness, pulling a computed style like the element width can save you a lot of guesswork. In this tutorial we’ll walk through a hands‑on example that shows exactly how to **get element width java**, read CSS properties, and work with the computed style object using Aspose.HTML.
@@ -284,14 +280,8 @@ All of these build on the same `getComputedStyle` foundation we covered.
 
 Give it a spin, tweak the CSS, and see how the numbers change. If you hit any snags, drop a comment below—
 
-
 ## What Should You Learn Next?
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

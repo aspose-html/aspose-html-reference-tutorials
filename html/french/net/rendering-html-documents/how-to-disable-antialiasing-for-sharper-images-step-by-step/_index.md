@@ -52,10 +52,6 @@ title: Comment désactiver l'anticrénelage pour des images plus nettes – Guid
 url: /fr/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment désactiver l'anticrénelage pour des images plus nettes – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment désactiver l'anticrénelage** lors du rendu d'un HTML en image ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque leurs icônes ou schémas deviennent flous parce que le moteur lisse chaque bord par défaut. Bonne nouvelle : désactiver l'anticrénelage ne nécessite qu'une seule ligne, et cela améliore instantanément **la netteté de l'image** pour les scénarios où chaque pixel compte.
@@ -224,8 +220,3 @@ Si ce guide vous a été utile, donnez‑lui un pouce vers le haut, partagez�
 - [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Rendu HTML5 et Canvas avec Aspose.HTML pour Java](/html/english/java/html5-canvas-rendering/)
 - [Comment utiliser Aspose.HTML pour Java – Maîtriser le rendu Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

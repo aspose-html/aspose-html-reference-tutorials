@@ -24,10 +24,6 @@ title: Convertir HTML en PDF avec Aspose – Guide étape par étape
 url: /fr/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec Aspose – Guide complet de programmation
 
 Vous avez déjà eu besoin de **convertir HTML en PDF** mais vous n’étiez pas sûr de la bibliothèque qui vous fournirait un texte net et lisible ? Vous n'êtes pas seul. De nombreux développeurs luttent contre un rendu flou lorsque le HTML source contient des polices très petites ou des mises en page complexes. La bonne nouvelle, c’est qu’Aspose.HTML rend tout le processus simple comme bonjour, et vous pouvez même ajuster le rendu pour **améliorer la clarté du texte PDF**.
@@ -225,8 +221,3 @@ Nous avons couvert tout le cycle de vie de la **conversion HTML en PDF** avec As
 Prêt pour l’étape suivante ? Essayez d’ajouter un filigrane, d’expérimenter les en‑têtes/pieds de page, ou d’incorporer des polices personnalisées. L’API Aspose est riche, et les modèles que vous avez appris ici vous seront utiles dans tous ces scénarios.
 
 Si vous avez trouvé ce guide utile, donnez‑lui une étoile sur GitHub, partagez‑le avec vos collègues, ou laissez un commentaire avec vos propres astuces. Bon codage, et profitez de ces PDF d’une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

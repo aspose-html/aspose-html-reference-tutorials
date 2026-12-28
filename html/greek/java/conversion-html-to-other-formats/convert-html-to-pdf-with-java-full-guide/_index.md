@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PDF με Java – Πλήρης Οδηγός
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF με Java – Πλήρης Οδηγός
 
 Χρειάζεστε **μετατροπή HTML σε PDF** με Java; Βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή HTML σε PDF χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML, και θα καλύψουμε επίσης πώς να **ενεργοποιήσετε το JavaScript PDF**, να δημιουργήσετε ένα **PDF υψηλής ανάλυσης**, **ρυθμίσετε το DPI του PDF**, και να εφαρμόσετε **ομοιόμορφα περιθώρια σελίδας**—όλα σε ένα μόνο, εύκολο‑να‑εκτελεστεί παράδειγμα.
@@ -192,8 +188,3 @@ public class ConvertHtmlToPdfWithOptions {
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αλλάξετε το DPI σε 600 για ποιότητα εκτυπωτικού καταστήματος, πειραματιστείτε με προσανατολισμό τοπίου, ή συνδέστε πολλά αρχεία HTML σε ένα ενιαίο PDF χρησιμοποιώντας την κλάση `PdfDocument` του Aspose. Η βιβλιοθήκη είναι αρκετά ευέλικτη για επεξεργασία παρτίδας, υδατογράφημα ή ακόμη και ψηφιακή υπογραφή.
 
 Αν αντιμετωπίσετε κάποιο πρόβλημα, ελέγξτε ξανά ότι το JAR του Aspose.HTML ταιριάζει με την έκδοση του JDK σας, και βεβαιωθείτε ότι το αρχείο HTML και οι πόροι του είναι προσβάσιμοι. Καλή προγραμματιστική δουλειά, και εύχομαι τα PDF σας να αποδίδουν πάντα ακριβώς όπως τα φανταζόσασταν!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

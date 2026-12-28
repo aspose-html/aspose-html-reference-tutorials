@@ -29,10 +29,6 @@ title: सभी CPU कोर का उपयोग करके समान�
 url: /hi/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी CPU कोर का उपयोग करके समानांतर HTML‑to‑PDF बैच रूपांतरण
 
 क्या आपने कभी सोचा है कि बिना कस्टम थ्रेड पूल लिखे HTML को PDF में तेज़ी से कैसे बदलें? रहस्य यह है कि **सभी CPU कोर** का उपयोग करें जो आपका मशीन प्रदान करता है। इस ट्यूटोरियल में हम Aspose.HTML for Java का उपयोग करके कई HTML फ़ाइलों को समानांतर में PDF में बदलने की प्रक्रिया को चरण‑दर‑चरण देखेंगे। अंत तक आपके पास एक तैयार‑चलाने‑योग्य प्रोग्राम होगा जो हार्डवेयर का पूरा लाभ उठाते हुए HTML फ़ाइलों को बैच में बदलता है।
@@ -186,8 +182,3 @@ Batch conversion finished.
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें। खुशहाल रूपांतरण! 
 
 ![समानांतर बैच रूपांतरण को दर्शाने वाला आरेख जो सभी CPU कोर का उपयोग करता है](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

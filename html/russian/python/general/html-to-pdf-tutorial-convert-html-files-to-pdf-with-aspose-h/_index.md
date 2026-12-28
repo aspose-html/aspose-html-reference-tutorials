@@ -70,10 +70,6 @@ title: Учебник по конвертации HTML в PDF – Преобра
 url: /ru/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по HTML в PDF – Преобразование HTML‑файлов в PDF с помощью Aspose.HTML
 
 Когда‑нибудь задумывались, как превратить веб‑страницу в печатный PDF без возни с диалогами печати браузера? Именно это решает **html to pdf tutorial**. В этом руководстве вы увидите, как **generate pdf from html** всего в три строки кода на Python, используя мощную библиотеку **Aspose.HTML**.
@@ -306,8 +302,3 @@ A: Класс `PdfSaveOptions` включает поля `encrypt` и `user_pass
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
 - [Создание PDF из HTML с помощью Aspose.HTML для Java – Песочница](/html/english/java/configuring-environment/implement-sandboxing/)  
 - [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

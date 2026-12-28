@@ -71,10 +71,6 @@ title: Převod SVG na PNG v Pythonu – Kompletní krok za krokem průvodce
 url: /cs/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod SVG na PNG v Pythonu – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **convert SVG to PNG**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste sami – mnoho vývojářů narazí na tento problém, když se snaží vložit vektorovou grafiku do webových aktiv nebo generovat náhledy za běhu. Dobrá zpráva? Pouhých několik řádků Pythonu vám umožní **save SVG as PNG** a udržet váš build pipeline plynulý.
@@ -302,8 +298,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [svg to png conversion – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML – Vykreslit SVG dokument jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg a png java – Převést SVG na obrázek s Aspose.HTML pro Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

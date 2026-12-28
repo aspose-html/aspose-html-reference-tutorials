@@ -24,10 +24,6 @@ title: Jak renderovat HTML do PNG v C# – Kompletní průvodce
 url: /cs/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG v C# – Kompletní průvodce
 
 **Jak renderovat html** je častá otázka, kdykoli vývojář potřebuje statický obrázek webové stránky. V tomto tutoriálu projdeme **jak renderovat html** do souboru PNG pomocí knihovny Aspose.Html a také zjistíte, jak **převést html na obrázek**, **nastavit velikost výstupního obrázku** a jak zacházet s hintingem textu pro ostřejší výsledek.  
@@ -206,8 +202,3 @@ Nebojte se experimentovat s různými velikostmi, barevnými hloubkami nebo doko
 Šťastné kódování a užívejte si převod HTML na ostré obrázky!  
 
 ![Příklad výstupu renderování HTML](output.png "příklad výstupu renderování HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

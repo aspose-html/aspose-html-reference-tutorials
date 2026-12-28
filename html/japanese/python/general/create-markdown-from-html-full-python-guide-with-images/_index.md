@@ -49,10 +49,6 @@ title: HTMLからMarkdownを作成する – 画像付きフルPythonガイド
 url: /ja/python/general/create-markdown-from-html-full-python-guide-with-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからMarkdownを作成 – 画像付きフルPythonガイド
 
 Ever needed to **create markdown from html** but weren't sure how to keep the pictures alive? You're not the only one. Whether you're migrating a blog, building a static‑site generator, or just need a clean copy‑and‑paste for documentation, turning HTML into Markdown while preserving assets can feel like juggling flaming torches.
@@ -310,8 +306,3 @@ Ready for the next challenge? Try converting a batch of HTML articles, then feed
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

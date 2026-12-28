@@ -53,10 +53,6 @@ title: Benutzerdefinierten Ressourcen‑Handler in C# für HTML‑Laden erstelle
 url: /de/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines benutzerdefinierten Resource Handlers in C# für das Laden von HTML
 
 Wenn Sie **einen benutzerdefinierten Resource Handler** für HTML‑Dateien erstellen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen, wie Sie Bilder, CSS und andere Assets beim Laden eines HTML‑Dokuments abfangen, indem Sie `HTMLLoadOptions` und einen speicherbasierten Stream verwenden.
@@ -288,17 +284,10 @@ Sie wissen jetzt, wie Sie **einen benutzerdefinierten Resource Handler** in C# f
 
 Als Nächstes können Sie verwandte Themen erkunden, etwa **HTMLDocument‑Laden** mit verschiedenen Rendering‑Optionen, oder den Handler zu **C# resource handler**‑Implementierungen erweitern, die direkt in Cloud‑Speicher schreiben. Experimentieren Sie mit der `HandleResource`‑Methode, um den Workflow an die spezifischen Anforderungen Ihres Projekts anzupassen.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

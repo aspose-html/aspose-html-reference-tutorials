@@ -32,10 +32,6 @@ title: HTML naar PDF converteren in C# – lettertype stijl via code instellen
 url: /nl/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in C# – lettertype stijl programmatically instellen
 
 Als je **HTML naar PDF moet converteren** in een .NET‑applicatie, leidt deze tutorial je door een volledige, productie‑klare oplossing. Je ziet hoe je **lettertype stijl programmatically instelt**, de weergave van afbeeldingen verbetert en tekst‑hinting inschakelt — alles zonder je C#‑code te verlaten.
@@ -233,8 +229,3 @@ Nu je **HTML naar PDF kunt converteren** met aangepaste lettertype‑instellinge
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

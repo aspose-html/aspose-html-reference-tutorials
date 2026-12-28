@@ -25,10 +25,6 @@ title: Jak dodać element potomny w Java DOM – Kompletny przewodnik Aspose.HTM
 url: /pl/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać element potomny w Java DOM – Kompletny przewodnik Aspose.HTML
 
 Zastanawiałeś się kiedyś **jak dodać element potomny** do dokumentu HTML przy użyciu Javy? Być może patrzyłeś na statyczną stronę i pomyślałeś: „Muszę wstrzyknąć nowy `<div>` bez przepisywania całego pliku.” Cóż, nie jesteś sam. W tym samouczku przejdziemy przez scenariusz z prawdziwego życia, w którym **dodajemy element div**, modyfikujemy jego zawartość za pomocą **set inner html**, nadajemy mu **set element class**, a nawet **remove element by id**, gdy nie jest już potrzebny.
@@ -208,8 +204,3 @@ Wszystko to zostało zrobione przy użyciu zaledwie kilku linii, dzięki intuicy
 Jeśli jesteś ciekawy głębszych sztuczek DOM — takich jak przeglądanie rodziców, obsługa zdarzeń czy manipulacja atrybutami — sprawdź nasz przewodnik towarzyszący o **how to set element attributes** i **how to traverse the DOM tree**.
 
 Szczęśliwego kodowania! Śmiało zostaw komentarz, jeśli napotkasz problem, lub podziel się, jak dostosowałeś przykład do własnych projektów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

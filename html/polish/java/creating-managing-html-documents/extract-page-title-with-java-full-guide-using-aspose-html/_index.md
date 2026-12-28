@@ -55,10 +55,6 @@ title: Wyodrębnianie tytułu strony w Javie – pełny przewodnik z użyciem As
 url: /pl/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tytułu strony w Javie – Pełny przewodnik z użyciem Aspose.HTML
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tytuł strony** z zdalnej witryny, ale nie chciałeś, aby Twoja aplikacja pobierała każdy niepotrzebny plik CSS, skrypt czy obraz? Nie jesteś sam. W wielu scenariuszach automatyzacji — myśl o audytach SEO lub monitorowaniu treści — interesują nas tylko metadane strony, a nie jej pełne wizualne renderowanie.  
@@ -235,17 +231,10 @@ Gotowy, aby wpleść to w większy crawler? Dodaj pulę wątków, podaj listę U
 
 ![Zrzut ekranu pokazujący wyjście konsoli przy wyodrębnianiu tytułu strony przy użyciu piaskownicy Aspose.HTML](extract-page-title.png "wyodrębnić tytuł strony przy użyciu piaskownicy Aspose.HTML")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Tworzenie piaskownicy dla HTML w Java – przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: إنشاء مستند HTML مع جافا سكريبت مدمج – مثا
 url: /ar/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML مع JavaScript مضمّن – مثال Java
 
 هل احتجت يومًا إلى **إنشاء مستند HTML** من كود Java وتساءلت كيف يمكنك تضمين JavaScript داخله؟ في هذا الدليل سنظهر لك ذلك بالضبط، خطوة بخطوة، وستحصل على مثال محرك سكريبت يعمل يطبع القيمة النهائية للعداد.
@@ -221,8 +217,6 @@ Final counter value: 5
 
 بجمع كل شيء معًا، إليك الفئة Java الكاملة الجاهزة للتنفيذ:
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -230,8 +224,3 @@ Final counter value: 5
 - [إنشاء مستندات HTML فارغة في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [إنشاء مستندات HTML من سلسلة في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [حفظ مستند HTML في Aspose.HTML لـ Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

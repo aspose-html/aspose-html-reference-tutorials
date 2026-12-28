@@ -73,10 +73,6 @@ title: Chuyển đổi HTML sang PNG – Hướng dẫn xuất hàng loạt cho 
 url: /vi/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi html sang png – Hướng dẫn xuất batch Java đầy đủ
 
 Bạn đã bao giờ **convert html to png** nhưng chỉ có một vài tệp và không có thời gian chạy từng tệp một? Bạn không phải là người duy nhất. Trong nhiều pipeline tự động—như trình tạo hoá đơn, công cụ tạo thumbnail, hoặc chụp nhanh trang tĩnh—các nhà phát triển phải **convert multiple html files** trong một lần. Tin tốt? Với Aspose.HTML for Java bạn có thể tạo một *parallel processing thread pool* và **set image resolution dpi** cho mỗi công việc, tất cả mà không rời khỏi IDE.
@@ -297,8 +293,3 @@ Mặc dù hướng dẫn này tập trung vào PNG, bạn có thể đổi phầ
 
 **Hỏi: Thread pool có tận dụng hyper‑threading không?**  
 Đáp: Mặc định, kích thước pool bằng `Runtime.getRuntime().availableProcessors()`. Giá trị này bao gồm các lõi logic, vì vậy hyper‑threading được tự động sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

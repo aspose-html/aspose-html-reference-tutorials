@@ -23,10 +23,6 @@ title: Hogyan állítsuk be az eltolást HTML-ről Markdown-re konvertáláskor 
 url: /hu/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az eltolást HTML‑ről Markdown‑ra konvertáláskor Java‑ban
 
 Ever wondered **how to set offset** so your headings line up just right after you *convert HTML to markdown*? You're not alone. Many developers hit a snag when the generated Markdown starts with `#` instead of `##`, especially when the source HTML already uses top‑level headings. In this tutorial we’ll walk through the whole process—loading an HTML file, tweaking the heading level offset, converting it, and finally **saving the markdown file**.
@@ -179,8 +175,3 @@ Ezek a témák természetesen kibővítik a *html‑ról markdown‑ra java* mun
 ### TL;DR
 
 Áttekintettük, **hogyan állítsuk be az eltolást** a `MarkdownSaveOptions` használatával, bemutattunk egy teljes *html‑ról markdown‑ra konvertálás* példát, és megmutattuk, hogyan **menthetjük biztonságosan a markdown fájlt**. Ezekkel a lépésekkel megbízhatóan alakíthatod át a HTML tartalmat tiszta, hierarchiát figyelembe vevő Markdown‑ra közvetlenül Java‑ból. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

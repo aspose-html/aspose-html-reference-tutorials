@@ -59,10 +59,6 @@ title: HTML konvertálása PDF‑re félkövér‑dőlt betűtípussal az Aspose
 url: /hu/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re félkövér‑dőlt betűtípussal az Aspose.HTML segítségével
 
 Ha **HTML-t PDF-re kell konvertálni**, és azt szeretnéd, hogy a kimenet megőrizze a félkövér és dőlt szöveget, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.HTML segítségével. Megtanulod, hogyan *menthetsz HTML-t PDF-ként*, miközben a renderelési beállításokat a sima képek és a tiszta szöveg érdekében konfigurálod.
@@ -236,8 +232,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML konvertálása PDF-re Java‑ban – Teljes útmutató betűtípus beágyazással](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [HTML konvertálása PDF-re Java‑ban – PDF oldalméret, felbontás beállítása és HTML mentése](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Hogyan használjuk az Aspose‑t – HTML kötegelt konvertálása PDF-re Java‑ban](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

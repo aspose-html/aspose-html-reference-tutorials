@@ -45,10 +45,6 @@ title: 載入 HTML 檔案 Python – 設定最大深度與解析大型檔案
 url: /zh-hant/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 HTML 檔案 Python – 設定最大深度與解析大型檔案
 
 有沒有想過要如何 **load html file python** 同時控制記憶體使用量？你並不孤單——許多開發者在面對巨大的 HTML 頁面時，會讓解析器當機或腳本崩潰。好消息是，只要設定 *max handling depth*，就能告訴解析器不要挖得太深，讓你 **parse large html file** 時不會把機器炸掉。
@@ -217,7 +213,6 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -225,8 +220,3 @@ class HTMLDocument:
 - [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [進階檔案載入（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [將 HTML 文件儲存為檔案（Aspose.HTML for Java）](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

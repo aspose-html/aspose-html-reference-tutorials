@@ -64,10 +64,6 @@ title: Hur man sparar HTML-dokument med resursbegränsningar – Komplett Python
 url: /sv/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar HTML-dokument – Komplett Python-guide
 
 Har du någonsin undrat **how to save html document** medan du håller ett fast grepp om storleken på dess länkade resurser? Kanske har du genomsökt en massiv webbplats, men den exporterade HTML-filen blåser upp eftersom varje CSS- och JavaScript-fil hämtar fler filer, och de i sin tur hämtar ännu fler. Kort sagt, du behöver ett sätt att säga till spararen, “sluta gräva efter några nivåer.”  
@@ -265,8 +261,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

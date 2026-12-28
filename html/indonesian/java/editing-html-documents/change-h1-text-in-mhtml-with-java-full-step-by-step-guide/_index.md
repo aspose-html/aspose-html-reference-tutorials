@@ -24,10 +24,6 @@ title: Ubah Teks h1 di MHTML dengan Java – Panduan Lengkap Langkah demi Langka
 url: /id/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Teks h1 dalam MHTML dengan Java – Panduan Langkah‑ demi‑ Langkah Lengkap
 
 Pernah perlu **mengubah teks h1** di dalam file MHTML tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika mencoba mengubah halaman web yang diarsipkan. Dalam tutorial ini Anda akan melihat secara tepat cara memuat dokumen MHTML, memodifikasi elemen `<h1>`, dan menyimpan hasilnya kembali, semuanya dengan beberapa baris Java menggunakan Aspose.HTML. Sambil di sana, kami juga akan melihat cara **mengonversi MHTML ke HTML** dan **memodifikasi DOM HTML** untuk kasus penggunaan lainnya.
@@ -210,8 +206,3 @@ Aspose.HTML memberi Anda DOM lengkap yang mirip dengan browser, yang lebih kuat 
 ## Kesimpulan
 
 Anda sekarang tahu cara **mengubah teks h1** di dalam arsip MHTML, cara **mengonversi MHTML ke 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

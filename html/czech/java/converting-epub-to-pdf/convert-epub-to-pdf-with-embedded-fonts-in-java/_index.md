@@ -24,10 +24,6 @@ title: Převod EPUB na PDF s vloženými fonty v Javě
 url: /cs/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB na PDF s vloženými fonty v Javě
 
 Už jste někdy potřebovali **convert EPUB to PDF**, ale obávali jste se, že výsledný soubor ztratí svou krásnou typografii? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když PDF přejde na generické fonty, což zničí čtenářský zážitek.  
@@ -202,8 +198,3 @@ Experimentujte s výše uvedenými možnostmi a rychle si zvyknete na práci s f
 Prošli jsme kompletním, spustitelným příkladem, který **convert epub to pdf** a zároveň **embed fonts in pdf**, **how to embed fonts pdf**, **subset fonts in pdf** a **enable font embedding pdf**—vše jen pomocí několika řádků Java kódu. Hlavní výsledek? Zapněte `setEmbedFonts` a `setSubsetFonts`, abyste zachovali typografii a udrželi rozumnou velikost souborů.  
 
 Vyzkoušejte to s vlastními EPUBy, upravte možnosti převodu a získáte robustní pipeline pro doručování krásně vykreslených PDF pokaždé. Máte otázky nebo obtížný EPUB, který odmítá spolupracovat? Zanechte komentář níže—šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

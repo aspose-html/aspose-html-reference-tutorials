@@ -46,10 +46,6 @@ title: สร้างเอกสาร HTML พร้อม JavaScript ฝั�
 url: /th/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML พร้อมฝัง JavaScript – ตัวอย่าง Java
 
 เคยต้องการ **สร้างเอกสาร HTML** จากโค้ด Java และสงสัยว่าจะฝัง JavaScript ไว้ในนั้นอย่างไรหรือไม่? ในคู่มือนี้เราจะสาธิตขั้นตอนนั้นอย่างละเอียด และคุณจะได้ตัวอย่างการทำงานของ script engine ที่พิมพ์ค่าตัวนับสุดท้ายออกมา  
@@ -295,7 +291,6 @@ public class HtmlJsDemo {
           + "  document.getElementById('counter').innerHTML = i
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
@@ -303,8 +298,3 @@ public class HtmlJsDemo {
 - [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

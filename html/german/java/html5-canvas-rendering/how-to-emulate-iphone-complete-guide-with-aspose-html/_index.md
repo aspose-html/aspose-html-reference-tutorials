@@ -24,10 +24,6 @@ title: Wie man ein iPhone emuliert – Vollständiger Leitfaden mit Aspose.HTML
 url: /de/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein iPhone emuliert – Komplettanleitung mit Aspose.HTML
 
 Haben Sie sich schon einmal gefragt, **wie man ein iPhone emuliert**, wenn Sie eine Webseite lokal testen? Vielleicht debuggen Sie ein responsives Layout und der Desktop‑Browser reicht einfach nicht aus. Die gute Nachricht: Sie benötigen kein physisches Gerät – Aspose.HTML’s `DocumentSandbox` lässt Sie den Bildschirm, den User‑Agent und das Device‑Pixel‑Ratio (DPR) eines iPhones mit wenigen Zeilen Java nachahmen.  
@@ -163,8 +159,3 @@ Wir haben gezeigt, **wie man ein iPhone emuliert** mit Aspose.HTML’s `Document
 Probieren Sie es aus – ändern Sie die Bildschirmabmessungen, spielen Sie mit verschiedenen User‑Agents und beobachten Sie, wie Ihre Seiten reagieren. Sobald Sie diese Einstellungen beherrschen, wird das Debuggen responsiver Designs zum Kinderspiel und Sie sparen unzählige Stunden, die Sie sonst mit echten Geräten verbringen würden.
 
 Haben Sie Fragen oder möchten Sie eigene Varianten teilen? Hinterlassen Sie einen Kommentar unten, und viel Spaß beim Emulieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

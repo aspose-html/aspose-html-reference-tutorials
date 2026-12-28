@@ -25,10 +25,6 @@ title: Προσαρμοσμένος χειριστής πόρων – Μετατ
 url: /el/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # custom resource handler – Μετατροπή ιστοσελίδας σε ZIP σε C#
 
 Έχετε ποτέ χρειαστεί έναν **custom resource handler** για να τραβήξετε μια ζωντανή σελίδα και να αποθηκεύσετε κάθε στοιχείο σε ένα ενιαίο αρχείο ZIP; Ναι, είναι ένα σενάριο που αντιμετωπίζει πολλοί από εμάς όταν θέλουμε να αρχειοθετήσουμε μια σελίδα προορισμού μάρκετινγκ ή να στείλουμε ένα αντίγραφο εκτός σύνδεσης ενός άρθρου βοήθειας. Τα καλά νέα; Με το Aspose.HTML μπορείτε να **convert URL to zip** με λίγες μόνο γραμμές C#—χωρίς εξωτερικά εργαλεία, χωρίς χειροκίνητη συμπίεση.
@@ -271,8 +267,3 @@ class Program
 ## Συνοψίζοντας
 
 Μόλις δείξαμε πώς ένας **custom resource handler** μπορεί να μετατρέψει οποιαδήποτε ζωντανή URL σε ένα τακτοποιημένο πακέτο ZIP—ουσιαστικά ένα εργαλείο **download webpage zip** χτισμένο με λίγες γραμμές C#. Η προσέγγιση είναι
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

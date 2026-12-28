@@ -20,10 +20,6 @@ title: Java로 HTML에서 텍스트 추출 – 완전한 프로그래밍 가이�
 url: /ko/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 텍스트 추출 – 완전 프로그래밍 가이드
 
 Ever needed to **HTML에서 텍스트 추출** but weren’t sure which library would give you a clean, reliable result? You’re not alone—most Java developers start by Googling “extract text from html” and end up wrestling with brittle regexes or heavyweight browsers.  
@@ -216,8 +212,3 @@ Feel free to experiment with those ideas, and let the code evolve to suit your p
 HTML에서 텍스트를 추출하는 것이 번거로운 작업일 필요는 없습니다. Aspose.HTML으로 **loading the HTML document Java**하고 XPath를 활용하면, 작은 스니펫부터 엔터프라이즈 수준 데이터 추출까지 확장 가능한 간결하고 유지 보수하기 쉬운 솔루션을 얻을 수 있습니다. 한번 시도해보고, XPath를 자신의 마크업에 맞게 조정하면 복잡한 웹 페이지를 깨끗하고 활용 가능한 데이터로 빠르게 변환할 수 있습니다.
 
 코딩 즐겁게 하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

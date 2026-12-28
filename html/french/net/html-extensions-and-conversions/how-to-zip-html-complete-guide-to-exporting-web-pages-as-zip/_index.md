@@ -57,10 +57,6 @@ title: Comment zipper du HTML – Guide complet pour exporter les pages Web en Z
 url: /fr/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment compresser HTML – Guide complet pour exporter des pages Web en ZIP
 
 Vous vous êtes déjà demandé **comment compresser des fichiers HTML** sans télécharger manuellement chaque ressource ? Vous n'êtes pas seul. Que vous ayez besoin d'archiver une page Web pour la conformité, de créer une sauvegarde hors ligne, ou de déployer un site statique en un seul paquet, maîtriser le flux de travail « how to zip html » vous fait gagner du temps et évite bien des tracas.
@@ -269,14 +265,8 @@ N’hésitez pas à expérimenter, à adapter le `ZipResourceHandler` à vos con
 
 ![Diagramme montrant le processus de compression HTML](/images/how-to-zip-html-diagram.png "diagramme du processus de compression html")
 
-
 ## Tutoriels associés
 
 - [Comment compresser HTML en C# – Enregistrer HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Enregistrer HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Enregistrer HTML en ZIP en C# – Exemple complet en mémoire](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'java fixed thread pool: นับจำนวนรูปภาพใน
 url: /th/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – คู่มือการนับรูปภาพแบบขนาน
 
 เคยสงสัยไหมว่าคุณจะใช้ **java fixed thread pool** เพื่อจัดการกับไฟล์ HTML หลายสิบไฟล์และนับรูปภาพได้อย่างรวดเร็วได้อย่างไร? บางทีคุณอาจมองไดเรกทอรีของหน้าเว็บแล้วคิดว่า “ฉันต้องการรู้ว่าแต่ละไฟล์มีแท็ก `<img>` กี่ตัว” แล้วจึงตระหนักว่าการวนลูปแบบ single‑threaded จะใช้เวลานานมาก.
@@ -247,8 +243,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 ลองใช้งาน, ปรับจำนวนเธรด, และอาจเพิ่มการส่งออกผลลัพธ์เป็น CSV. ไม่มีขีดจำกัดเมื่อคุณผสานพื้นฐานการทำงานพร้อมกันที่แข็งแกร่งกับไลบรารีที่สะดวกเช่น Aspose.HTML. Happy coding!
 
 ![java fixed thread pool diagram](image.png){alt="แผนภาพ java fixed thread pool"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

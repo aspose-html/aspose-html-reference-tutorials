@@ -49,10 +49,6 @@ title: Aspose.HTML for Python を使用して HTML を Markdown として保存�
 url: /ja/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python 用 Aspose.HTML で HTML を Markdown として保存する方法
 
 Python プロジェクトで **HTML を Markdown として保存** したい場合は、このガイドに従って手順をすべて実行してください。チュートリアルの最後まで進めれば、Aspose.HTML ライブラリを使ってインタプリタを離れることなく **HTML を Markdown に変換** できるようになります。
@@ -250,7 +246,6 @@ for script in doc.select_nodes("//script"):
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するテーマを深く掘り下げたものです。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
@@ -258,8 +253,3 @@ for script in doc.select_nodes("//script"):
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java で Markdown を HTML に変換 – Aspose.HTML を使用](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

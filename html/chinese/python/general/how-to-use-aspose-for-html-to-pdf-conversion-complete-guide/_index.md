@@ -57,10 +57,6 @@ title: 如何使用 Aspose 进行 HTML 转 PDF 转换 – 完整指南
 url: /zh/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 将 HTML 转换为 PDF – 完整指南
 
 是否曾想过 **how to use Aspose** 在需要将庞大的 HTML 报告转换为精美 PDF 时该怎么做？你并不孤单。许多开发者在尝试 **convert HTML to PDF** 时会遇到内存爆炸的问题，尤其是源文件有几兆字节时。  
@@ -278,8 +274,3 @@ options.pdf_security.user_password = "user456"
 - [如何使用 Aspose.HTML 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML 为 HTML‑to‑PDF（Java）配置字体](/html/english/java/configuring-environment/configure-fonts/)
 - [将 HTML 转换为 PDF – Aspose.HTML for Java 中的 Web 请求执行](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose HTML เป็น PDF ใน Java – คู่มือขั้�
 url: /th/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF ใน Java – คู่มือขั้นตอนเร็ว
 
 เคยสงสัย **วิธีแปลง HTML เป็น PDF ใน Java** โดยไม่ต้องต่อสู้กับเอนจินการเรนเดอร์ระดับต่ำหรือไม่? คุณไม่ได้เป็นคนเดียว ข่าวดีคือ **Aspose HTML to PDF** ทำงานหนักให้คุณโดยเปลี่ยนหน้าเว็บใด ๆ—ไม่ว่าจะเป็นไฟล์ในเครื่องหรือจากระยะไกล—เป็นเอกสาร PDF ที่คมชัดในหนึ่งคำสั่ง
@@ -205,8 +201,3 @@ Conversion.convert(inputHtmlPath, outputPdfPath, options);
 พร้อมก้าวต่อไปหรือยัง? ลองใช้กับรายงาน HTML แบบไดนามิกที่สร้างโดย Thymeleaf หรือ JSP, หรือทดลองใช้ PDF/A สำหรับการเก็บถาวร รูปแบบเดียวกันนี้ใช้ได้กับทุกกรณี—แค่เปลี่ยนสตริงแหล่งที่มาและอาจส่ง `PdfSaveOptions` ที่ปรับแต่งเพิ่มเติม
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณออกมาตรงตามที่ออกแบบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

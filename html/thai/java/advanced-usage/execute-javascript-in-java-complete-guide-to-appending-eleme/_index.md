@@ -25,10 +25,6 @@ title: เรียกใช้ JavaScript ใน Java – คู่มือฉ
 url: /th/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute JavaScript in Java – Complete Guide to Appending Elements to the Body
 
 เคยต้องการ **execute JavaScript in Java** แต่ไม่แน่ใจว่าจะเชื่อมต่อสองโลกนี้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนา Java หลายคนเจออุปสรรคเมื่อพวกเขาต้องการทำ **JavaScript DOM manipulation** โดยไม่ต้องเปิดเบราว์เซอร์เต็มรูปแบบ ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถรันสคริปต์, **append element to body**, และบันทึกมาร์กอัปที่เปลี่ยนแปลงแล้ว—ทั้งหมดจากโค้ด Java ธรรมดา
@@ -219,8 +215,3 @@ If you’re interested in **run JavaScript from Java** for testing or server‑s
 
 *Happy coding! Feel free to drop a comment if you hit any snags or want to share how you extended this example.*
 *Happy coding! หากเจอปัญหาใดหรืออยากแชร์การต่อยอดตัวอย่างนี้ อย่าลังเลที่จะคอมเมนต์นะครับ*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

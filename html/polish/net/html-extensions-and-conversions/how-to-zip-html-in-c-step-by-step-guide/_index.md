@@ -25,10 +25,6 @@ title: Jak spakować HTML w C# – Przewodnik krok po kroku
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML w C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak spakować HTML** bez użycia ciężkiego narzędzia zewnętrznego? Być może stworzyłeś mały web‑scraper lub potrzebujesz dostarczyć statyczną stronę jako jedną paczkę do użytku offline. W obu przypadkach rozwiązanie jest zaskakująco proste, gdy połączysz Aspose.HTML z wbudowaną obsługą ZIP w .NET.  
@@ -259,8 +255,3 @@ Przeprowadziliśmy Cię przez **sposób spakowania HTML** przy użyciu C# i Aspo
 Co dalej? Spróbuj spakować całą statyczną stronę, eksperymentuj z różnymi poziomami kompresji lub zintegrować tę procedurę z pipeline CI, który automatycznie pakuje dokumentację do dystrybucji offline. Nie ma ograniczeń, a kod, który teraz masz, jest solidną bazą.
 
 Miłego kodowania i zachęcam do zostawienia komentarza, jeśli napotkasz problemy! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

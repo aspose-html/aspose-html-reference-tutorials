@@ -30,10 +30,6 @@ title: URL से HTML लोड करें और वेबसाइट आ�
 url: /hi/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL से HTML लोड करें और वेबसाइट आइकन प्राप्त करें – पूर्ण गाइड
 
 क्या आपको कभी **load HTML from URL** करके साइट का छोटा लोगो निकालना पड़ा है? आप अकेले नहीं हैं। चाहे आप बुकमार्क मैनेजर, एक SEO डैशबोर्ड, या सिर्फ एक व्यक्तिगत शौकिया प्रोजेक्ट बना रहे हों, वेबसाइट आइकन प्राप्त करना पहेली का एक छोटा लेकिन आवश्यक हिस्सा है।
@@ -201,8 +197,3 @@ for site in domains:
 - [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

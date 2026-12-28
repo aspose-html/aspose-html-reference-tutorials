@@ -35,10 +35,6 @@ title: Wie man die HTML‑Ressourcenverwaltung in Python konfiguriert und ein HT
 url: /de/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die HTML‑Ressourcenverarbeitung in Python konfiguriert und ein HTML‑Dokument lädt
 
 Wenn Sie **HTML‑Ressourcenverarbeitung konfigurieren** müssen, während Sie mit HTML‑Dateien in Python arbeiten, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie lernen außerdem die beste Methode, um **HTML‑Dokument in Python zu laden** mit der Aspose.HTML für Python‑Bibliothek, sodass Sie verschachtelte Ressourcen sicher und effizient verarbeiten können.
@@ -193,8 +189,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML rendert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [HTML‑Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Leitfaden](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

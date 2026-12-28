@@ -55,10 +55,6 @@ url: /th/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า Timeout สำหรับการแปลง html เป็น png ใน Aspose.HTML สำหรับ Java Runtime Service
 
 ## บทนำ
@@ -189,15 +185,8 @@ A: แน่นอน – เปลี่ยนค่าอาร์กิวเ
 **Q: ฉันจะหาแนวทางช่วยเหลือได้จากที่ไหนหากเจอปัญหา?**  
 A: เยี่ยมชม [Aspose.HTML forum](https://forum.aspose.com/c/html/29) เพื่อรับความช่วยเหลือจากชุมชนและทีมงาน.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างไฟล์ HTML Java & ตั้งค่า Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [วิธีตั้งค่า Timeout – จัดการ Network Timeout ใน Aspose.HTML สำหรับ Java](/html/java/message-handling-networking/network-timeout/)
 - [แปลง HTML เป็น PNG ด้วย Aspose.HTML สำหรับ Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

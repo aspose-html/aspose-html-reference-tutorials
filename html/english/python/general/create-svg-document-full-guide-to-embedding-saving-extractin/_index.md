@@ -48,10 +48,6 @@ title: Create SVG Document – Full Guide to Embedding, Saving & Extracting SVG
 url: /python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create SVG Document – Full Guide to Embedding, Saving & Extracting SVG
 
 Ever wondered how to **create SVG document** programmatically without opening a graphics editor? You’re not alone. Whether you need a dynamic logo for a web app or a quick chart for a report, generating SVG on the fly can save you hours of manual work. In this tutorial we’ll walk through creating an SVG document, embedding that SVG in an HTML page, saving the SVG file, and finally extracting the SVG back out—everything using Aspose.HTML for Python.
@@ -275,17 +271,10 @@ Feel free to experiment—SVG is XML, so the sky’s the limit. If you run into 
 
 Happy vector coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: HTMLから高解像度PNGを作成する – 完全なJavaガイド
 url: /ja/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLから高解像度PNGを作成 – 完全なJavaガイド
 
 Ever wondered how to **create high resolution png** images straight from an HTML file without losing crispness? You're not the only one. Whether you're generating invoices, thumbnails for a gallery, or printable assets, a sharp PNG can make all the difference.
@@ -284,8 +280,3 @@ File size: 842312 bytes
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

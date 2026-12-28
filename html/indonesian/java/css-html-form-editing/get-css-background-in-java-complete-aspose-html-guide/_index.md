@@ -33,10 +33,6 @@ title: Dapatkan Latar Belakang CSS di Java – Panduan Lengkap Aspose.HTML
 url: /id/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Latar Belakang CSS di Java – Panduan Lengkap Aspose.HTML
 
 Pernahkah Anda perlu **mendapatkan latar belakang CSS** dari sebuah elemen saat memproses HTML di sisi server? Mungkin Anda sedang membuat generator PDF, web‑scraper, atau hanya ingin memvalidasi styling. Di Java, pustaka Aspose.HTML membuat ini menjadi sangat mudah. Dalam tutorial ini kami akan **memuat dokumen HTML Java**, mengekstrak gaya terhitung, dan **mengambil warna latar belakang** serta **mengambil ukuran font**—semua dalam beberapa baris kode.
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Buat dokumen html java dengan CSS internal menggunakan Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

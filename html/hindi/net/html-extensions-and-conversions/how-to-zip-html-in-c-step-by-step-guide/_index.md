@@ -25,10 +25,6 @@ title: C# में HTML को ज़िप करने का तरीका
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि **HTML को ज़िप कैसे करें** बिना किसी भारी थर्ड‑पार्टी टूल को जोड़े? शायद आपने एक छोटा वेब‑स्क्रैपर बनाया है, या आपको ऑफ़लाइन उपयोग के लिए एक स्थैतिक साइट को एक ही बंडल के रूप में शिप करना है। किसी भी स्थिति में, समाधान आश्चर्यजनक रूप से सरल है जब आप Aspose.HTML को .NET की अंतर्निहित ZIP सपोर्ट के साथ मिलाते हैं।  
@@ -277,8 +273,3 @@ class Program
 अगला क्या? पूरी स्थैतिक साइट को पैकेज करने की कोशिश करें, विभिन्न कॉम्प्रेशन लेवल्स के साथ प्रयोग करें, या इस रूटीन को CI पाइपलाइन में इंटीग्रेट करें जो स्वचालित रूप से दस्तावेज़ को ऑफ़लाइन वितरण के लिए बंडल करता है। संभावनाएँ असीमित हैं, और आपके पास अब जो कोड है वह एक मजबूत आधार है।
 
 कोडिंग का आनंद लें, और यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

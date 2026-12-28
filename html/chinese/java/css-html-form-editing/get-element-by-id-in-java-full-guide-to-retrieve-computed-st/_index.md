@@ -21,10 +21,6 @@ title: 在 Java 中通过 ID 获取元素 – 完整指南：检索计算样式
 url: /zh/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中通过 ID 获取元素 – 完整的计算样式检索指南
 
 是否曾经需要在 Java 中 **get element by id**，但不确定如何获取浏览器最终渲染的精确 CSS 值？你并不孤单。在许多网页自动化或 HTML 处理项目中，技巧不仅在于定位节点，还要向渲染引擎请求 *computed*（计算后）的值——尤其是当你想要为动态 UI 测试 **retrieve background color java** 样式时。
@@ -226,8 +222,3 @@ Computed background‑color: rgb(76, 175, 80)
 随意实验：更改 CSS、添加更多 ID，甚至解析远程 HTML 页面。API 足够灵活，能够应对现代 Java 应用中遇到的绝大多数场景。
 
 祝编码愉快，愿你的样式查询始终返回期待的精确颜色！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

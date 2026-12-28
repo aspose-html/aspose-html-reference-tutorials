@@ -51,10 +51,6 @@ title: Python'da HTML nasıl yüklenir ve büyük HTML sayfaları nasıl ayrış
 url: /tr/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML Yükleme ve Büyük HTML Sayfalarını Ayrıştırma
 
 Eğer büyük belgeleri işleyen bir Python betiğinde **how to load HTML** ihtiyacınız varsa, bu rehber tam bir çözüm sunar. Yükleme sırasında kaynakları nasıl sınırlayacağınızı, derin iç içe geçmiş özyinelemelerden nasıl kaçınacağınızı ve belleği tüketmeden güvenilir bir şekilde **parse large HTML pages** gerçekleştireceğinizi öğreneceksiniz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python'da HTML kaynak yönetimini yapılandırma ve bir HTML belgesi yükleme](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [HTML Dosyasını Python'da Yükleme – Maksimum Derinlik Ayarla & Büyük Dosyaları Ayrıştır](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [Aspose.HTML Python'da Kaynakları Sınırlama](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

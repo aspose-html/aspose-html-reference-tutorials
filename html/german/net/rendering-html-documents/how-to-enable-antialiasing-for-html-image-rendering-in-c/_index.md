@@ -36,10 +36,6 @@ title: Wie man Antialiasing für die HTML-Bildrenderung in C# aktiviert
 url: /de/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Antialiasing für die HTML‑Bilddarstellung in C# aktiviert
 
 Wenn Sie **wie man Antialiasing aktiviert** benötigen, während Sie Webinhalte in ein Bitmap konvertieren, bietet Ihnen dieses Tutorial eine vollständige, sofort einsatzbereite Lösung. Hochwertige Bilddarstellung ist wichtig, wenn Sie Thumbnails, PDFs oder Screenshots erzeugen, die auf jedem Display scharf aussehen müssen. Am Ende dieses Leitfadens können Sie HTML zu einem Bild rendern, mit glatten Kanten und ohne gezackte Artefakte.
@@ -171,8 +167,6 @@ Wenn Sie eine Stapelverarbeitung von Bildern durchführen, verwenden Sie eine ei
 
 Unten finden Sie das komplette Programm, das Sie in ein neues Konsolen‑App‑Projekt kopieren und sofort ausführen können.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -180,8 +174,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML zu einem Bild mit C# rendert – Komplett‑Anleitung](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML‑zu‑Bild‑Tutorial – HTML zu PNG in C# rendern](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Wie man Aspose verwendet, um HTML zu PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

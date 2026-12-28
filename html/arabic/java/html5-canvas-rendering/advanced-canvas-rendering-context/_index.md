@@ -84,10 +84,6 @@ url: /ar/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم تدرج لوني على Canvas باستخدام Aspose.HTML for Java
 
 ## مقدمة
@@ -232,15 +228,8 @@ document.renderTo(device);
 **تم الاختبار مع:** Aspose.HTML for Java (أحدث إصدار)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/java/configuring-environment/)
 - [إنشاء PDF من Canvas باستخدام Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [كيفية استخدام Aspose.HTML for Java - إتقان تصوير HTML5 Canvas](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -22,10 +22,6 @@ title: 在 Java 中設定裝置像素比例 – 將 HTML 轉換為手機版
 url: /zh-hant/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中設定裝置像素比率 – 將 HTML 轉換為行動版
 
 有沒有想過如何在 Java 中 **設定裝置像素比率**，讓你的 HTML 真正看起來像在手機上？你並不孤單。許多開發者在嘗試 **將 HTML 轉換為行動版** 而沒有實體裝置時會卡關，最後只能猜測版面是否真的可行。  
@@ -166,8 +162,3 @@ A: 在 HTML 中加入 Web 字型連結或使用 `@font-face` 內嵌字型。渲�
 ## 結語
 
 你現在已擁有一套完整的 **set device pixel ratio** 工作流程，讓你能 **convert HTML to mobile** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hướng dẫn chuyển HTML sang hình ảnh – Render HTML thành PNG 
 url: /vi/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn chuyển html sang hình ảnh – Render HTML thành PNG với Aspose.HTML
 
 Bạn đã bao giờ cần một **hướng dẫn chuyển html sang hình ảnh** thực sự hoạt động từ đầu đến cuối chưa? Có thể bạn đã xây dựng một bảng điều khiển báo cáo và bây giờ muốn một ảnh chụp tĩnh để gửi email, hoặc bạn đang tạo các thumbnail cho một CMS. Dù sao, việc chuyển HTML thành PNG không phải là khoa học tên lửa—nhưng bạn vẫn cần các bước đúng và một chút mã.
@@ -240,8 +236,3 @@ You now have a solid **html to image tutorial** that covers everything from load
 **Next steps:** experiment with different `TextOptions` (e.g., custom web fonts), explore the `PdfRenderingOptions` class if you also need PDF output, or integrate this logic into an ASP.NET Core endpoint to provide on‑the‑fly screenshots. Each of those topics naturally extends the **render html to png** workflow and deepens your mastery of Aspose.HTML.
 
 Happy coding, and may your images always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

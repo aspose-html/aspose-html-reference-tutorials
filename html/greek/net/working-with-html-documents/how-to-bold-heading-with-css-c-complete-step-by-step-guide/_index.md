@@ -24,10 +24,6 @@ title: Πώς να κάνετε έντονο έναν τίτλο με CSS & C# �
 url: /el/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε έντονο το τίτλο – Πλήρης οδηγός για CSS & C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε έντονο το τίτλο** σε μια ιστοσελίδα χωρίς να σκάβετε μέσα σε ατελείωτα έγγραφα; Δεν είστε οι μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται μια γρήγορη οπτική τροποποίηση, ειδικά όταν συνδυάζουν HTML, CSS και λίγο C# για να οδηγήσουν το UI.  
@@ -287,8 +283,3 @@ h1 {
 ## Συμπέρασμα
 
 Καλύψαμε όλα όσα χρειάζεστε για να **κάνετε έντονο το τίτλο** και να **εφαρμόσετε πλάγια**, καθώς και το κόλπο για **να εφαρμόσετε έντονη και πλάγια** μαζί και να **ορίσετε το βάρος γραμματοσειράς του τίτλου** προγραμματιστικά από το C#. Χρησιμοποιώντας μια μικρή σελίδα HTML, έναν κεντρικό WebView2 σε WinForms και μερικές κλήσεις `ExecuteScriptAsync`,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

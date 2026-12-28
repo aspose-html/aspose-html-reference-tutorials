@@ -22,10 +22,6 @@ title: Vytvořte PDF z HTML – Kompletní C# průvodce s antialiasingem
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale nebyli jste si jisti, která knihovna vám poskytne ostrý text a plynulé grafiky? Nejste v tom sami. Mnoho vývojářů bojuje s převodem webových stránek do tisknutelných PDF při zachování rozvržení, fontů a kvality obrázků.  
@@ -300,8 +296,3 @@ Dále můžete prozkoumat **jak převést HTML na PDF** s vlastními záhlavími
 Máte další otázky? Zanechte komentář, experimentujte s možnostmi a šťastné kódování! 
 
 ![Diagram zobrazující tok od souboru HTML → Aspose.HTML engine → soubor PDF (vytvořit pdf z html)](image-placeholder.png "Tok konverze HTML na PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

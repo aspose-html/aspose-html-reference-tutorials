@@ -54,10 +54,6 @@ title: Hoe PDF-paginaformaat in te stellen bij het converteren van HTML naar PDF
 url: /nl/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF-paginaformaat in te stellen bij het converteren van HTML naar PDF in Java
 
 Heb je ooit **PDF met aangepaste grootte** bestanden moeten maken vanuit een HTML-bron, maar wist je niet hoe je de afmetingen of beeldscherpte kon regelen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer de standaard A4-uitvoer er verkeerd uitziet voor hun factuursjablonen of marketingfolders.  
@@ -231,11 +227,3 @@ A: Een commerciële Aspose.HTML‑licentie is vereist voor productie; een gratis
 - [HTML naar PDF Java converteren – Omgeving configureren in Aspose.HTML](/html/java/configuring-environment/)
 - [Hoe HTML naar PDF Java converteren - Pagina-marges instellen met Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Canvas naar PDF converteren met Aspose.HTML voor Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

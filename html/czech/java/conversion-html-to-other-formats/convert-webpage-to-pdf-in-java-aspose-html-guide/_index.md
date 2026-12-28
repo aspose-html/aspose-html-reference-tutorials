@@ -72,10 +72,6 @@ title: Převod webové stránky do PDF v Javě – Průvodce Aspose HTML
 url: /cs/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod webové stránky do PDF v Javě – Průvodce Aspose HTML
 
 Už jste někdy potřebovali **převést webovou stránku do PDF**, ale nebyli jste si jisti, která knihovna vám poskytne detailní kontrolu? Nejste v tom sami. V ekosystému Java Aspose.HTML usnadňuje práci, umožňuje vám nastavit velikost stránky, orientaci, okraje a dokonce rozlišení rastru – vše pomocí několika řádků kódu.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML do PDF v Javě – nastavení okrajů stránky s Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Převod HTML do PDF v Javě – krok za krokem průvodce s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Převod HTML do PDF v Javě – konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

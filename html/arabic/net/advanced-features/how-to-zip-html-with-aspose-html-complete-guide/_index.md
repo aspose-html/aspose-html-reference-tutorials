@@ -22,10 +22,6 @@ title: كيفية ضغط ملفات HTML باستخدام Aspose HTML – دلي
 url: /ar/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML باستخدام Aspose HTML – الدليل الكامل
 
 هل احتجت يومًا إلى **ضغط HTML** مع كل صورة، ملف CSS، والسكريبتات التي يشير إليها؟ ربما تقوم بإنشاء حزمة تنزيل لنظام مساعدة غير متصل، أو تريد فقط نشر موقع ثابت كملف واحد. في كلتا الحالتين، تعلم **كيفية ضغط HTML** مهارة مفيدة في صندوق أدوات مطور .NET.
@@ -230,8 +226,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 الآن يمكنك بثقة إنشاء حزم ZIP للمواقع الثابتة، تصدير حزم الوثائق، أو حتى أتمتة النسخ الاحتياطية غير المتصلة—كل ذلك ببضع أسطر من C#.
 
 هل لديك تعديل ترغب في مشاركته؟ اترك تعليقًا، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Aspose HTML ile PDF Sayfa Boyutunu Ayarlama – Tam Java Rehberi
 url: /tr/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML ile PDF Sayfa Boyutunu Ayarlama – Tam Java Rehberi
 
 Canlı bir web sayfasını yazdırılabilir bir belgeye dönüştürürken **PDF sayfa boyutunu ayarlamanız** gerektiğinde hiç zorlandınız mı? Tek başınıza değilsiniz—geliştiriciler raporlar, faturalar veya arşivleme için **web sayfasını PDF'ye dönüştürdüklerinde** sürekli kenar boşlukları, DPI ve sayfa boyutlarıyla uğraşıyor.
@@ -205,8 +201,3 @@ Bundan sonra başlık/altbilgi eklemeyi, filigran eklemeyi ya da birden fazla sa
 **aspose html to pdf** hakkında daha fazla sorunuz mu var ya da belirli bir uç durumla ilgili yardıma mı ihtiyacınız var? Aşağıya yorum bırakın veya daha derin bilgi için resmi Aspose dokümantasyonuna göz atın. Kodlamanız keyifli olsun ve PDF'leriniz her zaman hayal ettiğiniz gibi render olsun!  
 
 ![Set PDF page size illustration](set-pdf-page-size.png "Set PDF page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: HTML'den Markdown'a dönüşümde resimleri nasıl gömmek
 url: /tr/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑Markdown dönüşümünde resimleri nasıl gömmek
 
 Bir web sayfasını temiz Markdown'a dönüştürmeniz gerektiğinde **resimleri nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan Markdown'un resimlerin kendileri yerine kırık resim bağlantıları içermesiyle karşılaşıyor.
@@ -164,15 +160,8 @@ Bu ipuçları, **html to markdown conversion** işlem hattını üretim ortamlar
 
 Aşağıda, tartışılan tüm adımları içeren eksiksiz, bağımsız bir betik yer almaktadır. `YOUR_DIRECTORY` ifadesini HTML dosyanızın bulunduğu gerçek klasörle değiştirin.
 
-
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java ile HTML'yi Markdown'a Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

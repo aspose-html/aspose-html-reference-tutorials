@@ -44,10 +44,6 @@ title: Hur man konverterar HTML-mall till en resultatfil i Java
 url: /sv/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar HTML‑mall till en resultatfil i Java
 
 Om du behöver **convert HTML template** till en slutgiltig HTML‑fil, visar den här guiden hur du gör. Vi går igenom hur du laddar en JSON‑datakälla, fäster den till mallen och **generating HTML from template** med några rader Java‑kod.
@@ -277,7 +273,6 @@ Du har nu en solid grund för **convert HTML template**‑uppgifter i Java. Expe
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -285,8 +280,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa HTML‑dokument med Java – Hämta JSON och generera innehåll](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Hur man konverterar HTML till PDF Java – Använder Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konvertera HTML till sträng med Aspose.HTML för Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

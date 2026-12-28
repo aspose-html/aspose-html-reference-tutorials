@@ -20,10 +20,6 @@ title: 如何使用 C# 将 HTML 渲染为图像 – 完整指南
 url: /zh/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 html 渲染为图像 – 完整指南
 
 是否曾想过 **如何将 html 渲染** 成位图而不引入笨重的浏览器引擎？你并不孤单。许多开发者在需要快速获取代码片段、完整页面或甚至 ZIP 打包的 HTML 文档的 PNG 时会遇到困难。在本教程中，我们将逐步演示一种实用方案，**支持抗锯齿**、让你 **加载 HTML 文件**、支持 **从字符串加载 HTML**，并展示如何在渲染时应用 **粗体字体样式**——全部使用纯 C#。
@@ -230,8 +226,3 @@ class Program
 还有关于 HTML 渲染、抗锯齿技巧或 ZIP 打包的更多问题吗？欢迎留言，祝编码愉快！
 
 ![如何渲染 html 示例](image-placeholder.png "如何渲染 html 示例 – 渲染的 PNG，带有抗锯齿和粗体文本")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

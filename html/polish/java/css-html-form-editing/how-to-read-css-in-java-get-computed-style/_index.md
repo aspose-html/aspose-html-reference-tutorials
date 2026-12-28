@@ -22,10 +22,6 @@ title: Jak odczytać CSS w Javie – uzyskać styl obliczony
 url: /pl/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać CSS w Javie – Pobieranie stylu obliczonego
 
 Zastanawiałeś się kiedyś, **jak odczytać CSS** z pliku HTML podczas pisania kodu w Javie? Nie jesteś sam — wielu programistów napotyka ten problem, gdy potrzebują logiki zależnej od stylu lub generują raporty odzwierciedlające wygląd strony. Dobra wiadomość jest taka, że przy użyciu kilku nowoczesnych API możesz pobrać dokładne obliczone wartości, takie jak kolor tła elementu `<div>`, bez ręcznego parsowania arkuszy stylów.
@@ -188,8 +184,3 @@ public class CssReader {
 ```
 
 **Oczekiwany wynik** (zakładając, że `sample.html` zawiera `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

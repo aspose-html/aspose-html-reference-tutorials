@@ -23,10 +23,6 @@ title: Vytvořte HTML dokument v C# – renderování do PNG pomocí Aspose.Html
 url: /cs/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu v C# – Renderování do PNG pomocí Aspose.Html
 
 Už jste někdy potřebovali **vytvořit HTML dokument v C#** a převést jej na obrázek pro zprávu nebo náhled v e‑mailu? Nejste v tom sami. V mnoha .NET projektech končíme s úryvky HTML, které musí být za běhu převedeny na PNG, a dělat to ručně je otrava.  
@@ -186,8 +182,3 @@ Nebojte se experimentovat s různými fonty, barvami nebo dokonce SVG obsahem. M
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké podivnosti nebo máte nápady na vylepšení, zanechte komentář níže. Budeme konverzaci dál rozvíjet.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

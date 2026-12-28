@@ -25,10 +25,6 @@ title: HTML mit Aspose.HTML zippen – Vollständiger Leitfaden
 url: /de/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML mit Aspose.HTML zippt – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man HTML**‑Dateien, die externe Ressourcen wie Bilder, CSS oder JavaScript enthalten, zippen kann? Sie sind nicht allein. In vielen Projekten müssen wir ein einziges Paket ausliefern, das das Layout der Seite bewahrt, und das Zippen von HTML zusammen mit seinen Assets ist die eleganteste Lösung.  
@@ -274,8 +270,3 @@ Probieren Sie es aus, passen Sie den Handler an Ihre Ordnerstruktur an und lasse
 ---  
 
 ![how to zip html example](/images/how-to-zip-html.png "Illustration showing how to zip html with Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

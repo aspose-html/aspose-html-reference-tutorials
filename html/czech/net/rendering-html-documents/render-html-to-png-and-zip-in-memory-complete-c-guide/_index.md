@@ -23,10 +23,6 @@ title: Vykreslení HTML do PNG a ZIP v paměti – Kompletní průvodce C#
 url: /cs/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování HTML do PNG a ZIP v paměti – kompletní průvodce v C#
 
 Už jste někdy potřebovali **renderovat HTML do PNG** za běhu a zabalit zdroj spolu s jeho prostředky? Možná stavíte službu pro miniatury, generátor náhledů e‑mailů nebo nástroj pro reportování, který dodává samostatný HTML balíček. Ať už je scénář jakýkoli, problém je obvykle stejný: máte řetězec značkovacího jazyka, chcete jej stylovat, potřebujete rastrový obrázek a chtěli byste vše zkomprimovat do ZIPu, aniž byste se dotýkali souborového systému.
@@ -224,8 +220,3 @@ class Program
 Prošli jsme kompletním **render html to png** workflow a zároveň **create zip in memory**, **load html from string**, **add bold style html** a **save html as zip**. Kód je samostatný, používá jen Aspose.HTML a .NET základní knihovnu a demonstruje jak rasterové, tak archivní výstupy.
 
 Další kroky? Zkuste nahradit PNG JPEGem, experimentujte s CSS transformacemi nebo streamujte ZIP přímo do HTTP odpovědi pro endpoint ke stažení. Můžete také vložit více HTML stránek do stejného archivu — stačí vytvořit další `Document` objekty a zavolat `doc.Save` se stejným `resourceHandler`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

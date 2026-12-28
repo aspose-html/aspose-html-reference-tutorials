@@ -23,10 +23,6 @@ title: تعيين حجم صفحة PDF باستخدام Aspose HTML – دليل 
 url: /ar/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حجم صفحة PDF باستخدام Aspose HTML – دليل Java الكامل
 
 هل احتجت يومًا إلى **تعيين حجم صفحة PDF** عند تحويل صفحة ويب حية إلى مستند قابل للطباعة؟ لست وحدك—المطورون يواجهون باستمرار مشاكل مع الهوامش، DPI، وأبعاد الصفحات عندما **يقومون بتحويل صفحة الويب إلى PDF** للتقارير، الفواتير، أو الأرشفة.  
@@ -203,8 +199,3 @@ public class ConvertWithOptions {
 هل لديك المزيد من الأسئلة حول **aspose html to pdf** أو تحتاج مساعدة في حالة خاصة؟ اترك تعليقًا أدناه أو راجع الوثائق الرسمية لـ Aspose لمزيد من التفاصيل. برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تتخيل!  
 
 ![توضيح تعيين حجم صفحة PDF](set-pdf-page-size.png "مثال على تعيين حجم صفحة PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

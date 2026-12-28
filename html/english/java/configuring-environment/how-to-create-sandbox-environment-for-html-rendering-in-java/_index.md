@@ -34,10 +34,6 @@ title: How to create sandbox environment for HTML rendering in Java
 url: /java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create sandbox environment for HTML rendering in Java
 
 If you need to **create sandbox environment** for rendering web pages, this guide shows you exactly how. By the end you’ll be able to **set viewport size**, load any local HTML file, and keep the rendering process isolated from the rest of your application.
@@ -189,17 +185,10 @@ You now know how to **create sandbox environment**, **set viewport size**, and *
 
 Next, explore related topics such as **how to set viewport** dynamically based on device‑pixel ratios, or integrate a headless browser like **Playwright** for more complex interactions. Experiment with different viewport dimensions, enable or disable JavaScript, and combine the sandbox with automated UI tests to achieve reliable, repeatable rendering pipelines.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

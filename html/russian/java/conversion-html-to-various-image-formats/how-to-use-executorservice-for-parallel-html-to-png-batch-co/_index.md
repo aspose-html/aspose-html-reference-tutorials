@@ -25,10 +25,6 @@ title: Как использовать ExecutorService для параллель
 url: /ru/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать ExecutorService для параллельного пакетного преобразования HTML‑to‑PNG
 
 Когда‑нибудь задавались вопросом **как использовать ExecutorService**, когда у вас есть папка, полная HTML‑страниц, которые нужно превратить в PNG‑изображения? Вы не одиноки — многие разработчики сталкиваются с этим, когда их конвейер веб‑отчётности зависает в однопоточном цикле преобразования.  
@@ -225,8 +221,3 @@ A: Aspose.HTML позволяет настроить движок рендери
 Счастливого кодинга, и пусть ваши потоки всегда живут! 
 
 ![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

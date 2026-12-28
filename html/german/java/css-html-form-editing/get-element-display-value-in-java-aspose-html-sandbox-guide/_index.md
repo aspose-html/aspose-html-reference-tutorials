@@ -32,10 +32,6 @@ title: Anzeige‑Wert des Elements in Java abrufen – Aspose‑HTML‑Sandbox�
 url: /de/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Element-Anzeigewert in Java erhalten – Aspose HTML Sandbox Anleitung
 
 Haben Sie sich jemals gefragt, wie man den **Element-Anzeigewert** von einer Live‑HTML‑Seite ermittelt, während man vorgibt, ein Telefon zu benutzen? Sie sind nicht allein. In vielen Test‑ oder Automatisierungsszenarien muss man wissen, ob eine Navigationsleiste verborgen, sichtbar oder durch CSS‑Media‑Queries umgeschaltet wird. Dieses Tutorial führt Sie genau durch diesen Prozess – mit der Sandbox‑Funktion von Aspose.HTML für Java, um ein HTML‑Dokument zu laden, einen mobil‑ähnlichen User‑Agent zu konfigurieren, ein Element per Selektor abzufragen und schließlich seinen berechneten Stil auszulesen.
@@ -233,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in Java abfragt – Vollständiges Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Element nach Klasse in Java auswählen – Vollständige Anleitung](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat Dokumen HTML C# – Render HTML ke PNG
 url: /id/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen HTML C# – Render HTML ke PNG
 
 Pernah perlu **membuat dokumen HTML C#** dan langsung mengubahnya menjadi gambar PNG? Mungkin Anda sedang membangun alat pelaporan yang memerlukan pratinjau thumbnail, atau Anda hanya ingin cara cepat menghasilkan grafik dari markup. Bagaimanapun, Anda berada di tempat yang tepat. Pada tutorial ini kami akan membahas contoh lengkap yang siap dijalankan yang **membuat dokumen HTML C#**, memberi gaya pada sebuah paragraf, dan **merender HTML ke PNG** dengan Aspose.HTML.
@@ -211,8 +207,3 @@ Setiap ide ini berlandaskan prinsip inti yang sama—**membuat dokumen HTML C#**
 Anda kini tahu cara **membuat dokumen HTML C#**, memberi gaya pada elemen, dan **merender HTML ke PNG** menggunakan Aspose.HTML. Kode lengkap di atas mencakup seluruh alur kerja **convert HTML to image**, dari pembuatan dokumen hingga penyimpanan file PNG. Silakan bereksperimen dengan font, warna, dan penyesuaian tata letak—karena satu‑satunya batas hanyalah imajinasi Anda.
 
 Selamat coding, semoga screenshot Anda selalu pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

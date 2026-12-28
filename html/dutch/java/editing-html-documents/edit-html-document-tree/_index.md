@@ -9,11 +9,6 @@ url: /nl/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bewerk je de HTML Documentboom in Aspose.HTML voor Java
 
 ## Introductie
@@ -174,10 +169,3 @@ A: Java 11 of nieuwer biedt de meest stabiele runtime voor Aspose.HTML voor Ja
 **Laatst bijgewerkt:** 2026-02-12  
 **Getest met:** Aspose.HTML for Java 24.11 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

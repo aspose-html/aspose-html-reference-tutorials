@@ -20,10 +20,6 @@ title: 在 Java 中讀取 CSS – 取得計算樣式
 url: /zh-hant/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中讀取 CSS – 取得計算樣式
 
 有沒有想過 **如何在 Java 程式中讀取 HTML 檔案的 CSS**？你並不孤單——許多開發者在需要根據頁面外觀進行邏輯判斷或產生報表時，都會卡在這裡。好消息是，只要使用幾個現代 API，就能直接取得所需的計算值，例如取得某個 `<div>` 的背景顏色，而不必自行解析原始樣式表。
@@ -186,8 +182,3 @@ public class CssReader {
 ```
 
 **預期輸出**（假設 `sample.html` 內包含 `<div id="myDiv" style="background-color: #ff6600`）
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

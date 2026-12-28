@@ -23,10 +23,6 @@ title: HTML दस्तावेज़ बनाएं और ज़िप क�
 url: /hi/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ बनाएं और ज़िप के रूप में सहेजें – पूर्ण C# गाइड
 
 क्या आपको कभी तुरंत **HTML दस्तावेज़ बनाना** और उसे ट्रांसपोर्ट के लिए ZIP फ़ाइल में बंडल करना पड़ा है? शायद आप एक रिपोर्टिंग सर्विस बना रहे हैं जो एक स्व‑निहित HTML पैकेज आउटपुट करती है, या आप बस एक जेनरेटेड पेज को उसकी इमेजेज़, CSS, और फ़ॉन्ट्स के साथ आर्काइव करना चाहते हैं। किसी भी तरह, आप सही जगह पर हैं।
@@ -215,8 +211,3 @@ ZIP created successfully. Contents:
 अगले कदम के लिए तैयार हैं? खाली `MemoryStream` को वास्तविक इमेजेज़ से बदलें, CDN से CSS लाएँ, या फ़ॉन्ट्स एम्बेड करें। यही पैटर्न बड़े रिपोर्ट्स, ईमेल टेम्प्लेट्स, या किसी भी स्थिति में काम करता है जहाँ एक सेल्फ‑कंटेन्ड HTML बंडल मूल्यवान हो।
 
 कोडिंग का आनंद लें, और आपके ZIP हमेशा व्यवस्थित रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

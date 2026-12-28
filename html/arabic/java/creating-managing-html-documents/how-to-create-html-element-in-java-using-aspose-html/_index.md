@@ -33,10 +33,6 @@ title: كيفية إنشاء عنصر HTML في جافا باستخدام Aspose
 url: /ar/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء عنصر HTML في جافا باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **إنشاء عنصر HTML** في تطبيق جافا، يوضح لك هذا الدليل حلًا كاملاً وقابلًا للتنفيذ. سترى كيف **تضيف فقرة**، وتحدد نصها، و**تُرفق العنصر بجسم** ملف HTML موجود باستخدام Aspose.HTML.  
@@ -178,8 +174,3 @@ public class DomManipulation {
 - [إنشاء عنصر HTML جديد باستخدام جافا – دليل Aspose.HTML الكامل](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [إرفاق عنصر فرعي إلى الجسم في جافا – درس Aspose.HTML الكامل](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [إرفاق عنصر إلى الجسم باستخدام Aspose.HTML for Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

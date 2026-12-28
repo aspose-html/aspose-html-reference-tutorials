@@ -35,10 +35,6 @@ title: كيفية تحويل EPUB إلى PDF باستخدام بايثون و As
 url: /ar/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل EPUB إلى PDF باستخدام Python و Aspose.HTML
 
 إذا كنت بحاجة إلى **تحويل EPUB إلى PDF** بسرعة، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية إنشاء PDF من ملفات EPUB، تشغيل تحويل واحد، وتوسيع العملية إلى سير عمل تحويل دفعة من EPUB إلى PDF.
@@ -204,8 +200,3 @@ Converted: book2.epub → book2.pdf
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

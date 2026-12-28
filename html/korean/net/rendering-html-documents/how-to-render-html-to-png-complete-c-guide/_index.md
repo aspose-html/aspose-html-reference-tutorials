@@ -21,10 +21,6 @@ title: HTML을 PNG로 렌더링하는 방법 – 완전한 C# 가이드
 url: /ko/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to render html to png – Complete C# Guide
 
 HTML을 **렌더링하여** 선명한 PNG 이미지로 변환하는 방법을 궁금해 본 적 있나요? 저만 그런 것이 아닙니다. 이메일 미리보기용 썸네일, 테스트 스위트용 스냅샷, UI 목업용 정적 자산 등, HTML을 비트맵으로 변환하는 기술은 도구 상자에 있으면 유용합니다.  
@@ -211,8 +207,3 @@ class RenderTextWithNewOptions
 다음 과제에 도전해 보세요. 다중 페이지 보고서를 렌더링하거나, 다양한 폰트를 실험하거나, 출력 형식을 JPEG 또는 BMP로 바꾸는 등. 동일한 패턴을 적용하면 손쉽게 솔루션을 확장할 수 있습니다.
 
 행복한 코딩 되시고, 스크린샷이 언제나 픽셀 완벽하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

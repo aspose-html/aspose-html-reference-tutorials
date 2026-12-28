@@ -46,10 +46,6 @@ title: Создать div с классом java – Полный пример 
 url: /ru/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать div с классом java – Полное руководство Aspose.HTML
 
 Когда‑нибудь задумывались, как **create div with class java** без борьбы со склеиванием строк? Вы не одиноки. Независимо от того, создаёте ли вы карточку дашборда, переиспользуемый виджет или просто экспериментируете с генерацией HTML, Fluent API от Aspose.HTML делает эту задачу похожей на прогулку в парке.
@@ -287,8 +283,3 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 - [Создание пустых HTML‑документов в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Как добавить CSS – встроенный CSS в HTML‑документы в Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Добавление элемента в body с Aspose.HTML для Java с использованием наблюдателя DOM‑мутций](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

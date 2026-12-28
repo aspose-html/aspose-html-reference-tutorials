@@ -62,10 +62,6 @@ title: Modifier le style de paragraphe en C# – Guide complet d’Aspose.HTML
 url: /fr/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le style d’un paragraphe en C# – Guide complet Aspose.HTML
 
 Vous avez déjà eu besoin de **modifier le style d’un paragraphe** dans une application C# sans savoir par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils utilisent Aspose.HTML pour la première fois. La bonne nouvelle, c’est qu’avec quelques lignes de code, vous pouvez charger du HTML depuis une chaîne, récupérer un élément par son id et **modifier les attributs d’un élément HTML** en un clin d’œil.
@@ -265,17 +261,10 @@ Bon codage ! 🚀
 
 ![Exemple de paragraphe stylisé – modifier le style du paragraphe](https://example.com/images/change-paragraph-style.png "exemple de modification du style du paragraphe")
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Charger du HTML via URL en .NET avec Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Charger du HTML depuis un serveur distant en .NET avec Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Charger des documents HTML de façon asynchrone en .NET avec Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

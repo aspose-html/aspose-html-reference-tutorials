@@ -46,10 +46,6 @@ title: معالج موارد مخصص في C# – تحويل مستند Word إ�
 url: /ar/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص – تحويل Word إلى PNG مع خط عريض وتلميحات الخط
 
 هل تساءلت يومًا كيف يمكنك **custom resource handler** من ملف .docx مباشرةً إلى صورة PNG واضحة؟ أنت لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحكم دقيق في كيفية تدفق مستندات Word وعرضها، خاصةً عندما يرغبون في **set bold font** أو تمكين **font hinting** للحصول على نص أكثر وضوحًا.
@@ -310,8 +306,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [إنشاء PNG من HTML – دليل كامل للعرض في C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

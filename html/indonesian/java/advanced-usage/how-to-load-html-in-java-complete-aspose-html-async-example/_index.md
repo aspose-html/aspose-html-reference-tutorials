@@ -25,10 +25,6 @@ title: Cara Memuat HTML di Java – Contoh Lengkap Aspose.HTML Asinkron
 url: /id/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat HTML di Java – Contoh Lengkap Aspose.HTML Async
 
 Pernah bertanya-tanya **bagaimana cara memuat HTML** dalam program Java tanpa harus menjalankan browser penuh? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus mengevaluasi skrip kecil—misalnya, fungsi async yang mengambil data—di dalam lingkungan headless. Kabar baiknya? Dengan Aspose.HTML Anda dapat membuat sebuah `HTMLDocument`, memberi string HTML kepadanya, dan membiarkan JavaScript yang tersemat berjalan hingga selesai.  
@@ -249,8 +245,3 @@ Anda kini memiliki fondasi yang kuat untuk menyematkan mini‑web page, mengeval
 Cobalah ide‑ide tersebut, dan Anda akan segera melihat betapa fleksibelnya pendekatan ini. Ada modifikasi yang Anda coba? Tinggalkan komentar di bawah—kami senang mendengar bagaimana pengembang mendorong batasan.
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /id/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca zip file java – Aspose.HTML message handler
 
 ## Pendahuluan
@@ -217,11 +213,3 @@ Anda kini memiliki solusi lengkap, siap produksi untuk **read zip file java** me
 - [Baca Entri ZIP Java – Handler ZIP di Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Cara menghapus file dari zip dengan Aspose.HTML untuk Java](/html/java/handling-zip-files/)
 - [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

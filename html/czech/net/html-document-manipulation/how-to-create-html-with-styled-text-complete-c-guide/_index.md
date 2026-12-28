@@ -24,10 +24,6 @@ title: Jak vytvořit HTML se stylovaným textem – Kompletní průvodce C#
 url: /cs/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit HTML se stylovaným textem – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak vytvořit HTML** z C# bez zápasu s řetězcovým spojováním? Nejste v tom sami. V mnoha projektech potřebujete vygenerovat malý úryvek značek – třeba tělo e‑mailu nebo dynamickou zprávu – a přitom zachovat stylování čisté a udržovatelné. Dobrá zpráva? S Aspose.HTML to můžete udělat programově a přesně uvidíte **jak použít nastavení fontu**, **stylovat text tučně kurzívou** a **přidat element odstavce** přímo ve vašem IDE.
@@ -235,8 +231,3 @@ Vyzkoušejte to, změňte rodinu fontu, pohrávejte s dalšími příznaky `WebF
 ![Screenshot vygenerovaného HTML zobrazujícího tučně‑kurzívní text – jak vytvořit html](/images/generated-html.png){alt="screenshot jak vytvořit html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

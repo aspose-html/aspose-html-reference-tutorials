@@ -22,10 +22,6 @@ title: 在 Java 中将 HTML 转换为 PDF – 设置页面大小和边距
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 HTML 转换为 PDF – 设置页面大小和边距
 
 需要 **在 Java 中将 HTML 转换为 PDF** 吗？在 **设置 PDF 页面大小** 或 **添加 PDF 边距** 时遇到困难？你并不孤单。在许多项目中，最终的 PDF 必须符合公司品牌，这就要求精确的页面尺寸和整齐的边距。  
@@ -188,8 +184,3 @@ Aspose.HTML 允许通过 `PdfPageTemplate` 类注入作为页眉或页脚的 HTM
 ## 生产环境代码的提示
 
 - **授权库** – 免费版
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

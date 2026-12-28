@@ -23,10 +23,6 @@ title: إنشاء ملف zip في C# – دليل خطوة بخطوة لضغط H
 url: /ar/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف zip C# – دليل كامل لضغط HTML
 
 هل تساءلت يومًا **كيف تضغط HTML** مباشرةً من تطبيق C# الخاص بك دون لمس نظام الملفات؟ لست وحدك. يحتاج العديد من المطورين إلى **create zip file C#**‑style لتقارير الويب، مرفقات البريد الإلكتروني، أو التخزين المؤقت، وتبدو العملية التقليدية “حفظ إلى القرص → ضغط” غير مريحة.  
@@ -326,8 +322,3 @@ class MemoryZipHandler : ResourceHandler
 - **توسيع المعالج** ليشمل ملفات إضافية (مثل ملفات JSON للمانيفست) إلى جانب الـ HTML.  
 
 لا تتردد في التجربة: غيّر الـ HTML،
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /el/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Παρακολουθείτε το DOM με Mutation Observers και Handlers στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -109,15 +105,8 @@ A: Το Aspose.HTML μπορεί να διαχειριστεί αρχεία έω
 **Δοκιμάστηκε Με:** Aspose.HTML for Java 24.10  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικοί Οδηγοί
 
 - [Προσθήκη Στοιχείου στο Body με Aspose.HTML για Java χρησιμοποιώντας έναν DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Προηγμένος Mutation Observer με Aspose.HTML για Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Χρήση Credential Handler στο Aspose.HTML για Java](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

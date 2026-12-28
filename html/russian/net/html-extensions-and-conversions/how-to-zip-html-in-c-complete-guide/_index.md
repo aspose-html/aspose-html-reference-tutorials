@@ -23,10 +23,6 @@ title: Как заархивировать HTML в C# – Полное руко
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заархивировать HTML в C# – Полное руководство
 
 Когда‑нибудь задумывались **how to zip html** файлы напрямую из вашего .NET приложения, не выгружая их на диск? Возможно, вы создали инструмент веб‑отчётности, который генерирует набор HTML‑страниц, CSS и изображений, и вам нужен аккуратный пакет для отправки клиенту. Хорошая новость: это можно сделать в несколько строк кода C#, без необходимости использовать внешние инструменты командной строки.
@@ -241,8 +237,3 @@ class Program
 2. **Отдача ZIP по HTTP:** Замените `FileStream` на `MemoryStream`, затем запишите `memoryStream.ToArray()` в `FileResult` ASP.NET Core с типом содержимого `application/zip`.
 
 3. **Добавьте файл манифеста:** Перед закрытием архива создайте
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#에서 안티앨리어싱을 활성화하는 방법 – 완전한 글�
 url: /ko/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 안티앨리어싱을 활성화하는 방법 – 완전한 Font‑Style Guide
 
 .NET 앱에서 텍스트를 그릴 때 **how to enable antialiasing**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 고‑DPI 화면에서 UI가 들쭉날쭉해지는 문제에 부딪히며, 해결 방법은 몇 가지 속성 토글 뒤에 숨겨져 있습니다. 이 튜토리얼에서는 안티앨리어싱을 켜는 정확한 단계, **how to apply bold**, 그리고 **how to use hinting**까지 살펴보며 저해상도 디스플레이를 선명하게 유지하는 방법을 안내합니다. 끝까지 읽으면 **set font style programmatically**하고 **multiple font styles**를 손쉽게 결합할 수 있게 됩니다.
@@ -250,8 +246,3 @@ public class FullStyleDemo : Form
 - **사용자 제어 UI**(안티앨리어싱/힌팅 체크박스)를 추가해 실시간으로 영향을 확인해 보세요.
 
 `TextOptions` 클래스를 자유롭게 수정하고, 폰트를 교체하거나 이 로직을 WPF 또는 WinUI 앱에 통합해 보세요. 원칙은 동일합니다: 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

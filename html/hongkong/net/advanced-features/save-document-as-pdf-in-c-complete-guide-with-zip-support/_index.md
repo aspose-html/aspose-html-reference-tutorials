@@ -20,10 +20,6 @@ title: 將文件儲存為 PDF（C#）– 完整指南（支援 ZIP）
 url: /zh-hant/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將文件儲存為 pdf – 完整指南與 ZIP 支援
 
 有沒有曾經需要從 C# 應用程式 **將文件儲存為 pdf**，卻不確定要如何串接相關類別？你並不是唯一的開發者——大家常常詢問如何將記憶體中的資料轉換成正式的 PDF 檔案，甚至直接把該檔案存入 ZIP 壓縮檔。
@@ -294,8 +290,3 @@ namespace PdfZipDemo
 **預期結果：**  
 - `output.pdf` 包含一頁問候文字。  
 - `output.zip` 包含 `Report.pdf`，其顯示相同的問候文字，但
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

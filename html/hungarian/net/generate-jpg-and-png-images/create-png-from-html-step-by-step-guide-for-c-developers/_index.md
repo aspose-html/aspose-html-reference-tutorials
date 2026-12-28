@@ -24,10 +24,6 @@ title: PNG létrehozása HTML‑ből – Lépésről‑lépésre útmutató C# f
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató
 
 Valaha is szükséged volt **PNG létrehozására HTML‑ből**, de nem tudtad, melyik könyvtár adja a tiszta, antialiasolt eredményeket? Nem vagy egyedül. Sok web‑to‑image folyamatban a legnagyobb gond a szöveg és a grafika élességének megőrzése, ahogy a böngészőben látható.  
@@ -233,8 +229,3 @@ Most már egy stabil, vég‑től‑végig megoldással rendelkezel a **PNG lét
 Innen tovább kísérletezhetsz magasabb DPI‑vel, átlátszó háttérrel vagy több tucat HTML‑részlet kötegelt feldolgozásával. Ugyanez a minta alkalmazható, akár egy miniatűr szolgáltatást, PDF‑generáló folyamatot vagy statikus weboldal előnézeti eszközt építesz.  
 
 Boldog renderelést, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

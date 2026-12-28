@@ -55,10 +55,6 @@ title: PNG maken van HTML met Aspose.HTML – .NET-gids
 url: /nl/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-net-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG van HTML met Aspose.HTML – .NET Gids
 
 Heb je je ooit afgevraagd hoe je **PNG van HTML kunt maken** zonder te worstelen met headless browsers of te knoeien met command‑line tools? Je bent niet de enige. In veel web‑gerichte apps heb je een snelle snapshot van een pagina nodig — denk aan e‑mail thumbnails, PDF‑rapporten of social‑media previews. Het goede nieuws is dat Aspose.HTML het hele proces laat aanvoelen als een wandeling in het park.
@@ -232,8 +228,6 @@ Bewust zijn van deze randgevallen houdt je **convert html to image**‑pipeline 
 
 Hieronder staat het uiteindelijke, zelfstandige programma dat je kunt kopiëren‑plakken in `Program.cs`. Het bevat commentaren die tevens dienen als documentatie, waardoor het voor toekomstige jij (of een teamgenoot) makkelijker is de stroom te begrijpen.
 
-
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -241,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

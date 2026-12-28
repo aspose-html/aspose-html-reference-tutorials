@@ -50,10 +50,6 @@ title: إنشاء HTMLDocument من سلسلة – دليل بايثون الك�
 url: /ar/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTMLDocument من سلسلة – دليل Python الكامل
 
 هل تساءلت يوماً كيف **create HTMLDocument from string** دون الحاجة إلى التعامل مع نظام الملفات أولاً؟ في العديد من سكريبتات الأتمتة ستحصل على HTML خام – ربما من API أو محرك قوالب – وتحتاج إلى التعامل معه كوثيقة حقيقية. الخبر السار؟ يمكنك إنشاء كائن `HTMLDocument` مباشرةً من تلك السلسلة، تضمين **inline SVG in HTML**، ثم حفظ كل شيء بنداء واحد.  
@@ -251,8 +247,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

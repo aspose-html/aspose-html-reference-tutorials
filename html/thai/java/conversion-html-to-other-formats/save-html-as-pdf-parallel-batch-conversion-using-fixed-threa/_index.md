@@ -23,10 +23,6 @@ title: บันทึก HTML เป็น PDF – การแปลงแบ�
 url: /th/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น PDF – การแปลงแบบแบตช์ขนานโดยใช้ Fixed Thread Pool ใน Java
 
 เคยต้อง **บันทึก HTML เป็น PDF** แล้วพบว่าการทำแบบเดี่ยว‑เธรดช้าเกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องแปลงหลายสิบหน้าแบบต่อเนื่อง ข่าวดีคือคุณสามารถ **แปลง HTML เป็น PDF** แบบขนานได้ ให้ CPU ทำงานหนักขณะที่คุณจิบกาแฟ
@@ -219,8 +215,3 @@ public class ParallelConversionDemo {
 ขั้นตอนต่อไป? ลองให้โปรแกรมสแกนโฟลเดอร์ (`Files.list(Paths.get("YOUR_DIRECTORY"))`) เพื่อค้นหาไฟล์อัตโนมัติ หรือทดลองปรับ `PdfSaveOptions` เพื่อควบคุมการบีบอัดและเมตาดาต้า คุณอาจรวมโลจิกนี้เข้าใน Spring Boot REST endpoint เพื่อให้บริการ HTML‑to‑PDF ตามต้องการ
 
 ปรับแต่งโค้ด เพิ่ม logging หรือสลับ Aspose.HTML ไปใช้ไลบรารีอื่นก็ได้—แนวคิดหลักยังคงเหมือนเดิม: รับเอกสารที่ใช้ซ้ำได้, รันการแปลงแบบขนาน, และทำความสะอาด executor เสมอ. Happy coding, และสนุกกับความเร็วที่เพิ่มขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

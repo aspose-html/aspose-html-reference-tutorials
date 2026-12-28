@@ -20,10 +20,6 @@ title: 如何在 C# 中渲染 HTML – 完整的段落樣式指南
 url: /zh-hant/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中渲染 HTML – 完整段落樣式指南
 
 有沒有想過 **如何直接從 C# 渲染 html** 而不必開啟瀏覽器？也許你需要報表的縮圖，或是想產生一張作為電子郵件附件的圖片。簡而言之，你需要一個可靠的方式把標記轉換成位圖。好消息是，Aspose.HTML 讓這件事變得輕而易舉，同時你也可以 **如何樣式化段落**、**設定字型大小**、**設定字型粗細**、**設定字型樣式**。
@@ -208,8 +204,3 @@ class Program
 - 為畫布加入背景圖或漸層，提升視覺豐富度
 
 盡情實驗吧——改變顏色、替換字型或調整畫布大小。API 足夠彈性，適合快速原型開發，也能支援正式產品。祝開發順利，願你的 HTML 渲染始終保持像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come salvare HTML in C# – Guida completa all'uso di un gestore di risor
 url: /it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare HTML in C# – Guida completa con un gestore di risorse personalizzato
 
 Ti sei mai chiesto **come salvare HTML** senza toccare il file system? Forse stai creando un servizio cloud‑native che deve generare una pagina HTML al volo, comprimerla o inviarla direttamente a un client. In tal caso, un approccio solo in memoria è esattamente ciò che ti serve.  
@@ -257,8 +253,3 @@ L'approccio è leggero, adatto ai test e perfetto per architetture cloud‑first
 - Trasmettere direttamente il risultato in una risposta HTTP in ASP.NET Core.
 
 Provalo, adatta il gestore alle tue esigenze e lascia che la magia in‑memoria semplifichi il tuo flusso di lavoro HTML. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

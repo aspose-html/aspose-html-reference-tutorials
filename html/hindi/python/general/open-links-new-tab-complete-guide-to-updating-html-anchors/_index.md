@@ -46,10 +46,6 @@ title: लिंक को नई टैब में खोलें – HTML �
 url: /hi/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लिंक को नई टैब में खोलें – HTML एंकर अपडेट करने के लिए पूर्ण गाइड
 
 क्या आपको कभी स्थैतिक HTML पेज पर **लिंक को नई टैब में खोलने** की ज़रूरत पड़ी, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं। कई डेवलपर्स को लेगेसी साइट्स को साफ़ करते समय या एक्सेसिबिलिटी सुधार जोड़ते समय यही समस्या आती है। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान के माध्यम से चलेंगे जो **target blank जोड़ता है**, **लिंक टार्गेट बदलता है**, और सुरक्षित रूप से **संपादित html को सेव** करता है—सिर्फ कुछ पंक्तियों के Python कोड से।
@@ -265,8 +261,3 @@ anchors = soup.select(selector)
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

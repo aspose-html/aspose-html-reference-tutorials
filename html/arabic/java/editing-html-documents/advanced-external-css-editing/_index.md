@@ -41,10 +41,6 @@ url: /ar/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل CSS: تحرير CSS خارجي متقدم باستخدام Aspose.HTML للـ Java
 
 ## المقدمة
@@ -181,10 +177,3 @@ A: بالتأكيد. أنشئ سلسلة CSS في Java بناءً على بيا�
 - [إضافة CSS إلى مستندات HTML باستخدام Aspose.HTML للـ Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [كيفية إضافة CSS – CSS داخل السطر إلى مستندات HTML في Aspose.HTML للـ Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [تقنيات توسيع CSS المتقدمة باستخدام Aspose.HTML للـ Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

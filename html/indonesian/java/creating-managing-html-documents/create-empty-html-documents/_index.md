@@ -13,10 +13,6 @@ url: /id/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat HTML kosong Java menggunakan Aspose.HTML
 
 ## Pendahuluan
@@ -98,10 +94,3 @@ Ya, Anda dapat membuka kembali dokumen yang disimpan dan memodifikasi isinya ses
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.HTML for Java 23.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

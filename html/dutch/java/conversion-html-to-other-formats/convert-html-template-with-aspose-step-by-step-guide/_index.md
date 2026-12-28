@@ -58,10 +58,6 @@ title: HTML-sjabloon converteren met Aspose – stap‑voor‑stap gids
 url: /nl/java/conversion-html-to-other-formats/convert-html-template-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑template converteren met Aspose – stapsgewijze handleiding
 
 Als je een **HTML‑template wilt converteren** naar een ingevuld HTML‑bestand, laat deze tutorial je precies zien hoe. Door XML‑gegevens te laden en de Aspose HTML Converter voor Java te gebruiken, kun je de generatie van HTML uit XML automatiseren zonder aangepaste string‑manipulatiecode te schrijven.
@@ -279,8 +275,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hoe HTML naar MHTML converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Hoe HTML naar JPEG converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

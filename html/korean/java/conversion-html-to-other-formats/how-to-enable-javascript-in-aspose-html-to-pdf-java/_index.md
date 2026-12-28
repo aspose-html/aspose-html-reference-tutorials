@@ -22,10 +22,6 @@ title: Aspose HTML to PDF (Java)에서 JavaScript를 활성화하는 방법
 url: /ko/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF (Java)에서 JavaScript 활성화 방법
 
 Java로 웹 페이지를 PDF로 변환하면서 **JavaScript를 활성화하는 방법**이 궁금하셨나요? 실시간으로 테이블을 생성하는 대시보드나 클라이언트‑사이드 스크립트로 자체 검증하는 폼이 있을 수도 있습니다. JavaScript 지원이 없으면 변환기는 원시 HTML만 덤프하고 동적 콘텐츠가 모두 사라집니다.  
@@ -205,8 +201,3 @@ A: 변환 옵션에 커스텀 `ConsoleListener`를 연결하여 스크립트 엔
 다음 도전에 준비가 되셨나요? 다중 페이지 사이트를 변환해 보거나, PDF 보안 기능을 실험하거나, Spring Boot 마이크로서비스에 변환을 통합해 보세요. JavaScript 활성화, 타임아웃 관리, 리소스 처리라는 동일한 원칙이 모든 시나리오에 적용됩니다.
 
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 상상한 대로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

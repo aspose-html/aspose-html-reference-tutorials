@@ -25,10 +25,6 @@ title: Конвертация HTML в PDF – Полное руководс�
 url: /ru/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Полнофункциональный пакетный конвертер
 
 Когда‑нибудь вам понадобится **html to pdf conversion** для десятков файлов и вы задавались вопросом, нужно ли запускать отдельный процесс для каждого? Это распространённая проблема, особенно когда тот же проект также требует преобразования графики SVG в изображения PNG или конвертации электронных книг в документы Word. В этом руководстве мы покажем, как **how to batch convert** набор смешанных документов с помощью одной чистой Java‑программы.  
@@ -232,8 +228,3 @@ Aspose.HTML по умолчанию пишет диагностические с
 Готовы к следующему шагу? Попробуйте добавить водяные знаки в PDF, сжать PNG‑вывод или интегрировать этот пакетный процесс в микросервис Spring Boot. Та же схема масштабируется — просто продолжайте ставить задания в очередь, а пакетный движок выполнит всю тяжёлую работу.
 
 Если столкнётесь с проблемами или у вас есть идеи для дальнейших улучшений, оставляйте комментарий ниже. Приятного кодинга и наслаждайтесь простотой пакетной конвертации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

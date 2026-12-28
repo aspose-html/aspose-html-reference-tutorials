@@ -25,10 +25,6 @@ title: Jak nastavit DPI při převodu SVG na PNG v Javě
 url: /cs/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit DPI při převodu SVG na PNG v Javě
 
 Už jste se někdy zamysleli **jak nastavit DPI** při převodu SVG‑to‑PNG, aby výsledek vypadal ostrý na tiskovém posteru připraveném k tisku? Nejste v tom jediní. V mnoha projektech—například marketingové letáky, UI mockupy nebo technické diagramy—je získání vysoce rozlišeného PNG z SVG nevyjednatelný.  
@@ -151,8 +147,3 @@ Klidně experimentujte—zkuste 72 DPI pro webové náhledy, 600 DPI pro vel
 ![jak nastavit dpi](placeholder-image.png "Ilustrace nastavení DPI v pracovním postupu konverze v Javě")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

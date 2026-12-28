@@ -25,10 +25,6 @@ title: Salva pagina web come ZIP con Aspose.HTML – Tutorial completo C#
 url: /it/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva pagina web come ZIP con Aspose.HTML – Tutorial completo C#
 
 Hai bisogno di **salvare una pagina web come zip** per archiviazione offline, test automatizzati, o semplicemente per distribuire un'istantanea di un sito? Non sei solo. In questo tutorial vedremo come **convertire un URL in zip**, **esportare HTML in zip**, e persino **scaricare una pagina web come zip** con poche linee di C# pulito.  
@@ -211,8 +207,3 @@ R: Il `ZipArchive` integrato non supporta la crittografia. In tal caso, inoltra 
 
 - **Riutilizza il `ZipHandler`** quando elabori più pagine in batch; basta resettare il `MemoryStream` sottostante tra le esecuzioni.  
 - **Log**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

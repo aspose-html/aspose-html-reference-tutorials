@@ -36,10 +36,6 @@ title: Как включить сглаживание при рендеринг�
 url: /ru/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание при рендеринге HTML‑изображений в C#
 
 Если вам нужно **как включить сглаживание** при преобразовании веб‑контента в растровое изображение, этот учебник предоставит готовое решение. Качественный рендеринг изображений важен при создании миниатюр, PDF‑файлов или скриншотов, которые должны выглядеть чётко на любом дисплее. К концу руководства вы сможете рендерить HTML в изображение с плавными краями и без зубчатых артефактов.
@@ -171,8 +167,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 Ниже представлена полная программа, которую можно скопировать в новый консольный проект и сразу запустить.
 
-
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -180,8 +174,3 @@ Horizontal DPI: 300, Vertical DPI: 300
 - [How to render html to an image with C# – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

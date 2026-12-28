@@ -51,10 +51,6 @@ title: 如何使用 ZipHandler – 在 C# 中将网页归档为 ZIP
 url: /zh/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 ZipHandler – 在 C# 中将网页归档为 ZIP
 
 有没有想过 **如何使用 ZipHandler** 将整个网页存入整洁的 ZIP 文件？你并不是唯一有这种想法的人。无论你是在构建备份工具、内容缓存服务，还是仅仅需要一种快速方式离线下载页面，掌握这种模式都能为你节省数小时的手动工作。
@@ -239,8 +235,3 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 - [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何将 HTML 渲染为 PNG – 完整的 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

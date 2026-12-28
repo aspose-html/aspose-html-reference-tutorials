@@ -24,10 +24,6 @@ title: PDF oldalméret beállítása Aspose HTML to PDF használatával Java-ban
 url: /hu/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméret beállítása az Aspose HTML to PDF segítségével Java-ban
 
 Valaha szükséged volt **set pdf page size** beállítására, amikor egy weboldalt nyomtatható PDF‑vé alakítottad? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett oldalméretek nem egyeznek a jelentésük elrendezésével, különösen az Aspose HTML to PDF használatakor.  
@@ -175,8 +171,3 @@ Próbáld ki ezeket, miután elsajátítottad az alapokat. A lehetőségek gyako
 Végigvezetettünk egy teljes, vég‑a‑vég megoldáson a **set pdf page size** során, miközben **aspose html to pdf** konverziót hajtunk végre Java‑ban. A `ConversionContext` konfigurálásával, a JavaScript engedélyezésével, a *print* média típus kiválasztásával és a tömörítés alkalmazásával megbízhatóan **generate pdf from url** tudsz végrehajtani, és kezelni bármely tipikus **convert html to pdf java** kihívást.  
 
 Most már egy szilárd alapod van – finomhangold az oldalméretet, cseréld ki a forrás URL‑t, vagy illeszd be a kódot egy nagyobb köteg‑feldolgozó csővezetékbe. Boldog kódolást, és legyenek a PDF‑eid mindig pontosan úgy megjelenítve, ahogy szeretted!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

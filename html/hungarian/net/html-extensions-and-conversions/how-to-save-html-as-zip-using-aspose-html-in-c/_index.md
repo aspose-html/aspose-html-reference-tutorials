@@ -36,10 +36,6 @@ title: Hogyan menthetünk HTML-t zipként az Aspose.HTML segítségével C#-ban
 url: /hu/net/html-extensions-and-conversions/how-to-save-html-as-zip-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk HTML-t zip formátumban az Aspose.HTML segítségével C#-ban
 
 Ha **HTML-t zip formátumban kell menteni** offline terjesztéshez vagy archiváláshoz, ez az útmutató egy teljes megoldást mutat be az Aspose.HTML for .NET segítségével. Megtanulja, hogyan **generálhat zip-et HTML-ből** és **exportálhatja a HTML-t zip archívumba** anélkül, hogy ideiglenes fájlokat írna a lemezre.
@@ -241,7 +237,6 @@ Nyugodtan kísérletezzen különböző `HtmlSaveOptions` beállításokkal, pé
 
 ![Diagram showing the flow from HTML string → Document → ResourceHandler → HtmlSaveOptions → ZIP archive](save-html-as-zip-workflow.png)
 
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -249,8 +244,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [hogyan használjunk kezelőt az Aspose.HTML‑ben – HTML betöltése, mentés ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [Hogyan zip‑eljük a HTML‑t C#‑ban – Weboldal exportálása ZIP‑be az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
 - [Hogyan mentsünk HTML‑t C#‑ban – Egyedi erőforráskezelők és ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

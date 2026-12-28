@@ -25,10 +25,6 @@ title: html naar pdf conversie – Complete gids voor batchconversie van bestand
 url: /nl/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html naar pdf conversie – Volledige batchconversie tutorial
 
 Heb je ooit **html naar pdf conversie** nodig gehad voor tientallen bestanden en je afgevraagd of je voor elk een apart proces moet uitvoeren? Dat is een veelvoorkomend pijnpunt, vooral wanneer hetzelfde project ook SVG‑grafieken naar PNG‑afbeeldingen moet omzetten of e‑books naar Word‑documenten moet converteren. In deze gids laten we je zien **hoe je batch‑converteert** een gemengde set documenten met één enkel, schoon Java‑programma.  
@@ -252,8 +248,3 @@ Je hebt nu een compleet, productie‑klaar voorbeeld dat **html naar pdf convers
 Klaar voor de volgende stap? Probeer PDF‑watermarking toe te voegen, de PNG‑output te comprimeren, of deze batch‑taak te integreren in een Spring Boot‑microservice. Hetzelfde patroon schaalt — blijf taken in de wachtrij plaatsen en laat de batch‑engine het zware werk doen.
 
 Als je tegen problemen aanloopt of ideeën hebt voor verdere verbeteringen, laat dan gerust een reactie achter. Veel plezier met coderen, en geniet van de eenvoud van batchconversie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

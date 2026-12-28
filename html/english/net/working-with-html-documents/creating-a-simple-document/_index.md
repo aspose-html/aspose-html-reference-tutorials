@@ -7,12 +7,7 @@ weight: 11
 url: /net/working-with-html-documents/creating-a-simple-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating a Simple Document in .NET with Aspose.HTML
-
 
 ## Introduction
 
@@ -158,11 +153,3 @@ You can obtain a temporary license for Aspose.HTML for .NET [here](https://purch
 ### 5. Where can I get support for Aspose.HTML for .NET?
 
 You can get support and ask questions about Aspose.HTML for .NET on the [Aspose Forum](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

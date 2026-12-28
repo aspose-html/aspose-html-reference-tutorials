@@ -23,10 +23,6 @@ title: Vytvoření HTML dokumentu v C# – krok za krokem
 url: /cs/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu v C# – krok za krokem
 
 Už jste někdy potřebovali **create HTML document C#** od nuly a pak upravit vzhled jediného odstavce? Nejste v tom sami. V mnoha projektech web‑automatizace vytvoříte HTML soubor, vyhledáte tag podle jeho ID a pak použijete nějaké stylování – často tučné + kurzíva – aniž byste se dotkli prohlížeče.  
@@ -182,8 +178,3 @@ Právě jsme **vytvořili HTML dokument v C#**, **získali element podle id**, *
 Jste připraveni na další krok? Zkuste nahradit `WebFontStyle` jinými výčty jako `Underline` nebo kombinovat více stylů ručně. Nebo experimentujte s načtením externího HTML souboru a aplikací stejné techniky na stovky elementů. Možnosti jsou neomezené a nyní máte pevný základ, na kterém můžete stavět.
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

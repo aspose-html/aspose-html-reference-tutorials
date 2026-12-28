@@ -22,10 +22,6 @@ title: DOCX에서 HTML 아카이브 만들기 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 HTML 아카이브 만들기 – 완전한 C# 튜토리얼
 
 DOCX에서 **HTML 아카이브 만들기**가 필요했지만 결과 파일을 하나의 패키지로 묶는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 웹 미리보기 기능을 구축하든 오프라인 사용을 위해 문서를 내보내든, Word 파일을 자체 포함된 HTML ZIP으로 변환하는 것은 흔한 요구사항입니다.  
@@ -196,8 +192,3 @@ styles.css   (auto‑generated stylesheet)
 이제 이 코드를 웹 API, 백그라운드 서비스, 혹은 데스크톱 도구와 같은 더 큰 애플리케이션에 삽입할 수 있습니다. 다음 단계로는 사용자 정의 CSS 적용, 폰트 임베드, 혹은 JSON 매니페스트 추가 등을 실험해 보세요.
 
 문제가 발생하거나 확장 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

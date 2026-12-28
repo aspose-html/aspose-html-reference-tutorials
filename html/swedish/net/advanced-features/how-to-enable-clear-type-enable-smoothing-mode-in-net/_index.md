@@ -48,10 +48,6 @@ title: Hur du aktiverar ClearType – Aktivera utjämningsläge i .NET
 url: /sv/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar Clear Type – Aktivera Smoothing Mode i .NET
 
 Har du någonsin undrat **hur man aktiverar clear type** för ditt .NET‑gränssnitt och får texten att se knivskarp ut? Du är inte ensam. Många utvecklare stöter på problem när appens etiketter ser suddiga ut på hög‑DPI‑skärmar, och lösningen är förvånansvärt enkel. I den här handledningen går vi igenom de exakta stegen för att aktivera clear type **och** aktivera smoothing mode så att dina grafik får en polerad finish.
@@ -205,8 +201,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Nedan är ett fristående WinForms‑projekt‑snutt som du kan klistra in i en ny form‑klass. Det inkluderar alla delar vi diskuterat, från using‑direktiv till `OnPaint`‑metoden.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -214,8 +208,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man aktiverar Antialiasing i C# – Släta kanter](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Hur man aktiverar Antialiasing vid konvertering av DOCX till PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

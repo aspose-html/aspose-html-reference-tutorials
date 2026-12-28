@@ -44,10 +44,6 @@ title: วิธีแปลงเทมเพลต HTML เป็นไฟล�
 url: /th/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงเทมเพลต HTML ให้เป็นไฟล์ผลลัพธ์ใน Java
 
 หากคุณต้อง **แปลงเทมเพลต HTML** ให้เป็นไฟล์ HTML สุดท้าย คู่มือนี้จะแสดงวิธีทำ เราจะเดินผ่านการโหลดแหล่งข้อมูล JSON, การแนบข้อมูลเข้ากับเทมเพลต, และ **การสร้าง HTML จากเทมเพลต** ด้วยเพียงไม่กี่บรรทัดของโค้ด Java
@@ -277,7 +273,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่น ๆ ในโปรเจกต์ของคุณ
@@ -285,8 +280,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

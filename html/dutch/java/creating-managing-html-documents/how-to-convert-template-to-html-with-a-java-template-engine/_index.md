@@ -48,10 +48,6 @@ title: Hoe een sjabloon naar HTML converteren met een Java-sjabloonengine
 url: /nl/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een template om te zetten naar HTML met een Java template engine
 
 Als je een **how to convert template** wilt omzetten naar een kant‑klaar HTML‑pagina, biedt deze gids een complete oplossing. Je zult zien hoe je **generate HTML from template** bestanden genereert, looping inschakelt met **how to use foreach**, en een **java template engine example** doorloopt die werkt met XML‑ of JSON‑gegevensbronnen.
@@ -333,7 +329,6 @@ class Template {
                                        Template
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -341,8 +336,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hoe HTML bewerken met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [HTML naar String converteren met Aspose.HTML voor Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

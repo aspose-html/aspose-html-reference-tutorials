@@ -24,10 +24,6 @@ title: 使用移动视口将HTML转换为PDF – 完整Java指南
 url: /zh/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用移动视口从 HTML 创建 PDF – 完整 Java 指南
 
 是否曾经需要 **create pdf from html**，但输出在小手机屏幕上看起来像桌面页面？你并非唯一遇到这种情况的人。当你将响应式网站转换为 PDF 时，默认视口往往会忽略移动断点，导致页面拥挤混乱。
@@ -239,8 +235,3 @@ Files.list(Paths.get("html_folder"))
 祝编码愉快，愿你的 PDF 在纸面上和手机屏幕上一样清晰锐利！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

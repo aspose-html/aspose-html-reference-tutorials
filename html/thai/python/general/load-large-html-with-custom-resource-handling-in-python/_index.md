@@ -28,10 +28,6 @@ title: โหลด HTML ขนาดใหญ่พร้อมการจั�
 url: /th/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด HTML ขนาดใหญ่ด้วยการจัดการทรัพยากรแบบกำหนดเองใน Python
 
 หากคุณต้องการ **โหลด HTML ขนาดใหญ่** ใน Python คำแนะนำนี้จะแสดงวิธีทำด้วย Aspose.HTML โดยใช้ **การจัดการทรัพยากรแบบกำหนดเอง** คุณสามารถจำกัดความลึกของทรัพยากรที่ซ้อนกัน ควบคุมการใช้หน่วยความจำให้คาดเดาได้ และหลีกเลี่ยงการทำซ้ำอย่างไม่มีที่สิ้นสุดเมื่อหน้าเว็บอ้างอิงทรัพยากรภายนอกจำนวนมาก
@@ -227,8 +223,3 @@ print(f"Processed HTML saved to {output_path}")
 - [ตัวจัดการทรัพยากรแบบกำหนดเองใน Aspose HTML – คู่มือบันทึกเป็นสตรีม](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [วิธีการบีบอัด HTML ใน C# – โหลด HTML และใช้ตัวจัดการแบบกำหนดเอง](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

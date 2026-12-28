@@ -37,10 +37,6 @@ title: Comment créer et enregistrer du HTML avec Java en utilisant Aspose.HTML
 url: /fr/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer et enregistrer du HTML avec Java en utilisant Aspose.HTML
 
 Si vous devez **créer et enregistrer du HTML** depuis une application Java, ce guide vous montre une solution complète, prête à l’emploi. Vous verrez comment ajouter du texte au HTML, générer un document HTML complet et insérer un élément paragraphe — le tout avec la bibliothèque Aspose.HTML for Java.
@@ -209,17 +205,10 @@ Vous savez maintenant comment **create and save HTML** en Java avec Aspose.HTML,
 
 Ensuite, explorez des sujets connexes tels que **how to generate HTML Java** avec du style CSS, ou **create HTML document Java** pour des modèles d’e‑mail. Expérimentez l’ajout d’images, de tableaux et de scripts interactifs pour enrichir votre boîte à outils de génération HTML. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create HTML from Code with Aspose.HTML for Java and Save](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [How to Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

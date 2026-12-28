@@ -27,10 +27,6 @@ title: 'javascript settimeout async : Exécuter du JavaScript en Java et mettre
 url: /fr/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – Exécuter JavaScript dans Java & Mettre à jour le HTML
 
 Vous vous êtes déjà demandé comment **javascript settimeout async** fonctionne lorsque vous devez mettre en pause un script à l'intérieur d'une page hébergée par Java ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur en essayant de *run javascript in java* tout en voulant **load html document java** puis **update page content javascript** après un délai simulé.  
@@ -215,8 +211,3 @@ Ready for the next step? Try swapping the `setTimeout` promise with a real `fetc
 If you found this tutorial helpful, give it a share, leave a comment, or dive into the Aspose.HTML docs for deeper customization. Happy coding, and may your async scripts always resolve on time!  
 
 ![Illustration of javascript settimeout async flow in Java](/images/js-settimeout-async-java.png "javascript settimeout async diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

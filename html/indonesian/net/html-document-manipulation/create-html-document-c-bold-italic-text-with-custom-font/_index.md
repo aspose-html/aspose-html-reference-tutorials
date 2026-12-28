@@ -24,10 +24,6 @@ title: Buat Dokumen HTML C# – Teks Tebal Miring dengan Font Kustom
 url: /id/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen HTML C# – Teks Tebal Miring dengan Font Kustom
 
 Pernahkah Anda **create html document c#** dan bertanya-tanya bagaimana cara membuat teks menjadi tebal *dan* miring tanpa harus berurusan dengan penggabungan string yang berantakan? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat pertama kali mencoba menata HTML dari kode. Kabar baiknya, dengan Aspose.Html Anda dapat membuat file HTML lengkap dalam beberapa baris, lalu **make text bold italic** dengan menerapkan gaya font kustom.
@@ -164,8 +160,3 @@ Menggunakan kelas membuat HTML Anda lebih bersih, terutama ketika Anda memiliki 
 | Mengasumsikan `FirstChild` selalu `<p>` | Validasi dengan `if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

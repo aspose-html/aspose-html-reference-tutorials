@@ -25,10 +25,6 @@ title: Αποθήκευση HTML σε ZIP με C# – Πλήρης Οδηγός
 url: /el/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML σε ZIP – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **save HTML to ZIP** αλλά δεν ήξερες ποιες κλάσεις να χρησιμοποιήσεις; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης web καταλήγετε με ένα αρχείο HTML μαζί με εικόνες, CSS και scripts που πρέπει να μεταφερθούν όλα μαζί. Το καλό νέο είναι ότι με μερικές γραμμές C# μπορείτε να ρέσετε κάθε πόρο κατευθείαν σε ένα αρχείο ZIP — χωρίς να χρειάζονται προσωρινά φακέλους.  
@@ -238,8 +234,3 @@ class ZipResourceHandler : ResourceHandler
 Από εδώ μπορείτε να:
 
 - Εξερευνήσετε τη ροή μεγάλων
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

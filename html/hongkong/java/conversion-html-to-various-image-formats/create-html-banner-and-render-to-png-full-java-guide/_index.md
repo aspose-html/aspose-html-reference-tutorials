@@ -23,10 +23,6 @@ title: 建立 HTML 橫幅並渲染為 PNG – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-html-banner-and-render-to-png-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 橫幅並渲染為 PNG – 完整 Java 教學
 
 有沒有曾經需要 **建立 HTML 橫幅**，而且在轉成圖片後外觀完全相同？也許你正在製作電子郵件範本、社交媒體預覽，或是 PDF 封面，想要最終的視覺效果是 PNG 檔案。好消息是，只要使用 Aspose.HTML for Java，就能在純 Java 環境下（不需要瀏覽器）完成這一切。
@@ -189,8 +185,3 @@ Converter.convertDocument(document, "YOUR_DIRECTORY/withBanner.jpg", options);
 準備好接受下一個挑戰了嗎？試著為橫幅加入 CSS 動畫，或改用 PDF 輸出以製作可列印資產。無論選哪條路，**載入 → 腳本 → 渲染** 的模式都能讓你的工作流程保持簡潔高效。
 
 祝開發順利，別忘了多多實驗各種選項；最佳解決方案往往來自於一點點的嘗試與錯誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

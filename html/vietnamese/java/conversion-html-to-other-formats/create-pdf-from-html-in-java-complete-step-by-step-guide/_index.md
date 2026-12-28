@@ -23,10 +23,6 @@ title: Tạo PDF từ HTML trong Java – Hướng dẫn chi tiết từng bư�
 url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng không chắc nên chọn thư viện nào chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển Java gặp khó khăn này khi họ muốn chuyển một trang đích marketing, một mẫu hoá đơn, hoặc một báo cáo được tạo động thành PDF có thể in được.  
@@ -251,8 +247,3 @@ Hãy thử ngay, khám phá các cài đặt trang khác nhau, và để thư vi
 ![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
 
 *Văn bản thay thế hình ảnh: tạo pdf từ html*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

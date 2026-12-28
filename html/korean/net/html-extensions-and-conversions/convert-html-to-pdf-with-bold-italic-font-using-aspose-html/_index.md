@@ -57,10 +57,6 @@ title: Aspose.HTML를 사용하여 굵은‑기울임 글꼴로 HTML을 PDF로 �
 url: /ko/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 굵은‑기울임꼴 폰트를 사용하여 Aspose.HTML으로 HTML을 PDF로 변환하기
 
 HTML을 **PDF로 변환**하면서 굵은 글씨와 기울임 글씨가 그대로 유지되도록 하려면, 이 가이드를 따라 Aspose.HTML을 사용해 정확히 구현하는 방법을 확인하세요. *HTML을 PDF로 저장*하면서 이미지 부드럽게 처리하고 텍스트를 선명하게 렌더링하는 옵션을 설정하는 방법을 배울 수 있습니다.
@@ -236,8 +232,3 @@ class Program
 - [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

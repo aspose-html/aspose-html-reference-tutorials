@@ -28,10 +28,6 @@ title: 在 Java 中將 HTML 轉換為 TIFF – 完整程式設計指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-tiff-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 HTML 轉換為 TIFF – 完整程式指南
 
 是否曾需要 **將 HTML 轉換為 TIFF**，卻不確定哪個函式庫能提供專業等級的結果？你並不孤單。在許多企業工作流程中——例如發票產生或網頁封存——取得清晰、300 DPI 的 TIFF 是絕對不可妥協的。
@@ -172,7 +168,6 @@ Aspose.HTML 會根據輸入檔案所在目錄解析相對 URL。只要確保所�
 
 祝程式開發順利，願你的 TIFF 永遠保持刀鋒般銳利！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -180,8 +175,3 @@ Aspose.HTML 會根據輸入檔案所在目錄解析相對 URL。只要確保所�
 - [svg to png java – 使用 Aspose.HTML for Java 轉換 SVG 為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

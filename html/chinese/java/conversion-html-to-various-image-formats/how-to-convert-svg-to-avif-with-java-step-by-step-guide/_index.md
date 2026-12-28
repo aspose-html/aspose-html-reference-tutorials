@@ -30,10 +30,6 @@ title: 如何使用 Java 将 SVG 转换为 AVIF – 步骤指南
 url: /zh/java/conversion-html-to-various-image-formats/how-to-convert-svg-to-avif-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 将 SVG 转换为 AVIF – 完整编程教程
 
 是否曾经想过 **如何将 SVG 转换为 AVIF**，当你的网页项目需要在不牺牲质量的前提下实现尽可能小的图像尺寸时？你并不是唯一有此困惑的人。根据我的经验，开发者在从传统的 PNG 迁移到更新的 AVIF 格式时常会遇到瓶颈，并且需要一个可靠的基于 Java 的解决方案。
@@ -224,8 +220,3 @@ public class BatchSvgToAvif {
 - [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [如何使用 Aspose.HTML for Java 将 SVG 转换为 XPS](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

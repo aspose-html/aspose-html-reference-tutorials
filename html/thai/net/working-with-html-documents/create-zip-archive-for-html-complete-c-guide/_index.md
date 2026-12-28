@@ -23,10 +23,6 @@ title: สร้างไฟล์ Zip สำหรับ HTML – คู่ม�
 url: /th/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Zip Archive สำหรับ HTML – คู่มือ C# ฉบับเต็ม
 
 เคยต้อง **สร้าง zip archive** สำหรับหน้าเว็บแต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องจัดส่งรายงาน HTML, แพคเกจเอกสารออฟไลน์, หรือสแน็ปช็อตของเว็บไซต์แบบสแตติก ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.HTML คุณสามารถ **บันทึก HTML เป็น zip** ได้อย่างเหมือนเวทมนตร์
@@ -232,8 +228,3 @@ class ZipResourceHandler : ResourceHandler
 เราได้อธิบายวิธี **สร้าง zip archive** สำหรับหน้า HTML ด้วย C# และ Aspose.HTML, แสดงกลไกของ **custom resource handler**, ขั้นตอนที่แม่นยำในการ **save HTML to zip**, และเคล็ดลับปฏิบัติสำหรับสถานการณ์จริง ไม่ว่าคุณจะสร้างเครื่องมือสร้างเอกสารออฟไลน์, ระบบรายงาน, หรือฟีเจอร์ “ดาวน์โหลดหน้านี้” แบบง่าย, รูปแบบนี้สามารถขยายได้อย่างราบรื่น
 
 ต่อไปคุณอาจสำรวจ **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

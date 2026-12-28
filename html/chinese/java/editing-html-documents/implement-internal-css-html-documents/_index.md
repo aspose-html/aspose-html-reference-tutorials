@@ -65,10 +65,6 @@ url: /zh/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.HTML 向 HTML 文档添加 style 元素
 
 ## 介绍
@@ -204,11 +200,3 @@ A: 复杂布局和大量 CSS 会增加渲染时间。优化图片、简化样式
 - [如何在 Aspose.HTML for Java 中向 HTML 文档添加 CSS – 内联 CSS](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [使用 Aspose.HTML for Java 为 HTML 文档添加外部 CSS](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [在 Aspose.HTML for Java 中将 HTML 文档保存为文件](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hoe HTML in Java te parseren – Laden, opvragen en elementen tellen
 url: /nl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML Java te parseren – Laden, queryen & elementen tellen
 
 Heb je je ooit afgevraagd **hoe je HTML Java kunt parseren** wanneer je productgegevens moet scrapen of een webpagina moet analyseren? Je bent niet de enige—ontwikkelaars lopen constant tegen een muur aan wanneer ze een statisch HTML‑bestand proberen te lezen en alleen de delen eruit halen die ze nodig hebben.  
@@ -173,8 +169,3 @@ Klaar voor de volgende stap? Probeer de XPath‑expressie te wijzigen om product
 Als je deze gids nuttig vond, geef hem een duim‑omhoog, deel hem met een teamgenoot, of laat hieronder een reactie achter met jouw eigen use‑case. Veel plezier met parseren!  
 
 ![Voorbeeld hoe HTML Java te parseren](/images/how-to-parse-html-java.png)<!-- alt: hoe html java te parseren -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

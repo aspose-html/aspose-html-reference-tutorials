@@ -34,10 +34,6 @@ title: Come configurare la gestione delle risorse HTML in Python e caricare un d
 url: /it/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come configurare la gestione delle risorse HTML in Python e caricare un documento HTML
 
 Se devi **configurare la gestione delle risorse HTML** mentre lavori con file HTML in Python, questa guida ti mostra esattamente come fare. Imparerai anche il modo migliore per **load HTML document python** usando la libreria Aspose.HTML per Python, così potrai elaborare risorse annidate in modo sicuro ed efficiente.
@@ -185,17 +181,10 @@ Ora sai come **configurare la gestione delle risorse HTML** in Python e il modo 
 
 Happy coding!
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

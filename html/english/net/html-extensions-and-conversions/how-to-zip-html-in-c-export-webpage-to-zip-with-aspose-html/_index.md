@@ -23,10 +23,6 @@ title: How to Zip HTML in C# – Export Webpage to ZIP with Aspose.HTML
 url: /net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML in C# – Export Webpage to ZIP with Aspose.HTML
 
 Ever wondered **how to zip HTML** directly from your C# application? You're not alone. In many projects we need to **export webpage** content, grab every image, CSS, and script, then bundle it into a single archive for offline use or distribution.  
@@ -238,8 +234,3 @@ Open `output.zip` and you’ll see a fully functional offline copy of `https://e
 ## Conclusion
 
 We’ve just covered **how to zip HTML** in C# from start to finish, showing you how to **export webpage** resources, **download webpage resources**, and **save HTML as zip** using a custom `ResourceHandler`. The approach is flexible enough to handle large files, authenticated
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

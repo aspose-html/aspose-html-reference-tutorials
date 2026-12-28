@@ -51,10 +51,6 @@ title: Hogyan konvertáljunk HTML-t Markdownra, és nyerjünk ki linkeket Python
 url: /hu/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t Markdown-re és vonjunk ki linkeket Pythonban
 
 Ha **HTML-t szeretnél Markdown-re konvertálni**, ez a tutorial egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan vonj ki linkeket a HTML-ből, hogyan válaszd ki a GitLab‑stílusú Markdown formázót, és hogyan mentsd el az eredményt néhány sor kóddal.
@@ -239,8 +235,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML konvertálása Markdown-re Pythonban – linkek és bekezdések kinyerése](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [HTML konvertálása Markdown-re Pythonban – GitLab ízesített útmutató](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [HTML konvertálása Markdown-re Pythonban – Teljes útmutató](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

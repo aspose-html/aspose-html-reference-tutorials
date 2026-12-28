@@ -23,10 +23,6 @@ title: Преобразовать HTML в PNG – Полное руководс
 url: /ru/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PNG – Full C# Guide with ZIP Export
 
 Когда‑то вам нужно было **преобразовать HTML в PNG**, но вы не знали, какая библиотека справится без использования безголового браузера? Вы не одиноки. Во многих проектах — миниатюры писем, превью документации или быстрые изображения — превращение веб‑страницы в статическое изображение является реальной потребностью.  
@@ -227,8 +223,3 @@ class Converter
 Если столкнулись с проблемами или есть идеи для расширения, оставляйте комментарий ниже. Счастливого кодинга! 
 
 ![convert html to png example](example.png "convert html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

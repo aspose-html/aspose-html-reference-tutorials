@@ -25,10 +25,6 @@ title: Преобразование HTML в PDF и упаковка в ZIP —
 url: /ru/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF и упаковка в ZIP – Полное руководство на C#
 
 Когда‑нибудь нужно **преобразовать HTML в PDF** «на лету», а затем отправить файл клиенту в виде единого архива? Возможно, вы создаёте сервис отчётов, который получает живую веб‑страницу, превращает её в PDF и сохраняет результат в zip‑файле для удобного скачивания. В этом руководстве мы шаг за шагом пройдём весь процесс — от рендеринга удалённой веб‑страницы в PDF до **сжатия PDF в zip** без записи на диск.
@@ -227,8 +223,3 @@ class Program
 ## Подведение итогов
 
 Мы показали, как **преобразовать HTML в PDF**, **конвертировать URL в PDF**, **генерировать PDF с сайта**, и в конце **упаковать PDF в zip** — все это в чистом, полностью в‑памяти рабочем процессе.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: HTML を Markdown に変換する際にリンクをエクスポートす�
 url: /ja/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換しながらリンクをエクスポートする方法
 
 HTML ページから **リンクのエクスポート方法** を取得し、結果をクリーンな **html to markdown ファイル** に変換したい場合、このガイドでは正確な手順を示します。また、**段落の抽出方法** も学べるので、Markdown 出力に必要な主要コンテンツが含まれます。チュートリアルの最後には、**how to convert html** を Markdown に変換する質問に対して、すぐに実行できるスクリプトで答えられるようになります。
@@ -245,8 +241,3 @@ Visit [our site](https://example.com) for more info.
 - [HTML を Markdown に変換する際のオフセット設定方法（Java）](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown から HTML への変換（Java） - Aspose.HTML を使用](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML を Markdown に変換 – 完全 C# ガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

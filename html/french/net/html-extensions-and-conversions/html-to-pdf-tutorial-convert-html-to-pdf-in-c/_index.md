@@ -24,10 +24,6 @@ title: Tutoriel HTML vers PDF – Convertir HTML en PDF en C#
 url: /fr/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Convert HTML to PDF in C#  
 
 Vous avez déjà eu besoin d’un **html to pdf tutorial** qui ne vous laisse pas dans le doute ? Vous n’êtes pas seul — de nombreux développeurs se demandent *« Comment générer un pdf à partir de html sans me tirer les cheveux ? »* Bonne nouvelle : avec Aspose.Html, vous pouvez **create pdf from html** en quelques lignes de code seulement. Dans ce guide, nous passerons en revue tout ce dont vous avez besoin, de l’installation de la bibliothèque à la gestion des cas particuliers, afin que vous puissiez convertir des **web page pdf** de façon fiable directement depuis votre projet C#.
@@ -263,8 +259,3 @@ Nous venons de terminer un **html to pdf tutorial** qui vous montre comment **ge
 À partir d’ici, vous pouvez explorer **create pdf from html** avec des fonctionnalités supplémentaires comme les métadonnées, le traitement asynchrone ou des options de rendu personnalisées. Si vous devez **convert web page pdf** à la volée dans un service web, il suffit d’échanger l’appel synchrone contre son équivalent asynchrone et le tour est joué.
 
 Vous avez d’autres questions sur **c# pdf generation** ? Peut‑être êtes‑vous curieux de savoir comment fusionner plusieurs PDFs ou ajouter des filigranes—ces sujets sont les prochaines étapes naturelles. Plongez dans la documentation d’Aspose, expérimentez le code, et laissez la bibliothèque faire le gros du travail. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

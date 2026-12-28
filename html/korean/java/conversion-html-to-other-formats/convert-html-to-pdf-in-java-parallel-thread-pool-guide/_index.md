@@ -50,10 +50,6 @@ title: Java에서 HTML을 PDF로 변환하기 – 병렬 스레드 풀 가이드
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환 – 병렬 스레드 풀 가이드  
 
 한 번에 UI를 차단하거나 파일을 하나씩 순차적으로 처리하지 않고 **convert HTML to PDF** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 기업 환경에서는 동시에 수십 개의 보고서, 청구서, 마케팅 페이지를 PDF로 변환해야 하는데, 순차적으로 처리하면 효율적이지 않습니다.  
@@ -286,8 +282,3 @@ Java에서 **fixed thread pool**을 이용해 **convert HTML to PDF** 를 수행
 - [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML을 PDF로 변환하는 Java – Aspose.HTML 환경 설정](/html/english/java/configuring-environment/)
 - [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정 단계별 가이드](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

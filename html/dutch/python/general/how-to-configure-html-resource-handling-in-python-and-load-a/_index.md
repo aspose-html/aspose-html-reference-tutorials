@@ -34,10 +34,6 @@ title: Hoe HTML‑resourceafhandeling te configureren in Python en een HTML‑do
 url: /nl/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML‑resource‑afhandeling te configureren in Python en een HTML‑document te laden
 
 Als je **HTML‑resource‑afhandeling** moet configureren tijdens het werken met HTML‑bestanden in Python, laat deze gids je precies zien hoe. Je leert ook de beste manier om **HTML‑document python** te **laden** met de Aspose.HTML for Python‑bibliotheek, zodat je geneste resources veilig en efficiënt kunt verwerken.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

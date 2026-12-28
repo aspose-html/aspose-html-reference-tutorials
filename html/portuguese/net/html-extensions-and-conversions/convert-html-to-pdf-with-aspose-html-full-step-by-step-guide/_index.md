@@ -22,10 +22,6 @@ title: Converter HTML para PDF com Aspose.HTML – Guia completo passo a passo
 url: /pt/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF com Aspose.HTML – Guia Completo Passo a Passo
 
 Já precisou **converter HTML para PDF** mas a saída ficou borrada ou as fontes estavam erradas? Você não está sozinho. Muitos desenvolvedores enfrentam esse problema ao tentar salvar HTML como PDF para faturas, relatórios ou e‑books. A boa notícia? Com Aspose.HTML você pode obter texto vetorial nítido, imagens suavizadas por subpixel e controle total sobre o estilo das fontes — tudo em algumas linhas de C#.
@@ -217,8 +213,3 @@ Qual o próximo passo? Experimente adicionar numeração de páginas com `PdfSav
 Se encontrar algum obstáculo, deixe um comentário abaixo. Boa codificação, e que seus PDFs sejam sempre pixel‑perfect!  
 
 ![Captura de tela do PDF gerado mostrando texto em negrito‑itálico e imagens nítidas – resultado da conversão de html para pdf](/images/convert-html-to-pdf-sample.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Get Assembly Version in C# – Quick Guide to Retrieve Library Version
 url: /net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Assembly Version in C# – Quick Guide
 
 Ever needed to **get assembly version** of a third‑party DLL but weren’t sure where to start? You’re not alone; many developers hit that wall when debugging or logging library details. The good news is that .NET ships with a tidy reflection API that lets you **how to get version** without pulling in extra packages.
@@ -238,8 +234,3 @@ We’ve covered everything you need to **get assembly version** in C#—from gra
 Armed with these snippets you can now confidently answer “**how to get version**” for any .NET library, whether it’s Aspose.HTML, Newtonsoft.Json, or a custom plugin you built yourself. Next steps? Try logging the version at application start, or build a small diagnostics page that lists all loaded assemblies and their versions—great for support tickets and compliance audits.
 
 Happy coding, and remember: a quick reflection call is often all you need to **retrieve library version** and keep your software transparent. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

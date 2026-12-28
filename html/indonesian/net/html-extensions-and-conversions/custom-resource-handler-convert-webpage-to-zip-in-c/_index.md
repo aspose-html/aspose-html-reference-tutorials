@@ -24,10 +24,6 @@ title: Penangan Sumber Daya Khusus – Mengonversi Halaman Web ke ZIP dalam C#
 url: /id/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # custom resource handler – Mengonversi Halaman Web ke ZIP dalam C#
 
 Pernah membutuhkan **custom resource handler** untuk mengambil halaman live dan menyimpan setiap aset ke dalam satu file ZIP? Ya, ini adalah skenario yang sering kita temui ketika ingin mengarsipkan halaman landing marketing atau mengirim salinan offline dari artikel bantuan. Kabar baiknya? Dengan Aspose.HTML Anda dapat **convert URL to zip** dalam beberapa baris C#—tanpa alat eksternal, tanpa harus zip secara manual.
@@ -270,8 +266,3 @@ Jalankan dengan `dotnet run`. Setelah beberapa detik Anda akan melihat `output.z
 ## Kesimpulan
 
 Kami baru saja menunjukkan bagaimana **custom resource handler** dapat mengubah URL live apa pun menjadi paket ZIP yang rapi—pada dasarnya utilitas **download webpage zip** yang dibangun dengan beberapa baris C#. Pendekatannya adalah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

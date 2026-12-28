@@ -25,10 +25,6 @@ title: Converter HTML para PDF – Tamanho de página e margens personalizados e
 url: /pt/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF – Tamanho de Página Personalizado e Margens em Java
 
 Já precisou **converter HTML para PDF** e se perguntou como controlar as dimensões da página? Neste tutorial, vamos guiá‑lo através de uma solução completa, pronta‑para‑executar, que mostra como **converter HTML para PDF** com um *tamanho de página PDF personalizado*, como **definir margens do PDF**, e até como **definir a largura da página PDF** usando Aspose.HTML for Java.  
@@ -234,8 +230,3 @@ public class PdfConversionAdvanced {
 ```
 
 Executar este programa gera `output.pdf` com as dimensões e margens exatas que você especificou, fornecendo a você um
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,8 +40,8 @@ schemas:
       - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
       - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
   type: HowTo
 tags:
@@ -52,10 +52,6 @@ tags:
 title: Python ile HTML'yi Markdown'a dönüştür – html to markdown kütüphanesi
 url: /tr/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # html'yi markdown'a dönüştür – Tam Python Rehberi
 
@@ -255,8 +251,3 @@ Fonksiyon imzasına bir `keep_tables` bayrağı ekleyin ve çağırırken `True`
 `markdownify` otomatik olarak `<strong>` → `**bold**` ve `<em>` → `*italic*` olarak çevirir. Yalnızca bağlantı ve paragraf istiyorsanız, bu satırlar filtreniz tarafından temizlenir; ancak filtreyi gevşeterek tutabilirsiniz.
 
 ### 3. Dönüşüm Unicode‑güvenli mi?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

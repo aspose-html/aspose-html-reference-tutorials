@@ -33,10 +33,6 @@ title: Kör JavaScript i Java – Komplett Aspose.HTML‑guide
 url: /sv/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript i Java – Komplett Aspose.HTML Guide
 
 Har du någonsin undrat hur du **utför JavaScript i Java** utan att gå in i en webbläsare? I många automationsscenarier behöver du utvärdera ett skript, läsa ett värde eller helt enkelt logga något från Java-sidan. Den goda nyheten är att Aspose.HTML gör detta enkelt.
@@ -207,8 +203,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man kör JavaScript i Java – Komplett guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Hur man lägger till CSS – Inline CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hur man lägger till en handler med Aspose.HTML för Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

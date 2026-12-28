@@ -21,10 +21,6 @@ title: 在 Java 中從 HTML 產生 PDF – 完整批次轉換指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 HTML 建立 PDF – 完整批次轉換指南
 
 是否曾經需要即時 **create PDF from HTML**，卻不確定如何擴展？你並不孤單——開發者常常詢問如何將一整個資料夾的網頁轉換成精美的 PDF，而不會讓 CPU 用量飆升。  
@@ -223,8 +219,3 @@ Below is a simple diagram that illustrates the data flow:
 準備好進一步了嗎？試著為平行度值加入命令列參數，或將此功能整合至 Spring Boot REST 端點，讓使用者即時上傳 HTML 並取得 PDF。你也可以探索使用 Aspose.PDF 加入浮水印或密碼保護——由你自行決定。
 
 祝程式開發順利，願你的 PDF 永遠如預期般完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

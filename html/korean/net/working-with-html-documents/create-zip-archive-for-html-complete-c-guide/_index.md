@@ -23,10 +23,6 @@ title: HTML용 Zip 압축 파일 만들기 – 완전 C# 가이드
 url: /ko/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML용 Zip 아카이브 만들기 – 완전 C# 가이드
 
 웹 페이지용 **zip archive**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 HTML 보고서, 오프라인 문서 번들, 혹은 정적 사이트 스냅샷을 배포하려 할 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 C#과 Aspose.HTML만으로 **save HTML to zip**을 거의 마법처럼 수행할 수 있습니다.
@@ -230,8 +226,3 @@ class ZipResourceHandler : ResourceHandler
 우리는 C#과 Aspose.HTML을 사용해 HTML 페이지용 **create zip archive**를 만드는 방법을 살펴보았으며, **custom resource handler**의 동작 원리, **save HTML to zip** 단계별 구현, 그리고 실제 시나리오에 적용할 수 있는 실용적인 팁들을 제공했습니다. 오프라인 문서 생성기, 보고서 엔진, 혹은 “이 페이지 다운로드” 기능을 구축하든, 이 패턴은 손쉽게 확장할 수 있습니다.
 
 Next, you might explore **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

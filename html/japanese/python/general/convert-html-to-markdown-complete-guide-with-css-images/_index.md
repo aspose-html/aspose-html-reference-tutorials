@@ -43,10 +43,6 @@ title: HTML を Markdown に変換 – CSS と画像を含む完全ガイド
 url: /ja/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – CSS と画像を含む完全ガイド
 
 HTML を **Markdown に変換**したいけれど、CSS のスタイリングや埋め込み画像が失われることを心配したことはありませんか？ あなただけではありません。多くの開発者が、ウェブページのコンテンツを静的サイトジェネレータ、ドキュメント、またはバージョン管理されたノート用の軽量な Markdown ファイルに移行しようとすると、この問題に直面します。
@@ -172,8 +168,3 @@ Converter.convert_html(doc, options, "YOUR_DIRECTORY/with_resources.md")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: java load html file – select element by class – 完整操作指南
 url: /zh/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – select element by class – 完整操作指南
 
 如果你曾需要 **java load html file** 并随后通过其 CSS 类选择特定元素，那么你来对地方了。无论你是在构建网页爬虫、自动化 UI 测试，还是内容分析工具，Aspose.HTML 都能让你仅用几行 Java 代码完成这些任务。在本指南中，我们将演示如何加载 HTML 文档、查询 DOM、获取计算样式，以及读取任意你关心的 CSS 属性——比如 `font-size` 或 `color`。完成后，你将拥有一个自包含、可直接复制粘贴运行的示例，支持 Java 17+。
@@ -293,8 +289,6 @@ A: 能。Aspose.HTML 没有本地 UI 依赖，非常适合 CI 流水线、Docker
 
 ![展示流程的图示：加载 HTML → 查询选择器 → 获取计算样式 → 读取 CSS 属性（按类选择元素）](image-placeholder.png "按类选择元素流程图")
 
-{{< blocks/products/products-backtop-button >}}
-
 **最后更新：** 2026-06-09  
 **已测试于：** Aspose.HTML 23.12（截至 2026 年 1 月的最新版本）  
 **作者：** Aspose
@@ -304,8 +298,3 @@ A: 能。Aspose.HTML 没有本地 UI 依赖，非常适合 CI 流水线、Docker
 - [Java 中按类选择元素完整操作指南](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [使用 Aspose.HTML for Java 从流加载 HTML 文档](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [使用 Aspose.HTML for Java 将 HTML 文档保存为文件](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

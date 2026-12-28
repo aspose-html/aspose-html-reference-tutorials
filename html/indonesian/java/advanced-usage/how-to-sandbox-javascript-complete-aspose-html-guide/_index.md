@@ -47,10 +47,6 @@ title: Cara melakukan sandbox pada JavaScript – Panduan lengkap Aspose.HTML
 url: /id/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyandikan JavaScript – panduan lengkap Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara menyandikan JavaScript** sehingga skrip jahat tidak dapat merusak sistem Anda? Anda tidak sendirian. Dalam banyak pipeline otomatisasi web atau pemrosesan HTML, Anda perlu membiarkan halaman menjalankan skripnya sendiri, namun Anda harus menjaga skrip tersebut tetap terbatas—tanpa panggilan jaringan, tanpa loop tak berujung, dan tanpa kejutan ukuran layar. Tutorial ini menunjukkan hal tersebut secara tepat, dan juga menjawab pertanyaan terkait **bagaimana cara menjalankan JavaScript dalam sandbox** menggunakan pustaka Aspose.HTML untuk Java.
@@ -252,9 +248,3 @@ Selamat coding, dan ingat—sandbox bukan hanya jaring pengaman; ia adalah cara 
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

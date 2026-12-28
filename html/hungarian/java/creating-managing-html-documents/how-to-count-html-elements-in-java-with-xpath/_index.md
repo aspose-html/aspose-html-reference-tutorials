@@ -55,10 +55,6 @@ title: HTML elemek számlálása Java-ban XPath segítségével
 url: /hu/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elemek számlálása Java-ban XPath-szel
 
 Ha Java‑alkalmazásból szeretnél **how to count HTML elements**-t egy weboldalon, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Az első két mondat végére pontosan tudni fogod, hogyan kell betölteni egy HTML dokumentumot, **select nodes with XPath**‑et használni, és egy olyan node listát lekérni, amelyet megszámolhatsz.
@@ -202,17 +198,10 @@ Next steps you might explore include:
 
 Feel free to experiment with different XPath expressions and document structures—counting HTML elements is just the beginning!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

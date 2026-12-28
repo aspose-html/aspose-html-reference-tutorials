@@ -22,11 +22,6 @@ title: إنشاء PNG من HTML باستخدام Aspose.Html – دليل خطو
 url: /ar/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من HTML باستخدام Aspose.Html – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PNG من HTML** لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع الرسومات المتجهة، وإزالة التعرجات، والأحجام المخصصة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون تحويل صفحة ويب إلى صورة نقطية لاستخدامها كصورة مصغرة للبريد الإلكتروني، أو التقارير، أو معاينات وسائل التواصل الاجتماعي.  
@@ -201,8 +196,3 @@ class Program
 برمجة سعيدة، واستمتع بتحويل صفحات الويب الخاصة بك إلى PNG واضح!  
 
 ![مثال إنشاء PNG من HTML](/images/create-png-from-html.png "مثال إنشاء png من html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

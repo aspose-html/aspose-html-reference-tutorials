@@ -61,10 +61,6 @@ url: /pl/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt wpisu ZIP w Javie – Obsługa ZIP w Aspose.HTML
 
 ## Wprowadzenie
@@ -198,14 +194,8 @@ A: Zaimplementuj żądania zakresu HTTP, sprawdzając nagłówek `Range` i wysy�
 **Q: Czy ten obsługiwacz może być bezpiecznie używany w środowisku wielowątkowym?**  
 A: Tak, pod warunkiem, że każde żądanie tworzy własną instancję `ZipFile` (jak pokazano). Unikaj współdzielenia zmiennych stanu między wątkami.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Obsługa wiadomości archiwum ZIP w Aspose.HTML dla Javy](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Jak utworzyć własny obsługiwacz schematu w Aspose.HTML dla Javy](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Filtr własnego schematu i obsługa wiadomości w Aspose.HTML dla Javy](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

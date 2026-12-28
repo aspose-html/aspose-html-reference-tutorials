@@ -59,10 +59,6 @@ title: Jak extrahovat SVG z HTML – krok za krokem průvodce v Pythonu
 url: /cs/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat SVG z HTML – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli **jak extrahovat SVG** z HTML stránky, aniž byste museli ručně kopírovat značky? Nejste v tom sami. Mnoho vývojářů potřebuje vytáhnout vektorovou grafiku z webových stránek pro opětovné použití v reportech, designových systémech nebo offline dokumentaci. Dobrá zpráva? Několik řádků Pythonu a Aspose.HTML vám umožní celý proces automatizovat – žádné táhnutí‑a‑pustení není potřeba.
@@ -262,7 +258,6 @@ Vyzkoušejte to, upravte logiku pojmenování podle svého asset pipeline a sled
 
 ![příklad extrahování svg](extracted_svgs_demo.png "příklad extrahování svg – vizuální ukázka extrahovaných souborů")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomůže zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -270,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

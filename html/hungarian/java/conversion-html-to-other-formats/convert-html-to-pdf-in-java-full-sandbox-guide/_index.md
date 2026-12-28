@@ -25,10 +25,6 @@ title: HTML konvertálása PDF-be Java-ban – Teljes Sandbox útmutató
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Java-ban – Teljes Sandbox útmutató
 
 Valaha szükséged volt **HTML PDF-re konvertálásra** Java-ban, de nem tudtad, melyik könyvtár biztosítja a megfelelő sebesség‑ és hűségarányt? Nem vagy egyedül. Sok fejlesztő küzd a renderelési sajátosságokkal, DPI beállításokkal és a mindig rejtélyes user‑agent karakterlánccal, amikor **PDF-et generálnak HTML‑ből**.  
@@ -181,8 +177,3 @@ Most egy teljes, termelésre kész példán mentünk végig, amely bemutatja, ho
 Vedd a kódot, igazítsd a útvonalakat, és kezdj el ma saját weboldalakat konvertálni. Több tucat fájlt kell feldolgozni? Csomagold a kódrészletet egy ciklusba, finomhangold a `PdfSaveOptions`‑t, és már van egy skálázható csővezetéked.
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan testreszabtad a user‑agent‑et SEO‑célú PDF generáláshoz. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

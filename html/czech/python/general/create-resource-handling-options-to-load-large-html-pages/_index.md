@@ -34,10 +34,6 @@ title: Vytvořte možnosti správy zdrojů pro načítání velkých HTML strán
 url: /cs/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte možnosti zpracování zdrojů pro načtení velkých HTML stránek
 
 Pokud potřebujete **create resource handling options** pro obrovský HTML soubor, tento průvodce vám přesně ukáže, jak je nastavit a poté **load large HTML page** obsah bezpečně načíst. Velké stránky často obsahují hluboce vnořené skripty, obrázky nebo externí zdroje, které mohou způsobit, že parser bude rekurzivně pokračovat donekonečna. Omezením automatické hloubky načítání udržujete předvídatelné využití paměti a vyhnete se časovým limitům.
@@ -185,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního správce zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vlastní správce zdrojů v Aspose HTML – Průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

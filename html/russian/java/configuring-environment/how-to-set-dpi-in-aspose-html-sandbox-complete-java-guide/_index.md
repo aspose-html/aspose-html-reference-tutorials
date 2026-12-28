@@ -24,10 +24,6 @@ title: Как установить DPI в песочнице Aspose.HTML – П�
 url: /ru/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить DPI в песочнице Aspose.HTML – Полное руководство на Java
 
 Когда‑то задумывались **как установить DPI** при рендеринге веб‑страницы с помощью Aspose.HTML? Вы не одиноки. Во многих тестовых сценариях необходимо, чтобы макет соответствовал определённой плотности экрана — например, готовым к печати PDF‑файлам или скриншотам высокого разрешения. Хорошая новость: песочница Aspose.HTML позволяет управлять DPI, размером области просмотра и даже строкой user‑agent в одном удобном пакете.
@@ -236,8 +232,3 @@ webDoc.waitForLoad();
 - **Подмена User‑Agent** — изучите, как некоторые сайты предоставляют альтернативную разметку в зависимости от строки агента.
 
 Есть вопросы или сложный кейс? Оставьте комментарий, и мы разберёмся вместе. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Come combinare i font programmaticamente in C# – Guida passo passo
 url: /it/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come combinare i font programmaticamente in C#
 
 Ti sei mai chiesto **come combinare i font** in una singola riga di codice C#? Forse stai creando un editor basato sul web, un generatore di PDF o un'interfaccia utente di un gioco, e ti serve del testo che sia sia **grassetto** *e* *corsivo* allo stesso tempo. La buona notizia è che non devi scrivere una dozzina di chiamate separate—basta un piccolo trucco bitwise e sei a posto.
@@ -225,8 +221,3 @@ Abbiamo coperto **come combinare i font** in C# dall'inizio alla fine definire u
 Ora che conosci il trucco, vai avanti e sperimenta—aggiungi sottolineato, barrato, o anche flag personalizzati per ombra o effetti di emboss. Il pattern scala magnificamente, permettendoti di mantenere il codice UI pulito ed espressivo.
 
 Se hai trovato utile questa guida, considera di condividerla con i colleghi o di mettere una stella al repository dove tieni le tue utility grafiche. Buon coding, e possa il tuo testo apparire sempre esattamente come lo immagini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

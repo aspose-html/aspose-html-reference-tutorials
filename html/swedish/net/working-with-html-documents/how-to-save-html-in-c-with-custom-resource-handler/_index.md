@@ -24,10 +24,6 @@ title: Hur man sparar HTML i C# med en anpassad resurs‑hanterare
 url: /sv/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar HTML i C# med en anpassad resurs‑hanterare
 
 Har du någonsin undrat **hur man sparar html** direkt från en sträng utan att först skriva till disk? Du är inte ensam – många utvecklare stöter på detta problem när de måste generera rapporter i farten eller strömma innehåll till en webbläsare. Den goda nyheten är att Aspose.HTML gör hela processen till en barnlek, och du kan dessutom ansluta din egen lagringslogik med en anpassad resurs‑hanterare.
@@ -235,8 +231,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **Kan jag ändra teckenkodningen?**  
   Ja – sätt `saveOptions.Encoding = Encoding.UTF8` (eller någon annan).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

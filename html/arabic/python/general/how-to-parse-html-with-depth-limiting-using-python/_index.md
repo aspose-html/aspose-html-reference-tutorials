@@ -47,10 +47,6 @@ title: كيفية تحليل HTML مع تحديد العمق باستخدام ب
 url: /ar/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل HTML مع تحديد العمق باستخدام Python
 
 إذا كنت بحاجة إلى **how to parse html** من تقرير كبير، فإن الخطوة الأولى هي تحميل مستند HTML مع شبكة أمان توقف التعشيق العميق. يوضح هذا الدرس كيفية تحميل مستند HTML، وتعيين أقصى عمق للمعالجة، و**prevent infinite recursion** عندما تشير الموارد إلى بعضها البعض.
@@ -217,8 +213,3 @@ python parse_report.py
 - [كيفية تحليل HTML في Java – التحميل، الاستعلام وعد العناصر](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [كيفية الاستعلام عن html في Java – تحميل HTML، محدد CSS، واستخراج العناوين](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [كيفية تحرير شجرة مستند HTML في Aspose.HTML لـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

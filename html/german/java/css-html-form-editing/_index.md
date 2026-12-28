@@ -7,10 +7,6 @@ weight: 21
 url: /de/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS- und HTML-Formularbearbeitung mit Aspose.HTML für Java
 
 ## Einführung
@@ -51,12 +47,6 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java CSS aus einer HTML‑Datei ausle
 
 ### [Ermitteln des berechneten Stils in Java – Hintergrundfarbe aus HTML extrahieren](./get-computed-style-java-extract-background-color-from-html/)
 Erfahren Sie, wie Sie mit Aspose.HTML für Java den berechneten Stil eines Elements auslesen und die Hintergrundfarbe aus HTML extrahieren.
-
-
-
-
-
-
 
 ### [Ermitteln des berechneten Stils eines Elements in Java – Vollständige Schritt‑für‑Schritt‑Anleitung](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Lernen Sie, wie Sie mit Aspose.HTML für Java den berechneten CSS‑Stil eines Elements ermitteln und nutzen – ein vollständiger Leitfaden.
@@ -133,10 +123,3 @@ Erfahren Sie, wie Sie mit Aspose.HTML für Java das CSS eines HTML-Elements prog
 
 ### [Wie man CSS liest und die Hintergrundfarbe aus einer HTML‑Datei in Java extrahiert](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Wie man CSS in Java ausliest und die Hintergrundfarbe eines Elements extrahiert. Lernen Sie, eine HTML‑Datei zu parsen, den Stil eines Elements zu erhalten und die Hintergrundfarbe zu lesen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

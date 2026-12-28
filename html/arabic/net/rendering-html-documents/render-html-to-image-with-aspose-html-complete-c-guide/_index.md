@@ -43,10 +43,6 @@ title: تحويل HTML إلى صورة باستخدام Aspose.HTML – دليل
 url: /ar/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة باستخدام Aspose.HTML – دليل C# كامل
 
 هل تساءلت يومًا كيف **تحويل html إلى صورة** مباشرةً من تطبيق .NET؟ لست وحدك—العديد من المطورين يحتاجون إلى طريقة سريعة لتحويل صفحة ويب معقدة إلى PNG أو JPEG للتقارير أو المصغرات أو معاينات البريد الإلكتروني. في هذا الدرس سنستعرض مثالًا كاملاً وقابلًا للتنفيذ لا يقتصر فقط على تحويل HTML إلى صورة بل يوضح أيضًا **كيفية تحويل html إلى pdf**، وضغط الموارد الأصلية، وإضافة بعض النصائح لتحسين الأداء على طول الطريق.
@@ -273,8 +269,3 @@ class ZipResourceHandler : ResourceHandler
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

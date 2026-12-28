@@ -48,10 +48,6 @@ title: Преобразовать Markdown в PDF на Java – Полное р
 url: /ru/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Markdown в PDF на Java – Полное руководство Aspose
 
 Задумывались ли вы когда‑нибудь, как **конвертировать markdown в pdf** без использования сторонних CLI‑инструментов? Вы не одиноки. Многие разработчики хотят превратить README.md или любой другой markdown‑файл в аккуратный PDF, а также архивировать целые веб‑страницы в один файл MHTML. Хорошая новость? Aspose.HTML for Java справляется с обеими задачами всего несколькими строками кода.
@@ -212,8 +208,6 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.converter.MarkdownMhtm
 
 Ниже представлен полный, автономный Java‑программный код, который можно скопировать и вставить в новый Maven‑проект. Он включает импорты, обработку ошибок и комментарии, поясняющие каждую неочевидную строку.
 
-
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
@@ -221,8 +215,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.converter.MarkdownMhtm
 - [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Как конвертировать HTML в PDF Java — Используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как конвертировать HTML в MHTML с Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

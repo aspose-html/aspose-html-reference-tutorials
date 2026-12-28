@@ -23,10 +23,6 @@ title: Cara Meng-zip HTML di C# – Tutorial Penangan Sumber Daya Kustom
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML menjadi ZIP di C# – Tutorial Penangan Sumber Daya Kustom
 
 Pernah bertanya-tanya **bagaimana cara mengompres HTML** langsung dari aplikasi .NET Anda tanpa menyentuh sistem file? Anda tidak sendirian. Banyak pengembang perlu mengemas dokumen HTML bersama dengan sumber dayanya—gambar, CSS, skrip—ke dalam satu file ZIP untuk transportasi atau penyimpanan yang mudah.  
@@ -233,8 +229,3 @@ Anda kini memiliki resep solid **cara mengompres HTML** yang memanfaatkan **cust
 Siap untuk langkah selanjutnya? Cobalah memperluas handler untuk mengompres output lebih jauh dengan `System.IO.Compression.GZipStream`, atau integrasikan ke dalam controller ASP.NET Core yang mengembalikan ZIP langsung ke browser. Langit adalah batasnya, dan kini Anda memiliki fondasi untuk membangunnya.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

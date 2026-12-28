@@ -21,10 +21,6 @@ title: DOCX を PNG/JPG に変換する際にアンチエイリアシングを�
 url: /ja/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を PNG/JPG に変換する際のアンチエイリアシングの有効化方法
 
 変換した DOCX 画像がギザギザではなく鮮明になるように **アンチエイリアシングを有効にする方法** を疑問に思ったことはありませんか？ あなただけではありません。Word 文書を PNG や JPG に変換する際に、線やテキストのエッジがぼやけてしまう壁にぶつかる開発者は多いです。良いニュースは、C# の数行でその粗い出力をピクセル単位で完璧なグラフィックに変えることができ、サードパーティの画像エディタは不要です。
@@ -250,8 +246,3 @@ class Program
 ## 結論
 
 私たちは **how to enable antialiasing** を **DOCX を PNG または JPG に変換** する際にカバーし、正確な手順として **convert docx to png**、**convert docx to jpg** を実行し、さらにカスタム **how to render docx** についても触れました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

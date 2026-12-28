@@ -24,10 +24,6 @@ title: Jak używać getcomputedstyle w Javie – wyodrębnić kolor tła i inne 
 url: /pl/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak używać getcomputedstyle w Javie – wyodrębnianie koloru tła i innych właściwości CSS
 
 Zastanawiałeś się kiedyś **jak używać getcomputedstyle**, aby odczytać dokładne kolory, które przeglądarka nakłada na element? Być może tworzysz zestaw testów regresji wizualnej lub po prostu potrzebujesz pobrać ostateczny rozmiar czcionki do eksportu PDF. Niezależnie od przyczyny, wyzwanie jest takie samo: masz plik HTML i potrzebujesz *obliczonych* stylów CSS, a nie tylko surowych reguł z arkusza stylów.
@@ -278,8 +274,3 @@ Co dalej? Spróbuj rozbudować pomocnik, aby:
 - Integrację z przeglądarką headless w celu pełnej obsługi media‑queries.
 
 Eksperymentuj i daj nam znać
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

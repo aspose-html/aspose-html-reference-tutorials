@@ -51,10 +51,6 @@ title: Hoe antialiasing uitschakelen voor scherpere afbeeldingen – Stapsgewijz
 url: /nl/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing uitschakelen voor scherpere afbeeldingen – Stapsgewijze handleiding
 
 Heb je je ooit afgevraagd **hoe je antialiasing uitschakelt** bij het renderen van HTML naar een afbeelding? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun iconen of schema's onscherp worden omdat de renderer standaard elke rand gladstrijkt. Het goede nieuws? Antialiasing uitschakelen is een één‑regel oplossing, en het verbetert onmiddellijk **de scherpte van de afbeelding** voor die pixel‑perfecte scenario's.
@@ -221,8 +217,3 @@ Als je deze gids nuttig vond, geef dan een duim omhoog, deel hem met een collega
 - [Hoe HTML naar PNG renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 en Canvas rendering met Aspose.HTML voor Java](/html/english/java/html5-canvas-rendering/)
 - [Hoe Aspose.HTML voor Java gebruiken – Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

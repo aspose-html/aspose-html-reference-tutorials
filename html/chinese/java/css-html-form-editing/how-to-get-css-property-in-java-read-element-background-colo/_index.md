@@ -22,10 +22,6 @@ title: 如何在 Java 中获取 CSS 属性 – 读取元素背景颜色
 url: /zh/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取 CSS 属性 – 读取元素背景颜色
 
 是否曾经想过 **如何获取特定元素的 CSS 属性**，在 Java 中解析 HTML 文件时？也许你在构建网页爬虫、PDF 转换器，或只是需要在发布页面前验证样式规则。好消息是，你不必启动浏览器或编写自定义解析器——Aspose.HTML for Java 会为你完成繁重的工作。
@@ -247,8 +243,3 @@ A: Aspose.HTML 已针对速度进行优化，但加载兆字节级别的文档�
 我们已经介绍了 **如何获取特定元素的 CSS 属性**，演示了 **在 Java 中加载 HTML 文档**，展示了 **读取元素背景颜色** 的方法，并且提供了 **以 `rgb` 和十六进制格式提取 background-color** 的完整示例。掌握这些技巧后，你可以自信地检查样式、验证设计实现，或将 CSS 值传递给后续处理管道。
 
 对本例有自己的改动吗？比如想获取段落的 `color` 或按钮的 `border`。欢迎留言，让我们一起讨论。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

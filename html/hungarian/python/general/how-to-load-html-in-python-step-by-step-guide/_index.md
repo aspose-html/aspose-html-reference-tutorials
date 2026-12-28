@@ -50,10 +50,6 @@ title: HTML betöltése Pythonban – Lépésről lépésre útmutató
 url: /hu/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML-t Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan töltsünk be HTML-t** egy Python szkriptbe anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár egy híroldalt kapargatsz, egy helyi jelentést dolgozol fel, vagy csak egy címsort kell kinyerned egy e‑mail sablonból, a HTML betöltésének elsajátítása elengedhetetlen készség minden fejlesztő számára.
@@ -232,8 +228,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

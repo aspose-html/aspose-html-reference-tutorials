@@ -56,10 +56,6 @@ title: Как загрузить HTML‑файл в Python с помощью Asp
 url: /ru/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML‑файл в Python с помощью Aspose.HTML
 
 Если вам нужно **load HTML file python** и работать с его DOM, этот учебник покажет полный рабочий процесс. Вы увидите, как импортировать библиотеку Aspose.HTML, загрузить HTML‑файл, изменить DOM, добавив элементы, и, наконец, **convert HTML to PDF** — все это с понятным, готовым к запуску кодом.
@@ -197,8 +193,3 @@ HTML loaded, element appended, and PDF saved as output.pdf
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

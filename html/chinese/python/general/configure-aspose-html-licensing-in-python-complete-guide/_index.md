@@ -56,10 +56,6 @@ title: 在 Python 中配置 Aspose HTML 许可证 – 完整指南
 url: /zh/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中配置 Aspose HTML 许可证 – 完整指南
 
 是否曾想过如何在运行于 .NET 运行时的 Python 项目中 **配置 Aspose HTML 许可证**？你并不是唯一的遇到此问题的人。许多开发者在第一次进行 PDF 或 HTML 转换时会碰到许可证异常，而一旦知道该去哪里查看，解决办法其实非常简单。
@@ -265,8 +261,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

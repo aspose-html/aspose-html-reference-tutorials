@@ -81,10 +81,6 @@ url: /ko/java/editing-html-documents/apply-external-css-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 생성 및 CSS 추가 - Aspose.HTML for Java
 
 ## 소개
@@ -240,8 +236,3 @@ A: 발생할 수 있는 질문이나 문제에 대해 [Aspose forum](https://for
 - [HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/java/configuring-environment/set-user-style-sheet/)
 - [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 적용](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSS 편집 방법 – Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

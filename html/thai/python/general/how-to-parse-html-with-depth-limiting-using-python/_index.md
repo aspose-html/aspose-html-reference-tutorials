@@ -46,10 +46,6 @@ title: วิธีพาร์ส HTML ด้วยการจำกัดค�
 url: /th/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแยกวิเคราะห์ HTML พร้อมการจำกัดความลึกโดยใช้ Python
 
 หากคุณต้องการ **วิธีการแยกวิเคราะห์ html** จากรายงานขนาดใหญ่ ขั้นตอนแรกคือการโหลดเอกสาร HTML ด้วยเครือข่ายความปลอดภัยที่หยุดการซ้อนลึกมากเกินไป บทเรียนนี้จะแสดงวิธีการโหลดเอกสาร HTML ตั้งค่าความลึกสูงสุดที่จัดการได้ และ **ป้องกันการทำซ้ำอย่างไม่มีที่สิ้นสุด** เมื่อทรัพยากรอ้างอิงถึงกันและกัน
@@ -218,8 +214,3 @@ python parse_report.py
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

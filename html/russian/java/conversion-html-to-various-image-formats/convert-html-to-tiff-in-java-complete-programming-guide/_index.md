@@ -30,10 +30,6 @@ title: Конвертировать HTML в TIFF в Java – Полное ру�
 url: /ru/java/conversion-html-to-various-image-formats/convert-html-to-tiff-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в TIFF на Java – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **преобразовать HTML в TIFF**, но вы не были уверены, какая библиотека обеспечит профессиональный результат? Вы не одиноки. Во многих корпоративных конвейерах — например, генерация счетов или архивирование веб‑страниц — получение чёткого TIFF с разрешением 300 DPI является обязательным.  
@@ -180,8 +176,3 @@ The following tutorials cover closely related topics that build on the technique
 - [svg to png java – Преобразование SVG в изображение с помощью Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

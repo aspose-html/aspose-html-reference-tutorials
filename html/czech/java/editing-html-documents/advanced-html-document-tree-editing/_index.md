@@ -70,10 +70,6 @@ url: /cs/java/editing-html-documents/advanced-html-document-tree-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PDF z HTML pomocí Aspose.HTML pro Java
 
 ## Úvod
@@ -240,11 +236,3 @@ Nyní máte kompletní end‑to‑end workflow pro **generování PDF z HTML** p
 - [Převod HTML do PDF Java – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Vytvoření PDF z HTML – Nastavení uživatelského stylového listu v Aspose.HTML pro Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/java/editing-html-documents/edit-html-document-tree/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

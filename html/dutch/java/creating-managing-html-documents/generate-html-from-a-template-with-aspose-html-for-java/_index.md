@@ -36,10 +36,6 @@ title: HTML genereren vanuit een sjabloon met Aspose.HTML voor Java
 url: /nl/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer HTML vanuit een sjabloon met Aspose.HTML voor Java
 
 Als je **HTML vanuit een sjabloon** moet genereren in een Java‑applicatie, laat deze gids je precies zien hoe je dat doet. Je ziet hoe je **sjabloon naar HTML converteert** door XML‑ of JSON‑gegevens te laden, de placeholders te vullen en het uiteindelijke bestand op te slaan — allemaal met Aspose.HTML voor Java.
@@ -262,8 +258,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Genereer nieuwe HTML‑documenten met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

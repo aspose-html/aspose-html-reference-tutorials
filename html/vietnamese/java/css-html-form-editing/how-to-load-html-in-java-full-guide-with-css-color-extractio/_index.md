@@ -23,10 +23,6 @@ title: Cách tải HTML trong Java – Hướng dẫn chi tiết kèm trích xu�
 url: /vi/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML trong Java – Hướng dẫn đầy đủ với việc trích xuất màu CSS
 
 Bạn đã bao giờ tự hỏi **how to load html** trong một ứng dụng Java và sau đó lấy ra một kiểu như màu văn bản chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đọc một tệp HTML, duyệt DOM, và hỏi “màu tôi thực sự đang thấy là gì?” mà không mở trình duyệt.  
@@ -183,8 +179,3 @@ Bây giờ bạn đã thành thạo việc tải HTML và đọc giá trị CSS,
 Hãy thoải mái thử nghiệm – API đủ linh hoạt cho hầu hết mọi nhiệm vụ phân tích tĩnh mà bạn có thể tưởng tượng.
 
 **Có câu hỏi hoặc trường hợp sử dụng thú vị?** Hãy để lại bình luận bên dưới hoặc mở một issue trên repo GitHub nơi bạn lưu các đoạn mã. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

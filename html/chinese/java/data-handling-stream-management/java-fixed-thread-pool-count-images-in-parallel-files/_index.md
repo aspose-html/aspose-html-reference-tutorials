@@ -20,13 +20,6 @@ title: Java 固定线程池：并行文件中的图像计数
 url: /zh/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – 并行图像计数教程
 
 有没有想过如何 **java fixed thread pool** 地遍历数十个 HTML 文件并快速统计图像数量？也许你曾盯着一堆页面目录，心想“我需要知道每个文件里有多少 `<img>` 标签”，却发现单线程循环会耗费太久。
@@ -250,8 +243,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 动手试一试，调节线程数，甚至可以把结果导出为 CSV。只要把坚实的并发基础与 Aspose.HTML 这类便利库结合起来，可能性无限。祝编码愉快！
 
 ![java fixed thread pool diagram](image.png){alt="java 固定线程池示意图"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

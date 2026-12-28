@@ -31,10 +31,6 @@ title: Get Computed Style Java – Complete gids voor CSS‑extractie
 url: /nl/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java Opvragen – Complete Gids voor CSS Extractie
 
 Heb je ooit **computed style java** voor een element moeten ophalen, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars lopen vaak tegen een muur aan wanneer ze proberen de uiteindelijke pixelwaarden van een live HTML‑pagina met Java te halen.  
@@ -217,17 +213,10 @@ Als je deze gids nuttig vond, deel hem dan, laat een reactie achter, of verken d
 
 ![Screenshot of console output showing get computed style java results](images/computed-style-output.png "get computed style java output")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

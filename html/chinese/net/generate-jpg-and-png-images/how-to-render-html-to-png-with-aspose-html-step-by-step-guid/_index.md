@@ -22,10 +22,6 @@ title: 使用 Aspose.Html 将 HTML 渲染为 PNG – 步骤指南
 url: /zh/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Html 将 HTML 渲染为 PNG – 步骤指南
 
 是否曾想过 **如何将 HTML 渲染** 成位图文件？在本指南中，我们将展示如何使用 Aspose.Html for .NET 将 **HTML 渲染** 为 PNG。无论您是在构建报表服务、为电子邮件生成缩略图，还是仅仅需要快速预览代码片段，将 HTML 转换为图像都是一个实用技巧。
@@ -216,8 +212,3 @@ class Program
 接下来可以尝试将 PNG 格式换成 JPEG（若文件大小是关键），或使用更高 DPI 设置以获得打印质量输出，甚至将生成的 PNG 传入 PDF 生成器，实现完整文档工作流。API 足够灵活，能够适配所有这些场景。
 
 如果遇到任何问题——比如缺少字体或布局异常——欢迎在下方留言。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

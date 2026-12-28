@@ -68,10 +68,6 @@ title: Μετατροπή εγγράφου Word σε PDF – Οδηγός σαφ
 url: /el/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εγγράφου Word σε PDF – Οδηγός Καθαρού Κειμένου (C#)
 
 Έχετε ποτέ χρειαστεί να **convert Word document to PDF** και αναρωτηθήκατε γιατί το κείμενο που προκύπτει φαίνεται λίγο θολό; Δεν είστε μόνοι. Σε πολλά έργα το PDF φαίνεται καλό στην οθόνη αλλά χάνει την ευκρίνεια σε οθόνες υψηλής ανάλυσης (high‑DPI) ή όταν εκτυπώνεται. Τα καλά νέα; Μια μικρή ρύθμιση στις επιλογές απόδοσης μπορεί να βελτιώσει δραστικά την ευκρίνεια του κειμένου στο PDF.
@@ -242,8 +238,3 @@ namespace WordToPdfClearText
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

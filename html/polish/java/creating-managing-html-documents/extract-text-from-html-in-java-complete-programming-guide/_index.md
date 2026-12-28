@@ -21,10 +21,6 @@ title: Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik programisty
 url: /pl/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z HTML**, ale nie wiedziałeś, która biblioteka da czysty, niezawodny wynik? Nie jesteś sam — większość programistów Javy zaczyna od wyszukiwania „extract text from html” i kończy na walce z kruchymi wyrażeniami regularnymi lub ciężkimi przeglądarkami.  
@@ -219,8 +215,3 @@ To podstawowe rozwiązanie w około 40 linijkach kodu.
 Wyodrębnianie tekstu z HTML nie musi być uciążliwe. Dzięki **loading the HTML document Java** z Aspose.HTML i wykorzystaniu XPath otrzymujesz zwięzłe, łatwe w utrzymaniu rozwiązanie, które skaluje się od małego fragmentu po ekstrakcję danych na poziomie przedsiębiorstwa. Wypróbuj, dopasuj XPath do własnego markupu i zobacz, jak szybko zamienisz nieuporządkowane strony internetowe w czyste, użyteczne dane.
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

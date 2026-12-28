@@ -51,10 +51,6 @@ title: Cách giới hạn tài nguyên lồng nhau trong Aspose.HTML cho Python
 url: /vi/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên lồng nhau trong Aspose.HTML cho Python
 
 Nếu bạn cần **giới hạn tài nguyên lồng nhau** khi tải một tài liệu HTML bằng Aspose.HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Kiểm soát độ sâu xử lý tài nguyên cũng **ngăn ngừa vòng lặp vô hạn** khi một trang tham chiếu tới chính nó qua CSS, script hoặc hình ảnh.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

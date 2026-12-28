@@ -41,10 +41,6 @@ url: /vi/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa CSS: Chỉnh sửa CSS bên ngoài nâng cao với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -181,11 +177,3 @@ Bây giờ bạn đã có một ví dụ hoàn chỉnh, từ đầu đến cuố
 - [Add CSS to HTML Documents with Aspose.HTML for Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Advanced CSS Extension Techniques with Aspose.HTML for Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

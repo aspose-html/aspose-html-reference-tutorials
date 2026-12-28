@@ -22,10 +22,6 @@ title: Chuyển Đổi Tài Liệu Sang PNG – Hướng Dẫn C# Đầy Đủ
 url: /vi/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Tài Liệu Sang PNG – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ cần **chuyển đổi tài liệu sang PNG** nhưng không chắc các thiết lập nào sẽ cho ra hình ảnh sắc nét, kích thước đúng? Bạn không phải là người duy nhất. Trong nhiều dự án—báo cáo, ảnh thu nhỏ, hoặc preview trên web—việc có được kích thước và chất lượng ảnh phù hợp là rất quan trọng, và đoạn mã dưới đây cho thấy cách thực hiện chính xác.
@@ -241,8 +237,3 @@ Một loạt file PNG có tên `output_page_1.png`, `output_page_2.png`, … m�
 Bây giờ bạn đã biết cách **convert document to PNG** trong C# đồng thời **set image dimensions**, **adjust image quality**, và **save rendered image** một cách hiệu quả. Dù bạn đang tạo một thumbnail duy nhất hay một bộ sưu tập đầy đủ trang, mẫu được trình bày ở đây cho phép bạn kiểm soát hoàn toàn đầu ra.
 
 Bước tiếp theo? Hãy thử thay đổi `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

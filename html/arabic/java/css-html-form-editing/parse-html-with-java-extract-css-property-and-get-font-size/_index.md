@@ -22,10 +22,6 @@ title: 'تحليل HTML باستخدام Java: استخراج خاصية CSS و�
 url: /ar/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل HTML باستخدام Java – دليل شامل لاستخراج خاصية CSS والحصول على حجم الخط
 
 هل تساءلت يومًا كيف **parse HTML with Java** وتستخرج التنسيق الدقيق لعنصر؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى قراءة لون الفقرة أو حجم الخط مباشرةً من العلامات، خاصةً عندما تستخدم الصفحة أوراق أنماط خارجية أو قواعد مضمنة.
@@ -260,8 +256,3 @@ Paragraph font‑size: 18px
 ## الخلاصة
 
 لقد استعرضنا مثالًا كاملًا وقابلًا للتنفيذ يوضح كيفية **parse HTML with Java**،
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

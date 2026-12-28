@@ -50,10 +50,6 @@ title: เรียกใช้ JavaScript ใน Java – คู่มือฉ
 url: /th/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดำเนินการ JavaScript ใน Java – คู่มือฉบับสมบูรณ์สำหรับการเรียกใช้ JS จาก Java
 
 การรัน JavaScript ฝั่งไคลเอนต์ภายในแอปพลิเคชัน Java เคยรู้สึกเหมือนการเดินบนเชือกเส้นแคบ: สคริปต์ที่ทำงานผิดพลาดหนึ่งตัวอาจทำให้ JVM ค้างหรือเปิดช่องโหว่ด้านความปลอดภัยได้ ด้วย sandbox ของ Aspose.HTML คุณจะได้สภาพแวดล้อมที่จำกัดเวลาในการทำงาน, การใช้หน่วยความจำ, และการเข้าถึงระบบไฟล์ ในบทเรียนนี้คุณจะได้เรียนรู้วิธี **โหลดไฟล์ HTML ใน Java**, อย่างปลอดภัย **เรียกใช้ JavaScript จาก Java**, และดึงผลลัพธ์ออกมา — ทั้งหมดนี้โดยคงความเสถียรและความปลอดภัยของเซิร์ฟเวอร์ของคุณไว้
@@ -267,10 +263,3 @@ function add(a, b) { return a + b; }
 - [Create Aspose Html Sandbox Complete Java Guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How To Enable Javascript In Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

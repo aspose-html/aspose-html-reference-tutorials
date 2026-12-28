@@ -56,10 +56,6 @@ title: บันทึก HTML เป็น ZIP ด้วย Aspose.HTML ใน 
 url: /th/net/html-extensions-and-conversions/save-html-as-zip-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ด้วย Aspose.HTML ใน C#
 
 หากคุณต้องการ **บันทึก HTML เป็น ZIP** เพื่อการแจกจ่ายแบบออฟไลน์หรือการเก็บถาวร คู่มือนี้จะแสดงวิธีทำด้วย Aspose.HTML สำหรับ .NET คุณจะได้เรียนรู้การ **แปลง HTML เป็น ZIP**, การใช้ **custom resource handler**, และ **export HTML to ZIP** โดยไม่ต้องเขียนไฟล์ชั่วคราวลงดิสก์
@@ -264,8 +260,3 @@ class Program
 - [Custom Resource Handler ใน C# – บทแนะนำแปลง HTML เป็น ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [วิธีบีบอัด HTML ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [บันทึก HTML เป็น ZIP – บทแนะนำ C# ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Desactivar imágenes externas al renderizar una página web a PNG en Java
 url: /es/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desactivar imágenes externas al renderizar una página web a PNG en Java
 
 ¿Alguna vez necesitaste **desactivar imágenes externas** al renderizar una página web a PNG en Java? Tal vez estés construyendo un servicio de miniaturas que debe permanecer aislado de Internet público, o simplemente quieras garantizar que no se filtren imágenes de terceros durante la conversión. De cualquier manera, has llegado al lugar correcto.
@@ -262,8 +258,3 @@ Ahora dispones de una receta sólida, de extremo a extremo, para **desactivar im
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

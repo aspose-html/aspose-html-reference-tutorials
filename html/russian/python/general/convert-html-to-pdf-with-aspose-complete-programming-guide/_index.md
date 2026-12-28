@@ -54,10 +54,6 @@ title: Преобразование HTML в PDF с помощью Aspose – П
 url: /ru/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF с Aspose – Полное руководство по программированию
 
 Когда‑нибудь задумывались, как **convert HTML to PDF** без потери изображений, встроенных в страницу? Вы не одиноки. Будь то создание инструмента отчётности, генератора счетов или просто надёжный способ архивировать веб‑контент, возможность превратить HTML в чёткий PDF, извлекая каждое изображение, — реальная задача, с которой сталкиваются многие разработчики.
@@ -297,14 +293,8 @@ du -sh YOUR_DIRECTORY/images
 
 ![Пример преобразования HTML в PDF](/images/convert-html-to-pdf.png "Convert HTML to PDF using Aspose")
 
-
 ## Связанные руководства
 
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

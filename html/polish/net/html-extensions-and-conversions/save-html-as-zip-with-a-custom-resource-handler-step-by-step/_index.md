@@ -25,10 +25,6 @@ title: zapisz HTML jako ZIP z niestandardowym obsługiwaczem zasobów – przewo
 url: /pl/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz html jako zip – Pełny poradnik
 
 Kiedykolwiek potrzebowałeś **zapisz html jako zip**, aby móc wysłać całą stronę wraz z obrazami, CSS i skryptami w jednym porządnym pakiecie? Być może tworzysz crawler, który archiwizuje artykuły, albo po prostu chcesz szybki przycisk „pobierz html jako zip” dla swoich użytkowników. Tak czy inaczej, prawdopodobnie zastanawiasz się, jak to zrobić bez pisania milionów linii kodu obsługującego I/O plików.
@@ -234,8 +230,3 @@ Masz teraz solidny, gotowy do produkcji sposób na **zapisz html jako zip** przy
 *Tekst alternatywny obrazu:* **diagram przepływu zapisywania html jako zip**
 
 Jeśli ten poradnik okazał się pomocny, zostaw komentarz, podziel się nim z kolegą lub oznacz gwiazdką repozytorium, w którym trzymasz swoje skrypty. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

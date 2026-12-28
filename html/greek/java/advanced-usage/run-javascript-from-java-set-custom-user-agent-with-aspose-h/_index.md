@@ -24,10 +24,6 @@ title: Εκτέλεση JavaScript από Java – Ορισμός προσαρμ
 url: /el/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση JavaScript από Java – Ορισμός προσαρμοσμένου User-Agent με Aspose.HTML
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε JavaScript από Java** προσποιούμενοι ότι είστε ένας πραγματικός περιηγητής; Ίσως να κάνετε scraping σε έναν ιστότοπο που μπλοκάρει άγνωστους agents, ή απλώς θέλετε να δοκιμάσετε ένα script χωρίς να ανοίξετε το Chrome. Σε αυτό το tutorial θα σας δείξουμε ακριβώς πώς να το κάνετε, και επίσης θα καλύψουμε **πώς να ορίσετε το user-agent** ώστε ο απομακρυσμένος διακομιστής να πιστεύει ότι αλληλεπιδρά με έναν κανονικό desktop περιηγητή.
@@ -256,8 +252,3 @@ public class JsEngineFullDemo {
 ## ## Συμπέρασμα
 
 Διασχίσαμε ένα πλήρες, εκτελέσιμο παράδειγμα που σας δείχνει πώς να **εκτελέσετε JavaScript από Java**, να ορίσετε έναν προσαρμοσμένο user‑agent, και πλήρως να **ρυθμίσετε τις ρυθμίσεις του παραθύρου** για να **προσομοιώσετε τη συμπεριφορά του browser java**. Η προσέγγιση είναι ελαφριά
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

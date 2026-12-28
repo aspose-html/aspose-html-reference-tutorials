@@ -33,10 +33,6 @@ title: Λήψη Φόντου CSS σε Java – Πλήρης Οδηγός Aspose.
 url: /el/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση CSS Background σε Java – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε ποτέ χρειαστεί να **get CSS background** ενός στοιχείου ενώ επεξεργάζεστε HTML στην πλευρά του διακομιστή; Ίσως δημιουργείτε έναν δημιουργό PDF, έναν web‑scraper, ή απλώς θέλετε να επαληθεύσετε το στυλ. Στη Java, η βιβλιοθήκη Aspose.HTML κάνει αυτό εύκολο. Σε αυτό το tutorial θα **load HTML document Java**, εξάγουμε το υπολογισμένο στυλ, και **retrieve background color** καθώς και **retrieve font size**—όλα σε λίγες γραμμές.
@@ -247,8 +243,3 @@ Font size (computed): 18px
 - [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα στο Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να Επεξεργαστείτε CSS - Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Δημιουργία html document java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

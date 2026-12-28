@@ -64,10 +64,6 @@ title: Verkrijg berekende stijl in Java – Debug CSS Grid met Aspose.HTML
 url: /nl/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style in Java – Debug CSS Grid met Aspose.HTML
 
 Heb je ooit de **get computed style** van een CSS Grid‑element nodig gehad terwijl je een lay‑out debugt? Het is een veelvoorkomend pijnpunt—vooral wanneer de dev‑tools van de browser niet voldoende zijn voor geautomatiseerde controles. In deze tutorial lopen we stap voor stap door het laden van een HTML‑document, het ophalen van een element op basis van zijn ID, en uiteindelijk het weergeven van de rasterlijnen, gaten en posities direct in je console.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hoe CSS te bewerken – Geavanceerde externe CSS‑bewerking met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

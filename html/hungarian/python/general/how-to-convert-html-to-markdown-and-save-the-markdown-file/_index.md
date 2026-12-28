@@ -49,10 +49,6 @@ title: Hogyan konvertáljuk a HTML-t Markdown-re, és mentsük el a Markdown fá
 url: /hu/python/general/how-to-convert-html-to-markdown-and-save-the-markdown-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a HTML-t Markdown-re és mentsük el a Markdown fájlt
 
 Ha **HTML‑t szeretnél Markdown‑re konvertálni**, ez az útmutató bemutatja, hogyan teheted ezt egy tömör Python‑szkripttel. Megtanulod, hogyan **mentsd el a Markdown fájlt**, és hogyan **exportáld a HTML‑t Markdown‑ként** egyetlen automatizált lépésben.
@@ -190,17 +186,10 @@ Ezután fedezd fel a kapcsolódó témákat, például a **több HTML‑fájl k�
 
 ---
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [HTML konvertálása Markdown‑re Aspose.HTML‑ben Java‑hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown‑re .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown konvertálása HTML‑re – Java útmutató PDF‑kimenettel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

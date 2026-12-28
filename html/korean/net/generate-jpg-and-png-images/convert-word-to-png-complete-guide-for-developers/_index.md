@@ -22,10 +22,6 @@ title: Word를 PNG로 변환 – 개발자를 위한 완전 가이드
 url: /ko/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word를 PNG로 변환 – 개발자를 위한 완전 가이드
 
 Word를 **PNG로 변환**해야 할 때가 있었지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 문서 미리보기 기능을 만들 때 이 문제에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드만으로 `.docx`를 바로 비트맵으로 렌더링하고, 크기를 제어하며, 부드러운 마무리를 위해 안티앨리어싱을 켤 수 있다는 것입니다.
@@ -177,8 +173,3 @@ renderOptions.BackgroundColor = System.Drawing.Color.Transparent;
 다양한 너비, 높이 및 안티앨리어싱 설정을 실험해 보면서 애플리케이션에 가장 적합한 조합을 찾아보세요. 문제가 발생하면 Aspose.Words 문서가 좋은 참고 자료가 되지만, 위 코드는 대부분의 시나리오에서 바로 작동합니다.
 
 코딩을 즐기시고, Word 파일을 선명한 PNG로 변환하는 재미를 느껴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

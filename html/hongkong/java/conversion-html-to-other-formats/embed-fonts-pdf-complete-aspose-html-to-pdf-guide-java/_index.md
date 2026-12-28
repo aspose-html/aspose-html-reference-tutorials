@@ -23,10 +23,6 @@ title: 嵌入字體 PDF – 完整 Aspose HTML 轉 PDF 指南（Java）
 url: /zh-hant/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – 完整 Aspose HTML to PDF 指南 (Java)
 
 有沒有曾經需要 **embed fonts pdf**，讓你的文件在每個裝置上看起來完全相同？你並不是唯一遇到這個問題的人。無論是寄送法律合約、保存設計密集的電子報，或是長期保存報告，缺少字型都是一場噩夢。  
@@ -250,8 +246,3 @@ A: Aspose.HTML for Java 主要針對桌面環境；在 Android 上需使用 .NET
 試試看、調整合規等級，或將此片段整合至更大的文件產生服務中。掌握字型嵌入與 PDF 輸出控制後，您可以盡情發揮。  
 
 有任何問題或有趣的使用案例嗎？在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

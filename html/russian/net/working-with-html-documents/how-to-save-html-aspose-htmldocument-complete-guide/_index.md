@@ -23,10 +23,6 @@ title: Как сохранить HTML – Полное руководство п
 url: /ru/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML – Полное руководство по Aspose HTMLDocument
 
 Когда‑нибудь задавались вопросом **how to save html** с живого сайта без ручного получения исходного кода? Вы не одиноки — разработчикам часто нужно архивировать страницу, вставлять её в письмо или передавать в другой сервис. В этом руководстве мы пройдем чистое, сквозное решение, которое **loads html from url**, использует **custom resource handler** и в конце **captures webpage assets** в поток памяти.
@@ -305,8 +301,3 @@ class Program
 ## Заключение
 
 Теперь у вас есть надёжный, готовый к продакшн шаблон для **how to save** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

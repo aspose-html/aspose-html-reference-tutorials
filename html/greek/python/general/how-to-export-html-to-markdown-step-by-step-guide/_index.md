@@ -66,10 +66,6 @@ title: Πώς να εξάγετε HTML σε Markdown – Οδηγός βήμα�
 url: /el/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε HTML σε Markdown – Πλήρης Εγχειρίδιο Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε html** σε ένα καθαρό, ευανάγνωστο αρχείο Markdown; Ίσως έχετε έναν παλιό ιστότοπο γεμάτο ετικέτες `<a>` και μπλοκ παραγράφων, και χρειάζεται να μεταφέρετε αυτό το περιεχόμενο σε έναν static‑site generator. Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ίδιο εμπόδιο όταν μεταφέρουν περιεχόμενο.
@@ -261,8 +257,3 @@ A: Όχι. Τα inline styles αφαιρούνται επειδή το Markdown 
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

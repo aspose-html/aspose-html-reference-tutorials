@@ -22,10 +22,6 @@ title: วิธีโหลด HTML ใน Java – คู่มือขั้
 url: /th/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด HTML ใน Java – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **วิธีโหลด HTML** ในแอปพลิเคชัน Java โดยไม่ต้องบิดหัวไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้องอ่านหน้าเว็บแบบคงที่ ดึงลิงก์บางส่วน หรือ นับจำนวนรูปภาพที่มีอยู่ ข่าวดีคือ ด้วย Aspose.HTML คุณสามารถทำทั้งหมดนี้และมากกว่านั้นได้ในไม่กี่บรรทัดโค้ด
@@ -198,8 +194,3 @@ Serialized HTML size: 45231
 พร้อมก้าวต่อไปหรือยัง? ลองเพิ่มฟังก์ชันที่เขียนทับแอตทริบิวต์ `src` ทุกตัวให้ชี้ไปยัง CDN, หรือสร้างตัวสร้าง site‑map ขนาดเล็กที่เดินทางผ่าน DOM แบบ depth‑first ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณเชี่ยวชาญพื้นฐานแล้ว
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมแชร์, แสดงความคิดเห็นพร้อมกรณีการใช้งานของคุณ, หรือสำรวจฟีเจอร์การจัดการ HTML ของ Aspose อื่น ๆ เช่น การแปลงเป็น PDF หรือการสร้างภาพหน้าจอ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

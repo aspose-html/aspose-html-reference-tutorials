@@ -68,10 +68,6 @@ title: Учебник по лицензии Aspose HTML – активация A
 url: /ru/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по лицензированию Aspose HTML – Активация Aspose.HTML в Python
 
 Когда‑нибудь задумывались, как запустить **aspose html license tutorial** без лишних нервов? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно зарегистрировать лицензию Aspose.HTML в проекте на Python, а сообщения об ошибках могут быть совершенно непонятными.
@@ -260,8 +256,3 @@ License loaded successfully – Aspose.HTML is ready.
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

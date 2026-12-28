@@ -35,10 +35,6 @@ title: Aspose.HTML का उपयोग करके C# में HTML को 
 url: /hi/net/html-extensions-and-conversions/how-to-save-html-as-zip-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML का उपयोग करके C# में HTML को zip के रूप में कैसे सहेजें
 
 यदि आपको ऑफ़लाइन वितरण या अभिलेखीयकरण के लिए **HTML को zip के रूप में सहेजने** की आवश्यकता है, तो यह गाइड Aspose.HTML for .NET के साथ एक पूर्ण समाधान दिखाता है। आप **HTML से zip जनरेट करना** और **HTML को zip आर्काइव में निर्यात करना** सीखेंगे, बिना डिस्क पर अस्थायी फ़ाइलें लिखे।
@@ -240,7 +236,6 @@ public override Stream HandleResource(ResourceInfo info)
 
 ![HTML स्ट्रिंग → Document → ResourceHandler → HtmlSaveOptions → ZIP आर्काइव के प्रवाह को दर्शाने वाला आरेख](save-html-as-zip-workflow.png)
 
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -248,8 +243,3 @@ public override Stream HandleResource(ResourceInfo info)
 - [Aspose.HTML में हैंडलर का उपयोग कैसे करें – HTML लोड करें, ZIP के रूप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [C# में HTML को ZIP करें – Aspose.HTML के साथ वेबपेज को ZIP में निर्यात करें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
 - [C# में HTML सहेजें – कस्टम रिसोर्स हैंडलर्स और ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

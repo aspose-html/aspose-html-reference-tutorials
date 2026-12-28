@@ -48,10 +48,6 @@ title: 如何在 Python 中应用 Aspose 许可证 – 完整的逐步指南
 url: /zh/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中应用 Aspose 许可证 – 完整分步指南
 
 有没有想过 **如何在 Python 项目中应用 Aspose 许可证** 而不抓狂？你并不是唯一的。许多开发者在第一次调用 Aspose API 时遇到许可证异常，知道正确步骤后，解决办法出奇地简单。
@@ -261,8 +257,3 @@ if __name__ == "__main__":
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

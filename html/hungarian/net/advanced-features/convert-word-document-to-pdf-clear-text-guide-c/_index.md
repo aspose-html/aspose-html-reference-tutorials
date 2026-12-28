@@ -68,10 +68,6 @@ title: Word dokumentum PDF-re konvertálása – Áttekinthető szöveges útmut
 url: /hu/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum PDF‑re konvertálása – Tiszta szöveges útmutató (C#)
 
 Valaha szükséged volt **convert Word document to PDF**-re, és azon tűnődtél, miért néz ki néha kissé elmosódottan a szöveg? Nem vagy egyedül. Sok projektben a PDF jól néz ki a képernyőn, de elveszíti az élességét a nagy felbontású (high‑DPI) monitorokon vagy nyomtatáskor. A jó hír? Egy apró beállítás a renderelési opciókban drámaian javíthatja a PDF szövegélességét.
@@ -242,8 +238,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML használatával](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

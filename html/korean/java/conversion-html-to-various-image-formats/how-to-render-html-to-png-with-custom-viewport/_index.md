@@ -23,10 +23,6 @@ title: 커스텀 뷰포트를 사용하여 HTML을 PNG로 렌더링하는 방법
 url: /ko/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 커스텀 뷰포트를 사용해 html을 PNG로 렌더링하는 방법
 
 모바일 퍼스트 디자인을 위한 픽셀 완벽 PNG를 얻기 위해 **html을 렌더링하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 자동화된 시각적 회귀 테스트를 구축하거나, CMS용 썸네일을 생성하거나, 반응형 페이지의 빠른 스냅샷이 필요할 때, 실시간으로 **html을 png로 변환하는** 기능은 실제 생산성을 크게 높여줍니다.
@@ -151,8 +147,3 @@ URL 대신 미리 로드된 HTML 문자열을 `HTMLDocument`에 전달하거나,
 다음 도전에 준비되셨나요? PNG 대신 PDF를 렌더링해 보거나, CSS 미디어 쿼리를 실험해 세로와 가로 두 방향을 모두 캡처해 보세요. 동일한 샌드박스 메커니즘이 적용되므로 이미지 생성 작업 전체에 이미 준비된 상태입니다.
 
 문제가 발생하면 최신 Aspose.HTML JAR를 사용하고 있는지, Java 런타임이 라이브러리 요구사항에 맞는지 다시 확인하세요. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

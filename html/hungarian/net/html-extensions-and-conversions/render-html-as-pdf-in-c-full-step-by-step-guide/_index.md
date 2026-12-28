@@ -52,10 +52,6 @@ title: HTML PDF‑ként renderelése C#‑ban – Teljes lépésről‑lépésre
 url: /hu/net/html-extensions-and-conversions/render-html-as-pdf-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF‑ként renderelése C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **HTML PDF‑ként renderelésére**, de nem tudtad, melyik könyvtárat válaszd egy .NET projekthez? Nem vagy egyedül. Sok üzleti alkalmazásban előfordul, hogy **HTML‑t PDF‑re konvertálni C#‑ban** kell számlákhoz, jelentésekhez vagy marketing anyagokhoz – lényegében bármikor, amikor egy weboldal nyomtatható változatát szeretnéd.
@@ -302,8 +298,3 @@ Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és közösen mego
 - [HTML PDF‑re konvertálása .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTML PDF‑re konvertálása az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

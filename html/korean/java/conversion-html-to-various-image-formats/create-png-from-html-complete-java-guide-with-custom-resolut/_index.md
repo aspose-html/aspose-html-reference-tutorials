@@ -45,10 +45,6 @@ title: HTML에서 PNG 만들기 – 맞춤 해상도를 포함한 완전한 Java
 url: /ko/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PNG 만들기 – 사용자 지정 해상도를 지원하는 완전한 Java 가이드
 
 HTML을 **PNG로 만들**고 싶지만 어느 라이브러리가 픽셀 단위까지 정확하게 변환해줄지 몰라 고민한 적 있나요? 혼자가 아닙니다. 제품 썸네일, 이메일 미리보기, 인쇄용 그래픽 등 웹 페이지를 고해상도 PNG로 변환하는 요구는 매우 흔합니다.  
@@ -244,7 +240,6 @@ Java 로 **HTML에서 PNG를 만들**는 데 필요한 모든 과정을 살펴�
 
 ![Diagram showing HTML input → Aspose rendering engine → PNG output (300 DPI)](image-placeholder.png "Create PNG from HTML workflow – high‑resolution conversion")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
@@ -252,8 +247,3 @@ Java 로 **HTML에서 PNG를 만들**는 데 필요한 모든 과정을 살펴�
 - [HTML to PNG Java - Aspose.HTML 로 HTML을 PNG 로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML Message Handlers 로 Java 에서 HTML을 PNG 로 변환](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Aspose.HTML for Java 로 SVG 를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

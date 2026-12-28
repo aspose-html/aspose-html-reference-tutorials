@@ -22,10 +22,6 @@ title: تحويل HTML إلى PDF في جافا – ضبط حجم الصفحة �
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في Java – تعيين حجم الصفحة والهوامش
 
 هل تحتاج إلى **تحويل HTML إلى PDF في Java**؟ هل تواجه صعوبة في **تعيين حجم صفحة PDF** أو **إضافة هوامش PDF**؟ لست وحدك. في العديد من المشاريع يجب أن يتطابق PDF النهائي مع هوية الشركة، وهذا يعني أبعاد صفحة دقيقة وهوامش مرتبة.  
@@ -186,8 +182,3 @@ Aspose.HTML يتيح لك حقن قطع HTML تعمل كرؤوس أو تذييل
 ## نصائح لكود جاهز للإنتاج
 
 - **رخصة المكتبة** – النسخة المجانية
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: استخراج عناصر HTML في جافا – دليل كامل
 url: /ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج عناصر HTML في جافا – دليل كامل
 
 هل تساءلت يومًا **كيف تستخرج عناصر html** من برنامج جافا دون أن تشد شعر رأسك؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى سحب البيانات من كتالوج ثابت أو استخراج صفحة بسيطة، وتبدو حيل DOM المعتادة غير مريحة.  
@@ -239,8 +235,3 @@ Product‑featured divs: 2
 **آخر تحديث:** 2026-04-23  
 **تم الاختبار مع:** Aspose.HTML for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

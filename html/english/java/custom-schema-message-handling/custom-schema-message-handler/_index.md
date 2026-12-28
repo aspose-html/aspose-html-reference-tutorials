@@ -33,10 +33,6 @@ schemas:
     answer: You can access support by visiting the Aspose forum for HTML [here](https://forum.aspose.com/c/html/29).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create custom schema handler with Aspose.HTML for Java
 
 ## Introduction
@@ -179,11 +175,3 @@ A: You can access support by visiting the Aspose forum for HTML [here](https://f
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/java/custom-schema-message-handling/)
 - [How to Filter HTML Using Custom Schema Filter (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

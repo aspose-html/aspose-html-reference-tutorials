@@ -35,10 +35,6 @@ title: تحويل HTML إلى Markdown باستخدام محول Aspose في ب�
 url: /ar/python/general/convert-html-to-markdown-with-aspose-converter-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown باستخدام Aspose Converter في بايثون
 
 إذا كنت بحاجة إلى **تحويل HTML إلى Markdown**، يوضح لك هذا البرنامج التعليمي حلاً كاملاً جاهزًا للتنفيذ باستخدام Aspose HTML Converter للغة بايثون. ستتعرف على كيفية تصدير HTML كـ Markdown، ضبط إعدادات التحويل بدقة، و**حفظ ملف markdown** دون ترك أي تفاصيل غير مكتملة.
@@ -182,7 +178,6 @@ if __name__ == "__main__":
         print
 ```
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -190,8 +185,3 @@ if __name__ == "__main__":
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

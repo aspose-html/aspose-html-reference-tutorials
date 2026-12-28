@@ -25,10 +25,6 @@ title: aspose html σε pdf σε Java – Προσθήκη περιθωρίων 
 url: /el/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf σε Java – Προσθήκη Περιθωρίων Σελίδας & PDF/A‑2b
 
 Ποτέ χρειάστηκε να **aspose html to pdf** αλλά επίσης έπρεπε να εξασφαλίσετε συμμόρφωση PDF/A‑2b αρχειοθέτησης και ομοιόμορφα περιθώρια; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ακριβές εμπόδιο όταν μετατρέπουν περιεχόμενο ιστού σε μακροπρόθεσμα σταθερά PDF.  
@@ -197,8 +193,3 @@ public class ConvertHtmlToPdfA {
 ### Συμπέρασμα
 
 Διασχίσαμε μια πλήρη, αυτόνομη λύση για **aspose html to pdf** σε Java, καλύπτοντας **add page margins pdf**, **set pdf page margins**, και **convert html to pdfa**. Τώρα έχετε μια εκτελέσιμη κλάση, μια σαφή κατανόηση του γιατί κάθε ρύθμιση είναι σημαντική, και ένα σύνολο συμβουλών βέλτιστων πρακτικών για να διατηρήσετε τον κώδικά σας
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

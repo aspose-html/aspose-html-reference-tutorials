@@ -52,10 +52,6 @@ title: Python을 사용하여 HTML에서 마크다운을 내보내는 방법 –
 url: /ko/python/general/how-to-export-markdown-from-html-using-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 Python을 사용하여 마크다운 내보내기 – 단계별 가이드
 
 기존 HTML 페이지에서 **마크다운 내보내는 방법**이 필요하다면, 이 가이드는 Python으로 바로 실행할 수 있는 솔루션을 보여줍니다. 정적 사이트를 문서화하거나, 블로그 게시물을 마이그레이션하거나, 콘텐츠 파이프라인을 구축하든, HTML을 마크다운으로 변환하고, HTML을 마크다운으로 내보내며, IDE를 떠나지 않고 Python 스타일로 마크다운 파일을 작성하는 방법을 배울 수 있습니다.
@@ -240,8 +236,3 @@ batch_convert("YOUR_DIRECTORY")
 - [Java용 Aspose.HTML에서 HTML을 마크다운으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET에서 Aspose.HTML를 사용해 HTML을 마크다운으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [마크다운을 HTML로 변환 – PDF 출력이 포함된 Java 가이드](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

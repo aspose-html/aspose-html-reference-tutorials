@@ -23,10 +23,6 @@ title: ใช้สไตล์ฟอนต์แบบโปรแกรม –
 url: /th/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สไตล์ฟอนต์แบบโปรแกรมเมติก – คู่มือสั้น C#
 
 เคยต้อง **ใช้สไตล์ฟอนต์** กับองค์ประกอบ UI แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือเปล่า? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่มักเจอปัญหานี้เมื่อลองทำการจัดรูปแบบข้อความแบบไดนามิก ข่าวดีคือในไม่กี่นาทีคุณจะรู้วิธีเปลี่ยนลักษณะของ label, ลบเส้นขีดใต้จากข้อความ, และตั้งค่าข้อความหนาแบบโปรแกรมเมติกโดยไม่ต้องค้นหาเอกสารยาว ๆ
@@ -232,8 +228,3 @@ namespace FontStyleDemo
 ---
 
 ![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

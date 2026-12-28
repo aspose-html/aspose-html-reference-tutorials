@@ -43,10 +43,6 @@ title: Berekende stijl ophalen in Java – Complete programmeergids
 url: /nl/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java ophalen – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je **computed style java** voor een specifiek element kunt krijgen terwijl je HTML parseert in een Java‑applicatie? Je bent niet de enige—veel ontwikkelaars lopen precies tegen dit obstakel aan wanneer ze de uiteindelijke CSS‑waarden willen lezen die de browser zou toepassen. In deze tutorial lopen we door het laden van een HTML‑document java, het ophalen van een element op id java, en uiteindelijk het ophalen van de berekende background‑color met Aspose.HTML. Aan het einde heb je een kant‑klaar programma en een goed begrip van waarom elke stap belangrijk is.
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Create HTML Document C# – Render HTML to PNG
 url: /net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document C# – Render HTML to PNG
 
 Ever needed to **create HTML document C#** and instantly turn it into a PNG image? Maybe you’re building a reporting tool that needs thumbnail previews, or you just want a quick way to generate graphics from markup. Either way, you’re in the right spot. In this tutorial we’ll walk through a complete, ready‑to‑run example that **creates an HTML document C#**, styles a paragraph, and **renders HTML to PNG** with Aspose.HTML.
@@ -210,8 +206,3 @@ Each of these ideas leans on the same core principle—**create HTML document C#
 You now know how to **create HTML document C#**, style elements, and **render HTML to PNG** using Aspose.HTML. The full code above covers the entire **convert HTML to image** workflow, from document creation to saving the PNG file. Feel free to experiment with fonts, colors, and layout tweaks—after all, the only limit is your imagination.
 
 Happy coding, and may your screenshots always be pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

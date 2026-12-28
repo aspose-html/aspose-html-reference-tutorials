@@ -69,10 +69,6 @@ title: 將 HTML 轉換為 PNG – Java 批量匯出指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 HTML 為 PNG – 完整 Java 批次匯出教學
 
 有沒有曾經需要 **convert html to png**，但只有少量檔案且沒時間逐一執行？你並不是唯一的情況。在許多自動化流程中——例如發票產生器、縮圖製作或靜態網站快照——開發人員必須 **convert multiple html files** 一次完成。好消息是？使用 Aspose.HTML for Java，你可以啟動 *parallel processing thread pool*，並為每個工作 **set image resolution dpi**，全部在 IDE 內完成。
@@ -277,8 +273,3 @@ A: 可以，你可以使用 Selenium + headless Chrome 或 wkhtmltoimage，但�
 
 **Q: Does the thread pool respect hyper‑threading?**  
 A: 預設情況下，執行緒池大小等於 `Runtime.getRuntime().availableProcessors()`。此數值包含邏輯核心，故會自動利用超執行緒 (hyper‑threading)。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: HTMLをZIPに圧縮する方法 – ウェブページをZIP形式でエ�
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP に圧縮する方法 – Web ページを ZIP としてエクスポートする完全ガイド
 
 手動で各アセットをダウンロードせずに **HTML を zip する** 方法を考えたことはありませんか？ あなただけではありません。コンプライアンスのためにウェブページをアーカイブしたり、オフラインバックアップを作成したり、静的サイトを単一パッケージとして配布したりする必要がある場合、 “how to zip html” のワークフローをマスターすれば時間と手間が省けます。
@@ -266,14 +262,8 @@ Aspose.HTML を使用した **HTML の zip 方法** を、メモリストリー�
 
 ![Diagram showing how to zip html process](/images/how-to-zip-html-diagram.png "how to zip html process diagram")
 
-
 ## 関連チュートリアル
 
 - [C# で HTML を Zip する方法 – HTML を Zip に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML を ZIP として保存 – 完全 C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C# で HTML を ZIP に保存 – 完全インメモリ例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

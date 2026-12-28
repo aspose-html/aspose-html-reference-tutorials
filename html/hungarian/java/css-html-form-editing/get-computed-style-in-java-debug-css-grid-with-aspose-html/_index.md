@@ -64,10 +64,6 @@ title: Számított stílus lekérése Java‑ban – CSS Grid hibakeresése az A
 url: /hu/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számított stílus lekérése Java-ban – CSS Grid hibakeresése az Aspose.HTML segítségével
 
 Valaha is szükséged volt **get computed style** lekérésére egy CSS Grid elemnél, miközben egy elrendezést hibakeresel? Ez gyakori fájdalomforrás—különösen, ha a böngésző fejlesztői eszközei nem elegendőek az automatizált ellenőrzésekhez. Ebben az útmutatóban végigvezetünk egy HTML dokumentum betöltésén, egy elem ID szerinti lekérésén, és végül a rácsvonalak, hézagok és pozíciók megjelenítésén a konzolon.
@@ -274,8 +270,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hogyan szerkesszük a CSS – Haladó külső CSS szerkesztés az Aspose.HTML for Java-val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

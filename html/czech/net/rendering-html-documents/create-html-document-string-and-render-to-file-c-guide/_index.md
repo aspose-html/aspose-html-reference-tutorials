@@ -23,10 +23,6 @@ title: Vytvořte řetězec HTML dokumentu a vykreslete do souboru – průvodce 
 url: /cs/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření řetězce HTML dokumentu a renderování do souboru – Průvodce C#
 
 Už jste někdy potřebovali **vytvořit řetězec HTML dokumentu** za běhu a přemýšleli, jak z něj získat skutečný soubor? Nejste v tom sami. V mnoha scénářích web‑automatizace nebo generování reportů začínáte s malým úryvkem HTML a poté potřebujete **renderovat HTML do souboru**, aby ho mohly použít prohlížeče, e‑mailové klienty nebo downstream služby.
@@ -295,8 +291,3 @@ Otevřením `result.html` v libovolném prohlížeči se zobrazí stylovaný nad
 ## Závěr
 
 Nyní víte **jak vytvořit řetězec HTML dokumentu**, předat jej Aspose.HTML a **renderovat HTML do souboru** při zachování CSS a obrázků. Tutoriál pokryl vše od základního vytvoření řetězce až po pokročilé tipy pro okrajové případy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

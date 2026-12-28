@@ -22,10 +22,6 @@ title: JavaでHTMLをクエリする方法 – 要素を選択し、属性でフ
 url: /ja/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをクエリする方法 – 完全ガイド
 
 静的ページからデータを取得する必要があるとき、**HTMLをクエリする方法**を考えたことはありませんか？価格モニタリングツールを作成したり、カタログ用に商品リストをスクレイピングしたりしているかもしれません。いずれの場合も、適切なノードを選択し、そのテキストを抽出することが作業の核心であることにすぐに気付くでしょう。  
@@ -180,8 +176,3 @@ public class CssSelectorDemo {
 ![HTML クエリ例](/images/query-html-example.png "HTML クエリ例")
 
 *画像はプログラムのコンソール出力を示し、抽出された製品タイトルと価格が表示されています。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

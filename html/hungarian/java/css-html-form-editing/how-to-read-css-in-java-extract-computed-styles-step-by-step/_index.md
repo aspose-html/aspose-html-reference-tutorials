@@ -26,10 +26,6 @@ title: Hogyan olvassuk a CSS-t Java-ban – Számított stílusok lépésről l�
 url: /hu/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a CSS-t Java-ban – Számított stílusok lépésről lépésre történő kinyerése
 
 Gondolkodtál már azon, **hogyan olvassuk a CSS-t** egy HTML fájlból, miközben Java kódot írsz? Lehet, hogy ki szeretnéd nyerni egy kiemelt bekezdés **background colour**‑át, vagy egy theming engine‑en dolgozol, amely a felhasználó‑definiált stílusokhoz igazodik. Röviden, **select element by class**‑t szeretnél használni, lekérni a számított stílust, majd **extract CSS properties**‑t a további feldolgozáshoz.  
@@ -227,8 +223,3 @@ Legközelebb felfedezheted a **extract css properties java**‑t összetettebb e
 Van kérdésed vagy szeretnél egy izgalmas felhasználási esetet megosztani? Írj egy megjegyzést alább, és jó kódolást!
 
 ![Diagram, amely bemutatja, hogyan olvas Java CSS‑t, választ ki egy elemet osztály alapján, és kinyeri a számított stílust – hogyan olvassuk a css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

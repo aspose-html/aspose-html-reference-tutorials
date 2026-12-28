@@ -61,10 +61,6 @@ url: /vi/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc ZIP Entry Java – Trình xử lý ZIP trong Aspose.HTML
 
 ## Giới thiệu
@@ -196,15 +192,8 @@ A: Triển khai yêu cầu phạm vi HTTP bằng cách kiểm tra header `Range`
 **Q: Trình xử lý này có thể được sử dụng an toàn trong môi trường đa luồng không?**  
 A: Có, với điều kiện mỗi yêu cầu tạo một thể hiện `ZipFile` riêng (như đã minh họa). Tránh chia sẻ trạng thái có thể thay đổi giữa các luồng.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Trình xử lý tin nhắn kho ZIP trong Aspose.HTML cho Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Cách tạo trình xử lý schema tùy chỉnh với Aspose.HTML cho Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Bộ lọc Schema tùy chỉnh và Xử lý tin nhắn trong Aspose.HTML cho Java](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

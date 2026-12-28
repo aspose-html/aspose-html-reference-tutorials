@@ -69,10 +69,6 @@ title: Como Configurar a Licença Aspose – Guia Completo de Python
 url: /pt/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir a Licença Aspose – Guia Completo em Python
 
 Já se perguntou **como definir a licença Aspose** para seu projeto Python sem encontrar limites de avaliação? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando a primeira mensagem de avaliação aparece, e a solução é realmente simples assim que você conhece os passos corretos.
@@ -198,8 +194,3 @@ Feliz codificação, e que seus PDFs permaneçam livres de marcas d’água!
 - [Aplicar Licença Métrica em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Como Definir Tempo Limite no Aspose.HTML para Serviço de Runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

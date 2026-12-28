@@ -24,10 +24,6 @@ title: ตั้งค่าอัตราพิกเซลของอุป�
 url: /th/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device pixel ratio in Java – Mobile simulation guide
 
 เคยต้อง **set device pixel ratio** ใน Java เพื่อดูว่าหน้าเว็บจะเป็นอย่างไรบนโทรศัพท์ retina‑ready หรือไม่? คุณไม่ได้เป็นคนเดียว กับ Aspose.HTML คุณสามารถสร้าง sandbox, **set custom user agent**, และแม้กระทั่ง **retrieve element background** สี—all โดยไม่ต้องออกจาก IDE ของคุณ
@@ -160,8 +156,3 @@ Header background: rgb(255, 255, 255)
 อย่าลืมปรับขนาด viewport, ลอง URL อื่น, หรือทดลองกับ CSS property อื่น ๆ เช่น `font-size` หรือ `margin` รูปแบบเดียวกันใช้ได้กับ element ใดก็ได้ที่คุณต้องการตรวจสอบ ทำให้วิธีนี้เป็นเครื่องมืออเนกประสงค์ในกล่องเครื่องมือการทดสอบเว็บของคุณ
 
 หากคุณพบว่าคู่มือนี้มีประโยชน์ อย่าลืมแชร์ให้ทีมงานหรือกดดาวที่ repository ของ Aspose.HTML บน GitHub ขอให้เขียนโค้ดสนุก ๆ และทดสอบ pixel‑perfect ของคุณผ่านพ้นทุกกรณี!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

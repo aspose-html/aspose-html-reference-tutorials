@@ -54,10 +54,6 @@ title: Tạo các tùy chọn xử lý tài nguyên trong Python – Hướng d�
 url: /vi/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tùy chọn xử lý tài nguyên trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo các tùy chọn xử lý tài nguyên** cho một trang HTML khổng lồ mà không làm tràn bộ nhớ? Bạn không phải là người duy nhất. Khi bạn đưa một tài liệu khổng lồ vào bộ phân tích, các tài nguyên lồng nhau như frames, iframes, hoặc CSS liên kết có thể nhanh chóng mất kiểm soát.  
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

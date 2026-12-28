@@ -18,10 +18,6 @@ title: 在 Java 中从 HTML 提取文本 – 完整编程指南
 url: /zh/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 HTML 提取文本 – 完整编程指南
 
 是否曾需要 **从 HTML 提取文本**，却不确定哪个库能提供干净、可靠的结果？你并不孤单——大多数 Java 开发者都会先在 Google 上搜索 “extract text from html”，结果往往是要与脆弱的正则表达式或重量级浏览器搏斗。  
@@ -216,8 +212,3 @@ Products containing "Pro":
 从 HTML 提取文本不必是繁重的任务。通过 **在 Java 中加载 HTML 文档** 并结合 XPath，使用 Aspose.HTML 你可以得到简洁、可维护的解决方案，轻松从小片段扩展到企业级数据抽取。快去试试吧，调整 XPath 以匹配自己的标记，你会惊讶于将杂乱网页转化为干净可用数据的速度。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

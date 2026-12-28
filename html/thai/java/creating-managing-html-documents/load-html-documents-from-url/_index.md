@@ -65,10 +65,6 @@ url: /th/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดหน้าเว็บด้วย Java – โหลดเอกสาร HTML จาก URL ด้วย Aspose.HTML
 
 ## บทนำ
@@ -204,15 +200,8 @@ A: ฟอรั่มชุมชน Aspose ให้ความช่วยเ
 **ทดสอบกับ:** Aspose.HTML for Java 24.10  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [โหลดเอกสาร HTML จากสตรีมด้วย Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -22,10 +22,6 @@ title: HTML을 ZIP으로 저장 – HTML을 ZIP으로 변환하는 완전한 C# 
 url: /ko/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 ZIP으로 저장 – HTML을 ZIP으로 변환하는 완전 C# 가이드
 
 HTML을 **ZIP으로 저장**해야 할 때, 어떤 API 호출을 연결해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 페이지와 그 CSS, 이미지, 폰트를 하나의 아카이브로 묶으려 할 때, 특히 그 전체를 메모리 상에 유지하면서 나중에 어떻게 할지 결정하고 싶을 때 벽에 부딪히곤 합니다.  
@@ -216,8 +212,3 @@ A: `HTMLDocument`의 두 번째 인수(`"."`)는 Aspose.HTML에 현재 디렉터
 맞춤형 리소스 핸들링이나 다른 Aspose.HTML 기능에 대해 궁금한 점이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
 ![HTML 소스에서 메모리 내 ZIP 아카이브까지의 흐름을 보여주는 다이어그램](placeholder.png "HTML을 ZIP으로 저장 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

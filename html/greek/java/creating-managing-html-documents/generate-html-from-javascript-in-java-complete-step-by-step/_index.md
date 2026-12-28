@@ -26,10 +26,6 @@ title: Δημιουργία HTML από JavaScript σε Java – Πλήρης Ο
 url: /el/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από JavaScript – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε HTML από JavaScript** ενώ εκτελείτε σε ένα καθαρό περιβάλλον Java; Ίσως να δημιουργείτε έναν headless scraper, έναν δημιουργό PDF, ή απλώς θέλετε να δοκιμάσετε ένα απόσπασμα κώδικα χωρίς να ανοίξετε έναν περιηγητή. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό—χρησιμοποιώντας το Aspose.HTML for Java για να εκτελέσουμε ένα ασύγχρονο script, να φέρουμε JSON, και στη συνέχεια **να αποθηκεύσουμε έγγραφο HTML Java**‑στυλ.  
@@ -246,8 +242,3 @@ Error: <error message>
 - Ενσωματώστε αυτή τη ροή σε μια web‑service που επιστρέφει προ‑αποτυπωμένα HTML στιγμιότυπα.
 
 Δοκιμάστε το, προσαρμόστε το χρονικό όριο, αλλάξτε το endpoint του API, ή προσθέστε CSS—οι δυνατότητές σας περιορίζονται μόνο από τη φαντασία. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: HTML sandbox létrehozása Java-ban – Teljes lépésről‑lépésre ú
 url: /hu/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sandbox létrehozása Java-ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **HTML sandbox létrehozására** egy Java alkalmazásban, de nem tudtad, hogyan tartsd távol a rosszindulatú szkripteket? Nem vagy egyedül. A modern web‑központú Java‑alkalmazásokban a harmadik féltől származó HTML betöltése megfelelő izoláció nélkül bajra van ítélve.  
@@ -266,8 +262,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [PDF létrehozása HTML‑ből Aspose.HTML for Java használatával – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Üres HTML dokumentumok létrehozása Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [HTML dokumentumok létrehozása sztringből Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

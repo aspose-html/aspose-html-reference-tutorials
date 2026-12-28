@@ -36,10 +36,6 @@ title: Chuyển đổi HTML sang Markdown với Aspose.HTML – Markdown của G
 url: /vi/python/general/convert-html-to-markdown-with-aspose-html-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Markdown với Aspose.HTML – Markdown của GitLab
 
 Nếu bạn cần **chuyển đổi HTML sang markdown**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.HTML trong Python. Ví dụ cũng trình bày **markdown kiểu GitLab**, thay đổi tiêu đề HTML và lưu tệp markdown.  
@@ -181,8 +177,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

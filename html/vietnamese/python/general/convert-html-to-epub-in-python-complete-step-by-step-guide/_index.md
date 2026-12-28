@@ -46,10 +46,6 @@ title: Chuyển đổi HTML sang EPUB trong Python – Hướng dẫn chi tiết
 url: /vi/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang EPUB trong Python – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm sao **chuyển đổi HTML sang EPUB** mà không phải rối rắm? Bạn không phải là người duy nhất—các nhà phát triển luôn cần biến các trang web thành sách điện tử để đọc offline, và việc này trong Python lại khá dễ dàng. Trong hướng dẫn này, chúng ta sẽ cùng nhau tải một tệp HTML trong Python, chuyển đổi HTML sang EPUB, và thậm chí chuyển cùng một nguồn thành MHTML để lưu trữ thân thiện với email.
@@ -311,17 +307,10 @@ import uuid
 import mimetypes
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

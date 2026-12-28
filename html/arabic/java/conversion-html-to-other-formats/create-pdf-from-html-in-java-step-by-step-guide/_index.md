@@ -22,10 +22,6 @@ title: إنشاء ملف PDF من HTML في جافا – دليل خطوة بخ�
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في Java – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF من HTML** لكنك لم تكن متأكدًا أي مكتبة ستقوم بالعمل الشاق؟ لست وحدك. سواء كنت تبني مولد تقارير، أو خدمة فواتير، أو فقط تحتاج إلى أرشفة صفحة ويب، فإن تحويل HTML إلى ملف PDF هو عائق شائع لمطوري Java.
@@ -234,8 +230,3 @@ Converter.convert(htmlStream, pdfFilePath, pdfOptions);
 <img src="https://example.com/assets/create-pdf-from-html.png" alt="مخطط مثال إنشاء PDF من HTML" width="600"/>
 
 *صورة: نظرة بصرية عامة على خط أنابيب التحويل—من مصدر HTML إلى مخرجات PDF.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

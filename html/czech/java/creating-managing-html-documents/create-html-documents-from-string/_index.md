@@ -13,10 +13,6 @@ url: /cs/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit HTML z kódu pomocí Aspose.HTML pro Java a uložit
 
 ## Úvod
@@ -123,10 +119,3 @@ Nyní víte, jak **vytvořit HTML z kódu**, **generovat HTML ze řetězce** a *
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách tạo HTML với văn bản có định dạng – Hướng dẫn C
 url: /vi/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo HTML Với Văn Bản Được Định Dạng – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách tạo HTML** từ C# mà không phải vật lộn với việc nối chuỗi chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, bạn cần tạo một đoạn markup nhỏ—có thể là nội dung email hoặc báo cáo động—trong khi vẫn giữ cho việc định dạng sạch sẽ và dễ bảo trì. Tin tốt là gì? Với Aspose.HTML, bạn có thể thực hiện điều này một cách lập trình, và bạn sẽ thấy **cách áp dụng font** như thế nào, **định dạng văn bản in đậm nghiêng**, và **thêm phần tử đoạn văn** mà không rời khỏi IDE.
@@ -235,8 +231,3 @@ Hãy thử ngay, thay đổi font family, chơi với các flag `WebFontStyle` k
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="ảnh chụp màn hình HTML đã tạo hiển thị văn bản in đậm‑nghiêng – cách tạo html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 如何在 Java 中获取样式——加载 HTML 与查询选择器
 url: /zh/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取样式 – 加载 HTML 并使用查询选择器
 
 是否曾经好奇在使用 Java 解析 HTML 时**如何获取元素的样式**？也许你在构建爬虫、测试工具，或只是需要验证生成页面中的视觉提示。好消息是 Aspose.HTML 能让这件事轻而易举。在本教程中，我们将演示如何加载 HTML 文档、使用**查询选择器示例**，以及最终读取 `<div>` 元素的**background-color 属性**。没有魔法，只有可以直接复制粘贴运行的清晰 Java 代码。
@@ -178,8 +174,3 @@ Computed background‑color: rgb(255, 87, 51)
 现在，你已经掌握了在使用 Aspose.HTML **加载 HTML 文档**、执行 **查询选择器示例**，并提取 **background-color 属性**的完整流程。代码自包含，可在任意近期 JDK 上运行，并能优雅地处理缺失元素或未定义样式。从这里你可以进一步获取字体大小、外边距，甚至在执行 JavaScript 后的计算值（Aspose.HTML 也支持脚本求值）。
 
 动手试一试，调整选择器，看看还能发现哪些 CSS 宝藏。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

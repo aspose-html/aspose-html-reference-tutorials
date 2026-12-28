@@ -56,10 +56,6 @@ title: Vytvořit HTML ze řetězce a exportovat do Markdownu (Python)
 url: /cs/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML ze stringu a export do Markdown (Python)
 
 Pokud potřebujete **vytvořit HTML ze stringu** a poté **převést HTML na Markdown**, tento průvodce vás provede celým procesem. Naučíte se, jak exportovat HTML do Markdownu a zároveň řídit, které funkce — například odkazy a odstavce — budou zahrnuty.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'Учебник по многопоточности в Java: запуск
 url: /ru/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – Параллельное выполнение просто
 
 Когда‑нибудь задавались вопросом, как **run tasks parallel** в Java без утопления в низкоуровневом управлении потоками? В этом **java multithreading tutorial** мы подробно покажем, как это сделать: используя **fixed thread pool java**, выводя имя каждого потока и корректно **shutdown executorservice**, когда работа завершена.  
@@ -141,8 +137,3 @@ pool-1-thread-4 – Example D
 Что дальше? Попробуйте заменить `HTMLDocument` на ваш собственный HTTP‑клиент, поэкспериментировать с различными размерами пула или интегрировать `CompletionService` для сбора результатов по мере их завершения. Вы также можете изучить `java.util.concurrent.Flow` для реактивных потоков, если вам требуется управление back‑pressure, выходящее за рамки простой очереди.  
 
 Удачной разработки, и помните: с правильной стратегией пула потоков конкуренция становится *пустяком*, а не источником ошибок. Если у вас есть вопросы, смело оставляйте комментарий — я всегда рад обсудить Java‑конкурентность!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,12 +24,6 @@ title: Cara Menggunakan Sandbox untuk HTML ke PDF Java – Panduan Langkah demi 
 url: /id/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Sandbox untuk HTML ke PDF Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menggunakan sandbox** ketika Anda perlu mengubah halaman HTML menjadi PDF dengan Java? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika HTML mereka bergantung pada skrip atau sidik jari browser tertentu, dan hasil konversi tidak menyerupai aslinya sama sekali.  
@@ -236,8 +230,3 @@ Kami telah membahas **how to use sandbox** untuk alur kerja **html to pdf java**
 Jika Anda siap melangkah lebih jauh dari dasar, coba ubah ukuran perangkat, aktifkan akses jaringan, atau bereksperimen dengan opsi PDF berbeda seperti tingkat kompresi. Pola yang sama bekerja untuk mengonversi banyak file HTML secara batch, atau bahkan merender laporan dinamis yang dihasilkan secara langsung.
 
 Punya pertanyaan tentang kasus tepi, atau ingin melihat cara menyematkan font untuk PDF internasional? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

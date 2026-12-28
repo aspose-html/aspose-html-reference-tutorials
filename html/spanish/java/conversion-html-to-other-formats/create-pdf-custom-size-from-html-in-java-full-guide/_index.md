@@ -52,10 +52,6 @@ title: Cómo establecer el tamaño de página PDF al convertir HTML a PDF en Jav
 url: /es/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el tamaño de página PDF al convertir HTML a PDF en Java
 
 ¿Alguna vez necesitaste **crear archivos PDF de tamaño personalizado** a partir de una fuente HTML pero no sabías cómo controlar las dimensiones o la nitidez de la imagen? No estás solo—muchos desarrolladores se topan con este obstáculo cuando la salida predeterminada A4 se ve incorrecta para sus plantillas de facturas o folletos de marketing.  
@@ -230,11 +226,3 @@ R: Se requiere una licencia comercial de Aspose.HTML para producción; una licen
 - [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/java/configuring-environment/)
 - [Cómo convertir HTML a PDF Java - Establecer márgenes de página con Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convertir Canvas a PDF con Aspose.HTML para Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

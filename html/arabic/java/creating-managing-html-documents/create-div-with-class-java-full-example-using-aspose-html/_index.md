@@ -45,10 +45,6 @@ title: إنشاء div مع الفئة java – مثال كامل باستخدا�
 url: /ar/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء div مع فئة java – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا كيف **create div with class java** دون العبث بدمج السلاسل؟ لست وحدك. سواء كنت تبني بطاقة لوحة تحكم، أو عنصر واجهة مستخدم قابل لإعادة الاستخدام، أو مجرد تجربة توليد HTML، فإن Fluent API من Aspose.HTML يجعل المهمة تبدو كأنها نزهة في الحديقة.
@@ -266,8 +262,3 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 - [إنشاء مستندات HTML فارغة في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML لـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [إلحاق عنصر إلى Body باستخدام Aspose.HTML لـ Java مع مراقب تحولات DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

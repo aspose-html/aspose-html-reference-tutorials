@@ -45,10 +45,6 @@ title: Как преобразовать HTML‑шаблон в результи
 url: /ru/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать HTML‑шаблон в результирующий файл в Java
 
 Если вам нужно **convert HTML template** в конечный HTML‑файл, это руководство покажет, как это сделать. Мы пройдем процесс загрузки источника данных JSON, привязки его к шаблону и **generating HTML from template** с помощью нескольких строк кода на Java.
@@ -283,8 +279,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

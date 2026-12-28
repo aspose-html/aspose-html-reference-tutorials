@@ -21,10 +21,6 @@ title: C#でHTMLをZIPにする方法 – ZIPアーカイブ作成の完全ガ�
 url: /ja/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをZIPにする方法 – ZIPアーカイブ作成完全ガイド
 
 Ever wondered **how to zip HTML** files directly from your C# application without pulling them out first? You're not the only one. Many developers hit a wall when they need to ship an HTML page together with its images, CSS, and scripts as a single portable package. The good news? With a few lines of code you can do exactly that—**how to zip HTML** becomes a piece of cake.
@@ -319,8 +315,3 @@ Now you have a full, production‑ready solution for **how to zip HTML** in C#. 
 Ready for the next step
 
 次のステップへ進みましょう
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

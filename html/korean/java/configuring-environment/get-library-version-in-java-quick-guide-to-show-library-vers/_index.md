@@ -49,10 +49,6 @@ title: Java에서 jar 버전을 가져오는 방법 – 빠른 가이드
 url: /ko/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 라이브러리 버전 가져오기 – 라이브러리 버전을 표시하는 빠른 가이드
 
 Java 애플리케이션을 디버깅하면서 **get library version**이 필요했지만 어디서 찾아야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 빌드가 “미스터리 박스”처럼 느껴질 때 이 문제에 부딪힙니다. 좋은 소식은 버전을 가져오는 것이 아주 간단하다는 것입니다—단 한 번의 호출로 콘솔에 **show library version**을 바로 표시할 수 있습니다. 이 가이드에서는 Aspose.HTML에 대한 **print library version java** 방법도 다룰 것이므로, 실제로 어떤 JAR을 실행하고 있는지 궁금해할 필요가 없습니다.
@@ -237,11 +233,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Java에서 라이브러리 버전 가져오기 – 라이브러리 버전 표시 빠른 가이드](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Java에서 ZIP 파일 읽기 – Aspose.HTML 메시지 핸들러 튜토리얼](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Java에서 ZIP 엔트리 읽기 – Aspose.HTML의 ZIP 핸들러](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

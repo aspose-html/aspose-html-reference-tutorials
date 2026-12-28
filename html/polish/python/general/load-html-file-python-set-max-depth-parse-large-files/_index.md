@@ -48,10 +48,6 @@ title: Wczytaj plik HTML w Pythonie – Ustaw maksymalną głębokość i parsuj
 url: /pl/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie pliku HTML w Pythonie – Ustaw maksymalną głębokość i parsowanie dużych plików
 
 Ever wondered how to **load html file python** while keeping memory usage in check? You’re not alone—many developers hit a wall when a gigantic HTML page blows up their parser or crashes the script. The good news is that by configuring a *max handling depth* you can tell the parser to stop digging too deep, letting you **parse large html file** without blowing up your machine.
@@ -220,7 +216,6 @@ class HTMLDocument:
             full_tree =
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -228,8 +223,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Zapis dokumentu HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

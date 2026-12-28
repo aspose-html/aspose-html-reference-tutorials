@@ -22,10 +22,6 @@ title: HTML 문서 생성 C# – 고품질 출력으로 PNG 렌더링
 url: /ko/net/generate-jpg-and-png-images/create-html-document-c-render-to-png-with-high-quality-outpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 C# 만들기 – 고품질 PNG로 렌더링
 
 HTML 문서 C#를 만들고 즉시 픽셀 완벽 PNG를 얻어야 했던 적이 있나요? 당신만 그런 것이 아닙니다—이메일 미리보기, 보고서 썸네일, 또는 PDF‑first 파이프라인을 구축하는 개발자들은 이 문제에 자주 직면합니다. 좋은 소식은 Aspose.HTML을 사용하면 몇 줄의 코드로 HTML을 이미지로 변환할 수 있으며, 매번 **고품질 PNG**를 얻을 수 있다는 것입니다.
@@ -219,8 +215,3 @@ class Program
 ---
 
 *행복한 코딩 되세요! 문제가 발생하면 아래에 댓글을 남겨 주세요. 함께 해결해 보겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

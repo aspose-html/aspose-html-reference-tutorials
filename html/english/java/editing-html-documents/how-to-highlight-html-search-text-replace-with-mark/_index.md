@@ -22,10 +22,6 @@ title: How to Highlight HTML – Search Text & Replace with <mark>
 url: /java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Highlight HTML – Search Text & Replace with `<mark>`
 
 Ever wondered **how to highlight HTML** when a certain word appears multiple times? Maybe you’re building a documentation site, a blog engine, or just need to emphasize a brand name in a static page. The good news? It’s pretty straightforward once you know how to search text in HTML and wrap the results with a `<mark>` element.
@@ -193,8 +189,3 @@ Next steps? Try extending the script to:
 Those variations will deepen your understanding of both the Aspose.HTML API and general text‑processing patterns.  
 
 If you hit any snags or have ideas for further improvements, drop a comment below. Happy highlighting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hur man skapar en sandlådemiljö för HTML-rendering i Java
 url: /sv/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar sandlådemiljö för HTML-rendering i Java
 
 Om du behöver **skapa sandlådemiljö** för att rendera webbsidor, visar den här guiden exakt hur. I slutet kommer du att kunna **ange viewport‑storlek**, ladda någon lokal HTML‑fil och hålla renderingsprocessen isolerad från resten av din applikation.
@@ -197,8 +193,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man använder sandlåda – ange User Agent & få viewport‑storlek](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Hur man skapar Aspose sandlåda java – komplett guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Hur man använder sandlåda för HTML till PDF Java – steg‑för‑steg‑guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

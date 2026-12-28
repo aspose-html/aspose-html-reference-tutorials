@@ -20,10 +20,6 @@ title: C#でAsposeを使用してHTMLをPNGにレンダリングする方法
 url: /ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して C# で HTML を PNG にレンダリングする方法
 
 Web ページを鮮明な PNG ファイルに変換する **Aspose の使い方** が気になったことはありませんか？ あなただけではありません—開発者はレポート、メール、サムネイル生成のために **HTML を PNG にレンダリング** する信頼できる方法を常に必要としています。良いニュースは、Aspose.HTML を使えば数行のコードで実現でき、今回はその手順をまさにお見せします。
@@ -196,8 +192,3 @@ class AntialiasDemo
 次のステップは？ 出力形式を JPEG に変更したり、画像サイズを試行錯誤したり、ASP.NET Core API に組み込んで PNG プレビューをリアルタイムで返すようにしてみてください。可能性は実質無限大です。これでしっかりとした基盤が整いました。
 
 Happy coding, and may your PNGs always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

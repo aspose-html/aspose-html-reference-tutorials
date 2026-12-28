@@ -80,10 +80,6 @@ title: كيفية تحويل HTML إلى PDF في Java وقراءة لون ال�
 url: /ar/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF في Java وقراءة لون الخلفية
 
 إذا كنت بحاجة إلى **convert HTML to PDF in Java** بينما تقوم أيضًا بفحص قيم CSS برمجياً، فأنت في المكان الصحيح. يوضح هذا الدرس كيفية تحميل ملف HTML باستخدام Aspose.HTML، محاكاة DPI جهاز محدد، تعريف حجم شاشة افتراضية، وأخيرًا قراءة لون الخلفية المحسوب لأي عنصر—مثالي لتوليد PDF، أتمتة لقطات الشاشة، أو اختبار واجهة المستخدم. في النهاية ستحصل على قطعة شفرة Java جاهزة للتنفيذ تطبع القيمة الدقيقة للون الخلفية.
@@ -255,11 +251,3 @@ Computed background color: rgba(255,255,255,1)
 - [كيفية تحويل HTML إلى PDF Java - تعيين هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [تحويل Html إلى Pdf في Java تعيين حجم صفحة PDF الدقة و](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

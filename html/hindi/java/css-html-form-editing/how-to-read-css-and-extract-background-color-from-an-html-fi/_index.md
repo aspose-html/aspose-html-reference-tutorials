@@ -47,10 +47,6 @@ title: जावा में CSS पढ़ें और HTML फ़ाइल �
 url: /hi/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML फ़ाइल से CSS पढ़ें और बैकग्राउंड रंग निकालें
 
 यदि आपको स्थिर HTML दस्तावेज़ से **how to read css** पढ़ने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान प्रदान करता है। आप सीखेंगे कि कैसे **parse html file** किया जाए, ID द्वारा एक तत्व को खोजा जाए, गणना किया गया स्टाइल प्राप्त किया जाए, और **extract background color** को बिना अपने जावा कोड से बाहर निकले निकाला जाए।
@@ -256,8 +252,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## चरण 4: सब कुछ एक साथ रखें – पूर्ण चलाने योग्य उदाहरण
 
-
-
 ## अब आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
@@ -265,8 +259,3 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 - [जावा में CSS प्रॉपर्टी कैसे प्राप्त करें – तत्व का बैकग्राउंड रंग पढ़ें](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [जावा में getcomputedstyle का उपयोग कैसे करें – बैकग्राउंड रंग और अन्य CSS निकालें](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [जावा में CSS कैसे पढ़ें – गणना किए गए स्टाइल्स को चरण‑दर‑चरण निकालें](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: كيفية إنشاء ملف PDF من قالب في Java باستخدام
 url: /ar/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF من قالب في Java باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **إنشاء PDF من قالب** بسرعة وبشكل موثوق، فأنت في المكان الصحيح. في العديد من سيناريوهات المؤسسات يجب على المطورين تحويل صفحات HTML ديناميكية إلى مستندات PDF على نطاق واسع، ويمكن أن يصبح ذلك دون خط أنابيب مصمم جيدًا عنق زجاجة في الأداء. يوضح هذا الدرس كيفية توليد PDF من HTML باستخدام Aspose.HTML for Java، والاستفادة من مجموعة مستندات قابلة لإعادة الاستخدام، وتشغيل التحويلات عبر مجموعة خيوط ثابتة لتحقيق أقصى إنتاجية. بنهاية الدليل ستحصل على عينة كود جاهزة للإنتاج يمكنك دمجها في أي خدمة Java.
@@ -285,11 +281,3 @@ This PDF was generated automatically.
 - [إنشاء PDF من HTML – تعيين ورقة نمط المستخدم في Aspose.HTML لـ Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [إنشاء مجموعة خيوط ثابتة للتحويل المتوازي من Html إلى Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [ضبط حجم صفحة PDF باستخدام Aspose.HTML لـ Java](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

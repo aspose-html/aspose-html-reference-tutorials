@@ -35,10 +35,6 @@ title: Φόρτωση αρχείου SVG με Python – Πλήρης οδηγό
 url: /el/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Αρχείου SVG με Python – Πλήρης Οδηγός για Εξαγωγή, Ενσωμάτωση & Μετατροπή
 
 Έχετε αναρωτηθεί ποτέ πώς να **load SVG file python** και μετά να κάνετε κάτι χρήσιμο με αυτό; Δεν είστε μόνοι—οι προγραμματιστές χρειάζεται συνεχώς να φορτώνουν ένα SVG σε ένα script, να το τροποποιούν ή να το μετατρέπουν σε raster εικόνα. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό, καθώς και πώς να **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG**, και ακόμη **convert SVG to PNG** χρησιμοποιώντας τη βιβλιοθήκη Aspose .HTML.
@@ -241,8 +237,3 @@ Resized PNG saved.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

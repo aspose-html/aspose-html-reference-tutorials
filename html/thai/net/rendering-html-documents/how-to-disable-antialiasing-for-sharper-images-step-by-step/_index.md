@@ -50,10 +50,6 @@ title: วิธีปิดการทำแอนตี้เอเลีย�
 url: /th/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปิดการทำ Antialiasing เพื่อให้ภาพคมชัดขึ้น – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีปิดการทำ antialiasing** ขณะเรนเดอร์ HTML เป็นภาพหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจอปัญหาเมื่อไอคอนหรือแผนผังของพวกเขาเบลอ เพราะเรนเดอร์อัตโนมัติทำให้ขอบทุกอย่างเรียบโดยค่าเริ่มต้น ข่าวดีคือ? การปิด antialiasing ทำได้เพียงบรรทัดเดียว และจะทำให้ **ความคมของภาพเพิ่มขึ้น** ทันทีสำหรับสถานการณ์ที่ต้องการพิกเซลที่สมบูรณ์แบบ
@@ -220,8 +216,3 @@ class SharpImageDemo
 - [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 และการเรนเดอร์ Canvas ด้วย Aspose.HTML สำหรับ Java](/html/english/java/html5-canvas-rendering/)
 - [วิธีใช้ Aspose.HTML สำหรับ Java - เชี่ยวชาญการเรนเดอร์ HTML5 Canvas](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

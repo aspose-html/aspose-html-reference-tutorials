@@ -52,10 +52,6 @@ title: 在 Python 中解析 HTML 檔案，並從字串建立文件
 url: /zh-hant/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中解析 HTML 檔案並從字串建立文件
 
 如果你需要 **在 Python 中解析 HTML 檔案**，本指南會精確說明如何讀取本機 HTML 檔案、從檔案載入 HTML 文件，以及 **從字串建立 HTML 文件**。無論你是進行資料爬取、測試模板，或是產生動態內容，以下步驟都會提供完整且可執行的解決方案。
@@ -210,8 +206,6 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 
 以下是一個自包含的腳本，示範本文討論的每一步。將它儲存為 `html_demo.py`，然後執行 `python html_demo.py`。
 
-
-
 ## 接下來你應該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -219,8 +213,3 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 - [在 Aspose.HTML for Java 中將 HTML 文件儲存至檔案](/html/english/java/saving-html-documents/save-html-to-file/)
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [使用 Aspose.HTML 建立 HTML 文件 – 步驟說明指南](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

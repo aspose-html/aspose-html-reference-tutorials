@@ -56,10 +56,6 @@ title: แปลง HTML เป็น PNG ใน Java – คู่มือ Asp
 url: /th/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PNG ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยต้องการ **แปลง HTML เป็น PNG** ในแอปพลิเคชัน Java แต่ไม่แน่ใจว่าคลังใดจะให้ผลลัพธ์ที่สมบูรณ์แบบแบบพิกเซล? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายามแปลงหน้าเว็บแบบไดนามิกเป็นภาพคงที่ โดยเฉพาะอย่างยิ่งเมื่อต้องคำนึงถึง CSS, JavaScript, และฟอนต์ที่กำหนดเอง  
@@ -245,8 +241,3 @@ A: Yes—wrap the `Converter.convert` call in a simple `for (File f : folder.lis
 - [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML เป็น Image Java – แปลง HTML เป็น TIFF ด้วย Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: JavaScript को सैंडबॉक्स कैसे करें �
 url: /hi/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावास्क्रिप्ट को सैंडबॉक्स कैसे करें – पूर्ण Aspose.HTML गाइड
 
 Ever wondered **जावास्क्रिप्ट को सैंडबॉक्स कैसे करें** so that rogue scripts can’t poke holes in your system? You’re not alone. In many web‑automation or HTML‑processing pipelines you need to let a page run its own scripts, yet you must keep those scripts confined—no network calls, no endless loops, and no screen‑size surprises. This tutorial shows you exactly that, and it also answers the related question **जावास्क्रिप्ट को सैंडबॉक्स में कैसे चलाएँ** using the Aspose.HTML library for Java.
@@ -252,9 +248,3 @@ Happy coding, and remember—sandboxing isn’t just a safety net; it’s a powe
 - [जावा में HTML के लिए सैंडबॉक्स बनाएं चरण-दर-चरण गाइड](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [जावा में स्क्रिप्ट निष्पादन सक्षम करें पूर्ण Aspose Html गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [जावा में जावास्क्रिप्ट चलाने का पूर्ण गाइड](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

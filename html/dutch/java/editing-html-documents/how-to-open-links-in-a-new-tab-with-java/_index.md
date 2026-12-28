@@ -35,10 +35,6 @@ title: Hoe links in een nieuw tabblad te openen met Java
 url: /nl/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe links in een nieuw tabblad te openen met Java
 
 Als je **links in een nieuw tabblad** moet openen vanuit een statisch HTML‑bestand, laat deze gids je precies zien hoe je dat doet. Je leert **HTML in Java te parseren**, **externe links te vinden**, **target blank toe te voegen**, en **gewijzigde HTML op te slaan** zonder je IDE te verlaten.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe CSS in Java te gebruiken – HTML laden, links tellen & XPath evalueren](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Hoe HTML in Java te parseren – Tekst extraheren uit HTML‑artikelen](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Nieuw HTML‑element maken met Java – Volledige Aspose.HTML‑gids](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

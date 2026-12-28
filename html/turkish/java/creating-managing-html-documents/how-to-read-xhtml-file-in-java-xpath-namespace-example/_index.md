@@ -25,10 +25,6 @@ title: Java’da XHTML Dosyasını Okuma – XPath Namespace Örneği
 url: /tr/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da XHTML Dosyasını Okuma – XPath Namespace Örneği
 
 Herhangi bir **XHTML dosyasını okuyup** içindeki tüm bağlantıları çekmeniz gerektiğinde, XML namespace’i sizi zorlamış mı? Tek başınıza değilsiniz. Web kazıma ve belge işleme günlük işlerimde `xmlns` özniteliği sıkça karşılaşılan bir engel—özellikle sadece hızlı bir `href` listesi istediğinizde.  
@@ -253,8 +249,3 @@ Bu temelden yola çıkarak; URL’leri bir listeye kaydedebilir, domaine göre f
 Kodlamanın tadını çıkarın ve namespace’lerin sizi yavaşlatmasına izin vermeyin!  
 
 ![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML-document maken C# – Renderen naar PNG met vet cursief lettertype
 url: /nl/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken C# – Renderen naar PNG met vet cursief lettertype
 
 Heb je je ooit afgevraagd hoe je **HTML-document kunt maken C#** en er direct een PNG van kunt krijgen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **HTML moeten renderen naar PNG** voor e‑mail‑miniaturen, rapportagedashboards of gewoon snelle previews.  
@@ -161,8 +157,3 @@ We hebben zojuist laten zien hoe je **HTML-document kunt maken C#**, de render�
 Wat is het volgende? Probeer het `<div>` te vervangen door een volledige HTML‑pagina, experimenteer met verschillende `DpiX/DpiY`‑waarden voor hoge‑resolutie‑output, of koppel de code aan een ASP.NET‑endpoint die PNG on‑the‑fly retourneert. De mogelijkheden zijn praktisch eindeloos.
 
 Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een reactie achter. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C# のカスタムリソースハンドラ – HTML を読み込み ZIP �
 url: /ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムリソースハンドラ – URL から HTML をロードし、HTML を ZIP として保存
 
 ライブページを取得し、すべての画像、スクリプト、スタイルシートを保存し、そしてそれらをきれいな ZIP ファイルとして配布する **custom resource handler** が必要になったことはありますか？ あなただけではありません。多くの自動化プロジェクト—たとえばオフラインリーダー、アーカイブツール、テストスイート—では、**load HTML from URL** してすべての外部アセットを取得し、ディスクに書き込まずに **save HTML as ZIP** したいのです。  
@@ -209,8 +205,3 @@ class Program
 次のステップとしては、巨大サイト向けに `MemoryStream` をファイルバックストリームに置き換える、`HtmlSaveOptions` で出力レイアウトをカスタマイズする、あるいは Aspose.HTML の PDF 変換機能を試して **download HTML with resources** を PDF に変換する、といったことが考えられます。
 
 Happy coding, and may your archives always be tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

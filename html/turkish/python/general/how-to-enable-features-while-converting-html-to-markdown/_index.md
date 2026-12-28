@@ -37,10 +37,6 @@ title: HTML'yi Markdown'a dönüştürürken özellikleri nasıl etkinleştirirs
 url: /tr/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'a Dönüştürürken Özellikleri Nasıl Etkinleştirirsiniz
 
 Eğer bir dönüşüm sırasında **özellikleri nasıl etkinleştirirsiniz** gerekiyorsa, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm sunar. HTML'yi Markdown'a nasıl dönüştüreceğinizi, hangi Markdown özelliklerinin üretileceğini nasıl kontrol edeceğinizi ve HTML'yi tek bir geçişte Markdown olarak nasıl kaydedeceğinizi tam olarak göreceksiniz.
@@ -208,14 +204,8 @@ Farklı özellik setleriyle denemeler yapmaktan ve bulgularınızı toplulukla p
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

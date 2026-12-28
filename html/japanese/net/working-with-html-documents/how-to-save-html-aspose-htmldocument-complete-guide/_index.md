@@ -21,10 +21,6 @@ title: HTMLの保存方法 – Aspose HTMLDocument 完全ガイド
 url: /ja/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLの保存方法 – Aspose HTMLDocument 完全ガイド
 
 ライブサイトから手動でソースを取得せずに **HTMLを保存する方法** を考えたことがありますか？ あなただけではありません—開発者はページをアーカイブしたり、メールに埋め込んだり、別のサービスに渡したりする必要が頻繁にあります。このチュートリアルでは、**URLからHTMLをロード**し、**カスタムリソースハンドラ**を使用し、最終的に **Webページのアセットをメモリストリームにキャプチャ** するクリーンなエンドツーエンドのソリューションを解説します。
@@ -303,8 +299,3 @@ class Program
 ## Conclusion
 
 これで **HTMLを保存する方法** に関する堅牢で本番環境向けのパターンが手に入りました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

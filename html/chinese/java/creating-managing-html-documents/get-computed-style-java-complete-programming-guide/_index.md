@@ -40,10 +40,6 @@ title: 获取计算样式 Java – 完整编程指南
 url: /zh/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取计算样式 Java – 完整编程指南
 
 是否曾经想过在 **get computed style java** 时，针对特定元素在 Java 应用中解析 HTML？你并不孤单——许多开发者在尝试读取浏览器实际应用的最终 CSS 值时都会遇到这个难题。在本教程中，我们将演示如何加载 HTML document java、通过 id java 检索元素，以及最终使用 Aspose.HTML 获取计算后的 background‑color。完成后，你将拥有一个可直接运行的程序，并深入理解每一步的意义。
@@ -228,8 +224,3 @@ public class ComputedStyleExample {
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

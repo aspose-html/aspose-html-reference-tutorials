@@ -22,10 +22,6 @@ title: Aspose HTML 中的自定义资源处理程序 – 保存到流指南
 url: /zh/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义资源处理程序 – 使用 Aspose HTML 捕获 HTML 输出
 
 是否曾经需要一个 **custom resource handler** 来拦截 Aspose HTML 在转换过程中写入的每个文件？也许你想把 HTML、图像或 CSS 直接写入内存而不是磁盘。这在构建必须保持无状态的 Web 服务时，或仅仅想 **save HTML to stream** 以便后续处理时，是非常常见的场景。
@@ -260,8 +256,3 @@ class SaveToStreamTutorial
 - **Streaming directly to an HTTP response** 在 ASP.NET Core 中实现即时下载。
 
 尝试一下，你会发现量身定制的 **custom resource handler** 在实际场景中是多么强大。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

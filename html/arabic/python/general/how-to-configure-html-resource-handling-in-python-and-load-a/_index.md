@@ -33,10 +33,6 @@ title: كيفية تكوين معالجة موارد HTML في بايثون وت
 url: /ar/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكوين معالجة موارد HTML في بايثون وتحميل مستند HTML
 
 إذا كنت بحاجة إلى **configure HTML resource handling** أثناء العمل مع ملفات HTML في بايثون، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. ستتعلم أيضًا أفضل طريقة لـ **load HTML document python** باستخدام مكتبة Aspose.HTML للبايثون، حتى تتمكن من معالجة الموارد المتداخلة بأمان وكفاءة.
@@ -191,8 +187,3 @@ Happy coding!
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

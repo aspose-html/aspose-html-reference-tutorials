@@ -25,10 +25,6 @@ title: Создание HTML из строки в C# – Руководств�
 url: /ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов
 
 Когда‑нибудь вам нужно было **create html from string** в приложении .NET, но вы не знали, как захватить вывод без записи во временный файл? Вы не одиноки. Во многих сценариях автоматизации вы захотите **convert html to string**, направить его сразу в буфер памяти и, возможно, **output html console** для отладки.  
@@ -237,8 +233,3 @@ class Program
 Попробуйте это в следующем микросервисе, модульном тесте или быстром скрипте. Шаблон масштабируем, остаётся производительным и поддерживает чистоту вашего кода.  
 
 Если вы столкнулись с проблемами или у вас есть идеи для расширений, оставьте комментарий ниже. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

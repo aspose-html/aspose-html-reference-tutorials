@@ -49,10 +49,6 @@ title: 如何使用 Aspose HTML 库在 Java 中获取 HTML 文本
 url: /zh/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML 库在 Java 中获取 HTML 文本
 
 在本教程中，您将学习使用 Aspose.HTML 库 **how to get text from HTML in Java**。我们将演示如何启用 JavaScript、加载包含脚本的 HTML 文件，最后从渲染后的 DOM 中提取元素文本。完成后，您还将了解如何 **load html with js**、**extract element text java**，以及如何保持沙箱的安全。
@@ -205,11 +201,6 @@ A: 使用 `HtmlLoadOptions.setPageLoadMode(PageLoadMode.Streaming)` 将内容流
 **Tested With:** Aspose.HTML for Java 24.12（最新）  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.scripting.*;
@@ -304,11 +295,3 @@ public class JsSandbox {
 - [如何在 Aspose Html 中启用 Javascript 并加载 Html 获取文本](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

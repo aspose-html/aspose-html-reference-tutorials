@@ -25,10 +25,6 @@ title: Java'da Yetkilendirme Başlığını Ayarlama – URL'den HTML Yükleme �
 url: /tr/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yetkilendirme Başlığını Ayarlama – Aspose.HTML ile URL'den HTML Yükleme
 
 Korunan bir web sayfasını Java'da çekerken **yetkilendirme başlığını ayarlamanız** gerektiğinde hiç zorlandınız mı? Belki dahili bir API'den rapor alıyorsunuz ya da yalnızca hizmet token'ınızın açabileceği bir kontrol panelini kazıyorsunuz. İyi haber şu ki düşük seviyeli `HttpURLConnection` kodlarıyla uğraşmak zorunda değilsiniz. Aspose.HTML ile özel HTTP başlıklarını—*özellikle* çok önemli `Authorization` başlığını—doğrudan belge yükleyicisine ekleyebilirsiniz.
@@ -209,8 +205,3 @@ Artık **yetkilendirme başlığını ayarlama**, **accept başlığını ayarla
 İleride **HTTP başlıkları ekleme Java** ile POST istekleri yapabilir, alınan DOM'u ayrıştırabilir veya bu kodu daha büyük bir web kazıma çerçevesine entegre edebilirsiniz. Seçiminiz ne olursa olsun desen aynı kalır: bir başlık haritası oluşturun, `HTMLDocumentLoadOptions` aracılığıyla ekleyin ve Aspose.HTML'nin ağır işi halletmesine izin verin.
 
 İyi kodlamalar, HTTP istekleriniz her zaman ihtiyacınız olan veriyi getirsin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

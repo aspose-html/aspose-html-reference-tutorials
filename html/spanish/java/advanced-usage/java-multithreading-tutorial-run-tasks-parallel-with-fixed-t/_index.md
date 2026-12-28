@@ -24,10 +24,6 @@ title: 'Tutorial de multihilos en Java: ejecutar tareas en paralelo con un pool 
 url: /es/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de multihilos en java – Ejecución paralela simplificada
 
 ¿Alguna vez te has preguntado cómo **ejecutar tareas en paralelo** en Java sin ahogarte en la gestión de hilos de bajo nivel? En este **java multithreading tutorial** te guiaremos paso a paso: usando un **fixed thread pool java**, imprimiendo el nombre de cada hilo y cerrando limpiamente el **shutdown executorservice** cuando el trabajo haya terminado.  
@@ -136,8 +132,3 @@ Ahora tienes un sólido **java multithreading tutorial** que demuestra cómo **r
 ¿Qué sigue? Prueba reemplazar `HTMLDocument` por tu propio cliente HTTP, experimenta con diferentes tamaños de pool, o integra un `CompletionService` para recopilar resultados a medida que terminan. También podrías explorar `java.util.concurrent.Flow` para flujos reactivos si necesitas manejo de retropresión más allá de una cola simple.
 
 ¡Feliz codificación, y recuerda: con la estrategia adecuada de thread‑pool, la concurrencia se vuelve un *pan comido*, no una fuente de errores. Si tienes preguntas, no dudes en dejar un comentario—¡siempre estoy dispuesto a charlar sobre concurrencia en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

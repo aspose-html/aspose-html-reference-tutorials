@@ -62,10 +62,6 @@ title: Cách giới hạn tài nguyên lồng nhau khi xử lý HTML bằng Aspo
 url: /vi/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên lồng nhau khi xử lý HTML với Aspose.HTML cho Python
 
 Nếu bạn cần **giới hạn tài nguyên lồng nhau** khi render hoặc chuyển đổi HTML, hướng dẫn này sẽ chỉ cho bạn các bước chính xác để cấu hình Aspose.HTML cho Python. Kiểm soát độ sâu của việc xử lý tài nguyên giúp ngăn ngừa đệ quy vô hạn khi một trang bao gồm nhiều lớp CSS, JavaScript hoặc tham chiếu hình ảnh.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: HTML 轉圖片教學 – 在 C# 中將 HTML 渲染為 PNG
 url: /zh-hant/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 轉圖片教學 – 在 C# 中將 HTML 渲染為 PNG
 
 有沒有想過如何在不開啟瀏覽器的情況下，將一段 HTML 轉換成清晰的 PNG 圖片？你並不孤單。在本 **html to image tutorial** 中，我們將逐步說明如何 **render html to png**、**save html as image**，甚至使用 Aspose.HTML 函式庫在 C# 中 **save bitmap as png**。  
@@ -245,8 +241,3 @@ class Program
 - **Advanced styling** – 結合外部 CSS、SVG 圖形，甚至 JavaScript 驅動的動畫（Aspose 支援有限的腳本）。  
 
 歡迎自行調整 `ImageRenderingOptions` 以符合專案需求，若遇到問題也請隨時留言。祝開發順利，盡情將 HTML 轉換為清晰的圖像！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

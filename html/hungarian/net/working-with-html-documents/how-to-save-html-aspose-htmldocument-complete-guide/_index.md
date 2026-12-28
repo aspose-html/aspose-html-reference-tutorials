@@ -23,10 +23,6 @@ title: HTML mentése – Az Aspose HTMLDocument teljes útmutatója
 url: /hu/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t – Aspose HTMLDocument Teljes Útmutató
 
 Valaha is elgondolkodtál **hogyan mentse el a html**-t egy élő oldalról anélkül, hogy manuálisan húznád le a forrást? Nem vagy egyedül – a fejlesztők gyakran kell archiválniuk egy oldalt, beágyazni azt egy e‑mailbe, vagy egy másik szolgáltatásnak átadni. Ebben az útmutatóban egy tiszta, vég‑től‑végig megoldást mutatunk be, amely **betölti a html-t url‑ről**, egy **egyedi erőforráskezelőt** használ, és végül **elfogja a weboldal eszközeit** egy memóriafolyamba.
@@ -305,8 +301,3 @@ Futtasd a programot, és a konzolon a rögzített HTML elejét fogod látni. Min
 ## Következtetés
 
 Most már egy szilárd, termelés‑kész mintát birtokolsz **hogyan mentse el a html**‑t
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

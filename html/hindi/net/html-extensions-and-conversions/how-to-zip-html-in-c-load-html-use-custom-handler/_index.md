@@ -24,10 +24,6 @@ title: C# में HTML को ज़िप कैसे करें – HTML 
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – पूर्ण एंड‑टू‑एंड गाइड
 
 क्या आपने कभी **HTML को ज़िप करने** के बारे में सोचा है जबकि मूल फ़ाइल को संपादित भी किया जा सके और उसे इमेज के रूप में भी रेंडर किया जा सके? शायद आप एक रिपोर्टिंग टूल बना रहे हैं जिसे वेब पेज और उसकी सभी एसेट्स को बंडल करना पड़ता है, या आप बस एक स्थिर साइट को एक ही आर्काइव के रूप में वितरित करना चाहते हैं। किसी भी स्थिति में, आप सही जगह पर आए हैं।
@@ -244,8 +240,3 @@ class Program
 कोडिंग का आनंद लें, और C# के साथ वेब कंटेंट को बंडल करने की सरलता का अनुभव करें!
 
 ![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

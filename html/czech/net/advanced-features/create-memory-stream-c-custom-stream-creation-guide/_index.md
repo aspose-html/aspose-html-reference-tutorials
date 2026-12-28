@@ -24,10 +24,6 @@ title: Vytvoření paměťového streamu v C# – Průvodce tvorbou vlastního s
 url: /cs/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření memory stream v C# – Průvodce tvorbou vlastního streamu
 
 Už jste někdy potřebovali **vytvořit memory stream v C#**, ale nebyli jste si jisti, kterou API zvolit? Nejste v tom sami. V mnoha starších projektech narazíte na `IOutputStorage`, zatímco novější kódy upřednostňují `ResourceHandler`. Ať už zvolíte jakýkoli přístup, cíl je stejný: vytvořit `Stream`, který váš framework dokáže spotřebovat.
@@ -259,8 +255,3 @@ A: Moderní `ResourceHandler` přidává malou režii kvůli logice základní t
 Právě jsme probrali **vytvoření memory stream v C#** ze všech úhlů, na které můžete narazit v praxi. Nyní umíte **vytvořit stream** pomocí starého vzoru `IOutputStorage` i novější třídy `ResourceHandler`, a získali jste praktické tipy, jak **bezpečně zacházet se zdroji** a rozšířit vzor o **vlastní tvorbu streamu** pro velké soubory nebo asynchronní scénáře.
 
 Připraveno pro
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

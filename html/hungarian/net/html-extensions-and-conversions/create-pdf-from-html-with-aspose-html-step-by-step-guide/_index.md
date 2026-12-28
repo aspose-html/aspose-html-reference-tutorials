@@ -24,10 +24,6 @@ title: PDF létrehozása HTML‑ből az Aspose.HTML‑el – Lépésről‑lép�
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – Teljes Aspose.HTML útmutató
 
 Valaha szükséged volt **create pdf from html**-re, de nem tudtad, melyik könyvtár biztosítja a finomhangolt vezérlést a betűtípusok, az oldalméret és a stílusok felett? Nem vagy egyedül. Ebben az útmutatóban egy valós példán keresztül mutatjuk be, hogyan **convert html to pdf** az Aspose.HTML for .NET könyvtárral, miközben megmutatjuk, hogyan **set pdf page size** és **append style to head** egyedi betűtípusokhoz.
@@ -219,8 +215,3 @@ Készen állsz a következő kihívásra? Próbáld ki a **convert html to pdf**
 Boldog kódolást, és legyenek a PDF‑jeid mindig pontosan úgy, ahogy elképzelted! 
 
 ![PDF létrehozása HTML‑ből példa](/images/create-pdf-from-html.png "Képernyőkép, amely a generált PDF‑et mutatja – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

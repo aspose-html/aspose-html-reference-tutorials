@@ -25,10 +25,6 @@ title: Cara Mengezip HTML di C# – Panduan Lengkap
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML menjadi ZIP di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengompres html** secara langsung dari aplikasi .NET Anda tanpa harus menyalin file ke disk terlebih dahulu? Mungkin Anda telah membuat alat pelaporan web yang menghasilkan sekumpulan halaman HTML, CSS, dan gambar, dan Anda memerlukan paket rapi untuk dikirim ke klien. Kabar baiknya, Anda dapat melakukannya dengan beberapa baris kode C#, dan tidak perlu menggunakan alat baris perintah eksternal.
@@ -243,8 +239,3 @@ class Program
 2. **Sajikan ZIP melalui HTTP:** Ganti `FileStream` dengan `MemoryStream`, lalu tulis `memoryStream.ToArray()` ke `FileResult` ASP.NET Core dengan tipe konten `application/zip`.
 
 3. **Add a manifest file:** Before closing the archive, create
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 Java 中執行腳本 – 完整指南：執行 JavaScript 與�
 url: /zh-hant/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行腳本 – 完整指南：執行 JavaScript 並擷取資料
 
 是否曾好奇 **如何執行** 嵌入在 HTML 檔案中的腳本，卻只能從純 Java 程式呼叫？或許你已經抓取過網頁，但所需的資料只有在頁面的 JavaScript 執行後才會出現。這是動態網站常見的卡關點。
@@ -247,8 +243,3 @@ Result after JS: Hello from JavaScript!
 - 結合 Selenium 進行視覺驗證。
 
 快動手試試，調整 HTML，體驗此解法的彈性。如有任何問題，歡迎在下方留言 – 祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

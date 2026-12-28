@@ -23,10 +23,6 @@ title: C# में HTML से PDF बनाएं – फ़ॉन्ट ए�
 url: /hi/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML से PDF बनाएं – फ़ॉन्ट एम्बेड करें और PDF में परिवर्तित करें
 
 क्या आपको कभी **HTML से PDF बनाना** पड़ा है लेकिन यह नहीं पता था कि अपने कस्टम फ़ॉन्ट को तेज़ कैसे रखें? आप अकेले नहीं हैं—कई डेवलपर्स को वेब कंटेंट को प्रिंटेबल फ़ॉर्मेट में बदलते समय यही समस्या आती है। अच्छी खबर यह है कि Aspose.HTML इसे आसान बनाता है: आप एक वेब‑फ़ॉन्ट एम्बेड कर सकते हैं, HTML को PDF में बदल सकते हैं, और यहाँ तक कि **HTML को PDF के रूप में सहेज** सकते हैं सिर्फ कुछ ही C# लाइनों में।
@@ -238,8 +234,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="Create PDF from HTML example with embedded font">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

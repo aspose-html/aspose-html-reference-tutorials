@@ -50,10 +50,6 @@ title: Jak pobrać favicon – Kompletny przewodnik Pythona dotyczący wyodrębn
 url: /pl/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać favicon – Kompletny przewodnik Pythona po pobieraniu ikon witryn
 
 Kiedykolwiek zastanawiałeś się **how to get favicon** z dowolnej strony bez ręcznego przeszukiwania źródła? Nie jesteś jedyny — programiści, specjaliści SEO i nawet projektanci często potrzebują tej małej ikony reprezentującej witrynę. W tym samouczku pokażemy czysty, skoncentrowany na Pythonie sposób na wczytanie HTML z URL, odnalezienie tagów `<link rel="icon">` i wyciągnięcie adresów ikon. Po zakończeniu dokładnie będziesz wiedział **how to get favicon** dla dowolnej domeny i będziesz miał gotowy skrypt do ponownego użycia w swoich projektach.
@@ -282,8 +278,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak konwertować HTML do PDF w Java – przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как читать CSS в Java – имитировать мобильн
 url: /ru/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать CSS в Java – имитация мобильного экрана и тестирование медиа‑запросов
 
 Вы когда‑нибудь задумывались **как читать CSS** из живого HTML‑документа, притворяясь, что вы на телефоне? Возможно, вы настраиваете адаптивный баннер‑герой и вам нужно проверить цвет фона, который задаёт медиа‑запрос. В этом руководстве мы покажем вам полное, готовое к запуску решение, которое позволяет **симулировать мобильный экран**, **устанавливать коэффициент пикселей устройства**, **получать стиль элемента** и **тестировать медиа‑запросы** — всё с помощью Aspose HTML for Java.
@@ -190,8 +186,3 @@ public class SandboxTutorial {
 Готовы к следующему шагу? Попробуйте извлекать другие вычисленные свойства (размер шрифта, отступы и т.д.), перебрать список селекторов или встроить эту логику в набор тестов JUnit. Та же схема работает для любого адаптивного компонента, который нужно проверить.
 
 Happy coding, and may your media queries always behave as intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

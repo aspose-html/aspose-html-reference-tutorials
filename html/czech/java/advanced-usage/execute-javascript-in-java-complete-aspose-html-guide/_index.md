@@ -33,10 +33,6 @@ title: Spuštění JavaScriptu v Javě – Kompletní průvodce Aspose.HTML
 url: /cs/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spustit JavaScript v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli, jak **spustit JavaScript v Javě** bez přechodu do prohlížeče? V mnoha automatizačních scénářích potřebujete vyhodnotit skript, přečíst hodnotu nebo jednoduše zaznamenat něco z Java strany. Dobrou zprávou je, že Aspose.HTML to usnadňuje.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak spustit JavaScript v Javě – Kompletní průvodce](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak přidat handler s Aspose.HTML pro Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση γι
 url: /el/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το Antialiasing για HTML‑to‑PDF σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** όταν μετατρέπετε μια σελίδα HTML σε PDF; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν το αποτέλεσμα φαίνεται σκαλισμένο, ειδικά σε pipelines CI βασισμένα σε Linux. Τα καλά νέα; Με μερικές γραμμές κώδικα Aspose.Html μπορείτε να εξομαλύνετε τις άκρες, να εφαρμόσετε έντονη μορφοποίηση και να πάρετε ένα καθαρό PDF χωρίς κόπο.
@@ -187,8 +183,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 Καλύψαμε **πώς να ενεργοποιήσετε το antialiasing** όταν **δημιουργείτε HTML PDF** σε C#, δείξαμε **πώς να εφαρμόσετε έντονη** μορφοποίηση, και περάσαμε από **πώς να μετατρέψετε HTML** χρησιμοποιώντας Aspose.Html. Το πλήρες απόσπασμα κώδικα παραπάνω είναι έτοιμο να ενσωματωθεί σε οποιοδήποτε έργο .NET, και οι προαιρετικές παραλλαγές σας δίνουν μια σταθερή βάση για πιο σύνθετα σενάρια όπως streaming ή Docker‑based builds.
 
 Τι θα κάνετε μετά; Δοκιμάστε να αντικαταστήσετε το `PdfSaveOptions` με `PngSaveOptions` για να δημιουργήσετε υψηλής ανάλυσης screenshots, ή πειραματιστείτε με προσαρμοσμένο CSS για δυναμικό branding. Αν σας ενδιαφέρει άλλος τύπος εξόδου
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να προσθέσετε στυλ σε Java με το Aspose.HTML
 url: /el/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να λάβετε στυλ σε Java με Aspose.HTML – Πλήρης Προγραμματιστική Εκπαίδευση
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε στυλ** από ένα στοιχείο DOM όταν αναλύετε HTML στο διακομιστή; Ίσως προσπαθείτε να διαβάσετε το χρώμα ενός κουμπιού για να ταιριάζει με τις προδιαγραφές branding, ή χρειάζεστε το ακριβές μέγεθος γραμματοσειράς για μια αλυσίδα απόδοσης PDF. Συνοπτικά, χρειάζεστε έναν αξιόπιστο τρόπο για **να εξάγετε το χρώμα φόντου** και **να εξάγετε το μέγεθος γραμματοσειράς** από μια σελίδα που μπορεί να αντλεί το CSS της από πολλά εξωτερικά αρχεία.
@@ -178,8 +174,3 @@ Button font size: 14px
 Μη διστάσετε να πειραματιστείτε με άλλες ιδιότητες CSS, media queries, ή ακόμη και δυναμικές συμβολοσειρές HTML (`new HTMLDocument("<html>…</html>")`). Το ίδιο μοτίβο ισχύει: load → wait → select → compute → extract.
 
 Έχετε ερωτήσεις για μια συγκεκριμένη περίπτωση edge ή θέλετε να δείτε πώς να διαχειριστείτε μεταβλητές CSS; Αφήστε ένα σχόλιο παρακάτω και θα χαρώ να εμβαθύνω περισσότερο. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

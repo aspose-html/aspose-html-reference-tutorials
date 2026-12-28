@@ -7,10 +7,6 @@ weight: 25
 url: /vi/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tin nhắn và mạng trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -62,10 +58,3 @@ Hướng dẫn chi tiết cách sử dụng Aspose HTML trong Java để fetch d
 Tìm hiểu cách thiết lập header ủy quyền trong Java để tải HTML từ URL bằng Aspose.HTML, qua hướng dẫn chi tiết từng bước.
 ### [Đặt user agent tùy chỉnh trong Java – Hướng dẫn tải trang web trong sandbox](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
 Hướng dẫn cách đặt user agent tùy chỉnh trong Java và tải trang web trong môi trường sandbox bằng Aspose.HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

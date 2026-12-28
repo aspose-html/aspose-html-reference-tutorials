@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML C# – คู่มือแบบ
 url: /th/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยต้องการ **สร้างเอกสาร HTML ด้วย C#** ตั้งแต่ต้นแล้วปรับรูปแบบของย่อหน้าเดียวหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการเว็บ‑ออโตเมชันคุณจะสร้างไฟล์ HTML ขึ้นมา ค้นหาแท็กโดยใช้ ID ของมัน แล้วใส่สไตล์บางอย่าง—มักจะเป็นตัวหนา + ตัวเอียง—โดยไม่ต้องเปิดเบราว์เซอร์เลย.  
@@ -181,8 +177,3 @@ System.IO.File.WriteAllText("output.html", result);
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยน `WebFontStyle` เป็น enum อื่น ๆ เช่น `Underline` หรือรวมหลายสไตล์ด้วยตนเอง หรือทดลองโหลดไฟล์ HTML ภายนอกและใช้เทคนิคเดียวกันกับหลายร้อยองค์ประกอบ ไม่จำกัดอะไรเลยและตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการต่อยอด.
 
 ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

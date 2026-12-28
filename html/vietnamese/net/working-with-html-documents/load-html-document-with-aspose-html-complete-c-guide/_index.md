@@ -24,10 +24,6 @@ title: Tải tài liệu HTML bằng Aspose.HTML – Hướng dẫn C# đầy đ
 url: /vi/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tài Liệu HTML với Aspose.HTML – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ cần **load HTML document** trong một ứng dụng .NET nhưng không chắc làm sao để giữ mọi tài nguyên—CSS, hình ảnh, thậm chí cả phông chữ nhúng—ở đúng nơi bạn cần không? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải một tài liệu HTML, sử dụng **custom resource handler**, nhúng phông chữ, quay lại vị trí đầu của memory stream, và cuối cùng gọi **aspose html save** để đầu ra sẵn sàng cho việc tiêu thụ downstream.
@@ -221,8 +217,3 @@ Chúng ta đã trình bày cách **load html document** bằng Aspose.HTML, cấ
 - **Implement a caching layer** cho các tài nguyên được truy cập thường xuyên, giảm I/O trong các lần lưu sau.
 
 Hãy thoải mái thử nghiệm, phá vỡ và sau đó quay lại hướng dẫn này để làm mới nhanh. Chúc lập trình vui vẻ, và mong HTML của bạn luôn render đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

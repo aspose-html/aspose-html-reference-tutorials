@@ -21,10 +21,6 @@ title: 將 URL 轉換為 PDF（C#）– 單行 Aspose HTML 解決方案
 url: /zh-hant/net/html-extensions-and-conversions/convert-url-to-pdf-in-c-one-line-aspose-html-solution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 URL 轉換為 PDF – 一行 Aspose HTML 解決方案
 
 有沒有曾經需要即時 **convert URL to PDF**，卻不確定哪個函式庫能提供像素完美的結果？你並不孤單。無論你是在構建報告服務、歸檔工具，或只是為內部網路加一個快速的「另存為 PDF」按鈕，將即時的網頁轉成 PDF 檔案都是常見的痛點。
@@ -198,8 +194,3 @@ A: `PdfConversionOptions` 提供 `SecurityOptions` 屬性，你可以在此設�
 準備好下一步了嗎？試著加入自訂頁首/頁尾、將多頁合併，或將此邏輯整合到 ASP.NET Core API，讓使用者隨時請求 PDF。可能性無窮，而 Aspose.HTML 為你提供彈性擴充的能力。
 
 祝開發順利，願你的 PDF 永遠與原始頁面保持完全一致！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /th/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML จากโค้ดด้วย Aspose.HTML สำหรับ Java และบันทึก
 
 ## บทนำ
@@ -125,10 +121,3 @@ Aspose.HTML for Java เป็นไลบรารีที่ช่วยใ�
 **อัปเดตล่าสุด:** 2026-04-08  
 **ทดสอบกับ:** Aspose.HTML for Java 23.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

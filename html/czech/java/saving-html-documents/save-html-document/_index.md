@@ -81,10 +81,6 @@ url: /cs/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML dokument v Aspose.HTML pro Java
 
 ## Úvod
@@ -218,15 +214,8 @@ Nyní jste zvládli **jak uložit html** pomocí Aspose.HTML pro Java. Dodržen�
 **Testováno s:** Aspose.HTML for Java 23.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit prázdné HTML dokumenty v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Vytvořit HTML dokumenty ze řetězce v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Načíst HTML dokumenty z URL v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

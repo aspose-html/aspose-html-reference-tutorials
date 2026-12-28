@@ -24,10 +24,6 @@ title: Cara Mengatur DPI Saat Mengonversi HTML ke PNG
 url: /id/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur DPI Saat Mengonversi HTML ke PNG
 
 Pernah bertanya-tanya **bagaimana cara mengatur DPI** untuk gambar raster yang Anda hasilkan dari halaman web? Mungkin Anda sedang membangun alat pelaporan, layanan thumbnail, atau pipeline aset siap cetak—semua skenario tersebut biasanya dimulai dengan dokumen HTML yang perlu diubah menjadi PNG beresolusi tinggi.  
@@ -203,8 +199,3 @@ Kami telah membahas **cara mengatur DPI** saat Anda **convert HTML to PNG** meng
 Langkah selanjutnya? Coba ganti format PNG dengan JPEG untuk melihat bagaimana kompresi berinteraksi dengan DPI, atau bereksperimen dengan pemrosesan batch untuk **convert HTML to PNG** secara skala besar. Anda juga dapat mengeksplorasi penambahan watermark atau metadata khusus—keduanya didukung oleh API kaya Aspose.HTML.
 
 Punya skenario rumit yang belum dibahas? Tinggalkan komentar, dan kami akan mencari solusinya bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Χρησιμοποιήστε όλους τους πυρήνες του CP
 url: /el/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρησιμοποιήστε Όλους τους Πυρήνες CPU για Παράλληλη Μετατροπή HTML‑σε‑PDF σε Παρτίδες
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε HTML σε PDF με αστραπιαία ταχύτητα χωρίς να γράψετε μια προσαρμοσμένη ομάδα νημάτων; Το κόλπο είναι να **χρησιμοποιήσετε όλους τους πυρήνες CPU** που προσφέρει το μηχάνημά σας. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή πολλαπλών αρχείων HTML σε PDF παράλληλα, χρησιμοποιώντας το Aspose.HTML for Java. Στο τέλος θα έχετε ένα έτοιμο‑για‑εκτέλεση πρόγραμμα που μετατρέπει σε παρτίδες αρχεία HTML, αξιοποιώντας πλήρως το υλικό σας.
@@ -183,8 +179,3 @@ Batch conversion finished.
 Αν αντιμετωπίσατε οποιοδήποτε πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλή μετατροπή!
 
 ![Διάγραμμα που απεικονίζει την παράλληλη μετατροπή παρτίδας που χρησιμοποιεί όλους τους πυρήνες CPU](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Mengambil JSON JavaScript di Java dengan Aspose HTML – Panduan Lengkap
 url: /id/java/message-handling-networking/fetch-json-javascript-in-java-with-aspose-html-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript in Java dengan Aspose HTML – Panduan Lengkap
 
 Pernah membutuhkan data **fetch json javascript** dari API remote saat memproses file HTML di Java? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba menggabungkan `fetch` JavaScript sisi‑klien dengan parsing HTML sisi‑server. Kabar baiknya? Dengan Aspose.HTML untuk Java Anda dapat mengeksekusi skrip async yang sama seperti yang Anda tulis di browser, kemudian mengambil DOM yang dihasilkan kembali ke kode Java Anda.
@@ -229,8 +225,3 @@ Setiap topik tersebut dibangun di atas dasar yang sama yang kami bahas: memanipu
 *Siap mencobanya? Dapatkan artefak Maven Aspose.HTML, letakkan kode ke IDE Anda, dan lihat JSON muncul di konsol Anda. Jika Anda mengalami kendala, silakan tinggalkan komentar—selamat coding!*
 
 ![fetch json javascript example](/images/fetch-json-javascript-demo.png "fetch json javascript demonstration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

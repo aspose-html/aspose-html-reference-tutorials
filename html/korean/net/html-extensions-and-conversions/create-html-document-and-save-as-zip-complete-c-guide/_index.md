@@ -22,10 +22,6 @@ title: HTML 문서를 만들고 ZIP으로 저장 – 완전한 C# 가이드
 url: /ko/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서를 생성하고 ZIP으로 저장 – 완전한 C# 가이드
 
 실시간으로 **HTML 문서를 생성**하고 이를 전송용 ZIP 파일로 묶어야 했던 적이 있나요? 자체 포함된 HTML 패키지를 내보내는 보고 서비스를 구축하고 있거나, 생성된 페이지와 이미지, CSS, 폰트를 함께 보관하고 싶을 수도 있습니다. 어느 쪽이든, 여기서 필요한 정보를 찾을 수 있습니다.
@@ -214,8 +210,3 @@ ZIP created successfully. Contents:
 다음 단계가 준비되셨나요? 빈 `MemoryStream`을 실제 이미지로 교체하고, CDN에서 CSS를 가져오거나 폰트를 포함해 보세요. 동일한 패턴은 대형 보고서, 이메일 템플릿, 혹은 자체 포함된 HTML 번들이 필요한 모든 시나리오에 적용됩니다.
 
 행복한 코딩 되시길, 그리고 ZIP 파일은 언제나 깔끔하게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

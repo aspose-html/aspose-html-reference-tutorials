@@ -75,10 +75,6 @@ title: الحصول على قيمة خاصية CSS في جافا – دليل ك
 url: /ar/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على قيمة خاصية CSS في Java – دليل كامل مع Aspose.HTML
 
 هل احتجت يوماً إلى **get CSS property value** في Java لكنك لم تكن متأكدًا من أي API تستخدم؟ لست وحدك. سواء كنت تبني أداة استخراج ويب، أو مُحَوِّل PDF، أو إطار اختبار واجهة المستخدم، فإن استخراج نمط محسوب مثل عرض العنصر يمكن أن يوفر عليك الكثير من التخمين. في هذا الدرس سنستعرض مثالًا عمليًا يوضح بالضبط كيف **get element width java**، قراءة خصائص CSS، والعمل مع كائن النمط المحسوب باستخدام Aspose.HTML.
@@ -290,8 +286,3 @@ Background color: rgb(255, 255, 0)
 - [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [كيفية تحرير CSS - تحرير متقدم للـ CSS الخارجي مع Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [إنشاء مستند HTML في Java مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

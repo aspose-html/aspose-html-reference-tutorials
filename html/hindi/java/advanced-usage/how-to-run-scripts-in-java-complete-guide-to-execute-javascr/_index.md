@@ -26,10 +26,6 @@ title: जावा में स्क्रिप्ट कैसे चला
 url: /hi/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में स्क्रिप्ट्स चलाना – JavaScript निष्पादित करने और डेटा निकालने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to run scripts** जो एक HTML फ़ाइल के अंदर होते हैं, एक साधारण Java प्रोग्राम से चलाने के बारे में? शायद आपने किसी पेज को स्क्रैप किया है, लेकिन आपको चाहिए डेटा केवल तब दिखाई देता है जब पेज का JavaScript चलता है। यह एक आम समस्या है, विशेषकर डायनेमिक साइटों के साथ काम करते समय।  
@@ -252,8 +248,3 @@ Result after JS: Hello from JavaScript!
 - इस दृष्टिकोण को Selenium के साथ मिलाकर विज़ुअल वैलिडेशन करें।
 
 इसे ट्राय करें, HTML को ट्यून करें, और देखें कि समाधान कितना लचीला है। अगर कोई समस्या आती है, तो नीचे कमेंट छोड़ें – हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

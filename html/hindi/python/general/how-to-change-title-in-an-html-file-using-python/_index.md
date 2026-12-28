@@ -34,10 +34,6 @@ title: Python का उपयोग करके HTML फ़ाइल में
 url: /hi/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके HTML फ़ाइल में शीर्षक कैसे बदलें
 
 यदि आपको प्रोग्रामेटिक रूप से HTML दस्तावेज़ में **how to change title** बदलने की आवश्यकता है, तो Python इस काम को आसान बनाता है। इस ट्यूटोरियल में आप एक HTML फ़ाइल पढ़ेंगे, `<title>` एलिमेंट को अपडेट करेंगे, और संशोधित HTML को डिस्क पर वापस सहेजेंगे—सभी स्पष्ट, चलाने योग्य कोड के साथ।
@@ -254,8 +250,3 @@ python change_title.py
 - [Aspose.Html के साथ HTML कैसे सहेजें – पूर्ण C# गाइड](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML को PNG में रेंडर कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

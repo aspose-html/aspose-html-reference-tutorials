@@ -36,10 +36,6 @@ title: Come limitare le risorse nidificate con Aspose.HTML per Python
 url: /it/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare le risorse nidificate con Aspose.HTML per Python
 
 Se hai bisogno di **limitare le risorse nidificate** durante il caricamento di una grande pagina HTML, questa guida ti mostra un modo affidabile per interrompere la ricorsione profonda usando Aspose.HTML per Python. Configurando `ResourceHandlingOptions` puoi impedire al parser di inseguire frame, iframe o import CSS senza fine che altrimenti aumenterebbero l'uso della memoria.
@@ -197,8 +193,3 @@ Se il file non può essere trovato o si verifica un altro errore, lo script stam
 Ora sai come **limitare le risorse nidificate** durante il caricamento di HTML con Aspose.HTML per Python. Creando un oggetto `ResourceHandlingOptions`, impostando `max_handling_depth` e passandolo a `HTMLDocument`, proteggi la tua applicazione da ricorsioni incontrollate mantenendo comunque la gestione delle risorse necessarie. Regola la profondità in base alle tue esigenze di prestazioni e completezza, e combina questa tecnica con altre funzionalità di Aspose.HTML per pipeline di elaborazione HTML complete.
 
 Pronto a elaborare più HTML? Prova a sperimentare con `ResourceLoadingMode` per controllare come vengono recuperate immagini e script, oppure collega il documento caricato all'API di conversione PDF per la generazione automatica di report.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

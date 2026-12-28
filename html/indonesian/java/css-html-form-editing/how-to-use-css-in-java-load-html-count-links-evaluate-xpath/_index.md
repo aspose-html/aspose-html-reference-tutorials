@@ -53,10 +53,6 @@ title: Cara Menggunakan CSS di Java – Memuat HTML, Menghitung Tautan & Mengeva
 url: /id/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan CSS di Java – Memuat HTML, Menghitung Tautan & Mengevaluasi XPath
 
 Pernah bertanya‑tanya **cara menggunakan CSS** selector saat memproses file HTML di Java? Mungkin Anda sedang membangun web‑crawler, scraper, atau hanya perlu mengaudit situs statis. Kabar baiknya? Anda tidak perlu menulis parser khusus dari nol—perpustakaan modern memungkinkan Anda menggabungkan selector CSS4 dengan ekspresi XPath 3.1 dalam satu alur kerja yang rapi.
@@ -268,17 +264,10 @@ Jika Anda merasa panduan ini membantu, silakan bagikan, beri bintang pada reposi
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit CSS - Penyuntingan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

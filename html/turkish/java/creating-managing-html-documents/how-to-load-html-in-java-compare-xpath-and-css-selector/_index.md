@@ -24,10 +24,6 @@ title: Java'da HTML Nasıl Yüklenir – XPath ve CSS Seçicisini Karşılaştı
 url: /tr/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Nasıl Yüklenir – XPath ve CSS Seçiciyi Karşılaştırma
 
 Bir Java uygulamasında **HTML nasıl yüklenir** ihtiyacınız oldu mu ama hangi sorgu yöntemini seçeceğinizden emin değildiniz? Tek başınıza değilsiniz—çoğu geliştirici HTML kazıma veya DOM manipülasyonu ile ilk kez uğradığında bu engelle karşılaşır. İyi haber? Aspose.HTML ile bir HTML dosyasını tek satırda yükleyebilir ve ardından XPath mı yoksa CSS seçicisi mi daha temiz sonuçlar verdiğine karar verebilirsiniz.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

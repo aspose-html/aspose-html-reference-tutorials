@@ -52,10 +52,6 @@ title: HTML generálása markdownból – Java útmutató PDF kimenettel
 url: /hu/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML generálása markdownból – Java útmutató PDF kimenettel
 
 Ha **HTML generálása markdownból** szeretnél egy Java‑alkalmazáson belül, és emellett nyomtatható PDF‑et is előállítani, jó helyen jársz. A README‑fájlok, műszaki specifikációk vagy blogvázlatok web‑kész oldalakká és PDF‑dokumentumokká alakítása gyakori igény a dokumentációs folyamatokban, CI/CD jelentésekben és az automatizált kiadásokban. Ez a tutorial egy teljes, azonnal futtatható megoldáson keresztül vezet végig, amely az Aspose.HTML for Java‑t használja egy `.md` fájl beolvasásához, egy `.html` fájl kiírásához, majd egy megfelelő `.pdf` létrehozásához. Nincs külső script, nincs parancssori trükk – csak tiszta Java kód, amely bármely Maven vagy Gradle projektbe beilleszthető.
@@ -280,11 +276,3 @@ Mindent lefedtünk, amire szükséged van **HTML generálása markdownból** és
 - [How To Generate Pdf From Markdown In Java Step By Step Guide](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Pdf From Html In Java Complete Step By Step Guide](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

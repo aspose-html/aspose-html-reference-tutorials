@@ -30,10 +30,6 @@ title: Utwórz dokument HTML w C# – Kompletny przewodnik programistyczny
 url: /pl/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu HTML w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **utworzyć dokument html** w C#, ale nie wiedziałeś od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem, gdy po raz pierwszy próbuje manipulować HTML po stronie serwera. W tym przewodniku pokażemy, jak **wczytać ciąg html**, znaleźć węzeł za pomocą **get element by id**, a następnie **ustawić styl czcionki** lub **zmodyfikować styl akapitu** bez użycia ciężkiego silnika przeglądarki.
@@ -261,17 +257,10 @@ Właśnie **utworzyliśmy dokument html** w C#, **wczytaliśmy ciąg html**, uż
 
 Co dalej? Spróbuj zamienić inline CSS na
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
 - [Utwórz HTML z ciągu w C# – Przewodnik po niestandardowym obsługiwaniu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Utwórz dokument HTML ze stylowanym tekstem i wyeksportuj do PDF – Pełny przewodnik](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Utwórz PDF z HTML – Przewodnik krok po kroku w C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /el/java/advanced-usage/adjust-xps-page-size/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή μεγέθους σελίδας XPS κατά τη μετατροπή HTML σε XPS σε Java
 
 Σε αυτό το σεμινάριο θα μάθετε **πώς να προσαρμόζετε το μέγεθος σελίδας XPS** κατά τη μετατροπή HTML σε XPS με το Aspose.HTML for Java. Είτε χρειάζεστε εκτυπώσιμα τιμολόγια, αρχειακές αναφορές ή ετικέτες προσαρμοσμένου μεγέθους, ο έλεγχος των διαστάσεων της σελίδας εξασφαλίζει ότι το τελικό XPS θα εμφανίζεται ακριβώς όπως προορίζεται. Θα περάσουμε από τη ρύθμιση του περιβάλλοντος, τις επιλογές απόδοσης και τη δημιουργία του τελικού XPS, ώστε να μπορείτε να ενσωματώσετε αυτή τη δυνατότητα απευθείας στις εφαρμογές Java.
@@ -235,10 +231,3 @@ renderer.render(device, html_document);
 - [Μετατροπή HTML σε XPS με Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [Προσαρμογή μεγέθους σελίδας PDF με Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Μετατροπή EPUB σε XPS με Aspose.HTML for Java](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

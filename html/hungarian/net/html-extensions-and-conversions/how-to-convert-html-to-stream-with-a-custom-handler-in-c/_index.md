@@ -58,10 +58,6 @@ title: HTML konvertálása streammé egy egyedi kezelővel C#‑ban
 url: /hu/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása stream-re egy egyedi kezelővel C#-ban
 
 Ha .NET alkalmazásban **convert HTML to stream**-re van szüksége, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Látni fogja, miért a *custom resource handler* a javasolt módja a generált HTML kimenet közvetlenül egy `MemoryStream`‑be való rögzítésnek, és megkapja a pontos kódot, amelyet ma beilleszthet a projektjébe.
@@ -279,8 +275,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

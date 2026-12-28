@@ -49,10 +49,6 @@ title: Cómo cargar HTML en Python – Guía paso a paso
 url: /es/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar HTML en Python – Tutorial completo
 
 ¿Alguna vez te has preguntado **cómo cargar HTML** en un script de Python sin volverte loco? No eres el único. Ya sea que estés raspando un sitio de noticias, procesando un informe local, o simplemente necesites extraer un titular de una plantilla de correo electrónico, dominar el arte de cargar HTML es una habilidad imprescindible para cualquier desarrollador.
@@ -231,8 +227,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Créer un PDF à partir de HTML en Java – Guide complet d'Aspose.HTML
 url: /fr/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML en Java – Guide complet Aspose.HTML
 
 Vous vous êtes déjà demandé comment **créer un PDF à partir de HTML** sans vous battre avec un rendu CSS désordonné ou des services web tiers ? Vous n'êtes pas le seul. Dans de nombreuses applications d’entreprise, il faut transformer un rapport HTML dynamique en PDF imprimable, et le faire de façon fiable peut ressembler à la chasse au licorne.  
@@ -268,17 +264,10 @@ Rappelez‑vous, les étapes clés sont :
 
 Des questions sur **save HTML as PDF**, ou envie d’approfondir les fonctionnalités avancées de **aspose html to pdf** ? Laissez un commentaire, et continuons la discussion. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

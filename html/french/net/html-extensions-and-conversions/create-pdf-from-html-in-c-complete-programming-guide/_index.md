@@ -54,10 +54,6 @@ title: Créer un PDF à partir de HTML en C# – Guide complet de programmation
 url: /fr/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML en C# – Guide de programmation complet
 
 Vous êtes‑vous déjà demandé comment **créer un PDF à partir de HTML** sans vous battre avec une douzaine d'outils en ligne de commande ? Vous n'êtes pas seul. La plupart des développeurs rencontrent ce problème lorsqu'ils doivent transformer une page web dynamique en un rapport imprimable, une facture ou une brochure téléchargeable.
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un PDF à partir de HTML – Guide étape par étape C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Convertir HTML en PDF dans .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cómo generar una tabla a partir de datos con HTML y Handlebars
 url: /es/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar una tabla a partir de datos con HTML y Handlebars
 
 Si necesitas **generar tabla a partir de datos** en una página web, este tutorial te muestra exactamente cómo. Usando un bucle simple de Handlebars puedes **poblar tabla desde JSON**, crear **filas de tabla repetidas**, y obtener una **tabla HTML dinámica** que se actualiza cada vez que la fuente cambia.
@@ -377,8 +373,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear documento HTML con Java – Obtener JSON y generar contenido](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
 - [Cómo cargar HTML en Java – Guía paso a paso](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

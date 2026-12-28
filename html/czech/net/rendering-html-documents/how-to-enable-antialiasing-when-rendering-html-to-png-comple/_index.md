@@ -29,10 +29,6 @@ title: Jak povolit antialiasing při renderování HTML do PNG – kompletní pr
 url: /cs/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing při renderování HTML do PNG – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak povolit antialiasing** ve vašem pipeline pro převod HTML na PNG? Nejste v tom sami. Když renderujete HTML stránku jako obrázek, zubaté hrany a rozmazaný text mohou zničit jinak profesionální vzhled. Dobrá zpráva? Několika řádky kódu Aspose.HTML můžete tyto linky vyhladit, zvýšit čitelnost a dokonce aplikovat tučné‑kurzívní styly písma najednou.
@@ -233,17 +229,10 @@ Pokud narazíte na potíže nebo máte nápady na rozšíření, zanechte koment
 
 ![Rendered PNG showing antialiased heading and clear paragraph – how to enable antialiasing when rendering HTML to PNG](rendered-output.png "jak povolit antialiasing při renderování HTML do PNG")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Как использовать HtmlSaveOptions в C# с Aspose.HTML
 url: /ru/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать HtmlSaveOptions в C# с Aspose.HTML
 
 Если вам нужно контролировать, как Aspose.HTML сохраняет HTML‑документ, **изучение использования HtmlSaveOptions необходимо**. В этом руководстве показано шаг за шагом, как использовать HtmlSaveOptions для включения жирных и курсивных стилей веб‑шрифтов при сохранении документа.
@@ -305,8 +301,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

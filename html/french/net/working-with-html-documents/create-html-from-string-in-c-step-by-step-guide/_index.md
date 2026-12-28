@@ -24,10 +24,6 @@ title: Créer du HTML à partir d’une chaîne en C# – Guide étape par étap
 url: /fr/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer du HTML à partir d'une chaîne en C# – Guide étape par étape
 
 Vous avez déjà eu besoin de **créer du HTML à partir d'une chaîne** dans une application .NET sans savoir par où commencer ? Vous n'êtes pas seul. De nombreux développeurs rencontrent cet obstacle lorsqu'ils souhaitent générer des pages dynamiques, des corps d'e‑mail ou du balisage prêt pour le PDF à la volée. Bonne nouvelle : avec Aspose.HTML, vous pouvez transformer une chaîne brute en un document HTML complet, choisir exactement comment il est enregistré, et même acheminer le résultat directement dans un flux mémoire. Dans ce tutoriel, nous parcourrons l’ensemble du processus — **comment enregistrer du HTML**, **convertir du HTML en flux**, et brancher un **gestionnaire de ressources personnalisé** à l’aide de `HtmlSaveOptions`.
@@ -217,8 +213,3 @@ Si ce guide vous a plu, essayez de remplacer le constructeur `HTMLDocument` par 
 ### TL;DR
 
 Vous savez maintenant comment **créer du HTML à partir d'une chaîne** en C#, contrôler **comment enregistrer le HTML**, **convertir le HTML en flux**, et brancher un **gestionnaire de ressources personnalisé** via `Aspose.HtmlSaving.HtmlSaveOptions`. Le code est entièrement exécutable, les explications couvrent le *quoi* et le *pourquoi*, et vous disposez d’astuces pour les cas limites du monde réel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

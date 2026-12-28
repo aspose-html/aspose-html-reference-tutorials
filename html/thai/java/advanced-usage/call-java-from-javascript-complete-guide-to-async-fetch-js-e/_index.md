@@ -60,10 +60,6 @@ tags:
 title: "วิธีเรียก Java จาก JavaScript ด้วย async fetch และ JS engine"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเรียก Java จาก JavaScript ด้วย async fetch และเครื่องยนต์ JS
 
 ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีเรียก Java จาก JavaScript** ด้วย Aspose.HTML, รัน JavaScript แบบอะซิงโครนัสด้วย **fetch API** สมัยใหม่, และดึงข้อมูล JSON กลับเข้าสู่ Java ตัวอย่างทำงานทั้งหมดภายในเอกสาร HTML ที่รันบน Java—ไม่ต้องใช้เว็บเซิร์ฟเวอร์ภายนอกหรือไลบรารีเพิ่มเติม เมื่อเสร็จคุณจะมีโค้ดสั้นที่พร้อมรันซึ่งแสดงสะพานที่สะอาดระหว่าง Java และ JavaScript เหมาะสำหรับการเรนเดอร์ฝั่งเซิร์ฟเวอร์หรือสถานการณ์สคริปต์แบบกำหนดเอง
@@ -293,8 +289,3 @@ A: ใช้เมธอด `JavaScriptEngine.setDebugMode(true)` เพื่�
 - [เรียก Java จาก Javascript เพิ่ม Host Object และรัน Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [วิธีรัน Javascript ใน Java คู่มือเต็ม](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [เปิดใช้งานการรันสคริปต์ใน Java คู่มือ Aspose Html เต็ม](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

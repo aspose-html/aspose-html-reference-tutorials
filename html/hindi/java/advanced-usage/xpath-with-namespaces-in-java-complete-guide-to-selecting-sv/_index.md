@@ -32,10 +32,6 @@ title: जावा में नेमस्पेस के साथ XPath �
 url: /hi/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में नेमस्पेस के साथ XPath – SVG एलिमेंट्स को चुनने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि जब आपके HTML में इनलाइन SVG हो तो **xpath with namespaces** का उपयोग कैसे करें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे डैशबोर्ड जो चार्ट एम्बेड करते हैं या वेब‑स्क्रैपर जिन्हें वेक्टर डेटा चाहिए—सिर्फ DOM को क्वेरी करना पर्याप्त नहीं है क्योंकि SVG एलिमेंट्स अलग XML नेमस्पेस में रहते हैं। अच्छी खबर? कुछ ही Java लाइनों के साथ आप SVG नेमस्पेस को रजिस्टर कर सकते हैं, एक XPath एक्सप्रेशन चला सकते हैं, और हर `<svg:path>` को निकाल सकते हैं जिसकी आपको जरूरत है।
@@ -247,8 +243,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [Aspose.HTML for Java में HTML डॉक्यूमेंट ट्री को कैसे एडिट करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java में डॉक्यूमेंट लोड इवेंट्स को कैसे हैंडल करें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Aspose.HTML for Java में SVG डॉक्यूमेंट को कैसे सेव करें](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

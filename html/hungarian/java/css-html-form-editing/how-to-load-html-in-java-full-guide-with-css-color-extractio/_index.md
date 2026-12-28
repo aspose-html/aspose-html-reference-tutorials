@@ -24,10 +24,6 @@ title: Hogyan töltsünk be HTML-t Java-ban – Teljes útmutató CSS színkivon
 url: /hu/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML-t Java-ban – Teljes útmutató CSS szín kinyerésével
 
 Valaha is elgondolkodtál már azon, **hogyan töltsünk be html**-t egy Java alkalmazásban, majd kinyerjünk egy stílust, például a szöveg színét? Nem vagy egyedül. Sok fejlesztő akad el, amikor HTML fájlt kell beolvasni, bejárni a DOM-ot, és azt kérdezi: „milyen színt látok valójában?”, anélkül, hogy böngészőt nyitna.
@@ -186,8 +182,3 @@ Most, hogy elsajátítottad a HTML betöltését és a CSS értékek olvasását
 Nyugodtan kísérletezz – az API elég rugalmas ahhoz, hogy szinte bármilyen statikus elemzési feladatot megoldjon, amit csak el tudsz képzelni.
 
 **Van kérdésed vagy egy menő felhasználási eset?** Hagyj egy megjegyzést alább, vagy nyiss egy issue-t a GitHub repón, ahol a kódrészleteket tárolod. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: النمط المحسوب للعنصر في جافا – دليل Aspose.
 url: /ar/java/css-html-form-editing/element-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # النمط المحسوب للعنصر في Java – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا **كيف تستعلم عن نمط العنصر** من ملف HTML باستخدام Java؟  
@@ -187,8 +183,3 @@ for (String name : computedStyle) {
 - [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [اختيار عنصر حسب الفئة في Java – دليل شامل](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

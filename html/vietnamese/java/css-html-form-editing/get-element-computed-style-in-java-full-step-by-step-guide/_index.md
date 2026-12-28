@@ -24,10 +24,6 @@ title: Lấy Kiểu Được Tính Toán Của Phần Tử Trong Java – Hướ
 url: /vi/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Kiểu Được Tính Toán của Phần Tử trong Java – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **get element computed style** trong Java nhưng không chắc nên dùng API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi chuyển từ lập trình phía trình duyệt sang xử lý phía máy chủ. Tin tốt là với Aspose.HTML bạn có thể tải một tệp HTML, chọn một phần tử theo lớp, và lấy bất kỳ thuộc tính CSS nào—bao gồm cả màu nền khó nắm bắt—mà không rời Java.
@@ -217,8 +213,3 @@ Chúng tôi vừa trình diễn một cách sạch sẽ, toàn diện để **ge
 Bước tiếp theo? Hãy thử mở rộng ví dụ để lặp qua tất cả các phần tử có một lớp nhất định, hoặc ghi các kiểu đã trích xuất vào tệp JSON để phân tích sâu hơn. Bạn cũng có thể kết hợp với Aspose.PDF để tạo báo cáo bao gồm các màu đã tính toán—hoàn hảo cho các pipeline kiểm thử UI tự động.
 
 Có thêm câu hỏi? Để lại bình luận, hoặc xem tài liệu chính thức của Aspose để tìm hiểu sâu hơn về DOM API. Chúc lập trình vui vẻ, và tận hưởng sức mạnh của việc trích xuất CSS phía máy chủ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

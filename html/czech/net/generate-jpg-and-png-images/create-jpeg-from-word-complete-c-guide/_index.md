@@ -61,10 +61,6 @@ title: Vytvořte JPEG z Wordu – kompletní průvodce C#
 url: /cs/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření JPEG z Wordu – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit JPEG z Wordu**, ale nebyli jste si jisti, kterou API zvolit? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když chtějí vložit náhled dokumentu na webovou stránku nebo vytvořit miniatury pro e‑mailovou kampaň.  
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [převést docx na png – vytvořit zip archiv c# tutoriál](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Jak povolit antialiasing při převodu DOCX na PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Převést HTML na JPEG v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

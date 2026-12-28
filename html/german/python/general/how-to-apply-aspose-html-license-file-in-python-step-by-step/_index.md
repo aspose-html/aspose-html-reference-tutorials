@@ -61,10 +61,6 @@ title: Wie man die Aspose.HTML‑Lizenzdatei in Python anwendet – Schritt‑f�
 url: /de/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Aspose.HTML license file in Python anwendet – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie die **Aspose.HTML license file** in einem Python‑Projekt anwenden müssen, zeigt Ihnen dieser Leitfaden den genauen Code, den Sie benötigen. Egal, ob Sie ein Web‑Scraping‑Tool erstellen oder HTML‑Berichte generieren, das korrekte Laden der Lizenz schaltet den vollen Funktionsumfang frei, ohne Evaluations‑Wasserzeichen.
@@ -227,8 +223,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Metered‑Lizenz in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Metered‑Lizenz in .NET mit Aspose.HTML anwenden (Koreanisch)](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Metered‑Lizenz i .NET med Aspose.HTML (Schwedisch)](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

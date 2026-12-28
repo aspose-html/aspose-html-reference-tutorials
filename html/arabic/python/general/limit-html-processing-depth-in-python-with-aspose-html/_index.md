@@ -54,10 +54,6 @@ title: حد عمق معالجة HTML في بايثون باستخدام Aspose.H
 url: /ar/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد عمق معالجة HTML في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **تحديد عمق معالجة HTML في بايثون**، فإن Aspose.HTML توفر طريقة بسيطة للقيام بذلك. التحكم في عمق معالجة CSS وJavaScript يمنع سلاسل الموارد المتداخلة بعمق من استهلاك الذاكرة الزائدة، وهو أمر أساسي للصفحات الكبيرة أو مهام الدُفعات على الخادم.
@@ -192,8 +188,3 @@ Processed HTML saved to processed.html
 - [موفر تدفق الذاكرة في .NET مع Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [كيفية استخدام Aspose لتصيير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل كامل خطوة بخطوة](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

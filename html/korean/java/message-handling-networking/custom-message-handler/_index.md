@@ -57,10 +57,6 @@ url: /ko/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML에서 Java 사용자 지정 핸들러 추가 방법
 
 ## 소개
@@ -179,9 +175,3 @@ A: Aspose 커뮤니티 포럼 [here](https://forum.aspose.com/c/html/29)에서 �
 - [Aspose.HTML을 사용한 .NET에서 URL로 HTML 로드하기](/html/net/html-document-manipulation/load-html-using-url/)
 - [Aspose.HTML을 사용한 .NET 환경 구성](/html/net/advanced-features/environment-configuration/)
 - [Aspose.HTML을 사용한 .NET에서 스트림 공급자 만들기](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

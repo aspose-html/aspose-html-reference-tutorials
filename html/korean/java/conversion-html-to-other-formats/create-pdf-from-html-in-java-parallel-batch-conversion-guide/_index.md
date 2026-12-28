@@ -22,10 +22,6 @@ title: Java에서 HTML을 PDF로 만들기 – 병렬 배치 변환 가이드
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 – Java를 이용한 병렬 배치 변환
 
 Ever needed to **create PDF from HTML** but felt stuck juggling dozens of files one by one? You're not the only one. In many projects—invoice generators, static site archivers, or automated report pipelines—turning a pile of HTML pages into PDFs is a daily grind.  
@@ -248,8 +244,3 @@ Remember, the core ideas—**convert html to pdf**, **how to use threadpool**, a
 Ready for the next step? Try adding custom `PdfSaveOptions`, experiment with dynamic directory scanning, or integrate this snippet into a Spring Boot microservice that accepts HTML uploads via REST. The sky’s the limit, and now you have a solid foundation to build on.
 
 Happy coding, and may your PDFs always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

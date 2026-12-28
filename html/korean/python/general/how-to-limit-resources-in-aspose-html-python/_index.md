@@ -55,10 +55,6 @@ title: Aspose.HTML Python에서 리소스를 제한하는 방법
 url: /ko/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Python에서 리소스 제한하는 방법
 
 거대한 HTML 파일을 가져올 때 **리소스를 제한하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 페이지에 수십 개의 이미지, 스크립트, 스타일시트가 중첩될 때 기본 로더는 메모리를 사탕을 탐하는 아이보다 더 빨리 소모할 수 있습니다. 좋은 소식은? Aspose.HTML은 세밀한 제어를 제공하며, 이 가이드에서는 **리소스를 제한하는 방법**을 단계별로 보여줍니다.
@@ -209,8 +205,3 @@ print(f"Loaded pages: {len(doc.pages)}")
 - [시간 제한 설정 방법 – Aspose.HTML for Java에서 네트워크 시간 제한 관리](/html/english/java/message-handling-networking/network-timeout/)
 - [Aspose.HTML for Java 런타임 서비스에서 시간 제한 설정 방법](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Aspose.HTML for Java에서 문자 집합 설정 방법](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

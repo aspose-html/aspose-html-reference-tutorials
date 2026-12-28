@@ -48,10 +48,6 @@ title: 고정 스레드 풀을 사용한 Java HTML to PDF 변환
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고정 스레드 풀을 사용한 Java HTML을 PDF로 변환
 
 If you need to **convert html to pdf java** and your current single‑threaded script stalls on dozens of files, you’re in the right place. In many web‑centric applications we generate a batch of HTML reports that must be archived, emailed, or stored as PDFs for compliance. By leveraging a **fixed thread pool java**, you can **process files in parallel**, cutting conversion time dramatically while keeping memory usage predictable.
@@ -273,10 +269,3 @@ A: 각 작업 내부에서 `AtomicInteger`를 증가시키고 성공적인 변�
 - [병렬 Html To Pdf 변환을 위한 고정 스레드 풀 만들기](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java 스레드 풀 튜토리얼: 여러 Html 파일을 Pdf로 변환](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf in Java 빠른 단계별 가이드](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

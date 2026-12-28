@@ -26,10 +26,6 @@ title: Generar HTML desde JavaScript en Java – Guía completa paso a paso
 url: /es/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar HTML desde JavaScript – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **generar HTML desde JavaScript** mientras se ejecuta dentro de un entorno Java puro? Tal vez estés construyendo un scraper sin cabeza, un generador de PDF, o simplemente quieras probar un fragmento sin abrir un navegador. En este tutorial recorreremos exactamente eso—usando Aspose.HTML para Java para ejecutar un script async, obtener JSON, y luego **save HTML document Java**‑style.  
@@ -246,8 +242,3 @@ Desde aquí puedes:
 - Integrar este flujo en un servicio web que devuelva instantáneas de HTML pre‑renderizado.
 
 Pruébalo, ajusta el tiempo de espera, cambia el endpoint de la API, o añade CSS—tus posibilidades solo están limitadas por la imaginación. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

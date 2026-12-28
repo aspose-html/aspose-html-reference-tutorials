@@ -23,10 +23,6 @@ title: Zapisz HTML jako Markdown w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako Markdown w Javie – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **zapisz HTML jako markdown** bez wyrywania włosów? Nie jesteś sam. Wielu programistów Java napotyka trudności, gdy muszą *wyeksportować html do markdown* dla generatorów stron statycznych lub potoków dokumentacji.  
@@ -177,8 +173,3 @@ Omówiliśmy wszystko, co potrzebne, aby **zapisz HTML jako markdown** w Javie �
 Gotowy na kolejny krok? Spróbuj przekonwertować katalog stron, poeksperymentuj z innymi flagami `MarkdownSaveOptions` lub zintegrować proces w pipeline CI/CD. Cokolwiek wybierzesz, masz teraz solidną, godną cytowania podstawę do eksportowania HTML do markdown w każdym projekcie Java.
 
 Miłego kodowania i niech Twój Markdown zawsze będzie czysty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

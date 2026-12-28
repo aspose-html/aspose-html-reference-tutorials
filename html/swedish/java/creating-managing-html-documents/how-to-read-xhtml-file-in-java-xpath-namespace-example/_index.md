@@ -23,10 +23,6 @@ title: Hur man läser en XHTML‑fil i Java – XPath‑namnrymdsexempel
 url: /sv/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser XHTML-fil i Java – XPath Namespace‑exempel
 
 Har du någonsin behövt **läsa en XHTML-fil** och hämta alla länkar från den, men XML‑namnutrymmet gjorde det svårt? Du är inte ensam. I mitt dagliga arbete med web‑scraping och dokumentbehandling är `xmlns`‑attributet ett vanligt hinder – särskilt när du bara vill ha en snabb lista med `href`‑värden.  
@@ -254,8 +250,3 @@ Härifrån kan du utöka lösningen – lagra URL:erna i en lista, filtrera efte
 Lycka till med kodningen, och låt inte namnrymder bromsa dig!  
 
 ![Diagram som visar hur Java‑programmet läser en XHTML‑fil, tillämpar en namnrymd‑medveten XPath och skriver ut href‑värden – hur man läser xhtml‑fil](https://example.com/images/xhtml-read-diagram.png "hur man läser xhtml‑fil")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

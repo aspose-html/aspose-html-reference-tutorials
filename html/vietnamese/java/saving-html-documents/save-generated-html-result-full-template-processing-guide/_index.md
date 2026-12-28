@@ -56,10 +56,6 @@ title: Lưu Kết Quả HTML Được Tạo – Hướng Dẫn Toàn Diện Xử
 url: /vi/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Kết Quả HTML Được Tạo – Hướng Dẫn Xử Lý Mẫu Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu kết quả HTML được tạo** mà không làm rối tóc không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một trình tạo trang tĩnh, một công cụ tạo mẫu email, hoặc chỉ cần đổ một số dữ liệu vào một trang được định dạng đẹp mắt, các bước thực tế rất đơn giản một khi bạn phân tách chúng.
@@ -264,8 +260,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tải Tài Liệu HTML Từ Tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Lưu Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Xử Lý Dữ Liệu và Quản Lý Luồng trong Aspose.HTML cho Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

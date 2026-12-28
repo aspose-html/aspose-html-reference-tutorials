@@ -60,10 +60,6 @@ tags:
 title: "如何從 JavaScript 呼叫 Java、使用非同步 fetch 與 JS 引擎"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 JavaScript async fetch 與 JS 引擎呼叫 Java
 
 在本教學中，您將學習如何使用 Aspose.HTML 從 JavaScript 呼叫 Java，使用現代的 **fetch API** 執行非同步 JavaScript，並將 JSON 資料取回至 Java。此範例完全在 Java 支援的 HTML 文件內執行——不需要外部 Web 伺服器或額外函式庫。完成後，您將擁有一段可直接執行的程式碼，展示 Java 與 JavaScript 之間的乾淨橋接，適用於伺服器端渲染或自訂腳本情境。
@@ -308,9 +304,3 @@ A: 使用 `JavaScriptEngine.setDebugMode(true)` 方法，將 console 訊息輸�
 - [從 JavaScript 呼叫 Java 並新增 Host 物件與執行 Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [在 Java 中執行 Javascript 完整指南](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [在 Java 中啟用腳本執行 完整 Aspose Html 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีจัดรูปแบบ HTML ด้วย Aspose.Html –
 url: /th/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจัดรูปแบบ HTML ด้วย Aspose.Html – ตั้งค่าแบบอักษรใน C#
 
 เคยสงสัยไหมว่า **วิธีจัดรูปแบบ HTML** ด้วยโปรแกรมโดยไม่ต้องแก้ไขไฟล์ CSS? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่สร้าง HTML แบบเรียลไทม์, หรือคุณต้องการบังคับให้หน้าตาและความรู้สึกขององค์กรสอดคล้องกันในหลายสิบหน้า ที่สร้างขึ้น. ไม่ว่ากรณีใด คุณก็ต้องการวิธีที่เชื่อถือได้ในการ **โหลดเอกสาร HTML**, ปรับแต่งลักษณะของมัน, และบันทึกผลลัพธ์—ทั้งหมดจาก C#.
@@ -233,8 +229,3 @@ defaultStyleSheet.FontFamily = "MyFont";
 อย่ากลัวที่จะทดลอง—อาจจะเพิ่มโลโก้ขององค์กร, แทรกลายน้ำ, หรือเปลี่ยนเป็นฟอนต์อื่น. ความเป็นไปได้ไม่มีที่สิ้นสุด, และ API ทำให้ทุกอย่างง่ายดาย.
 
 มีคำถามหรือกรณีการใช้งานที่เจ๋ง? แสดงความคิดเห็นด้านล่าง, แล้วเราจะต่อเนื่องการสนทนากัน. สนุกกับการจัดรูปแบบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

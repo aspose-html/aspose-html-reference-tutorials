@@ -76,10 +76,6 @@ title: Jak włączyć antyaliasing przy renderowaniu HTML do PNG – przewodnik 
 url: /pl/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć antyaliasing przy renderowaniu HTML do PNG – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak włączyć antyaliasing**, renderując HTML do PNG? Być może zrobiłeś szybki zrzut ekranu i tekst wyglądał ząbkowanie, a linie były nieco szorstkie na brzegach. To powszechny problem, szczególnie gdy potrzebujesz wyraźnej grafiki do raportów lub materiałów marketingowych. W tym tutorialu przeprowadzimy Cię przez czysty, gotowy do produkcji sposób **renderowania HTML do PNG** z gładkimi krawędziami, własnymi wymiarami i jednowierszową operacją zapisu.
@@ -283,17 +279,10 @@ Jeśli napotkasz problemy lub masz pomysły na rozszerzenia, zostaw komentarz po
 
 ![Screenshot showing antialiased PNG output from HTML rendering – how to enable antialiasing](assets/antialiasing-demo.png "How to enable antialiasing when rendering HTML to PNG")
 
-
 ## Co powinieneś się nauczyć dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Salvar HTML em ZIP com Aspose.HTML – guia completo
 url: /pt/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar HTML em ZIP com Aspose.HTML – guia completo
 
 Se você precisa **salvar HTML em ZIP** rapidamente, este tutorial mostra exatamente como fazer isso com Aspose.HTML para .NET. Ao final das duas primeiras frases, você entenderá como um **custom resource handler** permite controlar onde cada recurso termina, permitindo **converter HTML em ZIP**, **salvar HTML como ZIP**, ou **criar ZIP a partir de HTML** com apenas algumas linhas de código.
@@ -251,8 +247,6 @@ Agora o arquivo também contém `README.txt`, demonstrando como **create zip fro
 
 Abaixo está um programa de console de arquivo único que você pode copiar, colar e executar. Ele inclui todas as partes discutidas acima.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -260,8 +254,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Como salvar HTML em C# – Guia completo usando um Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Como compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Salvar HTML como ZIP – Tutorial completo em C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Δημιουργία Αντικειμένου ResourceHandlingOptions�
 url: /el/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Παραδείγματος ResourceHandlingOptions για Φόρτωση HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε ένα παράδειγμα ResourceHandlingOptions** ώστε να μην καταστρέφει ο parser μια τεράστια σελίδα HTML; Δεν είστε οι μόνοι—μεγάλα έγγραφα με ένθετα scripts, frames ή includes μπορούν γρήγορα να μετατρέψουν μια απλή εξαγωγή σε εφιάλτη.  
@@ -171,8 +167,3 @@ if __name__ == "__main__":
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

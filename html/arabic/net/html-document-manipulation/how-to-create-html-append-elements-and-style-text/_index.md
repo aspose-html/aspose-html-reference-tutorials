@@ -22,10 +22,6 @@ title: كيفية إنشاء HTML – إضافة العناصر وتنسيق ا�
 url: /ar/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء HTML – إلحاق العناصر وتنسيق النص
 
 هل تساءلت يومًا **كيف تنشئ HTML** من C# دون اللجوء إلى بناء السلاسل النصية؟ لست وحدك. في العديد من سيناريوهات أتمتة الويب أو توليد البريد الإلكتروني تحتاج إلى نهج قائم على DOM يتيح لك إلحاق عنصر إلى الـ body، وتنسيقه، والحفاظ على الأمان النوعي.  
@@ -218,8 +214,3 @@ class Program
 - **خيارات تصدير:** مرّر `HTMLDocument` مباشرة إلى Aspose.PDF أو Aspose.Words لإنتاج ملفات PDF أو DOCX دون الحاجة لسلسلة وسيطة.
 
 لا تتردد في التجربة، وكسر الأشياء، ثم إصلاحها—هذه أسرع طريقة لاستيعاب برمجة الـ DOM في C#. لديك أسئلة أو حالة استخدام مختلفة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

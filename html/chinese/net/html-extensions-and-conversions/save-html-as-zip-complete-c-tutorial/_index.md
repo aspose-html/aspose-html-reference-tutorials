@@ -19,10 +19,6 @@ title: 将HTML保存为ZIP – 完整C#教程
 url: /zh/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 保存为 ZIP – 完整 C# 教程
 
 是否曾想过在不使用第三方工具的情况下 **将 HTML 保存为 ZIP**？你并不孤单。许多开发者需要归档完整的网页——包括图片、CSS 和脚本——以便后续发布、存储或分析。好消息是：使用 Aspose.HTML 可以通过编程实现，而关键在于一个 **自定义资源处理器**，它会把每个获取的资源直接写入 ZIP 条目。
@@ -212,8 +208,3 @@ using (var zip = ZipFile.OpenRead(zipPath))
 接下来可以尝试把 `FileStream` 换成 `MemoryStream`，直接从 ASP.NET Core API 端点返回 ZIP。或者对提取出的 CSS 进行后处理——比如在存档前先运行压缩工具。可能性几乎无限，而核心概念始终如一：让 Aspose.HTML 去抓取，让你的处理器去写入。
 
 如果遇到问题，请查看控制台输出的警告，并记住上面的技巧。祝你归档愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

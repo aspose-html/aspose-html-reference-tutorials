@@ -30,10 +30,6 @@ title: C#로 HTML 문서 만들기 – 완전 프로그래밍 가이드
 url: /ko/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 문서 만들기 – 완전 프로그래밍 가이드
 
 C#에서 **create html document**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다; 많은 개발자들이 서버 측에서 HTML을 조작하려고 할 때 처음 겪는 장벽입니다. 이 가이드에서는 **load html string** 방법, **get element by id**로 노드를 찾는 방법, 그리고 무거운 브라우저 엔진을 사용하지 않고 **set font style** 또는 **modify paragraph style**을 적용하는 방법을 단계별로 안내합니다.
@@ -264,8 +260,3 @@ class Program
 - [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [스타일이 적용된 텍스트와 함께 HTML 문서 만들기 및 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTML에서 PDF 만들기 – C# 단계별 가이드](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

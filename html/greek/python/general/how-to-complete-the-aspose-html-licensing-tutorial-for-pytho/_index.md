@@ -52,10 +52,6 @@ title: Πώς να ολοκληρώσετε το σεμινάριο αδειοδ
 url: /el/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML οδηγός αδειοδότησης – ενεργοποιήστε την άδειά σας σε Python
 
 Αν ψάχνετε για ένα **aspose html licensing tutorial**, βρίσκεστε στο σωστό μέρος. Αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα για τη φόρτωση και ενεργοποίηση μιας άδειας Aspose.HTML όταν εργάζεστε με Python στο .NET runtime. Στο τέλος του άρθρου θα έχετε ένα πλήρως αδειοδοτημένο περιβάλλον και έναν γρήγορο τρόπο να επαληθεύσετε ότι η άδεια εφαρμόστηκε σωστά.
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Εφαρμογή Μετρημένης Άδειας σε .NET χρησιμοποιώντας Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Χρήση Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Создать HTML из строки и экспортировать в 
 url: /ru/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML из строки и экспорт в Markdown (Python)
 
 Если вам нужно **создать HTML из строки** и затем **преобразовать HTML в Markdown**, это руководство проведёт вас через весь процесс. Вы узнаете, как экспортировать HTML в Markdown, контролируя, какие функции — такие как ссылки и абзацы — будут включены.
@@ -268,8 +264,3 @@ test_markdown_file(output_path)
 - [Создание HTML из строки в C# — руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

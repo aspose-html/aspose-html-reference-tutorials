@@ -37,10 +37,6 @@ title: Crea opzioni di gestione delle risorse per caricare pagine HTML di grandi
 url: /it/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea opzioni di gestione delle risorse per caricare pagine HTML di grandi dimensioni
 
 Se devi **creare opzioni di gestione delle risorse** per un file HTML massiccio, questa guida ti mostra esattamente come configurarle e poi **caricare in modo sicuro contenuti di pagine HTML di grandi dimensioni**. Le pagine grandi spesso contengono script, immagini o risorse esterne nidificate in profondità che possono far sì che un parser ricorra indefinitamente. Limitando la profondità di caricamento automatico mantieni prevedibile l'uso della memoria ed eviti timeout.
@@ -188,8 +184,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come rendere l'HTML – Guida completa con gestore di risorse personalizzato](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Come salvare l'HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Gestore di risorse personalizzato in Aspose HTML – Guida al salvataggio su stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

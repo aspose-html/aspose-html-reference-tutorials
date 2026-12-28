@@ -23,10 +23,6 @@ title: معالج الموارد المخصص في Aspose HTML – دليل ح
 url: /ar/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص – التقاط مخرجات HTML باستخدام Aspose HTML
 
 هل احتجت يوماً إلى **معالج موارد مخصص** لاعتراض كل ملف تكتبه Aspose HTML أثناء التحويل؟ ربما أردت توجيه HTML أو الصور أو CSS مباشرة إلى الذاكرة بدلاً من القرص. هذا سيناريو شائع جداً عندما تقوم بإنشاء خدمة ويب يجب أن تظل بلا حالة أو عندما تريد ببساطة **حفظ HTML إلى تدفق** للمعالجة لاحقاً.
@@ -279,8 +275,3 @@ class SaveToStreamTutorial
 - **البث مباشرة إلى استجابة HTTP** في ASP.NET Core للتنزيل الفوري.
 
 جرّب ذلك وسترى مدى قوة **معالج الموارد المخصص** المخصَّص في السيناريوهات الواقعية. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

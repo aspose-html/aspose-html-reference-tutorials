@@ -24,10 +24,6 @@ title: Como criar HTML com texto estilizado – Guia completo de C#
 url: /pt/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar HTML com Texto Estilizado – Guia Completo em C#
 
 Já se perguntou **como criar HTML** a partir de C# sem lutar com concatenação de strings? Você não está sozinho. Em muitos projetos você precisa gerar um pequeno trecho de marcação—talvez o corpo de um e‑mail ou um relatório dinâmico—mantendo o estilo limpo e fácil de manter. A boa notícia? Com Aspose.HTML você pode fazer isso programaticamente, e verá exatamente **como aplicar font** settings, **estilizar texto em negrito itálico**, e **adicionar elemento de parágrafo** sem sair do seu IDE.
@@ -235,8 +231,3 @@ Experimente, ajuste a família de fontes, brinque com outros flags `WebFontStyle
 ![Captura de tela do HTML gerado exibindo texto em negrito‑itálico – como criar html](/images/generated-html.png){alt="captura de tela de como criar html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

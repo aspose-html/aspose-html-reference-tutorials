@@ -54,10 +54,6 @@ title: जावा में HTML को PDF में बदलें – स�
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML को PDF में बदलें – समानांतर बैच गाइड
 
 क्या आपने कभी सोचा है कि **जावा में HTML को PDF में कैसे बदलें** बिना CPU को थकाए? शायद आपके पास रिपोर्ट, इनवॉइस या मार्केटिंग पेजों की एक फ़ोल्डर है और आपको उन्हें जल्दी‑से‑जल्दी PDF में बदलना है। अच्छी खबर? आप **कई HTML फ़ाइलों को समानांतर रूप से PDF में बदल सकते हैं**, जिससे वह थकाऊ, सिंगल‑थ्रेडेड लूप की तुलना में मिनटों की बचत होती है।
@@ -278,8 +274,3 @@ java.io.IOException: ...
 
 **प्रश्न: अगर मुझे PNG जैसे अन्य फ़ॉर्मेट में बदलना हो तो क्या करें?**  
 उत्तर:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

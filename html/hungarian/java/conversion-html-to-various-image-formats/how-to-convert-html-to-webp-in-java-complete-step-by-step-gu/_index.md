@@ -26,10 +26,6 @@ title: Hogyan konvertáljunk HTML-t WebP-re Java-ban – Teljes lépésről‑l�
 url: /hu/java/conversion-html-to-various-image-formats/how-to-convert-html-to-webp-in-java-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t WebP-re Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondoltad már, **hogyan konvertáljunk HTML-t WebP-re** anélkül, hogy parancssori eszközökkel küzdenél? Lehet, hogy van egy statikus landing oldalad, és egy apró, veszteségmentes képre van szükséged a főbannerhez. Tapasztalatom szerint a leggyorsabb mód, ha egy könyvtárra bízzuk a nehéz munkát, és az Aspose HTML for Java pontosan ezt teszi.
@@ -218,8 +214,3 @@ Készen állsz a következő kihívásra? Próbáld meg egy egész HTML könyvt�
 Ha hasznosnak találtad ezt az útmutatót, nyugodtan oszd meg, csillagozd meg a repót, vagy hagyj megjegyzést a saját tippjeiddel. Boldog kódolást!
 
 ![Hogyan konvertáljunk HTML-t WebP-re példa](placeholder-image.png "Hogyan konvertáljunk HTML-t WebP-re")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

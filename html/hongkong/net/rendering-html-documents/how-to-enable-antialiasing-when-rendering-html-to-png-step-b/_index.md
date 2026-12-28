@@ -73,10 +73,6 @@ title: 渲染 HTML 為 PNG 時如何啟用抗鋸齒 – 步驟指南
 url: /zh-hant/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 HTML 轉換為 PNG 時啟用抗鋸齒 – 完整指南
 
 有沒有想過 **如何在將 HTML 轉換為 PNG 時啟用抗鋸齒**？也許你曾快速截圖，結果文字呈現鋸齒狀，或線條邊緣有點粗糙。這是常見的痛點，尤其在需要為報告或行銷素材提供清晰圖形時更是如此。在本教學中，我們將一步步示範一種乾淨、可投入生產環境的 **將 HTML 轉換為 PNG** 方法，具備平滑邊緣、自訂尺寸，以及一行程式碼完成儲存。
@@ -280,7 +276,6 @@ A: PNG 本身支援透明度。只要 HTML 未設定背景色，或在選項中�
 
 ![截圖顯示 HTML 渲染後的抗鋸齒 PNG 輸出 – 如何啟用抗鋸齒](assets/antialiasing-demo.png "如何在將 HTML 轉換為 PNG 時啟用抗鋸齒")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索其他實作方式。
@@ -288,8 +283,3 @@ A: PNG 本身支援透明度。只要 HTML 未設定背景色，或在選項中�
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

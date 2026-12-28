@@ -46,10 +46,6 @@ title: ปิดการใช้งานรูปภาพภายนอก�
 url: /th/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปิดการใช้งานรูปภาพภายนอกขณะเรนเดอร์หน้าเว็บเป็น PNG ใน Java
 
 เคยต้อง **ปิดการใช้งานรูปภาพภายนอก** เมื่อคุณเรนเดอร์หน้าเว็บเป็น PNG ด้วย Java หรือไม่? บางทีคุณอาจกำลังสร้างบริการสร้างภาพย่อที่ต้องแยกออกจากอินเทอร์เน็ตสาธารณะ หรือคุณแค่ต้องการรับประกันว่าไม่มีรูปภาพของบุคคลที่สามรั่วไหลระหว่างการแปลง ไม่ว่ากรณีใด คุณมาถูกที่แล้ว
@@ -260,8 +256,3 @@ Happy coding, และอย่าลืมแชร์เรื่องรา
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอน](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [วิธีแก้ไข CSS - การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

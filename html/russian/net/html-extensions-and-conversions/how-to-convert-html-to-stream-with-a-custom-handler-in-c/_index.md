@@ -58,10 +58,6 @@ title: Как преобразовать HTML в поток с пользова�
 url: /ru/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать HTML в поток с помощью пользовательского обработчика в C#
 
 Если вам нужно **конвертировать HTML в поток** в приложении .NET, это руководство показывает полное, готовое к запуску решение. Вы увидите, почему *custom resource handler* является рекомендуемым способом захвата сгенерированного HTML‑вывода напрямую в `MemoryStream`, и получите точный код, который можно вставить в ваш проект уже сегодня.
@@ -289,8 +285,3 @@ Response.ContentType = "text/html";
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Πώς να εξάγετε SVG – Πλήρης οδηγός για τη�
 url: /el/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε SVG – Πλήρης Οδηγός για την Αποθήκευση Αρχείων SVG από HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε SVG** από μια ιστοσελίδα χωρίς να αντιγράψετε χειροκίνητα το markup; Δεν είστε ο μόνος. Οι προγραμματιστές συχνά χρειάζεται να εξάγουν διανυσματικά γραφικά από HTML σελίδες—είτε για τη δημιουργία βιβλιοθήκης σχεδιαστικών πόρων είτε για επεξεργασία εικονιδίων κατά παρτίδες. Σε αυτό το tutorial θα δείτε έναν γρήγορο, αξιόπιστο τρόπο να **εξάγετε SVG από HTML**, να αποθηκεύσετε κάθε γραφικό ως ξεχωριστό αρχείο, και ακόμη να μετατρέψετε αποσπάσματα HTML SVG σε αυτόνομα περιουσιακά στοιχεία.
@@ -272,8 +268,3 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 - [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg σε pdf java – Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

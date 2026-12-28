@@ -23,10 +23,6 @@ title: Skapa HTML från sträng i C# – Steg‑för‑steg guide
 url: /sv/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML från sträng i C# – Steg‑för‑steg guide
 
 Har du någonsin behövt **create HTML from string** i en .NET‑app och inte vetat var du ska börja? Du är inte ensam. Många utvecklare stöter på detta hinder när de vill generera dynamiska sidor, e‑postmeddelanden eller PDF‑klar markup i farten. Den goda nyheten? Med Aspose.HTML kan du omvandla en rå sträng till ett fullständigt HTML‑dokument, bestämma exakt hur det sparas, och till och med skicka resultatet direkt till ett minnesström. I den här handledningen går vi igenom hela processen—**how to save HTML**, **convert HTML to stream**, och kopplar in en **custom resource handler** med `HtmlSaveOptions`.
@@ -216,8 +212,3 @@ Om du gillade den här genomgången, prova att byta ut `HTMLDocument`‑konstruk
 ### TL;DR
 
 Du vet nu hur du **create HTML from string** i C#, styr **how to save HTML**, **convert HTML to stream**, och kopplar in en **custom resource handler** via `Aspose.HtmlSaving.HtmlSaveOptions`. Koden är fullt körbar, förklaringarna täcker både *vad* och *varför*, och du har tips för verkliga edge‑cases
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

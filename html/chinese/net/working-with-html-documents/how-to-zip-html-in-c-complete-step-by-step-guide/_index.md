@@ -22,19 +22,6 @@ title: 如何在 C# 中压缩 HTML – 完整的逐步指南
 url: /zh/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中压缩 HTML – 完整分步指南
 
 是否曾经需要 **how to zip html** 文件，以便将页面及其 CSS、图片和脚本打包成一个单一的文件？你并不是唯一的需求者。在许多网页部署场景中，你希望得到一个可移植的包，同事只需将其放入文件夹即可立即打开。好消息是，只需几行 C# 代码和 Aspose.HTML 库，你就可以 **save html with css**、嵌入图片，并 **create zip archive c#**，无需任何临时文件夹。
@@ -270,8 +257,3 @@ class Program
 如果本指南对你有帮助，请分享、留言你的改进方案，或查阅 Aspose.HTML 文档，了解更多高级场景，如 PDF 转换或 HTML 转图片渲染。祝编码愉快！
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="how to zip html illustration"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

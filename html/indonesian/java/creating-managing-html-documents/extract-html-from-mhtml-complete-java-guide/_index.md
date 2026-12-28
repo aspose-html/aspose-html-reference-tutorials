@@ -23,10 +23,6 @@ title: Ekstrak HTML dari MHTML – Panduan Java Lengkap
 url: /id/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak HTML dari MHTML – Panduan Java Lengkap
 
 Pernah perlu **mengekstrak HTML dari MHTML** tetapi tidak yakin harus mulai dari mana? Mungkin Anda menerima email yang diarsipkan (`.mht`) dan ingin mendapatkan isi bersih untuk pratinjau web, atau Anda sedang membuat skrip migrasi yang mengubah arsip lama menjadi halaman HTML modern. Dalam kedua kasus, masalahnya sama: Anda memiliki arsip web satu‑file dan Anda membutuhkan markup HTML mentah darinya.
@@ -231,8 +227,3 @@ Silakan sesuaikan cuplikan kode: ganti `FileInputStream` dengan `ByteArrayInputS
 - Gabungkan ini dengan **Apache POI** untuk menyematkan HTML bersih ke dalam dokumen Word atau PDF.
 
 Punya pertanyaan tentang kasus tepi tertentu atau ingin berbagi cara Anda memperluas skrip? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

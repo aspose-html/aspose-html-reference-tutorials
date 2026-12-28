@@ -37,10 +37,6 @@ title: Hogyan korlátozhatók az erőforrások HTML‑ról PDF‑re és Markdown
 url: /hu/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk az erőforrásokat HTML‑ről PDF‑re és Markdown‑ra
 
 Ha nagy léptékű HTML‑konverzió során **how to limit resources**‑re van szükséged, ez az útmutató a teljes megoldást mutatja be. Az erőforrás‑kezelési beállítások konfigurálásával megelőzheted a mély külső lekéréseket, alacsonyan tarthatod a memóriahasználatot, és még mindig pontos PDF és Markdown kimenetet kapsz.
@@ -188,8 +184,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑val – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑tól PDF‑re Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
 - [Hogyan konvertáljunk HTML‑t MHTML‑re az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

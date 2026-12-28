@@ -69,10 +69,6 @@ title: HTML renderen naar PDF in C# – Verbeter de PDF‑tekstkwaliteit
 url: /nl/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML naar PDF in C# – Verbeter PDF‑tekstkwaliteit
 
 Heb je ooit **HTML naar PDF moeten renderen** maar maakte je je zorgen dat de resulterende tekst wazig uitziet? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst proberen webpagina's om te zetten naar afdrukbare documenten. Het goede nieuws? Met een paar kleine aanpassingen kun je haarscherpe glyphs krijgen, dankzij subpixel rendering, en blijft het hele proces één enkele, nette C#‑aanroep.
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak HTML‑document met gestylede tekst en exporteer naar PDF – Volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Converteer HTML naar PDF met Aspose.HTML – Volledige manipulatiegids](/html/english/)
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

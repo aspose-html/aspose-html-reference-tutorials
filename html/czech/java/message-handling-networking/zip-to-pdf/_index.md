@@ -13,10 +13,6 @@ url: /cs/java/message-handling-networking/zip-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Jak používat Aspose.HTML pro Java – převod ZIP na PDF  
 
 ## Úvod  
@@ -209,11 +205,3 @@ document.renderTo(device);
 - [Převod HTML do PDF v .NET pomocí Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Převod SVG do PDF v .NET pomocí Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Generování šifrovaného PDF pomocí PdfDevice v .NET s Aspose.HTML](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

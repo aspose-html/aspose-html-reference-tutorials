@@ -46,10 +46,6 @@ title: Jak odczytać CSS i wyodrębnić kolor tła z pliku HTML w Javie
 url: /pl/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać CSS i wyodrębnić kolor tła z pliku HTML w Javie
 
 Jeśli potrzebujesz **how to read css** z statycznego dokumentu HTML, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Nauczysz się **parse html file**, zlokalizować element po jego ID, pobrać obliczony styl i **extract background color** bez opuszczania kodu Javy.
@@ -255,8 +251,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Krok 4: Złożenie wszystkiego razem – pełny, uruchamialny przykład
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -264,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak uzyskać właściwość CSS w Javie – Odczytaj kolor tła elementu](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [jak używać getcomputedstyle w Javie – Wyodrębnij kolor tła i inne CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Jak odczytać CSS w Javie – Wyodrębnij obliczone style krok po kroku](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

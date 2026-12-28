@@ -76,10 +76,6 @@ title: Hogyan engedélyezhetjük az antialiasingot az Aspose HTML‑PDF konverzi
 url: /hu/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot az Aspose HTML PDF konverzióban (C#)
 
 Gondolkodtál már azon, **hogyan engedélyezzük az antialiasingot**, miközben **HTML‑t PDF‑re konvertálsz** egy Linux szerveren vagy egy nagy DPI‑jú munkaállomáson? Nem vagy egyedül. Sok valós projektben az alapértelmezett szöveg recésnek tűnik, különösen, ha a kimenetet modern kijelzőkön nézik.  
@@ -275,8 +271,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

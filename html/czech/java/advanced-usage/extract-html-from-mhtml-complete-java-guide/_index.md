@@ -52,10 +52,6 @@ title: Extrahovat HTML z MHTML – kompletní průvodce Java
 url: /cs/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat HTML z MHTML – Kompletní průvodce pro Javu
 
 Chtěli jste někdy **extrahovat HTML z MHTML**, ale nevedeli jste, kde začít? Nejste v tom sami. Archivy MHTML balí webovou stránku, její CSS, skripty a obrázky do jediného souboru – praktické pro ukládání, ale obtížné, když chcete zpět jednotlivé části. V tomto tutoriálu vám ukážeme, jak extrahovat mhtml, převést mhtml na soubory a dokonce vytáhnout obrázky z mhtml pomocí Aspose.HTML pro Javu.
@@ -176,8 +172,6 @@ Máte složitý scénář nebo zajímavý případ použití? Podělte se o své
 **Testováno s:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -227,11 +221,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [Jak převést HTML na MHTML pomocí Aspose.HTML pro Java](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převést HTML na XPS pomocí Aspose.HTML pro Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

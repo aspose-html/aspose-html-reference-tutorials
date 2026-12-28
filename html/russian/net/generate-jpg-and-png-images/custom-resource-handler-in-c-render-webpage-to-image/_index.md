@@ -57,10 +57,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов в C# – Render Webpage to Image
 
 Ever wondered how to **custom resource handler** your way to a perfect screenshot of any site? You're not the only one. Capturing a webpage screenshot programmatically can feel like chasing a moving target, especially when you need the images and fonts saved exactly where you want them.
@@ -244,8 +240,3 @@ Feel free to drop a comment if you hit a snag or discover a clever tweak. Happy 
 - [Как сохранить HTML в C# – Полное руководство с использованием Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Создание HTML из строки в C# – Руководство по Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Как отрендерить HTML в PNG – Полное руководство C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

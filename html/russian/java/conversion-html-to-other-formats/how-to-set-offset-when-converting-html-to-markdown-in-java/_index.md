@@ -22,10 +22,6 @@ title: Как установить смещение при конвертаци�
 url: /ru/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать смещение при конвертации HTML в Markdown на Java
 
 Вы когда‑нибудь задумывались **как задать смещение**, чтобы ваши заголовки выровнялись как надо после *конвертации HTML в markdown*? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда сгенерированный Markdown начинается с `#`, а не с `##`, особенно если исходный HTML уже использует заголовки верхнего уровня. В этом руководстве мы пройдём весь процесс — загрузку HTML‑файла, настройку смещения уровня заголовков, конвертацию и, наконец, **сохранение markdown‑файла**.
@@ -178,8 +174,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 Мы рассмотрели **как задать смещение** с помощью `MarkdownSaveOptions`, продемонстрировали полный пример *convert html to markdown* и показали, как **безопасно сохранить markdown‑файл**. Следуя этим шагам, вы надёжно преобразуете HTML‑контент в чистый, учитывающий иерархию Markdown прямо из Java. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

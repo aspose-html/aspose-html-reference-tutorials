@@ -47,10 +47,6 @@ url: /ko/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-p
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 EPUB을 PDF로 변환 – 사용자 지정 스트림 제공자
 
 Java 개발자로서 파일 시스템을 건드리지 않고 빠르게 **EPUB을 PDF로 변환**해야 한다면, 여기가 바로 맞는 곳입니다. 이 단계별 튜토리얼에서는 Aspose.HTML for Java를 사용하여 **전자책 PDF 변환** 방법을 보여드리고, 전체 과정을 메모리 내에서 처리한 뒤 최종적으로 **스트림에서 PDF 저장**하는 방법을 설명합니다. Aspose에 대한 사전 경험은 필요하지 않으며, 모든 코드를 쉬운 언어로 설명합니다.
@@ -204,15 +200,8 @@ A: EPUB과 PDF 외에도 HTML, XHTML, MHTML 및 다양한 이미지 형식을 �
 **테스트 환경:** Aspose.HTML for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java를 사용하여 EPUB을 PDF로 변환 – Aspose.HTML 활용](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose.HTML for Java로 EPUB을 PDF 및 이미지로 변환](/html/java/conversion-epub-to-image-and-pdf/)
 - [Aspose HTML Java – EPUB을 XPS로 변환 튜토리얼](/html/java/conversion-epub-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

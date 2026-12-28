@@ -54,10 +54,6 @@ title: Cara mengekspor HTML ke Markdown menggunakan Python
 url: /id/python/general/how-to-export-html-to-markdown-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor HTML ke Markdown menggunakan Python
 
 Jika Anda perlu **how to export html** ke file Markdown yang bersih, panduan ini menunjukkan solusi siap‑jalankan. Pada akhir tutorial Anda akan dapat mengonversi HTML ke markdown, menyertakan tautan markdown, dan memahami seluk‑beluk markdown conversion python tanpa meninggalkan editor Anda.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Konversi HTML ke Markdown dengan Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown – Panduan Lengkap C#](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

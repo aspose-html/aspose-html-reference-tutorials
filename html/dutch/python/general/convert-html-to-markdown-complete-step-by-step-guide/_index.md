@@ -49,10 +49,6 @@ title: HTML naar Markdown converteren – Complete stapsgewijze gids
 url: /nl/python/general/convert-html-to-markdown-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Markdown converteren – Complete stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je **HTML naar Markdown kunt converteren** zonder je haar uit je hoofd te trekken? Je bent niet de enige. Of je nu een blog migreert, een API documenteert, of gewoon een schone tekstversie van een webpagina nodig hebt, het omzetten van HTML naar Markdown kan je uren handmatig gedoe besparen.
@@ -252,14 +248,8 @@ Veel plezier met converteren, en laat gerust een reactie achter als je ergens te
 
 ![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
 
-
 ## Related Tutorials
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

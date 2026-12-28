@@ -24,10 +24,6 @@ title: HTML naar afbeelding converteren in C# – Complete gids
 url: /nl/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar afbeelding converteren in C# – Complete gids
 
 Heb je ooit **HTML naar afbeelding moeten converteren** voor een dashboard‑thumbnail, een e‑mail‑preview of een PDF‑rapport? Het is een scenario dat vaker voorkomt dan je zou denken, vooral wanneer je werkt met dynamische webinhoud die ergens anders moet worden ingebed.  
@@ -182,8 +178,3 @@ Je beschikt nu over een solide, end‑to‑end‑oplossing om **HTML naar afbeel
 Van eenvoudige screenshots tot geautomatiseerde rapportgeneratie, deze techniek schaalt moeiteloos. Probeer vervolgens andere outputformaten zoals JPEG of BMP, of integreer de code in een ASP.NET Core API die de PNG direct terugstuurt naar de aanroeper. De mogelijkheden zijn praktisch eindeloos.
 
 Happy coding, en moge je gerenderde afbeeldingen altijd pixel‑perfect zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

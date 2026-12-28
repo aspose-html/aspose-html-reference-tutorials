@@ -36,10 +36,6 @@ title: Wie man Daten an eine dynamische HTML‑Tabelle mit Vor‑ und Nachnamen�
 url: /de/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Daten an eine dynamische HTML‑Tabelle mit Vor‑ und Nachnamen‑Spalten bindet
 
 Wenn Sie **Daten binden** in eine Tabelle, die mit jedem Datensatz wächst, zeigt Ihnen dieser Leitfaden eine vollständige Lösung. Sie sehen, wie man eine dynamische HTML‑Tabelle erzeugt, Tabellenzeilen füllt und den Vor‑ und Nachnamen jeder Person anzeigt, ohne wiederholtes Markup zu schreiben.
@@ -318,8 +314,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man CSS hinzufügt – Inline‑CSS zu HTML‑Dokumenten in Aspose.HTML für Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Wie man JavaScript in Aspose HTML aktiviert – HTML laden & Text extrahieren](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

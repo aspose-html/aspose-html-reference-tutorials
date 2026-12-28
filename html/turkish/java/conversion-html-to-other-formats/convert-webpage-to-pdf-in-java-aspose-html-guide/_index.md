@@ -73,10 +73,6 @@ title: Java'da Web Sayfasını PDF'ye Dönüştür – Aspose HTML Kılavuzu
 url: /tr/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Sayfasını PDF'e Dönüştürme Java – Aspose HTML Rehberi
 
 Her zaman **convert webpage to PDF** yapmak istediğinizde, hangi kütüphanenin ince ayarlı kontrol sağlayacağını bilemediniz mi? Yalnız değilsiniz. Java ekosisteminde Aspose.HTML işi zahmetsiz hâle getiriyor, sayfa boyutunu, yönlendirmeyi, kenar boşluklarını ve hatta raster çözünürlüğünü birkaç satır kodla belirlemenizi sağlıyor.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edi
 - [HTML'yi PDF'e Dönüştürme Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java'da HTML'yi PDF'e Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım‑Adım Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

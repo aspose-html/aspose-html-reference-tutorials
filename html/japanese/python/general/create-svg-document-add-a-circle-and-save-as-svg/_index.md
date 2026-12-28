@@ -58,10 +58,6 @@ title: SVGドキュメントの作成 – 円を追加し、SVGとして保存
 url: /ja/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG ドキュメントの作成 – 円を追加して SVG として保存
 
 コードから **create SVG document** が必要だったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？ あなたは一人ではありません。ベクターグラフィックに初めて触れる多くの開発者が同じ壁にぶつかります。このチュートリアルでは、**add circle to SVG** の方法と **save SVG file** の手順を示す、非常に小さく自己完結型の例を通して、ウェブやデザインツールで使用できるように **export graphic as SVG** する方法を解説します。
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java で SVG ドキュメントを保存](/html/english/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java で SVG ドキュメントを作成および管理](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Aspose.HTML for Java で SVG を画像に変換](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

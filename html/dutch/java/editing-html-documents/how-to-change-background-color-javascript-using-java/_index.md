@@ -37,10 +37,6 @@ title: Hoe de achtergrondkleur te wijzigen in JavaScript met Java
 url: /nl/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de achtergrondkleur te wijzigen met JavaScript in Java
 
 Als je de **change background color javascript** in een bestaand HTML‑bestand wilt wijzigen, kun je dat volledig vanuit Java doen zonder een browser te openen. Deze tutorial laat zien hoe je **load html in java** kunt uitvoeren, een klein JavaScript‑fragment kunt uitvoeren, en vervolgens **modify html with java** zodat de achtergrond van de pagina wordt bijgewerkt.  
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Get Computed Style Java – Haal achtergrondkleur uit HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [Hoe HTML te laden, apparaat‑DPI in te stellen & achtergrondkleur te lezen](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [HTML genereren vanuit JavaScript in Java – Complete stapsgewijze gids](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

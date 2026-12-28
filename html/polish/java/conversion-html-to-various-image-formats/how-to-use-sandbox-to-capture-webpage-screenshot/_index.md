@@ -24,10 +24,6 @@ title: Jak używać Sandbox do przechwytywania zrzutu ekranu strony internetowej
 url: /pl/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Sandbox do przechwytywania zrzutu ekranu strony internetowej
 
 Używanie sandbox do przechwytywania zrzutu ekranu strony internetowej jest częstym wymaganiem, gdy potrzebny jest piksel‑idealny podgląd responsywnej strony. W tym przewodniku pokażemy także, jak **zapisać HTML jako PNG** przy użyciu Aspose.HTML for Java, obejmując wszystko od *konwersji html na obraz* po *konwersję html na png* w jednym, powtarzalnym przykładzie.
@@ -197,8 +193,3 @@ Teraz wiesz, **jak używać sandbox** do przechwytywania zrzutu ekranu strony in
 Co dalej? Spróbuj zamienić wyjście PNG na PDF, eksperymentuj z różnymi współczynnikami `devicePixelRatio`, aby naśladować wyświetlacze Retina, lub zautomatyzuj przetwarzanie wsadowe dziesiątek adresów URL. Ta sama technika sandbox może być również wykorzystana do **konwersji html na png** w pipeline’ach CI, testach regresji wizualnej lub generowaniu miniatur dla systemu zarządzania treścią.
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy, i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

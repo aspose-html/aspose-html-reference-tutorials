@@ -24,10 +24,6 @@ title: C#에서 메모리 스트림 만들기 – HTML 렌더링 및 ZIP 내보�
 url: /ko/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 메모리 스트림 만들기 – HTML 렌더링 및 ZIP 내보내기 전체 가이드
 
 C#에서 **메모리 스트림을 만들고** HTML 문서를 PNG 이미지, ZIP 파일로 변환하거나 실시간으로 글꼴 스타일을 바꾸는 방법을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 문서의 메모리 내 표현이 필요하지만 파일 시스템을 건드리고 싶지 않을 때 많은 개발자들이 난관에 봉착합니다.
@@ -273,8 +269,3 @@ class Program
 - 여러 HTML 페이지를 하나의 ZIP으로 **결합하여 대량 내보내기**.
 
 자유롭게 실험해 보시고, 문제가 발생하면 주저하지 말고 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

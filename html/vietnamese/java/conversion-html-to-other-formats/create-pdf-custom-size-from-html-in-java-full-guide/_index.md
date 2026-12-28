@@ -52,10 +52,6 @@ title: Cách đặt kích thước trang PDF khi chuyển đổi HTML sang PDF t
 url: /vi/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt kích thước trang PDF khi chuyển HTML sang PDF trong Java
 
 Bạn đã bao giờ cần **tạo tệp PDF kích thước tùy chỉnh** từ nguồn HTML nhưng không chắc cách kiểm soát kích thước hoặc độ nét của hình ảnh? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi đầu ra A4 mặc định trông không đúng với mẫu hoá đơn hoặc tờ rơi marketing của họ.  
@@ -230,11 +226,3 @@ A: Cần giấy phép thương mại Aspose.HTML cho production; giấy phép đ
 - [Chuyển HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Cách chuyển HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Chuyển Canvas sang PDF với Aspose.HTML cho Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

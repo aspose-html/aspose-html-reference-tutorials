@@ -25,10 +25,6 @@ title: Webpagina opslaan als ZIP met Aspose.HTML – Complete C#-handleiding
 url: /nl/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webpagina opslaan als ZIP met Aspose.HTML – Complete C# Tutorial
 
 Moet je **webpagina opslaan als zip** voor offline archivering, geautomatiseerd testen, of gewoon om een momentopname van een site te leveren? Je bent niet de enige. In deze tutorial lopen we stap voor stap door hoe je **URL naar zip converteert**, **HTML naar zip exporteert**, en zelfs **webpagina downloadt als zip** met een handvol nette C#‑regels.  
@@ -211,8 +207,3 @@ A: De ingebouwde `ZipArchive` ondersteunt geen encryptie. In dat geval kun je de
 
 - **Herbruik de `ZipHandler`** bij het verwerken van meerdere pagina's in een batch; reset gewoon de onderliggende `MemoryStream` tussen runs.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 使用 Aspose.HTML 在 Java 中执行 JavaScript – 完整指南
 url: /zh/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中执行 JavaScript – 完整教程
 
 有没有想过 **在 Java 中执行 JavaScript** 而不打开浏览器？你并不是唯一有这种需求的人。许多 Java 开发者在需要运行客户端脚本时会碰壁——比如动态填写表单或读取只能通过 JavaScript 计算的值。
@@ -260,8 +256,3 @@ Result after JS: Hello from JavaScript!
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

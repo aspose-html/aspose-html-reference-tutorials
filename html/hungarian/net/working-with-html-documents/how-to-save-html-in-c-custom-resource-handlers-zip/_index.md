@@ -23,10 +23,6 @@ title: HTML mentése C#-ban – Egyedi erőforráskezelők és ZIP
 url: /hu/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk HTML-t C#‑ban – Egyéni erőforráskezelők és ZIP
 
 Valaha is elgondolkodtál **hogyan mentheted el a HTML‑t** C#‑ban anélkül, hogy a fájlrendszert érintenéd? Lehet, hogy egy e‑mail sablonhoz kell a markup, vagy közvetlenül a böngészőbe szeretnéd streamelni. Akárhogy is, a probléma ugyanaz: van egy `HTMLDocument` objektumod, de nem tudod, hová kell mennie a kimenetnek.
@@ -285,8 +281,3 @@ A `MemoryResourceHandler` minden adatot RAM‑ban tart, ami kisebb oldalaknál r
 ## Összegzés
 
 Most már tudod, **hogyan mentheted el a HTML‑t** C#‑ban egy egyéni `MemoryResourceHandler` segítségével, és láttad egy konkrét megvalósítást annak, **hogyan hozhatsz létre ZIP** archívumot egy `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

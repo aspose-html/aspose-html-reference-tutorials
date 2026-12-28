@@ -24,10 +24,6 @@ title: Δημιουργία ροής μνήμης c# – Οδηγός δημιο
 url: /el/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία memory stream c# – Οδηγός δημιουργίας προσαρμοσμένου stream
 
 Έχετε χρειαστεί ποτέ να **create memory stream c#** αλλά δεν ήσασταν σίγουροι ποιο API να επιλέξετε; Δεν είστε ο μόνος. Σε πολλά παλιά έργα θα βρείτε το `IOutputStorage`, ενώ τα νεότερα codebases προτιμούν το `ResourceHandler`. Σε κάθε περίπτωση, ο στόχος είναι ο ίδιος: να παραχθεί ένα `Stream` που το framework σας μπορεί να καταναλώσει.
@@ -259,8 +255,3 @@ A: Το σύγχρονο `ResourceHandler` προσθέτει μικρό overhea
 Μόλις καλύψαμε το **create memory stream c#** από κάθε γωνία που μπορεί να συναντήσετε. Τώρα ξέρετε **how to create stream** χρησιμοποιώντας τόσο το legacy pattern `IOutputStorage` όσο και τη νέα κλάση `ResourceHandler`, καθώς επίσης είδατε πρακτικές συμβουλές για **how to handle resources** με υπευθυνότητα και για την επέκταση του pattern με **custom stream creation** για μεγάλα αρχεία ή async σενάρια.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

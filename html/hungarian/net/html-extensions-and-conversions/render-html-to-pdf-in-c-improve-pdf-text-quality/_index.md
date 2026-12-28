@@ -70,10 +70,6 @@ title: HTML PDF-re renderelése C#-ban – A PDF szövegminőségének javítás
 url: /hu/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PDF-be C#-ban – PDF szövegminőség javítása
 
 Valaha szükséged volt **HTML PDF-be renderelésére**, de aggódtál, hogy a kapott szöveg elmosódott lesz? Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor először próbálja meg a weboldalakat nyomtatható dokumentumokká konvertálni. A jó hír? Néhány apró módosítással borotvaéles betűket kaphatsz a subpixel renderelésnek köszönhetően, és az egész folyamat egyetlen, tiszta C# hívás marad.
@@ -249,8 +245,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML dokumentum létrehozása formázott szöveggel és exportálás PDF-be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF-be konvertálása Java-ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

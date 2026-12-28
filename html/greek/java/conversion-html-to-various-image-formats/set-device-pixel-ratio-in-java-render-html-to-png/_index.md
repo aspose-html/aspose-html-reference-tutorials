@@ -24,10 +24,6 @@ title: Ορισμός του λόγου εικονοστοιχείων της σ
 url: /el/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ορισμός device pixel ratio σε Java – Render HTML σε PNG
 
 Έχετε ποτέ χρειαστεί να **ορίσετε device pixel ratio** ενώ δημιουργείτε ένα στιγμιότυπο οθόνης μιας ιστοσελίδας σε Java; Ίσως να δημιουργείτε μια υπηρεσία προεπισκόπησης για κινητές συσκευές, ή απλώς θέλετε μια καθαρή μικρογραφία που να φαίνεται σωστά σε οθόνη Retina. Ό,τι και να είναι, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία **html to png conversion**, και θα δείτε ακριβώς πώς να **save webpage as png** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML.
@@ -206,8 +202,3 @@ public class MobileRenderTutorial {
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αλλάξετε το URL με μια δυναμική σελίδα, πειραματιστείτε με διαφορετικές τιμές `devicePixelRatio`, ή ενσωματώστε αυτό το snippet σε ένα endpoint Spring Boot που επιστρέφει PNG κατά απαίτηση. Ο ουρανός είναι το όριο, και με τα θεμέλια σταθερά, θα βρείτε εύκολο να επεκτείνετε αυτή τη λύση.
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε ένα σχόλιο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

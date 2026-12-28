@@ -53,10 +53,6 @@ title: 在 HTML 中使用 Aspose.HTML for Java 執行 JavaScript – 完整指�
 url: /zh-hant/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 中使用 Aspose.HTML for Java 執行 JavaScript – 完整指南
 
 有沒有想過如何從純 Java 應用程式 **run JavaScript in HTML**？也許你正在構建伺服器端的 HTML 渲染器，或需要在腳本修改頁面後提取資料。在本教學中，我們將示範如何使用 Aspose.HTML for Java 執行腳本、query selector Java，以及取得元素文字內容——全部不需要瀏覽器。  
@@ -229,8 +225,3 @@ Paragraph text: Hello from JavaScript!
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تضمين الخطوط عند تحويل EPUB إلى PDF – 
 url: /ar/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تحويل EPUB إلى PDF – دليل Java
 
 هل تساءلت يومًا **كيفية تضمين الخطوط** عندما تحتاج إلى تحويل ملف EPUB إلى PDF مصقول؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدو PDF الناتج كفوضى من الخطوط الافتراضية للنظام بدلاً من الطباعة الجميلة للكتاب الإلكتروني الأصلي.  
@@ -192,8 +188,3 @@ public class ConvertEpubToPdf {
 - تجربة قيم هوامش مختلفة لتناسب أحجام صفحات محددة (`set pdf margins` لكل طابعة مستهدفة).  
 
 لا تتردد في تعديل الكود، تجربة خطوط مختلفة، أو دمج هذا مع ميزات Aspose أخرى مثل تشفير PDF. برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا تحتفظ بطباعة مثالية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

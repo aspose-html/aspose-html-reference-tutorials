@@ -7,10 +7,6 @@ weight: 21
 url: /fr/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Édition de formulaires CSS et HTML avec Aspose.HTML pour Java
 
 ## Introduction
@@ -47,12 +43,6 @@ Apprenez à charger un document HTML en Java, utiliser des sélecteurs CSS et ex
 
 ### [Obtenir le style calculé Java – Extraire la couleur d'arrière-plan du HTML](./get-computed-style-java-extract-background-color-from-html/)
 Apprenez à extraire la couleur d'arrière-plan d'un élément HTML en utilisant la méthode GetComputedStyle en Java avec Aspose.HTML.
-
-
-
-
-
-
 
 ### [Obtenir le style calculé d'un élément en Java – Guide complet étape par étape](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Apprenez à récupérer le style calculé d'un élément HTML en Java avec Aspose.HTML, grâce à un guide détaillé pas à pas.
@@ -131,7 +121,6 @@ Apprenez à récupérer la propriété CSS display d'un élément avec Aspose.HT
 ### [Comment obtenir le CSS d'un élément HTML en Java – Guide complet](./how-to-get-css-from-an-html-element-in-java-complete-guide/)
 Apprenez à extraire les styles CSS d'un élément HTML en Java avec Aspose.HTML grâce à ce guide complet et pratique.
 
-
 ### [Obtenir la valeur d'une propriété CSS en Java – Guide complet avec Aspose.HTML](./get-css-property-value-in-java-complete-guide-with-aspose-ht/)
 Apprenez à récupérer la valeur d'une propriété CSS en Java à l'aide d'Aspose.HTML dans ce guide complet.
 
@@ -140,9 +129,3 @@ Apprenez à extraire et lire les feuilles de style CSS d'un document HTML en Jav
 
 ### [Comment lire le CSS et extraire la couleur d’arrière‑plan d’un fichier HTML en Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Comment lire le CSS en Java et extraire la couleur de fond d’un élément. Apprenez à analyser un fichier HTML, à obtenir le style d’un élément et à lire la couleur de fond.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

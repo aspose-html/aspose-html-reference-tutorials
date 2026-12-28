@@ -24,10 +24,6 @@ title: Получить вычисленный стиль в Java – извл�
 url: /ru/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить вычисленный стиль Java – извлечь цвет фона из HTML
 
 Когда‑нибудь вам нужно было **get computed style java** для конкретного элемента, но вы не знали, с чего начать? Вы не одиноки — разработчики часто сталкиваются с проблемой, пытаясь прочитать окончательные значения CSS, которые применит браузер. В этом руководстве мы пройдем процесс загрузки HTML‑документа java, поиска целевого элемента и использования Aspose.HTML для получения его вычисленного стиля, включая неуловимый цвет фона.
@@ -216,8 +212,3 @@ Now that the basics are under your belt, consider extending the example:
 - Скомбинируйте с Selenium для сквозного UI‑тестирования, где проверяете визуальные свойства.
 
 The sky’s the limit, and the pattern stays the same: load, locate, compute, extract. Happy coding, and may your CSS always resolve exactly as you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: 'Hur man exporterar länkar: Konvertera HTML till Markdown med Aspose.Wor
 url: /sv/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar länkar: Konvertera HTML till Markdown med Aspose.Words
 
 Har du någonsin undrat **how to export links** från en HTML‑sida utan att skriva en egen parser? Du är inte ensam. Många utvecklare behöver omvandla webbinnehåll till ren Markdown, men de vill bara ha hyperlänkarna och paragraftexten – inget annat. I den här handledningen visar vi exakt det, med hjälp av Aspose.Words för Python. I slutet kommer du att känna till **html to markdown**‑konvertering, hur man **extract links from html**, och hela arbetsflödet för **convert document to markdown**.
@@ -275,8 +271,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

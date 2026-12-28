@@ -63,10 +63,6 @@ title: Преобразование SVG в PNG в Python — Полное пош
 url: /ru/python/general/convert-svg-to-png-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация SVG в PNG на Python – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **конвертировать SVG в PNG** с помощью Python, но вы не знали, какую библиотеку выбрать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, когда им нужны растровые изображения для веб‑миниатюр или PDF‑отчетов. В этом руководстве мы пройдем процесс загрузки SVG‑файла, выбора надёжного *python svg converter*, и в конце **сохраним SVG как PNG** всего несколькими строками кода. К концу у вас будет переиспользуемый скрипт, работающий в Windows, macOS и Linux.
@@ -270,8 +266,3 @@ def batch_convert(source_dir: pathlib.Path, dest_dir: pathlib.Path, dpi: int = 9
 - [svg to png java – Конвертация SVG в изображение с Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Отображение SVG‑документа как PNG в .NET с Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Использование Aspose.HTML в .NET для рендеринга SVG‑документа в PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

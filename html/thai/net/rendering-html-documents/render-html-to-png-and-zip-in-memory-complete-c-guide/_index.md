@@ -23,10 +23,6 @@ title: เรนเดอร์ HTML เป็น PNG และ ZIP ในหน
 url: /th/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็น PNG และ ZIP ในหน่วยความจำ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **render HTML to PNG** อย่างรวดเร็วและบรรจุแหล่งที่มาพร้อมกับทรัพยากรของมันหรือไม่? บางทีคุณอาจกำลังสร้างบริการสร้างภาพย่อ, ตัวสร้างพรีวิวอีเมล, หรือเครื่องมือรายงานที่จัดส่งแพ็คเกจ HTML ที่เป็นอิสระเอง. ไม่ว่ากรณีใด จุดเจ็บปวดมักจะเหมือนกัน: คุณมีสตริงของมาร์กอัป, คุณต้องการสไตล์ให้, คุณต้องการภาพเรสเตอร์, และคุณต้องการบีบอัดทุกอย่างโดยไม่ต้องสัมผัสระบบไฟล์.
@@ -226,8 +222,3 @@ class Program
 เราได้อธิบายขั้นตอนการทำงาน **render html to png** อย่างครบถ้วนพร้อมกับ **create zip in memory**, **load html from string**, **add bold style html**, และ **save html as zip**. โค้ดเป็นอิสระ, ใช้เพียง Aspose.HTML และ .NET base class library, และแสดงผลลัพธ์ทั้งภาพเรสเตอร์และการเก็บเป็น archive.
 
 ขั้นตอนต่อไป? ลองเปลี่ยน PNG เป็น JPEG, ทดลองกับ CSS transforms, หรือสตรีม ZIP ตรงไปยัง HTTP response เพื่อเป็น endpoint ดาวน์โหลด. คุณยังสามารถฝังหลายหน้า HTML ลงใน archive เดียว—เพียงสร้าง `Document` เพิ่มเติมและเรียก `doc.Save` ด้วย `resourceHandler` เดียวกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

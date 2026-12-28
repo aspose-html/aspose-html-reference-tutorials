@@ -23,10 +23,6 @@ title: Tạo PDF từ HTML – Hướng dẫn C# đầy đủ với khử răng 
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng không chắc thư viện nào sẽ cho bạn văn bản sắc nét và đồ họa mượt mà? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi chuyển đổi các trang web thành PDF có thể in được trong khi vẫn giữ nguyên bố cục, phông chữ và chất lượng hình ảnh.  
@@ -289,8 +285,3 @@ Tiếp theo, bạn có thể khám phá **cách chuyển đổi HTML sang PDF** 
 Có câu hỏi nào khác? Hãy để lại bình luận, thử nghiệm các tùy chọn, và chúc bạn lập trình vui vẻ! 
 
 ![Sơ đồ mô tả luồng từ tệp HTML → engine Aspose.HTML → tệp PDF (tạo pdf từ html)](image-placeholder.png "Luồng chuyển đổi Create PDF from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

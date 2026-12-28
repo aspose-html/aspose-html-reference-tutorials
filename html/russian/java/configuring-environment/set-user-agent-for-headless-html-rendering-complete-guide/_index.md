@@ -24,10 +24,6 @@ title: Установка агента пользователя для безг�
 url: /ru/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить User Agent для безголового рендеринга HTML — Полное руководство
 
 Когда‑нибудь вам нужно было **установить user agent** при скрапинге сайта, но вы не были уверены, как это влияет на отрисованную страницу? Вы не одиноки. Во многих безголовых сценариях сервер решает, какой HTML отправить, исходя из строки UA, поэтому правильная настройка может стать разницей между пустой страницей и нужным вам контентом.
@@ -186,8 +182,3 @@ Title: Example Domain
 Далее попробуйте заменить URL на сайт, который отдаёт разный контент в зависимости от строки UA, или поэкспериментируйте с более высокими значениями DPI, чтобы увидеть, как меняются CSS‑макеты. Вы также можете изучить перегрузки `HTMLDocument.save` библиотеки для создания PDF — ещё один удобный способ архивировать отрендеренные страницы.
 
 Удачной разработки, и пусть ваши скраперы остаются незамеченными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

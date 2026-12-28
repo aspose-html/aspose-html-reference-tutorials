@@ -37,10 +37,6 @@ title: Cách giới hạn tài nguyên lồng nhau với Aspose.HTML cho Python
 url: /vi/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên lồng nhau với Aspose.HTML cho Python
 
 Nếu bạn cần **giới hạn tài nguyên lồng nhau** khi tải một trang HTML lớn, hướng dẫn này sẽ chỉ cho bạn cách đáng tin cậy để dừng đệ quy sâu bằng Aspose.HTML cho Python. Bằng cách cấu hình `ResourceHandlingOptions` bạn có thể ngăn trình phân tích theo đuổi các frame, iframe hoặc import CSS vô hạn, những thứ nếu không sẽ làm tăng tiêu thụ bộ nhớ.
@@ -200,8 +196,3 @@ Nếu tệp không tìm thấy hoặc có lỗi khác, script sẽ in ra thông 
 Bây giờ bạn đã biết cách **giới hạn tài nguyên lồng nhau** khi tải HTML với Aspose.HTML cho Python. Bằng cách tạo một đối tượng `ResourceHandlingOptions`, thiết lập `max_handling_depth`, và truyền nó vào `HTMLDocument`, bạn bảo vệ ứng dụng khỏi đệ quy không kiểm soát đồng thời vẫn xử lý được các tài nguyên cần thiết. Điều chỉnh độ sâu sao cho phù hợp với yêu cầu về hiệu năng và độ đầy đủ, và kết hợp kỹ thuật này với các tính năng khác của Aspose.HTML để xây dựng pipeline xử lý HTML toàn diện.
 
 Sẵn sàng xử lý thêm HTML? Hãy thử nghiệm với `ResourceLoadingMode` để kiểm soát cách hình ảnh và script được tải, hoặc nối tài liệu đã tải vào API chuyển đổi PDF để tự động tạo báo cáo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

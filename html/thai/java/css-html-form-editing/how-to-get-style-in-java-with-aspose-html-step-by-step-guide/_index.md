@@ -22,10 +22,6 @@ title: วิธีรับสไตล์ใน Java ด้วย Aspose.HTML 
 url: /th/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงสไตล์ใน Java ด้วย Aspose.HTML – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัย **วิธีดึงสไตล์** จากองค์ประกอบ DOM ขณะทำการพาร์ส HTML ฝั่งเซิร์ฟเวอร์หรือไม่? บางทีคุณอาจต้องการอ่านสีของปุ่มเพื่อให้ตรงกับสเปคแบรนด์, หรือคุณต้องการขนาดฟอนต์ที่แม่นยำสำหรับไพป์ไลน์การเรนเดอร์ PDF สรุปคือคุณต้องการวิธีที่เชื่อถือได้ในการ **ดึงสีพื้นหลัง** และ **ดึงขนาดฟอนต์** จากหน้าเว็บที่อาจดึง CSS จากหลายไฟล์ภายนอก  
@@ -176,8 +172,3 @@ Button font size: 14px
 ลองทดลองกับคุณสมบัติ CSS อื่น ๆ, media queries, หรือแม้แต่สตริง HTML แบบไดนามิก (`new HTMLDocument("<html>…</html>")`) รูปแบบเดียวกันใช้ได้: load → wait → select → compute → extract
 
 มีคำถามเกี่ยวกับกรณีขอบเฉพาะหรืออยากดูวิธีจัดการกับ CSS variables? แสดงความคิดเห็นด้านล่าง, ฉันยินดีอธิบายเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

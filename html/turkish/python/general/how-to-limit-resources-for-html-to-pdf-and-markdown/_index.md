@@ -36,10 +36,6 @@ title: HTML'den PDF ve Markdown'a kaynakları nasıl sınırlarsınız
 url: /tr/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF ve Markdown'e Kaynakları Sınırlama
 
 Büyük ölçekli bir HTML dönüşümü sırasında **kaynakları nasıl sınırlayacağınızı** öğrenmeniz gerekiyorsa, bu kılavuz size tam çözümü gösterir. Kaynak‑işleme seçeneklerini yapılandırarak derin dış çağrıları önler, bellek kullanımını düşük tutar ve yine de doğru PDF ve Markdown çıktısı elde edersiniz.
@@ -179,8 +175,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
 - [Aspose.HTML for Java ile HTML'yi MHTML'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

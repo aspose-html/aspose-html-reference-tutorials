@@ -30,10 +30,6 @@ title: تحميل HTML من URL والحصول على أيقونات الموق�
 url: /ar/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل HTML من URL والحصول على أيقونات الموقع – دليل كامل
 
 هل احتجت يومًا إلى **load HTML from URL** فقط لسحب شعار صغير للموقع؟ لست وحدك. سواء كنت تبني مديرًا للعلامات المرجعية، لوحة تحكم SEO، أو مجرد مشروع هواية شخصي، فإن الحصول على أيقونات المواقع هو جزء صغير لكنه أساسي من اللغز.
@@ -199,8 +195,3 @@ for site in domains:
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [تحميل مستندات HTML من تدفق مع Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

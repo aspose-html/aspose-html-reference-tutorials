@@ -51,10 +51,6 @@ title: java ile jar sürümünü nasıl alırsınız – hızlı rehber
 url: /tr/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da kütüphane sürümünü alın – kütüphane sürümünü gösteren hızlı rehber
 
 Java uygulamasını hata ayıklarken **kütüphane sürümünü** almanız gerektiğinde ve nereden bakacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz; birçok geliştirici, derleme “gizemli kutu” gibi hissettiğinde bu engelle karşılaşıyor. İyi haber şu ki, sürümü almak çok kolay—tek bir çağrı yeterli ve **kütüphane sürümünü** doğrudan konsolda **göster**ebilirsiniz. Bu rehberde ayrıca Aspose.HTML için **print library version java** nasıl yapılacağını da ele alacağız, böylece hangi jar dosyasını çalıştırdığınızı asla merak etmeyeceksiniz.
@@ -255,10 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Java’da Kütüphane Sürümünü Al – Kütüphane Sürümünü Gösteren Hızlı Rehber](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [ZIP Dosyasını Java’da Oku – Aspose.HTML Mesaj İşleyici Öğreticisi](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [ZIP Girişini Java’da Oku – Aspose.HTML’de ZIP İşleyici](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

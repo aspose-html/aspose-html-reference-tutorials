@@ -25,10 +25,6 @@ title: Převod HTML na PDF v Javě – Kompletní průvodce sandboxem
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PDF v Javě – Kompletní průvodce sandboxem
 
 Už jste někdy potřebovali **převést HTML na PDF** v Javě, ale nebyli jste si jisti, která knihovna vám poskytne správnou rovnováhu mezi rychlostí a věrností? Nejste v tom sami. Mnoho vývojářů bojuje s podivnostmi vykreslování, nastavením DPI a stále tajemným řetězcem user‑agent, když se snaží **generovat PDF z HTML**.
@@ -181,8 +177,3 @@ Právě jsme prošli kompletním, připraveným pro produkci příkladem, který
 Vezměte kód, upravte cesty a začněte ještě dnes převádět své webové stránky. Potřebujete zpracovat desítky souborů? Zabalte úryvek do smyčky, upravte `PdfSaveOptions` a získáte škálovatelný pipeline.
 
 Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělte, jak jste přizpůsobili user‑agent pro SEO‑orientovanou generaci PDF. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

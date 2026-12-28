@@ -74,10 +74,6 @@ title: Как включить антиалиасинг при конверта�
 url: /ru/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание в конвертации Aspose HTML в PDF (C#)
 
 Задумывались ли вы когда‑нибудь **как включить сглаживание**, пока **конвертируете HTML в PDF** на сервере Linux или рабочей станции с высоким DPI? Вы не одиноки. Во многих реальных проектах текст по умолчанию выглядит зубчатым, особенно когда результат просматривается на современных дисплеях.  
@@ -271,8 +267,3 @@ class MyResourceHandler : ResourceHandler
 - [Конвертировать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
 - [Как конвертировать HTML в PDF на Java – Используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

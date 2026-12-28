@@ -64,10 +64,6 @@ url: /ko/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB에서 이미지 추출 – EPUB을 이미지로 변환하기 위한 사용자 지정 스트림 제공자 지정
 
 이 튜토리얼에서는 사용자 지정 스트림 제공자를 사용하여 **Aspose.HTML for Java** 로 **EPUB 파일에서 이미지를 추출하는 방법**을 배웁니다. 클라우드 기반 전자책 미리보기 서비스를 구축하거나 디지털 라이브러리용 썸네일을 생성해야 할 경우, 여기서 보여주는 접근 방식은 파일 시스템에 접근하지 않고도 이미지 출력에 대한 완전한 제어를 제공합니다.
@@ -206,14 +202,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java를 사용하여 EPUB를 이미지로 변환 – 사용자 지정 페이지 크기 설정](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose.HTML for Java로 EPUB를 이미지로 변환하는 방법](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB를 PDF로 – 사용자 지정 스트림 제공자 지정](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

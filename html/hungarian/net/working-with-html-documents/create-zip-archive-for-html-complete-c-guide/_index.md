@@ -25,10 +25,6 @@ title: Zip-archívum létrehozása HTML-hez – Teljes C# útmutató
 url: /hu/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zip archívum létrehozása HTML-hez – Teljes C# útmutató
 
 Valaha is szükséged volt **zip archívum létrehozására** egy weboldalhoz, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor egy HTML jelentést, egy offline dokumentációs csomagot vagy egy statikus weboldal pillanatfelvételét szeretnék szállítani. A jó hír? Néhány C# sorral és az Aspose.HTML‑el **HTML-t menthetünk zip‑be** úgy, mintha varázslat lenne.
@@ -232,8 +228,3 @@ Futtasd a programot (`dotnet run`, ha a .NET CLI‑t használod), és a ZIP kés
 Most megtanultuk, hogyan **zip archívumot hozhatunk létre** egy HTML oldalhoz C#‑ban és az Aspose.HTML‑lel, bemutatva egy **egyedi erőforráskezelő** működését, a **HTML mentésének zip‑be** pontos lépéseit, valamint néhány gyakorlati tippet a valós környezetekhez. Akár offline dokumentációgenerátort, jelentéskészítő motorot vagy egyszerű „töltsd le ezt az oldalt” funkciót építesz, ez a minta könnyen skálázható.
 
 Next, you might explore **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

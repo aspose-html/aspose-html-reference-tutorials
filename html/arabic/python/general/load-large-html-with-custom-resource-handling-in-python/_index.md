@@ -30,10 +30,6 @@ title: تحميل HTML كبير مع معالجة موارد مخصصة في ب�
 url: /ar/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملفات HTML الكبيرة مع معالجة الموارد المخصصة في بايثون
 
 إذا كنت بحاجة إلى **load large HTML** في بايثون، يوضح هذا الدليل كيفية القيام بذلك باستخدام Aspose.HTML. باستخدام **custom resource handling** يمكنك تحديد عمق الموارد المتداخلة، والحفاظ على استهلاك الذاكرة متوقعًا، وتجنب التكرار اللانهائي عندما تشير الصفحة إلى العديد من الأصول الخارجية.
@@ -229,8 +225,3 @@ print(f"Processed HTML saved to {output_path}")
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

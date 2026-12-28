@@ -22,10 +22,6 @@ title: 'Aspose HTML 저장 옵션: C#에서 HTML을 스트림으로 저장'
 url: /ko/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Save HTML to Stream in C#
 
 HTML 파일 시스템을 건드리지 않고 생성된 HTML 문서를 바로 잡아야 할 때 **Aspose HTML Save Options**가 필요하셨나요? 여러분만 그런 것이 아닙니다. 많은 웹 중심 애플리케이션에서 메모리 상에 모든 것을 유지하고 싶어 합니다—단위 테스트, 네트워크를 통한 마크업 전송, 혹은 단순히 임시 파일을 피하고자 할 때 말이죠.  
@@ -225,8 +221,3 @@ class Program
 다음 단계는? 핸들러를 확장해 CSS 파일도 캡처하거나, 결과 문자열을 바로 HTTP 응답으로 파이프해 보세요. 같은 인메모리 문서에서 `PdfSaveOptions`를 사용해 PDF를 생성하는 것도 간단합니다—Aspose가 그 전환을 손쉽게 해줍니다.
 
 질문이나 특이한 사용 사례가 있나요? 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

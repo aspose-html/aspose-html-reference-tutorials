@@ -7,10 +7,6 @@ weight: 25
 url: /ar/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الرسائل والشبكات في Aspose.HTML لـ Java
 
 ## مقدمة
@@ -61,10 +57,3 @@ url: /ar/java/message-handling-networking/
 تعلم كيفية تعيين وكيل مستخدم مخصص عند تحميل صفحات الويب في بيئة الحماية باستخدام Aspose.HTML لـ Java.
 ### [جلب بيانات API في Java باستخدام Aspose.HTML - دليل كامل](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 تعلم كيفية جلب بيانات API في Java باستخدام Aspose.HTML خطوة بخطوة في هذا الدليل الشامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

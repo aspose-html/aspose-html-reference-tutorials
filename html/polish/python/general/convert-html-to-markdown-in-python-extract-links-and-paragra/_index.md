@@ -63,10 +63,6 @@ title: Konwertuj HTML na Markdown w Pythonie – łatwo wyodrębniaj linki i aka
 url: /pl/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do Markdown w Pythonie – łatwe wyodrębnianie linków i akapitów
 
 Jeśli potrzebujesz **konwertować HTML do Markdown**, zachowując tylko przydatne części, ten przewodnik pokaże Ci, jak zrobić to w kilku linijkach Pythona. Niezależnie od tego, czy scrapujesz wpisy na blogu, archiwizujesz dokumentację, czy czyszczysz treść e‑maili, nauczysz się niezawodnego sposobu wyodrębniania linków z HTML i zapisywania HTML jako Markdown.
@@ -249,8 +245,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertowanie HTML do Markdown w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konwertowanie HTML do Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Jak ustawić offset przy konwersji HTML do Markdown w Javie](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

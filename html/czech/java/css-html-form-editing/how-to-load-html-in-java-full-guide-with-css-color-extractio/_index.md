@@ -23,10 +23,6 @@ title: Jak načíst HTML v Javě – Kompletní průvodce s extrakcí barev z CS
 url: /cs/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Javě – Kompletní průvodce s extrakcí barvy CSS
 
 Už jste se někdy zamysleli **how to load html** v Java aplikaci a pak chtěli získat styl, jako je barva textu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují načíst HTML soubor, projít DOM a zeptat se „jakou barvu vlastně vidím?“, aniž by otevřeli prohlížeč.  
@@ -185,8 +181,3 @@ Nyní, když jste zvládli načítání HTML a čtení CSS hodnot, zvažte rozš
 Klidně experimentujte – API je dostatečně flexibilní pro téměř jakýkoli úkol statické analýzy, který si dokážete představit.
 
 **Máte otázky nebo skvělý případ použití?** Zanechte komentář níže nebo otevřete issue v GitHub repozitáři, kde uchováváte své ukázky. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

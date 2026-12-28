@@ -23,10 +23,6 @@ title: 'java fixed thread pool: liczenie obrazów w równoległych plikach'
 url: /pl/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Samouczek równoległego zliczania obrazów
 
 Zastanawiałeś się kiedyś, jak **java fixed thread pool** przejść przez dziesiątki plików HTML i szybko policzyć obrazy? Być może patrzyłeś na katalog stron, pomyślałeś „muszę wiedzieć, ile znaczników `<img>` ma każdy plik”, a potem zdałeś sobie sprawę, że jednowątkowa pętla zajęłaby wieczność.  
@@ -250,8 +246,3 @@ Właśnie przeszliśmy przez kompletny, samodzielny przykład, który pokazuje, 
 Wypróbuj go, zmodyfikuj liczbę wątków i ewentualnie dodaj eksport wyników do CSV. Nie ma granic, gdy połączysz solidne podstawy współbieżności z przydatną biblioteką taką jak Aspose.HTML. Szczęśliwego kodowania!  
 
 ![java fixed thread pool diagram](image.png){alt="diagram java fixed thread pool"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

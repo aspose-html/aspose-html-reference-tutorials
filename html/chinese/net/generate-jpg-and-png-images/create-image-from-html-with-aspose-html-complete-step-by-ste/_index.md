@@ -22,10 +22,6 @@ title: 使用 Aspose.HTML 将 HTML 转换为图像 – 完整分步指南
 url: /zh/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 从 HTML 创建图像 – 完整分步指南
 
 是否曾需要 **从 HTML 创建图像**，却不确定哪个库能够在没有浏览器引擎的情况下完成？你并不孤单。许多开发者在想将网页的微小快照嵌入 PDF 报告、电子邮件或桌面小部件时都会遇到这个难题。
@@ -266,8 +262,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

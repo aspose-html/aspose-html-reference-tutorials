@@ -35,10 +35,6 @@ title: إنشاء HTML من قالب باستخدام Aspose.HTML لجافا
 url: /ar/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من قالب باستخدام Aspose.HTML for Java
 
 إذا كنت بحاجة إلى **إنشاء HTML من قالب** في تطبيق Java، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى كيف **تحول القالب إلى HTML** عن طريق تحميل بيانات XML أو JSON، تعبئة العناصر النائبة، وحفظ الملف النهائي—كل ذلك باستخدام Aspose.HTML for Java.
@@ -259,8 +255,3 @@ HTML generation complete. Check populated.html.
 - [Generate New HTML Documents using Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

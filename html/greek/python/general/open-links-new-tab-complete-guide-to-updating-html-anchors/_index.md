@@ -48,10 +48,6 @@ title: Άνοιγμα συνδέσμων σε νέα καρτέλα – Πλήρ
 url: /el/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα Συνδέσμων σε Νέα Καρτέλα – Πλήρης Οδηγός για την Ενημέρωση των Άγκυρων HTML
 
 Ποτέ χρειάστηκε να **ανοίξετε συνδέσμους σε νέα καρτέλα** σε μια στατική σελίδα HTML αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν καθαρίζουν παλιές ιστοσελίδες ή προσθέτουν βελτιώσεις προσβασιμότητας. Σε αυτό το tutorial θα περάσουμε από μια πρακτική λύση που **προσθέτει target blank**, **αλλάζει το στόχο του συνδέσμου**, και αποθηκεύει με ασφάλεια **το τροποποιημένο html**—όλα με λίγες γραμμές Python.
@@ -267,8 +263,3 @@ anchors = soup.select(selector)
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

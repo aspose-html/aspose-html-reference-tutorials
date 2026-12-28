@@ -62,10 +62,6 @@ title: Cara Merasterisasi SVG di Python – Panduan Lengkap
 url: /id/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Rasterisasi SVG di Python – Panduan Lengkap
 
 Pernah bertanya-tanya **cara rasterisasi SVG di Python** ketika Anda membutuhkan bitmap untuk thumbnail web atau gambar yang dapat dicetak? Anda tidak sendirian. Dalam tutorial ini kami akan memandu Anda memuat SVG, mengubah dimensinya, dan mengekspornya sebagai PNG—semua dengan hanya beberapa baris kode.
@@ -272,8 +268,3 @@ Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komenta
 - [Cara Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render Dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية حفظ HTML في C# – دليل شامل مع تخزين مخ
 url: /ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML في C# – دليل كامل مع تخزين مخصص للإخراج
 
 هل تساءلت يومًا **كيف تحفظ HTML** من تطبيق C# دون أن تنتهي بملفات عشوائية أو تدفقات مقفلة؟ لست وحدك. في العديد من المشاريع—مثل قوالب البريد الإلكتروني، إنشاء التقارير أثناء التشغيل، أو نظام إدارة محتوى صغير—تحتاج إلى تحويل سلسلة HTML أو ملف إلى إخراج نظيف ومحمول. الخبر السار؟ Aspose.HTML يجعل العملية سهلة، ومع `ResourceHandler` مخصص تحصل على تحكم كامل في مكان وضع النتيجة.
@@ -237,7 +233,6 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 
 *برمجة سعيدة! إذا صادفتك أية مشاكل أو كان لديك أفكار لتوسيع هذا النمط، اترك تعليقًا أدناه. سنكتشف معًا أفضل طريقة لـ **how to save HTML**.*
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -245,8 +240,3 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [كيفية ضغط HTML في C# – حفظ HTML إلى ملف Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

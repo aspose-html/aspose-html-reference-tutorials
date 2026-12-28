@@ -26,10 +26,6 @@ title: जावा में कम्प्यूटेड स्टाइल 
 url: /hi/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style Java – HTML से बैकग्राउंड कलर निकालें
 
 क्या आपको कभी किसी विशिष्ट एलिमेंट के लिए **get computed style java** चाहिए था लेकिन नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—डेवलपर्स अक्सर उस समय रुक जाते हैं जब ब्राउज़र द्वारा लागू किए जाने वाले अंतिम CSS मान पढ़ने की कोशिश करते हैं। इस ट्यूटोरियल में हम एक HTML दस्तावेज़ java को लोड करने, लक्ष्य एलिमेंट को खोजने, और Aspose.HTML का उपयोग करके उसकी computed style प्राप्त करने के बारे में बताएँगे, जिसमें कठिनाई से मिलने वाला बैकग्राउंड कलर भी शामिल है।
@@ -220,8 +216,3 @@ Computed स्टाइल अभी भी वैल्यू रिटर्�
 - Selenium के साथ मिलाकर एंड‑टू‑एंड UI टेस्टिंग करें जहाँ आप विज़ुअल प्रॉपर्टीज़ की वैधता जांचते हैं।
 
 लोड, लोकेट, कंप्यूट, एक्सट्रैक्ट—यह पैटर्न हमेशा वही रहेगा। Happy coding, और आपकी CSS हमेशा वही रिज़ॉल्व हो जैसा आप उम्मीद करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'ePub से PDF ट्यूटोरियल: Java और Aspose क�
 url: /hi/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub to pdf ट्यूटोरियल – एक EPUB को एम्बेडेड फ़ॉन्ट्स के साथ PDF में बदलें
 
 ऐसा **epub to pdf ट्यूटोरियल** खोज रहे हैं जो वास्तव में काम करे? इस गाइड में हम **epub को कैसे बदलें** फ़ाइलों को PDF में सभी फ़ॉन्ट्स एम्बेडेड के साथ Aspose HTML for Java का उपयोग करके दिखाएंगे।  
@@ -188,8 +184,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - अन्य Aspose फॉर्मैट्स में डुबकी लगाएँ, जैसे HTML या SVG को PDF में बदलना, ताकि आपका डॉक्यूमेंट ऑटोमेशन टूलबॉक्स विस्तृत हो सके।
 
 कोडिंग का आनंद लें, और किसी भी ई‑बुक को बेज़ल त्रुटि‑रहित PDF में बदलने की स्वतंत्रता का आनंद उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

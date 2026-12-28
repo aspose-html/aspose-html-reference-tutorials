@@ -23,10 +23,6 @@ title: Ekstrak judul dari HTML di Java – Panduan Sandbox Lengkap
 url: /id/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak judul dari HTML di Java – Panduan Sandbox Lengkap
 
 Pernah membutuhkan untuk **ekstrak judul dari HTML** tetapi tidak yakin bagaimana menjalankan halaman dengan aman?  
@@ -181,8 +177,3 @@ Silakan bereksperimen—ganti dimensi layar, tingkatkan batas waktu, atau arahka
 Jika Anda menemukan keanehan, tinggalkan komentar atau periksa dokumentasi Aspose HTML untuk Java—ada banyak contoh tentang menangani frame, SVG, dan lainnya.
 
 Selamat coding, semoga judul Anda selalu tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

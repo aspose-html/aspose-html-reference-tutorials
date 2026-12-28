@@ -22,10 +22,6 @@ title: HTML에서 사용자 지정 페이지 크기와 내장 폰트로 PDF 만�
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 (맞춤 페이지 크기 및 임베드 폰트 포함)
 
 HTML을 **PDF로 만들** 필요성을 느낀 적이 있지만 스타일링 단계에서 막히신 적 있나요? 당신만 그런 것이 아닙니다. 마케팅 랜딩 페이지를 인쇄용 브로셔로 변환하거나 웹 앱에서 생성된 청구서를 보관하려는 경우, 브랜드의 정확한 치수에 맞고 모든 폰트가 선명하게 보이는 PDF가 필요할 것입니다.  
@@ -191,8 +187,3 @@ HTML에 라틴 문자를 제외한 문자가 포함된 경우, 임베드하려�
 위 기능들은 모두 방금 다진 기반 위에 쌓을 수 있으니, 별다른 어려움 없이 도전해 보세요.
 
 코딩 즐겁게, 웹 페이지를 완벽하게 스타일링된 PDF로 변환해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

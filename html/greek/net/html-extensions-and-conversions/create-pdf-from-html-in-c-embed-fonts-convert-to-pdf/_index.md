@@ -25,10 +25,6 @@ title: Δημιουργία PDF από HTML σε C# – Ενσωμάτωση γ�
 url: /el/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML σε C# – Ενσωμάτωση Γραμματοσειρών & Μετατροπή σε PDF
 
 Ποτέ δεν χρειάστηκε να **δημιουργήσετε PDF από HTML** χωρίς να ξέρετε πώς να διατηρήσετε τις προσαρμοσμένες γραμματοσειρές σας καθαρά; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν μετατρέπουν περιεχόμενο ιστού σε εκτυπώσιμη μορφή. Τα καλά νέα είναι ότι το Aspose.HTML το κάνει εύκολο: μπορείτε να ενσωματώσετε μια web‑font, να μετατρέψετε HTML σε PDF και ακόμη **να αποθηκεύσετε HTML ως PDF** με λίγες μόνο γραμμές C#.
@@ -240,8 +236,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="Παράδειγμα δημιουργίας PDF από HTML με ενσωματωμένη γραμματοσειρά">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

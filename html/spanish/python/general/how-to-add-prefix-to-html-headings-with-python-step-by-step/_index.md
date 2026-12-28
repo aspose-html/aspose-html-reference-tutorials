@@ -43,10 +43,6 @@ title: Cómo agregar un prefijo a los encabezados HTML con Python – Guía paso
 url: /es/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un prefijo a los encabezados HTML con Python – Tutorial completo
 
 Agregar un prefijo a los encabezados HTML usando Python es una necesidad común cuando mantienes un sitio que recibe actualizaciones frecuentes. En esta guía recorreremos la selección de múltiples encabezados, la modificación de los títulos HTML y el guardado del HTML modificado, todo sin salir de tu editor.  
@@ -269,8 +265,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

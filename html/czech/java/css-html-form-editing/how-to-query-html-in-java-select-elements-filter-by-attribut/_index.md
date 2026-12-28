@@ -25,10 +25,6 @@ title: Jak dotazovat HTML v Javě – Vybrat prvky, filtrovat podle atributu a z
 url: /cs/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dotazovat HTML v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak dotazovat HTML**, když potřebujete získat data ze statické stránky? Možná vytváříte nástroj pro sledování cen nebo sbíráte produktové nabídky do katalogu. V každém případě brzy zjistíte, že výběr správných uzlů a získání jejich textu je jádrem úkolu.  
@@ -203,8 +199,3 @@ Vyzkoušejte kód, upravte selektor podle vlastní struktury a sledujte, jak dat
 ![příklad dotazu HTML](/images/query-html-example.png "příklad dotazu HTML")
 
 *Obrázek ukazuje výstup programu v konzoli, ilustrující extrahované názvy produktů a jejich ceny.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

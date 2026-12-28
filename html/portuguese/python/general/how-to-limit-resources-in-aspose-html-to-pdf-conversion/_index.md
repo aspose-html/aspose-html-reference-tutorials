@@ -62,10 +62,6 @@ title: Como limitar recursos na conversão de HTML para PDF com Aspose
 url: /pt/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Limitar Recursos na Conversão Aspose HTML para PDF
 
 Já se perguntou **como limitar recursos** ao converter HTML para PDF com Aspose? Você não está sozinho—muitos desenvolvedores se deparam com uma página complexa que puxa estilos, scripts ou imagens infinitas, e a conversão trava ou estoura a memória. A boa notícia? Você pode dizer ao Aspose exatamente até que profundidade buscar esses ativos externos, mantendo o processo rápido e previsível.
@@ -236,7 +232,6 @@ Tem uma página HTML complicada que ainda se comporta de forma inesperada? Deixe
 
 ![Diagrama ilustrando como limitar recursos durante a conversão Aspose HTML para PDF](https://example.com/limit-resources-diagram.png "como limitar recursos")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -244,8 +239,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

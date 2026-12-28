@@ -25,10 +25,6 @@ title: Hoe scripts uit te voeren in Java – Complete gids voor het uitvoeren va
 url: /nl/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Scripts Uitvoeren in Java – Complete Gids voor het Uitvoeren van JavaScript & Gegevens Extracten
 
 Heb je je ooit afgevraagd **hoe je scripts** kunt uitvoeren die in een HTML‑bestand staan vanuit een gewoon Java‑programma? Misschien heb je een pagina gescraped, maar verschijnen de gegevens die je nodig hebt pas nadat de JavaScript van de pagina is uitgevoerd. Dat is een veelvoorkomend probleem, vooral bij dynamische sites.  
@@ -251,8 +247,3 @@ Wil je verder gaan? Probeer:
 - Deze aanpak combineren met Selenium voor visuele validatie.
 
 Probeer het, pas de HTML aan, en zie hoe flexibel de oplossing echt is. Als je ergens tegenaan loopt, laat dan een reactie achter – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

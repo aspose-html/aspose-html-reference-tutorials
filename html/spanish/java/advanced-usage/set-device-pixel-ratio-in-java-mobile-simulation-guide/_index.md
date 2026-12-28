@@ -27,10 +27,6 @@ title: Establecer la relación de píxeles del dispositivo en Java – Guía de 
 url: /es/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device pixel ratio in Java – Guía de simulación móvil
 
 ¿Alguna vez necesitaste **set device pixel ratio** en Java para ver cómo se ve una página en un teléfono con pantalla retina? No eres el único. Con Aspose.HTML puedes crear un sandbox, **set custom user agent**, e incluso **retrieve element background** colores—todo sin salir de tu IDE.
@@ -163,8 +159,3 @@ Acabas de aprender cómo **set device pixel ratio** en Java, configurar un **cus
 Siéntete libre de ajustar las dimensiones del viewport, probar una URL diferente o experimentar con otras propiedades CSS como `font-size` o `margin`. El mismo patrón funciona para cualquier elemento que necesites inspeccionar, convirtiendo este enfoque en una herramienta versátil en tu caja de pruebas web.
 
 Si encontraste útil esta guía, considera compartirla con tus compañeros o darle una estrella al repositorio de Aspose.HTML en GitHub. ¡Feliz codificación, y que tus pruebas pixel‑perfect siempre pasen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

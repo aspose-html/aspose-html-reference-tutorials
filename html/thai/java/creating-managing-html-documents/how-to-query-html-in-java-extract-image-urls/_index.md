@@ -24,10 +24,6 @@ title: วิธีสืบค้น HTML ด้วย Java – ดึง URL �
 url: /th/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการ Query HTML ใน Java – ดึง URL ของรูปภาพ
 
 เคยสงสัย **how to query HTML** ใน Java เพื่อดึงรูปภาพทุกรูปบนหน้าเว็บหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องอ่านไฟล์ HTML, ดึงรูปภาพ, แล้วทำอะไรบางอย่างกับ URL เหล่านั้น ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างเชิงปฏิบัติที่แสดง **how to query HTML** อย่างชัดเจน, อ่านไฟล์ HTML แบบ Java, และรับ URL ของรูปภาพในรูปแบบ Java.
@@ -167,8 +163,3 @@ Image src: images/pic2.png
 คุณสามารถปรับโค้ดให้ตรงกับความต้องการสครัปของคุณ—ไม่ว่าจะเป็นการดึงแอตทริบิวต์อื่น, จัดการแท็ก `<a>`, หรือส่ง URL ไปยังตัวดาวน์โหลด รูปแบบยังคงเหมือนเดิม: โหลด, query, iterate, และทำงาน.
 
 มีคำถามหรืออยากแชร์กรณีการใช้งานที่เจ๋ง? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách tải HTML trong Java – Ví dụ đầy đủ về Aspose.HTML b�
 url: /vi/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML trong Java – Ví dụ đầy đủ Aspose.HTML Async
 
 Bạn đã bao giờ tự hỏi **cách tải HTML** trong một chương trình Java mà không cần mở một trình duyệt đầy đủ chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đánh giá một đoạn script nhỏ—ví dụ, một hàm async lấy dữ liệu—trong môi trường không có giao diện. Tin tốt là gì? Với Aspose.HTML bạn có thể tạo một `HTMLDocument`, cung cấp cho nó một chuỗi, và cho JavaScript nhúng chạy đến khi hoàn thành.  
@@ -249,8 +245,3 @@ Bạn giờ đã có nền tảng vững chắc để nhúng các mini‑web pag
 Hãy thử những ý tưởng này, và bạn sẽ nhanh chóng thấy cách tiếp cận này đa năng như thế nào. Có gì thú vị bạn đã thử? Hãy để lại bình luận bên dưới—we love hearing how developers push the envelope.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

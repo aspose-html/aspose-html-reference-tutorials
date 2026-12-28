@@ -36,10 +36,6 @@ title: HTML को प्रोग्रामेटिकली कैसे �
 url: /hi/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create HTML programmatically – a complete guide
 
 यदि आपको **how to create html** शून्य से बनाना है, तो यह ट्यूटोरियल आपको ठीक वही दिखाता है। आप यह भी जानेंगे **how to add body**, **how to insert paragraph**, **how to set text**, और **how to append child** एलिमेंट्स को Python की स्टैंडर्ड लाइब्रेरी का उपयोग करके कैसे जोड़ें। गाइड के अंत तक आपके पास एक पूरी तरह से तैयार HTML दस्तावेज़ होगा जिसे आप डिस्क पर सेव कर सकते हैं या वेब रिस्पॉन्स में एम्बेड कर सकते हैं।
@@ -191,17 +187,10 @@ if __name__ == '__main__':
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

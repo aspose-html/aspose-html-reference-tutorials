@@ -22,10 +22,6 @@ title: 自訂資源處理程式 – 使用 C# 將網頁轉換為 ZIP
 url: /zh-hant/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂資源處理程式 – 將網頁轉換為 ZIP（C#）
 
 有沒有曾經需要一個 **custom resource handler** 來抓取即時頁面，並把所有資產存入單一 ZIP 檔案？是的，這是許多人在想要封存行銷登陸頁或提供說明文件的離線副本時會遇到的情境。好消息是？使用 Aspose.HTML，你只要幾行 C# 程式碼就能 **convert URL to zip**——不需要外部工具，也不需要手動壓縮。
@@ -268,8 +264,3 @@ class Program
 ## 總結
 
 我們剛剛示範了 **custom resource handler** 如何將任何即時 URL 轉換為整潔的 ZIP 套件——本質上是一個以少量 C# 程式碼構建的 **download webpage zip** 工具。此方法是
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

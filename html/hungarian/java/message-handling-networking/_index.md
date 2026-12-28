@@ -7,10 +7,6 @@ weight: 25
 url: /hu/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üzenetkezelés és hálózatépítés az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -63,9 +59,3 @@ Ismerje meg, hogyan lehet Java-ban JSON adatot lekérni JavaScriptből az Aspose
 
 ### [Egyéni felhasználói ügynök beállítása Java-ban – Weboldal betöltése sandboxban](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
 Ismerje meg, hogyan állíthat be egyedi felhasználói ügynököt Java-ban, és hogyan tölthet be weboldalakat biztonságos sandbox környezetben.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

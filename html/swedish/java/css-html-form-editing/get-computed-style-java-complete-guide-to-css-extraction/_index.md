@@ -30,10 +30,6 @@ title: Hämta beräknad stil i Java – Komplett guide till CSS‑extraktion
 url: /sv/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta beräknad stil Java – Komplett guide till CSS-extraktion
 
 Har du någonsin behövt **get computed style java** för ett element men var osäker på var du skulle börja? Du är inte ensam—utvecklare stöter ofta på hinder när de försöker hämta slutgiltiga pixelvärden från en levande HTML-sida med Java.  
@@ -198,7 +194,6 @@ Om du fann den här guiden hjälpsam, dela den, lämna en kommentar, eller utfor
 
 ![Skärmbild av konsolutdata som visar get computed style java-resultat](images/computed-style-output.png "get computed style java-utdata")
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -206,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hur man lägger till CSS – Inline‑CSS till HTML-dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

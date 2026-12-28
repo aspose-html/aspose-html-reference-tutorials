@@ -66,10 +66,6 @@ title: Cómo guardar un documento HTML con límites de recursos – Guía comple
 url: /es/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un documento HTML – Guía completa de Python
 
 ¿Alguna vez te has preguntado **cómo guardar un documento html** manteniendo un control estricto sobre el tamaño de sus recursos vinculados? Tal vez hayas rastreado un sitio web masivo, pero el HTML exportado se inflama porque cada archivo CSS y JavaScript trae más archivos, y esos a su vez traen aún más. En resumen, necesitas una forma de decirle al guardador: “deja de profundizar después de unos niveles.”
@@ -267,8 +263,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Guardar documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

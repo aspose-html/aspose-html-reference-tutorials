@@ -28,10 +28,6 @@ title: Aspose.HTMLでHTMLドキュメントメモリを作成する – 完全�
 url: /ja/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用した HTML ドキュメント メモリの作成 – 完全ガイド
 
 ファイルシステムに触れずに C# で **HTML ドキュメント メモリを作成** したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、HTML をその場で生成し、リソースを調整したうえで、すべてをストリームとして配信したいと考えています。Web API、メール本文、またはインメモリ処理パイプラインに最適です。  
@@ -196,8 +192,3 @@ Generated HTML:
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Extrahování textu z HTML v Javě – kompletní programovací průvodce
 url: /cs/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z HTML v Javě – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **extrahovat text z HTML**, ale nebyli jste si jisti, která knihovna vám poskytne čistý a spolehlivý výsledek? Nejste v tom sami – většina vývojářů Java začíná googlením „extract text from html“ a končí bojem s křehkými regulárními výrazy nebo těžkými prohlížeči.  
@@ -218,8 +214,3 @@ Klidně experimentujte s těmito nápady a nechte kód růst podle potřeb vaše
 Extrahování textu z HTML nemusí být obtížné. Tím, že **load the HTML document Java** pomocí Aspose.HTML a využijete XPath, získáte stručné, udržovatelné řešení, které škáluje od malého útržku po enterprise‑úroveň extrakce dat. Vyzkoušejte to, upravte XPath podle své vlastní struktury a uvidíte, jak rychle můžete proměnit nepořádek webových stránek v čistá, použivatelná data.
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีบีบอัด HTML ด้วย C# – บทแนะ�
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP ใน C# – การสอนตัวจัดการทรัพยากรแบบกำหนดเอง
 
 เคยสงสัย **วิธีบีบอัด HTML** โดยตรงจากแอป .NET ของคุณโดยไม่ต้องสัมผัสระบบไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนต้องการแพ็คเอกสาร HTML พร้อมกับทรัพยากรของมัน—รูปภาพ, CSS, สคริปต์—เป็นไฟล์ ZIP เดียวเพื่อการขนส่งหรือจัดเก็บที่ง่ายขึ้น  
@@ -233,8 +229,3 @@ A: สร้าง `HTMLDocument` แยกสำหรับแต่ละห�
 พร้อมก้าวต่อไปหรือยัง? ลองขยาย handler ให้บีบอัดผลลัพธ์เพิ่มเติมด้วย `System.IO.Compression.GZipStream` หรือผสานเข้ากับคอนโทรลเลอร์ ASP.NET Core ที่ส่ง ZIP กลับไปยังเบราว์เซอร์โดยตรง ไม่จำกัดอะไรเลย และตอนนี้คุณมีพื้นฐานที่แข็งแรงสำหรับการต่อยอด
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

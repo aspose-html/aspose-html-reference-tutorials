@@ -33,10 +33,6 @@ title: Převod HTML souboru do PDF v Javě – krok za krokem
 url: /cs/java/conversion-html-to-other-formats/convert-html-file-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML souboru na PDF v Javě – krok za krokem průvodce
 
 Pokud potřebujete **převést HTML soubor na PDF v Javě**, tento průvodce vám ukáže přesně jak. Pomocí Aspose.HTML pro Java můžete **generovat PDF z HTML v Javě** pomocí několika řádků kódu. Řešení funguje pro statické stránky, lokální šablony nebo dynamicky vytvořené HTML.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

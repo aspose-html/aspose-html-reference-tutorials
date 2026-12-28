@@ -24,10 +24,6 @@ title: Comment activer l'anticrénelage lors de la conversion de DOCX en PNG/JPG
 url: /fr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage lors de la conversion de DOCX en PNG/JPG
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** pour que vos images DOCX converties soient nettes plutôt que dentelées ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent transformer un document Word en PNG ou JPG et se retrouvent avec des bords flous sur les lignes et le texte. Bonne nouvelle ? En quelques lignes de C#, vous pouvez transformer ce rendu approximatif en graphiques pixel‑parfait—sans aucun éditeur d'images tiers.
@@ -253,8 +249,3 @@ class Program
 ## Conclusion
 
 Nous avons couvert **comment activer l'anticrénelage** lors de la **conversion de DOCX en PNG ou JPG**, parcouru les étapes exactes pour **convert docx to png**, **convert docx to jpg**, et même abordé **how to render docx** pour des besoins personnalisés
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

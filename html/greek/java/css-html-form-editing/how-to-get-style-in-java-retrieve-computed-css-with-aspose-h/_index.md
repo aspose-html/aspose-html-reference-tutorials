@@ -25,10 +25,6 @@ title: Πώς να λάβετε το στυλ σε Java – Ανάκτηση τ�
 url: /el/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε το Στυλ σε Java – Ανάκτηση Υπολογισμένου CSS με το Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε το στυλ** ενός συγκεκριμένου στοιχείου ενώ επεξεργάζεστε HTML σε Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται το ακριβές αποδοθέν CSS—όπως το χρώμα φόντου ενός επισημασμένου div—χωρίς να ανοίξουν έναν περιηγητή.  
@@ -211,8 +207,3 @@ String fontSize = computedStyle.getPropertyValue("font-size");
 Καλό κώδικα, και η εξαγωγή του CSS σας να είναι πάντα ακριβής! 
 
 ![Στιγμιότυπο πώς να λάβετε το στυλ σε Java](/images/how-to-get-style-java.png "παράδειγμα πώς να λάβετε το στυλ σε Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

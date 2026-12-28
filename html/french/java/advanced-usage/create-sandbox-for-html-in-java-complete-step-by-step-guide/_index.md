@@ -65,10 +65,6 @@ title: Créer un bac à sable pour HTML en Java – Guide complet étape par ét
 url: /fr/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un bac à sable pour HTML en Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer un bac à sable pour HTML** dans une application Java mais vous ne saviez pas comment tenir les scripts malveillants à distance ? Vous n'êtes pas le seul. Dans les applications Java modernes axées sur le web, charger du HTML tiers sans isolation appropriée est une recette pour les problèmes.  
@@ -266,8 +262,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un PDF à partir de HTML avec Aspose.HTML pour Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Créer des documents HTML vides avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Créer des documents HTML à partir d’une chaîne avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

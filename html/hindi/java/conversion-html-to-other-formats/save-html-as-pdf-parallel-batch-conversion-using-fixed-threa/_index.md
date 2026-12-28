@@ -27,10 +27,6 @@ title: HTML को PDF के रूप में सहेजें – फि�
 url: /hi/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF के रूप में सहेजें – फिक्स्ड थ्रेड पूल जावा का उपयोग करके समानांतर बैच रूपांतरण
 
 क्या आपको कभी **HTML को PDF के रूप में सहेजने** की ज़रूरत पड़ी लेकिन सिंगल‑थ्रेडेड तरीका बहुत धीमा लग रहा हो? आप अकेले नहीं हैं—डेवलपर्स अक्सर कई पेज़ों को एक‑के‑बाद‑एक रूपांतरित करते‑समय रुकावट का सामना करते हैं। अच्छी खबर यह है कि आप **HTML को PDF में रूपांतरित** कर सकते हैं समानांतर रूप से, जिससे आपका CPU भारी काम संभाल लेगा जबकि आप कॉफ़ी पी रहे हों।
@@ -223,8 +219,3 @@ public class ParallelConversionDemo {
 अगला कदम? प्रोग्राम को डायरेक्टरी स्कैन (`Files.list(Paths.get("YOUR_DIRECTORY"))`) से स्वचालित बनाएं, या `PdfSaveOptions` के साथ कंप्रेशन और मेटाडेटा को ट्यून करें। आप इस लॉजिक को Spring Boot REST एंडपॉइंट में इंटीग्रेट करके एक ऑन‑डिमांड HTML‑से‑PDF API भी बना सकते हैं।
 
 कोड को अपनी जरूरतों के अनुसार बदलें, लॉगिंग जोड़ें, या Aspose.HTML को किसी अन्य लाइब्रेरी से बदलें—मुख्य विचार वही रहता है: पुन: उपयोग योग्य डॉक्यूमेंट प्राप्त करें, रूपांतरण समानांतर चलाएँ, और हमेशा एक्ज़ीक्यूटर को साफ़‑सुथरा बंद करें। हैप्पी कोडिंग, और तेज़ गति का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

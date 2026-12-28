@@ -22,10 +22,6 @@ title: C#에서 HTML을 이미지로 만들기 – 완전 단계별 가이드
 url: /ko/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML로 이미지 만들기 – 완전 단계별 가이드
 
 HTML에서 이미지를 **생성**해야 할 때, 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 스타일 보고서를 이메일 첨부 파일이나 썸네일용 PNG로 변환하려 할 때 같은 장벽에 부딪힙니다.  
@@ -225,8 +221,3 @@ HTML rendered and saved to memory stream.
 C#에서 Aspose.HTML을 사용해 **HTML에서 이미지 만들기** 방법, **HTML을 이미지로 렌더링**하는 방법, **HTML을 PNG로 변환**하는 방법, 그리고 중간 디스크 쓰기 없이 **스트림을 파일에 쓰는** 올바른 방법을 이제 알게 되었습니다. 이 접근 방식은 깔끔하고 완전 관리형이며 플랫폼 간에 동작합니다.
 
 한 번 실행해 보고, 크기를 조정하거나 JPEG를 시도하거나 코드를 웹 서비스에 연결해 보세요 – 가능성은 무궁무진합니다. 문제가 발생하면 언제든 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

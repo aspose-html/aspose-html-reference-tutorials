@@ -7,10 +7,6 @@ weight: 22
 url: /id/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Data dan Manajemen Aliran di Aspose.HTML untuk Java
 
 ## Perkenalan
@@ -28,9 +24,3 @@ Pertama-tama, mari kita bahas tentang apa itu aliran memori. Bayangkan aliran me
 Konversi HTML ke JPEG dengan Aspose.HTML untuk Java menggunakan aliran memori. Ikuti panduan langkah demi langkah ini untuk konversi HTML ke gambar yang lancar.
 ### [Java Fixed Thread Pool: Menghitung Gambar dalam File Paralel](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Gunakan Fixed Thread Pool di Java untuk menghitung gambar secara paralel dalam banyak file secara efisien.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

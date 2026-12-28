@@ -24,10 +24,6 @@ title: Defina o Tamanho da Página PDF em Java – Guia Completo de HTML para PD
 url: /pt/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Tamanho de Página PDF em Java – Guia Completo de HTML para PDF
 
 Já precisou **definir o tamanho da página PDF** ao transformar um arquivo HTML em PDF usando Java? Você não está sozinho. A maioria dos desenvolvedores enfrenta o mesmo problema: as dimensões padrão da página não correspondem ao layout que eles projetaram no navegador, e o resultado fica apertado ou transbordado.
@@ -228,8 +224,3 @@ Próximos passos? Experimente trocar o tamanho da página para `Letter`, experim
 Tem mais perguntas sobre a conversão de **html file to pdf**, ou quer ver como incorporar fontes? Deixe um comentário e vamos continuar a conversa. Feliz codificação!
 
 ![Diagram showing the conversion flow with set pdf page size](/images/set-pdf-page-size.png "set pdf page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

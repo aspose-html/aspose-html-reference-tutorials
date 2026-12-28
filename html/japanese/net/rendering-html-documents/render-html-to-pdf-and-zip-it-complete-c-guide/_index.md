@@ -23,10 +23,6 @@ title: HTML を PDF に変換し、ZIP にまとめる – 完全 C# ガイド
 url: /ja/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF にレンダリングして Zip にまとめる – 完全 C# ガイド
 
 リアルタイムで **render HTML to PDF** を行い、そのファイルを単一のアーカイブとしてクライアントに送信したことはありますか？ライブページを取得して PDF に変換し、ダウンロードしやすい zip に保存するレポートサービスを構築しているかもしれません。このチュートリアルでは、リモートのウェブページを PDF にレンダリングし、**compressing the PDF in a zip** をディスクに書き込むことなく実行する方法をステップバイステップで解説します。
@@ -225,8 +221,3 @@ class Program
 ## まとめ
 
 ここでは、**render HTML to PDF**、**convert URL to PDF**、**generate PDF from website**、そして最終的に **zip PDF file** を、クリーンなメモリ内ワークフローで実現する方法をご紹介しました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

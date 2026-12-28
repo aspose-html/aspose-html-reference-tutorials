@@ -26,10 +26,6 @@ title: Establecer la relación de píxeles del dispositivo en Java – Renderiza
 url: /es/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # establecer la relación de píxeles del dispositivo en Java – Renderizar HTML a PNG
 
 ¿Alguna vez necesitaste **establecer la relación de píxeles del dispositivo** mientras generabas una captura de pantalla de una página web en Java? Tal vez estés construyendo un servicio de vista previa para dispositivos móviles, o simplemente quieras una miniatura nítida que se vea bien en una pantalla Retina. Sea cual sea el caso, estás en el lugar correcto. En este tutorial recorreremos todo el proceso de **conversión de html a png**, y verás exactamente cómo **guardar una página web como png** usando la biblioteca Aspose.HTML.
@@ -210,8 +206,3 @@ Ahora tienes un dominio sólido de cómo **establecer la relación de píxeles d
 ¿Listo para el siguiente paso? Prueba cambiar la URL por una página dinámica, experimenta con diferentes valores de `devicePixelRatio`, o integra este fragmento en un endpoint de Spring Boot que devuelva PNGs bajo demanda. El cielo es el límite, y con los fundamentos bien asentados, será pan comido ampliar esta solución.
 
 ¡Feliz codificación, y siéntete libre de dejar un comentario!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

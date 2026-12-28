@@ -31,10 +31,6 @@ title: C#'ta HTML'yi PDF'ye Dönüştür – HTML Dizesini PDF'ye Çevirme Rehbe
 url: /tr/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML’yi PDF’ye Dönüştür – Tam Kılavuz
 
 Bir dizeden **render HTML to PDF** yapmanız gerektiğinde dosya sistemine dokunmak istemediniz mi? Yalnız değilsiniz. Birçok mikro‑servis veya sunucusuz senaryoda **without ever creating a physical file** bir PDF üretmeniz gerekir ve burada **custom resource handler** bir kurtarıcı olur.
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C#’ta HTML Nasıl Kaydedilir – Özel Resource Handler Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML ile .NET’te HTML’yi PDF’ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML ile .NET’te SVG’yi PDF’ye Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

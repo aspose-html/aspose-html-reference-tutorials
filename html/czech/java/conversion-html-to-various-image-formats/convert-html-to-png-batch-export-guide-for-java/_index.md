@@ -72,10 +72,6 @@ title: Převod HTML na PNG – Průvodce hromadným exportem pro Javu
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převést html na png – Kompletní Java tutoriál pro dávkový export
 
 Už jste někdy potřebovali **převést html na png**, ale měli jste jen několik souborů a žádný čas je spouštět jeden po druhém? Nejste v tom sami. V mnoha automatizačních pipelinech—například generátory faktur, tvůrci náhledů nebo snímky statických webů—vývojáři musí **převést více html souborů** najednou. Dobrá zpráva? S Aspose.HTML pro Java můžete spustit *vláknový pool pro paralelní zpracování* a **nastavit DPI rozlišení obrázku** pro každou úlohu, a to vše bez opuštění IDE.
@@ -278,8 +274,3 @@ A: Ano, můžete použít Selenium + headless Chrome nebo wkhtmltoimage, ale tyt
 
 **Q: Respektuje vlákno pool hyper‑threading?**  
 A: Ve výchozím nastavení je velikost poolu rovna `Runtime.getRuntime().availableProcessors()`. To zahrnuje logické jádra, takže hyper‑threading je automaticky využit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

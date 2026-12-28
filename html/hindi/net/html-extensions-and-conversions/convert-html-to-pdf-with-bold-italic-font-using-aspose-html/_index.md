@@ -59,10 +59,6 @@ title: Aspose.HTML का उपयोग करके बोल्ड‑इट�
 url: /hi/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF with bold‑italic font using Aspose.HTML
 
 यदि आपको **HTML को PDF में बदलना** है और आउटपुट में बोल्ड और इटैलिक टेक्स्ट को बनाए रखना है, तो यह गाइड Aspose.HTML के साथ इसे कैसे करना है, दिखाता है। आप सीखेंगे कि *HTML को PDF के रूप में कैसे सेव करें* जबकि इमेज़ के लिए रेंडरिंग विकल्प और स्पष्ट टेक्स्ट को कॉन्फ़िगर करें।
@@ -238,8 +234,3 @@ class Program
 - [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

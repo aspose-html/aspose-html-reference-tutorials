@@ -48,10 +48,6 @@ title: 如何在 Aspose.HTML for Python 中限制嵌套资源
 url: /zh/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中限制嵌套资源
 
 如果您需要在使用 Aspose.HTML 加载 HTML 文档时**限制嵌套资源**，本指南将向您展示具体操作方法。控制资源处理的深度还能在页面通过 CSS、脚本或图像自我引用时**防止无限递归**。
@@ -224,7 +220,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 ![Aspose.HTML 中限制嵌套资源设置示意图](limit_nested_resources.png "限制嵌套资源示意图")
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -232,8 +227,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

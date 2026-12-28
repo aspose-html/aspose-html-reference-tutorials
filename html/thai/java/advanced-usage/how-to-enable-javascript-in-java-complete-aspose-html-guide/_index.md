@@ -49,10 +49,6 @@ title: วิธีรัน JavaScript ใน Java ด้วย Aspose.HTML ค
 url: /th/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียกใช้ JavaScript ใน Java ด้วย Aspose.HTML คู่มือเต็ม
 
 หากคุณต้องการ **run JavaScript in Java** ขณะประมวลผล HTML บนเซิร์ฟเวอร์ Aspose.HTML จะมอบเอนจินขนาดเล็กที่สามารถดำเนินสคริปต์ได้โดยไม่ต้องเปิดเบราว์เซอร์เต็มรูปแบบ ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีโหลดไฟล์ HTML, เปิดใช้งานเอนจินสคริปต์, และอ่านค่าที่คำนวณได้จากองค์ประกอบตาม ID ของมัน เมื่อเสร็จคุณจะสามารถ **run JavaScript in Java**, **read element by ID**, และ **retrieve element inner text** ได้ด้วยไม่กี่บรรทัดของโค้ด
@@ -231,10 +227,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [เปิดใช้งานการดำเนินสคริปต์ใน Java คู่มือ Aspose Html ฉบับเต็ม](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [วิธีเปิดใช้งาน Javascript ใน Aspose Html โหลด Html รับข้อความ](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [วิธี Sandbox Javascript คู่มือ Aspose Html ฉบับเต็ม](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PDF με Java – Οδηγός βήμα‑π
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF με Java – Οδηγός Βήμα‑Βήμα
 
 Έχετε χρειαστεί ποτέ να **convert HTML to PDF** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει πλήρη έλεγχο πάνω στο αποτέλεσμα; Δεν είστε μόνοι. Σε πολλά έργα — σκεφτείτε γεννήτριες τιμολογίων, εξαγωγείς αναφορών ή πλατφόρμες e‑learning — θα βρείτε την ανάγκη για έναν αξιόπιστο τρόπο να μετατρέψετε ιστοσελίδες σε εκτυπώσιμα PDF.
@@ -165,8 +161,3 @@ If you’re ready to go further, try experimenting with:
 These extensions build on the same core concepts we explored, so you’ll feel comfortable adapting the code to fit any workflow.
 
 **Happy coding!** If you hit any snags, drop a comment below or check the Aspose documentation for deeper dives into advanced features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

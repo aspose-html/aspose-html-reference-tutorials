@@ -63,10 +63,6 @@ url: /ko/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML을 JPEG로 변환하고 메모리 스트림을 파일에 저장하기
 
 ## 소개
@@ -176,18 +172,11 @@ A: [website](https://releases.aspose.com/)에서 체험판을 다운로드하십
 **테스트 대상:** Aspose.HTML 23.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java의 데이터 처리 및 스트림 관리](/html/java/data-handling-stream-management/)
 - [Java에서 Aspose.HTML 메시지 핸들러를 사용하여 HTML을 PNG로 변환](/html/java/configuring-environment/use-message-handlers/)
 - [Aspose.HTML for Java에서 HTML 문서를 파일에 저장](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

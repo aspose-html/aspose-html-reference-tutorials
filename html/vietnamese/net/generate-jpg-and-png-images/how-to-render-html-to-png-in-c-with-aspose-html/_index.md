@@ -32,10 +32,6 @@ title: Cách chuyển đổi HTML sang PNG trong C# bằng Aspose.HTML
 url: /vi/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PNG trong C# với Aspose.HTML
 
 Nếu bạn cần **chuyển đổi HTML sang PNG** trong một ứng dụng .NET, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình. Bạn sẽ thấy cách **chuyển HTML sang bitmap**, cấu hình các tùy chọn render để có đầu ra chất lượng cao, và cuối cùng **lưu bitmap dưới dạng PNG C#** chỉ với vài dòng code.
@@ -195,8 +191,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 如何将HTML压缩为ZIP – 完整的网页导出为ZIP指南
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何压缩 HTML – 导出网页为 ZIP 的完整指南
 
 是否曾想过 **如何压缩 HTML** 文件而不必手动下载每个资源？你并不孤单。无论是出于合规需要归档网页、创建离线备份，还是将静态站点打包成单一文件，掌握 “how to zip html” 的工作流都能为你省时省力。
@@ -268,14 +264,8 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 
 ![展示如何压缩 HTML 过程的图示](/images/how-to-zip-html-diagram.png "如何压缩 HTML 过程图示")
 
-
 ## 相关教程
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

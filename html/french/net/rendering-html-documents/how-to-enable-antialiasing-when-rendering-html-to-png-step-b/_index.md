@@ -76,10 +76,6 @@ title: Comment activer l'anticrénelage lors du rendu HTML en PNG – Guide éta
 url: /fr/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage lors du rendu HTML vers PNG – Guide complet
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** pendant que vous rendez du HTML en PNG ? Peut‑être avez‑vous essayé une capture d’écran rapide et le texte était dentelé, ou les lignes un peu rugueuses aux bords. C’est un problème fréquent, surtout lorsque vous avez besoin de graphiques nets pour des rapports ou des supports marketing. Dans ce tutoriel, nous allons parcourir une méthode propre, prête pour la production, afin de **rendre du HTML en PNG** avec des bords lisses, des dimensions personnalisées, et une opération de sauvegarde en une seule ligne.
@@ -283,17 +279,10 @@ Si vous rencontrez des difficultés ou avez des idées d’extensions, n’hési
 
 ![Capture d’écran montrant la sortie PNG antialiasée du rendu HTML – comment activer l'anticrénelage](assets/antialiasing-demo.png "Comment activer l'anticrénelage lors du rendu HTML en PNG")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML vers PNG Java - Convertir HTML en PNG avec Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

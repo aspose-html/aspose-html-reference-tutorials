@@ -69,10 +69,6 @@ title: HTMLをPNGに変換 – Javaのバッチエクスポートガイド
 url: /ja/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html を png に変換 – 完全な Java バッチエクスポートチュートリアル
 
 HTML を png に **変換**したいが、ファイルがほんの数個しかなく、1つずつ実行する時間がない、ということはありませんか？ あなただけではありません。請求書ジェネレータ、サムネイル作成ツール、静的サイトのスナップショットなど、多くの自動化パイプラインでは、開発者は **複数の html ファイルを一括で変換**しなければなりません。良いニュースは、Aspose.HTML for Java を使えば、*並列処理スレッドプール*を立ち上げ、各ジョブごとに **画像解像度 DPI を設定**でき、IDE を離れる必要がないことです。
@@ -293,8 +289,3 @@ A: はい、Selenium + ヘッドレス Chrome や wkhtmltoimage などの方法�
 
 **Q: スレッドプールはハイパースレッディングを考慮しますか？**  
 A: デフォルトではプールサイズは `Runtime.getRuntime().availableProcessors()` に等しく、論理コア（ハイパースレッディングを含む）を自動的に利用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

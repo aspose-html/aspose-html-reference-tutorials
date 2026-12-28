@@ -24,10 +24,6 @@ title: HTML से PNG बनाएं – पूर्ण C# गाइड
 url: /hi/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PNG बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी **HTML से PNG बनाना** पड़ा है लेकिन आप यह नहीं जानते थे कि कौनसी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई वेब‑से‑डेस्कटॉप परिदृश्यों में—जैसे ईमेल थंबनेल, रिपोर्ट स्नैपशॉट, या PDF प्री‑व्यू—HTML पेज को PNG इमेज में बदलना एक सामान्य, लेकिन आश्चर्यजनक रूप से जटिल, कार्य है।  
@@ -188,8 +184,3 @@ A: रिमोट फ़ॉन्ट्स इंटरनेट एक्स�
 * `ImageDevice` एप्रोच का उपयोग करके गैलरी व्यू के लिए थंबनेल जनरेट करें।
 
 यदि कुछ अस्पष्ट लगे, तो नीचे टिप्पणी छोड़ें। हैप्पी कोडिंग, और HTML को सुंदर PNG में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

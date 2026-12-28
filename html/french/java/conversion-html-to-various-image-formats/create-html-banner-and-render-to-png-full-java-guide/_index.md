@@ -25,10 +25,6 @@ title: Créer une bannière HTML et la rendre en PNG – Guide complet Java
 url: /fr/java/conversion-html-to-various-image-formats/create-html-banner-and-render-to-png-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une bannière HTML et la rendre en PNG – Guide complet Java
 
 Vous avez déjà eu besoin de **créer une bannière HTML** qui reste exactement la même lorsqu’on la transforme en image ? Peut‑être que vous créez un modèle d’e‑mail, un aperçu pour les réseaux sociaux, ou une page de couverture PDF, et vous souhaitez que le rendu final soit un fichier PNG. La bonne nouvelle, c’est que vous pouvez faire tout cela en Java pur, sans navigateur, grâce à Aspose.HTML for Java.
@@ -179,8 +175,3 @@ Vous venez d’apprendre comment **créer une bannière HTML**, **exécuter du J
 Prêt pour le prochain défi ? Essayez d’ajouter des animations CSS à la bannière, ou passez la sortie en PDF pour des actifs imprimables. Quel que soit votre choix, le même schéma — charger, script, rendre — gardera votre flux de travail propre et efficace.
 
 Bon codage, et n’oubliez pas d’expérimenter avec les options ; les meilleures solutions proviennent souvent d’un peu d’essais et d’erreurs !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

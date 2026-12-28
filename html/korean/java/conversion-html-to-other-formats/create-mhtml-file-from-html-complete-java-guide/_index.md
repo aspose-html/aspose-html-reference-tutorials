@@ -23,10 +23,6 @@ title: HTML에서 MHTML 파일 만들기 – 완전한 Java 가이드
 url: /ko/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 MHTML 파일 만들기 – 완전한 Java 가이드
 
 로컬 웹 페이지에서 **MHTML 파일을 만들** 필요를 느낀 적이 있지만 어떤 API를 호출해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 인트라넷에서 페이지를 단일, 자체 포함 파일로 보관하는 것이 필수이며, 가장 쉬운 방법은 프로그래밍 방식으로 **HTML을 MHTML로 변환**하는 것입니다.
@@ -260,8 +256,3 @@ A: The library handles files up to several hundred megabytes, but memory consump
 이제 Java를 사용해 **HTML에서 MHTML 파일을 만들** 수 있는 견고하고 프로덕션 수준의 패턴을 확보했습니다. 로드 → 설정 → 저장 → 검증이라는 단계는 전체 라이프사이클을 포괄하며, 코드는 `.mhtml`과 `.mht` 확장자 모두에서 동작해 **convert html to mhtml**, **save html as mhtml**, **export html to mht** 시나리오를 모두 만족합니다.
 
 다음 단계로는
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

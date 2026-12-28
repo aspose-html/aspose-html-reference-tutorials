@@ -38,10 +38,6 @@ title: Ορισμός προσαρμοσμένου user agent και διαστ�
 url: /el/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προσαρμοσμένου user agent και διαστάσεων οθόνης στο Aspose.HTML για Java
 
 Αν χρειάζεστε να **ορίσετε προσαρμοσμένο user agent** κατά την απόδοση HTML με το Aspose.HTML για Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Με τη ρύθμιση ενός sandbox αποκτάτε επίσης τη δυνατότητα να **ορίσετε εικονικό μέγεθος οθόνης**, εξασφαλίζοντας ότι η διάταξη ταιριάζει με το πραγματικό viewport ενός προγράμματος περιήγησης.
@@ -186,8 +182,3 @@ public class SandboxDemo {
 - [High DPI Rendering in Java – Capture Webpage Screenshots with Custom User Agent](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

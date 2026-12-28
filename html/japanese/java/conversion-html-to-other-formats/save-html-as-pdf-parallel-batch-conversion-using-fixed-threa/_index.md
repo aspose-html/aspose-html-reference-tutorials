@@ -21,10 +21,6 @@ title: HTMLをPDFとして保存 – 固定スレッドプールを使用した�
 url: /ja/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に保存 – 固定スレッドプール Java を使用した並列バッチ変換
 
 HTML を **PDF に保存** したいと思ったことはありませんか？シングルスレッド方式だと非常に遅く感じたことがあるはずです。あなただけではありません—開発者は多数のページを次々に変換しようとすると壁にぶつかります。良いニュースは、**HTML を PDF に変換** を並列で実行でき、CPU に負荷を任せながらコーヒーを飲めることです。
@@ -217,8 +213,3 @@ public class ParallelConversionDemo {
 次のステップは？ディレクトリ走査 (`Files.list(Paths.get("YOUR_DIRECTORY"))`) を組み込んで自動検出させたり、`PdfSaveOptions` で圧縮やメタデータを調整したりしてみてください。また、このロジックを Spring Boot の REST エンドポイントに統合すれば、オンデマンドの HTML‑to‑PDF API が構築できます。
 
 コードを自由にカスタマイズし、ロギングを追加したり、Aspose.HTML を別のライブラリに置き換えても構いません。核心は変わりません：再利用可能な Document を取得し、並列で変換を走らせ、エグゼキュータは必ずクリーンアップする。コーディングを楽しみながら、速度向上を実感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

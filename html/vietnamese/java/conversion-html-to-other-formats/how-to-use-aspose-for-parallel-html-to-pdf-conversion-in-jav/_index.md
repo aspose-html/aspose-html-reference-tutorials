@@ -45,10 +45,6 @@ title: Cách sử dụng Aspose để chuyển đổi HTML sang PDF song song tr
 url: /vi/java/conversion-html-to-other-formats/how-to-use-aspose-for-parallel-html-to-pdf-conversion-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose để chuyển đổi HTML sang PDF song song trong Java
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** để chuyển một loạt tệp HTML thành PDF mà không để bất kỳ cuộc gọi bên ngoài nào trượt qua không? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp, bạn cần đảm bảo việc chuyển đổi chạy trong một sandbox—không có lưu lượng mạng ra ngoài, không có bất ngờ.  
@@ -250,8 +246,3 @@ Chúc lập trình vui vẻ, và mong các PDF của bạn luôn hiển thị ch
 - [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Cách đặt Timeout – Quản lý thời gian chờ mạng trong Aspose.HTML cho Java](/html/english/java/message-handling-networking/network-timeout/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

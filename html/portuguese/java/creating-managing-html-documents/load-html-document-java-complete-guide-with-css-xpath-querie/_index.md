@@ -45,10 +45,6 @@ title: Carregar Documento HTML Java – Guia Completo com Consultas CSS e XPath
 url: /pt/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar Documento HTML Java – Guia Completo com Consultas CSS & XPath
 
 Já precisou **carregar documento html java** mas não sabia qual API ofereceria tanto o poder dos seletores CSS quanto a flexibilidade do XPath? Você não está sozinho. Em muitos projetos—scrapers, geradores de relatórios ou validadores de conteúdo simples—obter um DOM que possa ser consultado parece ser o primeiro grande obstáculo.  
@@ -256,17 +252,10 @@ Se encontrou algum obstáculo ou tem ideias para expandir esse padrão, deixe um
 
 ![Carregar documento HTML Java exemplo](/images/load-html-document-java.png "diagrama de carregar documento html java")
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Carregar Documentos HTML a partir de URL em Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Carregar Documentos HTML a partir de Stream com Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Carregar Documentos HTML a partir de Arquivo em Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

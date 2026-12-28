@@ -25,15 +25,6 @@ title: Сделайте текст полужирным и курсивом в C
 url: /ru/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сделать текст полужирным курсивом в C# – Быстрое руководство по стилизации HTML
 
 Когда‑нибудь нужно **сделать текст полужирным курсивом** в HTML‑файле из приложения на C#? Вы не одиноки; это частый запрос при генерации отчетов, писем или динамических веб‑фрагментов. Хорошая новость? Это можно выполнить всего в несколько строк с помощью Aspose.HTML.
@@ -229,8 +220,3 @@ firstParagraph.Style.TextDecoration = TextDecoration.Underline;
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

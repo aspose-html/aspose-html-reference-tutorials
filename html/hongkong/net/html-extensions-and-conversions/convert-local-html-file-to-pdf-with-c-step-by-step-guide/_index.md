@@ -26,10 +26,6 @@ title: 使用 C# 將本機 HTML 檔案轉換為 PDF – 步驟指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 將本機 HTML 檔案轉換為 PDF – 完整程式教學
 
 有沒有曾經需要 **convert local html file to pdf**，卻不確定哪個函式庫能完整保留樣式？你並不孤單——開發者經常需要處理 HTML 轉 PDF 的需求，特別是在即時產生發票或報告時。
@@ -245,8 +241,3 @@ Aspose 提供暫時的評估授權，會加上浮水印。正式使用時，請�
 - [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [在 .NET 中使用 Aspose.HTML 轉換 EPUB 為 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [在 .NET 中使用 Aspose.HTML 轉換 SVG 為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Jak wczytać dokument HTML przy użyciu strumieniowania w Pythonie
 url: /pl/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować dokument html przy użyciu strumieniowania w Pythonie
 
 Jeśli potrzebujesz **load html document** plików, które mają kilkaset megabajtów lub więcej, szybko napotkasz problemy z zużyciem pamięci. Ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie, które wykorzystuje **HTML streaming**, aby utrzymać niskie zużycie pamięci, jednocześnie dając pełny dostęp do zawartości dokumentu.
@@ -233,8 +229,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

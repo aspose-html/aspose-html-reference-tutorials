@@ -25,10 +25,6 @@ title: Come caricare HTML in Java – Guida completa con estrazione dei colori C
 url: /it/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare HTML in Java – Guida completa con estrazione del colore CSS
 
 Ti sei mai chiesto **come caricare html** in un'applicazione Java e poi estrarre uno stile come il colore del testo? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando devono leggere un file HTML, percorrere il DOM e chiedersi “che colore sto realmente vedendo?” senza aprire un browser.  
@@ -187,8 +183,3 @@ Ora che hai padroneggiato il caricamento di HTML e la lettura dei valori CSS, co
 Sperimenta pure – l'API è sufficientemente flessibile per quasi qualsiasi compito di analisi statica che tu possa immaginare.
 
 **Hai domande o un caso d'uso interessante?** Lascia un commento qui sotto o apri una issue sul repository GitHub dove tieni i tuoi snippet. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

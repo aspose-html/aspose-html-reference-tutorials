@@ -23,10 +23,6 @@ title: Java'da Hesaplanmış Stili Al – Tam Kılavuz
 url: /tr/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Hesaplanmış Stili Almak – Tam Kılavuz
 
 Bir öğenin **hesaplanmış stilini** almanız gerektiğinde hangi API’yı çağıracağınızdan emin değil misiniz? Tek başınıza değilsiniz—birçok Java geliştiricisi dinamik HTML ile çalışırken bu sorunu yaşıyor.  
@@ -207,8 +203,3 @@ Java’da **hesaplanmış stil** nasıl alınır, **CSS ile öğe nasıl seçili
 Denemekten çekinmeyin—seçiciyi değiştirin, CSS’i güncelleyin ya da sonucu daha büyük bir işleme hattına bağlayın. API, hızlı betikler ya da tam ölçekli uygulamalar için yeterince esnek.
 
 İyi kodlamalar, ve stilleriniz her zaman doğru hesaplansın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

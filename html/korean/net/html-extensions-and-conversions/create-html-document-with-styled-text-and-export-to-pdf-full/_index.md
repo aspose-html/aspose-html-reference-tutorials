@@ -22,10 +22,6 @@ title: 스타일이 적용된 텍스트로 HTML 문서 만들기 및 PDF로 내�
 url: /ko/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스타일이 적용된 텍스트로 HTML 문서를 생성하고 PDF로 내보내기
 
 C# 코드에서 벗어나지 않고 즉석에서 **HTML 문서 생성**하고 PDF로 변환해야 할 때가 있나요? 보고서 엔진, 청구서 생성기, 혹은 사용자에게 빠른 미리보기를 제공하고 싶을 수도 있습니다. 좋은 소식은 Aspose.HTML을 사용하면 몇 줄만으로 이를 수행할 수 있으며, 글꼴 패밀리, 글꼴 크기, 그리고 굵게‑기울임 스타일까지 완벽하게 제어할 수 있다는 것입니다.
@@ -184,8 +180,3 @@ class Program
 - 보관용 문서가 필요하면 PDF/A 준수를 탐색해 보세요.  
 
 글꼴, 크기, 색상을 자유롭게 조정해 보세요—프로그래밍으로 생성할 수 있는 범위에 제한이 없습니다. 즐거운 코딩 되시고, 여러분의 PDF가 언제나 기대한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

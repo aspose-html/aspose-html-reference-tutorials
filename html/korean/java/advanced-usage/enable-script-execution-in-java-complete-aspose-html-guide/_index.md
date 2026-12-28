@@ -22,10 +22,6 @@ title: Java에서 스크립트 실행 활성화 – 완전한 Aspose.HTML 가이
 url: /ko/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스크립트 실행 활성화 – 완전한 Aspose.HTML 가이드
 
 Java에서 HTML 파일을 처리할 때 **스크립트 실행을 활성화**하는 방법이 궁금하셨나요? 서버‑사이드 렌더러를 구축하고 있거나, 런타임에 JavaScript가 생성하는 값을 추출해야 할 수도 있습니다. 이 튜토리얼에서는 스크립트 실행을 켜는 방법, **스크립트 타임아웃 설정**, 그리고 동적 요소에서 계산된 배경 색상을 가져오는 방법을 Aspose.HTML와 함께 정확히 보여드립니다.
@@ -208,8 +204,3 @@ A: 물론입니다. `ComputedStyle` 객체는 모든 CSS 속성—`getFontSize()
 ---
 
 ![Aspose.HTML에서 스크립트 실행을 활성화하는 모습을 보여주는 스크린샷](/images/enable-script-execution.png "Aspose.HTML 예제에서 스크립트 실행 활성화")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

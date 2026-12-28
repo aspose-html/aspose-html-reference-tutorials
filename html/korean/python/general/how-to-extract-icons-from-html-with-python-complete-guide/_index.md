@@ -44,10 +44,6 @@ title: Python으로 HTML에서 아이콘 추출하는 방법 – 완전 가이�
 url: /ko/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 HTML에서 아이콘 추출하기 – 완전 가이드
 
 브라우저를 열지 않고 웹 페이지에서 **아이콘을 추출하는 방법**을 궁금해 본 적 있나요? 사이트 카탈로그를 만들거나, SEO 감사 도구를 개발하거나, 탭에 표시되는 작은 파비콘이 궁금할 수도 있겠죠. 좋은 소식은 Python 몇 줄만으로도 가능합니다—Selenium도, 헤드리스 Chrome도 필요 없고, 순수 텍스트 HTML 파일만 있으면 됩니다.
@@ -251,8 +247,3 @@ Python을 사용해 정적 HTML 어디에서든 **아이콘을 추출하는 방�
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Renderizar HTML para PNG em C# – Guia passo a passo
 url: /pt/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML para PNG em C# – Tutorial Completo de Programação
 
 Já precisou **renderizar HTML para PNG** mas não sabia qual biblioteca entregaria resultados pixel‑perfect? Você não está sozinho. Em muitas pipelines de web‑to‑image os desenvolvedores se deparam com fontes ausentes, texto borrado ou o temido “como capturo o HTML sem gravá‑lo no disco primeiro?”.
@@ -258,8 +254,3 @@ Neste guia nós **renderizamos HTML para PNG** usando Aspose.HTML, demonstramos 
 - **Conversão para PDF:** Troque `ImageRenderer` por `PdfRenderer` se precisar **convert html to pdf** em vez de PNG.  
 
 Sinta‑se à vontade para experimentar diferentes opções de renderização, mudar o formato de saída ou integrar o código a uma API web que devolve imagens sob demanda. Se encontrar algum obstáculo, deixe um comentário abaixo – boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

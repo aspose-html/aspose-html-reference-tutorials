@@ -47,10 +47,6 @@ title: JavaでHTMLからPDFを生成 – ワンラインコード例
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLからPDFを生成 – ワンラインコード例
 
 HTMLを**convert HTML to PDF**したくて、APIが重すぎると感じたことはありませんか？ あなたは一人ではありません。請求書、レポート、または静的サイトのスナップショットなど、多くのプロジェクトでは、HTMLをライブラリに渡して重い処理を任せるのが最速のPDF取得方法です。  
@@ -211,8 +207,6 @@ A: `convertHTML` を呼び出す前に `PdfConversionOptions.setDpi(300)` を使
 **テスト済み:** Aspose HTML for Java 24.10  
 **作者:** Aspose  
 
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -284,11 +278,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Aspose.HTML の環境設定 – JavaでHTMLをPDFに変換](/html/java/configuring-environment/)
 - [Aspose HTML 完全ガイドで PDF ページサイズを設定](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Aspose HTML 非同期 Java ガイドで HTML を PDF に変換する方法](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

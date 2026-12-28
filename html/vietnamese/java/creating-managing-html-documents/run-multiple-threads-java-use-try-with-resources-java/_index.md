@@ -23,10 +23,6 @@ title: chạy đa luồng java – sử dụng try‑with‑resources java
 url: /vi/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chạy đa luồng java – sử dụng try with resources java
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chạy đa luồng java** mà không gây xung đột không? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp cùng một rào cản khi họ cố gắng chia sẻ một đối tượng có thể thay đổi giữa các luồng. Tin tốt? Có một cách sạch sẽ, hiện đại để làm điều đó, và nó bắt đầu với câu lệnh `try‑with‑resources`.
@@ -235,8 +231,3 @@ Từ đây bạn có thể khám phá:
 - Thêm xử lý lỗi tinh vi hơn hoặc logic thử lại cho I/O không ổn định.
 
 Hãy chạy thử, điều chỉnh số lượng worker, và quan sát đầu ra console vẫn gọn gàng—không
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

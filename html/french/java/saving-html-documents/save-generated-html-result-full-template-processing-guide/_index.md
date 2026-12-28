@@ -58,10 +58,6 @@ title: Enregistrer le résultat HTML généré – Guide complet du traitement d
 url: /fr/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le résultat HTML généré – Guide complet de traitement de modèle
 
 Vous êtes-vous déjà demandé comment **enregistrer le résultat HTML généré** sans perdre patience ? Vous n'êtes pas le seul. Que vous construisiez un générateur de site statique, un moteur de modèles d'e‑mail, ou que vous ayez simplement besoin de déposer des données dans une page correctement formatée, les étapes sont étonnamment simples une fois décomposées.
@@ -271,14 +267,8 @@ public class TemplateRunner {
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

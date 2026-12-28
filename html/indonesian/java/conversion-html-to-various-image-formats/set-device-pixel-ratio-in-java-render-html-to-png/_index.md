@@ -23,10 +23,6 @@ title: Atur rasio piksel perangkat di Java – Render HTML ke PNG
 url: /id/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengatur rasio piksel perangkat di Java – Render HTML ke PNG
 
 Pernahkah Anda perlu **mengatur rasio piksel perangkat** saat membuat tangkapan layar sebuah halaman web di Java? Mungkin Anda sedang membangun layanan pratinjau untuk perangkat seluler, atau Anda hanya menginginkan thumbnail yang tajam dan terlihat tepat di layar Retina. Apapun situasinya, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas seluruh proses **konversi html ke png**, dan Anda akan melihat secara tepat cara **menyimpan halaman web sebagai png** menggunakan pustaka Aspose.HTML.
@@ -201,8 +197,3 @@ Anda kini memiliki pemahaman yang kuat tentang cara **set device pixel ratio** d
 Siap untuk langkah selanjutnya? Cobalah mengganti URL dengan halaman dinamis, bereksperimen dengan nilai `devicePixelRatio` yang berbeda, atau integrasikan potongan kode ini ke dalam endpoint Spring Boot yang mengembalikan PNG sesuai permintaan. Tidak ada batasan, dan dengan dasar yang sudah dikuasai, Anda akan menemukan bahwa memperluas solusi ini sangat mudah.
 
 Selamat coding, dan silakan tinggalkan komentar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

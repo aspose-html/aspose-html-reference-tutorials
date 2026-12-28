@@ -51,10 +51,6 @@ title: Utwórz własny handler zasobów w C# do ładowania HTML
 url: /pl/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create custom resource handler in C# for HTML loading
 
 Jeśli potrzebujesz **create custom resource handler** dla plików HTML, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się przechwytywać obrazy, CSS i inne zasoby podczas ładowania dokumentu HTML, używając `HTMLLoadOptions` oraz strumienia opartego na pamięci.
@@ -293,8 +289,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz HTML z ciągu znaków w C# – Przewodnik po Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler w C# – Tutorial konwersji HTML do ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

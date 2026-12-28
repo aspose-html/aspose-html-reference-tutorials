@@ -48,10 +48,6 @@ title: Otwieranie linków w nowej karcie – Kompletny przewodnik po aktualizacj
 url: /pl/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwieranie linków w nowej karcie – Kompletny przewodnik po aktualizacji kotwic HTML
 
 Czy kiedykolwiek potrzebowałeś **otworzyć linki w nowej karcie** na statycznej stronie HTML, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka ten problem przy czyszczeniu starszych witryn lub dodawaniu poprawek dostępności. W tym samouczku przeprowadzimy praktyczne rozwiązanie, które **dodaje target blank**, **zmienia docelowy link**, i bezpiecznie **zapisuje zmodyfikowany html** — wszystko w kilku linijkach Pythona.
@@ -267,8 +263,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Jak edytować HTML przy użyciu Aspose.HTML dla Javy](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

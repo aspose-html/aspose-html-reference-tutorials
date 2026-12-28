@@ -34,10 +34,6 @@ title: 使用 Aspose.HTML for Java 從範本生成 HTML
 url: /zh-hant/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 從範本產生 HTML
 
 如果您需要在 Java 應用程式中 **從範本產生 HTML**，本指南將一步步教您如何完成。您將看到如何 **將範本轉換為 HTML**，透過載入 XML 或 JSON 資料、填入佔位符，最後儲存成檔案——全部使用 Aspose.HTML for Java。
@@ -260,8 +256,3 @@ HTML generation complete. Check populated.html.
 - [Generate New HTML Documents using Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

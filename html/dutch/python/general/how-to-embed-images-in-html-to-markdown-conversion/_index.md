@@ -42,10 +42,6 @@ title: Hoe afbeeldingen in HTML‑naar‑Markdown conversie in te sluiten
 url: /nl/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen inbedden bij HTML‑naar‑Markdown conversie
 
 Heb je je ooit afgevraagd **hoe je afbeeldingen kunt inbedden** wanneer je een webpagina moet omzetten naar schone Markdown? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de gegenereerde Markdown gebroken afbeeldingslinks bevat in plaats van de afbeeldingen zelf.  
@@ -165,8 +161,6 @@ Deze tips helpen je de **html to markdown conversion**‑pipeline te verfijnen v
 
 Hieronder staat het volledige, zelfstandige script dat elke besproken stap bevat. Vervang `YOUR_DIRECTORY` door de daadwerkelijke map waar je HTML‑bestand zich bevindt.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -174,8 +168,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

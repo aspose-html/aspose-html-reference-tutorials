@@ -54,10 +54,6 @@ title: معالج موارد مخصص في C# – تحويل صفحة الويب
 url: /ar/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص في C# – تحويل صفحة الويب إلى صورة
 
 هل تساءلت يومًا كيف يمكنك **custom resource handler** للحصول على لقطة شاشة مثالية لأي موقع؟ لست وحدك. قد يبدو التقاط لقطة شاشة لصفحة ويب برمجيًا كمطاردة هدف متحرك، خاصةً عندما تحتاج إلى حفظ الصور والخطوط بالضبط حيث تريدها.
@@ -241,8 +237,3 @@ class Program
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [كيفية عرض HTML كـ PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

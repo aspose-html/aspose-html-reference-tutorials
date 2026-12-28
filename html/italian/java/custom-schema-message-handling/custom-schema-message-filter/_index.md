@@ -58,10 +58,6 @@ url: /it/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come filtrare HTML usando Custom Schema Filter (Java)
 
 ## Introduzione
@@ -201,11 +197,3 @@ R: Rivolgiti al [forum di supporto Aspose](https://forum.aspose.com/c/html/29) p
 - [Filtro schema personalizzato e gestione dei messaggi in Aspose.HTML per Java](/html/java/custom-schema-message-handling/)
 - [Come creare un gestore schema personalizzato con Aspose.HTML per Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Gestione dei messaggi e networking in Aspose.HTML per Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

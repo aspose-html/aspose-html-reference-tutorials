@@ -52,10 +52,6 @@ title: Δημιουργία HTMLDocument από Συμβολοσειρά – Π�
 url: /el/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTMLDocument από Σειρά – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **create HTMLDocument from string** χωρίς να αγγίξετε το σύστημα αρχείων πρώτα; Σε πολλά σενάρια αυτοματοποίησης θα λαμβάνετε ακατέργαστο HTML – ίσως από ένα API ή μια μηχανή προτύπων – και χρειάζεται να το αντιμετωπίσετε σαν πραγματικό έγγραφο. Τα καλά νέα; Μπορείτε να δημιουργήσετε ένα αντικείμενο `HTMLDocument` απευθείας από αυτή τη σειρά, να ενσωματώσετε ένα **inline SVG in HTML**, και στη συνέχεια να αποθηκεύσετε τα πάντα με μία κλήση.  
@@ -253,8 +249,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

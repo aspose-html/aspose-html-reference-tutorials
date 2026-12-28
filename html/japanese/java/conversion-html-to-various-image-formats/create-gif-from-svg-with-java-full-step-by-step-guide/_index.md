@@ -22,10 +22,6 @@ title: JavaでSVGからGIFを作成する – 完全ステップバイステッ�
 url: /ja/java/conversion-html-to-various-image-formats/create-gif-from-svg-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでSVGからGIFを作成する – 完全ステップバイステップガイド
 
 **create gif from svg** が必要だったけど、どのライブラリがアニメーションをそのまま保持できるか分からなかったことはありませんか？同じ壁にぶつかる開発者は多いです。ベクター資産をウェブ向けのラスタ形式に変換する際にこの問題がよく起こります。朗報です、Aspose.HTML を使えばこのプロセスはとても簡単になり、数行の Java コードで実現できます。このチュートリアルでは、アニメーション SVG を GIF に変換する手順をプロジェクトのセットアップからエッジケースの処理まで詳しく解説し、すぐに使える **svg to animated gif** ファイルを作成できるようにします。
@@ -199,8 +195,3 @@ A: GIF は色深度が最大 256 色という特性上、元々がロスレス�
 問題があったり、拡張アイデアがあればぜひコメントを残してください。コーディングを楽しみながら、活き活きした SVG をシェア可能な GIF に変換しましょう！
 
 ![SVGからGIFを作成する例](https://example.com/images/create-gif-from-svg.png "SVGアニメーションがGIFに変換される様子のイラスト")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

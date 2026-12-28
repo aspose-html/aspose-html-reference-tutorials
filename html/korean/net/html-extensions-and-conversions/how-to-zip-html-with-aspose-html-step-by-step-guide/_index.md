@@ -22,10 +22,6 @@ title: Aspose.HTML로 HTML 압축하기 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용한 HTML 압축 방법 – 단계별 가이드
 
 명령줄 도구를 사용하거나 많은 보일러플레이트 코드를 작성하지 않고 **HTML을 압축하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 페이지와 이미지, CSS, 스크립트를 하나의 아카이브로 묶어 배포해야 합니다—이메일로 보내거나 클라우드에 저장할 수 있는 휴대용 웹 페이지 패키지를 생각해 보세요.
@@ -200,8 +196,3 @@ Files inside the generated ZIP:
 | **유니코드 파일명 오류** | ASCII가 아닌 문자들이 올바르게 인코딩되지 않습니다. | 프로젝트가 UTF‑8을 사용하도록 하고 `entry.NameEncoding = Encoding.UTF8`을 설정하세요. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

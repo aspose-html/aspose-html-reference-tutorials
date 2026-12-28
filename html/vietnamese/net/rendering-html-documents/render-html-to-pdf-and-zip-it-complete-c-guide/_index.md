@@ -25,10 +25,6 @@ title: Chuyển đổi HTML sang PDF và Nén Zip – Hướng dẫn C# toàn di
 url: /vi/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML sang PDF và Nén Thành ZIP – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **render HTML to PDF** ngay lập tức và sau đó gửi tệp cho khách hàng dưới dạng một kho lưu trữ duy nhất? Có thể bạn đang xây dựng một dịch vụ báo cáo lấy một trang web trực tiếp, chuyển nó thành PDF, và lưu kết quả trong một zip để tải xuống dễ dàng. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết—render một trang web từ xa thành PDF, sau đó **compressing the PDF in a zip** mà không cần chạm vào đĩa.
@@ -227,8 +223,3 @@ Nếu bạn chạy chương trình và zip rỗng, hãy kiểm tra lại URL có
 ## Kết Luận
 
 Chúng tôi vừa cho bạn thấy cách **render HTML to PDF**, **convert URL to PDF**, **generate PDF from website**, và cuối cùng **zip PDF file**—tất cả trong một quy trình sạch, trong bộ nhớ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

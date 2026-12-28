@@ -21,10 +21,6 @@ title: C#で文字列からHTMLを作成する – カスタムリソースハ�
 url: /ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で文字列から HTML を作成 – カスタム リソース ハンドラ ガイド
 
 .NET アプリで **create html from string** が必要だったけど、一時ファイルを書き込まずに出力を取得する方法が分からないことはありませんか？ あなたは一人ではありません。多くの自動化シナリオでは **convert html to string** を行い、メモリバッファへ直接パイプし、場合によっては **output html console** でデバッグしたいことがあります。  
@@ -233,8 +229,3 @@ class Program
 次のマイクロサービス、ユニットテスト、または手早く作りたいスクリプトでぜひ試してみてください。パターンはスケールしやすく、パフォーマンスも高く、コードベースをすっきり保てます。  
 
 問題が発生したり、拡張アイデアがあれば下のコメント欄にどうぞ。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

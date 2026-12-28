@@ -24,10 +24,6 @@ title: Uruchamianie JavaScript z Javy – Ustaw niestandardowy User-Agent przy u
 url: /pl/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchamianie JavaScript z Javy – Ustaw niestandardowy User-Agent przy użyciu Aspose.HTML
 
 Czy kiedykolwiek potrzebowałeś **uruchomić JavaScript z Javy**, udając, że jesteś prawdziwą przeglądarką? Może scrapujesz stronę, która blokuje nieznane agenty, albo po prostu chcesz przetestować skrypt bez otwierania Chrome. W tym poradniku pokażemy dokładnie, jak to zrobić, a także omówimy **jak ustawić user-agent**, aby zdalny serwer myślał, że ma do czynienia z zwykłą przeglądarką desktopową.
@@ -258,8 +254,3 @@ Każdy z tych tematów opiera się na fundamentach, które tutaj przedstawiliśm
 ## ## Zakończenie
 
 Przeszliśmy przez kompletny, działający przykład, który pokazuje, jak **uruchomić JavaScript z Javy**, ustawić niestandardowy user‑agent i w pełni **skonfigurować ustawienia okna**, aby **symulować zachowanie przeglądarki Java**. Podejście jest lekkie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

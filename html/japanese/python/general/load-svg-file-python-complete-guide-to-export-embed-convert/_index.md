@@ -31,10 +31,6 @@ title: PythonでSVGファイルを読み込む – エクスポート、埋め�
 url: /ja/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load SVG File Python – Complete Guide to Export, Embed & Convert
 
 SVG ファイルを **load SVG file python** して、何か有用なことをしたいと思ったことはありませんか？ 開発者は常に SVG をスクリプトに取り込み、調整したり、ラスタ画像に変換したりする必要があります。このチュートリアルでは、その手順をすべて解説するとともに、**HTML から SVG をエクスポート**、**HTML に SVG を埋め込む**、**HTML を SVG に変換**、さらには **SVG を PNG に変換** する方法を Aspose .HTML ライブラリを使って紹介します。
@@ -237,8 +233,3 @@ Resized PNG saved.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

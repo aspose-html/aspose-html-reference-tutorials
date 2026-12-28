@@ -51,10 +51,6 @@ title: Wie man CSS in Java verwendet – HTML laden, Links zählen & XPath auswe
 url: /de/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man CSS in Java verwendet – HTML laden, Links zählen & XPath auswerten
 
 Haben Sie sich jemals gefragt, **wie man CSS**‑Selektoren beim Verarbeiten einer HTML‑Datei in Java verwendet? Vielleicht bauen Sie einen Web‑Crawler, einen Scraper, oder Sie müssen einfach eine statische Website prüfen. Die gute Nachricht? Sie müssen keinen eigenen Parser von Grund auf schreiben – moderne Bibliotheken ermöglichen es Ihnen, CSS4‑Selektoren mit XPath 3.1‑Ausdrücken in einem einzigen, übersichtlichen Workflow zu kombinieren.
@@ -266,17 +262,10 @@ Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gern, geben Sie dem Rep
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

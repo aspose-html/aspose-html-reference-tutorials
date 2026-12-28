@@ -66,10 +66,6 @@ url: /ko/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림에서 Aspose.HTML for Java를 사용한 HTML 문서 로드 방법
 
 ## 소개
@@ -173,12 +169,3 @@ A: 문제가 발생하면 커뮤니티 또는 Aspose 팀의 도움을 받을 수
 - [Aspose.HTML for Java에서 URL로부터 HTML 문서 로드](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

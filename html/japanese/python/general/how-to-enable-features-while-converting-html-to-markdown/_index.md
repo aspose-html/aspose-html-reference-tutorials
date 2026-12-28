@@ -35,10 +35,6 @@ title: HTML を Markdown に変換する際に機能を有効にする方法
 url: /ja/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換する際の機能の有効化方法
 
 変換中に **how to enable features** が必要な場合、このガイドは完全で実行可能なソリューションを提供します。HTML を Markdown に変換する方法、どの Markdown 機能を出力するかを制御する方法、そして HTML を Markdown として保存する方法を一度の処理で確認できます。
@@ -211,8 +207,3 @@ Another paragraph follows without any images or tables.
 - [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown を HTML に変換（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose HTML で JavaScript を有効化 – HTML を読み込みテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

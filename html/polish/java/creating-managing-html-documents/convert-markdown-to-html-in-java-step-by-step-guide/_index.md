@@ -25,10 +25,6 @@ title: Konwertuj Markdown na HTML w Javie – Przewodnik krok po kroku
 url: /pl/java/creating-managing-html-documents/convert-markdown-to-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie Markdown do HTML w Javie – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **convert markdown to html** bez walki z narzędziami wiersza poleceń firm trzecich? Może masz generator statycznych stron, który generuje pliki Markdown, ale Twój system downstream przyjmuje tylko HTML. Z mojego doświadczenia, obsługa konwersji bezpośrednio w Javie oszczędza wiele przełączania kontekstu i utrzymuje pipeline w porządku.  
@@ -226,8 +222,3 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć tę konwersję z eksporterem PD
 --- 
 
 ![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

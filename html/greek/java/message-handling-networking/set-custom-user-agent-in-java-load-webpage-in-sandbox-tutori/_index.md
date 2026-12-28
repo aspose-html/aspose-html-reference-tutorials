@@ -25,10 +25,6 @@ title: Ορισμός προσαρμοσμένου user agent σε Java – Φό
 url: /el/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προσαρμοσμένου user agent σε Java – Φόρτωση ιστοσελίδας σε sandbox
 
 Έχετε χρειαστεί ποτέ να **set custom user agent in Java** αλλά δεν ήξερες πώς να κάνεις τον στόχο να πιστεύει ότι είσαι κινητό πρόγραμμα περιήγησης; Δεν είστε ο μόνος. Πολλοί ιστότοποι σερβίρουν διαφορετικό HTML ή ακόμη και μπλοκάρουν αιτήματα εκτός εάν η κεφαλίδα *User‑Agent* φαίνεται γνωστή. Τα καλά νέα; Με το Aspose.HTML μπορείτε να **set custom user agent** μέσα σε sandbox, να φορτώσετε τη σελίδα και να εργαστείτε με το DOM ακριβώς όπως αν μια πραγματική συσκευή το είχε αποδώσει.
@@ -191,8 +187,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 Νιώστε ελεύθεροι να πειραματιστείτε με διαφορετικές συμβολοσειρές συσκευών, μεγέθη οθόνης ή ακόμη και προσαρμοσμένες κεφαλίδες. Όσο περισσότερο παίζετε, τόσο καλύτερα θα καταλάβετε πώς αντιδρούν οι servers σε διάφορους agents—μια κρίσιμη δεξιότητα για web automation, testing και εξαγωγή δεδομένων.
 
 Καλή προγραμματιστική, και οι αιτήσεις σας πάντα να γίνονται δεκτές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

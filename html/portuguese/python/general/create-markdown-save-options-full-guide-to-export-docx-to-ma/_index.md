@@ -60,10 +60,6 @@ title: Criar opções de salvamento em Markdown – Guia completo para exportar 
 url: /pt/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar opções de salvamento markdown – Exportar DOCX para Markdown
 
 Já se perguntou como **criar opções de salvamento markdown** sem vasculhar intermináveis documentos de API? Você não está sozinho. Quando você precisa transformar um arquivo Word `.docx` em Markdown limpo e amigável ao Git, as opções de salvamento corretas fazem toda a diferença.
@@ -232,8 +228,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Especificando opções de salvamento Aspose HTML para conversão de EPUB para XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Converter HTML para Markdown no Aspose.HTML para Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown no .NET com Aspose.HTML](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

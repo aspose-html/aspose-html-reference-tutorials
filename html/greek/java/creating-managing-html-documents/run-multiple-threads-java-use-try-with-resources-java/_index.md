@@ -23,10 +23,6 @@ title: εκτέλεση πολλαπλών νημάτων java – χρήση tr
 url: /el/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εκτέλεση πολλαπλών νημάτων java – χρήση try‑with‑resources java
 
 Έχετε αναρωτηθεί ποτέ πώς να **run multiple threads java** χωρίς να παρεμβαίνετε το ένα στο άλλο; Δεν είστε ο μόνος—οι περισσότεροι προγραμματιστές συναντούν το ίδιο πρόβλημα όταν προσπαθούν να μοιραστούν ένα μεταβλητό αντικείμενο μεταξύ νημάτων. Τα καλά νέα; Υπάρχει ένας καθαρός, σύγχρονος τρόπος να το κάνετε, και ξεκινά με τη δήλωση `try‑with‑resources`.
@@ -251,8 +247,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - Προσθήκη πιο σύνθετης διαχείρισης σφαλμάτων ή λογικής επανάληψης για ασταθή I/O.
 
 Δοκιμάστε το, ρυθμίστε τον αριθμό των εργατών, και παρακολουθήστε την έξοδο της κονσόλας να παραμένει τακτική—χωρίς
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

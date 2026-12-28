@@ -23,10 +23,6 @@ title: 在 Java 中设置授权头部 – 完整的 URL 加载 HTML 指南
 url: /zh/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置授权标头 – 使用 Aspose.HTML 从 URL 加载 HTML
 
 是否曾经需要在 Java 中获取受保护的网页时 **设置授权标头**？也许你在从内部 API 拉取报告，或抓取只有你的服务令牌才能解锁的仪表板。好消息是，你不必自己编写低层的 `HttpURLConnection` 代码。使用 Aspose.HTML，你可以将自定义 HTTP 标头——*包括*至关重要的 `Authorization` 标头——直接附加到文档加载器。
@@ -207,8 +203,3 @@ public class UrlWithHeaders {
 接下来，你可能想为 POST 请求 **添加 HTTP 标头 Java**，解析检索到的 DOM，或将此代码片段集成到更大的网页抓取框架中。无论选择何种方式，模式始终相同：构建标头映射，通过 `HTMLDocumentLoadOptions` 附加，然后让 Aspose.HTML 完成繁重的工作。
 
 祝编码愉快，愿你的 HTTP 调用始终返回所需的数据！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

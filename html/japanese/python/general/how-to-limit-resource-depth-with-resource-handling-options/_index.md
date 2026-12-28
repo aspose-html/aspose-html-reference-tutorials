@@ -62,10 +62,6 @@ title: リソース処理オプションでリソースの深さを制限する�
 url: /ja/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リソースハンドリングオプションでリソースの深さを制限する方法
 
 大量のHTMLファイルを処理する際に **リソースの深さを制限** したい場合、このガイドではその手順を正確に示します。チュートリアルの最後までに、**リソースハンドリングを適用** して保存操作が深さ制限を尊重し、過剰な処理を防ぐ方法も理解できるようになります。
@@ -186,8 +182,3 @@ Pythonで大規模なHTMLドキュメントを保存する際に、**リソー�
 - [Aspose.HTML Pythonでmax_handling_depthを設定する方法 – 完全ガイド](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Pythonでリソースハンドリングオプションを作成しHTMLドキュメントをロードする](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [制御された深さでHTMLを保存する方法 – ステップバイステップ Python ガイド](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

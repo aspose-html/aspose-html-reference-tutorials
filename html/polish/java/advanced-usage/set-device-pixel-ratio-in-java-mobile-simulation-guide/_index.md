@@ -25,10 +25,6 @@ title: Ustaw współczynnik pikseli urządzenia w Javie – przewodnik symulacji
 url: /pl/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ustaw współczynnik pikseli urządzenia w Javie – przewodnik po symulacji mobilnej
 
 Czy kiedykolwiek potrzebowałeś **ustawić współczynnik pikseli urządzenia** w Javie, aby zobaczyć, jak strona wygląda na telefonie z ekranem Retina? Nie jesteś jedyny. Z Aspose.HTML możesz uruchomić sandbox, **ustawić własny user agent**, a nawet **pobrać tło elementu** – wszystko bez opuszczania IDE.
@@ -161,8 +157,3 @@ Właśnie nauczyłeś się, jak **ustawić współczynnik pikseli urządzenia** 
 Śmiało modyfikuj wymiary viewportu, wypróbuj inny URL lub eksperymentuj z innymi właściwościami CSS, takimi jak `font-size` czy `margin`. Ten sam wzorzec działa dla każdego elementu, który chcesz zbadać, czyniąc to podejście wszechstronnym narzędziem w Twoim zestawie do testowania stron internetowych.
 
 Jeśli ten przewodnik okazał się pomocny, rozważ podzielenie się nim z zespołem lub oznaczenie gwiazdką repozytorium Aspose.HTML na GitHubie. Szczęśliwego kodowania i niech Twoje testy pixel‑perfect zawsze przechodzą!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

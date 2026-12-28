@@ -22,10 +22,6 @@ title: 取得計算樣式 Java – 從 HTML 中提取背景顏色
 url: /zh-hant/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得計算樣式 Java – 從 HTML 提取背景顏色
 
 是否曾需要 **get computed style java** 來取得特定元素的樣式，但不知從何開始？你並非唯一遇到此問題的人——開發者在嘗試讀取瀏覽器最終套用的 CSS 值時常會卡住。在本教學中，我們將示範如何載入 HTML document java、定位目標元素，並使用 Aspose.HTML 取得其計算樣式，包括難以捉摸的背景顏色。
@@ -216,8 +212,3 @@ public class GetComputedStyleDemo {
 - 結合 Selenium 進行端對端 UI 測試，驗證視覺屬性。
 
 只要發揮想像力，無所不能，而流程始終如一：載入、定位、計算、提取。祝編程愉快，願你的 CSS 總能如預期般正確解析！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

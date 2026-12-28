@@ -22,10 +22,6 @@ title: Convert Word to PNG – Complete Guide for Developers
 url: /net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to PNG – Complete Guide for Developers
 
 Ever needed to **convert Word to PNG** but weren't sure which API call does the trick? You're not the only one—many developers hit this wall when building document‑preview features. The good news is that with a handful of lines of C# you can render a `.docx` straight to a bitmap, control its dimensions, and turn on antialiasing for a smooth finish.
@@ -177,8 +173,3 @@ All of this was done with just a few lines of C#, and the approach works for bot
 Feel free to experiment with different widths, heights, and antialiasing settings to see what looks best for your application. If you hit any snags, the Aspose.Words documentation is a solid companion, but the code above should work out‑of‑the‑box for most scenarios.
 
 Happy coding, and enjoy turning those Word files into crisp PNGs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

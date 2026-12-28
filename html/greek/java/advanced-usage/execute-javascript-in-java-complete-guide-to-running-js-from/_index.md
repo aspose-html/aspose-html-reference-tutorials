@@ -52,10 +52,6 @@ title: Εκτέλεση JavaScript σε Java – Πλήρης οδηγός γι�
 url: /el/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση JavaScript σε Java – πλήρης οδηγός για την εκτέλεση JS από Java
 
 Η εκτέλεση JavaScript στην πλευρά του πελάτη μέσα σε μια εφαρμογή Java παλαιότερα έμοιαζε με περπάτημα σε σχοινί: ένα ακατάλληλο script θα μπορούσε να κρεμάσει το JVM ή να εκθέσει κενά ασφαλείας. Με το sandbox του Aspose.HTML λαμβάνετε ένα περιορισμένο περιβάλλον που περιορίζει το χρόνο εκτέλεσης, τη χρήση μνήμης και την πρόσβαση στο σύστημα αρχείων. Σε αυτό το tutorial θα μάθετε πώς να **φορτώνετε ένα αρχείο HTML σε Java**, με ασφάλεια **καλείτε JavaScript από Java**, και να ανακτάτε το αποτέλεσμα—όλα ενώ διατηρείτε τον διακομιστή σας σταθερό και ασφαλή.
@@ -269,10 +265,3 @@ function add(a, b) { return a + b; }
 - [Δημιουργία Aspose Html Sandbox Πλήρης Οδηγός Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Πώς να ενεργοποιήσετε το Javascript στο Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Ενεργοποίηση Εκτέλεσης Script σε Java Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

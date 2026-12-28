@@ -23,10 +23,6 @@ title: HTML σε ένα αρχείο – Αποθήκευση ιστοσελίδ
 url: /el/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Αποθήκευση μιας ιστοσελίδας ως ένα αρχείο HTML σε C#
 
 Κάποτε χρειάστηκε ποτέ ένα **single file html** που μπορείτε να ενσωματώσετε σε ένα email ή σε μια αναφορά χωρίς να κυνηγάτε εξωτερικά αρχεία; Δεν είστε ο μόνος. Οι περισσότεροι browsers χωρίζουν μια σελίδα σε HTML, CSS, εικόνες και γραμματοσειρές, κάτι που καθιστά την κοινή χρήση δύσκολη. Ευτυχώς, με το Aspose.Html μπορείτε να φορτώσετε μια σελίδα από ένα URL, να ενσωματώσετε όλα τα CSS και τις εικόνες, και να γράψετε το αποτέλεσμα σε ένα αρχείο—όλα σε λίγες γραμμές C#.
@@ -221,8 +217,3 @@ namespace SingleFileHtmlDemo
 - Εξερευνήστε τις επιλογές PDF ή image rendering του Aspose.Html αν χρειάζεστε μορφή μη‑HTML για αρχειοθέτηση.
 
 Καλή προγραμματιστική, και απολαύστε την απλότητα ενός αληθινού **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Java'da Thread Başlatma – Tam Kılavuz
 url: /tr/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Thread Nasıl Başlatılır – Tam Kılavuz
 
 Boş kod yığınına boğulmadan **thread nasıl başlatılır** diye merak ettiniz mi? Tek başınıza değilsiniz. İster bir web tarayıcısı, bir UI güncelleyici ya da sadece ağır bir hesaplamayı arka plana atmak isteyin, thread oluşturmayı öğrenmek her Java geliştiricisi için olmazsa olmaz bir beceridir.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

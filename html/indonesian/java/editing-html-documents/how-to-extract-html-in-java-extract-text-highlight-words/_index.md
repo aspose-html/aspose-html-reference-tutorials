@@ -23,10 +23,6 @@ title: Cara Mengekstrak HTML di Java – Mengekstrak Teks & Menyorot Kata
 url: /id/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak HTML di Java – Ekstrak Teks & Sorot Kata
 
 Pernah bertanya-tanya **how to extract html** dari file besar tanpa membuat kepala Anda berputar? Anda bukan satu-satunya. Ketika Anda perlu mengambil teks biasa dari halaman tertentu, menandai setiap kemunculan suatu istilah, dan kemudian menyimpan versi yang disorot, prosesnya bisa terasa seperti menyeimbangkan pisau.  
@@ -203,8 +199,3 @@ Menyadari nuansa ini membuat alur kerja **how to extract html** Anda cukup kuat 
 Kami baru saja membahas **how to extract html** dengan Aspose.HTML untuk Java, menunjukkan cara **extract text from html**, mendemonstrasikan cara bersih untuk **highlight word in html**, dan menjelaskan **how to search html** untuk istilah apa pun yang Anda pedulikan. Contoh lengkap menggabungkan semuanya, sehingga Anda dapat menyalin, menempel, dan menjalankannya sekarang.
 
 Langkah selanjutnya? Coba ganti merah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a DPI-t HTML‑ról PNG‑re konvertáláskor – Te
 url: /hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t HTML PNG-re konvertálásakor – Teljes útmutató
 
 Ha **hogyan állítsuk be a DPI-t** HTML PNG-re konvertálásakor, akkor jó helyen jársz. Ebben az útmutatóban lépésről‑lépésre bemutatunk egy Java megoldást, amely nem csak **hogyan állítsuk be a DPI-t**, hanem azt is megmutatja, hogyan **konvertáljunk HTML-t PNG-re**, **exportáljunk HTML-t PNG‑ként**, és **rendereljük a HTML‑t képpé** az Aspose.HTML segítségével.
@@ -186,8 +182,3 @@ Futtasd, nyisd meg az `output.png` fájlt, és egy nagy felbontású pillanatké
 Nyugodtan kísérletezz: próbálj ki különböző szélességeket, magasságokat vagy DPI‑értékeket; válts JPEG‑re a kisebb fájlméret érdekében; vagy láncolj több oldalt egy PDF‑diavetítéshez. A koncepciók ugyanazok – a DPI szabályozásával szabályozod a minőséget.
 
 Van kérdésed speciális esetekkel kapcsolatban, például dinamikus, JavaScript‑intenzív oldalak renderelése vagy betűtípusok beágyazása? Írj egy kommentet alább, és együtt mélyedünk el a témában. Boldog kódolást, és élvezd az éles PNG‑ket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

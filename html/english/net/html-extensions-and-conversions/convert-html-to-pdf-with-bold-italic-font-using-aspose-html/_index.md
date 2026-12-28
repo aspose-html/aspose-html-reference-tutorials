@@ -58,10 +58,6 @@ title: Use Aspose.HTML for .NET to Convert HTML to PDF with Bold‑Italic Font
 url: /net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF with bold‑italic font using Aspose.HTML
 
 If you need to **convert HTML to PDF** and want the output to preserve bold and italic text, this guide shows you exactly how to do it with Aspose.HTML. You’ll learn how to *save HTML as PDF* while configuring rendering options for smooth images and clear text.
@@ -229,11 +225,5 @@ From here you can explore additional customizations—like embedding custom font
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PDF in Java – Complete Guide with Font Embedding]({{< relref "../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embedding.md" >}})
-- [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML]({{< relref "../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and-save-html.md" >}})
-- [How to Use Aspose – Batch Convert HTML to PDF in Java]({{< relref "../../java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](../../../java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [How to Use Aspose – Batch Convert HTML to PDF in Java](../../../java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

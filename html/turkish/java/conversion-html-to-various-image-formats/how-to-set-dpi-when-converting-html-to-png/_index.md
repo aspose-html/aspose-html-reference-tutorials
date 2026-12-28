@@ -24,10 +24,6 @@ title: HTML'yi PNG'ye Dönüştürürken DPI Nasıl Ayarlanır
 url: /tr/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştürürken DPI Nasıl Ayarlanır
 
 Web sayfasından ürettiğiniz raster görüntü için **DPI nasıl ayarlanır** hiç merak ettiniz mi? Belki bir raporlama aracı, bir küçük resim hizmeti ya da baskıya hazır varlık hattı oluşturuyorsunuz—bu senaryoların her biri genellikle yüksek çözünürlüklü bir PNG'ye dönüşmesi gereken bir HTML belgesiyle başlar.  
@@ -199,8 +195,3 @@ Aspose.HTML for Java kullanarak **HTML'yi PNG'ye dönüştürürken DPI nasıl a
 Sonraki adımlar? PNG formatını JPEG ile değiştirerek sıkıştırmanın DPI ile nasıl etkileştiğini görün, ya da toplu işleme deneyerek **convert HTML to PNG**'yi ölçekli olarak deneyin. Ayrıca filigran eklemeyi veya özel meta verileri incelemeyi düşünebilirsiniz—her ikisi de Aspose.HTML'in zengin API'si tarafından desteklenir.
 
 Kapsam dışı bir zor senaryo mı var? Bir yorum bırakın, birlikte çözelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

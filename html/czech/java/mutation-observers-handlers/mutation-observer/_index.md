@@ -58,10 +58,6 @@ url: /cs/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit HTML dokument v Javě s Aspose.HTML – Pokročilý Mutation Observer
 
 ## Úvod
@@ -209,11 +205,3 @@ System.in.read();
 - [Přidat element do těla pomocí Aspose.HTML pro Javu s DOM Mutation Observerem](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Vytvořit HTML dokumenty ze stringu v Aspose.HTML pro Javu](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Zpracovat události načtení dokumentu v Aspose.HTML pro Javu](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

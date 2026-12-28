@@ -23,10 +23,6 @@ title: How to Render HTML to PNG – Complete Java Guide
 url: /java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render HTML to PNG – Complete Java Guide
 
 Ever wondered **how to render HTML** to an image file without firing up a browser? You’re not alone—many developers need a reliable way to turn a web page into a PNG for reports, thumbnails, or PDFs. The good news is that Aspose.HTML makes this a piece of cake. In this tutorial we’ll walk through the entire process, from loading the HTML document to setting the viewport size and DPI, and finally converting the page into a PNG image.
@@ -227,8 +223,3 @@ With these pieces in place, you can automate thumbnail generation, create PDF pr
 - **Performance Tuning:** Experiment with different DPI values and sandbox reuse to speed up large‑scale jobs.
 
 If you have any questions—like “What if my HTML uses JavaScript?”—drop a comment below. Happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

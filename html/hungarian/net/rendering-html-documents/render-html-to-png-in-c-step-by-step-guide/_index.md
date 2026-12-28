@@ -24,10 +24,6 @@ title: HTML renderelése PNG‑be C#‑ban – Lépésről‑lépésre útmutat�
 url: /hu/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-re C#‑ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **HTML renderelésére PNG‑re**, de nem tudtad, melyik könyvtár adja a pixel‑pontos eredményt? Nem vagy egyedül. Sok web‑to‑image folyamatban a fejlesztők elakadnak hiányzó betűtípusok, elmosódott szöveg vagy a rettegett „hogyan rögzítsem a HTML‑t anélkül, hogy előbb lemezre írnám?” problémák miatt.  
@@ -259,8 +255,3 @@ Ebben az útmutatóban **HTML‑t rendereltünk PNG‑re** az Aspose.HTML segít
 - **PDF konverzió:** Cseréld le az `ImageRenderer`‑t `PdfRenderer`‑re, ha valaha **convert html to pdf**-ra van szükséged PNG helyett.  
 
 Nyugodtan kísérletezz különböző renderelési beállításokkal, változtasd meg a kimeneti formátumot, vagy illeszd be a kódot egy web‑API‑ba, amely képeket ad vissza „on‑the‑fly”. Ha elakadsz, hagyj megjegyzést alul – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

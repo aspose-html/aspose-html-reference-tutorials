@@ -24,10 +24,6 @@ title: Crea PDF da HTML con dimensioni di pagina personalizzate e caratteri inco
 url: /it/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da HTML con Dimensione Pagina Personalizzata e Font Incorporati
 
 Hai mai dovuto **creare PDF da HTML** ma ti sei bloccato nella fase di styling? Non sei l’unico. Che tu stia trasformando una landing page di marketing in un opuscolo stampabile o archiviando fatture generate da un’app web, probabilmente vuoi un PDF che rispetti le dimensioni esatte del tuo brand e mantenga ogni carattere nitido.  
@@ -193,8 +189,3 @@ Vuoi andare oltre? Prova a sperimentare con:
 Ognuna di queste si basa sulla stessa base che abbiamo appena costruito, così sarai pronto ad affrontarle senza difficoltà.
 
 Buon coding e buon divertimento nel trasformare le tue pagine web in PDF perfettamente stilizzati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

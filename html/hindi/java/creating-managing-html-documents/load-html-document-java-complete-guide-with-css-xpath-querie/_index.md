@@ -45,10 +45,6 @@ title: HTML दस्तावेज़ को Java में लोड कर�
 url: /hi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML Document Java – CSS & XPath क्वेरीज़ के साथ पूर्ण गाइड
 
 क्या आपको कभी **load HTML document java** करने की ज़रूरत पड़ी लेकिन आप नहीं जानते थे कि कौन सा API आपको CSS‑selector की शक्ति और XPath की लचीलापन दोनों देगा? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—स्क्रैपर्स, रिपोर्ट जेनरेटर्स, या साधारण कंटेंट वैलिडेटर्स—में एक ऐसा DOM प्राप्त करना जिसे आप क्वेरी कर सकें, पहला बड़ा बाधा जैसा लगता है।  
@@ -255,8 +251,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [Aspose.HTML for Java में URL से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

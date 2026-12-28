@@ -53,10 +53,6 @@ title: Python में HTML को PNG में कैसे बदलें �
 url: /hi/python/general/how-to-convert-html-to-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में बदलें Python में – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको **HTML को PNG में बदलने** की आवश्यकता है, तो यह गाइड आपको साधारण Python के साथ इसे करने का विश्वसनीय तरीका दिखाता है। चाहे आप एक स्थैतिक रिपोर्ट निर्यात कर रहे हों, गैलरी के लिए थंबनेल बना रहे हों, या परीक्षण के लिए स्क्रीनशॉट स्वचालित कर रहे हों, आपको कुछ ही मिनटों में एक पूर्ण, चलाने योग्य समाधान मिल जाएगा।
@@ -300,8 +296,3 @@ verify_png(png_path)
 - [HTML को PNG में बदलें – पूर्ण Python गाइड](/html/english/python/general/convert-html-to-png-complete-python-guide/)
 - [HTML को PNG में बदलें Python में – पूर्ण स्ट्रीमिंग सेव गाइड](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
 - [SVG को PNG में बदलें Python में Aspose.HTML का उपयोग करके](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

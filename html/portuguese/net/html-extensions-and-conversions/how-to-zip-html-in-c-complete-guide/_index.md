@@ -25,10 +25,6 @@ title: Como compactar HTML em C# – Guia completo
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML em C# – Guia Completo
 
 Já se perguntou **como compactar html** diretamente da sua aplicação .NET sem precisar gravar os arquivos no disco primeiro? Talvez você tenha criado uma ferramenta de relatórios web que gera várias páginas HTML, CSS e imagens, e precise de um pacote organizado para enviar ao cliente. A boa notícia é que isso pode ser feito em poucas linhas de código C#, sem precisar recorrer a ferramentas externas de linha de comando.
@@ -243,8 +239,3 @@ class Program
 2. **Servir ZIP via HTTP:** Substitua `FileStream` por um `MemoryStream` e, em seguida, escreva `memoryStream.ToArray()` em um `FileResult` do ASP.NET Core com o tipo de conteúdo `application/zip`.
 
 3. **Adicionar um arquivo de manifesto:** Antes de fechar o arquivo, crie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

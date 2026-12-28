@@ -42,10 +42,6 @@ title: Comment ajouter un préfixe aux titres HTML avec Python – Guide étape 
 url: /fr/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un préfixe aux titres HTML avec Python – Tutoriel complet
 
 Ajouter un préfixe aux titres HTML avec Python est un besoin fréquent lorsque vous maintenez un site qui reçoit des mises à jour régulières. Dans ce guide, nous parcourrons la sélection de plusieurs titres, la modification des titres HTML et l’enregistrement du HTML modifié — le tout sans quitter votre éditeur.  
@@ -252,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment modifier le HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Comment interroger le HTML en Java – Tutoriel complet](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

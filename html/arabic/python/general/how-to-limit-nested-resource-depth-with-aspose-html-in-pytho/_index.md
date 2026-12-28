@@ -62,10 +62,6 @@ title: كيفية تحديد عمق الموارد المتداخلة باستخ
 url: /ar/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حد عمق الموارد المتداخلة باستخدام Aspose.HTML في Python
 
 إذا كنت بحاجة إلى **تحديد حد عمق الموارد المتداخلة** أثناء تحويل HTML باستخدام Aspose.HTML، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك في Python. التحكم في خاصية `max_handling_depth` يمنع التكرار غير المتحكم فيه عندما تتضمن الصفحة موارد متداخلة بعمق مثل الإطارات أو أوراق الأنماط المرتبطة.
@@ -207,8 +203,3 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 - [معالج الموارد المخصص في Aspose HTML – دليل الحفظ إلى التدفق](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [معالجة الرسائل والشبكات في Aspose.HTML للغة Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

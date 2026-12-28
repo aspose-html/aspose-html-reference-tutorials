@@ -48,10 +48,6 @@ title: إنشاء ماركداون من HTML – تحويل HTML إلى مارك
 url: /ar/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Markdown من HTML – دليل سريع لتحويل HTML إلى Markdown
 
 هل تحتاج إلى **إنشاء markdown من html** بسرعة؟ في هذا الدرس ستتعلم كيفية **تحويل html إلى markdown** مع الحفاظ على النص الغامق، الروابط، وبُنى القوائم. سواءً كنت تبني مولّد مواقع ثابتة أو تحتاج إلى تحويل مرة واحدة فقط، الخطوات أدناه ستوصلك إلى النتيجة دون عناء.
@@ -253,8 +249,3 @@ print(f"✅ Markdown successfully created at: {output_path}")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

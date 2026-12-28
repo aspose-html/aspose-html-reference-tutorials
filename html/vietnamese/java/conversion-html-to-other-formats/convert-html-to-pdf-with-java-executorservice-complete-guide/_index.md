@@ -24,10 +24,6 @@ title: Chuyển đổi HTML sang PDF với Java ExecutorService – Hướng d�
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF với Java ExecutorService – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PDF** nhưng lo lắng về tốc độ khi có hàng chục tệp? Bạn không phải là người duy nhất. Trong nhiều pipeline xử lý hàng loạt, cách tiếp cận đơn luồng trở thành nút thắt cổ chai, đặc biệt khi thư viện chuyển đổi tự nó bị ràng buộc I/O. 
@@ -318,8 +314,3 @@ Cách tiếp cận này mở rộng tốt—from ba tệp tới hàng ngàn—v�
 - Tích hợp bộ chuyển đổi vào một **REST API** để các dịch vụ khác có thể kích hoạt tạo PDF theo yêu cầu.
 
 Hãy thử, điều chỉnh kích thước pool, và cảm nhận tốc độ chuyển đổi hàng loạt tăng lên như thế nào. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

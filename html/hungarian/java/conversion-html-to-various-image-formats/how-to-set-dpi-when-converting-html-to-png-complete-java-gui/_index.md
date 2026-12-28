@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a DPI-t HTML PNG-re konvertálásakor – Teljes Jav
 url: /hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t HTML PNG-re konvertálásakor – Teljes Java útmutató
 
 Valaha is elgondolkodtál azon, **hogyan állítsuk be a DPI-t** egy HTML‑ből generált képnél? Lehet, hogy nyomtatásra szánt jelentést készítesz, és az alapértelmezett 96 DPI elmosódottnak tűnik papíron. A jó hír, hogy nem kell ritka könyvtárakat keresgélned – az Aspose.HTML elvégzi a nehéz munkát, és néhány kódsorral szabályozhatod a felbontást. Ebben az útmutatóban megmutatjuk, hogyan **konvertáljuk a HTML‑t PNG‑re**, **exportáljuk a HTML‑t PNG‑ként**, és akár **átcserélhetjük az átlátszó hátteret** egy szilárd színre.
@@ -184,8 +180,3 @@ Boldog kódolást, és legyenek a PNG‑eid mindig élesek!
 ![Diagram a DPI konverziós folyamatról – hogyan állítsuk be a DPI-t HTML PNG-re konvertálásakor](/images/dpi-conversion-diagram.png){: .img-responsive alt="hogyan állítsuk be a dpi-t html png-re konvertálásakor"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

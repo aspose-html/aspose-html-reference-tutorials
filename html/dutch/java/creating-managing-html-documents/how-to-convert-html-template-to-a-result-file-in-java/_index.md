@@ -45,10 +45,6 @@ title: Hoe een HTML‑sjabloon omzetten naar een resultaatbestand in Java
 url: /nl/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een HTML‑template om te zetten naar een resultaatsbestand in Java
 
 Als je een **HTML‑template** moet omzetten naar een definitief HTML‑bestand, laat deze gids je zien hoe. We lopen door het laden van een JSON‑gegevensbron, het koppelen ervan aan de template, en **HTML genereren vanuit een template** met een paar regels Java‑code.
@@ -283,8 +279,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML‑document maken met Java – JSON ophalen en inhoud genereren](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Hoe HTML naar PDF om te zetten met Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML naar string omzetten met Aspose.HTML voor Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

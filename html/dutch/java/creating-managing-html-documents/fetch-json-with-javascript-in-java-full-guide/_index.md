@@ -28,10 +28,6 @@ title: JSON ophalen met JavaScript in Java – volledige gids
 url: /nl/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json ophalen met javascript in Java – Volledige gids
 
 Heb je ooit **json moeten ophalen met javascript** terwijl je binnen een Java‑applicatie werkt? Je bent niet de enige. In veel integratiescenario's wil je externe gegevens ophalen, een script laten verwerken, en vervolgens de gerenderde HTML vastleggen—zonder een browser te starten.  
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML‑documenten asynchroon maken in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Document‑laad‑events afhandelen in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Sandbox voor HTML maken in Java – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

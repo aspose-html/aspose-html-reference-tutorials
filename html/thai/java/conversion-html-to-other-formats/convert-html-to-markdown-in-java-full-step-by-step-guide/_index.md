@@ -23,10 +23,6 @@ title: แปลง HTML เป็น Markdown ใน Java – คู่มื�
 url: /th/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ใน Java – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่า **แปลง HTML เป็น Markdown ใน Java** อย่างไรโดยไม่ต้องหัวเสีย? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากต้องการย้ายหน้าเว็บไปเป็นรูปแบบข้อความที่สะอาดและง่ายต่อการทำงานกับ Git และ static site generator  
@@ -231,8 +227,3 @@ MarkdownSaveOptions options = new MarkdownSaveOptions().setPreserveFrontMatter(f
 ลองใช้งาน ปรับแต่งตัวเลือกต่าง ๆ แล้วให้ Markdown ไหลเข้าสู่เอกสาร, บล็อก, หรือไฟล์ README ของคุณได้เลย ขอให้เขียนโค้ดสนุก! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

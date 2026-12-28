@@ -60,10 +60,6 @@ title: Buat opsi penyimpanan markdown – Panduan lengkap mengekspor DOCX ke Mar
 url: /id/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat opsi penyimpanan markdown – Ekspor DOCX ke Markdown
 
 Pernah bertanya-tanya bagaimana cara **membuat opsi penyimpanan markdown** tanpa harus mencari melalui dokumentasi API yang tak berujung? Anda tidak sendirian. Ketika Anda perlu mengubah file Word `.docx` menjadi Markdown yang bersih dan ramah Git, opsi penyimpanan yang tepat membuat semua perbedaan.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Menentukan Opsi Penyimpanan Aspose HTML untuk Konversi EPUB ke XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Mengubah HTML ke Markdown dengan Aspose.HTML untuk Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Mengubah HTML ke Markdown dengan Aspose.HTML untuk .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

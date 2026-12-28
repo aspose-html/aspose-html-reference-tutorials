@@ -52,10 +52,6 @@ title: Comment intégrer des polices PDF dans Java – Guide complet
 url: /fr/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices pdf en Java – Guide complet
 
 Vous êtes-vous déjà demandé **how to embed fonts pdf** afin que vos documents aient exactement le même aspect sur chaque machine ? Si vous écrivez du code Java et devez transformer des rapports HTML en PDF soignés, vous êtes au bon endroit. Dans ce tutoriel, nous vous montrerons également comment **convert HTML to PDF Java**, choisir les bonnes dimensions de page et rendre le PDF de sortie conforme à PDF/A‑1b — le tout avec Aspose.HTML.
@@ -193,8 +189,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Ajuster la taille de page PDF avec Aspose.HTML pour Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Cómo iniciar un hilo en Java – Guía completa
 url: /es/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo iniciar un hilo en Java – Guía completa
 
 ¿Alguna vez te has preguntado **cómo iniciar un hilo** en Java sin ahogarte en código repetitivo? No eres el único. Ya sea que estés construyendo un rastreador web, un actualizador de UI, o simplemente necesites delegar un cálculo pesado, dominar la creación de hilos es una habilidad imprescindible para cualquier desarrollador Java.
@@ -238,8 +234,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Pool de hilos fijo en Java – Limpieza paralela de HTML con ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

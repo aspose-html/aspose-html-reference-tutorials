@@ -53,10 +53,6 @@ title: Λάβετε τίτλο σελίδας java – ορισμός αναλο
 url: /el/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λάβετε τίτλο σελίδας java – ορίστε την αναλογία εικονοστοιχείων συσκευής σε sandbox Java
 
 Έχετε χρειαστεί ποτέ να **ορίσετε την αναλογία εικονοστοιχείων συσκευής** ενώ δοκιμάζετε έναν ανταποκρινόμενο ιστότοπο σε Java; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η σελίδα φαίνεται τέλεια στην επιφάνεια εργασίας αλλά σπάζει σε τηλέφωνα υψηλής ανάλυσης DPI. Τα καλά νέα; Με το sandbox του Aspose.HTML μπορείτε να προσομοιώσετε ένα iPhone X (ή οποιαδήποτε συσκευή) απευθείας από τον κώδικα Java — χωρίς πρόγραμμα περιήγησης.
@@ -234,10 +230,3 @@ java -cp ".:aspose-html-23.7.jar" SandboxDemo
 - [Λάβετε HTML Τίτλο Java Απόδοση Σελίδας Σε Sandbox Με Πλάτος Οθόνης](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Δημιουργία Aspose Html Sandbox Πλήρης Οδηγός Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Ορισμός Αναλογίας Εικονοστοιχείων Συσκευής Σε Java Πλήρης Οδηγός](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

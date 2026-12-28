@@ -24,10 +24,6 @@ title: Hogyan tegyünk félkövér címet CSS‑sel és C#‑val – Teljes lép
 url: /hu/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet félkövér címet – Teljes útmutató CSS-hez és C#-hez
 
 Gondolkodtál már azon, **hogyan lehet félkövér címet** egy weboldalon anélkül, hogy végtelen dokumentációt kellene átböngészni? Nem vagy egyedül. A legtöbb fejlesztő ebbe a helyzetbe kerül, amikor gyors vizuális módosításra van szüksége, különösen, ha HTML-t, CSS-t és egy kis C#-t kombinál a felület vezérléséhez.  
@@ -285,8 +281,3 @@ A félkövér és dőlt stílusok vizuális jelzések, nem szemantikusak. A kép
 ## Összegzés
 
 Áttekintettük mindent, amit a **félkövér cím** és a **dőlt alkalmazása** kapcsán tudni kell, valamint a trükköt, hogyan **alkalmazzunk egyszerre félkövér és dőlt** stílust és hogyan **állítsuk be a cím betűvastagságát** programozottan C#-ból. Egy apró HTML oldal, egy WinForms WebView2 host és néhány `ExecuteScriptAsync` hívás használatával,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Opsi Penyimpanan Aspose HTML: Simpan HTML ke Stream dalam C#'
 url: /id/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Simpan HTML ke Stream dalam C#
 
 Pernah membutuhkan **Aspose HTML Save Options** untuk mengambil dokumen HTML yang dihasilkan tanpa menyentuh sistem file? Anda bukan satu-satunya. Dalam banyak aplikasi yang berfokus pada web, kami ingin menyimpan semuanya di memori—baik untuk pengujian unit, mengirim markup melalui jaringan, atau sekadar menghindari file sementara.  
@@ -227,8 +223,3 @@ Kami telah menelusuri skenario lengkap **Aspose HTML Save Options**: membuat dok
 Apa selanjutnya? Cobalah memperluas handler untuk menangkap file CSS, atau alirkan string hasil langsung ke respons HTTP untuk API web. Anda juga dapat bereksperimen dengan `PdfSaveOptions` untuk menghasilkan PDF dari dokumen in‑memory yang sama—Aspose membuat perpindahan itu sangat mudah.
 
 Punya pertanyaan atau kasus penggunaan yang unik? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

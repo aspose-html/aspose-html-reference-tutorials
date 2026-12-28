@@ -14,10 +14,6 @@ url: /ar/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين الخطوط لتحويل HTML إلى PDF في Java باستخدام Aspose.HTML
 
 ## مقدمة
@@ -191,10 +187,3 @@ if (configuration != null) {
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.HTML for Java 24.12 (الأحدث وقت كتابة هذا الدليل)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

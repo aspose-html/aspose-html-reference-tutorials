@@ -63,10 +63,6 @@ title: Πώς να μετατρέψετε ένα πρότυπο HTML σε τελ
 url: /el/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή προτύπου HTML με Java – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεστε να **convert HTML template** σε μια έτοιμη προς χρήση σελίδα, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να φορτώσετε δεδομένα JSON στη Java, να τα συγχωνεύσετε με ένα αρχείο HTML και τελικά να **save the converted HTML file** στο δίσκο. Η προσέγγιση λειτουργεί για σώματα email, αναφορές ή οποιοδήποτε δυναμικό περιεχόμενο ιστού που δημιουργείτε επί τόπου.
@@ -279,8 +275,3 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

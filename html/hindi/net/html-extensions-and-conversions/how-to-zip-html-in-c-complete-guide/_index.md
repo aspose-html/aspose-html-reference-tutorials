@@ -25,10 +25,6 @@ title: C# में HTML को ज़िप करने का तरीका
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML in C# – Complete Guide
 
 क्या आपने कभी सोचा है **HTML को ज़िप कैसे करें** सीधे अपने .NET एप्लिकेशन से, बिना फ़ाइलों को डिस्क पर लाए? शायद आपने एक वेब‑रिपोर्टिंग टूल बनाया है जो कई HTML पेज, CSS, और इमेज़ आउटपुट करता है, और आपको क्लाइंट को भेजने के लिए एक साफ़ पैकेज चाहिए। अच्छी खबर यह है कि आप इसे कुछ ही पंक्तियों के C# कोड से कर सकते हैं, और बाहरी कमांड‑लाइन टूल्स का सहारा नहीं लेना पड़ेगा।
@@ -243,8 +239,3 @@ class Program
 2. **Serve ZIP over HTTP:** `FileStream` को `MemoryStream` से बदलें, फिर `memoryStream.ToArray()` को ASP.NET Core के `FileResult` के साथ `application/zip` कंटेंट टाइप में रिटर्न करें।
 
 3. **Add a manifest file:** आर्काइव को बंद करने से पहले, बनाएं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

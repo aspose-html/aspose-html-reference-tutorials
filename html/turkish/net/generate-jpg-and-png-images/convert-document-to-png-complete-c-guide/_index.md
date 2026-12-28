@@ -22,10 +22,6 @@ title: Belgeyi PNG'ye Dönüştür – Tam C# Rehberi
 url: /tr/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeyi PNG'ye Dönüştür – Tam C# Kılavuzu
 
 Hiç **belgeyi PNG'ye dönüştürmek** gerektiğinde, hangi ayarların net ve doğru boyutta bir çıktı verdiğinden emin olmadınız mı? Tek başınıza değilsiniz. Birçok projede—raporlar, küçük resimler veya web ön izlemeleri—doğru görüntü boyutları ve kalitesi kritik öneme sahiptir ve aşağıdaki kod tam olarak bunu nasıl yapacağınızı gösteriyor.
@@ -241,8 +237,3 @@ class ConvertToPngDemo
 Artık **belgeyi PNG'ye dönüştürürken** C# içinde **görüntü boyutlarını ayarlama**, **görüntü kalitesini düzenleme** ve **renderlanan görüntüyü** verimli bir şekilde kaydetme konusunda tam bilgiye sahipsiniz. Tek bir küçük resim üretmek ya da tam sayfa galeri oluşturmak isterken, burada gösterilen desen çıktınız üzerinde tam kontrol sağlar.
 
 Bir sonraki adım? `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

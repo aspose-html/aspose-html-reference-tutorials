@@ -51,10 +51,6 @@ title: Hur man laddar HTML och parsar stora HTML‑sidor i Python
 url: /sv/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar HTML och parsar stora HTML‑sidor i Python
 
 Om du behöver **hur man laddar HTML** i ett Python‑skript som bearbetar massiva dokument, visar den här guiden en komplett lösning. Du får lära dig hur du begränsar resurser under inläsning, undviker djupt nästlad rekursion och på ett pålitligt sätt **parser stora HTML‑sidor** utan att tömma minnet.
@@ -245,8 +241,3 @@ De följande handledningarna behandlar närbesläktade ämnen som bygger vidare 
 - [Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Ladda HTML‑fil Python – Sätt maxdjup & parsar stora filer](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [Hur man begränsar resurser i Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

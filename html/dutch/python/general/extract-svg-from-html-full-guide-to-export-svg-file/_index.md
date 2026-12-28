@@ -30,10 +30,6 @@ title: SVG uit HTML extraheren – Complete gids voor het exporteren van een SVG
 url: /nl/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG uit HTML extraheren – Volledige gids voor het exporteren van een SVG‑bestand
 
 Heb je ooit **svg uit html moeten extraheren** maar wist je niet welke API‑aanroepen je een schoon, zelfstandig bestand geven? Je bent niet de enige. In veel web‑automatiseringsprojecten zit de SVG verstopt in een pagina, en het eruit halen terwijl je de oorspronkelijke styling behoudt, is een hele puzzel.  
@@ -158,8 +154,6 @@ Deze kleine aanpassing stelt je in staat om **svg‑bestanden** in massa te **ex
 
 Hieronder staat het volledige script, klaar om in een ExtendScript Toolkit‑venster te plakken en uit te voeren. Vervang `YOUR_DIRECTORY` door de map die je HTML‑bestand bevat.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -167,8 +161,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [SVG‑document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Hoe SVG te converteren naar XPS met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [SVG naar PDF maken met Aspose.HTML voor Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

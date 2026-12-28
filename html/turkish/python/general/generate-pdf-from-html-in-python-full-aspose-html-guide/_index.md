@@ -65,10 +65,6 @@ title: Python’da HTML’den PDF Oluşturma – Tam Aspose.HTML Rehberi
 url: /tr/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluşturma Python'da – Tam Aspose.HTML Rehberi
 
 Python projesinde **HTML'den PDF oluşturma** ihtiyacınız oldu mu ama hangi kütüphaneyi seçeceğinize karar veremediniz? Yalnız değilsiniz. Birçok geliştirici, bir e-posta şablonunu, raporu ya da statik bir web sayfasını yazdırılabilir PDF'ye dönüştürmeye çalışırken bu engelle karşılaşıyor.
@@ -298,8 +294,3 @@ Denemekten çekinmeyin, ve herhangi bir sorunla karşılaşırsanız aşağıya 
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Rehberi](/html/english/)
 - [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Save Generated HTML Result – Full Template Processing Guide
 url: /java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Generated HTML Result – Full Template Processing Guide
 
 Ever wondered how to **save generated HTML result** without pulling your hair out? You’re not the only one. Whether you’re building a static site generator, an email templating engine, or just need to dump some data into a nicely formatted page, the steps are surprisingly simple once you break them down.
@@ -268,17 +264,10 @@ public class TemplateRunner {
 
 - **What if my placeholders contain spaces or special characters
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

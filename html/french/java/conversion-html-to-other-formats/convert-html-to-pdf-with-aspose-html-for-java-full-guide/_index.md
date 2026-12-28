@@ -51,10 +51,6 @@ title: Convertir le HTML en PDF avec Aspose HTML pour Java – Guide complet
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec Aspose HTML for Java – Tutoriel complet
 
 Vous avez déjà eu besoin de **convertir HTML en PDF** mais vous êtes resté bloqué sur les détails ? Vous n'êtes pas le seul—de nombreux développeurs rencontrent le même obstacle lorsqu'ils souhaitent obtenir un PDF fiable et prêt pour la production à partir de contenu web. La bonne nouvelle ? Avec Aspose HTML for Java, vous pouvez le faire en quelques lignes, et vous apprendrez également comment **activer le smart shrinking**, **définir la couleur d'arrière‑plan du PDF**, et même créer un **PDF à fond blanc** pour une impression impeccable.
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/english/java/configuring-environment/)
 - [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

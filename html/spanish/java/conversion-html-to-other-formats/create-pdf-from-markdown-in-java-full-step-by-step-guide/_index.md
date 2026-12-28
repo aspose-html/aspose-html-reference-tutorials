@@ -79,10 +79,6 @@ title: Crear PDF a partir de Markdown en Java – Guía completa paso a paso
 url: /es/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de Markdown en Java – Guía Completa Paso a Paso
 
 ¿Alguna vez te has preguntado cómo **crear PDF a partir de Markdown** usando Java? En este tutorial recorreremos una solución limpia, de extremo a extremo, que convierte un *archivo markdown* en un documento PDF pulido. Ya sea que estés construyendo un generador de documentación o necesites entregar informes en PDF, aprender a **convertir markdown a PDF** es una habilidad práctica que rinde frutos rápidamente.
@@ -230,17 +226,10 @@ Abordar estos problemas desde el principio te ahorra depurar errores crípticos 
 
 Las pruebas automatizadas son una excelente manera de garantizar que tu rutina **convert markdown to pdf** siga siendo fiable
 
-
 ## ¿Qué Deberías Aprender a Continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

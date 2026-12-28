@@ -53,10 +53,6 @@ title: Převod HTML na PDF v Javě – Průvodce paralelním dávkováním
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Javě – Průvodce paralelním dávkováním
 
 Už jste se někdy zamysleli, jak **převést HTML do PDF v Javě** bez přetížení procesoru? Možná máte složku plnou zpráv, faktur nebo marketingových stránek a potřebujete je rychle převést do PDF. Dobrá zpráva? Můžete **převádět více HTML souborů do PDF** paralelně, čímž ušetříte minuty, které by jinak zabralo zdlouhavé jednovláknové zpracování.
@@ -259,8 +255,3 @@ A: Ano. Stačí přidat závislost do vašeho `module-info.java`, pokud použív
 
 **Q: Co když potřebuji převést do jiných formátů, například PNG?**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

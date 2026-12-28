@@ -48,10 +48,6 @@ title: Hogyan sandbox-olja a JavaScript-et – Teljes Aspose.HTML útmutató
 url: /hu/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szandbox-oljuk a JavaScript-et – teljes Aspose.HTML útmutató
 
 Valaha is elgondolkodtál **hogyan szandbox-oljuk a JavaScript-et**, hogy a rosszindulatú szkriptek ne tudjanak lyukakat fúrni a rendszeredben? Nem vagy egyedül. Sok web‑automatizálási vagy HTML‑feldolgozási csővezetékben szükség van arra, hogy egy oldal saját szkriptjeit futtassa, ugyanakkor ezeket a szkripteket szigorúan korlátozni kell – ne legyenek hálózati hívások, végtelen ciklusok, vagy váratlan képernyőméret‑megjelenítések. Ez a bemutató pontosan ezt mutatja be, és megválaszolja a kapcsolódó kérdést is **hogyan futtassunk JavaScript-et sandboxban** az Aspose.HTML Java könyvtár segítségével.
@@ -253,8 +249,3 @@ Boldog kódolást, és ne feledd – a sandboxing nem csak egy biztonsági hál�
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

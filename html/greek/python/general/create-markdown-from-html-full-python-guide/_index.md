@@ -47,10 +47,6 @@ title: Δημιουργία markdown από HTML – Πλήρης οδηγός P
 url: /el/python/general/create-markdown-from-html-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία markdown από HTML – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε markdown από HTML** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Είτε εξάγετε δεδομένα από ένα blog, είτε τραβάτε email, είτε απλώς προσπαθείτε να διατηρήσετε την τεκμηρίωση τακτοποιημένη, η μετατροπή HTML σε καθαρό Markdown μπορεί να φαίνεται σαν άγρια κυνήγι πάπιων.
@@ -309,8 +305,3 @@ html = load_html(input_html).encode("utf-8", errors="ignore").decode()
 - [Μετατροπή HTML σε Markdown με Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

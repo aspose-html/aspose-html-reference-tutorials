@@ -64,10 +64,6 @@ title: Render HTML ke Gambar di C# – Panduan Lengkap
 url: /id/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke Gambar di C# – Panduan Lengkap
 
 Pernah perlu **render HTML ke gambar** dalam aplikasi .NET tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang membuat generator thumbnail untuk pratinjau web atau mengubah templat email menjadi PNG yang dapat dibagikan, mendapatkan grafik yang tajam dan teks yang dapat dibaca sangat penting.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

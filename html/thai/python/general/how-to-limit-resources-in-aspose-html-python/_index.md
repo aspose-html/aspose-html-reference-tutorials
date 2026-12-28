@@ -55,10 +55,6 @@ title: วิธีจำกัดทรัพยากรใน Aspose.HTML Pyt
 url: /th/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดทรัพยากรใน Aspose.HTML สำหรับ Python
 
 เคยสงสัย **วิธีจำกัดทรัพยากร** ขณะดึงไฟล์ HTML ขนาดมหึมาไหม? คุณไม่ได้เป็นคนเดียว เมื่อหน้าเว็บมีรูปภาพ, สคริปต์, และสไตล์ชีตหลายสิบรายการ ตัวโหลดเริ่มต้นอาจใช้หน่วยความจำเร็วเหมือนเด็กกินขนมหวาน ข่าวดีคือ Aspose.HTML ให้คุณควบคุมได้อย่างละเอียด และคู่มือนี้จะแสดง **วิธีจำกัดทรัพยากร** ทีละขั้นตอน
@@ -207,8 +203,3 @@ print(f"Loaded pages: {len(doc.pages)}")
 - [วิธีตั้งค่า Timeout – จัดการเวลาเชื่อมต่อเครือข่ายใน Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/network-timeout/)
 - [วิธีตั้งค่า Timeout ใน Aspose.HTML สำหรับ Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [วิธีตั้งค่า Charset ใน Aspose.HTML สำหรับ Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

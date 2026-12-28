@@ -22,10 +22,6 @@ title: Cách Lưu HTML trong C# – Hướng Dẫn Chi Tiết Từng Bước
 url: /vi/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML trong C# – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách lưu html** từ một `HTMLDocument` mà không cần chạm tới hệ thống tệp chưa? Có thể bạn đang xây dựng một dịch vụ web cần trả về markup đã tạo dưới dạng phản hồi, hoặc bạn chỉ muốn giữ mọi thứ trong bộ nhớ để kiểm thử. Dù sao, bạn đã đến đúng nơi.
@@ -237,8 +233,3 @@ Hãy thử nghiệm: thay chuỗi HTML bằng một Razor view, đưa stream và
 Bạn có thêm kịch bản nào muốn khám phá? Hãy để lại bình luận, chúc bạn lập trình vui! 
 
 ![Ví dụ cách lưu HTML](/images/save-html.png "hình minh họa cách lưu html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

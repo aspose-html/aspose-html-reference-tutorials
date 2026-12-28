@@ -59,10 +59,6 @@ title: Как загрузить HTML‑документ с потоковой �
 url: /ru/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загружать HTML‑документ с потоковой обработкой в Python
 
 Если вам нужно **load html document** файлы размером в несколько сотен мегабайт или больше, вы быстро столкнётесь с проблемами использования памяти. Это руководство показывает полное готовое решение, использующее **HTML streaming** для снижения потребления памяти, при этом предоставляющее полный доступ к содержимому документа.
@@ -230,8 +226,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [Загрузить HTML‑документ Java – Полное руководство с XPath и CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

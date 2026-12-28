@@ -7,10 +7,6 @@ weight: 22
 url: /el/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός δεδομένων και διαχείριση ροής στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -28,10 +24,3 @@ url: /el/java/data-handling-stream-management/
 Μετατροπή HTML σε JPEG με το Aspose.HTML για Java χρησιμοποιώντας ροές μνήμης. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα για απρόσκοπτη μετατροπή HTML σε εικόνα.
 ### [Java Fixed Thread Pool: Καταμέτρηση εικόνων σε παράλληλα αρχεία](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Μάθετε πώς να χρησιμοποιήσετε ένα σταθερό thread pool στην Java για να μετρήσετε εικόνες σε πολλά αρχεία ταυτόχρονα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

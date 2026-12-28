@@ -44,10 +44,6 @@ title: تحويل HTML إلى PDF بايثون – تحويل HTML كبير إل
 url: /ar/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل html إلى pdf باستخدام python – دليل كامل
 
 إذا كنت بحاجة إلى **convert html to pdf python** لتقرير ويب أو فاتورة، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.HTML. عندما يحتوي المستند المصدر على العديد من الموارد المتداخلة، ستتعلم أيضًا كيفية **convert large html to pdf** دون استنزاف الذاكرة أو الوصول إلى حدود الاستدعاء المتكرر.
@@ -261,8 +257,3 @@ if __name__ == "__main__":
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

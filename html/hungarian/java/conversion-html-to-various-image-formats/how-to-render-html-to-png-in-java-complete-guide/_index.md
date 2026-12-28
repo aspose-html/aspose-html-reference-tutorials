@@ -25,10 +25,6 @@ title: HTML renderelése PNG formátumba Java-ban – Teljes útmutató
 url: /hu/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a HTML-t PNG-re Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan rendereljük a HTML-t** közvetlenül egy képfájlba anélkül, hogy böngészőt nyitnál? Lehet, hogy egy e‑mailhez szükséged van egy bélyegképre, vagy egy gyors pillanatképre egy dinamikus jelentésről. Bármelyik esetben is ugyanaz a probléma: van egy jelölőnyelved, esetleg CSS Grid-del, és egy PNG-re van szükséged, amely pontosan úgy néz ki, ahogy a böngésző renderelné.
@@ -269,8 +265,3 @@ public class CssGridExample {
 Készen állsz a következő kihívásra? Próbáld meg egy többoldalas HTML dokumentumot sorozatos PNG‑kbe renderelni, vagy kísérletezz PDF kimenettel úgy, hogy a `SaveFormat.PNG` helyett `SaveFormat.PDF`‑t használsz. Ugyanaz az API egyszerűvé teszi a feladatot.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj egy megjegyzést a felhasználási esetedről, vagy fedezd fel az Aspose további HTML feldolgozó funkcióit, mint a PDF konverzió és a DOM manipuláció. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

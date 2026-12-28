@@ -22,10 +22,6 @@ title: Získání HTML titulku v Javě – Vykreslení stránky v sandboxu se š
 url: /cs/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat HTML title v Java – Renderovat stránku v sandboxu s šířkou obrazovky
 
 Už jste někdy potřebovali **get HTML title java**, ale nebyli jste si jisti, jak se vyhnout síťovým překvapením nebo nekonzistentnímu renderování? Nejste v tom sami. V mnoha automatizačních projektech je titulek stránky první údaj, který potřebujete, ale jeho spolehlivé získání může být obtížné – zejména když stránka závisí na konkrétní velikosti viewportu.  
@@ -171,8 +167,3 @@ Ukázali jsme vám, jak spolehlivě **get HTML title java** vytvořením sandbox
 Vyzkoušejte to, upravte rozměry obrazovky a sledujte, jak se titulky mění napříč breakpointy. Jakmile budete spokojeni, rozšiřte vzor o získávání meta popisků, Open Graph tagů nebo dokonce celých DOM fragmentů. Šťastné kódování a ať jsou vaše titulky vždy přesné! 
 
 ![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

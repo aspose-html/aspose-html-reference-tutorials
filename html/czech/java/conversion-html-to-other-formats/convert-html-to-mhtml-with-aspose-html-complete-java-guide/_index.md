@@ -22,10 +22,6 @@ title: Převod HTML na MHTML pomocí Aspose.HTML – Kompletní průvodce pro Ja
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na MHTML pomocí Aspose.HTML – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **převést HTML na MHTML**, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když potřebují archivovat webovou stránku do jediného souboru pro offline prohlížení nebo vložení do e‑mailu. Dobrá zpráva? S Aspose.HTML to můžete udělat během několika řádků a tento tutoriál vám ukáže přesně **jak převést HTML** za běhu.
@@ -187,8 +183,3 @@ Nyní máte kompletní, připravený recept pro **převod HTML na MHTML** pomoc�
 Co dál? Zkuste převést dynamickou stránku, která načítá data pomocí AJAX — nejprve načtěte vykreslené HTML a poté jej předáte stejnému převodníku. Nebo prozkoumejte jiné formáty jako PDF nebo PNG výměnou `ConversionFormat.MHTML` za `ConversionFormat.PDF`. Možnosti jsou neomezené a stejná základní logika vám bude dobře sloužit.
 
 Máte otázky nebo jste objevili chytrý trik? Zanechte komentář níže, podělte se o své zkušenosti a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

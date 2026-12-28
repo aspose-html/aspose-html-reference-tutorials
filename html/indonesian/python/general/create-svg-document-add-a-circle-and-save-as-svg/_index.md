@@ -61,10 +61,6 @@ title: Buat Dokumen SVG – Tambahkan Lingkaran dan Simpan sebagai SVG
 url: /id/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen SVG – Tambahkan Lingkaran dan Simpan sebagai SVG
 
 Pernah perlu **membuat dokumen SVG** dari kode tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebingungan saat pertama kali mencoba grafis vektor. Dalam tutorial ini kita akan menelusuri contoh kecil yang berdiri sendiri yang menunjukkan cara **menambahkan lingkaran ke SVG**, lalu **menyimpan file SVG** sehingga Anda dapat **mengekspor grafik sebagai SVG** untuk digunakan di web atau alat desain.
@@ -197,17 +193,10 @@ Langkah selanjutnya? Coba tambahkan label teks, bereksperimen dengan gradien, at
 
 Selamat coding, semoga vektor Anda selalu tajam!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

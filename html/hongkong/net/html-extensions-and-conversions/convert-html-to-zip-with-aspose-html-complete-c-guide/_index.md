@@ -50,10 +50,6 @@ title: 使用 Aspose.HTML 將 HTML 轉換為 ZIP – 完整 C# 指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 將 HTML 轉換為 ZIP – 完整 C# 教學
 
 是否曾需要 **將 HTML 轉換為 ZIP**，卻不確定如何把連結的圖片一起打包？你並不孤單。在許多 Web 轉文件的情境中，你會有一段引用圖片、腳本或樣式的 HTML 片段，且希望得到一個可直接傳送或儲存的單一壓縮檔。
@@ -337,8 +333,3 @@ Aspose.HTML 會使用預設的網路設定嘗試下載遠端資源。若你的�
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/english/java/handling-zip-files/zip-archive-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

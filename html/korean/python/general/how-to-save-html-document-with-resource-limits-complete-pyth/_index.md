@@ -64,10 +64,6 @@ title: 리소스 제한으로 HTML 문서 저장하기 – 완전 파이썬 가�
 url: /ko/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 저장 방법 – 완전한 Python 가이드
 
 **HTML 문서를 저장하면서** 연결된 리소스의 크기를 꽉 잡고 싶었던 적이 있나요? 대규모 웹사이트를 크롤링했지만, 내보낸 HTML이 모든 CSS와 JavaScript 파일이 추가 파일을 불러오고, 그 파일들이 또 다른 파일을 불러오면서 급격히 커진 적이 있나요? 요컨대, 저장기에 “몇 단계까지만 파고들어라”라고 알려줄 방법이 필요합니다.  
@@ -265,8 +261,3 @@ CSS/JS 없이 정적 마크업만 필요하면 `rh.max_handling_depth = 0`으로
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

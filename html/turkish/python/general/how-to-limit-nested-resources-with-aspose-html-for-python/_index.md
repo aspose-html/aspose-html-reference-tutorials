@@ -36,10 +36,6 @@ title: Aspose.HTML for Python ile iç içe kaynakları nasıl sınırlarsınız
 url: /tr/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python ile iç içe kaynakları sınırlama
 
 Büyük bir HTML sayfası yüklerken **iç içe kaynakları sınırlamanız** gerekiyorsa, bu kılavuz Aspose.HTML for Python kullanarak derin yinelemeyi durdurmanın güvenilir bir yolunu gösterir. `ResourceHandlingOptions` yapılandırarak, ayrıştırıcının bellek kullanımını artırabilecek sonsuz çerçeveleri, iframe'leri veya CSS içe aktarmalarını takip etmesini önleyebilirsiniz.
@@ -199,8 +195,3 @@ Dosya bulunamazsa veya başka bir hata oluşursa, betik istisna mesajını yazd�
 Artık Aspose.HTML for Python ile HTML yüklerken **iç içe kaynakları sınırlamayı** biliyorsunuz. Bir `ResourceHandlingOptions` nesnesi oluşturup `max_handling_depth` ayarlayarak ve bunu `HTMLDocument`'e geçirerek, uygulamanızı kontrolsüz yinelemeden korurken ihtiyacınız olan kaynakları işleyebilirsiniz. Derinliği performans ve tamlık gereksinimlerinize göre ayarlayın ve bu tekniği diğer Aspose.HTML özellikleriyle birleştirerek tam özellikli HTML işleme boru hatları oluşturun.
 
 Daha fazla HTML işlemek mi istiyorsunuz? Görüntü ve scriptlerin nasıl alındığını kontrol etmek için `ResourceLoadingMode` ile deneyler yapın veya yüklenen belgeyi PDF dönüşüm API'sine zincirleyerek otomatik rapor üretimi sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

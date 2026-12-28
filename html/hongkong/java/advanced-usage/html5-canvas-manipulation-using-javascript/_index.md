@@ -48,10 +48,6 @@ url: /zh-hant/java/advanced-usage/html5-canvas-manipulation-using-javascript/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Canvas 轉換為 PDF（使用 Aspose.HTML for Java）
 
 互動式的網頁體驗通常依賴 HTML5 **Canvas** 元素。透過 JavaScript 繪製圖形，你可以直接在瀏覽器中建立圖表、簽名或自訂插圖。在許多情況下，你需要 **convert canvas to PDF**，以便將圖形列印、存檔或分享。本教學將完整示範如何結合 JavaScript 與 Aspose.HTML for Java 進行此轉換，涵蓋 Canvas 的建立、文字繪製、HTML 檔案儲存，以及匯出為 PDF 文件的步驟。
@@ -194,11 +190,3 @@ A: 完整的 API 參考文件可於 [Aspose.HTML Java API reference](https://ref
 - [使用 Aspose.HTML for Java 進行 HTML 轉 PDF：Canvas 操作](/html/java/advanced-usage/html5-canvas-manipulation-using-code/)
 - [使用 Aspose.HTML for Java 從 Canvas 建立 PDF](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [如何使用 Aspose.HTML for Java 在 Canvas 上繪製漸層](/html/java/html5-canvas-rendering/advanced-canvas-rendering-context/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

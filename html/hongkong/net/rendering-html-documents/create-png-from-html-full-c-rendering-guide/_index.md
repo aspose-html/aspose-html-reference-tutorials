@@ -20,10 +20,6 @@ title: 從 HTML 產生 PNG – 完整 C# 渲染指南
 url: /zh-hant/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG – 完整 C# 呈現指南  
 
 是否曾需要 **create PNG from HTML**，卻不確定該選哪個函式庫？你並不孤單。許多開發者在想要為報告、電郵或縮圖取得網頁的像素完美快照時，都會碰到同樣的問題。  
@@ -244,8 +240,3 @@ Aspose.Html 會自動根據文件的 base path 解析相對 URL。對於遠端�
 * 渲染後加入浮水印或覆蓋層。  
 
 試著動手調整選項，讓函式庫替你完成繁重的工作。若遇到任何怪異情況，歡迎留言——祝你渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

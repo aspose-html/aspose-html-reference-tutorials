@@ -25,10 +25,6 @@ title: Jak uruchamiać skrypty w Javie – Kompletny przewodnik po wykonywaniu J
 url: /pl/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchamiać skrypty w Javie – Kompletny przewodnik po wykonywaniu JavaScript i wyciąganiu danych
 
 Zastanawiałeś się kiedyś **jak uruchamiać skrypty**, które znajdują się w pliku HTML z prostego programu w Javie? Być może zeskrobałeś stronę, ale potrzebne dane pojawiają się dopiero po uruchomieniu JavaScript na stronie. To powszechny problem, szczególnie przy dynamicznych witrynach.  
@@ -249,8 +245,3 @@ Chcesz pójść dalej? Spróbuj:
 - Połączenie tego podejścia z Selenium w celu walidacji wizualnej.
 
 Wypróbuj to, zmodyfikuj HTML i zobacz, jak elastyczne jest to rozwiązanie. Jeśli napotkasz problemy, zostaw komentarz poniżej – miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo combinar fuentes programáticamente en C# – Guía paso a paso
 url: /es/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo combinar fuentes programáticamente en C#
 
 ¿Alguna vez te has preguntado **cómo combinar fuentes** en una sola línea de código C#? Tal vez estés construyendo un editor basado en web, un generador de PDF o una UI de juego, y necesites texto que sea **negrita** *y* *cursiva* al mismo tiempo. La buena noticia es que no tienes que escribir docenas de llamadas diferentes—solo un pequeño truco de operadores a nivel de bits y listo.
@@ -242,8 +238,3 @@ Hemos cubierto **cómo combinar fuentes** en C# desde cero: definir un enum `[Fl
 Ahora que conoces el truco, experimenta—añade subrayado, tachado o incluso banderas personalizadas para sombra o relieve. El patrón escala de forma elegante, permitiéndote mantener tu código UI limpio y expresivo.
 
 Si este guía te resultó útil, compártela con tus compañeros o marca con estrella el repositorio donde guardas tus utilidades gráficas. ¡Feliz codificación, y que tu texto siempre luzca exactamente como lo imaginas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

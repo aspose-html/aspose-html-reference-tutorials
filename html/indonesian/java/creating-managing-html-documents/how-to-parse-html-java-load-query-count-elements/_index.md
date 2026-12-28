@@ -24,10 +24,6 @@ title: Cara Menganalisis HTML Java – Memuat, Mengquery, & Menghitung Elemen
 url: /id/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memparsing HTML Java – Memuat, Query & Menghitung Elemen
 
 Pernah bertanya-tanya **bagaimana cara memparsing HTML Java** ketika Anda perlu meng-scrape data produk atau menganalisis sebuah halaman web? Anda bukan satu-satunya—para pengembang terus-menerus menemui kendala saat mencoba membaca file HTML statis dan mengambil hanya bagian yang mereka butuhkan.  
@@ -174,8 +170,3 @@ Siap untuk langkah selanjutnya? Coba ganti ekspresi XPath untuk mengambil nama p
 Jika Anda menemukan panduan ini berguna, beri jempol, bagikan dengan rekan tim, atau tinggalkan komentar di bawah dengan kasus penggunaan Anda sendiri. Selamat memparsing!  
 
 ![Cara memparsing HTML Java contoh](/images/how-to-parse-html-java.png)<!-- alt: cara memparsing html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

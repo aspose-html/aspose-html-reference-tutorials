@@ -23,10 +23,6 @@ title: Como destacar HTML – buscar texto e substituir por <mark>
 url: /pt/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Destacar HTML – Buscar Texto e Substituir com `<mark>`
 
 Já se perguntou **como destacar HTML** quando uma certa palavra aparece várias vezes? Talvez você esteja construindo um site de documentação, um motor de blog, ou apenas precise enfatizar o nome de uma marca em uma página estática. A boa notícia? É bastante simples uma vez que você saiba como buscar texto em HTML e envolver os resultados com um elemento `<mark>`.
@@ -194,8 +190,3 @@ Próximos passos? Experimente estender o script para:
 Essas variações aprofundarão sua compreensão tanto da API Aspose.HTML quanto dos padrões gerais de processamento de texto.
 
 Se você encontrar algum problema ou tiver ideias para melhorias adicionais, deixe um comentário abaixo. Boa marcação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

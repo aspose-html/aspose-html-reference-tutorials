@@ -22,10 +22,6 @@ title: Kör flera trådar i Java – använd try‑with‑resources i Java
 url: /sv/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kör flera trådar java – använd try‑with‑resources java
 
 Har du någonsin undrat hur man **kör flera trådar java** utan att trampa på varandras tår? Du är inte ensam – de flesta utvecklare stöter på samma hinder när de försöker dela ett muterbart objekt mellan trådar. Den goda nyheten? Det finns ett rent, modernt sätt att göra det, och det börjar med `try‑with‑resources`‑satsen.
@@ -250,8 +246,3 @@ Härifrån kan du utforska:
 - Lägga till mer sofistikerad felhantering eller återförsök‑logik för ostadig I/O.
 
 Ge det ett försök, justera antalet arbetare och se hur konsolutskriften förblir ordnad – utan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

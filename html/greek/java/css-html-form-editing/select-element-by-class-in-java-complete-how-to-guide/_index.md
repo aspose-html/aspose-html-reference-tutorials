@@ -49,10 +49,6 @@ title: java load html file – select element by class – Πλήρης Οδηγ
 url: /el/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – επιλογή στοιχείου κατά κλάση – Πλήρης Οδηγός
 
 ## Γρήγορες Απαντήσεις
@@ -293,8 +289,6 @@ A: Ναι. Το Aspose.HTML δεν έχει εξαρτήσεις UI, καθισ�
 
 ![Διάγραμμα που δείχνει τη ροή: φόρτωση HTML → query selector → λήψη υπολογισμένου στυλ → ανάγνωση ιδιότητας CSS (διάγραμμα ροής επιλογής στοιχείου κατά κλάση)](image-placeholder.png "διάγραμμα ροής επιλογής στοιχείου κατά κλάση")
 
-{{< blocks/products/products-backtop-button >}}
-
 **Τελευταία ενημέρωση:** 2026-06-09  
 **Δοκιμή με:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Συγγραφέας:** Aspose
@@ -304,7 +298,3 @@ A: Ναι. Το Aspose.HTML δεν έχει εξαρτήσεις UI, καθισ�
 - [Επιλογή Στοιχείου Κατά Κλάση Σε Java Πλήρης Οδηγός](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Φόρτωση Εγγράφων HTML από Ροή με Aspose.HTML για Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Αποθήκευση Εγγράφου HTML σε Αρχείο με Aspose.HTML για Java](/html/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

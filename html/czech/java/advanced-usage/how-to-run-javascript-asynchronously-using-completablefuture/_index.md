@@ -52,10 +52,6 @@ tags:
 title: "Jak spustit JavaScript v Javě pomocí CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit javascript v java s CompletableFuture
 
 Spouštění JavaScriptu uvnitř Java aplikace dříve znamenalo blokování UI vlákna nebo vytvoření externího procesu Node. Dnes můžete **run javascript in java** bezpečně a asynchronně pomocí jen několika řádků kódu. V tomto tutoriálu uvidíte, jak vytvořit sandboxovaný `ScriptEngine`, přidat neblokující zpoždění a propojit JavaScriptový promise s Java `CompletableFuture`. Na konci budete mít šablonu pro kopírování a vložení, která funguje v jakémkoli Java projektu, od desktopových nástrojů po mikroservisy.
@@ -231,11 +227,3 @@ A: Ano. Použijte `scriptEngine.put("myObject", javaObject)` před vyhodnocením
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

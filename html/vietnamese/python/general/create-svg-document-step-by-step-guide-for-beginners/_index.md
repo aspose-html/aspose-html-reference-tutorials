@@ -52,10 +52,6 @@ title: Tạo Tài liệu SVG – Hướng dẫn từng bước cho người mớ
 url: /vi/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu SVG – Hướng Dẫn Từng Bước Dành Cho Người Mới Bắt Đầu
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create SVG document** mà không cần mở trình chỉnh sửa đồ họa chưa? Bạn không phải là người duy nhất. Dù bạn cần một biểu tượng nhỏ cho trang web hoặc một biểu đồ động được tạo ra ngay lập tức, khả năng **create SVG document** một cách lập trình sẽ tiết kiệm thời gian và giữ mọi thứ được kiểm soát phiên bản.
@@ -280,8 +276,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

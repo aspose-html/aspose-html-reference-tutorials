@@ -65,10 +65,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html to pdf java – hướng dẫn toàn diện Aspose.HTML
 
 Nếu bạn cần **html to pdf java** nhanh chóng và đáng tin cậy từ một ứng dụng Java, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua các kịch bản phổ biến nhất—từ chuyển đổi HTML‑to‑PDF đơn giản đến các tác vụ nâng cao như tự động điền biểu mẫu HTML, xuất phần tử canvas, và thậm chí chuyển đổi tệp EPUB sang PDF. Khi kết thúc, bạn sẽ nắm vững cách Aspose.HTML cho Java trở thành xương sống của quy trình tạo tài liệu, dù bạn đang xây dựng một micro‑service hay một bộ xử lý batch quy mô lớn.
@@ -241,10 +237,3 @@ A: Aspose.HTML tự động trích xuất và nhúng các phông chữ đó tron
 - [Convert HTML to PDF Java – Cấu hình Môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Tạo PDF từ Canvas bằng Aspose.HTML cho Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Cách Chuyển đổi HTML sang PDF Java - Đặt Lề Trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: जावा में CSS कैसे पढ़ें – चरण‑�
 url: /hi/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में CSS पढ़ना – कंप्यूटेड स्टाइल्स को चरण‑दर‑चरण निकालना
 
 क्या आपने कभी सोचा है **कैसे CSS पढ़ें** किसी HTML फ़ाइल से जबकि आप जावा कोड लिख रहे हैं? शायद आपको हाइलाइटेड पैराग्राफ का बैकग्राउंड कलर निकालना है या आप एक थीमिंग इंजन बना रहे हैं जो यूज़र‑डिफाइंड स्टाइल्स के अनुसार अनुकूल हो। संक्षेप में, आप **select element by class** करना चाहते हैं, उसका कंप्यूटेड स्टाइल प्राप्त करना चाहते हैं, और फिर **extract CSS properties** को आगे की प्रोसेसिंग के लिए निकालना चाहते हैं।  
@@ -225,8 +221,3 @@ public class CssExtractionTutorial {
 कोई सवाल है या कोई कूल यूज़‑केस शेयर करना चाहते हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!
 
 ![जावा कैसे CSS पढ़ता है, क्लास द्वारा एलिमेंट चुनता है, और कंप्यूटेड स्टाइल निकालता है – कैसे पढ़ें css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

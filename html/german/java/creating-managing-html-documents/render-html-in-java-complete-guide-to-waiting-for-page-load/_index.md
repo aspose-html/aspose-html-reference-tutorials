@@ -24,10 +24,6 @@ title: HTML in Java rendern – Vollständiger Leitfaden zum Warten auf das Lade
 url: /de/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Java rendern – Vollständiger Leitfaden
 
 Schon mal **HTML in Java rendern** müssen, aber die Seite lud ewig wegen asynchroner Skripte? Du bist nicht der Einzige, der an diese Grenze stößt. Moderne Websites setzen auf `async/await`, fetch‑Aufrufe und client‑seitiges Templating, sodass ein einfacher `HttpURLConnection` nur das Gerüst liefert, nicht das endgültige DOM, das dich wirklich interessiert.
@@ -161,8 +157,3 @@ Was kommt als Nächstes? Du könntest:
 Fühle dich frei, mit verschiedenen Selektoren zu experimentieren, Screenshots zu erstellen (`htmlDoc.save("page.png")`) oder sogar dein eigenes JavaScript vor dem Aufruf von `waitForLoad()` zu injizieren. Die Möglichkeiten sind so endlos wie das Web selbst.
 
 Hast du Fragen oder bist auf einen seltsamen Bug gestoßen? Hinterlasse unten einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

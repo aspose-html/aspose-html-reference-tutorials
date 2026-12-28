@@ -65,10 +65,6 @@ url: /ru/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение zip‑файла java – обработчик сообщений Aspose.HTML
 
 ## Введение
@@ -217,11 +213,3 @@ A: Конечно. Он интегрируется со стеком сетев�
 - [Чтение записи ZIP Java – обработчик ZIP в Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Как удалить файлы из zip с помощью Aspose.HTML for Java](/html/java/handling-zip-files/)
 - [Обработка сообщений и сетевые функции в Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

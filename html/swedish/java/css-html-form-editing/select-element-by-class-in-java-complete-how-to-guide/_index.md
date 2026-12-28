@@ -47,10 +47,6 @@ title: java load html file – select element by class – Komplett steg‑för�
 url: /sv/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – select element by class – Komplett guide
 
 Om du någonsin behövt **java load html file** och sedan välja ett specifikt element efter dess CSS‑klass, är du på rätt plats. Oavsett om du bygger en webbsökare, ett automatiserat UI‑test eller ett verktyg för innehållsanalys, låter Aspose.HTML dig utföra dessa uppgifter med bara några rader Java. I den här guiden går vi igenom hur du laddar HTML‑dokumentet, frågar DOM, hämtar den beräknade stilen och läser någon CSS‑egenskap du är intresserad av—som `font-size` eller `color`. I slutet har du ett självständigt, kopiera‑och‑klistra‑klart exempel som körs på Java 17+.
@@ -275,8 +271,6 @@ Du har precis lärt dig hur du **java load html file**, väljer ett element efte
 
 ![Diagram som visar flödet: ladda HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "flödesdiagram för select element by class")
 
-{{< blocks/products/products-backtop-button >}}
-
 **Senast uppdaterad:** 2026-06-09  
 **Testat med:** Aspose.HTML 23.12 (senaste från jan 2026)  
 **Författare:** Aspose
@@ -286,7 +280,3 @@ Du har precis lärt dig hur du **java load html file**, väljer ett element efte
 - [Välj element efter klass i Java – komplett guide](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Ladda HTML‑dokument från ström med Aspose.HTML för Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Spara HTML‑dokument till fil i Aspose.HTML för Java](/html/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

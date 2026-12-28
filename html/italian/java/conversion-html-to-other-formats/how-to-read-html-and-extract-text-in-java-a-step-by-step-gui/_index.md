@@ -51,10 +51,6 @@ title: Come leggere l'HTML ed estrarre il testo in Java – una guida passo pass
 url: /it/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere HTML ed estrarre testo in Java – una guida passo‑passo
 
 Se hai bisogno di **how to read html** da un file locale, questa guida fornisce una soluzione completa. Imparerai a caricare un documento HTML, estrarre il testo semplice e, facoltativamente, convertire l'HTML in testo con un controllo fine. Alla fine del tutorial potrai eseguire il codice di esempio e vedere il testo estratto stampato sulla console.
@@ -307,8 +303,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come usare XPath in Java – Leggere HTML ed estrarre testo](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Come analizzare HTML in Java – Estrarre testo da articoli HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Estrarre testo da HTML con Java – Guida completa passo‑passo](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

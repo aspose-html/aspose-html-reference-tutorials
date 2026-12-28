@@ -42,10 +42,6 @@ title: 'دليل htmlsaveoptions: حفظ وتصدير HTML عبر البث'
 url: /ar/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل htmlsaveoptions – حفظ وتصدير HTML بتدفق
 
 هل تساءلت يومًا كيف يمكنك **htmlsaveoptions tutorial** عبر ملفات HTML الضخمة دون استهلاك الذاكرة؟ لست وحدك. عندما تحتاج إلى تصدير HTML بطريقة تدفق، قد يتعطل استدعاء `save()` المعتاد مع الصفحات بحجم جيجابايت.  
@@ -243,8 +239,3 @@ python stream_save_example.py
 - [حفظ HTML كملف ZIP – دليل C# كامل](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

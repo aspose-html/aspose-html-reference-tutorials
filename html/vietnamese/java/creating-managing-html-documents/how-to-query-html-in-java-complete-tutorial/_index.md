@@ -22,10 +22,6 @@ title: Trích xuất các phần tử HTML trong Java – Hướng dẫn đầy 
 url: /vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất các phần tử HTML trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách trích xuất các phần tử html** từ một chương trình Java mà không làm rối mình không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần lấy dữ liệu từ một danh mục tĩnh hoặc thu thập dữ liệu từ một trang đơn giản, và các thủ thuật DOM thường cảm thấy cồng kềnh.  
@@ -250,8 +246,3 @@ Có selector khó khăn hoặc trường hợp đặc biệt mà bạn không gi
 **Cập nhật lần cuối:** 2026-04-23  
 **Kiểm tra với:** Aspose.HTML for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

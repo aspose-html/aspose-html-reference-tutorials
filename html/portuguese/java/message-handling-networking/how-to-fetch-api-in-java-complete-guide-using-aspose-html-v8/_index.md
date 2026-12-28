@@ -24,10 +24,6 @@ title: Como usar a Fetch API em Java – Guia completo usando o motor Aspose H
 url: /pt/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como buscar API em Java – Guia completo usando o motor V8 do Aspose HTML
 
 Já se perguntou **como buscar API** a partir do Java sem trazer um cliente HTTP pesado? Você não está sozinho. Muitos desenvolvedores recorrem ao Apache HttpClient ou OkHttp, então encaram código boilerplate e pensam: “Tem de haver uma maneira mais limpa.”  
@@ -192,8 +188,3 @@ A solução completa cabe em poucas linhas, mas elimina a necessidade de bibliot
 Sinta‑se à vontade para experimentar — troque a API placeholder pela sua própria, ajuste a extração de JSON ou até renderize os dados buscados em um template HTML usando os recursos de manipulação de DOM do Aspose HTML. O céu é o limite quando você combina a robustez do Java com a flexibilidade do JavaScript.
 
 Feliz codificação, e aproveite a simplicidade de buscar APIs à moda **como buscar api**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

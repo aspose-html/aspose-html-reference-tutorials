@@ -51,10 +51,6 @@ title: Cách tạo PDF/A từ HTML trong Java với Aspose.HTML
 url: /vi/java/conversion-html-to-other-formats/aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose HTML PDF/A – chuyển HTML sang PDF/A‑2b trong Java
 
 Bạn đã bao giờ tự hỏi làm thế nào để biến một hoá đơn HTML đơn giản thành tệp PDF/A‑2b đáp ứng các kiểm tra lưu trữ? Bạn không phải là người duy nhất. Trong **aspose html pdfa tutorial** này, chúng tôi sẽ hướng dẫn chi tiết các bước cần thiết, từ việc thiết lập môi trường đến xác minh tính tuân thủ, tất cả đều kèm mã Java có thể chạy ngay. **Cách tạo PDF/A** từ HTML là một yêu cầu phổ biến cho việc lưu trữ tài liệu lâu dài, và hướng dẫn này cho thấy cách thực hiện một cách sẵn sàng cho sản xuất.
@@ -320,11 +316,3 @@ Trong **aspose html pdfa tutorial** này, chúng tôi đã trình bày mọi th�
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

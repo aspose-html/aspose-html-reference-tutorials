@@ -49,10 +49,6 @@ title: الحصول على عنوان الصفحة java – ضبط device pixel 
 url: /ar/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على عنوان الصفحة java – ضبط نسبة بكسل الجهاز في دليل رمل Java
 
 هل احتجت إلى **ضبط نسبة بكسل الجهاز** أثناء اختبار موقع متجاوب في Java؟ لست الوحيد. يواجه العديد من المطورين مشكلة عندما يبدو الموقع مثالياً على سطح المكتب لكنه يتعطل على الهواتف ذات الكثافة العالية DPI. الخبر السار؟ باستخدام رمل Aspose.HTML يمكنك محاكاة iPhone X (أو أي جهاز) مباشرةً من كود Java الخاص بك—دون الحاجة إلى متصفح.
@@ -243,10 +239,3 @@ java -cp ".:aspose-html-23.7.jar" SandboxDemo
 - [Get Html Title Java Render Page In Sandbox With Screen Width](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Create Aspose Html Sandbox Complete Java Guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Set Device Pixel Ratio In Java Complete Guide](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

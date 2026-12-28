@@ -24,10 +24,6 @@ title: Создание PDF из HTML с помощью Aspose в C# – Пол
 url: /ru/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML с помощью Aspose в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **создать PDF из HTML**, но вы не были уверены, какая библиотека даст вам пиксель‑совершенные результаты? Вы не одиноки. Многие разработчики сталкиваются с тем же, когда пытаются *конвертировать HTML в PDF* для счетов, отчетов или электронных книг.  
@@ -174,8 +170,3 @@ class Program
 Отсюда вы можете исследовать более продвинутые сценарии: объединение нескольких HTML‑файлов в один PDF, добавление закладок или шифрование вывода. Если вам интересны другие возможности Aspose, посмотрите руководства по **html to pdf aspose** для работы с изображениями, или изучите справочник API **html to pdf c#** для пользовательских заголовков и нижних колонтитулов страниц.  
 
 Есть идея, которую хотите попробовать? Оставьте комментарий, поделитесь кодом или задавайте вопросы. Приятного кодинга, и
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

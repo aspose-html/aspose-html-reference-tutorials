@@ -55,10 +55,6 @@ title: Hoe HTML-elementen te tellen in Java met XPath
 url: /nl/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML-elementen te tellen in Java met XPath
 
 Als je **hoe HTML-elementen te tellen** in een webpagina vanuit een Java‑applicatie nodig hebt, biedt deze gids een complete, kant‑klaar‑te‑run oplossing. Na de eerste twee zinnen weet je precies hoe je een HTML‑document laadt, knooppunten selecteert met XPath, en een knooppuntenlijst ophaalt die je kunt tellen.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML te parseren in Java – Laden, Queryen & Elementen tellen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Hoe HTML te queryen in Java – Elementen selecteren, filteren op attribuut, en tekst ophalen](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [HTML-document laden in Java – Complete gids met XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

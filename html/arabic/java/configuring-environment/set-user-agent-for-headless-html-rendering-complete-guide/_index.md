@@ -22,10 +22,6 @@ title: تعيين وكيل المستخدم لتص rendering HTML بدون رأ�
 url: /ar/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين وكيل المستخدم لتصوير HTML بدون رأس – دليل كامل
 
 هل احتجت يوماً إلى **تعيين وكيل المستخدم** أثناء استخراج بيانات موقع ولكنك لم تكن متأكدًا من تأثيره على الصفحة المرسومة؟ لست وحدك. في العديد من السيناريوهات بدون رأس يقرر الخادم ما HTML الذي يرسل بناءً على سلسلة UA، لذا فإن ضبطها بشكل صحيح قد يكون الفرق بين صفحة فارغة والمحتوى الذي تحتاجه فعليًا.  
@@ -192,8 +188,3 @@ Title: Example Domain
 الخطوة التالية: جرّب استبدال العنوان بـ URL يقدم محتوى مختلف بناءً على وكيل المستخدم، أو جرب قيم DPI أعلى لترى كيف تتغير تخطيطات CSS. يمكنك أيضًا استكشاف طرق `HTMLDocument.save` لتوليد ملفات PDF—طريقة مفيدة أخرى لأرشفة الصفحات المرسومة.
 
 برمجة سعيدة، ولتظل أدوات الاستخراج غير مكتشفة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

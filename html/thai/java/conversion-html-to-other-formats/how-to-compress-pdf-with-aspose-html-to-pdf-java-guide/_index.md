@@ -21,10 +21,6 @@ title: วิธีบีบอัด PDF ด้วย Aspose HTML to PDF – �
 url: /th/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด PDF ด้วย Aspose HTML to PDF – คู่มือ Java
 
 เคยสงสัยไหมว่า **how to compress pdf** ไฟล์แบบเรียลไทม์เมื่อแปลงหน้า HTML เป็น PDF? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อ PDF ของพวกเขาเพิ่มขนาดขึ้นหลังการแปลง โดยเฉพาะในเว็บไซต์ที่เน้นมือถือซึ่งแบนด์วิดท์สำคัญ ข่าวดีคือ? ด้วย Aspose.HTML for Java คุณสามารถทำให้ PDF เหล่านั้นเล็กลง — และคุณยังสามารถบอกให้ตัวแปลงเรนเดอร์หน้าเหมือนแสดงบนอุปกรณ์ที่มีขนาดกำหนดเองได้.
@@ -203,8 +199,3 @@ A: ใช้ `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` �
 ขั้นตอนต่อไป? ลองทดลองกับขนาดหน้าจอที่ต่างกัน, ปรับ `setImageQuality` เพื่อบีบอัดให้แน่นขึ้น, หรือเชื่อมต่อการแปลงกับขั้นตอนการเซ็น PDF. คุณอาจสำรวจรูปแบบผลลัพธ์อื่นของ Aspose (เช่น DOCX หรือ PNG) ด้วยเทคนิค sandbox เดียวกัน.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และเพลิดเพลินกับ PDF ที่เบาขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

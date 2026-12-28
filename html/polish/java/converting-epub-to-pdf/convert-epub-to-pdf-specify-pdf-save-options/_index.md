@@ -58,10 +58,6 @@ url: /pl/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy rozmiar strony PDF: Określanie opcji zapisu PDF dla EPUB do PDF
 
 ## Wprowadzenie
@@ -207,10 +203,3 @@ Specifying PDF Save Options for EPUB to PDF
 - [Dostosuj rozmiar strony PDF przy użyciu Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Jak przekonwertować EPUB na PDF w Javie – używając Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Konwertuj EPUB na PDF i obrazy przy użyciu Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB in JPG mit Aspose.HTML für Java konvertieren
 
 In diesem Schritt‑für‑Schritt‑Leitfaden lernen Sie, wie Sie **epub in jpg** Bilder mit der leistungsstarken Aspose.HTML für Java Bibliothek konvertieren. Egal, ob Sie einen E‑Book‑Viewer erstellen, Thumbnails für eine digitale Bibliothek erzeugen oder Seiten‑Grafiken extrahieren müssen, dieses Tutorial führt Sie durch den gesamten Prozess – von den Voraussetzungen bis zum abschließenden Konvertierungsaufruf.
@@ -139,10 +135,3 @@ Wenn Sie auf Probleme stoßen oder weitere Fragen haben, zögern Sie nicht, Hilf
 **Zuletzt aktualisiert:** 2026-03-24  
 **Getestet mit:** Aspose.HTML for Java 23.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

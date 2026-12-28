@@ -65,10 +65,6 @@ title: PDF maken van HTML in Python – Complete gids
 url: /nl/python/general/create-pdf-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML in Python – Complete gids
 
 Heb je ooit **PDF maken van HTML** met Python nodig gehad, maar wist je niet welke bibliotheek je moet kiezen? Je bent niet de enige. In veel web‑apps genereren we bonnen, rapporten of marketingflyers on‑the‑fly, en de beste manier om een afdrukbaar document te krijgen is om **HTML naar PDF te converteren**.  
@@ -281,8 +277,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
 - [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

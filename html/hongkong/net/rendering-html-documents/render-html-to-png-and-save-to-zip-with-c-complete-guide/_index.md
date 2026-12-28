@@ -21,10 +21,6 @@ title: 使用 C# 將 HTML 渲染為 PNG 並儲存為 ZIP – 完整指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 將 HTML 渲染為 PNG 並儲存至 ZIP – 完整指南
 
 是否曾經需要 **將 HTML 渲染為 PNG**，卻不確定要如何同時保留圖片與原始標記？你並不孤單——許多開發者在建立報表工具、電子郵件縮圖或離線文件包時，都會遇到這個問題。
@@ -270,8 +266,3 @@ A: 內建的 `ZipArchive` 不支援加密。若需要，可考慮使用第三方
 ## 結語
 
 你現在已經
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

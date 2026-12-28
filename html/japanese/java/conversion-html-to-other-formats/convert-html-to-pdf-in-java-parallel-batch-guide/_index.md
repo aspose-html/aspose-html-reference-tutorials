@@ -51,10 +51,6 @@ title: JavaでHTMLをPDFに変換 – 並列バッチガイド
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをPDFに変換 – 並列バッチガイド
 
 CPUに負荷をかけずに **JavaでHTMLをPDFに変換** したいと思ったことはありませんか？レポートや請求書、マーケティングページが大量に入ったフォルダーがあり、これらを素早くPDFに変換したいとします。良いニュースです。**複数のHTMLファイルをPDFに変換** を並列で行うことで、従来の時間のかかるシングルスレッドループに比べて数分短縮できます。
@@ -257,8 +253,3 @@ A: はい。モジュールシステムを使用している場合は、`module-
 
 **Q: PNG など他のフォーマットに変換したい場合はどうすればよいですか？**  
 A:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

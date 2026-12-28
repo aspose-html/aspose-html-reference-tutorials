@@ -22,10 +22,6 @@ title: Comment activer l'anticrénelage – Rendu du HTML en PNG en C#
 url: /fr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage – Rendu HTML vers PNG en C#
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** lorsque vous transformez une page web en image ? Vous n'êtes pas le seul — les développeurs demandent constamment des captures d’écran plus nettes, surtout lorsque le résultat est un PNG qui sera affiché sur des écrans haute‑DPI. La bonne nouvelle, c’est qu’avec Aspose.Html, il suffit d’activer un seul drapeau pour obtenir des bords lisses sans aucun traitement d’image supplémentaire.
@@ -189,8 +185,3 @@ Nous avons couvert tout ce qu’il faut savoir pour **activer l'anticrénelage**
 Si vous êtes prêt pour le prochain défi, essayez **convertir le html en image** en masse, expérimentez différents formats de sortie, ou intégrez ce code dans une API web qui fournit des captures d’écran à la demande. Les mêmes principes s’appliquent, et le commutateur d’anticrénelage gardera vos visuels professionnels à chaque fois.
 
 Bon codage, et que vos pixels restent toujours lisses !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

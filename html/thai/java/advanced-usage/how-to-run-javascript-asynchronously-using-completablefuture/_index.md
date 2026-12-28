@@ -51,10 +51,6 @@ tags:
 title: "วิธีรัน JavaScript ใน Java ด้วย CompletableFuture"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน JavaScript ใน Java ด้วย CompletableFuture
 
 การรัน JavaScript ภายในแอปพลิเคชัน Java เคยหมายถึงการบล็อก UI thread หรือการสร้างกระบวนการ Node ภายนอก วันนี้คุณสามารถ **run javascript in java** ได้อย่างปลอดภัยและแบบอะซิงโครนัสด้วยเพียงไม่กี่บรรทัดของโค้ด ในบทแนะนำนี้คุณจะได้เห็นวิธีสร้าง `ScriptEngine` แบบแซนด์บ็อกซ์, เพิ่มการหน่วงเวลาแบบไม่บล็อก, และเชื่อมต่อ JavaScript promise กับ Java `CompletableFuture` เมื่อเสร็จคุณจะมีเทมเพลตคัดลอกและวางที่ทำงานได้ในทุกโครงการ Java ไม่ว่าจะเป็นเครื่องมือเดสก์ท็อปหรือไมโครเซอร์วิส
@@ -232,10 +228,3 @@ A: ได้. ใช้ `scriptEngine.put("myObject", javaObject)` ก่อน�
 - [วิธีรัน Javascript แบบอะซิงโครนัสโดยใช้ Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [เปิดใช้งานการรันสคริปต์ใน Java คู่มือ Aspose Html ฉบับสมบูรณ์](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [รัน Javascript ใน Java คู่มือฉบับสมบูรณ์สำหรับการรัน Js จาก](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

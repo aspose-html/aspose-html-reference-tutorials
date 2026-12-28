@@ -51,10 +51,6 @@ title: Hogyan töltsünk be HTML-t és elemezzünk nagy HTML oldalakat Pythonban
 url: /hu/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML-t és dolgozzunk fel nagy HTML oldalakat Pythonban
 
 Ha **hogyan töltsünk be HTML-t** egy Python‑szkriptben, amely hatalmas dokumentumokat dolgoz fel, ez az útmutató egy teljes megoldást mutat be. Megtanulod, hogyan korlátozd az erőforrásokat a betöltés során, hogyan kerüld el a mélyen beágyazott rekurziót, és hogyan **parse‑zd a nagy HTML oldalakat** megbízhatóan anélkül, hogy a memória kimerülne.
@@ -245,8 +241,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

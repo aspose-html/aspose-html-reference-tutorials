@@ -36,10 +36,6 @@ title: Hoe je HTML programmatically maakt – een volledige gids
 url: /nl/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML programmatisch te maken – een volledige gids
 
 Als je **hoe HTML te maken** vanaf nul nodig hebt, laat deze tutorial je precies dat zien. Je ontdekt ook **hoe body toe te voegen**, **hoe alinea in te voegen**, **hoe tekst in te stellen**, en **hoe kind toe te voegen** met behulp van de standaardbibliotheek van Python. Aan het einde van de gids heb je een volledig gevormd HTML‑document dat je kunt opslaan op schijf of kunt insluiten in een web‑respons.
@@ -191,17 +187,10 @@ Verken vervolgens gerelateerde onderwerpen zoals **hoe head‑elementen toe te v
 
 Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML renderelése PNG-be – Teljes lépésről lépésre útmutató
 url: /hu/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan renderelj HTML-t PNG‑re – Teljes lépésről‑lépésre útmutató
 
 Ha **how to render html** képpé, akkor jó helyen jársz. Akár **convert webpage to image** előnézeti képekhez, egy oldal archiválásához PNG‑ként, vagy közösségi média előnézetek generálásához van szükséged, a folyamat meglepően egyszerű lehet a megfelelő könyvtárral.
@@ -215,8 +211,3 @@ Most bármely kliens kérhet `GET /render?url=https://example.com` és azonnal k
 Próbáld ki a saját URL‑eidre, kísérletezz különböző méretekkel, és esetleg automatizáld a bélyegkép-generálást a termékkatalógusodhoz. A határ csak a képzeleted, ha már elsajátítottad a **render html to png** alapjait.
 
 *Készen állsz a szintlépésre?* Szerezd be a NuGet csomagot, helyezd a kódot a projektedbe, és kezdj el ma weboldalakat képpé konvertálni. Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést – jó renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

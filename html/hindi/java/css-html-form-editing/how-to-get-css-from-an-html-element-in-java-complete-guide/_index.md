@@ -48,10 +48,6 @@ title: जावा में HTML एलिमेंट से CSS कैसे
 url: /hi/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML एलिमेंट से CSS कैसे प्राप्त करें – पूर्ण गाइड
 
 HTML एलिमेंट से CSS प्राप्त करना कई जावा डेवलपर्स के लिए एक सामान्य प्रश्न है जब उन्हें प्रोग्रामेटिक रूप से स्टाइल्स की जांच करनी होती है। इस ट्यूटोरियल में हम एक ठोस उदाहरण के माध्यम से दिखाएंगे कि **CSS कैसे प्राप्त करें** बिना ब्राउज़र खोले, और आप परिणाम को सीधे कंसोल में प्रिंट होते देखेंगे।
@@ -188,8 +184,6 @@ public class CssInspector {
 
 सब कुछ मिलाकर, यहाँ पूरा, तैयार‑चलाने योग्य प्रोग्राम है। इसे `CssInspector.java` नाम की फ़ाइल में पेस्ट करें, `jsoup` डिपेंडेंसी जोड़ें, और सुनिश्चित करें कि JavaFX आपके मॉड्यूल पाथ पर है (या ऐसा JDK उपयोग करें जिसमें यह बंडल हो)।
 
-
-
 ## अब आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में माहिर बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -197,8 +191,3 @@ public class CssInspector {
 - [जावा में क्लास द्वारा एलिमेंट चुनें – पूर्ण How‑To गाइड](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में Inline CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [कैसे संपादित करें CSS - Aspose.HTML for Java के साथ उन्नत External CSS Editing](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: HTML转PDF教程：使用Aspose在Python中从HTML生成PDF
 url: /zh/python/general/html-to-pdf-tutorial-generate-pdf-from-html-with-aspose-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Generate PDF from HTML with Aspose.HTML
 
 有没有想过如何把一堆乱七八糟的 HTML 页面转换成干净的 PDF，而不必与命令行工具苦苦挣扎？你并不是唯一的疑惑者。在本 **html to pdf tutorial** 中，我们将逐步讲解如何使用 Aspose.HTML for Python **generate pdf from html**。没有冗余，只提供一个可以直接复制粘贴使用的可运行方案。
@@ -227,17 +223,10 @@ python html_to_pdf.py
 
 祝编码愉快，愿你的 PDF 总是完美渲染！
 
-
 ## What Should You Learn Next?
-
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式，每篇都包含完整可运行的代码示例和逐步解释。
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

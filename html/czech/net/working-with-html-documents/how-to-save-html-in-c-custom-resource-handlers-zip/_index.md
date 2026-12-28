@@ -23,10 +23,6 @@ title: Jak uložit HTML v C# – Vlastní manipulátory zdrojů a ZIP
 url: /cs/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML v C# – Vlastní manipulátory zdrojů a ZIP
 
 Už jste se někdy zamýšleli **jak uložit HTML** v C# bez zásahu do souborového systému? Možná potřebujete značkování pro e‑mailovou šablonu, nebo jej chcete streamovat přímo do prohlížeče. V obou případech je problém stejný: máte objekt `HTMLDocument`, ale nevíte, kam má výstup směřovat.
@@ -271,8 +267,3 @@ Když používáte `MemoryResourceHandler`, vše žije v RAM, což je v pořádk
 ## Závěr
 
 You now know **how to save HTML** in C# using a custom `MemoryResourceHandler`, and you’ve seen a concrete implementation of **how to create ZIP** archives with a `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

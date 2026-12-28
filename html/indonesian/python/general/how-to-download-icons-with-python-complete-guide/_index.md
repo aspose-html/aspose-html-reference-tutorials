@@ -32,10 +32,6 @@ title: Cara Mengunduh Ikon dengan Python – Panduan Lengkap
 url: /id/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengunduh Ikon dengan Python – Panduan Lengkap
 
 Pernah bertanya-tanya **cara mengunduh ikon** dari sebuah situs web tanpa harus mengklik kanan satu per satu? Anda bukan satu-satunya. Baik Anda sedang membangun alat audit merek atau hanya ingin salinan lokal dari setiap favicon yang Anda temui, menguasai tugas ini menghemat waktu dan penekanan tombol.
@@ -247,8 +243,3 @@ Ada pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar 
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

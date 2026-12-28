@@ -55,10 +55,6 @@ url: /cs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF pomocí Aspose.HTML
 
 Pokud potřebujete **převést HTML do PDF pomocí Aspose.HTML** rychle a spolehlivě, jste na správném místě. Aspose.HTML vám poskytuje výkonné, multiplatformní API, které nejen převádí HTML stránky na dokonalé PDF, ale také vám umožňuje **renderovat HTML jako obrázek**, **generovat JPG z HTML** a dokonce pracovat se soubory EPUB. V tomto průvodci projdeme nejužitečnější tutoriály pro .NET i Java, vysvětlíme, proč jsou tyto možnosti důležité, a ukážeme vám, kde najdete přesný kód, který potřebujete.
@@ -95,9 +91,8 @@ Převod HTML do PDF znamená převzít webovou stránku – nebo jakýkoli HTML 
 - Základní znalost HTML/CSS a vámi zvoleného vývojového jazyka.
 
 ## Tutoriály Aspose.HTML pro .NET
-{{% alert color="primary" %}}
-Objevte komplexní tutoriály a příklady, jak využít možnosti Aspose.HTML pro .NET. Ponořte se do bohatství zdrojů, abyste odhalili plný potenciál Aspose.HTML a posunuli své .NET vývojářské dovednosti na novou úroveň. Ať už chcete parsovat, manipulovat nebo **převést HTML do PDF**, naše tutoriály vám poskytnou znalosti a vedení potřebné k úspěchu ve vašich vývojových projektech.  
-{{% /alert %}}
+> [!NOTE]
+> Objevte komplexní tutoriály a příklady, jak využít možnosti Aspose.HTML pro .NET. Ponořte se do bohatství zdrojů, abyste odhalili plný potenciál Aspose.HTML a posunuli své .NET vývojářské dovednosti na novou úroveň. Ať už chcete parsovat, manipulovat nebo **převést HTML do PDF**, naše tutoriály vám poskytnou znalosti a vedení potřebné k úspěchu ve vašich vývojových projektech.  
 
 Toto jsou odkazy na některé užitečné zdroje:
 
@@ -117,9 +112,8 @@ Tutoriál „Renderování HTML dokumentů“ vám ukáže, jak zavolat `HtmlRen
 Podívejte se na sekci „HTML rozšíření a konverze“ – obsahuje krok‑za‑krokem kód pro převod EPUB balíčků na PDF zprávy nebo sérii PNG/JPG stránek, pokrývající scénáře **převod epub do pdf** a **převod epub na obrázek**.
 
 ## Tutoriály Aspose.HTML pro Java
-{{% alert color="primary" %}}
-Prozkoumejte komplexní sbírku tutoriálů o Aspose.HTML pro Java, nabízející podrobné vedení a vhled do všestranných funkcí této výkonné knihovny. Ať už jste vývojář, který chce přizpůsobit okraje HTML stránky, implementovat DOM Mutation Observer, manipulovat s HTML5 Canvas, automatizovat vyplňování HTML formulářů, nebo ovládnout umění převodu různých formátů jako EPUB na obrázky a PDF, tyto tutoriály poskytují krok‑za‑krokem instrukce a ukázky kódu pro zlepšení vašich dovedností v zpracování HTML. Uvolněte plný potenciál Aspose.HTML pro Java a zjednodušte své webové vývojové a konverzní úkoly s lehkostí.
-{{% /alert %}}
+> [!NOTE]
+> Prozkoumejte komplexní sbírku tutoriálů o Aspose.HTML pro Java, nabízející podrobné vedení a vhled do všestranných funkcí této výkonné knihovny. Ať už jste vývojář, který chce přizpůsobit okraje HTML stránky, implementovat DOM Mutation Observer, manipulovat s HTML5 Canvas, automatizovat vyplňování HTML formulářů, nebo ovládnout umění převodu různých formátů jako EPUB na obrázky a PDF, tyto tutoriály poskytují krok‑za‑krokem instrukce a ukázky kódu pro zlepšení vašich dovedností v zpracování HTML. Uvolněte plný potenciál Aspose.HTML pro Java a zjednodušte své webové vývojové a konverzní úkoly s lehkostí.
 
 Toto jsou odkazy na některé užitečné zdroje:
 
@@ -190,10 +184,3 @@ A: Komerční licence odstraňuje všechna omezení hodnocení a poskytuje vám 
 **Poslední aktualizace:** 2026-08-28  
 **Testováno s:** Aspose.HTML 24.11 for .NET & Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

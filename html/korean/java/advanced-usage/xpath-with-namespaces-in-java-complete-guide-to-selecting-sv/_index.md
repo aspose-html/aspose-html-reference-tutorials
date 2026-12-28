@@ -30,10 +30,6 @@ title: Java에서 네임스페이스를 활용한 XPath – SVG 요소 선택 �
 url: /ko/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 네임스페이스가 있는 XPath – SVG 요소 선택 완전 가이드
 
 HTML에 인라인 SVG가 포함되어 있을 때 **xpath with namespaces**를 어떻게 사용하는지 궁금하셨나요? 여러분만 그런 것이 아닙니다. 대시보드에 차트를 삽입하거나 웹 스크래퍼가 벡터 데이터를 필요로 하는 실제 프로젝트에서는 DOM만 단순히 조회하는 것으로는 충분하지 않습니다. SVG 요소는 별도의 XML 네임스페이스에 존재하기 때문이죠. 좋은 소식은 몇 줄의 Java 코드만으로 SVG 네임스페이스를 등록하고, XPath 표현식을 실행해 필요한 모든 `<svg:path>`를 추출할 수 있다는 점입니다.
@@ -245,8 +241,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

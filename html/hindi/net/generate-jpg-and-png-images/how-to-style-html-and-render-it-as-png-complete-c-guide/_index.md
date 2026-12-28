@@ -24,10 +24,6 @@ title: HTML को स्टाइल कैसे करें और इसे
 url: /hi/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to style html – Render HTML to PNG with C#
 
 क्या आपने कभी सोचा है **how to style html** और फिर उस स्टाइल किए हुए मार्कअप को एक ऐसी तस्वीर में बदलना है जिसे आप रिपोर्ट या ईमेल में डाल सकें? आप अकेले नहीं हैं। कई डेवलपर्स को एक कस्टम फ़ॉन्ट, बोल्ड‑इटैलिक मिश्रण, और सटीक आकार वाला पैराग्राफ का तेज़ PNG चाहिए होता है—बिना ब्राउज़र खोले।
@@ -178,8 +174,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - बैच प्रोसेसिंग एक्सप्लोर करें: HTML स्निपेट्स के कलेक्शन को PNG गैलरी में रेंडर करें।  
 
 क्या इस सॉल्यूशन को स्केल करने या ASP.NET Core API में इंटीग्रेट करने के बारे में सवाल हैं? कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

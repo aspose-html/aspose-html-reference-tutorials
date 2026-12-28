@@ -23,10 +23,6 @@ title: كيفية تمكين التنعيم لتحويل HTML إلى PDF في C#
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين Antialiasing لتحويل HTML‑to‑PDF في C#
 
 هل تساءلت يومًا **كيف يتم تمكين antialiasing** عندما تحول صفحة HTML إلى PDF؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يكون الناتج متعرجًا، خاصةً في خطوط أنابيب CI المعتمدة على Linux. الخبر السار؟ ببضع أسطر من كود Aspose.Html يمكنك تنعيم تلك الحواف، تطبيق تنسيق غامق، والحصول على PDF نظيف دون عناء.
@@ -185,8 +181,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 غطّينا **كيفية تمكين antialiasing** عند **render html pdf** في C#، وأظهرنا **كيفية تطبيق تنسيق غامق**، وتناولنا **كيفية تحويل HTML** باستخدام Aspose.Html. الشيفرة الكاملة أعلاه جاهزة للإدراج في أي مشروع .NET، وتُعطيك الاختيارات الاختيارية أساسًا قويًا لسيناريوهات أكثر تعقيدًا مثل البث أو بناء Docker.
 
 الخطوات التالية؟ جرّب استبدال `PdfSaveOptions` بـ `PngSaveOptions` لإنشاء لقطات شاشة عالية الدقة، أو جرب CSS مخصص لتطبيق العلامة التجارية الديناميكية. إذا كنت curious about other output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

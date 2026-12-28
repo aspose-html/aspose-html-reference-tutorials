@@ -30,10 +30,6 @@ title: เรียกใช้ JavaScript ใน Java ด้วย Aspose.HTML 
 url: /th/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute JavaScript in Java – บทเรียนเต็มรูปแบบ
 
 เคยสงสัยไหมว่า **execute JavaScript in Java** อย่างไรโดยไม่ต้องเปิดเบราว์เซอร์? คุณไม่ได้เป็นคนเดียว นักพัฒนา Java หลายคนเจออุปสรรคเมื่อต้องรันสคริปต์ฝั่งไคลเอนต์—เช่น การเติมฟอร์มแบบไดนามิกหรือการอ่านค่าที่ JavaScript เท่านั้นที่คำนวณได้  
@@ -254,7 +250,6 @@ Result after JS: Hello from JavaScript!
 
 ![แผนภาพการดำเนินการ JavaScript ใน Java](execute-javascript-in-java.png "แผนภาพแสดงกระบวนการดำเนินการ JavaScript ใน Java ด้วย Aspose.HTML")
 
-
 ## สิ่งที่คุณควรเรียนต่อ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มและคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -262,8 +257,3 @@ Result after JS: Hello from JavaScript!
 - [วิธี Query HTML ใน Java – บทเรียนเต็ม](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

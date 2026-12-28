@@ -21,10 +21,6 @@ title: 如何在 Java 中解析 HTML – 從 HTML 文章中提取文字
 url: /zh-hant/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中解析 HTML – 從 HTML 文章中提取文字
 
 有沒有想過 **如何解析 HTML**，當你需要原始文章文字以供資料管線或快速內容稽核時？你並不是唯一的——開發者常常在嘗試讀取 HTML 檔案、擷取主要文章並將其轉換為純文字時卡住。  
@@ -243,8 +239,3 @@ A: `getTextContent()` 已會為區塊級元素（如 `<p>`、`<h1>`）插入換�
 如果對 **read html file java** 有更多問題或需要協助擴展解決方案，歡迎在下方留言，祝你解析愉快！ 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

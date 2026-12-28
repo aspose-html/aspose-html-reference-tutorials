@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML และแปลง HTML เป�
 url: /th/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML และแปลง HTML เป็น PNG – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **create html document** อย่างโปรแกรมเมติกและจากนั้นแปลงเป็นรูปภาพที่คุณสามารถฝังในรายงานได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในแดชบอร์ดหลาย ๆ รายการ, จดหมายข่าวอีเมล, หรือสายงานการทดสอบอัตโนมัติ, นักพัฒนาต้อง **render html to png** อย่างรวดเร็ว  
@@ -220,8 +216,3 @@ namespace HtmlToPngDemo
 ลองทำดู, ปรับขนาด, เปลี่ยนมาร์กอัป, แล้วคุณจะเห็นว่าการแปลงสแนป HTML ใด ๆ ให้เป็น PNG คมชัดนั้นง่ายแค่ไหน หากเจอปัญหาให้กลับไปดูตาราง “คำถามทั่วไป” หรือแสดงความคิดเห็น—ขอให้เขียนโค้ดอย่างสนุก!  
 
 ![สร้างเอกสาร html ที่แสดงเป็น PNG](images/create-html-doc.png "สร้างเอกสาร html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: C#에서 HTML을 ZIP으로 변환하기 – 완전한 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 ZIP으로 변환 – 완전 단계별 가이드
 
 HTML을 **ZIP으로 변환**해야 할 때, 어떤 API를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 이미지, CSS, 스크립트를 포함한 웹 페이지를 하나의 다운로드 가능한 패키지로 제공하려 할 때 이 문제에 부딪힙니다.  
@@ -278,8 +274,3 @@ Aspose.HTML을 사용해 **HTML을 ZIP으로 변환**하는 전체 과정을 살
 다음 도전 과제가 준비되셨나요? `ZipOutputStorage`를 HTTP 응답에 직접 쓰는 사용자 정의 `Stream`으로 교체하거나, 이미지 압축을 실시간으로 적용해 최종 아카이브 크기를 줄여 보세요. 이러한 확장은 **HTML에서 ZIP 만들기**를 더욱 까다로운 시나리오에서도 가능하게 합니다.
 
 질문이 있거나 이 패턴을 어떻게 적용했는지 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

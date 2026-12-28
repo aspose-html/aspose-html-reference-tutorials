@@ -51,10 +51,6 @@ title: Converter HTML para PNG – Guia Completo para Exportar Páginas Web como
 url: /pt/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PNG – Guia Completo para Exportar Páginas Web como Imagens
 
 Já precisou **converter HTML para PNG** mas não tinha certeza de qual biblioteca faria o trabalho sem um milhão de dependências? Você não está sozinho. Seja construindo um serviço de miniaturas, gerando recibos a partir de recibos web, ou apenas precisando de uma captura de tela rápida para documentação, dominar como **converter HTML para imagem** é uma habilidade útil em qualquer caixa de ferramentas de desenvolvedor.
@@ -208,8 +204,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [HTML para PNG Java - Converter HTML para PNG com Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML para Imagem Java – Converter HTML para TIFF com Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Converter HTML para PNG com Manipuladores de Mensagens Aspose.HTML em Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

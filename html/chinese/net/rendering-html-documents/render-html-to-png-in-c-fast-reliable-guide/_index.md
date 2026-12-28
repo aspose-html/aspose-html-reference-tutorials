@@ -22,10 +22,6 @@ title: 在 C# 中将 HTML 渲染为 PNG – 快速可靠的指南
 url: /zh/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 渲染为 PNG – 完整 C# 教程
 
 是否曾经需要 **render HTML to PNG**，却不确定哪个库能够提供像素级完美的效果？你并不孤单。许多开发者在将网页转换为静态图像时都会遇到困难——尤其是当他们需要将输出用于报告、缩略图或电子邮件预览时。
@@ -255,8 +251,3 @@ A: 直接不支持。可以分别渲染每页，然后使用 ImageSharp 等图�
 准备好迎接下一个挑战了吗？尝试以自定义压缩导出为 JPEG，或实验动态 DPI 设置以生成可打印的高质量图形。相同的 API 同样适用于这些场景，助你提升图像渲染工具箱的水平。
 
 祝编码愉快，愿你的 PNG 永远清晰锐利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

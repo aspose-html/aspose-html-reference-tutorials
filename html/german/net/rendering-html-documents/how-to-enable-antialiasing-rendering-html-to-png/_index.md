@@ -63,10 +63,6 @@ title: Wie man Antialiasing beim Rendern von HTML in PNG aktiviert
 url: /de/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Antialiasing beim Rendern von HTML zu PNG aktiviert
 
 Haben Sie sich jemals gefragt, **wie man Antialiasing aktiviert**, während man eine Webseite in ein scharfes PNG‑Bild umwandelt? Sie sind nicht allein – viele Entwickler stoßen auf Probleme, wenn das Ergebnis gezackt oder verschwommen aussieht. Die gute Nachricht ist, dass Sie mit Aspose.HTML diese Kanten mit nur wenigen Codezeilen glätten können. In diesem Tutorial gehen wir die genauen Schritte durch, um HTML zu PNG zu rendern, HTML zu Bild zu konvertieren und schließlich **HTML als PNG speichern** mit aktiviertem Antialiasing.
@@ -202,8 +198,6 @@ Sie können jetzt `SaveHtmlAsPng("<html>…</html>", @"C:\temp\output.png")` von
 
 Unten finden Sie eine eigenständige Konsolenanwendung, die alles zusammenführt. Kopieren‑Sie den Code, passen Sie den Platzhalter `YOUR_DIRECTORY` an und führen Sie ihn mit .NET 6 oder höher aus.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -211,8 +205,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Aspose verwendet, um HTML zu PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML zu PNG mit Aspose rendern – Vollständige Anleitung](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML als PNG in .NET mit Aspose.HTML rendern](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

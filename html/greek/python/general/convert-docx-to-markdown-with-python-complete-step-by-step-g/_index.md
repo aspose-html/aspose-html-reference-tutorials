@@ -49,10 +49,6 @@ title: Μετατροπή docx σε markdown με Python – Πλήρης Οδη
 url: /el/python/general/convert-docx-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή docx σε markdown με Python – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert docx to markdown** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος που κοιτάζει ένα αρχείο Word και σκέφτεται, *«Πρέπει να υπάρχει ένας πιο καθαρός τρόπος να το βάλουμε στον στατικό δημιουργό ιστοσελίδων μου.»* Σε αυτό το tutorial θα δείτε ακριβώς πώς να **export word as markdown** χρησιμοποιώντας λίγες γραμμές Python, και θα αποκτήσετε ένα επαναχρησιμοποιήσιμο script που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο.
@@ -240,8 +236,3 @@ A: Τυλίξτε την κλήση `convert_docx_to_markdown` σε έναν β�
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [convert docx to png – δημιουργία αρχείου zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 HTML을 압축하는 방법 – HTML 로드 및 사용자 정의
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 압축하기 – 전체 엔드‑투‑엔드 가이드
 
 원본 파일을 편집하면서도 **HTML을 압축하는 방법**을 궁금해 본 적이 있나요? 웹 페이지와 그 자산을 하나로 묶어야 하는 보고서 도구를 만들고 있거나, 정적 사이트를 단일 아카이브로 배포하고 싶을 수도 있습니다. 어느 경우든, 올바른 곳에 오셨습니다.
@@ -230,8 +226,3 @@ class Program
 코딩을 즐기시고, C#으로 웹 콘텐츠를 묶는 간편함을 만끽하세요! 
 
 ![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 클래스 java를 가진 div 만들기 – Aspose.HTML를 사용한 전�
 url: /ko/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 클래스가 있는 div 만들기 (java) – 전체 Aspose.HTML 가이드
 
 **클래스가 있는 div 만들기 (java)** 를 문자열 연결 없이 구현하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 대시보드 카드, 재사용 가능한 위젯을 만들든, HTML 생성을 실험하든, Aspose.HTML 의 Fluent API 덕분에 작업이 마치 산책처럼 쉬워집니다.
@@ -286,8 +282,3 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

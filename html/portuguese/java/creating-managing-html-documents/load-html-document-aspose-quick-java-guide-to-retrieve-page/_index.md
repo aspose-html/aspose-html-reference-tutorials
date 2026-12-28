@@ -26,10 +26,6 @@ title: Carregar documento HTML com Aspose – Guia rápido em Java para recupera
 url: /pt/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # carregar documento html aspose – Tutorial Java para Recuperação do Título da Página
 
 Já precisou **carregar documento html aspose** em um aplicativo Java, mas não tinha certeza se os scripts incorporados seriam executados? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo ao descobrir que simplesmente ler um arquivo HTML não executa seu JavaScript, deixando o DOM em um estado incompleto.  
@@ -202,8 +198,3 @@ Percorremos todo o processo de **carregar documento html aspose**, deixamos o mo
 Pronto para o próximo passo? Tente carregar uma página que busca dados de uma API, ou experimente `document.querySelectorAll` para coletar listas de elementos. O mesmo padrão se aplica — carregue, deixe o Aspose executar, depois leia.
 
 Boa codificação, e não hesite em deixar um comentário se encontrar algum obstáculo. Seu feedback ajuda a manter este guia atualizado e útil para toda a comunidade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

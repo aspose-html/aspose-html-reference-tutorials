@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML C# – Απόδοση HTML σ�
 url: /el/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document C# – Render HTML to PNG
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε ένα HTML document C#** και άμεσα να το μετατρέψετε σε εικόνα PNG; Ίσως χτίζετε ένα εργαλείο αναφορών που χρειάζεται μικρογραφίες, ή απλώς θέλετε έναν γρήγορο τρόπο να παράγετε γραφικά από markup. Όπως και να έχει, βρίσκεστε στο σωστό σημείο. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που **δημιουργεί ένα HTML document C#**, μορφοποιεί μια παράγραφο, και **αποδίδει HTML σε PNG** με το Aspose.HTML.
@@ -212,8 +208,3 @@ class FontStyleDemo
 Τώρα ξέρετε πώς να **create HTML document C#**, να μορφοποιήσετε στοιχεία, και να **render HTML to PNG** χρησιμοποιώντας το Aspose.HTML. Ο πλήρης κώδικας παραπάνω καλύπτει όλη τη ροή **convert HTML to image**, από τη δημιουργία του εγγράφου μέχρι την αποθήκευση του PNG. Πειραματιστείτε με γραμματοσειρές, χρώματα και ρυθμίσεις διάταξης — το μόνο όριο είναι η φαντασία σας.
 
 Καλή προγραμματιστική δουλειά, και οι στιγμιότυπές σας να είναι πάντα pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

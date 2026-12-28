@@ -25,10 +25,6 @@ title: Java’da Yüksek DPI İşleme – Özel Kullanıcı Aracısı ile Web Sa
 url: /tr/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yüksek DPI Render – Java’da Web Sayfası Ekran Görüntüsü Almak
 
 Hiç **yüksek dpi render** ihtiyacınız oldu mu ve Java’da retina ekranı nasıl taklit edeceğinizi bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, HTML’yi Java ile bir görüntüye dönüştürürken çıktının yüksek çözünürlüklü monitörlerde bulanık görünmesi sorunuyla karşılaşıyor.  
@@ -234,8 +230,3 @@ Denemeler yapmaktan çekinmeyin—URL’yi değiştirin, DPI’yı ayarlayın ya
 Daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
 
 ![yüksek dpi render örneği](https://example.com/high-dpi-rendering.png "yüksek dpi render örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

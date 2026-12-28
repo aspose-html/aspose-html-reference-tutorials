@@ -58,10 +58,6 @@ url: /zh/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 为 Java 创建 HTML 文档 – 高级 Mutation Observer
 
 ## 介绍
@@ -209,10 +205,3 @@ System.in.read();
 - [使用 DOM Mutation Observer 将元素追加到 Body（Aspose.HTML for Java）](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

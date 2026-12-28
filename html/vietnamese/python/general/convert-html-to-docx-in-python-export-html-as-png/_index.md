@@ -51,10 +51,6 @@ title: Chuyển đổi HTML sang DOCX trong Python – Xuất HTML dưới dạn
 url: /vi/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi html sang docx trong Python – Xuất HTML dưới dạng PNG
 
 Bạn đã bao giờ cần **convert html to docx** nhưng không chắc cách thực hiện trong Python chưa? Bạn không đơn độc—nhiều nhà phát triển cũng muốn **export html as png** để có các hình thu nhỏ nhanh hoặc bản xem trước email. Trong hướng dẫn này, chúng tôi sẽ đi qua giải pháp hoàn chỉnh, có thể chạy được bằng cách sử dụng Aspose.HTML, bao gồm mọi thứ từ cài đặt thư viện đến xử lý các trường hợp đặc biệt như hình ảnh thiếu hoặc tệp lớn.
@@ -189,8 +185,6 @@ Aspose.HTML cung cấp một bộ tùy chọn phong phú mà bạn có thể đi
 
 Bạn có thể kết hợp bất kỳ tùy chọn nào trong số này trong một lời gọi duy nhất:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -198,8 +192,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang PNG trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Cách sử dụng Aspose để Render HTML sang PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

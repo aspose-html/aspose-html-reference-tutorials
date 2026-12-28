@@ -54,10 +54,6 @@ title: Java aus JavaScript aufrufen – Host-Objekt hinzufügen und JavaScript i
 url: /de/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java aus JavaScript aufrufen – Host-Objekt hinzufügen und JavaScript in Java ausführen
 
 Haben Sie jemals **call java from javascript** in einer Java-Anwendung aufrufen müssen? Vielleicht bauen Sie eine dynamische HTML-Berichts‑Engine oder möchten einfach einen Java‑Logger einem von Ihnen kontrollierten Skript zur Verfügung stellen. In diesem Tutorial sehen Sie genau, wie Sie ein Host‑Objekt hinzufügen, JavaScript in Java ausführen und sogar **log from JavaScript** zurück an die JVM protokollieren – alles mit Aspose.HTML.
@@ -316,11 +312,6 @@ Probieren Sie es aus, passen Sie die `Logger`‑ oder `Utils`‑Klassen an und s
 **Tested With:** Aspose.HTML for Java 23.10  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -334,10 +325,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Skript‑Ausführung in Java aktivieren – Vollständiger Aspose HTML Leitfaden](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [JavaScript in Java ausführen – Vollständiger Leitfaden zum Ausführen von JS](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Wie man JavaScript sandboxed – Vollständiger Aspose HTML Leitfaden](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

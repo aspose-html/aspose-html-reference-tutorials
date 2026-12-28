@@ -22,10 +22,6 @@ title: C#でHTMLをPNGにレンダリングする – ステップバイステ�
 url: /ja/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG にレンダリング – 完全プログラミングウォークスルー
 
 Ever needed to **render HTML to PNG** but weren’t sure which library would give you pixel‑perfect results? You’re not alone. In many web‑to‑image pipelines developers stumble over missing fonts, blurry text, or the dreaded “how do I capture the HTML without writing it to disk first?”  
@@ -261,8 +257,3 @@ Rendered image saved.
 - **PDF conversion:** PNG の代わりに **convert html to pdf** が必要な場合は `ImageRenderer` を `PdfRenderer` に置き換えます。  
 
 さまざまなレンダリングオプションを試したり、出力形式を切り替えたり、コードをオンデマンドで画像を返す Web API に組み込んだりしてみてください。問題があれば下にコメントを残してください – コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

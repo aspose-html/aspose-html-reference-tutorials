@@ -22,10 +22,6 @@ title: Vytvořte HTML dokument s Aspose.HTML – krok za krokem průvodce
 url: /cs/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu pomocí Aspose.HTML – krok za krokem
 
 Už jste někdy potřebovali **vytvořit html dokument** programově a divěli jste se, proč výstup vypadá obyčejně? Nejste v tom sami. V mnoha projektech musíme generovat úryvky za běhu – například e‑mailové šablony, dynamické reporty nebo malé UI widgety. Dobrou zprávou je, že Aspose.HTML to umožňuje snadno **vytvořit html dokument**, naformátovat jej a vložit do stránky, aniž byste museli psát surové řetězce.
@@ -232,8 +228,3 @@ Nyní víte, jak **create html document** pomocí Aspose.HTML, **append element 
 Jste připraveni na další krok? Zkuste nahradit `<span>` za `<p>` s více CSS třídami, nebo renderovat stejný DOM do PDF pomocí `Document` → `PdfSaveOptions`. Principy zůstávají stejné a Aspose.HTML se tak stane spolehlivým partnerem pro jakoukoli server‑side generaci HTML.
 
 Máte otázky nebo jste objevili chytrý trik? Zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

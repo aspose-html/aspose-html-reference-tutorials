@@ -43,10 +43,6 @@ title: ตั้งค่า innerHTML ของ span ใน C# ด้�
 url: /th/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า span innerHTML ใน C# ด้วย Aspose.HTML – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะตั้งค่า span innerHTML** อย่างไรขณะสร้าง HTML แบบไดนามิกใน C#? บางทีคุณอาจกำลังสร้างรายงาน, แม่แบบอีเมล, หรือส่วน UI สั้น ๆ แล้วต้องการให้ข้อความนั้นเป็นตัวหนาและเอียง ข่าวดีคือ ด้วย Aspose.HTML คุณทำได้ในไม่กี่บรรทัด—ไม่ต้องต่อสตริงแบบยุ่งยาก
@@ -253,17 +249,10 @@ spanElement.InnerHtml = "Line 1<br/>Line 2";
 
 ![ตัวอย่างการตั้งค่า span innerHTML ใน C# Aspose.HTML](set-span-innerhtml.png "ตัวอย่างการตั้งค่า span innerHTML ใน C# Aspose.HTML")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจคของคุณ
 
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 23
 url: /vi/net/working-with-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với tài liệu HTML
-
 
 Bạn có phải là một nhà phát triển web đang muốn dấn thân vào lĩnh vực tạo và xử lý tài liệu HTML bằng .NET không? Không cần tìm đâu xa! Trong loạt bài hướng dẫn toàn diện này, chúng ta sẽ khám phá sức mạnh của Aspose.HTML và cách nó có thể đơn giản hóa các tác vụ của bạn. Cho dù bạn là người mới hay là một nhà phát triển giàu kinh nghiệm, bạn sẽ tìm thấy những hiểu biết sâu sắc có giá trị và các mẹo thực tế để nâng cao kỹ năng của mình.
 
@@ -86,10 +81,3 @@ Hướng dẫn chi tiết cách tạo tài liệu HTML trong bộ nhớ bằng A
 ### [Cách sử dụng HtmlSaveOptions trong C# với Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
 
 ### [Cách tải tài liệu HTML từ tệp với Aspose.HTML trong C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

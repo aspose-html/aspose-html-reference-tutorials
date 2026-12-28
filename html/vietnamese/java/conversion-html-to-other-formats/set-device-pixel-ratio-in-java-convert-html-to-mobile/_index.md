@@ -24,10 +24,6 @@ title: Đặt tỷ lệ pixel của thiết bị trong Java – Chuyển đổi 
 url: /vi/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Tỷ Lệ Pixel Thiết Bị trong Java – Chuyển Đổi HTML sang Mobile
 
 Bạn đã bao giờ tự hỏi cách **set device pixel ratio** trong Java để HTML của bạn thực sự trông như trên điện thoại? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng **convert HTML to mobile** mà không có thiết bị thực, và phải đoán xem bố cục của họ có thực sự hoạt động hay không.  
@@ -168,8 +164,3 @@ A: Bao gồm các liên kết web‑font trong HTML hoặc nhúng phông chữ b
 ## Tổng Kết
 
 Bạn đã có một quy trình vững chắc, **set device pixel ratio**, cho phép bạn **convert HTML to mobile**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

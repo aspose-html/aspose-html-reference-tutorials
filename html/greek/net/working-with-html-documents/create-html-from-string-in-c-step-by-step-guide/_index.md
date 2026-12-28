@@ -24,10 +24,6 @@ title: Δημιουργία HTML από Συμβολοσειρά σε C# – Ο�
 url: /el/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε HTML από συμβολοσειρά** σε μια εφαρμογή .NET και δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν θέλουν να δημιουργήσουν δυναμικές σελίδες, σώματα email ή markup έτοιμο για PDF εν κινήσει. Τα καλά νέα; Με το Aspose.HTML μπορείτε να μετατρέψετε μια ακατέργαστη συμβολοσειρά σε ένα πλήρες έγγραφο HTML, να αποφασίσετε ακριβώς πώς θα αποθηκευτεί και ακόμη να μεταφέρετε το αποτέλεσμα απευθείας σε ένα memory stream. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία—**πώς να αποθηκεύσετε HTML**, **να μετατρέψετε HTML σε stream**, και να ενσωματώσετε έναν **προσαρμοσμένο διαχειριστή πόρων** χρησιμοποιώντας το `HtmlSaveOptions`.
@@ -215,8 +211,3 @@ A: Ναι. Ορίστε `saveOptions.EmbeddedResources = true;` για να εν
 ### TL;DR
 
 Τώρα ξέρετε πώς να **δημιουργήσετε HTML από συμβολοσειρά** σε C#, να ελέγξετε **πώς να αποθηκεύσετε HTML**, **να μετατρέψετε HTML σε stream**, και να ενσωματώσετε έναν **custom resource handler** μέσω του `Aspose.HtmlSaving.HtmlSaveOptions`. Ο κώδικας είναι πλήρως εκτελέσιμος, οι εξηγήσεις καλύπτουν τόσο το *τι* όσο και το *γιατί*, και έχετε συμβουλές για πραγματικές ακραίες περιπτώσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

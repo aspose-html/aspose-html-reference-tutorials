@@ -36,10 +36,6 @@ url: /hu/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan figyeljük a DOM-ot Mutation Observers és Handlers segítségével az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -113,15 +109,8 @@ A: Az Aspose.HTML akár 500 MB méretű fájlok kezelésére is képes, a vál
 **Tesztelve ezzel:** Aspose.HTML for Java 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Elem hozzáadása a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Haladó Mutation Observer az Aspose.HTML for Java-val](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Credential Handler használata az Aspose.HTML for Java-ban](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

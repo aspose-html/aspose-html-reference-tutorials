@@ -24,10 +24,6 @@ title: Özel Yazı Tipi Boyutuyla EPUB'u PDF'ye Dönüştür – Java Rehberi
 url: /tr/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB'i PDF'e Özel Yazı Boyutu ile Dönüştür – Java Rehberi
 
 Hiç **convert epub to pdf** yapmanız gerekti, ama ortaya çıkan PDF ekranda çok küçük göründü mü? Bu yaygın bir şikayet—EPUB'lar genellikle çok küçük varsayılan yazı tipleriyle gelir ve dönüşüm kütüphaneleri bunu olduğu gibi korur. İyi haber şu ki, dönüşüm gerçekleşmeden önce müdahale edebilir, bir CSS kuralı enjekte edebilir ve daha büyük bir temel yazı boyutu zorlayabilirsiniz. Bu rehberde tam adımları gösterecek, eksiksiz Java kodunu sunacak ve *neden* her parçanın önemli olduğunu açıklayacağız, böylece gerçekten okunabilir bir PDF elde edeceksiniz.
@@ -199,8 +195,3 @@ Farklı `font-size` değerleriyle deney yapın, `line-height` ayarlarını birle
 Sizlere CSS aracılığıyla görsel görünümü kontrol ederken **convert epub to pdf** yapmanın temiz, uçtan uca bir yolunu gösterdik. EPUB'u `HTMLDocument` olarak yükleyerek, `<style>` elemanı enjekte edip **set base font size**'ı ayarlayarak ve ardından `Converter.convertEpubToPdf`'i çağırarak, tipografi tercihlerinize saygı duyan bir PDF elde edersiniz. Bu desen yeniden kullanılabilir, herhangi bir Aspose.HTML‑destekli sürümde çalışır ve kenar boşlukları, renkler veya hatta filigranlar eklemek için genişletilebilir.
 
 Kendi EPUB koleksiyonunuzla deneyin, `font-size`'ı istediğiniz gibi ayarlayın ve ardından daha gelişmiş stillere geçin. Kodlamaktan keyif alın ve PDF'leriniz her zaman okunabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

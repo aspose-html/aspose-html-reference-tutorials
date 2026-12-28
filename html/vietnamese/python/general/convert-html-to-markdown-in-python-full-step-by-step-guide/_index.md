@@ -52,10 +52,6 @@ title: Chuyển đổi HTML sang Markdown trong Python – Hướng dẫn chi ti
 url: /vi/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Markdown trong Python – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi HTML** thành markdown sạch, phù hợp với Git mà không phải đau đầu chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình **convert html to markdown** bằng một đoạn script Python nhỏ gọn, để bạn có thể chuyển một file `.html` đã lưu sang file `.md` sẵn sàng commit chỉ trong vài giây.
@@ -212,17 +208,10 @@ Chắc chắn rồi. Thay thế constructor dựa trên file bằng `HTMLDocumen
 
 ![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "Diagram of HTML to Markdown conversion flow")
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: h1 szöveg módosítása MHTML-ben Java-val – Teljes lépésről lépé
 url: /hu/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML h1 szöveg módosítása Java‑val – Teljes lépésről‑lépésre útmutató
 
 Szükséged volt már **h1 szöveg** módosítására egy MHTML fájlban, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor archivált weboldalakat szeretne módosítani. Ebben a tutorialban pontosan megmutatjuk, hogyan tölts be egy MHTML dokumentumot, módosítsd a `<h1>` elemet, és mentsd vissza az eredményt, mindezt néhány Java sorral az Aspose.HTML segítségével. Emellett bepillantsunk, hogyan **konvertálhatod az MHTML‑t HTML‑re** és **módosíthatod a HTML DOM‑ot** más felhasználási esetekhez.
@@ -211,8 +207,3 @@ Az Aspose.HTML egy teljes funkcionalitású DOM‑ot biztosít, amely hasonló a
 ## Összegzés
 
 Most már tudod, hogyan **változtasd meg a h1 szöveget** egy MHTML archívumban, hogyan **konvertáld az MHTML‑t
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

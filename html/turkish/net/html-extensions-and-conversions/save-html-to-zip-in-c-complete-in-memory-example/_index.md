@@ -25,10 +25,6 @@ title: HTML'yi C#'da ZIP'e Kaydet – Tam Bellek İçi Örnek
 url: /tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP'e Kaydetme C#'ta – Tam Bellek İçi Örnek
 
 Hiç **save HTML to ZIP** yapmanız gerektiğinde, her şeyi bellekte tutmanın nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, oluşturulan bir HTML sayfasını varlıklarıyla birlikte, diske dokunmadan en son ana kadar paketlemek istediğinde bu engelle karşılaşıyor.
@@ -244,8 +240,3 @@ Denemekten çekinmeyin—HTML dizesini değiştirin, görseller ekleyin ya da ha
 Kodlamaktan keyif alın, ve arşivleriniz her zaman zip‑tastic olsun! 
 
 ![HTML'yi ZIP'e Bellekte Kaydetme akışını gösteren diyagram](placeholder-image.png){alt="save html to zip diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

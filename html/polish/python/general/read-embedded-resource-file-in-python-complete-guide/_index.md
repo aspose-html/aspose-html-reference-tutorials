@@ -73,10 +73,6 @@ title: Odczyt wbudowanego pliku zasobów w Pythonie – Kompletny przewodnik
 url: /pl/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt pliku zasobu osadzonego w Python – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **odczytać plik zasobu osadzonego** w Pythonie, ale nie wiedziałeś, którego modułu użyć? Nie jesteś sam. Niezależnie od tego, czy pakujesz licencję, obraz, czy mały plik danych wewnątrz swojego wheel, wyodrębnienie tego zasobu w czasie wykonywania może przypominać rozwiązywanie zagadki.  
@@ -308,14 +304,8 @@ Masz więcej pytań o zasoby osadzone lub licencjonowanie? Zostaw komentarz i po
 
 ![Odczyt pliku zasobu osadzonego – diagram przepływu](read-embedded-resource.png "Diagram przedstawiający przepływ odczytu pliku zasobu osadzonego w Pythonie")
 
-
 ## Powiązane tutoriale
 
 - [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaniu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

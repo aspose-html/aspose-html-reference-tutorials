@@ -63,10 +63,6 @@ title: Cara membatasi sumber daya bersarang saat memproses HTML dengan Aspose.HT
 url: /id/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi sumber daya bersarang saat memproses HTML dengan Aspose.HTML untuk Python
 
 Jika Anda perlu **membatasi sumber daya bersarang** saat merender atau mengonversi HTML, panduan ini menunjukkan langkah‑langkah tepat untuk mengonfigurasi Aspose.HTML untuk Python. Mengontrol kedalaman penanganan sumber daya mencegah rekursi tak terkendali ketika sebuah halaman menyertakan banyak lapisan CSS, JavaScript, atau referensi gambar.
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: SVG konvertálása PNG-re Pythonban – Teljes lépésről‑lépésre ú
 url: /hu/python/general/convert-svg-to-png-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG PNG-re konvertálása Pythonban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **convert SVG to PNG** Pythonban, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor raszteres képekre van szükség webes bélyegképekhez vagy PDF‑jelentésekhez. Ebben az útmutatóban végigvezetünk az SVG fájl betöltésén, egy megbízható *python svg converter* kiválasztásán, és végül **save SVG as PNG** néhány kódsorral. A végére egy újrahasználható szkriptet kapsz, amely Windows, macOS és Linux rendszereken is működik.
@@ -259,8 +255,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [svg to png java – SVG kép konvertálása Aspose.HTML for Java‑val](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG dokumentum renderelése PNG‑ként .NET‑ben Aspose.HTML‑vel](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML használata .NET‑ben SVG dokumentum PNG‑ként való rendereléséhez](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

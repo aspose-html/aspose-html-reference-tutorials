@@ -56,10 +56,6 @@ title: Πώς να περιορίσετε τους πόρους στο Aspose.HT
 url: /el/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε τους πόρους στο Aspose.HTML Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να περιορίσετε τους πόρους** όταν φορτώνετε ένα τεράστιο αρχείο HTML; Δεν είστε οι μόνοι. Όταν μια σελίδα περιέχει δεκάδες εικόνες, scripts και φύλλα στυλ, ο προεπιλεγμένος φορτωτής μπορεί να καταναλώσει μνήμη πιο γρήγορα από ένα παιδί με γλυκό. Τα καλά νέα; Το Aspose.HTML σας δίνει λεπτομερή έλεγχο, και αυτός ο οδηγός δείχνει **πώς να περιορίσετε τους πόρους** βήμα προς βήμα.
@@ -210,8 +206,3 @@ print(f"Loaded pages: {len(doc.pages)}")
 - [Πώς να ορίσετε χρονικό όριο – Διαχείριση χρονικού ορίου δικτύου στο Aspose.HTML για Java](/html/english/java/message-handling-networking/network-timeout/)
 - [Πώς να ορίσετε χρονικό όριο στο Aspose.HTML για Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Πώς να ορίσετε κωδικοσετ στο Aspose.HTML για Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

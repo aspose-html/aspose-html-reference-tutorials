@@ -23,10 +23,6 @@ title: PDF létrehozása HTML‑ből Java‑ban – Lépésről‑lépésre útm
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből Java‑ban – Teljes útmutató
 
 Valaha is szükséged volt **PDF létrehozására HTML-ből**, de nem tudtad, melyik könyvtár végzi a nehéz munkát? Nem vagy egyedül. Akár jelentésgenerátort, számlázási szolgáltatást építesz, vagy csak egy weboldalt szeretnél archiválni, a HTML PDF‑fájlba alakítása gyakori akadály a Java fejlesztők számára.
@@ -237,8 +233,3 @@ Van még kérdésed a **convert html to pdf**, licenceléssel vagy teljesítmén
 <img src="https://example.com/assets/create-pdf-from-html.png" alt="PDF létrehozása HTML-ből példadiagram" width="600"/>
 
 *Kép: A konverziós csővezeték vizuális áttekintése – a HTML forrástól a PDF kimenetig.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

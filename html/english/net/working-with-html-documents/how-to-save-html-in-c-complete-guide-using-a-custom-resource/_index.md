@@ -24,10 +24,6 @@ title: How to Save HTML in C# – Complete Guide Using a Custom Resource Handler
 url: /net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML in C# – Complete Guide Using a Custom Resource Handler
 
 Ever wondered **how to save HTML** without touching the file system? Maybe you’re building a cloud‑native service that needs to generate an HTML page on‑the‑fly, zip it up, or send it straight back to a client. In that case, a memory‑only approach is exactly what you need.  
@@ -257,8 +253,3 @@ The approach is lightweight, test‑friendly, and perfect for cloud‑first arch
 - Streaming the result directly to an HTTP response in ASP.NET Core.
 
 Give it a try, tweak the handler to suit your needs, and let the in‑memory magic simplify your HTML processing pipeline. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

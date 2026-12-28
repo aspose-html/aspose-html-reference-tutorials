@@ -48,10 +48,6 @@ title: Niestandardowy handler zasobów w C# – Efektywna konwersja plików Word
 url: /pl/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy Obsługiwacz Zasobów – Konwersja Word do PNG z Pogrubioną Czcionką i Hintingiem Czcionek
 
 Zastanawiałeś się kiedyś, jak **custom resource handler** przenieść plik .docx prosto do wyraźnego obrazu PNG? Nie jesteś sam. Wielu programistów napotyka trudności, gdy potrzebują precyzyjnej kontroli nad tym, jak dokumenty Word są strumieniowane i renderowane, szczególnie gdy chcą **ustawić pogrubioną czcionkę** lub włączyć **font hinting**, aby uzyskać ostrzejszy tekst.
@@ -314,8 +310,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Utwórz HTML z ciągu znaków w C# – Przewodnik po niestandardowym obsługiwaczu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Utwórz PNG z HTML – Pełny przewodnik renderowania w C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

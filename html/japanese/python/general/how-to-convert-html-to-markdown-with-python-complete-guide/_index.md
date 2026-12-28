@@ -54,10 +54,6 @@ title: PythonでHTMLをMarkdownに変換する方法 – 完全ガイド
 url: /ja/python/general/how-to-convert-html-to-markdown-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLをMarkdownに変換する方法 – 完全ガイド
 
 HTMLをMarkdownに**convert html markdown**したい場合、このチュートリアルで具体的な手順を示します。HTMLファイルの読み込み、GitLab 風のMarkdown出力の設定、そして結果を**html markdown file**に書き出すまでを順を追って解説します。最後まで読めば、任意のPythonプロジェクトで変換を自動化できるようになります。
@@ -274,8 +270,3 @@ python convert_html_to_md.py
 - [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Créer un document SVG – Guide complet pour l’intégration, l’enreg
 url: /fr/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document SVG – Guide complet pour l’intégration, l’enregistrement et l’extraction de SVG
 
 Vous êtes-vous déjà demandé comment **créer un document SVG** de façon programmatique sans ouvrir d’éditeur graphique ? Vous n’êtes pas seul. Que vous ayez besoin d’un logo dynamique pour une application web ou d’un graphique rapide pour un rapport, générer du SVG à la volée peut vous faire gagner des heures de travail manuel. Dans ce tutoriel, nous allons parcourir la création d’un document SVG, l’intégration de ce SVG dans une page HTML, l’enregistrement du fichier SVG, puis l’extraction du SVG—tout cela avec Aspose.HTML pour Python.
@@ -277,17 +273,10 @@ N’hésitez pas à expérimenter—le SVG est du XML, les possibilités sont in
 
 Bon codage vectoriel !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

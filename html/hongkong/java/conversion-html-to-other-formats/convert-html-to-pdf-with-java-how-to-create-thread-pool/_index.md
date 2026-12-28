@@ -62,10 +62,6 @@ title: 如何建立 thread pool java 以將 HTML 轉換為 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立執行緒池以將 HTML 轉換為 PDF
 
 如果您需要在同時處理數十份文件的伺服器上 **將 HTML 轉換為 PDF**，就必須找一個能在不耗盡記憶體的情況下具備擴充性的解決方案。本教學示範如何使用標準的 `ExecutorService` **建立 Java 執行緒池**，將 HTML 檔案清單餵入，並在所有轉換完成後乾淨地關閉執行器。您也會看到 Aspose HTML for Java 如何以高保真度執行大量 HTML → PDF 轉換。
@@ -289,11 +285,3 @@ All conversions completed.
 - [在 Java 中使用平行固定執行緒池將 HTML 轉換為 PDF 的指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [使用固定執行緒池的 Java 逐步 HTML 轉 PDF 教學](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [為平行 HTML → PDF 轉換建立固定執行緒池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

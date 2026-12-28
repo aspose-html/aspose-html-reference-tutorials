@@ -30,10 +30,6 @@ title: إنشاء مستند HTML في C# – دليل برمجي كامل
 url: /ar/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML في C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **create html document** في C# لكنك لم تكن متأكدًا من أين تبدأ؟ أنت لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يحاولون أول مرة التعامل مع HTML على جانب الخادم. في هذا الدليل سنستعرض كيفية **load html string**، وتحديد عقدة باستخدام **get element by id**، ثم **set font style** أو **modify paragraph style** دون الحاجة إلى استدعاء محرك متصفح ثقيل.
@@ -264,8 +260,3 @@ class Program
 - [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [إنشاء PDF من HTML – دليل C# خطوة بخطوة](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

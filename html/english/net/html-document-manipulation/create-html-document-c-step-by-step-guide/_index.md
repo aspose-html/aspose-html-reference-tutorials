@@ -23,10 +23,6 @@ title: Create HTML Document C# – Step‑by‑Step Guide
 url: /net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document C# – Step‑by‑Step Guide
 
 Ever needed to **create HTML document C#** from scratch and then tweak a single paragraph’s look? You’re not the only one. In many web‑automation projects you’ll spin up an HTML file, hunt down a tag by its ID, and then apply some styling—often bold + italic—without ever touching a browser.  
@@ -182,8 +178,3 @@ We’ve just **created an HTML document C#**, **got element by id**, **located e
 Ready for the next step? Try swapping the `WebFontStyle` for other enums like `Underline` or combine multiple styles manually. Or experiment with loading an external HTML file and applying the same technique to hundreds of elements. The sky’s the limit, and now you have a solid foundation to build on.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

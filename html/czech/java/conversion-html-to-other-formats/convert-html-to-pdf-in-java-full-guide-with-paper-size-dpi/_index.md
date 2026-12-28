@@ -73,10 +73,6 @@ title: Nastavte velikost papíru PDF a DPI pro HTML‑to‑PDF v Javě
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte velikost papíru PDF a DPI pro HTML‑to‑PDF v Javě
 
 Pokud potřebujete **převést HTML do PDF** v Java aplikaci a chcete mít přesnou kontrolu nad rozměry stránky a ostrostí obrázků, jste na správném místě. Ať už vytváříte fakturační engine, reportingový mikro‑servis nebo tisknutelnou verzi webového dashboardu, nastavení velikosti papíru PDF a DPI zaručuje, že vygenerovaný dokument vypadá přesně tak, jak má na jakékoli tiskárně.
@@ -245,8 +241,3 @@ Další kroky? Zkuste nahradit `PaperSize.A4` vlastními rozměry, experimentujt
 - [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Jak převést HTML do PDF v Javě – Nastavení okrajů stránky s Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

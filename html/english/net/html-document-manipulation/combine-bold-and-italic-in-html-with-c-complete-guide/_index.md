@@ -21,10 +21,6 @@ title: Combine Bold and Italic in HTML with C# – Complete Guide
 url: /net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combine Bold and Italic in HTML with C# – Complete Guide
 
 Ever needed to **combine bold and italic** in an HTML snippet but weren’t sure how to do it programmatically? You’re not the only one—many developers hit this snag when generating dynamic emails or reports. The good news is that with a few lines of C# and the Aspose.HTML library you can apply a combined bold‑and‑italic font style to any document and then **save modified HTML** for later use.
@@ -190,8 +186,3 @@ You now know how to **combine bold and italic** in an HTML document using C#. By
 What’s next? Try experimenting with other `WebFontStyle` values—`Underline`, `StrikeThrough`, or even custom CSS classes—to expand your styling toolkit. You might also explore Aspose.HTML’s image handling or PDF conversion features to turn the same styled document into a PDF on the fly.
 
 Got questions or a tricky edge case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

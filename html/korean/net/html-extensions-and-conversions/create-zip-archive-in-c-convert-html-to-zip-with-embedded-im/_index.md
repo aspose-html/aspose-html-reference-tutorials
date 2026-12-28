@@ -23,10 +23,6 @@ title: C#에서 ZIP 아카이브 만들기 – 임베디드 이미지가 포함�
 url: /ko/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 ZIP 아카이브 만들기 – 임베디드 이미지와 함께 HTML을 ZIP으로 변환
 
 HTML 페이지에서 **zip archive**를 만들 필요가 있었지만 HTML, 스타일 및 렌더링된 스냅샷을 하나의 파일에 어떻게 번들링해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑투‑데스크톱 시나리오에서 원본 마크업 **및** 미리보기 이미지를 포함하는 자체 포함 패키지를 배포하고 싶습니다—오프라인 문서, 이메일 첨부 파일, 또는 포터블 데모를 생각해 보세요.
@@ -292,8 +288,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 그리고 `result.zip`에는 HTML 파일, 주입된 CSS, 모든 원본 자산, 그리고 굵게 밑줄이 그어진 `<h1>`을 반영하는 `preview.png`가 포함됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

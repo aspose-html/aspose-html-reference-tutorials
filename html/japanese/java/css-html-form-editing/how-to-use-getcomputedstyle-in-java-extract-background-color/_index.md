@@ -22,10 +22,6 @@ title: JavaでgetComputedStyleを使用する方法 – 背景色やその他の
 url: /ja/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで getComputedStyle を使用する方法 – 背景色やその他の CSS プロパティを取得する
 
 ブラウザが要素に適用する正確な色を取得するために **how to use getcomputedstyle** を使用したことがありますか？ ビジュアルリグレッションテストスイートを構築しているか、PDF エクスポート用に最終的なフォントサイズを取得したいだけかもしれません。いずれの場合も課題は同じです。HTML ファイルがあり、*computed* な CSS が必要で、単なる生のスタイルシートルールだけでは足りません。
@@ -260,8 +256,3 @@ Text color: #333
 - ヘッドレスブラウザと統合し、フル機能のメディアクエリ処理を実現する。
 
 自由に試してみて、結果を教えてください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

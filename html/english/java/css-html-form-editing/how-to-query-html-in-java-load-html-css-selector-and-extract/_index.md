@@ -24,10 +24,6 @@ title: how to query html in Java – load HTML, CSS selector, and extract headin
 url: /java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to query html in Java – Full‑Featured Tutorial
 
 Ever wondered **how to query html** from a local file using plain Java? Maybe you’re building a price‑watcher, a content scraper, or just need to pull chapter titles from an e‑book. In my experience the biggest hurdle isn’t the library—it’s figuring out the right combination of loading, selecting, and extracting data without pulling your hair out.  
@@ -200,8 +196,3 @@ If you enjoyed this walkthrough, try the next steps:
 * **Combine with Selenium** for dynamic pages that need JavaScript execution.
 
 Happy coding, and may your HTML queries always return the data you need!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

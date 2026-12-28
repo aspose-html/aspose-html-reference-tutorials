@@ -61,10 +61,6 @@ title: Dokument aus HTML erstellen – Vollständige Anleitung zum Exportieren v
 url: /de/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument aus HTML erstellen – Komplettes Tutorial
 
 Haben Sie jemals **create document from HTML** benötigt, waren sich aber nicht sicher, wie Sie die Bilder zusammenhalten können? Sie sind nicht allein. In vielen Web‑zu‑Dokument‑Szenarien gehen die Bilder verloren, sodass eine defekte Seite entsteht, die nicht mehr wie das Original aussieht.  
@@ -288,8 +284,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: كيفية إضافة بادئة إلى عناوين HTML باستخدا�
 url: /ar/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة بادئة إلى عناوين HTML باستخدام بايثون – دليل كامل
 
 إضافة بادئة إلى عناوين HTML باستخدام بايثون هي حاجة شائعة عندما تقوم بصيانة موقع يتلقى تحديثات متكررة. في هذا الدليل سنستعرض اختيار عناوين متعددة، تعديل عناوين HTML، وحفظ HTML المعدل — كل ذلك دون مغادرة محررك.  
@@ -265,8 +261,3 @@ for html_path in source_dir.glob("*.html"):
 - [كيفية تحرير HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

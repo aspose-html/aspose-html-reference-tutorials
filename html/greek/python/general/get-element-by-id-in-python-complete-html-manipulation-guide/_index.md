@@ -54,10 +54,6 @@ title: Λήψη στοιχείου με ID στην Python – Πλήρης Οδ
 url: /el/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση στοιχείου κατά id σε Python – Πλήρης Οδηγός Χειρισμού HTML
 
 Κάποτε χρειάστηκε να **get element by id** από μια σελίδα HTML ενώ γράφατε ένα γρήγορο script σε Python; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν αρχίζουν να σαρώνουν ιστοτόπους ή να τροποποιούν τοπικές αναφορές. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να διαβάσετε το κείμενο του στοιχείου, να αλλάξετε το χρώμα του φόντου του και ακόμη να ορίσετε νέα attributes, όλα χωρίς να φύγετε από τον επεξεργαστή σας.
@@ -281,8 +277,3 @@ if __name__ == "__main__":
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

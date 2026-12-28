@@ -34,10 +34,6 @@ title: Python ile kaynak yönetimi seçenekleri nasıl oluşturulur
 url: /tr/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile resource handling options nasıl oluşturulur
 
 Markdown dışa aktarımı için **resource handling options** oluşturmanız gerekiyorsa, bu rehber size tam bir çözüm sunar. **max handling depth**'i nasıl ayarlayacağınızı tam olarak göreceksiniz, böylece iç içe kaynaklar istenen seviyeden sonra işlenmeyi durdurur.
@@ -185,8 +181,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C# ile HTML Kaydetme – Özel Resource Handler Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# ile HTML Sıkıştırma – Özel Resource Handler Öğreticisi](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Java için Aspose.HTML ile özel şema işleyici oluşturma](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

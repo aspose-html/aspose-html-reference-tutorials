@@ -49,10 +49,6 @@ title: Aspose.HTML (Python)에서 SaveOptions 사용 방법
 url: /ko/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML (Python)에서 SaveOptions 사용 방법
 
 Aspose.HTML for Python에서 SaveOptions를 사용하는 방법은 대용량 HTML 파일을 다룰 때 많은 개발자들이 궁금해 하는 내용입니다. **대용량 HTML 페이지를 변환**하면서 **리소스 처리 적용**을 꼼꼼히 제어하고 싶다면 이곳이 바로 정답입니다.  
@@ -237,8 +233,3 @@ Saved html to 'YOUR_DIRECTORY/big_page_processed.html'. Size reduced by 42.57%.
 - [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML을 MHTML로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

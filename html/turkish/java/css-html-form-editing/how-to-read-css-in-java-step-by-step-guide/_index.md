@@ -24,10 +24,6 @@ title: Java'da CSS nasıl okunur – Adım Adım Rehber
 url: /tr/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da CSS Okuma – Tam Programlama Rehberi
 
 HTML dosyasından **how to read css**'i Java kodu yazarken hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler genellikle hem yazdığınız ham stil hem de cascade çalıştıktan sonraki nihai hesaplanmış değere ihtiyaç duyduklarında bir duvara çarparlar.  
@@ -222,8 +218,3 @@ Bu fikirlerin tümü, ele aldığımız temel kavramlar üzerine inşa edilmişt
 ---
 
 *Kodlamaktan keyif alın! **how to read css**'i çözerken herhangi bir tuhaflıkla karşılaştıysanız, aşağıya bir yorum bırakın, birlikte sorun giderelim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

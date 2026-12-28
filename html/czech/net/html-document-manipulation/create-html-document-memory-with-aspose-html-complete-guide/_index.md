@@ -29,10 +29,6 @@ title: Vytvořte paměť HTML dokumentu s Aspose.HTML – Kompletní průvodce
 url: /cs/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření paměti HTML dokumentu pomocí Aspose.HTML – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **vytvořit paměť HTML dokumentu** v C# bez zásahu do souborového systému? Nejste v tom sami. Mnoho vývojářů potřebuje generovat HTML za běhu, upravovat zdroje a poté vše odeslat jako stream – ideální pro webová API, těla e‑mailů nebo zpracování v paměti.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

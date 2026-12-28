@@ -71,10 +71,6 @@ title: html tablo veri bağlama öğreticisi – dinamik bir HTML tablo oluştur
 url: /tr/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – complete programming guide
 
 Eğer **html table data binding** kullanarak bir JSON listesini canlı bir HTML tabloya dönüştürmek istiyorsanız, bu kılavuz tam olarak nasıl yapılacağını gösterir. Verileri birleştirmeyi, bir koleksiyon üzerinde döngü kurmayı ve **show first name** değerini diğer alanlarla birlikte nasıl göstereceğinizi tekrarlayan işaretleme yazmadan öğreneceksiniz.
@@ -269,17 +265,10 @@ Artık **html table data binding** kullanarak **how to merge data**, **loop thro
 
 Deseni diğer veri yapılarına uyarlamaktan, ek sütunlar denemekten veya tabloyu daha büyük bir tek‑sayfa uygulamasına entegre etmekten çekinmeyin. İyi kodlamalar!
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Μετατροπή HTML σε PNG – Πλήρης Οδηγός C# με Ε
 url: /el/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PNG – Πλήρης Οδηγός C# με Εξαγωγή ZIP
 
 Έχετε ποτέ χρειαστεί να **convert HTML to PNG** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να το κάνει χωρίς να χρησιμοποιήσει headless browser; Δεν είστε μόνοι σας. Σε πολλά έργα—μικρογραφίες email, προεπισκοπήσεις τεκμηρίωσης ή εικόνες γρήγορης προβολής—η μετατροπή μιας ιστοσελίδας σε στατική εικόνα είναι μια πραγματική ανάγκη.  
@@ -227,8 +223,3 @@ class Converter
 Αν αντιμετωπίσατε προβλήματα ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλό κώδικα!
 
 ![convert html to png example](example.png "convert html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

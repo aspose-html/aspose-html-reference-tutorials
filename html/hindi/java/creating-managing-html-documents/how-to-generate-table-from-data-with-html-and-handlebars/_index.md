@@ -52,10 +52,6 @@ title: HTML और Handlebars के साथ डेटा से तालि�
 url: /hi/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा से HTML और Handlebars के साथ टेबल कैसे जनरेट करें
 
 यदि आपको वेब पेज में **डेटा से टेबल जनरेट** करनी है, तो यह ट्यूटोरियल आपको ठीक-ठीक दिखाता है। एक सरल Handlebars लूप का उपयोग करके आप **JSON से टेबल भर** सकते हैं, **टेबल की पंक्तियों को दोहराएँ**, और एक पूरी **डायनामिक HTML टेबल** प्राप्त कर सकते हैं जो स्रोत बदलने पर अपडेट होती रहती है।
@@ -375,8 +371,3 @@ fetch('/api/persons')
 - [जावा के साथ HTML डॉक्यूमेंट बनाएं – JSON फ़ेच करें और कंटेंट जनरेट करें](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/english/java/data-handling-stream-management/)
 - [जावा में HTML लोड करने का तरीका – स्टेप‑बाय‑स्टेप गाइड](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

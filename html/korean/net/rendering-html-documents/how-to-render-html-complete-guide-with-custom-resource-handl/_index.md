@@ -22,10 +22,6 @@ title: HTML을 렌더링하는 방법 – 맞춤 리소스 핸들러와 함께�
 url: /ko/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 렌더링 방법 – 커스텀 리소스 핸들러 완전 가이드
 
 브라우저 엔진을 직접 다루지 않고 **HTML을 비트맵으로 렌더링**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 동적인 페이지를 이메일, 보고서, 썸네일 등에 빠르게 스크린샷으로 사용해야 할 때 많은 개발자들이 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML을 사용하면 어떤 HTML 문자열도 이미지로 변환할 수 있습니다—UI도 없고, 헤드리스 Chrome도 필요 없으며, 순수 C# 코드만 있으면 됩니다.
@@ -221,8 +217,3 @@ pdf.Save("output.pdf");
 다음 단계가 준비되셨나요? PNG 출력을 JPEG로 바꾸어 보거나, 다양한 페이지 크기를 실험해 보세요. 혹은 핸들러를 캐싱 레이어에 연결해 반복 렌더링을 즉시 처리하도록 할 수도 있습니다. 모든 리소스를 직접 제어하면 가능성은 무한합니다.
 
 질문이나 공유하고 싶은 멋진 사용 사례가 있나요? 아래 댓글로 알려 주세요. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

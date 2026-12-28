@@ -50,10 +50,6 @@ title: Java में JavaScript कैसे चलाएँ – पूर्�
 url: /hi/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में जावास्क्रिप्ट चलाने का पूर्ण मार्गदर्शक
 
 यदि आपको पूर्ण ब्राउज़र लॉन्च किए बिना **जावा में जावास्क्रिप्ट चलाने** की आवश्यकता है, तो आप सही जगह पर हैं। सर्वर‑साइड HTML हेरफेर, डायनेमिक ईमेल जेनरेशन, और ऑटोमेटेड टेस्टिंग अक्सर जावा प्रोसेस के भीतर जावास्क्रिप्ट निष्पादन की मांग करते हैं। यह ट्यूटोरियल आपको जावा‑स्टाइल में एक HTML दस्तावेज़ बनाने, एक हल्के स्क्रिप्ट इंजन को संलग्न करने, एक स्निपेट को निष्पादित करने जो **modify html java** करता है, और अंत में **get outer html java** परिणाम को प्राप्त करने की प्रक्रिया दिखाता है।
@@ -356,11 +352,3 @@ jsEngine.put("data", data);
 - [जावा में स्क्रिप्ट निष्पादन सक्षम करना – पूर्ण Aspose HTML गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [जावा में असिंक्रोनस जावास्क्रिप्ट निष्पादित करना – पूर्ण चरण-दर-चरण गाइड](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [जावा में HTML के लिए सैंडबॉक्स बनाना – चरण-दर-चरण गाइड](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

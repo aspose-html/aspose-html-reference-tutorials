@@ -52,10 +52,6 @@ title: Python में id द्वारा तत्व प्राप्त
 url: /hi/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get element by id in Python – Complete HTML Manipulation Guide
 
 क्या आपको कभी **get element by id** की ज़रूरत पड़ी है HTML पेज से जब आप एक तेज़ Python स्क्रिप्ट लिख रहे थे? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को यही समस्या आती है जब वे साइट्स को क्रॉल करना शुरू करते हैं या लोकल रिपोर्ट्स को ट्यून करते हैं। अच्छी खबर? कुछ ही लाइनों के कोड से आप एलेमेंट का टेक्स्ट पढ़ सकते हैं, उसकी बैकग्राउंड कलर बदल सकते हैं, और नई एट्रिब्यूट भी सेट कर सकते हैं, वो भी अपने एडिटर से बाहर निकले बिना।
@@ -279,8 +275,3 @@ if __name__ == "__main__":
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

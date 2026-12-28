@@ -24,10 +24,6 @@ title: PNG maken van HTML – Volledige C# Renderinggids
 url: /nl/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG maken van HTML – Volledige C# Rendering Gids  
 
 Heb je ooit **PNG maken van HTML** moeten doen, maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze een pixel‑perfecte snapshot van een webpagina willen voor rapporten, e‑mails of miniaturen.  
@@ -244,8 +240,3 @@ Vanaf hier kun je verder verkennen:
 * Watermerken of overlays toevoegen na het renderen.  
 
 Probeer het, pas de opties aan, en laat de bibliotheek het zware werk doen. Als je tegen eigenaardigheden aanloopt, laat dan een reactie achter — happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

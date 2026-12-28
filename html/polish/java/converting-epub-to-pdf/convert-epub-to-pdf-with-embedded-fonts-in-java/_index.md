@@ -24,10 +24,6 @@ title: Konwertuj EPUB na PDF z osadzonymi czcionkami w Javie
 url: /pl/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj EPUB do PDF z osadzonymi czcionkami w Javie
 
 Kiedykolwiek potrzebowałeś **convert EPUB to PDF**, ale obawiałeś się, że wynikowy plik straci piękną typografię? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy PDF przechodzi na domyślne czcionki, psując doświadczenie czytania.  
@@ -202,8 +198,3 @@ Eksperymentuj z powyższymi opcjami, a szybko nabędziesz pewności w obsłudze 
 Przeszliśmy przez kompletny, gotowy do uruchomienia przykład, który **convert epub to pdf** jednocześnie **embed fonts in pdf**, **how to embed fonts pdf**, **subset fonts in pdf** i **enable font embedding pdf** — wszystko przy użyciu kilku linijek kodu Java. Najważniejsze wnioski? Włącz `setEmbedFonts` i `setSubsetFonts`, aby zachować typografię i utrzymać rozmiary plików w ryzach.  
 
 Wypróbuj to na własnych EPUBach, dostosuj opcje konwersji i będziesz mieć solidny pipeline do dostarczania pięknie renderowanych PDF za każdym razem. Masz pytania lub trudny EPUB, który nie chce współpracować? zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

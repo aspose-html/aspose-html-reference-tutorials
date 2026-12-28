@@ -22,10 +22,6 @@ title: Wyodrębnianie elementów HTML w Javie – kompletny tutorial
 url: /pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie elementów HTML w Javie – Kompletny samouczek
 
 Zastanawiałeś się kiedyś **jak wyodrębnić elementy html** z programu w Javie, nie tracąc włosów? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą pobrać dane ze statycznego katalogu lub zeskrobać prostą stronę, a typowe sztuczki DOM wydają się nieporęczne.  
@@ -252,8 +248,3 @@ Masz trudny selektor lub przypadek brzegowy, którego nie możesz rozwiązać? D
 **Ostatnia aktualizacja:** 2026-04-23  
 **Testowano z:** Aspose.HTML for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

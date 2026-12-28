@@ -25,10 +25,6 @@ title: Cara merender HTML ke PNG dengan viewport khusus
 url: /id/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merender html ke PNG dengan viewport khusus
 
 Pernah bertanya-tanya **cara merender html** dan mendapatkan PNG yang pixel‑perfect untuk desain mobile‑first? Anda tidak sendirian. Baik Anda membangun tes regresi visual otomatis, menghasilkan thumbnail untuk CMS, atau hanya membutuhkan snapshot cepat dari halaman responsif, kemampuan **mengonversi html ke png** secara langsung merupakan peningkatan produktivitas yang nyata.
@@ -153,8 +149,3 @@ Kami telah membahas **cara merender html** menjadi file PNG menggunakan Aspose.H
 Siap untuk tantangan berikutnya? Cobalah merender PDF alih-alih PNG, atau bereksperimen dengan media query CSS untuk menangkap orientasi potret dan lanskap. Mekanika sandbox yang sama berlaku, jadi Anda sudah siap untuk serangkaian tugas pembuatan gambar.
 
 Jika Anda menemui kendala, periksa kembali bahwa Anda menggunakan JAR Aspose.HTML terbaru dan bahwa runtime Java Anda sesuai dengan persyaratan pustaka. Selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

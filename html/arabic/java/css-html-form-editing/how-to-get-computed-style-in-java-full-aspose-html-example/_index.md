@@ -23,10 +23,6 @@ title: كيفية الحصول على النمط المحسوب في جافا �
 url: /ar/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النمط المحسوب في Java – مثال كامل لـ Aspose.HTML
 
 هل تساءلت يومًا **how to get computed style** لعنصر عندما تقوم بتحليل HTML على جانب الخادم؟ لست وحدك—العديد من مطوري Java يواجهون هذا التحدي عندما يحتاجون إلى القيم النهائية للـ CSS التي يحسبها المتصفح (مثل الـ `color` الدقيق الذي يظهر على الشاشة).  
@@ -189,8 +185,3 @@ license.setLicense("Aspose.Total.Java.lic");
 * استكشف طرق **DOM traversal** (`children`, `parentElement`) لاستعلامات أكثر تعقيدًا.  
 
 هل لديك أسئلة أو ورقة أنماط معقدة لا تستطيع حلها؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

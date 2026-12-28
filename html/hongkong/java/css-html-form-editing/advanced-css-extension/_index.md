@@ -59,10 +59,6 @@ url: /zh-hant/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose：使用 Aspose.HTML for Java 的進階 CSS 擴充技術
 
 ## 簡介
@@ -216,10 +212,3 @@ A: 不需要，單一 Aspose.HTML 授權即可涵蓋所有支援的格式（PDF�
 - [如何編輯 CSS - 使用 Aspose.HTML for Java 的進階外部 CSS 編輯](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [使用 Aspose.HTML 在 Java 中建立內部 CSS 的 HTML 文件](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#でHTMLからPNGを作成する – 完全プログラミングガイ�
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLからPNGを作成 – 完全プログラミングガイド
 
 Ever needed to **create PNG from HTML** but weren’t sure which library to pick? You’re not alone. In the .NET world the most reliable way today is to use Aspose.HTML, which lets you **render HTML to PNG** with a few lines of code.  
@@ -203,8 +199,3 @@ class Program
 ```
 
 プログラムを実行すると、ファイル作成を確認するコンソールメッセージが表示されます。`output.png` を開き、太字テキストを確認してください—これで **saved HTML as PNG** が完了です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'java vaste threadpool: tel afbeeldingen in parallelle bestanden'
 url: /nl/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Parallelle afbeeldingtelling tutorial
 
 Heb je je ooit afgevraagd hoe je met een **java fixed thread pool** door tientallen HTML‑bestanden kunt gaan en snel een afbeeldingtelling krijgt? Misschien sta je naar een map met pagina’s te staren, dacht je “Ik moet weten hoeveel `<img>`‑tags elk bestand heeft”, en besefte je toen dat een enkel‑thread‑lus eeuwig zou duren.  
@@ -249,8 +245,3 @@ We hebben zojuist een volledig, zelfstandig voorbeeld doorlopen dat laat zien ho
 Probeer het, pas het aantal threads aan, en voeg eventueel een CSV‑export van de resultaten toe. De mogelijkheden zijn eindeloos wanneer je een solide concurrency‑basis combineert met een handige bibliotheek zoals Aspose.HTML. Veel plezier met coderen!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

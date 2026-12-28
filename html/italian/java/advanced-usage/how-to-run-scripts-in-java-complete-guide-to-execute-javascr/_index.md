@@ -25,10 +25,6 @@ title: Come eseguire script in Java – Guida completa per eseguire JavaScript e
 url: /it/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Eseguire Script in Java – Guida Completa per Eseguire JavaScript & Estrarre Dati
 
 Ti sei mai chiesto **come eseguire script** che vivono all'interno di un file HTML da un semplice programma Java? Forse hai effettuato lo scraping di una pagina, ma i dati di cui hai bisogno compaiono solo dopo che il JavaScript della pagina è stato eseguito. È un ostacolo comune, soprattutto quando si tratta di siti dinamici.  
@@ -251,8 +247,3 @@ Vuoi andare oltre? Prova:
 - Combinare questo approccio con Selenium per la validazione visiva.
 
 Provalo, modifica l'HTML e scopri quanto sia flessibile la soluzione. Se incontri problemi, lascia un commento qui sotto – buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

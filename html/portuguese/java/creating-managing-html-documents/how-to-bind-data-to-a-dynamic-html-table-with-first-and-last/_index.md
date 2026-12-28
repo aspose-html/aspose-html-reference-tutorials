@@ -35,10 +35,6 @@ title: Como vincular dados a uma tabela HTML dinâmica com colunas de nome e sob
 url: /pt/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como vincular dados a uma tabela HTML dinâmica com colunas de nome e sobrenome
 
 Se você precisa **how to bind data** em uma tabela que cresce a cada registro, este guia mostra uma solução completa. Você verá como gerar uma tabela HTML dinâmica, preencher linhas da tabela e exibir o nome e sobrenome de cada pessoa sem escrever marcação repetitiva.
@@ -317,8 +313,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

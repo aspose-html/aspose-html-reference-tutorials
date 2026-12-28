@@ -24,10 +24,6 @@ title: कस्टम रिसोर्स हैंडलर के साथ
 url: /hi/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP के रूप में सहेजें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **HTML को ZIP के रूप में सहेजने** की जरूरत पड़ी है ताकि आप एक पूरी पेज को उसकी इमेजेज, CSS, और स्क्रिप्ट्स के साथ एक ही साफ़ पैकेज में भेज सकें? शायद आप एक क्रॉलर बना रहे हैं जो लेखों को आर्काइव करता है, या आप बस अपने उपयोगकर्ताओं के लिए एक तेज़ “HTML को ZIP के रूप में डाउनलोड करें” बटन चाहते हैं। किसी भी स्थिति में, आप सोच रहे होंगे कि इसे फ़ाइल‑IO कोड की लाखों लाइनों के बिना कैसे किया जाए।
@@ -231,8 +227,3 @@ class Program
 ![HTML को ZIP के रूप में सहेजने के वर्कफ़्लो को दर्शाने वाला आरेख – URL लोड करने से लेकर ZIP फ़ाइल बनाने तक](/images/save-html-as-zip.png)
 
 *छवि वैकल्पिक पाठ:* **HTML को ZIP के रूप में सहेजने का वर्कफ़्लो आरेख**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

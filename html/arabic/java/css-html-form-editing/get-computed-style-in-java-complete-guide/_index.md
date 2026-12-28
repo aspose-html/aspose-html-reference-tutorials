@@ -23,10 +23,6 @@ title: الحصول على النمط المحسوب في جافا – دليل 
 url: /ar/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النمط المحسوب في Java – دليل شامل
 
 هل احتجت يوماً إلى **الحصول على النمط المحسوب** لعنصر ما ولم تكن متأكدًا أي API تستدعي؟ لست وحدك—العديد من مطوري Java يواجهون هذه المشكلة عند التعامل مع HTML ديناميكي.  
@@ -207,8 +203,3 @@ Computed background-color: rgb(255, 102, 0)
 لا تتردد في التجربة—غيّر المحدد، عدل CSS، أو اربط النتيجة بخط أنابيب معالجة أكبر. الـ API مرن بما يكفي للسكربتات السريعة أو التطبيقات الكاملة.
 
 برمجة سعيدة، ولتُحسَب أنماطك دائمًا بشكل صحيح!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

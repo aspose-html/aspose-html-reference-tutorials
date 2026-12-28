@@ -34,10 +34,6 @@ title: 如何使用 Python 将本地 HTML 文件转换为 PDF
 url: /zh/python/general/how-to-convert-a-local-html-file-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 将本地 HTML 文件转换为 PDF
 
 如果您需要在 Python 项目中 **将本地 HTML 文件转换为 PDF**，本教程提供了一个可直接运行的解决方案。您将看到如何设置 Aspose.HTML 库、配置 PDF 选项，并仅用几行代码完成转换。指南还解释了 **convert html to pdf python** 的最佳实践，帮助您将代码适配到自己的工作流中。
@@ -187,7 +183,6 @@ else:
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步深化。每个资源都提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
@@ -195,8 +190,3 @@ else:
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

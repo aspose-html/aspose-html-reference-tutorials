@@ -75,10 +75,6 @@ title: Získání hodnoty CSS vlastnosti v Javě – Kompletní průvodce s Aspo
 url: /cs/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání hodnoty CSS vlastnosti v Javě – Kompletní průvodce s Aspose.HTML
 
 Už jste někdy potřebovali **získat hodnotu CSS vlastnosti** v Javě, ale nebyli jste si jisti, kterou API použít? Nejste v tom sami. Ať už vytváříte web‑scraper, PDF renderér nebo testovací hák UI, získání vypočteného stylu, jako je šířka elementu, vám může ušetřit spoustu hádaní. V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje, jak **získat šířku elementu java**, číst CSS vlastnosti a pracovat s objektem vypočteného stylu pomocí Aspose.HTML.
@@ -290,8 +286,3 @@ Vyzkoušejte to, upravte CSS a sledujte, jak se čísla mění. Pokud narazíte 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

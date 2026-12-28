@@ -24,10 +24,6 @@ title: C#'ta HTML'yi Görsele Dönüştür – Tam Adım Adım Kılavuz
 url: /tr/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Görüntüye Dönüştür – Tam C# Öğreticisi
 
 Hiç **render HTML to image** ihtiyacınız oldu mu ama hangi kütüphaneyi seçeceğinizden emin değildiniz? Tek başınıza değilsiniz. Birçok web‑otomasyon veya raporlama senaryosunda arşivlemek istediğiniz canlı bir sayfa elde edersiniz; PNG, JPEG ya da hatta BMP olarak. İyi haber, Aspose.HTML bunu çocuk oyuncağı haline getiriyor, sadece birkaç satır kodla **convert webpage to PNG** yapmanızı sağlıyor.
@@ -278,8 +274,3 @@ Kenarlık durumları, lisanslama veya performans ayarlamalarıyla ilgili sorular
 ---
 
 ![Render html to image örneği gösteren render edilmiş bir sayfanın ekran görüntüsü](/images/render-html-to-image-example.png "render html to image örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

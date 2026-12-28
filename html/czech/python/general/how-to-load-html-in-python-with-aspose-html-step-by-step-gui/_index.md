@@ -52,10 +52,6 @@ title: Jak načíst HTML v Pythonu pomocí Aspose.HTML – krok za krokem
 url: /cs/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Pythonu s Aspose.HTML – krok za krokem průvodce
 
 Pokud hledáte **how to load html** v Python projektu, jste na správném místě. Tento tutoriál vám ukáže, jak načíst HTML soubor python, vytvořit HTML dokument a převést HTML řetězec na použitelné objekt s Aspose.HTML. Na konci budete mít plně funkční skript, který dokáže pracovat s lokálními soubory i surovým markupem bez dalších závislostí.
@@ -270,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst HTML v Javě – krok za krokem průvodce](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [Jak povolit JavaScript v Aspose HTML – načíst HTML a získat text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Vytvořit HTML dokument v Javě s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

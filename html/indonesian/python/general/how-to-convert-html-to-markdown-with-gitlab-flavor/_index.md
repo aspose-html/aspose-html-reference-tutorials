@@ -54,10 +54,6 @@ title: Cara mengonversi HTML ke markdown dengan varian GitLab
 url: /id/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi HTML ke markdown dengan flavor GitLab
 
 Jika Anda perlu **mengonversi HTML ke markdown**, panduan ini akan memandu Anda melalui solusi Python lengkap menggunakan library Aspose.HTML. Kami juga akan menunjukkan **cara mengekstrak tautan dari HTML** dan menghasilkan file **markdown ber‑flavor GitLab** dalam satu langkah.
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konversi markdown ke html – Panduan Java dengan output PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

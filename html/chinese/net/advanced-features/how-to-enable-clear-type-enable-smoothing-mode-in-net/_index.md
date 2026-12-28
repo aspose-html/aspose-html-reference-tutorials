@@ -45,10 +45,6 @@ title: 如何启用 ClearType – 在 .NET 中启用平滑模式
 url: /zh/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中启用 Clear Type – 启用平滑模式
 
 是否曾想过 **如何为 .NET UI 启用 Clear Type** 并让文字看起来锋利无比？你并不孤单。许多开发者在高 DPI 屏幕上看到标签模糊时会卡住，而解决办法其实非常简单。在本教程中，我们将逐步演示如何启用 Clear Type **以及** 启用平滑模式，让你的图形获得精致的效果。
@@ -204,8 +200,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 下面是一段可直接粘贴到新窗体类中的自包含 WinForms 项目代码片段。它包含了我们讨论的所有要点，从 using 指令到 `OnPaint` 方法。
 
-
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -213,8 +207,3 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 - [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

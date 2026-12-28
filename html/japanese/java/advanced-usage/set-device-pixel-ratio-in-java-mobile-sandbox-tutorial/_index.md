@@ -47,10 +47,6 @@ title: Javaでページタイトル取得 – Javaサンドボックスでデバ
 url: /ja/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでページタイトルを取得 – Javaサンドボックスチュートリアルでデバイスピクセル比を設定
 
 レスポンシブサイトをテストする際に **デバイスピクセル比を設定** したことがありますか？ あなただけではありません。多くの開発者が、デスクトップでは完璧に見えるページが高DPIのスマートフォンで崩れる壁にぶつかります。朗報です。Aspose.HTML のサンドボックスを使えば、Javaコードだけで iPhone X（または任意のデバイス）をエミュレートでき、ブラウザは不要です。
@@ -241,11 +237,3 @@ A: 各 `Sandbox` インスタンスは独立していますが、単一インス
 - [画面幅を指定したサンドボックスでHTMLタイトルを取得（Java）](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Aspose HTMLサンドボックス作成 完全Javaガイド](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Javaでデバイスピクセル比を設定する完全ガイド](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

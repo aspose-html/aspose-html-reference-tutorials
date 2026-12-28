@@ -51,10 +51,6 @@ title: 使用 Python 從 HTML 產生 Markdown – 步驟教學
 url: /zh-hant/python/general/create-markdown-from-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 從 HTML 建立 Markdown – 步驟指南
 
 曾經需要 **從 HTML 建立 Markdown** 但不知從何下手嗎？你並非唯一遇到此問題的人——許多開發者在將網頁內容搬移至靜態網站產生器或文件庫時，都會卡在這裡。好消息是，你只需在 Python 中寫幾行程式碼，即可 **將 HTML 轉換為 Markdown**，每次都能得到乾淨、易讀的 Markdown。
@@ -264,8 +260,3 @@ Hello *world*
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 轉 HTML（Java） - 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

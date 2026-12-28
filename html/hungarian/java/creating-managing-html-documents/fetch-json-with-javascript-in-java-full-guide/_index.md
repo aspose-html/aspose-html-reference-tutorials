@@ -29,10 +29,6 @@ title: JSON lekérése JavaScript‑tel Java‑ban – Teljes útmutató
 url: /hu/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json with javascript in Java – Full Guide
 
 Szükséged volt már **fetch json with javascript** használatára egy Java‑alkalmazáson belül? Nem vagy egyedül. Sok integrációs helyzetben szeretnél távoli adatot lekérni, egy szkript feldolgozza, majd a renderelt HTML‑t elkapni – mindezt böngésző indítása nélkül.  
@@ -220,8 +216,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

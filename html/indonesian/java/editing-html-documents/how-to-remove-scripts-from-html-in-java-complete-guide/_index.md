@@ -24,10 +24,6 @@ title: Cara Menghapus Skrip dari HTML di Java – Panduan Lengkap
 url: /id/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghapus Skrip dari HTML di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menghapus skrip** dari halaman yang baru saja Anda ambil? Mungkin Anda sedang mengambil data untuk agregator berita, atau Anda membutuhkan salinan bersih dari sebuah situs untuk analisis offline. Kabar baiknya, dengan beberapa baris Java dan perpustakaan Aspose.HTML Anda dapat menghapus JavaScript dari HTML, memuat HTML dari URL, dan menelusuri setiap node dalam NodeList tanpa merusak struktur dokumen.
@@ -178,8 +174,3 @@ Kami telah membahas **bagaimana cara menghapus skrip** dari dokumen HTML menggun
 Siap untuk tantangan berikutnya? Cobalah memperluas contoh untuk menghapus penangan peristiwa inline, atau menggabungkannya dengan daftar putih tag yang diizinkan untuk sanitasi HTML lengkap. Langit adalah batasnya, dan kini Anda memiliki fondasi yang kuat untuk membangunnya.
 
 Selamat coding, dan semoga HTML Anda selalu bebas skrip!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

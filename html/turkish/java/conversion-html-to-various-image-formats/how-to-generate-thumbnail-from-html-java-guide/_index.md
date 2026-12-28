@@ -23,10 +23,6 @@ title: HTML'den Küçük Resim Nasıl Oluşturulur – Java Rehberi
 url: /tr/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Küçük Resim Oluşturma – Java Rehberi
 
 Java'da bir HTML sayfasından **küçük resim (thumbnail)** oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz. Bir CMS için ön izleme hizmeti oluşturuyor olun ya da otomatik testler için hızlı anlık görüntülere ihtiyacınız olsun, HTML'yi PNG küçük resme dönüştürmek yaygın bir sorun.
@@ -207,8 +203,3 @@ Java'da bir HTML dosyasından **küçük resim nasıl oluşturulur** konusunu el
 Bir sonraki adıma hazır mısınız? Farklı `ImageSaveOptions` (örneğin arka plan rengi veya sıkıştırma seviyesi) deneyin ya da havuzu ham HTML kabul edip anında küçük resim dönen bir REST uç noktasına entegre edin. Temelleri kavradığınızda sınır yoktur.
 
 Kodlamaktan keyif alın ve küçük resimleriniz her zaman net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

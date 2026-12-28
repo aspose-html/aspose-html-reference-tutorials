@@ -63,10 +63,6 @@ title: 在 C# 中載入 HTML 字串 – 完整指南與自訂處理程式
 url: /zh-hant/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中載入 HTML 字串 – 完整指南與自訂處理程式
 
 如果你需要在 C# 應用程式中 **載入 HTML 字串**，本教學會精確說明如何執行，以及如何為資源管理 **建立自訂處理程式**。你還會學習 **如何使用自訂資源處理** 來 **儲存 htmldocument**，讓每個圖片、CSS 檔案或腳本都寫入你指定的位置。
@@ -322,8 +318,3 @@ Console.WriteLine(resultHtml);
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

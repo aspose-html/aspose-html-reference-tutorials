@@ -50,10 +50,6 @@ title: Konversi HTML ke Markdown dengan Python – ekstrak tautan & paragraf
 url: /id/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Markdown dengan Python – mengekstrak tautan & paragraf
 
 Jika Anda perlu **mengonversi HTML ke Markdown**, tutorial ini menunjukkan cara praktis melakukannya di Python sambil secara selektif **mengekstrak tautan dari HTML** dan **mengekstrak paragraf dari HTML**. Anda akan melihat contoh lengkap yang dapat dijalankan dan menyimpan konten yang sudah difilter sebagai file Markdown yang bersih.
@@ -164,15 +160,8 @@ md_options.features = link_only_features
 
 Menjalankan konversi dengan konfigurasi ini menghasilkan file Markdown di mana setiap tautan muncul pada barisnya masing‑masing, contohnya:
 
-
-
 Semua tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

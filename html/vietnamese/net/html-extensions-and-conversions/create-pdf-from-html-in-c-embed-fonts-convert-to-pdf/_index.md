@@ -22,10 +22,6 @@ title: Tạo PDF từ HTML trong C# – Nhúng phông chữ & Chuyển đổi sa
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML trong C# – Nhúng Phông chữ & Chuyển đổi sang PDF
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng không chắc làm sao để giữ cho phông chữ tùy chỉnh của mình sắc nét? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi chuyển nội dung web sang định dạng có thể in được. Tin tốt là Aspose.HTML làm cho việc này trở nên dễ dàng: bạn có thể nhúng một web‑font, chuyển đổi HTML sang PDF, và thậm chí **lưu HTML thành PDF** chỉ với vài dòng C#.
@@ -235,8 +231,3 @@ Tiếp theo? Hãy thử thay đổi phông chữ, thêm hình ảnh, hoặc tạ
 Nếu gặp bất kỳ vấn đề nào, hãy kiểm tra lại đường dẫn phông chữ và đảm bảo phiên bản gói NuGet của bạn phù hợp với runtime .NET mà bạn đang nhắm tới. Chúc lập trình vui vẻ, và tận hưởng việc biến HTML thành các PDF đẹp mắt!  
 
 <img src="assets/create-pdf-from-html-diagram.png" alt="Ví dụ tạo PDF từ HTML với phông chữ được nhúng">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

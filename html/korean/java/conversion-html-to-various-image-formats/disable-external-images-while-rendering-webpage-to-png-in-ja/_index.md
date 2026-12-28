@@ -46,10 +46,6 @@ title: Java로 웹페이지를 PNG로 렌더링할 때 외부 이미지 비활�
 url: /ko/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 웹페이지를 PNG로 렌더링할 때 외부 이미지 비활성화하기
 
 Java에서 웹페이지를 PNG로 렌더링할 때 **외부 이미지를 비활성화**해야 할 때가 있었나요? 공개 인터넷과 격리된 썸네일 서비스를 구축하고 있거나, 변환 중에 제3자 이미지가 유출되지 않도록 보장하고 싶을 수도 있습니다. 어느 경우든, 올바른 곳에 오셨습니다.
@@ -244,8 +240,3 @@ A: Selenium은 실제 브라우저를 구동하므로 무겁고 샌드박싱이 
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [CSS 편집 방법 - Aspose.HTML for Java를 이용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -97,10 +97,6 @@ url: /ar/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرسـال نموذج HTML Java – التحرير، الإرسال، والتحقق من إرسال النموذج باستخدام Aspose.HTML for Java
 
 ## مقدمة
@@ -269,10 +265,3 @@ document.save("output/out.html");
 - [التحقق من إرسال النموذج - تحرير وإرسال نماذج HTML باستخدام Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [أتمتة تعبئة نماذج Aspose HTML باستخدام Aspose.HTML for Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [تحرير نماذج CSS وHTML باستخدام Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Save Webpage as ZIP with Aspose.HTML – Complete C# Tutorial
 url: /net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Webpage as ZIP with Aspose.HTML – Complete C# Tutorial
 
 Need to **save webpage as zip** for offline archiving, automated testing, or just to ship a snapshot of a site? You’re not alone. In this tutorial we’ll walk through how to **convert URL to zip**, **export HTML to zip**, and even **download webpage as zip** with a handful of clean C# lines.  
@@ -210,8 +206,3 @@ A: The built‑in `ZipArchive` doesn’t support encryption. In that case, pipe 
 
 - **Reuse the `ZipHandler`** when processing multiple pages in a batch; just reset the underlying `MemoryStream` between runs.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

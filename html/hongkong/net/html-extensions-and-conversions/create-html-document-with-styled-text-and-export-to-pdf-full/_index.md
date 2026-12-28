@@ -22,10 +22,6 @@ title: 建立具樣式文字的 HTML 文件並匯出為 PDF – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立帶樣式文字的 HTML 文件並匯出為 PDF
 
 是否曾需要即時 **create HTML document** 並在不離開 C# 程式碼的情況下將其轉換為 PDF？也許您正在構建報表引擎、發票產生器，或僅僅為使用者提供快速預覽。好消息是，只需幾行程式碼即可使用 Aspose.HTML 完成，且您可以完整控制字體系列、字體大小，甚至粗斜體樣式。
@@ -184,8 +180,3 @@ class Program
 - 若需保存等級的文件，可探索 PDF/A 相容性。  
 
 隨意調整字體、大小或顏色——程式化產生的內容沒有任何限制。祝開發愉快，願您的 PDF 總能如您所想精確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

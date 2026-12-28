@@ -14,10 +14,6 @@ url: /ja/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑PDF Java 用フォント設定 – Aspose.HTML
 
 ## はじめに
@@ -189,10 +185,3 @@ A: 一時ライセンスは評価モードで表示される 10 ページ制限�
 **最終更新日:** 2026-04-05  
 **テスト済みバージョン:** Aspose.HTML for Java 24.12（執筆時点での最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

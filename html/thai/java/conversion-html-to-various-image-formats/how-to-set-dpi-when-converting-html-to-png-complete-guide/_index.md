@@ -22,10 +22,6 @@ title: วิธีตั้งค่า DPI เมื่อแปลง HTML �
 url: /th/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า DPI เมื่อแปลง HTML เป็น PNG – คู่มือฉบับสมบูรณ์
 
 หากคุณกำลังมองหา **วิธีตั้งค่า DPI** เมื่อแปลง HTML เป็น PNG คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาไปผ่านโซลูชัน Java แบบขั้นตอนต่อขั้นตอนที่ไม่เพียงแสดงให้คุณเห็น **วิธีตั้งค่า DPI** เท่านั้น แต่ยังสาธิตวิธี **แปลง HTML เป็น PNG**, **ส่งออก HTML เป็น PNG**, และ **เรนเดอร์ HTML เป็นภาพ** ด้วย Aspose.HTML
@@ -184,8 +180,3 @@ public class ExportHtmlToPng {
 ลองทดลองเปลี่ยนความกว้าง, ความสูง, หรือค่า DPI; เปลี่ยนเป็น JPEG เพื่อไฟล์ขนาดเล็ก; หรือเชื่อมหลายหน้าเพื่อสร้าง PDF สไลด์โชว์ แนวคิดยังคงเหมือนเดิม — ควบคุม DPI แล้วคุณจะควบคุมคุณภาพ
 
 มีคำถามเกี่ยวกับกรณีขอบเขต เช่น การเรนเดอร์หน้าเว็บที่มี JavaScript หนักหรือการฝังฟอนต์? แสดงความคิดเห็นด้านล่าง แล้วเราจะเจาะลึกกันต่อไป ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับ PNG คมชัด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

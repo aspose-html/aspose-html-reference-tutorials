@@ -21,10 +21,6 @@ title: Comment enregistrer du HTML avec Aspose.Html – Guide étape par étape
 url: /fr/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML avec Aspose.Html – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment enregistrer du html** depuis une application C# sans vous arracher les cheveux ? Vous n'êtes pas le seul. De nombreux développeurs doivent générer une page à la volée—peut‑être une facture, un rapport ou un modèle d'e‑mail dynamique—puis écrire cette page sur le disque. La bonne nouvelle, c’est qu’Aspose.Html rend tout le processus étonnamment simple.
@@ -226,8 +222,3 @@ Prêt à expérimenter ? Essayez de modifier le balisage pour inclure un bloc 
 Si vous avez trouvé ce guide utile, donnez‑lui un pouce en l’air, partagez‑le avec un collègue, ou laissez un commentaire avec vos propres variantes. Bon codage !
 
 ![Diagramme montrant le flux de la chaîne HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (comment enregistrer du html)](image-placeholder.png "diagramme du flux comment enregistrer du html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

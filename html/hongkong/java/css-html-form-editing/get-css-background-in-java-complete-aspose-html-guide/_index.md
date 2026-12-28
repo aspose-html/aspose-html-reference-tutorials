@@ -29,10 +29,6 @@ title: 在 Java 中取得 CSS 背景 – 完整 Aspose.HTML 指南
 url: /zh-hant/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中取得 CSS 背景 – 完整 Aspose.HTML 指南
 
 有沒有曾經在伺服器端處理 HTML 時，需要 **取得元素的 CSS 背景**？也許你正在開發 PDF 產生器、網頁爬蟲，或只是想驗證樣式。使用 Java 的 Aspose.HTML 函式庫，這件事變得非常簡單。在本教學中，我們將 **載入 HTML 文件 Java**、擷取計算後的樣式，並 **取得背景顏色** 以及 **取得字型大小**——全部只需幾行程式碼。
@@ -262,7 +258,6 @@ Font size (computed): 18px
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上延伸出更多技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你熟悉其他 API 功能，或在專案中探索不同的實作方式。
@@ -270,8 +265,3 @@ Font size (computed): 18px
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

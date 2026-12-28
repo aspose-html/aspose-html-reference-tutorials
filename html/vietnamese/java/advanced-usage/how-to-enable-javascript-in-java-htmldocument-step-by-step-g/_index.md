@@ -24,10 +24,6 @@ title: Cách bật JavaScript trong Java HTMLDocument – Hướng dẫn từng 
 url: /vi/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật JavaScript trong Java HTMLDocument – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bật JavaScript** khi tải một tệp HTML từ Java chưa? Có thể bạn đang xây dựng một công cụ tạo báo cáo, một trình thu thập web, hoặc một engine xem trước không giao diện và bạn cần logic phía client của trang chạy. Tin tốt? Với Aspose.HTML bạn có thể biến “có thể” thành “có, nó hoạt động”.
@@ -241,8 +237,3 @@ Mỗi chủ đề trên đều dựa trực tiếp trên nền tảng **load htm
 ### Kết luận
 
 Bạn vừa học **cách bật JavaScript** trong một Java HTMLDocument, thực thi một script trên trang, và lấy kết quả trở lại ứng dụng của mình. Đây là một mẫu pattern đơn giản nhưng mở ra rất nhiều chức năng ẩn trong các tệp HTML tĩnh. Hãy thoải mái tùy chỉnh ví dụ, thử nghiệm với các script khác nhau, và tích hợp cách tiếp cận này vào các dự án lớn hơn. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

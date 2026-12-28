@@ -33,10 +33,6 @@ title: สร้างตัวเลือกการจัดการทร�
 url: /th/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตัวเลือกการจัดการทรัพยากรเพื่อโหลดหน้า HTML ขนาดใหญ่
 
 หากคุณต้องการ **create resource handling options** สำหรับไฟล์ HTML ขนาดมหาศาล คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะตั้งค่าอย่างไรและจากนั้น **load large HTML page** เนื้อหาอย่างปลอดภัย หน้าเว็บขนาดใหญ่มักมีสคริปต์, รูปภาพ หรือทรัพยากรภายนอกที่ซ้อนกันลึก ซึ่งอาจทำให้ตัวพาร์สเซอร์ทำการเรียกซ้ำโดยไม่มีที่สิ้นสุด โดยการจำกัดความลึกของการโหลดอัตโนมัติ คุณจะทำให้การใช้หน่วยความจำคาดเดาได้และหลีกเลี่ยงการหมดเวลา
@@ -184,8 +180,3 @@ Root children count: 42
 - [วิธีการเรนเดอร์ HTML – คู่มือฉบับเต็มกับ Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [วิธีบันทึก HTML ใน C# – คู่มือฉบับเต็มโดยใช้ Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler ใน Aspose HTML – คู่มือการบันทึกเป็น Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

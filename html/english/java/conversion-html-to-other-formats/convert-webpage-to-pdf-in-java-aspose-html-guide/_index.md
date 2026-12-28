@@ -71,10 +71,6 @@ title: Convert Webpage to PDF in Java – Aspose HTML Guide
 url: /java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Webpage to PDF in Java – Aspose HTML Guide
 
 Ever needed to **convert webpage to PDF** but weren’t sure which library would give you fine‑grained control? You’re not alone. In the Java ecosystem, Aspose.HTML makes the job painless, letting you dictate page size, orientation, margins, and even raster resolution—all from a few lines of code.
@@ -253,17 +249,10 @@ You now have a complete, production‑ready solution to **convert webpage to PDF
 
 Next, consider exploring **aspose html pdf conversion** advanced features such as header/footer insertion, PDF encryption, or batch processing. Those topics naturally extend the basics we covered here and
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

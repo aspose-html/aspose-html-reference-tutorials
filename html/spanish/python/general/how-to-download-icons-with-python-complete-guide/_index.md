@@ -32,10 +32,6 @@ title: Cómo descargar iconos con Python – Guía completa
 url: /es/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo descargar íconos con Python – Guía completa
 
 ¿Alguna vez te has preguntado **cómo descargar íconos** de un sitio web sin tener que hacer clic derecho en cada uno? No eres el único. Ya sea que estés construyendo una herramienta de auditoría de marcas o simplemente quieras una copia local de cada favicon que encuentres, dominar esta tarea te ahorra tiempo y pulsaciones.
@@ -247,8 +243,3 @@ Acabas de aprender **how to download icons** de un documento HTML usando Python 
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

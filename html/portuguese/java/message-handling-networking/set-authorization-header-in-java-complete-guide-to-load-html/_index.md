@@ -26,10 +26,6 @@ title: Definir cabeçalho de autorização em Java – Guia completo para carreg
 url: /pt/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Cabeçalho de Autorização – Carregar HTML a partir de URL com Aspose.HTML
 
 Já precisou **definir cabeçalho de autorização** ao buscar uma página da web protegida em Java? Talvez você esteja obtendo um relatório de uma API interna, ou raspando um painel que só seu token de serviço pode desbloquear. A boa notícia é que você não precisa montar código de baixo nível com `HttpURLConnection`. Com Aspose.HTML você pode anexar cabeçalhos HTTP personalizados—*incluindo* o importante cabeçalho `Authorization`—diretamente ao carregador de documentos.
@@ -210,8 +206,3 @@ Agora você sabe como **definir cabeçalho de autorização**, **definir cabeça
 Em seguida, você pode querer **adicionar cabeçalhos HTTP em Java** para requisições POST, analisar o DOM recuperado, ou integrar este trecho a um framework maior de web‑scraping. Seja qual for a escolha, o padrão permanece o mesmo: construa um mapa de cabeçalhos, anexe‑o via `HTMLDocumentLoadOptions` e deixe o Aspose.HTML fazer o trabalho pesado.
 
 Feliz codificação, e que suas chamadas HTTP sempre retornem os dados que você precisa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

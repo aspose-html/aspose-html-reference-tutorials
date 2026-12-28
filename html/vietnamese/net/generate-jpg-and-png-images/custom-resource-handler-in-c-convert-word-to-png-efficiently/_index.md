@@ -49,10 +49,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi Wo
 url: /vi/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình Xử Lý Tài Nguyên Tùy Chỉnh – Chuyển Word sang PNG với Font Đậm và Font Hinting
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trình xử lý tài nguyên tùy chỉnh** chuyển trực tiếp từ tệp .docx sang hình PNG sắc nét? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần kiểm soát chi tiết cách tài liệu Word được stream và render, đặc biệt khi muốn **đặt font đậm** hoặc bật **font hinting** để văn bản rõ ràng hơn.
@@ -308,14 +304,8 @@ class MemoryDocumentHandler : ResourceHandler
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm code mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

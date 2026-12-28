@@ -23,10 +23,6 @@ title: تضمين الخطوط في PDF – دليل Aspose الكامل لتح�
 url: /ar/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – دليل Aspose HTML إلى PDF الكامل (Java)
 
 هل احتجت إلى **embed fonts pdf** بحيث يبدو مستندك متطابقًا على كل جهاز؟ لست الوحيد. سواءً كنت ترسل عقودًا قانونية، أو تحافظ على نشرات إخبارية ذات تصميم ثقيل، أو تقوم بأرشفة تقارير لفترة طويلة، فإن فقدان الخطوط هو كابوس.  
@@ -250,8 +246,3 @@ public class ConvertWithAdvancedOptions {
 جرّبه، عدّل مستوى التوافق، أو أدخل المقتطف في خدمة توليد مستندات أكبر. السماء هي الحد عندما تتقن تضمين الخطوط والتحكم في مخرجات PDF.  
 
 هل لديك أسئلة أو حالة استخدام مميزة؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

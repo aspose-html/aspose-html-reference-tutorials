@@ -47,10 +47,6 @@ title: كيفية تحميل HTML باستخدام Aspose.HTML في بايثون
 url: /ar/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML باستخدام Aspose.HTML في بايثون
 
 إذا كنت بحاجة إلى **how to load html** بسرعة وأمان في مشروع بايثون، يوضح لك هذا الدليل الخطوات الدقيقة. بحلول نهاية الجملتين الأوليين ستعرف كيفية تكوين معالجة الموارد، تحميل الملف، وإبقاء العملية جاهزة لمزيد من **HTML conversion** أو التحرير.
@@ -273,8 +269,3 @@ python load_html_demo.py
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

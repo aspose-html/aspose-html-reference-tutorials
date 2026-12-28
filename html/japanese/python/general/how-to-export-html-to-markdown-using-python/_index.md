@@ -52,10 +52,6 @@ title: Python を使って HTML を Markdown にエクスポートする方法
 url: /ja/python/general/how-to-export-html-to-markdown-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して HTML を Markdown にエクスポートする方法
 
 クリーンな Markdown ファイルに **how to export html** をエクスポートする必要がある場合、このガイドではすぐに実行できるソリューションを示します。チュートリアルの最後までに、HTML を Markdown に変換し、リンクの Markdown を含め、エディタから離れることなく **markdown conversion python** の微妙な違いを理解できるようになります。
@@ -249,8 +245,3 @@ test_conversion()
 - [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML を Markdown に変換 – 完全 C# ガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

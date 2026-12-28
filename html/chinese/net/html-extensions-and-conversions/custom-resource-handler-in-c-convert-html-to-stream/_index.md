@@ -27,10 +27,6 @@ title: C# 中的自定义资源处理程序 – 将 HTML 转换为流
 url: /zh/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义资源处理程序（C#）– 将 HTML 转换为流
 
 有没有想过如何通过 **custom resource handler** 在内存中完成 HTML 转换？你并不孤单。许多开发者在需要 *convert HTML to stream* 而不触及文件系统时会遇到瓶颈，尤其是在云原生或沙箱环境中。
@@ -251,8 +247,3 @@ HTML saved to MemoryStream and written to output.html
 - [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

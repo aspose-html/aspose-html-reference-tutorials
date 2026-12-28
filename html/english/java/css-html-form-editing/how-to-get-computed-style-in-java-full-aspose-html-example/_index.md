@@ -23,10 +23,6 @@ title: How to Get Computed Style in Java – Full Aspose.HTML Example
 url: /java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Get Computed Style in Java – Full Aspose.HTML Example
 
 Ever wondered **how to get computed style** of an element when you’re parsing HTML on the server side? You’re not alone—many Java developers hit this wall when they need the final, browser‑calculated CSS values (like the exact `color` that ends up on screen).  
@@ -191,8 +187,3 @@ Feel free to experiment: try different selectors, pull other properties like `fo
 * Explore the **DOM traversal** methods (`children`, `parentElement`) for more complex queries.  
 
 Got questions or a tricky stylesheet you can’t crack? Drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

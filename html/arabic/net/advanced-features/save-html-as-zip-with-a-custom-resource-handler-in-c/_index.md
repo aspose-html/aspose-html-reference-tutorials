@@ -52,10 +52,6 @@ title: حفظ HTML كملف ZIP باستخدام معالج موارد مخصص 
 url: /ar/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ HTML كملف ZIP باستخدام معالج موارد مخصص في C#
 
 إذا كنت بحاجة إلى **حفظ HTML كملف ZIP** مع التحكم في طريقة تخزين الموارد المرتبطة، فإن هذا الدليل يقدم حلاً كاملاً. ستتعلم كيفية إنشاء معالج موارد مخصص، وتكوين خيارات حفظ Aspose.HTML، وإنشاء أرشيف ZIP محمول يحتوي على ملف HTML وموارده.
@@ -310,8 +306,3 @@ HTML saved as ZIP at: C:\path\to\YOUR_DIRECTORY\output.zip
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [معالج موارد مخصص في C# – تحويل HTML إلى ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [كيفية عرض HTML – دليل كامل مع معالج موارد مخصص](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

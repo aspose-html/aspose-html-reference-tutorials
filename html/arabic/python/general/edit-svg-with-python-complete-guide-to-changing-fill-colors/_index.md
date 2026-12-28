@@ -28,10 +28,6 @@ title: Edit SVG with Python – Complete Guide to Changing Fill Colors
 url: /ar/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير SVG باستخدام Python – دليل كامل لتغيير ألوان التعبئة
 
 هل احتجت يوماً إلى تحرير SVG باستخدام Python لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواء كنت تعدل لون شعار لتجديد العلامة التجارية أو تولد أيقونات في الوقت الفعلي، فإن تعلم كيفية **load SVG document python** والتلاعب بخصائصه مهارة مفيدة. في هذا الدرس سنستعرض مثالًا قصيرًا عمليًا يوضح لك كيفية **change SVG fill programmatically** و **set SVG fill attribute** دون مغادرة سكريبتك.
@@ -236,8 +232,3 @@ for svg_file in svg_folder.glob("*.svg"):
 - [حفظ مستند SVG في Aspose.HTML لـ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [تحويل مستند SVG إلى PNG في .NET باستخدام Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML for Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

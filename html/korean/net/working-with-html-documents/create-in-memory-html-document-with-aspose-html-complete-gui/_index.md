@@ -66,10 +66,6 @@ title: Aspose.HTML로 인메모리 HTML 문서 만들기 – 완전 가이드
 url: /ko/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용한 인‑메모리 HTML 문서 생성 – 완전 가이드
 
 임시 파일을 디스크에 남기고 싶지 않게 **create in-memory HTML document**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 이메일 템플릿 엔진, PDF 변환기, 혹은 헤드리스 브라우저를 구축하든, HTML을 순수하게 메모리에서 처리하면 빠르고 깔끔하게 유지할 수 있습니다. 이 가이드에서는 Aspose.HTML for .NET을 사용해 **create in-memory HTML document**를 수행하고, **convert HTML to stream**하여 다른 API에 바로 전달할 수 있는 정확한 단계들을 살펴보겠습니다—파일 I/O 없이.
@@ -202,8 +198,6 @@ Console.WriteLine(resultHtml);
 
 아래는 콘솔 앱에 복사·붙여넣기 할 수 있는 독립 실행형 프로그램입니다. 인메모리 HTML 문서를 생성하고, 스트림으로 변환한 뒤, 결과를 콘솔에 출력합니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -211,8 +205,3 @@ Console.WriteLine(resultHtml);
 - [Aspose.HTML을 사용한 .NET 메모리 스트림 제공자](/html/english/net/advanced-features/memory-stream-provider/)
 - [Aspose.HTML을 사용한 .NET 스트림 제공자 만들기](/html/english/net/advanced-features/create-stream-provider/)
 - [스타일 텍스트가 포함된 HTML 문서 생성 및 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

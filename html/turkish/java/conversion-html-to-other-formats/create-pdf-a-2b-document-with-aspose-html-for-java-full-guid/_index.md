@@ -46,10 +46,6 @@ title: Aspose HTML for Java ile PDF/A-2b Belgesi Oluşturma – Tam Kılavuz
 url: /tr/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML for Java ile PDF/A-2b Belgesi Oluşturma – Tam Kılavuz
 
 HTML faturadan **PDF/A-2b belgesi** oluşturmanız gerektiğinde, arşivleme standartlarına uygun kalacak kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Finans, sağlık veya hukuk gibi düzenlenmiş birçok sektörde PDF/A‑2b uyumluluğu isteğe bağlı değildir; kesin bir gerekliliktir.  
@@ -250,17 +246,10 @@ public class HtmlToPdfA2b {
         System.out.println("PDF/A‑2b
 ```
 
-
 ## Sonraki Öğrenmeniz Gerekenler?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları daha derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta HTML'yi Görsele Dönüştürme – Tam Rehber
 url: /tr/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Görüntüye Dönüştürme C# – Tam Kılavuz
 
 Hiç **HTML'yi görüntüye dönüştür** ihtiyacı duydunuz mu; bir gösterge paneli küçük resmi, bir e‑posta ön izlemesi ya da bir PDF raporu için? Bu senaryo, özellikle dinamik web içeriğini başka bir yere gömmeniz gerektiğinde, beklediğinizden daha sık karşınıza çıkar.  
@@ -182,8 +178,3 @@ Artık C# içinde **HTML'yi görüntüye dönüştür** için sağlam, uçtan uc
 Basit ekran görüntülerinden otomatik rapor üretimine kadar bu teknik sorunsuz ölçeklenir. Sonraki adımda JPEG veya BMP gibi diğer çıktı formatlarıyla denemeler yapabilir ya da kodu doğrudan PNG'yi çağrılara dönen bir ASP.NET Core API'sine entegre edebilirsiniz. Olanaklar neredeyse sınırsız.
 
 İyi kodlamalar, ve render ettiğiniz görüntüler her zaman piksel‑kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Выполнение JavaScript в Java – Полное руковод�
 url: /ru/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оценка JavaScript в Java – Полное руководство с Aspose.HTML
 
 Когда‑нибудь вам нужно было **evaluate JavaScript in Java**, но вы не знали, какой API может преодолеть этот разрыв? Вы не одиноки; многие разработчики Java сталкиваются с этой проблемой, когда пытаются манипулировать HTML или выполнять клиентскую логику на сервере. Хорошая новость? Aspose.HTML предоставляет движок скриптов, который позволяет вам **run JavaScript from Java**, изменять DOM и вызывать функции — всё без браузера.
@@ -208,8 +204,3 @@ Body text: Hello
 Не стесняйтесь экспериментировать — замените функцию `add` на более сложную или передайте JSON‑строки в скрипт и разбирайте их обратно в Java. Возможности так же безграничны, как консоль браузера, но с безопасностью и производительностью серверного процесса Java.
 
 Есть вопросы или возникли проблемы? Оставьте комментарий, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

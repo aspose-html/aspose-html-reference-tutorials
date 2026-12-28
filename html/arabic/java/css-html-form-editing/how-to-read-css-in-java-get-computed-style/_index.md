@@ -22,10 +22,6 @@ title: كيفية قراءة CSS في جافا – الحصول على النم�
 url: /ar/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة CSS في جافا – الحصول على النمط المحسوب
 
 هل تساءلت يومًا **how to read CSS** من ملف HTML أثناء كتابة كود جافا؟ لست وحدك—العديد من المطورين يواجهون هذه العقبة عندما يحتاجون إلى منطق واعٍ بالأنماط أو توليد تقارير تعكس مظهر الصفحة. الخبر السار هو أنه باستخدام بعض واجهات برمجة التطبيقات الحديثة يمكنك استخراج القيم المحسوبة الدقيقة التي تحتاجها، مثل لون خلفية عنصر div، دون الحاجة إلى تحليل أوراق الأنماط الخام بنفسك.
@@ -188,8 +184,3 @@ public class CssReader {
 ```
 
 **الناتج المتوقع** (بافتراض أن `sample.html` يحتوي على `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

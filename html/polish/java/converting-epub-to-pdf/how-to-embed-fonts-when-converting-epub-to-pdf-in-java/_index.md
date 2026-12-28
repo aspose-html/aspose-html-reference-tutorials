@@ -22,10 +22,6 @@ title: Ustaw rozmiar strony PDF i osadź czcionki przy konwersji EPUB na PDF w J
 url: /pl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw rozmiar strony PDF i osadź czcionki przy konwersji EPUB do PDF w Javie
 
 Jeśli potrzebujesz **ustawić rozmiar strony PDF** podczas **konwersji EPUB do PDF** i zapewnić, że powstały dokument wygląda dokładnie tak jak źródło, jesteś we właściwym miejscu. W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do produkcji przykład w Javie, który pokazuje, jak **osadzić czcionki w PDF**, wybrać **niestandardowy rozmiar strony PDF** i uruchomić konwersję przy użyciu Aspose.HTML. Po zakończeniu będziesz mieć gotowy do uruchomienia program, który za każdym razem generuje wierny PDF.
@@ -217,10 +213,3 @@ Miłego kodowania i niech Twoje PDF-y zawsze wyglądają dokładnie tak, jak zam
 **Ostatnia aktualizacja:** 2026-04-12  
 **Testowano z:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

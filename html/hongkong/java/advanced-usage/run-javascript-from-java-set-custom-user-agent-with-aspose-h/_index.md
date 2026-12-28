@@ -20,10 +20,6 @@ title: 在 Java 中執行 JavaScript – 使用 Aspose.HTML 設定自訂 User-Ag
 url: /zh-hant/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Java 執行 JavaScript – 使用 Aspose.HTML 設定自訂 User-Agent
 
 是否曾需要 **從 Java 執行 JavaScript** 同時偽裝成真實瀏覽器？也許你在爬取會阻擋未知代理的網站，或只是想在不開啟 Chrome 的情況下測試腳本。在本教學中，我們會完整示範如何做到這點，並且說明 **如何設定 user-agent**，讓遠端伺服器以為你是一般的桌面瀏覽器。
@@ -254,8 +250,3 @@ public class JsEngineFullDemo {
 ## ## 結論
 
 我們已完整示範一個可執行的範例，說明如何 **從 Java 執行 JavaScript**、設定自訂 user‑agent，並完整 **設定視窗參數** 以 **模擬瀏覽器 java** 行為。此方法相當輕量化
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

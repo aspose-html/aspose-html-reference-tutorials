@@ -39,10 +39,6 @@ url: /fr/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML vers Image : Convertir HTML en PNG avec Aspose.HTML
 
 Dans les services web Java modernes, la conversion **java html to image** est souvent nécessaire—que vous créiez des générateurs de vignettes, archiviez des pages web ou produisiez des graphiques prêts pour les e‑mails. Aspose.HTML for Java fournit un moteur pure‑Java à haute fidélité qui vous permet de rendre n’importe quel document HTML et de l’exporter directement en image PNG sans navigateur. Dans ce tutoriel, vous verrez exactement comment réaliser la conversion, quelles options ajuster et comment éviter les pièges courants.
@@ -162,15 +158,8 @@ Ce guide a démontré un flux complet **java html to image** à l’aide d’Asp
 **Testé avec :** Aspose.HTML for Java 24.12  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [HTML vers Image Java – Convertir HTML en TIFF avec Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convertir Html en Webp Guide complet Java avec Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Conversion de HTML vers divers formats d’image](/html/java/converting-html-to-various-image-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

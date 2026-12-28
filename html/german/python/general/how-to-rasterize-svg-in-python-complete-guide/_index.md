@@ -62,10 +62,6 @@ title: Wie man SVG in Python rasterisiert – Vollständiger Leitfaden
 url: /de/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG in Python rasterisiert – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt **wie man SVG in Python rasterisiert**, wenn Sie ein Bitmap für ein Web‑Thumbnail oder ein druckbares Bild benötigen? Sie sind nicht allein. In diesem Tutorial führen wir Sie durch das Laden einer SVG, das Ändern ihrer Abmessungen und das Exportieren als PNG – alles mit nur wenigen Codezeilen.
@@ -269,8 +265,3 @@ Wenn Sie auf Probleme gestoßen sind oder Ideen für Erweiterungen haben, hinter
 - [Wie man SVG in ein Bild mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG‑Dokument in .NET mit Aspose.HTML als PNG rendern](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [SVG in PDF in .NET mit Aspose.HTML konvertieren](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

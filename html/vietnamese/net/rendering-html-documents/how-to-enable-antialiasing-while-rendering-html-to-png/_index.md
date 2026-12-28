@@ -51,10 +51,6 @@ title: Cách bật khử răng cưa khi render HTML sang PNG
 url: /vi/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật khử răng cưa (antialiasing) khi render HTML sang PNG
 
 Nếu bạn cần **cách bật khử răng cưa** khi chuyển đổi các trang web sang tệp bitmap, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Khi kết thúc tutorial, bạn sẽ có thể **render HTML sang PNG**, áp dụng kiểu chữ in đậm‑và‑nghiêng, và tạo ra một hình ảnh chất lượng cao từ bất kỳ tài liệu HTML nào.
@@ -236,8 +232,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

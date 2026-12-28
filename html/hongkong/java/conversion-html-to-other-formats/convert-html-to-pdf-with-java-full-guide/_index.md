@@ -22,10 +22,6 @@ title: 使用 Java 將 HTML 轉換為 PDF – 完整指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 轉換 HTML 為 PDF – 完整指南
 
 需要使用 **Java** **將 HTML 轉換為 PDF** 嗎？您來對地方了。在本教學中，我們將示範如何使用 Aspose.HTML 函式庫將 HTML 轉換為 PDF，並且會說明如何 **啟用 JavaScript PDF**、產生 **高解析度 PDF**、**調整 PDF DPI**，以及套用 **統一頁邊距**——全部在一個簡單可執行的範例中完成。
@@ -190,8 +186,3 @@ Aspose.HTML 會根據來源檔案的位置解析相對 URL。請確保 HTML 與�
 接下來可以做什麼？嘗試將 DPI 調整為 600 以達到印刷店品質，實驗橫向版面，或使用 Aspose 的 `PdfDocument` 類別將多個 HTML 檔案串接成單一 PDF。此函式庫足夠彈性，支援批次處理、加浮水印，甚至數位簽章。
 
 如果遇到問題，請再次確認 Aspose.HTML JAR 與您的 JDK 版本相符，且 HTML 檔案及其資源可被存取。祝開發愉快，願您的 PDF 總是如您所想般完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

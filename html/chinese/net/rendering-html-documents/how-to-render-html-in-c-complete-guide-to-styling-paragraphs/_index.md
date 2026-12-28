@@ -20,10 +20,6 @@ title: 如何在 C# 中渲染 HTML – 完整的段落样式指南
 url: /zh/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中渲染 HTML – 完整的段落样式指南
 
 Ever wondered **how to render html** directly from C# without firing up a browser? Maybe you need a thumbnail of a report, or you want to generate an image for an email attachment. In short, you need a reliable way to turn markup into a bitmap. The good news? Aspose.HTML makes it as easy as pie, and you can also **how to style paragraph** elements, **set font size**, **set font weight**, and **set font style** while you’re at it.
@@ -206,8 +202,3 @@ Next up, you might explore:
 - 添加背景图像或渐变以获得更丰富的视觉效果
 
 Feel free to experiment—change the colors, swap the font, or adjust the canvas size. The API is flexible enough for quick prototypes and production‑grade solutions alike. Happy coding, and may your rendered HTML always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

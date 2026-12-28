@@ -27,10 +27,6 @@ title: Vytvořte tučný kurzívní font v C# – kompletní průvodce
 url: /cs/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření tučného kurzívy písma v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit tučný kurzívu písmo** v projektu C# pro webové vykreslování, ale nebyli jste si jisti, kterou API zavolat? Nejste jediní — mnoho vývojářů narazí na tento problém, když poprvé pracují s Aspose.Html. Dobrou zprávou je, že **vytvořit tučný kurzívu písmo** můžete během dvou řádků kódu a zároveň se naučíte, jak **aplikovat více stylů písma** a **nastavit rodinu velikosti písma**.
@@ -175,7 +171,6 @@ Neváhejte upravit příklad, vložit jej do většího pipeline pro generován�
 
 ![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -183,8 +178,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak programově kombinovat fonty v C# – Průvodce krok za krokem](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Vytvořit PDF z HTML – Nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Jak vložit font při konverzi EPUB do PDF v Javě](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

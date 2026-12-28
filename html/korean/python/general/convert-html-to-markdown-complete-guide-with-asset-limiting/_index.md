@@ -51,10 +51,6 @@ title: HTML을 Markdown으로 변환 – 자산 제한을 포함한 완전 가�
 url: /ko/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – 에셋 제한이 포함된 완전 가이드
 
 이미지, 스크립트, 혹은 깊게 중첩된 에셋 때문에 **HTML을 Markdown으로 변환**해야 할 때 어려움을 겪은 적 있나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 파이프라인, 혹은 빠른 콘텐츠 마이그레이션 등 많은 프로젝트에서 풍부한 HTML을 깔끔한 Markdown으로 만드는 일은 일상적인 고충입니다.  
@@ -295,8 +291,3 @@ Python의 `os.path` 모듈이 이를 추상화합니다. 하드코딩된 문자�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

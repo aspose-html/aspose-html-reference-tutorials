@@ -22,10 +22,6 @@ title: Skapa PDF från HTML i C# – Bädda in teckensnitt & konvertera till PDF
 url: /sv/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML i C# – Bädda in teckensnitt & konvertera till PDF
 
 Har du någonsin behövt **create PDF from HTML** men varit osäker på hur du behåller dina anpassade teckensnitt skarpa? Du är inte ensam—många utvecklare stöter på detta problem när de flyttar webbinnehåll till ett utskrivbart format. Den goda nyheten är att Aspose.HTML gör det enkelt: du kan bädda in ett web‑font, konvertera HTML till PDF och till och med **save HTML as PDF** med bara några rader C#.
@@ -235,8 +231,3 @@ Vad blir nästa steg? Prova att byta teckensnitt, lägga till bilder eller gener
 Om du stöter på problem, dubbelkolla teckensnittssökvägen och se till att din NuGet‑paketversion matchar den .NET‑runtime du riktar dig mot. Lycka till med kodningen, och njut av att förvandla HTML till vackra PDF‑filer!  
 
 <img src="assets/create-pdf-from-html-diagram.png" alt="Skapa PDF från HTML-exempel med inbäddat teckensnitt">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

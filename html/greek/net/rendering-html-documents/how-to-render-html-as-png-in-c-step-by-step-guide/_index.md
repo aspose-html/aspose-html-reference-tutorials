@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε HTML ως PNG σε C# – Οδηγός β�
 url: /el/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε HTML ως PNG σε C# – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** απευθείας σε αρχείο PNG χωρίς να χρησιμοποιήσετε πρόγραμμα περιήγησης; Ίσως χρειάζεστε να ενσωματώσετε μια μικρή εικόνα μιας ιστοσελίδας σε ένα email, ή να δημιουργείτε μια υπηρεσία μικρογραφιών για ένα CMS. Σε κάθε περίπτωση, το πρόβλημα συνοψίζεται στο να μετατρέψετε markup σε bitmap που μπορείτε να αποθηκεύσετε ή να σερβίρετε.  
@@ -217,8 +213,3 @@ class Program
 ---
 
 ![Παράδειγμα απόδοσης HTML ως PNG](https://example.com/placeholder.png "Πώς να αποδώσετε HTML ως PNG – δείγμα εξόδου")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

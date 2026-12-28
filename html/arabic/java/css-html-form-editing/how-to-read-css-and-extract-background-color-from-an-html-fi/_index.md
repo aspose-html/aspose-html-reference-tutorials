@@ -46,10 +46,6 @@ title: كيفية قراءة CSS واستخراج لون الخلفية من م�
 url: /ar/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة CSS واستخراج لون الخلفية من ملف HTML في جافا
 
 إذا كنت بحاجة إلى **كيفية قراءة css** من مستند HTML ثابت، فإن هذا الدليل يقدم لك حلاً كاملاً وقابلاً للتنفيذ. ستتعلم كيفية **تحليل ملف html**، تحديد عنصر بواسطة معرّفه (ID)، استرجاع النمط المحسوب، و**استخراج لون الخلفية** دون مغادرة شفرة جافا الخاصة بك.
@@ -255,8 +251,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## الخطوة 4: تجميع كل شيء – مثال كامل قابل للتنفيذ
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -264,8 +258,3 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 - [كيفية الحصول على خاصية CSS في جافا – قراءة لون خلفية العنصر](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [كيفية استخدام getcomputedstyle في جافا – استخراج لون الخلفية وخصائص CSS أخرى](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [كيفية قراءة CSS في جافا – استخراج الأنماط المحسوبة خطوة بخطوة](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara menyematkan font saat mengonversi EPUB ke PDF – Panduan Java
 url: /id/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font saat mengonversi EPUB ke PDF – Panduan Java
 
 Pernah bertanya‑tanya **cara menyematkan font** ketika Anda perlu mengubah file EPUB menjadi PDF yang rapi? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika PDF yang dihasilkan terlihat seperti kumpulan font sistem default alih‑alih tipografi indah dari e‑book asli.  
@@ -202,8 +198,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 - Bereksperimen dengan nilai margin berbeda untuk menyesuaikan ukuran halaman tertentu (`set pdf margins` per printer target).  
 
 Silakan ubah kode, coba font lain, atau gabungkan ini dengan fitur Aspose lainnya seperti enkripsi PDF. Selamat coding, dan semoga PDF Anda selalu memiliki tipografi yang sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

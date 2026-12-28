@@ -57,10 +57,6 @@ title: Cara Mengonversi HTML ke PDF dengan Python – Panduan Langkah demi Langk
 url: /id/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi HTML ke PDF di Python – Tutorial Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara mengonversi html ke pdf** tanpa harus berurusan dengan puluhan alat baris perintah? Anda tidak sendirian. Baik Anda sedang membangun mesin pelaporan, mengotomatisasi faktur, atau hanya membutuhkan snapshot PDF rapi dari sebuah halaman web, mengubah HTML menjadi PDF dengan Python bisa terasa seperti mencari jarum dalam tumpukan jerami.
@@ -268,17 +264,10 @@ Siap untuk tantangan berikutnya? Coba **generate pdf from html python** dengan d
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda harapkan!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

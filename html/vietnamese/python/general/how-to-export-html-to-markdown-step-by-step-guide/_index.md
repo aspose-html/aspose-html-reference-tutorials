@@ -66,10 +66,6 @@ title: Cách xuất HTML sang Markdown – Hướng dẫn từng bước
 url: /vi/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất HTML ra Markdown – Hướng Dẫn Python Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xuất html** thành một tệp Markdown sạch sẽ, dễ đọc chưa? Có thể bạn có một trang web cũ đầy các thẻ `<a>` và các khối đoạn văn, và bạn cần chuyển nội dung đó sang một trình tạo trang tĩnh. Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải khó khăn này khi di chuyển nội dung.
@@ -263,8 +259,3 @@ Chúc lập trình vui vẻ, và hy vọng Markdown của bạn luôn sạch s�
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose HTML Python：在限制资源的情况下加载 HTML 文档
 url: /zh/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python：在限制资源的情况下加载 HTML 文档
 
 如果您需要 **使用 Aspose HTML Python 加载 HTML 文档**，本指南提供一个完整、可直接运行的解决方案。您将看到如何配置库，使嵌套资源在达到指定深度后停止，这 **可防止页面重复引用自身导致的无限递归**。
@@ -172,8 +168,3 @@ Number of processed resources: 4
 - [从文件加载 HTML 文档（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [从 URL 加载 HTML 文档（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [从流加载 HTML 文档（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 将HTML保存为PDF – 使用固定线程池的并行批量转换（Java
 url: /zh/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 保存为 PDF – 使用固定线程池的并行批量转换（Java）
 
 是否曾经想要 **save html as pdf**，却发现单线程方式慢得令人抓狂？你并不孤单——开发者在一次又一次地转换数十个页面时常常卡在瓶颈。好消息是，你可以 **convert html to pdf** 并行执行，让 CPU 完全发挥威力，同时你可以悠闲地喝咖啡。
@@ -217,8 +213,3 @@ public class ParallelConversionDemo {
 下一步可以尝试使用目录扫描（`Files.list(Paths.get("YOUR_DIRECTORY"))`）实现自动发现，或使用 `PdfSaveOptions` 调整压缩和元数据。也可以把这段逻辑封装进 Spring Boot REST 接口，打造按需的 HTML‑to‑PDF 服务。
 
 随意修改代码、添加日志，或替换 Aspose.HTML 为其他库——核心思路不变：获取可复用的文档、并行执行转换、并在结束时清理执行器。祝编码愉快，享受提速带来的快感！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

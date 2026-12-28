@@ -23,10 +23,6 @@ title: كيفية ضغط HTML في C# – دليل كامل
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تضغط ملفات HTML في C# – دليل شامل
 
 هل تساءلت يومًا **كيف تضغط ملفات html** مباشرةً من تطبيق .NET الخاص بك دون الحاجة إلى سحب الملفات إلى القرص أولاً؟ ربما تكون قد بنيت أداة تقارير ويب تُنتج مجموعة من صفحات HTML وCSS وصور، وتحتاج إلى حزمة مرتبة لإرسالها إلى العميل. الخبر السار هو أنه يمكنك القيام بذلك ببضع أسطر من كود C#، دون الحاجة إلى أدوات سطر أوامر خارجية.
@@ -241,8 +237,3 @@ class Program
 2. **تقديم ZIP عبر HTTP:** استبدل `FileStream` بـ `MemoryStream`، ثم اكتب `memoryStream.ToArray()` إلى `FileResult` في ASP.NET Core مع نوع المحتوى `application/zip`.
 
 3. **إضافة ملف بيان (manifest):** قبل إغلاق الأرشيف، أنشئ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

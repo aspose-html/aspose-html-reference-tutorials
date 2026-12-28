@@ -43,10 +43,6 @@ title: जावा में HTML को PDF में बदलें – प�
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को PDF में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको Java में **HTML को PDF में बदलने** की जरूरत है? HTML को PDF में बदलना एक सामान्य आवश्यकता है जब आप वेब सामग्री से सीधे प्रिंटेबल इनवॉइस, रिपोर्ट या ई‑बुक बनाना चाहते हैं। इस ट्यूटोरियल में हम एक वास्तविक उदाहरण के माध्यम से चलेंगे जो न केवल **HTML फ़ाइल से PDF जनरेट करने** को दिखाता है बल्कि Aspose.HTML लाइब्रेरी का उपयोग करके **Java में HTML को PDF में कैसे बदलें** के सवाल का भी उत्तर देता है।
@@ -232,8 +228,3 @@ Aspose.HTML स्वचालित रूप से `pageNumber` और `total
 - [Java में HTML को PDF में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
 - [Java में HTML को PDF में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

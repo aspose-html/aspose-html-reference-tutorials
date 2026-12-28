@@ -9,12 +9,6 @@ url: /fr/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier l'arborescence d'un document HTML avec Aspose.HTML pour Java
 
 ## Introduction
@@ -184,10 +178,3 @@ R : Java 11 ou plus récent offre le runtime le plus stable pour Aspose.HTML
 **Dernière mise à jour :** 2026-02-12  
 **Testé avec :** Aspose.HTML for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

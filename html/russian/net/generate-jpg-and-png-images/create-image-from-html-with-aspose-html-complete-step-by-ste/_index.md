@@ -24,10 +24,6 @@ title: Создание изображения из HTML с помощью Aspos
 url: /ru/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения из HTML с Aspose.HTML – Полное пошаговое руководство
 
 Когда‑то вам нужно **создать изображение из HTML**, но вы не знаете, какая библиотека может сделать это без движка браузера? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда хотят вставить небольшую снимок веб‑страницы в PDF‑отчёт, письмо или настольный виджет.  
@@ -268,8 +264,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![Скриншот сгенерированного StyledSpan.png, показывающий полужирный‑курсивный текст](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

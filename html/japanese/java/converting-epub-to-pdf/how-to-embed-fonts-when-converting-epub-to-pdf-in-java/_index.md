@@ -20,10 +20,6 @@ title: JavaでEPUBからPDFへの変換時にPDFページサイズを設定し�
 url: /ja/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでEPUBをPDFに変換する際のPDFページサイズ設定とフォント埋め込み
 
 PDFページサイズを **set PDF page size** しながら **convert EPUB to PDF** し、生成されたドキュメントが元のソースとまったく同じに見えることを保証したい場合、ここが適切な場所です。このチュートリアルでは、**embed fonts pdf** の方法、**custom pdf page size** の選択方法、そして Aspose.HTML を使用した変換の実行方法を示す、完全な本番対応の Java サンプルを順に解説します。最後まで実行すれば、毎回忠実な PDF を生成する実行可能なプログラムが手に入ります。
@@ -217,10 +213,3 @@ A: 無料評価ライセンスはテストに使用できますが、透かし�
 **最終更新日:** 2026-04-12  
 **テスト環境:** Aspose.HTML for Java 23.10  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

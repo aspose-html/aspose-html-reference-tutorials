@@ -15,10 +15,6 @@ url: /hu/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső HTML lekérése és betöltési események kezelése az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -126,10 +122,3 @@ A: Ideiglenes licencet kérhetsz a [Aspose ideiglenes licenc oldalán](https://p
 **Utolsó frissítés:** 2026-04-23  
 **Tesztelve:** Aspose.HTML for Java 24.11  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

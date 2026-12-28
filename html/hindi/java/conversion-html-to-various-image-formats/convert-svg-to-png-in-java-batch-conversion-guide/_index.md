@@ -24,10 +24,6 @@ title: जावा में SVG को PNG में बदलें – ब�
 url: /hi/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में SVG को PNG में बदलें – बैच रूपांतरण गाइड
 
 क्या आपको **SVG को PNG में बदलने** की ज़रूरत पड़ी है लेकिन एक साथ दर्जनों फ़ाइलों को संभालने का तरीका नहीं पता चला? आप अकेले नहीं हैं। कई डेवलपर्स उसी समस्या का सामना करते हैं जब उनके पास वेक्टर आइकनों से भरा फ़ोल्डर होता है और वे मैन्युअल रूप से प्रत्येक फ़ाइल खोलें बिना स्पष्ट रास्टर इमेज चाहते हैं।  
@@ -233,8 +229,3 @@ public class BatchSvgToImage {
 - **रूपांतरण को Spring Boot REST सर्विस में एम्बेड करना** ताकि अन्य एप्लिकेशन ऑन‑द‑फ़्लाई PNG अनुरोध कर सकें।  
 - **PNG आउटपुट साइज को ऑप्टिमाइज़ करना** `PngOptions` का उपयोग करके कॉम्प्रेशन लेवल को ट्यून करना—वेब पर एसेट्स शिप करने के समय उपयोगी।  
 - **Maven या Gradle प्लगइन्स के साथ इमेज एसेट पाइपलाइन को ऑटोमेट करना** जो
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

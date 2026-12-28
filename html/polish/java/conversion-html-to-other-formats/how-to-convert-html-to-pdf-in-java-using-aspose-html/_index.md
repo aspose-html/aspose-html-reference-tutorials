@@ -62,10 +62,6 @@ title: Jak przekonwertować HTML na PDF w Javie przy użyciu Aspose.HTML
 url: /pl/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować HTML na PDF w Javie przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **how to convert html to pdf** w aplikacji Java, ten przewodnik zapewnia zwięzłe, kompleksowe rozwiązanie. Zobaczysz, jak utworzyć PDF z pliku HTML, ustawić opcje konwersji i obsłużyć lokalne pliki HTML bez usług zewnętrznych.
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML na PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
 - [Konwertuj HTML na PDF w Javie – Kompletny przewodnik z osadzaniem czcionek](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Jak konwertować HTML na PDF w Javie – Ustaw marginesy strony przy użyciu Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

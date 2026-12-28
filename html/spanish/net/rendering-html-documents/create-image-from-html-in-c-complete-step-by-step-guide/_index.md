@@ -23,10 +23,6 @@ title: Crear imagen a partir de HTML en C# – Guía completa paso a paso
 url: /es/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen a partir de HTML en C# – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **crear imagen a partir de HTML** pero no estabas seguro de qué biblioteca elegir? No estás solo. Muchos desarrolladores se topan con el mismo obstáculo cuando quieren convertir un informe con estilo web en un PNG para adjuntos de correo electrónico o miniaturas.  
@@ -226,8 +222,3 @@ HTML rendered and saved to memory stream.
 Ahora sabes **cómo crear imagen a partir de HTML** en C# usando Aspose.HTML, cómo **renderizar HTML a imagen**, **convertir HTML a PNG**, y la forma correcta de **escribir el stream a archivo** sin escrituras intermedias en disco. El enfoque es limpio, totalmente gestionado y funciona en todas las plataformas.  
 
 Pruébalo, ajusta las dimensiones, prueba con JPEG o integra el código en un servicio web – las posibilidades son infinitas. Si encuentras algún problema, deja un comentario; ¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

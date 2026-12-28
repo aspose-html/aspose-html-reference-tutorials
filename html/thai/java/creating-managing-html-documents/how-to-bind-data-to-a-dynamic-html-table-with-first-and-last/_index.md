@@ -33,10 +33,6 @@ title: วิธีผูกข้อมูลกับตาราง HTML แ�
 url: /th/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีผูกข้อมูลกับตาราง HTML แบบไดนามิกที่มีคอลัมน์ชื่อและนามสกุล
 
 หากคุณต้องการ **how to bind data** ลงในตารางที่ขยายตัวตามแต่ละบันทึก คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วน คุณจะได้เห็นวิธีสร้างตาราง HTML แบบไดนามิก, เติมแถวในตาราง, และแสดงชื่อและนามสกุลของแต่ละบุคคลโดยไม่ต้องเขียนโค้ดซ้ำซ้อน
@@ -315,8 +311,3 @@ if (items.length === 0) {
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

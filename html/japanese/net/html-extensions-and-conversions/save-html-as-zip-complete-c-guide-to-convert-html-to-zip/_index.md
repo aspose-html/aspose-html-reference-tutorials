@@ -20,10 +20,6 @@ title: HTMLをZIPとして保存 – HTMLをZIPに変換する完全なC#ガイ�
 url: /ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP として保存 – HTML を ZIP に変換する完全 C# ガイド
 
 Ever needed to **save HTML as ZIP** but weren’t sure which API calls to chain together? You’re not alone. Many developers hit a wall when they want to bundle an HTML page together with its CSS, images, and fonts into a single archive—especially when they want the whole thing to stay in memory until they decide what to do with it.  
@@ -321,8 +317,3 @@ Got more questions about custom resource handling or other Aspose.HTML features?
 カスタム リソース ハンドリングや他の Aspose.HTML 機能についてさらに質問がありますか？下のコメント欄に書き込んでください。コーディングを楽しんで！  
 
 ![HTML ソースからメモリ内 ZIP アーカイブへのフローを示す図](placeholder.png "HTML を ZIP として保存 の例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

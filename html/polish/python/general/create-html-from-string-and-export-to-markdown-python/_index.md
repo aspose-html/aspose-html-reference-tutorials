@@ -56,10 +56,6 @@ title: Utwórz HTML z ciągu znaków i wyeksportuj do Markdown (Python)
 url: /pl/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz HTML ze stringa i wyeksportuj do Markdown (Python)
 
 Jeśli potrzebujesz **utworzyć HTML ze stringa** i następnie **przekształcić HTML do Markdown**, ten przewodnik przeprowadzi Cię przez cały proces. Dowiesz się, jak wyeksportować HTML do Markdown, kontrolując, które funkcje — takie jak linki i akapity — zostaną uwzględnione.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

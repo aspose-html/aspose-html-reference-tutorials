@@ -10,10 +10,6 @@ url: /id/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Timeout – Mengelola Timeout Jaringan di Aspose.HTML untuk Java
 
 ## Introduction
@@ -130,10 +126,3 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini mengetahui **cara mengatur
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.HTML for Java 23.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

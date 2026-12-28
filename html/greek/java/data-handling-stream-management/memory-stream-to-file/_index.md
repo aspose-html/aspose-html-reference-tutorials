@@ -65,10 +65,6 @@ url: /el/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε JPEG και αποθήκευση ροής μνήμης σε αρχείο χρησιμοποιώντας το Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -178,18 +174,11 @@ A: Κατεβάστε μια δοκιμαστική έκδοση από την [
 **Tested With:** Aspose.HTML 23.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Διαχείριση Δεδομένων και Ροών στην Aspose.HTML για Java](/html/java/data-handling-stream-management/)
 - [Μετατροπή HTML σε PNG με Aspose.HTML Message Handlers σε Java](/html/java/configuring-environment/use-message-handlers/)
 - [Αποθήκευση HTML Εγγράφου σε Αρχείο στην Aspose.HTML για Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

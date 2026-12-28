@@ -49,10 +49,6 @@ title: Chuyển đổi HTML sang hình ảnh trong C# – Hướng dẫn từng 
 url: /vi/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang hình ảnh trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang hình ảnh** nhưng không chắc thư viện nào sẽ cho kết quả pixel‑perfect? Bạn không phải là người duy nhất. Dù bạn đang xây dựng dịch vụ tạo thumbnail, lưu trữ một trang web, hay tạo preview cho mạng xã hội, việc biến một trang web sống thành PNG là một thủ thuật hữu ích trong bộ công cụ của bạn.
@@ -289,14 +285,8 @@ Nếu gặp khó khăn hoặc có trường hợp sử dụng thú vị muốn c
 
 ![chuyển đổi html sang hình ảnh ví dụ đầu ra](https://example.com/placeholder-output.png "convert html to image example output")
 
-
 ## Các tutorial liên quan
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

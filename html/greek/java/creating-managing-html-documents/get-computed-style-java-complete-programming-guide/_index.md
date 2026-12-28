@@ -43,10 +43,6 @@ title: Απόκτηση Υπολογιζόμενου Στυλ Java – Πλήρ�
 url: /el/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση Υπολογισμένου Στυλ Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **get computed style java** για ένα συγκεκριμένο στοιχείο όταν αναλύετε HTML σε μια εφαρμογή Java; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ακριβές εμπόδιο όταν προσπαθούν να διαβάσουν τις τελικές τιμές CSS που θα εφαρμόσει το πρόγραμμα περιήγησης. Σε αυτό το tutorial θα περάσουμε από τη φόρτωση ενός HTML εγγράφου java, την ανάκτηση ενός στοιχείου με id java, και τελικά την εξαγωγή του υπολογισμένου background‑color χρησιμοποιώντας το Aspose.HTML. Στο τέλος θα έχετε ένα έτοιμο προς εκτέλεση πρόγραμμα και μια σαφή κατανόηση του γιατί κάθε βήμα είναι σημαντικό.
@@ -229,8 +225,3 @@ public class ComputedStyleExample {
 - [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Αποθήκευση Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: добавить дочерний элемент в body в Java — П�
 url: /ru/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление дочернего элемента в body в Java – Полное руководство по Aspose.HTML
 
 Когда‑то вам нужно было **добавить дочерний элемент в body** HTML‑файла, работая на Java, но вы не знали, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с той же проблемой, когда хотят **добавить абзац в html** «на лету», особенно при работе с шаблонами писем или динамическими веб‑страницами.
@@ -188,8 +184,3 @@ Aspose.HTML также предоставляет потоковые API (`HtmlD
 Если вы прошли всё до конца, у вас теперь прочная база для динамической генерации HTML в Java. Не стесняйтесь модифицировать пример, комбинировать его с другими библиотеками или интегрировать в более крупный веб‑сервис. Возможности безграничны.
 
 Счастливого кодинга, и пусть ваши манипуляции с DOM всегда проходят гладко!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

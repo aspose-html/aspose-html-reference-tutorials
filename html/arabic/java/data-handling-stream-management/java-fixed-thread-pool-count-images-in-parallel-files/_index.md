@@ -22,10 +22,6 @@ title: 'مجموعة الخيوط الثابتة في Java: عدّ الصور ف
 url: /ar/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – دليل عدّ الصور المتوازي
 
 هل تساءلت يومًا كيف يمكنك **java fixed thread pool** عبر عشرات ملفات HTML والحصول على عدد سريع للصور؟ ربما نظرت إلى دليل من الصفحات، وفكرت “أحتاج إلى معرفة عدد وسوم `<img>` في كل ملف”، ثم أدركت أن حلقة أحادية الخيط ستستغرق إلى الأبد.  
@@ -249,8 +245,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 جرّبه، عدّل عدد الخيوط، وربما أضف تصدير CSV للنتائج. السماء هي الحد عندما تجمع بين أساسيات التزامن الصلبة ومكتبة مفيدة مثل Aspose.HTML. Happy coding!  
 
 ![java fixed thread pool diagram](image.png){alt="مخطط java fixed thread pool"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

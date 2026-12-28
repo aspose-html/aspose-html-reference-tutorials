@@ -74,10 +74,6 @@ title: 在 Java 中從 Markdown 建立 PDF – 簡易單行程式指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-simple-one-liner-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 Markdown 建立 PDF – 簡易單行指南
 
 有沒有想過如何 **從 Markdown 建立 PDF**，卻不必與數十個函式庫糾纏？你並不孤單。許多開發者需要將他們的 `.md` 記錄轉換成精美的 PDF，用於報告、文件或電子書，且希望只需一行 Java 程式碼即可完成。
@@ -275,10 +271,3 @@ A: 可以。於轉換前使用 `pdfOptions.setDefaultFont("Arial")`，並透過 
 - [Markdown 轉 HTML Java - 使用 Aspose.HTML](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [如何將 HTML 轉換為 PDF Java – 使用 Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [將 HTML 轉換為 PDF Java – 在 Aspose.HTML 中設定環境](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

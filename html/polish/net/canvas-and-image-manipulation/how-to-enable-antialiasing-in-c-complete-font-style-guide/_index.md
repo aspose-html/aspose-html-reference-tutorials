@@ -22,10 +22,6 @@ title: Jak włączyć antyaliasing w C# – Kompletny przewodnik po stylach czci
 url: /pl/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak włączyć antyaliasing w C# – Kompletny przewodnik po stylach czcionek
 
 Zastanawiałeś się kiedyś **jak włączyć antyaliasing** przy rysowaniu tekstu w aplikacji .NET? Nie jesteś jedyny. Większość programistów napotyka problem, gdy ich interfejs wygląda na ząbkowany na ekranach wysokiej rozdzielczości (high‑DPI), a rozwiązanie często ukryte jest za kilkoma przełącznikami właściwości. W tym samouczku przeprowadzimy Cię krok po kroku przez dokładne instrukcje włączenia antyaliasingu, **jak zastosować pogrubienie**, a nawet **jak używać hintingu**, aby wyświetlacze o niskiej rozdzielczości wyglądały ostro. Po zakończeniu będziesz w stanie **ustawiać styl czcionki programowo** i łączyć **wiele stylów czcionki** bez problemu.
@@ -251,8 +247,3 @@ Co dalej? Możesz chcieć:
 - Dodać **interfejs sterowany przez użytkownika** (checkboxy dla antyaliasingu/hintingu), aby zobaczyć wpływ w czasie rzeczywistym.
 
 Śmiało modyfikuj klasę `TextOptions`, wymieniaj czcionki lub integruj tę logikę w aplikacji WPF lub WinUI. Zasady pozostają takie same: set the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 Aspose.HTML 将 HTML 转换为 PDF – 步骤指南
 url: /zh/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PDF – 完整的 Aspose.HTML 教程
 
 是否曾经需要**从 HTML 创建 PDF**，但不确定哪个库能让您对字体、页面大小和样式进行细粒度控制？您并不孤单。在本指南中，我们将通过一个真实案例演示如何使用 Aspose.HTML for .NET 库**将 HTML 转换为 PDF**，并展示如何**设置 PDF 页面大小**以及**向 head 添加样式**以使用自定义字体。
@@ -211,8 +207,3 @@ class Program
 祝编码愉快，愿您的 PDF 始终如您所愿！
 
 ![Create PDF from HTML example](/images/create-pdf-from-html.png "Screenshot showing the generated PDF – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

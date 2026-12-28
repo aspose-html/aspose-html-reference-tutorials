@@ -25,10 +25,6 @@ title: Δημιουργία αρχείου MHTML από HTML – Πλήρης ο
 url: /el/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου MHTML από HTML – Πλήρης Οδηγός Java
 
 Κάποτε χρειάστηκε να **δημιουργήσετε αρχείο MHTML** από μια τοπική ιστοσελίδα αλλά δεν ήσασταν σίγουροι ποιο API να καλέσετε; Δεν είστε μόνοι. Σε πολλά εταιρικά intranet, η αρχειοθέτηση μιας σελίδας ως ένα ενιαίο, αυτό‑συμπεριλαμβανόμενο αρχείο είναι απαραίτητη, και ο πιο εύκολος τρόπος είναι να **μετατρέψετε HTML σε MHTML** προγραμματιστικά.
@@ -246,8 +242,3 @@ A: Η βιβλιοθήκη διαχειρίζεται αρχεία μέχρι μ
 Τώρα έχετε ένα σταθερό, έτοιμο για παραγωγή μοτίβο για **δημιουργία αρχείου MHTML** από οποιαδήποτε πηγή HTML χρησιμοποιώντας Java. Τα βήματα—φόρτωση, ρύθμιση, αποθήκευση και επαλήθευση—καλύπτουν ολόκληρο τον κύκλο ζωής, και ο κώδικας λειτουργεί και για τις επεκτάσεις `.mhtml` και `.mht`, ικανοποιώντας τα σενάρια **convert html to mhtml**, **save html as mhtml**, και **export html to mht**.
 
 Στη συνέχεια, ίσως
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

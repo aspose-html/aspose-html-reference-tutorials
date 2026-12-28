@@ -22,10 +22,6 @@ title: HTML を ZIP に保存し、HTML を PNG にレンダリングする – 
 url: /ja/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP に保存し、HTML を PNG にレンダリング – 完全 C# ガイド
 
 HTML を **ZIP に保存** したいけれど、プロセスを完全にインメモリで完結させ、きれいなアーカイブにしたいと悩んだことはありませんか？同じ壁にぶつかる開発者は多いです。  
@@ -261,8 +257,3 @@ All operations completed. Verify the ZIP and PNG files.
 | **Can I add multiple HTML files to the same ZIP?** | もちろんです。追加の `HTMLDocument` インスタンスを作成し、各々に対して `Save(zipHandler)` を呼び出すだけです。呼び出しごとに元のファイル名で新しいエントリが作成されます。 |
 | **What if my HTML references external images?** | 画像は相対パスで参照できるようにし、ZIP に追加するか、Base64 データ URI として埋め込んでください。 |
 | **Is the `Font` class cross‑platform?** | |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

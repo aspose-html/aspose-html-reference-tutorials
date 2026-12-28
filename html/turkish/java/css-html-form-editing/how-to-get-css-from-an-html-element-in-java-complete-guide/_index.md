@@ -47,10 +47,6 @@ title: Java'da Bir HTML Öğesinden CSS Nasıl Alınır – Tam Kılavuz
 url: /tr/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Bir HTML Elemanından CSS Nasıl Alınır – Tam Kılavuz
 
 HTML bir elemandan CSS almak, stil bilgilerini programatik olarak incelemesi gereken birçok Java geliştiricisinin karşılaştığı bir sorudur. Bu öğreticide, **CSS nasıl alınır** sorusunu bir tarayıcı açmadan gösteren somut bir örnek üzerinden adım adım ilerleyeceğiz ve sonucun doğrudan konsola yazdırıldığını göreceksiniz.
@@ -199,8 +195,6 @@ Ağır iş, bir render motorundan *hesaplanmış* değeri istemekle gerçekleşi
 
 Her şeyi bir araya getirdiğimizde, işte tamamen çalıştırılabilir program. İçeriği `CssInspector.java` adlı bir dosyaya yapıştırın, `jsoup` bağımlılığını ekleyin ve JavaFX’in modül yolunda olduğundan emin olun (ya da onu içinde barındıran bir JDK kullanın).
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini hâkim olabilecek ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebileceksiniz.
@@ -208,8 +202,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengk
 url: /id/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF
 
 Pernahkah Anda perlu **create HTML document** secara cepat dan mengubahnya menjadi PDF tanpa meninggalkan kode C# Anda? Mungkin Anda sedang membangun mesin pelaporan, generator faktur, atau sekadar preview cepat untuk pengguna. Kabar baiknya, Anda dapat melakukannya dalam beberapa baris kode menggunakan Aspose.HTML, dan Anda akan mendapatkan kontrol penuh atas font family, font size, bahkan gaya bold‑italic.
@@ -188,8 +184,3 @@ Kami telah membahas cara **create HTML document** di C#, **set font family**, **
 - Jelajahi kepatuhan PDF/A jika Anda memerlukan dokumen tingkat arsip.  
 
 Silakan ubah font, ukuran, atau warna—tidak ada batasan apa yang dapat Anda hasilkan secara programatis. Selamat coding, dan semoga PDF Anda selalu ter‑render persis seperti yang Anda bayangkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: जावा में HTML दस्तावेज़ लोड कर�
 url: /hi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ लोड करें Java – XPath और CSS के साथ पूर्ण गाइड
 
 क्या आपको कभी **load HTML document Java** करने की जरूरत पड़ी और फिर बिना सिरदर्द के विशिष्ट तत्व निकालने पड़े? आप अकेले नहीं हैं। चाहे आप प्रोडक्ट पेज को स्क्रैप कर रहे हों या हल्का क्रॉलर बना रहे हों, HTML फ़ाइल Java को parse करने में महारत हासिल करना एक अनिवार्य कौशल है।  
@@ -220,8 +216,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 अगले कदम? XPath एक्सप्रेशन को `//div[@id='content']//p` जैसे कुछ से बदलने की कोशिश करें या अधिक जटिल CSS कॉम्बिनेटर्स (`figure.photo img[data-large]`) के साथ प्रयोग करें। आप Aspose.HTML की `HTMLDocument.save` मेथड का उपयोग करके स्रोत का साफ़ किया हुआ संस्करण डिस्क पर लिखने का भी अन्वेषण कर सकते हैं।
 
 क्या आपके पास कोई जटिल सेलेक्टर है जिसे आप नहीं तोड़ पा रहे? एक टिप्पणी छोड़ें, और हम मिलकर समस्या हल करेंगे। हैप्पी पार्सिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

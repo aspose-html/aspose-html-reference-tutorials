@@ -34,10 +34,6 @@ title: Establecer la ruta de la licencia aspose.html en Python – guía complet
 url: /es/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la ruta de licencia aspose.html en Python – guía completa
 
 Si necesitas **establecer la ruta de licencia aspose.html** para tu proyecto Python, esta guía te muestra exactamente cómo cargar el archivo de licencia Aspose.HTML. Evitarás las restricciones del modo de evaluación y desbloquearás el conjunto completo de funciones del SDK **Aspose.HTML Python**.
@@ -180,7 +176,6 @@ Siéntete libre de experimentar con diferentes ubicaciones de licencia e integra
 
 ![diagrama de ejemplo de establecer la ruta de licencia aspose.html](license_path_diagram.png)
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -188,8 +183,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aplicar licencia medida en .NET usando Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Usar licencia medida en .NET con Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

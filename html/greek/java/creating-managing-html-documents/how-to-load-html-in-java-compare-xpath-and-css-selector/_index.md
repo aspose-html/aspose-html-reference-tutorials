@@ -24,10 +24,6 @@ title: Πώς να φορτώσετε HTML σε Java – Συγκρίνετε XP
 url: /el/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε HTML σε Java – Σύγκριση XPath και CSS Selector
 
 Έχετε χρειαστεί ποτέ **πώς να φορτώσετε html** σε μια εφαρμογή Java αλλά δεν ήξερες ποια μέθοδο ερώτησης να επιλέξεις; Δεν είστε οι μόνοι – οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το ζήτημα όταν αρχίζουν με το scraping HTML ή τη διαχείριση DOM. Τα καλά νέα; Με το Aspose.HTML μπορείτε να φορτώσετε ένα αρχείο HTML με μία μόνο γραμμή κώδικα και στη συνέχεια να αποφασίσετε αν το XPath ή ένας CSS selector δίνει τα πιο καθαρά αποτελέσματα.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

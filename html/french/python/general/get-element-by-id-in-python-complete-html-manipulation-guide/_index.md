@@ -55,10 +55,6 @@ title: Récupérer un élément par ID en Python – Guide complet de manipulati
 url: /fr/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir un élément par id en Python – Guide complet de manipulation HTML
 
 Vous avez déjà eu besoin de **get element by id** depuis une page HTML en écrivant un script Python rapide ? Vous n'êtes pas seul—la plupart des développeurs rencontrent ce même obstacle lorsqu'ils commencent à explorer des sites ou à ajuster des rapports locaux. La bonne nouvelle ? En quelques lignes de code, vous pouvez lire le texte de l'élément, changer sa couleur de fond, et même définir de nouveaux attributs, le tout sans quitter votre éditeur.
@@ -280,8 +276,3 @@ Maintenant que vous avez maîtrisé les bases, envisagez les étapes suivantes�
 - [Comment modifier du HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Comment interroger du HTML en Java – Tutoriel complet](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Comment convertir du HTML en PDF Java – En utilisant Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

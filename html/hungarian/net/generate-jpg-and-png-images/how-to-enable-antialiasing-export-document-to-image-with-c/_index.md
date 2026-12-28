@@ -24,10 +24,6 @@ title: Hogyan engedélyezzük az antialiasingot – Dokumentum exportálása ké
 url: /hu/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot – Dokumentum exportálása képként C#-ban
 
 Gondoltad már, **hogyan engedélyezzük az antialiasingot**, miközben egy dokumentumot képpé alakítod? Lehet, hogy egy gyors `Save` hívást próbáltál, és az eredmény recésnek tűnt, különösen az átlós vonalak esetén. A jó hír, hogy nincs szükség grafikai varázslóra – csak néhány C# sorra és a megfelelő beállításokra.
@@ -217,8 +213,3 @@ Ezután érdemes lehet vízjelek hozzáadását, a DPI beállítását nyomtatá
 Boldog kódolást, és élvezd a tiszta, antialiasinggal ellátott képeket!
 
 ![Antialiasinggal ellátott PNG](output.png "Antialiasinggal ellátott PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

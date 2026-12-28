@@ -27,10 +27,6 @@ title: HTML dokumentum betöltése Java‑ban – Teljes útmutató XPath‑szel
 url: /hu/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum betöltése Java – Teljes útmutató XPath-szel és CSS-szel
 
 Valaha is szükséged volt **load HTML document Java**-ra, majd konkrét elemeket kinyerni anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár termékoldalt kapargózol, akár egy könnyű crawler-t építesz, az **parse HTML file Java** elsajátítása alapvető készség.  
@@ -210,8 +206,3 @@ A korábban bemutatott konzolkimenetet kell látnod.
 Következő lépések? Próbáld ki az XPath kifejezést valami ilyesmire: `//div[@id='content']//p`, vagy kísérletezz összetettebb CSS kombinátorokkal (`figure.photo img[data-large]`). Emellett felfedezheted az Aspose.HTML `HTMLDocument.save` metódusát, hogy a forrás tisztított változatát visszaírjad a lemezre.
 
 Van egy nehéz szelektor, amit nem tudsz megoldani? Írj egy megjegyzést, és együtt megoldjuk. Boldog feldolgozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

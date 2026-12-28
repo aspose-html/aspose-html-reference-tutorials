@@ -62,10 +62,6 @@ title: Πώς να διαβάσετε CSS από HTML με το Aspose.HTML σε
 url: /el/java/css-html-form-editing/how-to-read-css-from-html-with-aspose-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε CSS από HTML με Aspose.HTML σε Java
 
 Αν χρειάζεστε **πώς να διαβάσετε css** από ένα αρχείο HTML σε μια εφαρμογή Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε πώς να επιλέξετε στοιχείο με id, να λάβετε το υπολογισμένο στυλ και να εμφανίσετε το χρώμα φόντου—όλα με το Aspose.HTML.
@@ -258,8 +254,3 @@ java -cp ".:path/to/aspose-html.jar" CssExtraction
 - [Πώς να λάβετε CSS σε Java – Ανάκτηση υπολογισμένου στυλ με Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
 - [πώς να διαβάσετε css σε Java – Πλήρης οδηγός με Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
 - [Λήψη υπολογισμένου στυλ Java – Εξαγωγή χρώματος φόντου από HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

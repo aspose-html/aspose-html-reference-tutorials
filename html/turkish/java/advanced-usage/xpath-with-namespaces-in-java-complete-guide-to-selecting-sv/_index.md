@@ -32,10 +32,6 @@ title: Java'da Namespace'li XPath – SVG Elemanlarını Seçme Tam Kılavuzu
 url: /tr/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Namespace'li XPath – SVG Öğelerini Seçme İçin Tam Kılavuz
 
 HTML'nizde satır içi SVG olduğunda **xpath with namespaces** nasıl kullanılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—grafik gömülü panoları ya da vektör verisine ihtiyaç duyan web kazıyıcıları düşünün—DOM'u sorgulamak yeterli değil çünkü SVG öğeleri ayrı bir XML namespace'inde bulunur. İyi haber? Birkaç Java satırıyla SVG namespace'ini kaydedebilir, bir XPath ifadesi çalıştırabilir ve ihtiyacınız olan her `<svg:path>` öğesini çekebilirsiniz.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Aspose.HTML for Java'da SVG Belgesini Kaydetme](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

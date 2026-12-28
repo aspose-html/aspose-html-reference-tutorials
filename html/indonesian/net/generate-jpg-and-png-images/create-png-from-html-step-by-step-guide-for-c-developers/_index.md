@@ -24,10 +24,6 @@ title: Buat PNG dari HTML – Panduan Langkah-demi-Langkah untuk Pengembang C#
 url: /id/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari HTML – Tutorial Rendering C# Lengkap
 
 Pernah membutuhkan untuk **create PNG from HTML** tetapi tidak yakin perpustakaan mana yang akan memberi Anda hasil yang tajam dan antialias? Anda tidak sendirian. Dalam banyak pipeline web‑to‑image, titik sakit terbesar adalah membuat teks dan grafik terlihat setajam di browser.  
@@ -233,8 +229,3 @@ Anda kini memiliki solusi menyeluruh, end‑to‑end untuk **create PNG from HTM
 Dari titik ini Anda dapat bereksperimen dengan DPI lebih tinggi, latar belakang transparan, atau pemrosesan batch puluhan potongan HTML. Pola yang sama berlaku apakah Anda membangun layanan thumbnail, pipeline pembuatan PDF, atau alat pratinjau situs statis.  
 
 Selamat merender, dan silakan tinggalkan komentar jika Anda mengalami kendala! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

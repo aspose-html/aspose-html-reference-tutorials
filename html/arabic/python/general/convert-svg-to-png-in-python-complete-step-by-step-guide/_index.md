@@ -70,10 +70,6 @@ title: تحويل SVG إلى PNG في بايثون – دليل خطوة بخط�
 url: /ar/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل SVG إلى PNG في بايثون – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **convert SVG to PNG** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تضمين الرسومات المتجهة في أصول الويب أو إنشاء صور مصغرة في الوقت الفعلي. الخبر السار؟ ببضع أسطر من بايثون يمكنك **save SVG as PNG** والحفاظ على سلاسة خط أنابيب البناء الخاص بك.
@@ -301,8 +297,3 @@ def convert_svg_to_png_bytes(svg_path: str, dpi: int = 96) -> BytesIO:
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg a png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

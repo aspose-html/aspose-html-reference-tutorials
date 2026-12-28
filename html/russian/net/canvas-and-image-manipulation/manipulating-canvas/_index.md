@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление холстом в .NET с помощью Aspose.HTML
 
 # Подробный учебник по использованию Aspose.HTML для .NET
@@ -137,10 +133,3 @@ A2: Да, Aspose.HTML для .NET можно использовать в раз�
 ### В5: В какие форматы файлов я могу экспортировать HTML-документы с помощью Aspose.HTML для .NET?
 
 A5: Aspose.HTML для .NET поддерживает экспорт в различные форматы, включая XPS, PDF и др. Подробную информацию смотрите в документации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

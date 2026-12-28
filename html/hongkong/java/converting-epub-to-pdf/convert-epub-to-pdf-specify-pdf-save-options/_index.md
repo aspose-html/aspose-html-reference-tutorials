@@ -56,10 +56,6 @@ url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-o
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂 PDF 頁面尺寸：為 EPUB 轉 PDF 指定 PDF 儲存選項
 
 ## 介紹
@@ -205,10 +201,3 @@ A: 您可於 [Aspose.HTML 論壇](https://forum.aspose.com/)尋找答案與取�
 - [使用 Aspose.HTML for Java 調整 PDF 頁面尺寸](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [如何使用 Aspose.HTML 以 Java 轉換 EPUB 為 PDF](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [使用 Aspose.HTML for Java 轉換 EPUB 為 PDF 與影像](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

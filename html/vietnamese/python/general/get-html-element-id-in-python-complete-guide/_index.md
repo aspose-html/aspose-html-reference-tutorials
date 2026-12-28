@@ -58,10 +58,6 @@ title: Lấy ID phần tử HTML trong Python – Hướng dẫn đầy đủ
 url: /vi/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy ID phần tử HTML trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **lấy ID phần tử HTML trong Python** nhưng không chắc cách tải các byte thô thành tài liệu? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **chuyển đổi byte thành HTML**, **lấy phần tử theo ID**, và **hiển thị phần tử HTML** bằng thư viện Aspose.HTML.  
@@ -254,8 +250,3 @@ Có đoạn HTML khó xử lý? Để lại bình luận bên dưới, chúng t�
 - [Thêm phần tử vào Body với Aspose.HTML cho Java bằng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

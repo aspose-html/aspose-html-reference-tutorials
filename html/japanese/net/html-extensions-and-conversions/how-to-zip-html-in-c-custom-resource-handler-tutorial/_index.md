@@ -22,10 +22,6 @@ title: C#でHTMLをZIPする方法 – カスタムリソースハンドラチ�
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをZIPにする方法 – カスタムリソースハンドラーチュートリアル
 
 .NET アプリからファイルシステムに触れずに **HTML を ZIP にする** 方法を考えたことはありませんか？ あなただけではありません。多くの開発者が、HTML ドキュメントとそのリソース（画像、CSS、スクリプト）を 1 つの ZIP ファイルにまとめて、簡単に転送や保存できるようにしたいと考えています。
@@ -232,8 +228,3 @@ A: 各ページごとに別々の `HTMLDocument` を作成し、同じ `MemoryZi
 次のステップに進みませんか？ ハンドラに `System.IO.Compression.GZipStream` を組み込んでさらに圧縮したり、ASP.NET Core コントローラで直接 ZIP をブラウザに返す実装に統合したりしてみてください。可能性は無限大です。さあ、基盤は整いましたので、自由に拡張してみましょう。
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

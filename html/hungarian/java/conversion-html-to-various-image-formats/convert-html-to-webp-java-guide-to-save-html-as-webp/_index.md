@@ -22,10 +22,6 @@ title: HTML konvertálása WebP-re – Java útmutató az HTML WebP formátumba 
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-webp-java-guide-to-save-html-as-webp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása WebP‑re – Java útmutató HTML mentéséhez WebP‑ként
 
 Szükséged van **HTML‑ből WebP‑be konvertálásra** a gyorsabb oldalbetöltés érdekében? Jó helyen jársz. Ebben az útmutatóban pontosan megmutatjuk, hogyan **mentheted el a HTML‑t WebP‑ként** néhány Java sorral, anélkül, hogy bonyolult parancssori trükköket kellene használnod.
@@ -182,8 +178,3 @@ Most már tudod, hogyan **konvertálj HTML‑t WebP‑re** Java és Aspose.HTML 
 Mi a következő lépés? Kísérletezz különböző képformátumokkal (PNG, JPEG) az `ImageFormat.WEBP` helyettesítésével egy másik enum értékkel, vagy integráld ezt a kódot egy Spring Boot REST végpontra, hogy a webszolgáltatásod kérésre WebP pillanatképeket adjon vissza. A lehetőségek gyakorlatilag végtelenek.
 
 Van kérdésed **hogyan konvertáljunk HTML‑t** felhő környezetben, vagy tanácsra van szükséged a több ezer oldalra való skálázáshoz? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

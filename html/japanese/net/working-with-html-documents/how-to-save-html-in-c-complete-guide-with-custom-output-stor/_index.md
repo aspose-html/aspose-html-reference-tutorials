@@ -51,10 +51,6 @@ title: C#でHTMLを保存する方法 – カスタム出力ストレージを�
 url: /ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLを保存する方法 – カスタム出力ストレージを使用した完全ガイド
 
 C# アプリケーションから **HTML を保存** する際に、不要なファイルが残ったりストリームがロックされたりすることに悩んだことはありませんか？ あなただけではありません。メールテンプレートやオンザフライでのレポート生成、あるいは小規模な CMS など、多くのプロジェクトで HTML 文字列やファイルをクリーンでポータブルな出力に変換する必要があります。朗報です！ Aspose.HTML を使えば手間がかからず、カスタム `ResourceHandler` を組み合わせることで、結果の保存先を完全にコントロールできます。
@@ -242,8 +238,3 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /it/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi ZIP Entry Java – Gestore ZIP in Aspose.HTML
 
 ## Introduzione
@@ -196,14 +192,8 @@ A: Implementa le richieste di intervallo HTTP controllando l'header `Range` e in
 **Q: Questo gestore può essere usato in modo sicuro in un ambiente multi‑thread?**  
 A: Sì, a condizione che ogni richiesta crei la propria istanza `ZipFile` (come mostrato). Evita di condividere stato mutabile tra i thread.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Gestore Messaggi Archivio ZIP in Aspose.HTML per Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Come creare un gestore schema personalizzato con Aspose.HTML per Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Filtro Schema Personalizzato e Gestione Messaggi in Aspose.HTML per Java](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

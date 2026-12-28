@@ -64,10 +64,6 @@ url: /th/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงภาพ EPUB ด้วย Java ด้วย Aspose.HTML สำหรับ Java
 
 หากคุณกำลังมองหา **java epub image conversion** ใน Java, Aspose.HTML สำหรับ Java ให้เครื่องยนต์ที่เชื่อถือได้และมีความแม่นยำสูงซึ่งแปลงแต่ละหน้าของ EPUB เป็นภาพเรสเตอร์ ในคู่มือนี้คุณจะได้เรียนรู้วิธีติดตั้งไลบรารี, กำหนดค่า stream provider แบบกำหนดเอง, และสร้างไฟล์ JPEG หรือ PNG โดยไม่ต้องเขียนลงไฟล์ระบบไฟล์ เมื่ออ่านจบคุณจะเข้าใจว่าทำไมวิธีนี้จึงพร้อมสำหรับการใช้งานในผลิตภัณฑ์, วิธีปรับคุณภาพของภาพ, และวิธีสตรีมผลลัพธ์โดยตรงไปยังหน่วยความจำ
@@ -207,11 +203,3 @@ A: ประมวลผลเป็นชุดย่อยและเรี�
 - [วิธีแปลงหน้าของ EPUB เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose HTML แปลง EPUB เป็น PNG ใน Java – คู่มือขั้นตอน](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [แปลง EPUB เป็นภาพโดยใช้ Aspose.HTML สำหรับ Java – ตั้งค่าขนาดหน้าที่กำหนดเอง](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

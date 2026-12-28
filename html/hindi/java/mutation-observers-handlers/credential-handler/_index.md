@@ -7,10 +7,6 @@ weight: 11
 url: /hi/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.HTML में क्रेडेंशियल हैंडलर का उपयोग करना
 
 ## परिचय
@@ -98,9 +94,3 @@ Aspose.HTML for Java एक लाइब्रेरी है जिसे HTML
  बिल्कुल! आप यहाँ पर सहायता पा सकते हैं और समुदाय से जुड़ सकते हैं[Aspose फ़ोरम](https://forum.aspose.com/c/html/29).
 ###  इसका उद्देश्य क्या है?`setPreAuthenticate(true)` method?  
 यह विधि यह सुनिश्चित करती है कि उपयोगकर्ता को संकेत दिए बिना प्रमाणीकरण के लिए अनुरोध हेडर में क्रेडेंशियल्स का स्वचालित रूप से उपयोग किया जाए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

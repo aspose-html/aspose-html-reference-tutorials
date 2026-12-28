@@ -23,10 +23,6 @@ title: كيفية استعلام HTML باستخدام Aspose.HTML – دليل 
 url: /ar/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعلام html باستخدام Aspose.HTML – دليل Java الكامل
 
 هل تساءلت يومًا **كيفية استعلام html** عندما تحتاج إلى استخراج عناصر محددة من صفحة؟ ربما تقوم بإنشاء أداة جمع بيانات، أو إطار اختبار، أو فقط تحتاج إلى التحقق من وسوم الصور في بوابة داخلية. في تجربتي، أسهل طريقة هي الاعتماد على مكتبة قوية تقوم بالعمل الشاق، و **Aspose.HTML for Java** يلبي هذا الاحتياج تمامًا.  
@@ -176,8 +172,3 @@ for (int i = 0; i < xpathImages.getLength(); i++) {
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا، أو استكشف مواضيع أخرى في Aspose.HTML مثل تعديل DOM أو التحويل إلى PDF. استعلام سعيد!  
 
 ![مثال على استعلام html](/images/aspose-html-query.png "مثال على استعلام html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

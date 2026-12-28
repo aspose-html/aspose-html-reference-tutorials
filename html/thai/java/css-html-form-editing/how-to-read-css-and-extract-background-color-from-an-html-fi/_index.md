@@ -46,10 +46,6 @@ title: วิธีอ่าน CSS และดึงสีพื้นหล�
 url: /th/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน CSS และดึงสีพื้นหลังจากไฟล์ HTML ใน Java
 
 หากคุณต้องการ **วิธีอ่าน css** จากเอกสาร HTML แบบคงที่ คำแนะนำนี้จะให้โซลูชันที่สมบูรณ์และสามารถรันได้ คุณจะได้เรียนรู้วิธี **แยกวิเคราะห์ไฟล์ html**, ค้นหาองค์ประกอบโดยใช้ ID, ดึงสไตล์ที่คำนวนแล้ว, และ **ดึงสีพื้นหลัง** โดยไม่ต้องออกจากโค้ด Java ของคุณ
@@ -255,8 +251,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## ขั้นตอนที่ 4: รวมทั้งหมด – ตัวอย่างที่สามารถรันได้เต็มรูปแบบ
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้สมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
@@ -264,8 +258,3 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 - [How to Get CSS Property in Java – Read Element Background Color](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /hu/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP bejegyzés olvasása Java – ZIP kezelő az Aspose.HTML-ben
 
 ## Bevezetés
@@ -199,14 +195,8 @@ A: Valósíts meg HTTP range kéréseket a `Range` fejléc ellenőrzésével és
 **Q: Biztonságosan használható ez a kezelő több szálas környezetben?**  
 A: Igen, feltéve hogy minden kérés saját `ZipFile` példányt hoz létre (ahogy a példában látható). Kerüld el a módosítható állapot megosztását a szálak között.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [ZIP archívum üzenetkezelő az Aspose.HTML for Java-ban](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Hogyan hozzunk létre egyedi séma kezelőt az Aspose.HTML for Java-val](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Egyedi séma szűrő és üzenetkezelés az Aspose.HTML for Java-ban](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

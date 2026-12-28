@@ -73,10 +73,6 @@ title: HTML konvertálása PNG-re – Kötegelt exportálási útmutató Java-ho
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html konvertálása png‑re – Teljes Java kötegelt exportálási útmutató
 
 Valaha szükséged volt **html konvertálására png‑re**, de csak néhány fájlod volt, és nem volt időd egyesével futtatni őket? Nem vagy egyedül. Sok automatizálási folyamatban—gondolj számlagenerátorokra, bélyegkép‑készítőkre vagy statikus weboldal‑pillanatképekre—fejlesztőknek **több html fájlt kell konvertálni** egy lépésben. A jó hír? Az Aspose.HTML for Java‑val elindíthatsz egy *párhuzamos feldolgozó szálkészletet* és **beállíthatod a képfelbontást dpi‑ben** minden feladathoz, mindezt anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -275,8 +271,3 @@ A: Igen, használhatsz Selenium‑ot + headless Chrome‑t vagy wkhtmltoimage‑
 
 **Q: A szálkészlet figyelembe veszi a hyper‑threadinget?**  
 A: Alapértelmezés szerint a készlet mérete megegyezik a `Runtime.getRuntime().availableProcessors()` értékével. Ez tartalmazza a logikai magokat, így a hyper‑threading automatikusan ki van használva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

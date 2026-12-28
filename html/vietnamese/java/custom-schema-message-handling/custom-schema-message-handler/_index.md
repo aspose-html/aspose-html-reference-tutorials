@@ -34,10 +34,6 @@ url: /vi/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo trình xử lý schema tùy chỉnh với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -185,11 +181,3 @@ A: Bạn có thể truy cập hỗ trợ bằng cách truy cập diễn đàn As
 - [Bộ lọc Schema Tùy chỉnh và Xử lý Tin nhắn trong Aspose.HTML cho Java](/html/java/custom-schema-message-handling/)
 - [Cách lọc HTML bằng Bộ lọc Schema Tùy chỉnh (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Xử lý Tin nhắn và Mạng trong Aspose.HTML cho Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

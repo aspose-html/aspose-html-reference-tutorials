@@ -35,10 +35,6 @@ title: Создать варианты обработки ресурсов дл�
 url: /ru/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте параметры обработки ресурсов для загрузки больших HTML‑страниц
 
 Если вам нужно **создать параметры обработки ресурсов** для огромного HTML‑файла, это руководство покажет, как их правильно настроить, а затем **загружать содержимое большой HTML‑страницы** безопасно. Большие страницы часто содержат глубоко вложенные скрипты, изображения или внешние ресурсы, которые могут заставить парсер рекурсивно обходить их бесконечно. Ограничивая глубину автоматической загрузки, вы делаете использование памяти предсказуемым и избегаете тайм‑аутов.
@@ -184,8 +180,3 @@ Root children count: 42
 - [Как отрисовать HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Пользовательский обработчик ресурсов в Aspose HTML – Руководство по сохранению в поток](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

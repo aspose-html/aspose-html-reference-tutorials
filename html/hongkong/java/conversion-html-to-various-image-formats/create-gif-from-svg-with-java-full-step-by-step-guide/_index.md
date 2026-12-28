@@ -22,10 +22,6 @@ title: 使用 Java 從 SVG 建立 GIF – 完整逐步指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-gif-from-svg-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 從 SVG 建立 GIF – 完整逐步指南
 
 是否曾需要 **create gif from svg**，卻不確定哪個函式庫能完整保留動畫？你並不孤單——許多開發者在將向量資產轉換為網頁友好的點陣格式時，都會碰到這個問題。好消息是 Aspose.HTML 讓整個流程變得輕而易舉，只需幾行 Java 程式碼即可完成。本教學將一步步示範如何將動畫 SVG 轉換為 GIF，涵蓋從專案設定到處理邊緣案例的所有細節，讓你最終得到可直接使用的 **svg to animated gif** 檔案。
@@ -199,8 +195,3 @@ A: GIF 本身在顏色深度上是有損的（最多 256 色）。若需要無�
 如果在實作過程中遇到任何問題，或有想法想要分享，歡迎在下方留言。祝開發順利，玩得開心，將活潑的 SVG 轉換成即時可分享的 GIF 吧！
 
 ![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

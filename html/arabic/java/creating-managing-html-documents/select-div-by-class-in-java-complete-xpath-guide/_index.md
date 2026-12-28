@@ -22,10 +22,6 @@ title: اختيار div حسب الفئة في Java – دليل XPath الكا�
 url: /ar/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اختيار div حسب الفئة في Java – دليل XPath الكامل
 
 هل احتجت يوماً إلى **select div by class** في مشروع Java لكن لم تكن متأكدًا أي API سيعطيك نتيجة موثوقة؟ لست وحدك. يواجه معظم المطورين نفس المشكلة عندما يحاولون تحليل ملف HTML، ينتظرون تحميله، ثم ينفّذون تعبير XPath يُعيد `NodeSet`.
@@ -223,8 +219,3 @@ filter(//div, function($n){lower-case($n/@class) = 'test'})
 ما الخطوات التالية؟ جرّب استبدال الشرط بسمات أخرى، جرب دوال XPath مثل `map` أو `for-each`، أو دمج هذا المقتطف في خط أنابيب استخراج ويب أكبر. الآن لديك اللبنات الأساسية لـ **load HTML Java**, **wait for HTML load**, و **evaluate XPath Java** كالمحترفين.
 
 برمجة سعيدة، ولا تتردد في طرح أسئلتك في التعليقات—لا مشكلة صغيرة جدًا عندما يتعلق الأمر بإتقان XPath في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

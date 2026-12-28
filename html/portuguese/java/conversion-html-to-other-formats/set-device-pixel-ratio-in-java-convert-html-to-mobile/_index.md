@@ -26,10 +26,6 @@ title: Definir a proporção de pixels do dispositivo em Java – Converter HTML
 url: /pt/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir a proporção de pixels do dispositivo em Java – Converter HTML para celular
 
 Já se perguntou como **definir a proporção de pixels do dispositivo** em Java para que seu HTML realmente pareça como em um telefone? Você não está sozinho. Muitos desenvolvedores encontram dificuldades ao tentar **converter HTML para mobile** sem um dispositivo real, e acabam adivinhando se o layout realmente funciona.  
@@ -170,8 +166,3 @@ A: Inclua links de web‑fonts no seu HTML ou incorpore as fontes usando `@font-
 ## Conclusão
 
 Agora você tem um fluxo de trabalho sólido, que **define a proporção de pixels do dispositivo**, permitindo que você **converta HTML para mobile**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

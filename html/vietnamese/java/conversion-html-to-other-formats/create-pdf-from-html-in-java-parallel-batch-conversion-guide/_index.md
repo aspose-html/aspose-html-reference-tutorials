@@ -23,10 +23,6 @@ title: Tạo PDF từ HTML trong Java – Hướng dẫn chuyển đổi hàng l
 url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Chuyển đổi Hàng loạt Song song với Java
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng cảm thấy bế tắc khi phải xử lý hàng chục tệp một cách riêng lẻ? Bạn không phải là người duy nhất. Trong nhiều dự án—trình tạo hoá đơn, công cụ lưu trữ trang tĩnh, hoặc các pipeline báo cáo tự động—việc chuyển đổi một đống các trang HTML thành PDF là công việc hằng ngày.  
@@ -249,8 +245,3 @@ Hãy nhớ, các ý tưởng cốt lõi—**convert html to pdf**, **how to use 
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm `PdfSaveOptions` tùy chỉnh, thử nghiệm việc quét thư mục động, hoặc tích hợp đoạn mã này vào một microservice Spring Boot nhận tải lên HTML qua REST. Bầu trời là giới hạn, và giờ bạn đã có nền tảng vững chắc để xây dựng.
 
 Chúc lập trình vui vẻ, và mong các PDF của bạn luôn được render hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

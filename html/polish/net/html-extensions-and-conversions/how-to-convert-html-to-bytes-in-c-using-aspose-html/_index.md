@@ -54,10 +54,6 @@ title: Jak przekonwertować HTML na bajty w C# przy użyciu Aspose.Html
 url: /pl/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować HTML na bajty w C# przy użyciu Aspose.Html
 
 Jeśli potrzebujesz **przekonwertować HTML na bajty** w aplikacji .NET, ten przewodnik przeprowadzi Cię przez cały proces. Zobaczysz, jak **zapisać HTML jako strumień**, podłączyć **niestandardowy obsługujący zasoby** i w końcu uzyskać tablicę bajtów, którą możesz przechowywać, przesyłać lub osadzać w innym miejscu.
@@ -242,17 +238,10 @@ Kolejne kroki, które możesz rozważyć:
 
 Miłego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

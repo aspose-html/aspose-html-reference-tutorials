@@ -25,10 +25,6 @@ title: Cách lấy CSS trong Java – Truy xuất kiểu đã tính toán với 
 url: /vi/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy CSS trong Java – Truy xuất Computed Style với Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách lấy CSS** từ một tài liệu HTML khi viết mã Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đọc một thuộc tính style đã được trình duyệt tính toán, đặc biệt khi CSS gốc nằm trong một stylesheet bên ngoài.  
@@ -262,8 +258,3 @@ Tiếp theo, bạn có thể khám phá:
 * **Tích hợp** cách tiếp cận này vào một pipeline web‑scraping lớn hơn.
 
 Hãy thử, phá vỡ và sau đó xây dựng lại—học bằng cách thực hành là con đường nhanh nhất để thành thạo. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới; chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

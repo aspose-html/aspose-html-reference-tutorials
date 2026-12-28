@@ -28,10 +28,6 @@ title: 在 Python 中載入大型 HTML 並自訂資源處理
 url: /zh-hant/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中使用自訂資源處理載入大型 HTML
 
 如果您需要在 Python 中 **載入大型 HTML** 檔案，本指南將說明如何使用 Aspose.HTML 完成。透過 **自訂資源處理**，您可以限制巢狀資源的深度，使記憶體使用保持可預測，並避免當頁面參照大量外部資產時產生無止盡的遞迴。
@@ -225,8 +221,3 @@ print(f"Processed HTML saved to {output_path}")
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

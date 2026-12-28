@@ -31,10 +31,6 @@ title: Chuyển đổi HTML sang PNG trong Python – Hướng dẫn lưu stream
 url: /vi/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PNG trong Python – Hướng dẫn Lưu Trữ Dòng dữ liệu Hoàn chỉnh
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi HTML sang PNG trong Python** mà không cần tạo tệp tạm thời trên đĩa chưa? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn các bước chính xác để **chuyển đổi HTML sang PNG** bằng tính năng lưu trữ dòng dữ liệu, để bạn có thể **ghi PNG vào tệp** một cách nhanh chóng và sạch sẽ. Cho dù bạn đang chuyển một trang báo cáo lớn thành hình ảnh hay cần một hình thu nhỏ cho bản xem trước web, kỹ thuật này hoạt động với bất kỳ tài liệu HTML nào.
@@ -222,8 +218,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Sử dụng Aspose để Render HTML sang PNG – Hướng dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML sang PNG Java - Chuyển đổi HTML sang PNG với Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Cách Render HTML sang PNG với Aspose – Hướng dẫn Hoàn chỉnh](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

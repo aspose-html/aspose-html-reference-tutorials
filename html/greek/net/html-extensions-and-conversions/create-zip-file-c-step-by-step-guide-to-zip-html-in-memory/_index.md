@@ -25,10 +25,6 @@ title: Δημιουργία αρχείου zip C# – Οδηγός βήμα‑π
 url: /el/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου zip C# – Πλήρης Οδηγός για Συμπίεση HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να συμπιέσετε HTML** απευθείας από την εφαρμογή σας C# χωρίς να αγγίξετε το σύστημα αρχείων; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να **create zip file C#**‑style για αναφορές ιστού, συνημμένα email ή προσωρινή αποθήκευση, και η συνηθισμένη διαδικασία «αποθήκευση στο δίσκο → zip» φαίνεται αργή.  
@@ -328,8 +324,3 @@ class MemoryZipHandler : ResourceHandler
 - **Extend the handler** ώστε να περιλαμβάνει επιπλέον αρχεία (π.χ., JSON manifests) μαζί με το HTML.  
 
 Νιώστε ελεύθεροι να πειραματιστείτε: αλλάξτε το HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

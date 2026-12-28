@@ -23,10 +23,6 @@ title: जावा में जावास्क्रिप्ट का म
 url: /hi/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में JavaScript का मूल्यांकन – Aspose.HTML के साथ पूर्ण गाइड
 
 क्या आपको कभी **Java में JavaScript का मूल्यांकन** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सा API इस अंतर को पाट सकता है? आप अकेले नहीं हैं; कई Java डेवलपर्स इस बाधा का सामना करते हैं जब वे HTML को बदलने या सर्वर पर क्लाइंट‑साइड लॉजिक चलाने की कोशिश करते हैं। अच्छी खबर? Aspose.HTML आपको एक स्क्रिप्ट इंजन देता है जो आपको **Java से JavaScript चलाने**, DOM बदलने, और फ़ंक्शन कॉल करने की अनुमति देता है—बिना किसी ब्राउज़र के।
@@ -210,8 +206,3 @@ Body text: Hello
 बिना झिझक प्रयोग करें—`add` फ़ंक्शन को अधिक जटिल कुछ से बदलें, या स्क्रिप्ट में JSON स्ट्रिंग्स फीड करें और उन्हें Java में वापस पार्स करें। संभावनाएँ ब्राउज़र कंसोल जितनी ही खुली हैं, लेकिन एक सर्वर‑साइड Java प्रोसेस की सुरक्षा और प्रदर्शन के साथ।
 
 कोई प्रश्न हैं या समस्या आई? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

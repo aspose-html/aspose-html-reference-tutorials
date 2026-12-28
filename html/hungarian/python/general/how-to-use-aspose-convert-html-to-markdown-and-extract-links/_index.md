@@ -46,10 +46,6 @@ title: Hogyan használjuk az Aspose-ot – HTML konvertálása Markdown-re és l
 url: /hu/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose – HTML konvertálása Markdown‑ra és linkek kinyerése
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose‑t**, hogy egy rendezetlen HTML oldalt egy tiszta Markdown fájlba alakítsunk? Nem vagy egyedül. Sok fejlesztőnek csak a linkeket és bekezdéseket kell kinyernie egy HTML dokumentumból – gondolj egy blog lekaparására egy hírlevélhez vagy egy statikus weboldalkészítő építésére. A jó hír? Az Aspose.HTML for Python ezt gyerekjátékra változtatja.
@@ -270,8 +266,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML konvertálása PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML renderelése PNG‑re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

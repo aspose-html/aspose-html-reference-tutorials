@@ -66,10 +66,6 @@ title: تحويل مستند Word إلى PDF – دليل نص واضح (C#)
 url: /ar/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل مستند Word إلى PDF – دليل نص واضح (C#)
 
 هل احتجت يومًا إلى **convert Word document to PDF** وتساءلت لماذا يبدو النص الناتج أحيانًا غير واضح؟ لست وحدك. في العديد من المشاريع يبدو ملف PDF جيدًا على الشاشة لكنه يفقد حدة النص على الشاشات عالية الدقة أو عند الطباعة. الخبر السار؟ تعديل بسيط في خيارات العرض يمكنه تحسين وضوح نص PDF بشكل كبير.
@@ -241,8 +237,3 @@ namespace WordToPdfClearText
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [تحويل EPUB إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

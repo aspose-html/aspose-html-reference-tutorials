@@ -23,10 +23,6 @@ title: Créer une archive HTML à partir de DOCX – Guide étape par étape
 url: /fr/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une archive HTML à partir de DOCX – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **créer une archive HTML à partir de DOCX** sans savoir comment regrouper les fichiers générés dans un seul paquet ? Vous n'êtes pas seul. Que vous construisiez une fonction d'aperçu web ou que vous exportiez des documents pour une utilisation hors ligne, transformer un fichier Word en un ZIP HTML autonome est une exigence courante.  
@@ -199,8 +195,3 @@ Nous venons de couvrir le processus complet pour **créer une archive HTML à pa
 Vous pouvez maintenant intégrer ce fragment dans des applications plus larges — API web, services en arrière‑plan ou même outils de bureau. Ensuite, essayez d’expérimenter avec du CSS personnalisé, l’intégration de polices, ou l’ajout d’un manifeste JSON pour des intégrations plus riches.  
 
 Si vous rencontrez des difficultés ou avez des idées d’extensions, laissez un commentaire ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

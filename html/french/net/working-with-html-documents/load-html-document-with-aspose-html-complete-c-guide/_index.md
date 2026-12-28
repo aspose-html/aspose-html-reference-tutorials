@@ -24,10 +24,6 @@ title: Charger un document HTML avec Aspose.HTML – Guide complet C#
 url: /fr/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un document HTML avec Aspose.HTML – Guide complet C#  
 
 Vous avez déjà eu besoin de **charger un document HTML** dans une application .NET mais vous ne saviez pas comment conserver chaque ressource — CSS, images, voire les polices intégrées — exactement où vous le souhaitez ? Vous n'êtes pas seul. Dans ce tutoriel, nous allons parcourir le chargement d'un document HTML, l'utilisation d'un **gestionnaire de ressources personnalisé**, l'intégration de polices, le rembobinage d'un flux mémoire, et enfin appeler **aspose html save** afin que la sortie soit prête pour une consommation en aval.  
@@ -221,8 +217,3 @@ Nous avons montré comment **charger un document html** avec Aspose.HTML, config
 - **Mettez en place une couche de cache** pour les ressources fréquemment accédées, réduisant les I/O lors des sauvegardes ultérieures.  
 
 N’hésitez pas à expérimenter, à casser des choses, puis à revenir à ce guide pour un rappel rapide. Bon codage, et que votre HTML rende toujours exactement comme vous le souhaitez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

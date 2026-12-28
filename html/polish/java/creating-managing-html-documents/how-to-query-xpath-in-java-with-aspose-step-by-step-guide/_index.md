@@ -25,10 +25,6 @@ title: Jak zapytać XPath w Javie przy użyciu Aspose – przewodnik krok po kro
 url: /pl/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapytać xpath w Javie z Aspose – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zapytać xpath** w programie Java bez wprowadzania ciężkiej biblioteki DOM? Nie jesteś sam. Wielu programistów musi odczytać plik HTML java, zlokalizować określone elementy, a następnie policzyć linki lub iterować po NodeList java — wszystko w czysty, typowo‑bezpieczny sposób.  
@@ -218,8 +214,3 @@ Teraz wiesz **jak zapytać xpath** w Javie przy użyciu Aspose HTML API, jak **o
 Kolejne kroki? Spróbuj wyodrębnić inne atrybuty (np. `data-id`), zmień selektor, aby celował w elementy `<section>`, lub eksperymentuj z funkcjami XPath, takimi jak `position()`, aby paginować wyniki. Ten sam wzorzec skaluje się od małych fragmentów po pełnoprawne narzędzia do web‑scrapingu.
 
 Masz własny pomysł, którym chcesz się podzielić? Zostaw komentarz lub fork'uj fragment na GitHubie i wyślij pull request. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ title: JavaでHTMLをブロックする方法 – サンドボックスを作成
 url: /ja/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをブロックする方法 – 完全チュートリアル
 
 If you’ve ever needed **how to block HTML** while processing third‑party pages in a Java application, you know the pain of unexpected network calls and script execution. In this tutorial we’ll show you exactly how to create a sandbox, **open HTML file sandbox** safely, and **retrieve HTML title Java** without letting any external resources slip through. The steps are concise, the code is ready‑to‑run, and you’ll understand why each setting matters.
@@ -176,8 +172,3 @@ A: Wrap the `sandbox.open()` call in a try‑catch block as shown; the exception
 **最終更新日:** 2026-04-12  
 **テスト環境:** Aspose.HTML for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: วิธีบันทึก SVG เป็น PNG ใน Python – ค
 url: /th/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก SVG เป็น PNG ด้วย Python – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **บันทึก SVG เป็น PNG** อย่างรวดเร็ว คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และสามารถรันได้ทันที คุณจะได้เห็นวิธี **แปลง SVG เป็น PNG**, ตั้งค่าพารามิเตอร์การส่งออกเพิ่มเติม, และรันสคริปต์บนแพลตฟอร์มใดก็ได้ที่รองรับ Python  
@@ -238,17 +234,10 @@ Image size: (800, 600) (pixels), mode: RGB
 
 ---
 
-
 ## สิ่งที่คุณควรเรียนต่อไปคืออะไร?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละทรัพยากรมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Convert SVG to PNG in Python – Complete Step‑by‑Step Guide](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

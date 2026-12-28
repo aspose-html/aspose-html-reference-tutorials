@@ -22,10 +22,6 @@ title: Πώς να αποκλείσετε το HTML στην Java – Δημιο
 url: /el/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκλείσετε το HTML στη Java – Πλήρες Εγχειρίδιο
 
 Αν έχετε χρειαστεί ποτέ **πώς να αποκλείσετε το HTML** κατά την επεξεργασία σελίδων τρίτων σε μια εφαρμογή Java, γνωρίζετε τον πόνο από ανεπιθύμητες κλήσεις δικτύου και εκτέλεση σεναρίων. Σε αυτό το εγχειρίδιο θα σας δείξουμε ακριβώς πώς να δημιουργήσετε ένα sandbox, **ανοίγοντας αρχείο HTML σε sandbox** με ασφάλεια, και **να ανακτήσετε τον τίτλο HTML Java** χωρίς να επιτρέψετε σε εξωτερικούς πόρους να διαρρεύσουν. Τα βήματα είναι σύντομα, ο κώδικας είναι έτοιμος‑για‑εκτέλεση, και θα καταλάβετε γιατί κάθε ρύθμιση είναι σημαντική.
@@ -180,8 +176,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxDemo
 **Τελευταία ενημέρωση:** 2026-04-12  
 **Δοκιμάστηκε με:** Aspose.HTML for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

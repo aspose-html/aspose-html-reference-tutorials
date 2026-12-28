@@ -26,10 +26,6 @@ title: Vytvoření Memory Stream v C# – Kompletní průvodce s renderováním 
 url: /cs/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Memory Stream v C# – Kompletní průvodce s renderováním HTML a exportem ZIP
 
 Už jste se někdy zamysleli, jak **vytvořit memory stream** v C# a poté převést HTML dokument na PNG obrázek, ZIP soubor nebo dokonce během běhu změnit styl písma? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují in‑memory reprezentaci dokumentu, ale nechtějí zasahovat do souborového systému.  
@@ -275,8 +271,3 @@ Pokud jste připraveni posunout to dál, zkuste:
 - **Sloučit více HTML stránek** do jednoho ZIP pro hromadný export.
 
 Neváhejte experimentovat a pokud narazíte na problém, zanechte komentář. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

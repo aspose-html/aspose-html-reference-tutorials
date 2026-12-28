@@ -31,10 +31,6 @@ title: Преобразовать HTML в PDF в C# – установить с
 url: /ru/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF на C# – программная установка стиля шрифта
 
 Если вам нужно **преобразовать HTML в PDF** в .NET‑приложении, этот учебник проведёт вас через полное, готовое к использованию в продакшене решение. Вы увидите, как **программно установить стиль шрифта**, улучшить рендеринг изображений и включить подсказки текста — всё без выхода из вашего кода C#.
@@ -224,8 +220,3 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 - [Преобразовать HTML в PDF в .NET с помощью Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Преобразовать SVG в PDF в .NET с помощью Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

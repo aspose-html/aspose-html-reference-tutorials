@@ -28,10 +28,6 @@ title: 在 C# 中將 HTML 轉換為 PDF – 程式化設定字型樣式
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 PDF – 程式化設定字型樣式
 
 如果您需要在 .NET 應用程式中 **將 HTML 轉換為 PDF**，本教學將帶您完成一個完整、可投入生產環境的解決方案。您將學會如何 **程式化設定字型樣式**、改善影像渲染，並啟用文字 hinting，全部都在 C# 程式碼中完成。
@@ -229,8 +225,3 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 - [將 HTML 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [建立具樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [將 SVG 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

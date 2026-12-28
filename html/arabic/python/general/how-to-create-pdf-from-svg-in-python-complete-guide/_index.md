@@ -46,10 +46,6 @@ title: كيفية إنشاء ملف PDF من SVG في بايثون – دليل 
 url: /ar/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF من SVG في بايثون – دليل شامل
 
 إذا كنت بحاجة إلى **إنشاء PDF من SVG** بسرعة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سنستعرض عملية تحويل ملف SVG إلى PDF باستخدام محول شائع من SVG إلى PDF، بحيث يمكنك تضمين الرسومات المتجهة في التقارير، الفواتير، أو الكتب الإلكترونية دون مغادرة كود بايثون الخاص بك.
@@ -265,8 +261,6 @@ if __name__ == "__main__":
 
 ### مخرجات وحدة التحكم المتوقعة
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -274,8 +268,3 @@ if __name__ == "__main__":
 - [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg إلى pdf java – إنشاء PDF من SVG باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

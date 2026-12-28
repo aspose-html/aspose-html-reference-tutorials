@@ -59,10 +59,6 @@ title: كيفية تحديد حدود الموارد المتداخلة عند �
 url: /ar/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حد للموارد المتداخلة عند معالجة HTML باستخدام Aspose.HTML للغة بايثون
 
 إذا كنت بحاجة إلى **تحديد حد للموارد المتداخلة** أثناء عرض أو تحويل HTML، يوضح لك هذا الدليل الخطوات الدقيقة لتكوين Aspose.HTML للغة بايثون. التحكم في عمق معالجة الموارد يمنع التكرار غير المنضبط عندما تتضمن الصفحة عدة طبقات من مراجع CSS أو JavaScript أو الصور.
@@ -235,8 +231,3 @@ load_options.network_options = network_opts
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: كيفية تعديل SVG – دليل بايثون الكامل للمب
 url: /ar/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل SVG – دليل بايثون الكامل للمبتدئين
 
 هل تساءلت يومًا **كيف تعديل SVG** دون فتح محرر رسومي؟ ربما تحتاج إلى تغيير لون أيقونة في الوقت الفعلي أو إنشاء مجموعة من الشعارات المخصصة لحملة تسويقية. الخبر السار هو أنك تستطيع فعل كل ذلك—والمزيد—مباشرةً من بايثون. في هذا الدرس سنستعرض تحميل ملف SVG، تغيير لون التعبئة، واستكشاف بعض الحيل الإضافية لتعامل قوي مع SVG باستخدام بايثون.
@@ -278,8 +274,3 @@ if __name__ == "__main__":
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [تحويل SVG إلى PDF باستخدام Aspose.HTML في .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [عرض مستند SVG كـ PNG باستخدام Aspose.HTML في .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

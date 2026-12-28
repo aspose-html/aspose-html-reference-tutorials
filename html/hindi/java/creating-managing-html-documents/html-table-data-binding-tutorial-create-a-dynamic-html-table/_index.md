@@ -71,10 +71,6 @@ title: HTML टेबल डेटा बाइंडिंग ट्यूट�
 url: /hi/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html table data binding – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको **html table data binding** की आवश्यकता है ताकि JSON सूची को एक लाइव HTML तालिका में बदला जा सके, तो यह गाइड आपको ठीक-ठीक बताता है कि इसे कैसे करें। आप डेटा को मर्ज करना, संग्रह के माध्यम से लूप करना, और **पहला नाम दिखाएँ** को अन्य फ़ील्ड्स के साथ बिना दोहरावदार मार्कअप लिखे दिखाना सीखेंगे।
@@ -276,8 +272,3 @@ A: पेजिनेशन एक अलग मुद्दा है। आप
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

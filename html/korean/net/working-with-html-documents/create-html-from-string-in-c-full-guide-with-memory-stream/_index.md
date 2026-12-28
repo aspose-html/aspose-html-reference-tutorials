@@ -22,10 +22,6 @@ title: C#에서 문자열을 사용해 HTML 생성 – 메모리 스트림을 �
 url: /ko/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문자열에서 HTML 생성 (C#) – 메모리 스트림을 활용한 전체 가이드
 
 파일 시스템에 손대지 않고 메모리 안에서 **문자열로부터 HTML을 생성**해야 할 때가 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 동적으로 마크업을 생성해야 할 때—예를 들어 이메일 템플릿이나 PDF 변환용—임시 파일이 디스크에 남는 것을 원하지 않습니다.  
@@ -269,8 +265,3 @@ C#에서 **문자열로부터 HTML을 생성**하고, **커스텀 리소스 핸�
 이 패턴은 이메일 템플릿, PDF 생성, 혹은 실시간으로 HTML 마크업이 필요한 모든 시나리오에 유연하게 적용할 수 있습니다. 다음 단계로는 이미지를 Base64로 삽입하거나, `HtmlSaveOptions`를 활용해 최소화(minification)하고, 문자열을 Aspose.PDF에 전달해 PDF 변환을 시도해 보세요.
 
 리소스 처리, 인코딩, 성능 등에 대해 더 궁금한 점이 있으면 아래 댓글에 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

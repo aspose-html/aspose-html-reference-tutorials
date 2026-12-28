@@ -36,10 +36,6 @@ title: GitLab मार्कडाउन फ़्लेवर के साथ
 url: /hi/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GitLab मार्कडाउन फ्लेवर के साथ HTML को Markdown में बदलें
 
 यदि आपको **HTML को Markdown में बदलना** है, तो यह गाइड आपको एक पूर्ण समाधान दिखाता है जो **GitLab मार्कडाउन फ्लेवर** को सक्रिय करता है। आप सीखेंगे कि GitLab‑विशिष्ट मार्कडाउन सुविधाओं को कैसे सक्षम करें और एक HTML फ़ाइल को एक साफ़ `README.md` में बदलें जो GitLab रिपॉज़िटरीज़ के लिए तैयार हो।
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

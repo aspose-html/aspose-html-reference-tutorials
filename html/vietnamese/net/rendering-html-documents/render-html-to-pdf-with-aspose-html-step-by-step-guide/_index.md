@@ -22,10 +22,6 @@ title: Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn từng
 url: /vi/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất HTML sang PDF với Aspose.HTML – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **render HTML to PDF** mà không phải vật lộn với trình duyệt không giao diện hoặc dịch vụ bên thứ ba không ổn định? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi cần một cách đáng tin cậy để chuyển HTML có kiểu sang PDF sắc nét, đặc biệt khi đầu ra phải trông giống hệt trang web.  
@@ -217,8 +213,3 @@ Bạn muốn mở rộng hơn? Hãy thử:
 Bạn cứ tự do thử nghiệm, phá vỡ và sau đó sửa lại—đó là cách thực sự làm chủ việc tạo PDF. Nếu gặp khó khăn, hãy để lại bình luận hoặc kiểm tra tài liệu Aspose.HTML để biết chi tiết API sâu hơn.
 
 **Chúc lập trình vui vẻ, và tận hưởng việc chuyển HTML của bạn thành các PDF tuyệt đẹp!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

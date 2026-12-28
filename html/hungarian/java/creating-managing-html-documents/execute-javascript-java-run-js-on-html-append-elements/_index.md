@@ -23,10 +23,6 @@ title: JavaScript végrehajtása – JS futtatása HTML-en és elemek hozzáadá
 url: /hu/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript Java végrehajtása – JS futtatása HTML-en és elemek hozzáadása
 
 Gondolkodtál már azon, hogyan **execute JavaScript Java**-t futtathatsz böngésző indítása nélkül? Lehet, hogy van egy HTML jelentésed, amelyet gyorsan módosítani kell, vagy egyszerűen programozottan szeretnél egy `<p>` elemet hozzáadni a Java backend‑edből. A jó hír, hogy nem kell nehéz motor, mint a Node.js – az Aspose.HTML egy könnyű `ScriptEngine`‑et biztosít, amely közvetlenül egy `HTMLDocument`-on futtatja a JavaScript‑et.
@@ -210,8 +206,3 @@ Most bemutattuk, hogyan **execute JavaScript Java** kódot **run javascript on h
 Ha készen állsz a további felfedezésre, próbáld meg betölteni egy távoli URL‑t, manipulálni CSS osztályokat, vagy akár egy teljes külső szkript fájlt kiértékelni. Ugyanaz a minta – load → bind → evaluate → verify – jól szolgál majd minden DOM‑központú automatizálási feladathoz.
 
 További kérdéseid vannak a **run js from java**‑ról, vagy segítségre van szükséged a megközelítés skálázásához? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

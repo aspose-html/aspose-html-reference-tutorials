@@ -23,10 +23,6 @@ title: HTML címének kinyerése Java-ban – Teljes Sandbox útmutató
 url: /hu/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML címének kinyerése Java-ban – Teljes Sandbox útmutató
 
 Valaha szükséged volt **extract title from HTML**-re, de nem tudtad, hogyan futtasd biztonságosan az oldalt?  
@@ -180,8 +176,3 @@ Nyugodtan kísérletezz — cseréld ki a képernyőméreteket, növeld az idők
 Ha furcsaságokba ütközöl, hagyj egy megjegyzést vagy nézd meg az Aspose HTML for Java dokumentációt — rengeteg példa található a keretek, SVG és egyéb elemek kezelésére.
 
 Boldog kódolást, és legyenek a címeid mindig pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

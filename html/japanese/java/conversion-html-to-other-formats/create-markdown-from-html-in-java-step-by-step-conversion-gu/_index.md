@@ -21,10 +21,6 @@ title: JavaでHTMLからMarkdownを作成する – ステップバイステッ�
 url: /ja/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLからMarkdownを作成する – 完全ステップバイステップガイド
 
 Javaで **HTMLからMarkdownを作成** したいと思ったことはありませんか？ でもどこから始めればいいか分からない…という方は多いです。Web コンテンツを静的サイトジェネレータやドキュメントパイプラインに流し込もうとすると、多くの開発者が壁にぶつかります。良いニュースは、数行のコードと適切なライブラリさえあれば、HTML をすぐに Markdown に変換できるということです。
@@ -188,8 +184,3 @@ markdownOptions.setImageUrlResolver(url -> url.replace("images/", "assets/"));
 - **Read more about Aspose.HTML** – 公式ドキュメント (https://docs.aspose.com/html/java/) には、カスタムタグハンドラや CSS 対応レンダリングなど高度なオプションが掲載されています。
 
 **java html to markdown** に関する質問や、変な HTML スニペットでつまずいたら、下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

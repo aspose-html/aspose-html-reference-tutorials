@@ -53,10 +53,6 @@ tags:
 title: "Hogyan futtassunk JavaScript-et Java-ban a CompletableFuture használatával"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása CompletableFuture-val
 
 A JavaScript futtatása egy Java‑alkalmazáson belül korábban azt jelentette, hogy vagy blokkolod a UI szálat, vagy egy külső Node folyamatot indítasz. Ma már **java‑ban javascriptet futtathatsz** biztonságosan és aszinkron módon néhány sor kóddal. Ebben az útmutatóban megmutatjuk, hogyan hozhatsz létre egy sandboxolt `ScriptEngine`‑t, hogyan adsz hozzá egy nem‑blokkoló késleltetést, és hogyan kapcsolod össze a JavaScript promise‑t egy Java `CompletableFuture`‑val. A végére kapsz egy másol‑és‑beilleszt sablont, amely bármely Java projektben működik, legyen az asztali eszköz vagy micro‑service.
@@ -234,11 +230,3 @@ A: Igen. Használd a `scriptEngine.put("myObject", javaObject)`‑t a kiértéke
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

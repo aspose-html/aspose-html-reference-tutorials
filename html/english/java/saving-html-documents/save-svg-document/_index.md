@@ -7,10 +7,6 @@ weight: 14
 url: /java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save SVG Document in Aspose.HTML for Java
 
 ## Introduction
@@ -73,10 +69,3 @@ Absolutely! SVG supports complex shapes and paths, so you can get as creative as
 You can check out the [Aspose HTML documentation](https://reference.aspose.com/html/java/) for detailed information about its classes and methods.
 ### Is there support available for Aspose products?
 Yes, you can visit the [Aspose Forum](https://forum.aspose.com/c/html/29) for support and community discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

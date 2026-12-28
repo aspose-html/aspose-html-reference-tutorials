@@ -51,10 +51,6 @@ title: Cara java mendapatkan versi jar – panduan cepat
 url: /id/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan versi perpustakaan di Java – panduan cepat untuk menampilkan versi perpustakaan
 
 Pernah perlu **mendapatkan versi perpustakaan** saat men-debug aplikasi Java dan tidak yakin harus mencari di mana? Anda tidak sendirian; banyak pengembang mengalami hal ini ketika proses build terasa “misterius”. Kabar baiknya, mengambil versi tersebut sangat mudah—hanya satu panggilan, dan Anda dapat **menampilkan versi perpustakaan** langsung di konsol. Dalam panduan ini kami juga akan membahas cara **mencetak versi perpustakaan java** untuk Aspose.HTML, sehingga Anda tidak akan lagi bertanya‑tanya jar mana yang sebenarnya sedang dijalankan.
@@ -255,10 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Dapatkan Versi Perpustakaan di Java Panduan Cepat untuk Menampilkan Versi Perpustakaan](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Baca File ZIP Java – Tutorial Penanganan Pesan Aspose.HTML](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Baca Entri ZIP Java – Penangan ZIP di Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

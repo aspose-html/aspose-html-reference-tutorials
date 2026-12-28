@@ -22,10 +22,6 @@ title: How to Encrypt PDF in Java – Password Protect PDF from HTML
 url: /java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Encrypt PDF in Java – Password Protect PDF from HTML
 
 Ever wondered **how to encrypt PDF** files directly from your Java code? Maybe you’re building a web portal that lets users download reports, but you need to keep those documents safe from prying eyes. The good news? With Aspose.HTML for Java you can **password protect PDF** files while you’re converting HTML pages to PDF—no extra tools, no manual steps.
@@ -214,8 +210,3 @@ We started with the question **how to encrypt PDF** while converting HTML to PDF
 - **Explore other permission combos**: try disabling printing for highly confidential documents.
 - **Batch‑process multiple HTML files**: wrap the conversion in a loop and generate a zip of encrypted PDFs.
 - **Combine with digital signatures**: after encryption, use Aspose.PDF to add a cryptographic signature for non‑repudiation
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

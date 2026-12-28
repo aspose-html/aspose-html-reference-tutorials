@@ -50,10 +50,6 @@ title: Vytvořte HTMLDocument ze řetězce – Kompletní průvodce Pythonem
 url: /cs/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTMLDocument ze stringu – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamysleli, jak **vytvořit HTMLDocument ze stringu** bez nutnosti dotýkat se souborového systému? V mnoha automatizačních skriptech obdržíte surové HTML – možná z API nebo šablonovacího enginu – a musíte s ním zacházet jako se skutečným dokumentem. Dobrá zpráva? Můžete vytvořit objekt `HTMLDocument` přímo z tohoto řetězce, vložit **inline SVG v HTML** a poté vše uložit jedním voláním.  
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

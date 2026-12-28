@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링하는 방법 – 완전 가이드
 url: /ko/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링하는 방법 – 완전 가이드
 
 **How to render html**은 개발자가 웹 페이지의 정적 이미지를 필요로 할 때 자주 묻는 질문입니다. 이 튜토리얼에서는 Aspose.Html 라이브러리를 사용해 **how to render html**을 PNG 파일로 변환하는 과정을 단계별로 안내하고, **convert html to image**, **set output image size** 및 텍스트 힌팅을 활용해 더 선명한 결과를 얻는 방법도 소개합니다.  
@@ -204,8 +200,3 @@ HTML을 로드한 뒤 DOM 메서드로 원하는 요소를 찾아 `rasterizer.Re
 즐거운 코딩 되시고, HTML을 선명한 이미지로 변환하는 재미를 만끽하세요!  
 
 ![How to render html example output](output.png "how to render html example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Renderizar HTML para PDF com Aspose.HTML – Guia passo a passo
 url: /pt/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML para PDF com Aspose.HTML – Tutorial de Programação Completo
 
 Já se perguntou como **renderizar HTML para PDF** sem lutar com um navegador headless ou um serviço de terceiros instável? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de uma maneira confiável de transformar HTML estilizado em um PDF nítido, especialmente quando a saída deve parecer exatamente como a página da web.  
@@ -234,8 +230,3 @@ Quer levar isso adiante? Experimente:
 Sinta‑se à vontade para experimentar, quebrar coisas e depois consertá‑las — é assim que você realmente domina a geração de PDFs. Se encontrar algum problema, deixe um comentário ou consulte a documentação do Aspose.HTML para detalhes mais aprofundados da API.
 
 **Feliz codificação, e aproveite transformar seu HTML em belos PDFs!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

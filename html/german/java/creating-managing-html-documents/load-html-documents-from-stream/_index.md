@@ -67,10 +67,6 @@ url: /de/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML-Dokumente aus einem Stream mit Aspose.HTML für Java lädt
 
 ## Einführung
@@ -174,12 +170,3 @@ A: Bei Schwierigkeiten konsultieren Sie das [Support‑Forum](https://forum.aspo
 - [HTML-Dokumente von URL laden in Aspose.HTML für Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [HTML-Dokumente von Datei laden in Aspose.HTML für Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Dokument‑Lade‑Ereignisse in Aspose.HTML für Java behandeln](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

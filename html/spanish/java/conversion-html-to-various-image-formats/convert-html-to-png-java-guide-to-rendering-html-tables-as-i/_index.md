@@ -24,10 +24,6 @@ title: convertir html a png – Guía de Java para renderizar tablas HTML como i
 url: /es/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir html a png – Guía Java para renderizar tablas HTML como imágenes
 
 ¿Alguna vez necesitaste **convertir html a png** pero no sabías por dónde empezar? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando deben convertir un fragmento de HTML dinámico—especialmente uno construido con JavaScript—en una imagen estática. En este tutorial recorreremos un ejemplo completo y ejecutable que toma una pequeña página HTML, rellena una tabla con JavaScript y, finalmente, la renderiza como un archivo PNG usando Aspose.HTML for Java.  
@@ -198,8 +194,3 @@ Al abrir `table.png`, deberías ver algo como esto:
 Ahora tienes una receta sólida y lista para producción para **convertir html a png** usando Java puro. El tutorial cubrió todo, desde crear un documento HTML vacío, escribir el marcado, **populate html table javascript**, configurar opciones de **render html to png**, y finalmente ejecutar la conversión.  
 
 Siéntete libre de experimentar: prueba tablas más grandes, diferentes temas CSS o incluso incrusta gráficos SVG. Cuando estés listo, explora otras funciones de Aspose.HTML como la conversión a PDF o HTML‑to‑DOCX. ¡Feliz codificación, y que tus capturas de pantalla siempre se vean perfectas al pixel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

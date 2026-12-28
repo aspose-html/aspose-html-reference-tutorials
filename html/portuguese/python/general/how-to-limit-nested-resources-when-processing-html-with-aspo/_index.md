@@ -62,10 +62,6 @@ title: Como limitar recursos aninhados ao processar HTML com Aspose.HTML para Py
 url: /pt/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como limitar recursos aninhados ao processar HTML com Aspose.HTML para Python
 
 Se você precisar **limitar recursos aninhados** ao renderizar ou converter HTML, este guia mostra os passos exatos para configurar o Aspose.HTML para Python. Controlar a profundidade do tratamento de recursos evita recursões descontroladas quando uma página inclui muitas camadas de referências a CSS, JavaScript ou imagens.
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

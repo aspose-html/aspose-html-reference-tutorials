@@ -24,10 +24,6 @@ title: كيفية تشغيل السكريبتات في جافا – دليل ش�
 url: /ar/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تشغّل السكريبتات في جافا – دليل شامل لتنفيذ JavaScript واستخراج البيانات
 
 هل تساءلت يومًا **كيف تشغّل السكريبتات** الموجودة داخل ملف HTML من برنامج جافا بسيط؟ ربما قمت بجلب صفحة، لكن البيانات التي تحتاجها تظهر فقط بعد تشغيل JavaScript الخاص بالصفحة. هذه مشكلة شائعة، خاصةً عند التعامل مع المواقع الديناميكية.  
@@ -250,8 +246,3 @@ Result after JS: Hello from JavaScript!
 - دمج هذا النهج مع Selenium للتحقق البصري.
 
 جرّبه، عدّل الـ HTML، وشاهد مدى مرونة الحل. إذا واجهت أي صعوبات، اترك تعليقًا أدناه – برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

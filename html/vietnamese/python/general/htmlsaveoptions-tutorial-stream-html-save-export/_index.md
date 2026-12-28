@@ -42,10 +42,6 @@ title: 'Hướng dẫn htmlsaveoptions: Lưu và Xuất HTML dạng luồng'
 url: /vi/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn htmlsaveoptions – Lưu & Xuất HTML dạng Stream
 
 Bạn đã bao giờ tự hỏi làm sao **htmlsaveoptions tutorial** có thể xử lý các tệp HTML khổng lồ mà không làm tràn bộ nhớ? Bạn không phải là người duy nhất. Khi cần xuất HTML theo kiểu stream, lời gọi `save()` thông thường có thể bị kẹt với các trang có kích thước gigabyte.  
@@ -240,17 +236,10 @@ Hãy thử trên báo cáo lớn tiếp theo, bản sao trang tĩnh, hoặc pipe
 
 Chúc lập trình vui! 🚀
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

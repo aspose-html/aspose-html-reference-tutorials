@@ -24,10 +24,6 @@ title: Spouštění JavaScriptu v Javě – Kompletní průvodce přidáváním 
 url: /cs/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spuštění JavaScriptu v Javě – Kompletní průvodce přidáváním prvků do těla
 
 Už jste někdy potřebovali **execute JavaScript in Java**, ale nebyli jste si jisti, jak propojit oba světy? Nejste v tom sami. Mnoho vývojářů Java narazí na problém, když chtějí provádět **JavaScript DOM manipulation** bez spouštění plnohodnotného prohlížeče. Dobrá zpráva? S Aspose.HTML můžete spustit skript, **append element to body**, a uložit upravený markup — vše z čistého Java kódu.
@@ -198,8 +194,3 @@ Nyní, když víte, jak **execute JavaScript in Java**, můžete prozkoumat pokr
 Pokud máte zájem o **run JavaScript from Java** pro testování nebo server‑side rendering, zvažte zabalení logiky do utilitní třídy a její opětovné použití napříč mikroservisy.
 
 *Šťastné programování! Neváhejte zanechat komentář, pokud narazíte na problémy nebo chcete sdílet, jak jste tento příklad rozšířili.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

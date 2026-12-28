@@ -32,10 +32,6 @@ title: Πώς να ξεκινήσετε ένα νήμα στη Java – Πλήρ
 url: /el/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ξεκινήσετε νήμα σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ξεκινήσετε νήμα** σε Java χωρίς να πνίγεστε σε κώδικα boilerplate; Δεν είστε μόνοι. Είτε χτίζετε έναν web crawler, έναν ενημερωτή UI, ή απλώς χρειάζεστε να εκχωρήσετε έναν βαριά υπολογισμό, η κατάκτηση της δημιουργίας νημάτων είναι μια απαραίτητη δεξιότητα για κάθε προγραμματιστή Java.
@@ -224,8 +220,3 @@ Worker-2: 2567
 - [Σταθερό thread pool java – Παράλληλος Καθαρισμός HTML με ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Πώς να Επεξεργαστείτε HTML Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

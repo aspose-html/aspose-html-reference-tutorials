@@ -24,10 +24,6 @@ title: Como carregar HTML em Java – Compare XPath e seletor CSS
 url: /pt/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar HTML em Java – Compare XPath e CSS Selector
 
 Já precisou **carregar HTML** em um aplicativo Java, mas não tinha certeza de qual método de consulta escolher? Você não está sozinho — a maioria dos desenvolvedores encontra essa barreira ao iniciar a extração de HTML ou a manipulação do DOM. A boa notícia? Com Aspose.HTML você pode carregar um arquivo HTML em uma única linha e então decidir se XPath ou um seletor CSS fornecem os resultados mais limpos.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

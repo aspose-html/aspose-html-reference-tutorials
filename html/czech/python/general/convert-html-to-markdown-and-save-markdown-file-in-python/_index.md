@@ -58,10 +58,6 @@ title: Převod HTML na Markdown a uložení souboru Markdown v Pythonu
 url: /cs/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown a uložení souboru markdown v Pythonu
 
 Pokud potřebujete **převést HTML na markdown**, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte přesně, jak povolit zpracování externích zdrojů a jak **uložit soubor markdown** bez opuštění vašeho Python prostředí. Ať už migrujete blog, generujete dokumentaci nebo budujete pipeline pro statické stránky, níže uvedené kroky pokrývají celý workflow **html to markdown python**.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown – krok za krokem Python průvodce](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Převod HTML na Markdown s Pythonem – kompletní průvodce](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Převod HTML na Markdown v Pythonu – uložení HTML jako Markdown s Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

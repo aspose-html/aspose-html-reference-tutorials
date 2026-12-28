@@ -63,10 +63,6 @@ title: Como habilitar antialiasing na renderização de HTML para PNG
 url: /pt/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar antialiasing ao renderizar HTML para PNG
 
 Já se perguntou **como habilitar antialiasing** ao transformar uma página da web em uma imagem PNG nítida? Você não está sozinho — muitos desenvolvedores encontram um obstáculo quando o resultado parece serrilhado ou borrado. A boa notícia é que, com Aspose.HTML, você pode suavizar essas bordas em apenas algumas linhas de código. Neste tutorial, percorreremos os passos exatos para renderizar HTML para PNG, converter HTML em imagem e, finalmente, **salvar HTML como PNG** com antialiasing ativado.
@@ -234,7 +230,6 @@ class Program
         Save
 ```
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -242,8 +237,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como usar Aspose para renderizar HTML para PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Como renderizar HTML para PNG com Aspose – Guia completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Renderizar HTML como PNG em .NET com Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

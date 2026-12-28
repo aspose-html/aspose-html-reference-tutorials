@@ -35,10 +35,6 @@ title: كيفية فتح الروابط في علامة تبويب جديدة ب
 url: /ar/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فتح الروابط في علامة تبويب جديدة باستخدام Java
 
 إذا كنت بحاجة إلى **فتح الروابط في علامة تبويب جديدة** من ملف HTML ثابت، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم **تحليل HTML في Java**، **العثور على الروابط الخارجية**، **إضافة target blank**، و**حفظ HTML المعدل** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -224,8 +220,3 @@ public class LinkUpdater {
 - [كيفية استخدام CSS في Java – تحميل HTML، عد الروابط وتقييم XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [إنشاء عنصر HTML جديد باستخدام Java – دليل Aspose.HTML الكامل](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

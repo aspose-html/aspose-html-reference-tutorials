@@ -67,10 +67,6 @@ title: HTML 轉 PDF 教學 – 使用 Aspose.HTML 將 HTML 檔案轉換為 PDF
 url: /zh-hant/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF 教學 – 使用 Aspose.HTML 將 HTML 檔案轉換為 PDF
 
 有沒有想過如何在不使用瀏覽器列印對話框的情況下，將網頁轉換成可列印的 PDF？這正是 **html to pdf tutorial** 所要解決的問題。在本指南中，你將看到如何僅用三行 Python 程式碼，使用功能強大的 **Aspose.HTML** 函式庫 **generate pdf from html**。
@@ -286,8 +282,3 @@ A: `PdfSaveOptions` 類別提供 `encrypt` 與 `user_password` 欄位。將它�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

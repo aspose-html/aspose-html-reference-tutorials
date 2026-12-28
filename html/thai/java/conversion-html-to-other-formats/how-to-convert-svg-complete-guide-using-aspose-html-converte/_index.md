@@ -49,10 +49,6 @@ title: วิธีแปลง SVG เป็น PNG ใน Java ด้วย As
 url: /th/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง SVG เป็น PNG ใน Java ด้วย Aspose HTML
 
 หากคุณต้องการ **แปลง SVG เป็น PNG** อย่างรวดเร็วพร้อมคงความคมของเวกเตอร์ไว้ คุณมาถูกที่แล้ว ในหลายโครงการเว็บและโมบาย ไอคอน SVG เหมาะสำหรับการขยายขนาด แต่ระบบต่อท้ายมักต้องการรูปแบบบิตแมพเช่น PNG หรือ JPEG สำหรับอีเมล, PDF หรือเบราว์เซอร์เก่า Aspose.HTML for Java ทำให้การแปลงนี้ง่ายดาย ช่วยให้คุณควบคุม **การตั้งค่าคุณภาพ JPEG**, ปรับขนาดได้ทันที, และประมวลผลแบบกลุ่มของสไปรท์ชีตทั้งหมด
@@ -292,8 +288,6 @@ A: มี, ใช้ `PngOptions.setMetadata(...)` เพื่อแนบค�
 
 ![ภาพประกอบกระบวนการแปลง SVG เป็น PNG – วิธีแปลง svg](image.png "ภาพประกอบวิธีแปลง svg")
 
-
-
 ---
 
 **Last Updated:** 2026-09-14  
@@ -347,11 +341,3 @@ java -cp ".:libs/*" SvgToPngAndJpeg
 - [แปลง HTML เป็น PNG ด้วย Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [วิธีแปลง SVG เป็น XPS ด้วย Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [แปลง HTML เป็น PNG ด้วย Aspose.HTML Message Handlers ใน Java](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

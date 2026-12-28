@@ -33,10 +33,6 @@ title: Pythonを使ってHTMLからMarkdownを作成する方法
 url: /ja/python/general/how-to-create-markdown-from-html-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからMarkdownをPythonで作成する方法
 
 If you need to **HTMLからMarkdownを作成**, this short guide shows exactly how to do it with Python. You’ll see a clear, three‑step script that loads an HTML file, configures Git‑flavored Markdown output, and writes the result to disk.  
@@ -175,8 +171,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NETでAspose.HTMLを使用してHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [MarkdownをHTMLに変換 – PDF出力付きJavaガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

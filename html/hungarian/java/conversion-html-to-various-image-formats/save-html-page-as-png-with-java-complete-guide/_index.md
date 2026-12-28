@@ -57,10 +57,6 @@ title: HTML oldal mentése PNG-ként Java-val – Teljes útmutató
 url: /hu/java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML oldal mentése PNG-ként Java-val – Teljes útmutató
 
 Valaha is elgondolkodtál, hogyan **mentheted el az HTML oldalt PNG-ként** Java-val anélkül, hogy fej nélküli böngészőkkel küzdenél? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk egy weboldal képként történő renderelésén az Aspose.HTML segítségével, és még megmutatjuk, hogyan **állíthatod be az eszköz pixelarányát** a tiszta mobil képernyőképekhez. A végére pontosan tudni fogod, hogyan **konvertálj HTML-t képpé Java** stílusban, találgatás nélkül.
@@ -242,8 +238,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML PNG-re Java - HTML konvertálása PNG-re az Aspose.HTML segítségével](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Hogyan konvertáljunk HTML-t JPEG-re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Hogyan használjuk az Aspose‑t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

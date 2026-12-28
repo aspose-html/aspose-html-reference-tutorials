@@ -81,10 +81,6 @@ url: /ko/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java에서 HTML 문서 저장 방법
 
 ## 소개
@@ -217,15 +213,8 @@ A: 라이선스는 [Aspose 구매 페이지](https://purchase.aspose.com/buy)를
 **테스트 환경:** Aspose.HTML for Java 23.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java에서 빈 HTML 문서 만들기](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java에서 문자열로 HTML 문서 만들기](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java에서 URL로 HTML 문서 로드하기](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

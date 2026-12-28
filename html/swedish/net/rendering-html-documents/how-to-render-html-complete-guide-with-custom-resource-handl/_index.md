@@ -22,10 +22,6 @@ title: Hur man renderar HTML – Komplett guide med anpassad resurs‑hanterare
 url: /sv/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så renderar du HTML – Komplett guide med anpassad resurs‑hanterare
 
 Har du någonsin undrat **hur man renderar HTML** till en bitmap utan att själv jonglera med en webbläsarmotor? Du är inte ensam. Många utvecklare stöter på problem när de snabbt behöver en skärmdump av en dynamisk sida för e‑post, rapporter eller miniatyrer. Den goda nyheten? Med Aspose.HTML kan du omvandla vilken HTML‑sträng som helst till en bild – utan UI, utan headless Chrome, bara ren C#‑kod.
@@ -221,8 +217,3 @@ Vi har gått igenom **hur man renderar HTML** till en bitmap helt i minnet, utfo
 Redo för nästa steg? Prova att byta PNG‑utdata mot JPEG, experimentera med olika sidstorlekar, eller koppla hanteraren till ett cache‑lager så att återkommande renderingar blir omedelbara. Himlen är gränsen när du själv styr varje resurs.
 
 Har du frågor eller ett coolt användningsfall du vill dela? Lägg en kommentar nedan, och lycka till med renderingarna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

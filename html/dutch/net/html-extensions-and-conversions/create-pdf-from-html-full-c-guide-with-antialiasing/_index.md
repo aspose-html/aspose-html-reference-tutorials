@@ -22,10 +22,6 @@ title: PDF maken van HTML – Complete C#‑gids met antialiasing
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PDF van HTML – Complete C# Tutorial
 
 Heb je ooit **PDF maken van HTML** nodig gehad maar wist je niet welke bibliotheek je scherpe tekst en vloeiende graphics zou geven? Je bent niet de enige. Veel ontwikkelaars worstelen met het converteren van webpagina's naar afdrukbare PDF's terwijl ze de lay-out, lettertypen en beeldkwaliteit behouden.
@@ -298,8 +294,3 @@ Vervolgens kun je **hoe HTML naar PDF converteren** verkennen met aangepaste kop
 Heb je meer vragen? Laat een reactie achter, experimenteer met de opties, en happy coding! 
 
 ![Diagram dat de stroom toont van HTML‑bestand → Aspose.HTML‑engine → PDF‑bestand (create pdf from html)](image-placeholder.png "Create PDF from HTML conversiestroom")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

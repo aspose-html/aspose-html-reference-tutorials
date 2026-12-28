@@ -76,10 +76,6 @@ title: JavaでMarkdownからPDFを作成 – シンプルなワンライナー�
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-simple-one-liner-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでMarkdownからPDFを作成 – シンプルなワンライナーガイド
 
 何十ものライブラリと格闘せずに **MarkdownからPDFを作成** したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者が `.md` のメモをレポート、ドキュメント、または電子書籍用の洗練された PDF に変換したいと考えており、Java のコード一行で動作するソリューションを求めています。
@@ -278,10 +274,3 @@ A: はい。変換前に `pdfOptions.setDefaultFont("Arial")` を使用し、`pd
 - [Markdown を HTML に変換 Java - Aspose.HTML で変換](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML を PDF に変換する方法 Java – Aspose.HTML for Java を使用](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML を PDF に変換 Java – Aspose.HTML の環境設定](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

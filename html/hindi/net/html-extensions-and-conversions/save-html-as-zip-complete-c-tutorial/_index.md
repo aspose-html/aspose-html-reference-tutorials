@@ -21,10 +21,6 @@ title: HTML को ZIP के रूप में सहेजें – पू�
 url: /hi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **HTML को ZIP के रूप में सहेजें** बिना थर्ड‑पार्टी टूल्स के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को पूरी वेबपेज—जिसमें इमेजेज, CSS, और स्क्रिप्ट्स शामिल हैं—को आर्काइव करने की जरूरत होती है ताकि वे इसे शिप कर सकें, स्टोर कर सकें, या बाद में विश्लेषण कर सकें। अच्छी खबर? Aspose.HTML के साथ आप इसे प्रोग्रामेटिकली कर सकते हैं, और ट्रिक एक **कस्टम रिसोर्स हैंडलर** में है जो प्रत्येक फेच किए गए एसेट को सीधे एक ZIP एंट्री में लिखता है।
@@ -212,8 +208,3 @@ using (var zip = ZipFile.OpenRead(zipPath))
 अगला क्या? `FileStream` को `MemoryStream` से बदलें ताकि ZIP को सीधे ASP.NET Core API एंडपॉइंट से रिटर्न किया जा सके। या निकाले गए CSS की पोस्ट‑प्रोसेसिंग के साथ प्रयोग करें—शायद स्टोर करने से पहले एक मिनिफायर चलाएँ। संभावनाएँ लगभग अनंत हैं, और मूल अवधारणा वही रहती है: Aspose.HTML को फेच करने दें, और आपके हैंडलर को लिखने दें।
 
 यदि आपको कोई समस्या आती है, तो चेतावनियों के लिए कंसोल आउटपुट देखें, और ऊपर दिए गए टिप्स को याद रखें। खुशहाल आर्काइविंग! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

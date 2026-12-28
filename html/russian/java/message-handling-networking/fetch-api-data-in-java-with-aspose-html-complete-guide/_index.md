@@ -47,10 +47,6 @@ title: Получение данных API в Java с Aspose.HTML — Полно
 url: /ru/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch api data in Java with Aspose.HTML – Полное руководство
 
 Когда‑то задавались вопросом, как **fetch api data** в Java, не покидая комфорт вашей IDE? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно вызвать удалённый сервис из HTML‑страницы, отрендеренной Aspose.HTML, а затем вернуть результат обратно в Java.  
@@ -275,8 +271,3 @@ Aspose.HTML поставляется со своим JavaScript‑движком
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: HTML dokumentum betöltése streaminggel Pythonban
 url: /hu/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load html document with streaming in Python
 
 Ha **load html document** fájlokat kell betölteni, amelyek több száz megabájtosak vagy nagyobbak, gyorsan memóriahasználati problémákkal fogsz szembesülni. Ez az útmutató egy teljes, azonnal futtatható megoldást mutat be, amely **HTML streaming**-et használ a memóriafogyasztás alacsonyan tartásához, miközben teljes hozzáférést biztosít a dokumentum tartalmához.
@@ -230,8 +226,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML dokumentum betöltése Java – Teljes útmutató XPath és CSS használatával](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [HTML betöltése URL segítségével .NET-ben az Aspose.HTML használatával](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Hogyan engedélyezzük a JavaScript-et az Aspose HTML-ben – HTML betöltése és szöveg lekérése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

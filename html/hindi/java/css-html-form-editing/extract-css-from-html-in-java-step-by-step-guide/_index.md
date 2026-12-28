@@ -25,10 +25,6 @@ title: जावा में HTML से CSS निकालें – चर�
 url: /hi/java/css-html-form-editing/extract-css-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML से CSS निकालें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी जावा कोड लिखते समय **HTML से CSS निकालने** की ज़रूरत पड़ी है? HTML से CSS निकालना एक घास के ढेर में सुई खोजने जैसा महसूस हो सकता है, खासकर जब आपको कास्केड चलने के बाद अंतिम गणना किए गए मानों की भी आवश्यकता हो। अच्छी खबर यह है कि Aspose.HTML के साथ आप इसे कुछ ही लाइनों में कर सकते हैं, परिचित `query selector java` सिंटैक्स और सरल प्रॉपर्टी गेटर्स का उपयोग करके।  
@@ -268,8 +264,3 @@ Computed margin-top: 0px
 ## निष्कर्ष
 
 अब आप जानते हैं कि जावा में Aspose.HTML का उपयोग करके **HTML से CSS निकालना** कैसे है, `query selector java` से तत्वों को पहचानते हुए, फिर *specified* और
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

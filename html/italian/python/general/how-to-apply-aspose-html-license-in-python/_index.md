@@ -61,10 +61,6 @@ title: Come applicare la licenza Aspose HTML in Python
 url: /it/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come applicare la licenza Aspose HTML in Python
 
 Se hai bisogno di **applicare la licenza Aspose HTML** in un progetto Python, questa guida ti mostra esattamente come farlo. Vedrai uno script completo e eseguibile che attiva la licenza Aspose.HTML per .NET e imparerai perché ogni riga è importante.
@@ -254,8 +250,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [come caricare la licenza in Aspose.HTML Python – Guida completa passo‑passo](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [Come impostare la licenza Aspose – Guida completa Python](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [Configurare la licenza Aspose HTML in Python – Guida completa](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

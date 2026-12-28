@@ -49,10 +49,6 @@ title: Jak omezit zdroje v Aspose HTML na PDF (Python)
 url: /cs/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit zdroje v Aspose HTML na PDF (Python)
 
 Už jste se někdy zamysleli **nad tím, jak omezit zdroje** při převodu rozsáhlé webové stránky na úhledný PDF? Nejste v tom sami — mnoho vývojářů narazí na problém, když externí CSS, obrázky nebo skripty proniknou hlouběji, než se očekávalo, což nafoukne velikost souboru nebo dokonce způsobí selhání konverze.  
@@ -257,10 +253,7 @@ Jste připraveni na další krok? Zkuste experimentovat s různými hodnotami hl
 
 Máte otázky nebo obtížnou stránku, která odmítá spolupracovat? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!  
 
-
-
 ![Diagram ilustrující, jak omezit zdroje při převodu Aspose HTML na PDF](image-placeholder.png)
-
 
 ## Co byste se měli naučit dál?
 
@@ -269,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Vytvoření PDF z HTML pomocí Aspose.HTML pro Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

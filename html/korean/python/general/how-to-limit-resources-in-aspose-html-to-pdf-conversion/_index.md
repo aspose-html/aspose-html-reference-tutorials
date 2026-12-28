@@ -60,10 +60,6 @@ title: Aspose HTML을 PDF로 변환할 때 리소스를 제한하는 방법
 url: /ko/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML을 PDF 변환 시 리소스 제한 방법
 
 Aspose로 HTML을 PDF로 변환할 때 **리소스를 제한하는 방법**이 궁금하셨나요? 혼자가 아닙니다—복잡한 페이지가 무한히 많은 스타일, 스크립트, 이미지 등을 불러오면 변환이 멈추거나 메모리가 초과되는 경우가 많습니다. 좋은 소식은? Aspose에 외부 자산을 얼마나 깊게 추적할지 정확히 지정할 수 있어, 프로세스를 빠르고 예측 가능하게 유지할 수 있다는 점입니다.
@@ -234,7 +230,6 @@ else:
 
 ![Aspose HTML을 PDF 변환 중 리소스를 제한하는 방법을 보여주는 다이어그램](https://example.com/limit-resources-diagram.png "리소스 제한 방법")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 기반으로 하며, 유사한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -242,8 +237,3 @@ else:
 - [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/english/java/configuring-environment/configure-fonts/)
 - [HTML을 PDF로 변환 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정이 포함된 단계별 가이드](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

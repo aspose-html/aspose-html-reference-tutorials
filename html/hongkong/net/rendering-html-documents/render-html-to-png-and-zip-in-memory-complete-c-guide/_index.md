@@ -23,10 +23,6 @@ title: 在記憶體中將 HTML 渲染為 PNG 並壓縮為 ZIP – 完整 C# 指�
 url: /zh-hant/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在記憶體中將 HTML 轉換為 PNG 並壓縮為 ZIP – 完整 C# 指南
 
 是否曾經需要即時 **render HTML to PNG** 並將原始檔案與其資源一起打包？也許你正在建立縮圖服務、電子郵件預覽產生器，或是提供自包含 HTML 套件的報表工具。無論情境為何，痛點通常相同：你手上有一段標記字串，想要為它加上樣式，需要一張點陣圖，且希望在不觸及檔案系統的情況下將所有內容壓縮。
@@ -224,8 +220,3 @@ class Program
 我們已完整示範了 **render html to png** 工作流程，同時涵蓋 **create zip in memory**、**load html from string**、**add bold style html** 與 **save html as zip**。程式碼自給自足，只使用 Aspose.HTML 與 .NET 基礎類別庫，展示了點陣圖與壓縮檔兩種輸出。
 
 接下來的步驟？可以將 PNG 換成 JPEG、嘗試 CSS 變形，或直接將 ZIP 串流至 HTTP 回應作為下載端點。亦可在同一壓縮檔中嵌入多個 HTML 頁面——只需建立額外的 `Document` 物件，並以相同的 `resourceHandler` 呼叫 `doc.Save`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

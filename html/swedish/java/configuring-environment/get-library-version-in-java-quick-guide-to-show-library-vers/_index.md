@@ -51,10 +51,6 @@ title: Hur man i Java får jar-version – snabb guide
 url: /sv/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta biblioteksversion i Java – snabbguide för att visa biblioteksversion
 
 Har du någonsin behövt **get library version** medan du felsöker en Java‑app och inte varit säker på var du ska leta? Du är inte ensam; många utvecklare stöter på samma problem när bygget känns som en “mystery‑box”. Den goda nyheten är att hämta versionen är en barnlek—bara ett enda anrop, och du kan **show library version** direkt i din konsol. I den här guiden kommer vi också att gå igenom hur du **print library version java** för Aspose.HTML, så du aldrig undrar vilken jar du faktiskt kör.
@@ -255,10 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Hämta biblioteksversion i Java snabbguide för att visa biblioteksversion](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Läs ZIP‑fil Java – Aspose.HTML Message Handler‑handledning](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Läs ZIP‑post Java – ZIP‑hanterare i Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

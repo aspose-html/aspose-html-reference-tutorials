@@ -20,10 +20,6 @@ title: HTML 제목 가져오기 Java – 화면 너비로 샌드박스에서 페
 url: /ko/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 제목 가져오기 Java – 화면 너비로 샌드박스에서 페이지 렌더링
 
 네트워크 예기치 못한 상황이나 일관되지 않은 렌더링을 피하면서 **get HTML title java** 가 필요했지만 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트에서 페이지 제목은 가장 먼저 찾는 데이터이지만, 특히 페이지가 특정 뷰포트 크기에 의존할 때 이를 신뢰성 있게 가져오는 것은 골칫거리가 될 수 있습니다.  
@@ -169,8 +165,3 @@ We’ve shown you how to **get HTML title java** reliably by creating a sandbox 
 Give it a spin, tweak the screen dimensions, and see how titles change across breakpoints. When you’re comfortable, extend the pattern to scrape meta descriptions, Open Graph tags, or even full DOM fragments. Happy coding, and may your titles always be accurate! 
 
 ![HTML 제목 가져오기 Java 예시 출력](https://example.com/images/get-html-title-java.png "HTML 제목 가져오기 Java – 콘솔 출력에 추출된 제목 표시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

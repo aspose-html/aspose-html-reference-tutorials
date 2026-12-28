@@ -67,10 +67,6 @@ title: Charger une chaîne HTML en C# – guide complet avec gestionnaire person
 url: /fr/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger une chaîne HTML en C# – guide complet avec gestionnaire personnalisé
 
 Si vous devez **charger une chaîne HTML** dans une application C#, ce tutoriel vous montre exactement comment le faire et comment **créer un gestionnaire personnalisé** pour la gestion des ressources. Vous apprendrez également **comment enregistrer un htmldocument** en utilisant **une gestion des ressources personnalisée** afin que chaque image, fichier CSS ou script soit écrit exactement où vous le souhaitez.
@@ -326,8 +322,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

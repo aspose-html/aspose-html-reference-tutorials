@@ -20,10 +20,6 @@ title: 单文件 HTML – 在 C# 中将网页保存为一个 HTML 文件
 url: /zh/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – 在 C# 中将网页保存为单个 HTML 文件
 
 是否曾需要一个 **single file html**，可以直接放入电子邮件或嵌入报告中，而无需追踪外部资源？你并不是唯一有此需求的人。大多数浏览器会将页面拆分为 HTML、CSS、图像和字体，这使得共享变得麻烦。幸运的是，使用 Aspose.Html，你可以从 URL 加载页面，将所有 CSS 和图像内联，并将结果写入单个文件——只需几行 C# 代码。
@@ -222,8 +218,3 @@ namespace SingleFileHtmlDemo
 - 如果需要非 HTML 的归档格式，可探索 Aspose.Html 的 PDF 或图像渲染选项。
 
 祝编码愉快，尽情享受真正 **single file html** 的简洁吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

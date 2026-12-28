@@ -32,10 +32,6 @@ title: जावा में थ्रेड कैसे शुरू कर�
 url: /hi/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में थ्रेड कैसे शुरू करें – पूर्ण गाइड
 
 क्या आपने कभी **how to start thread** in Java बिना बायलरप्लेट कोड में डूबे? आप अकेले नहीं हैं। चाहे आप वेब क्रॉलर बना रहे हों, UI अपडेटर, या सिर्फ भारी गणना को ऑफ‑लोड करना चाहते हों, थ्रेड निर्माण में महारत हासिल करना किसी भी Java डेवलपर के लिए आवश्यक कौशल है।
@@ -240,8 +236,3 @@ Worker-2: 2567
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

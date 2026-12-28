@@ -23,10 +23,6 @@ title: Convertir Word a Imagen en C# – Guía Completa
 url: /es/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Word a Imagen en C# – Guía Completa
 
 ¿Alguna vez necesitaste **convertir Word a imagen** pero no estabas seguro de qué llamadas API usar? No estás solo; muchos desarrolladores se encuentran con este problema al intentar generar miniaturas para vistas previas de documentos. ¿La buena noticia? Con unas pocas líneas de C# puedes renderizar una página DOCX a un PNG nítido, habilitar glyph hinting para texto más definido y aplicar antialiasing para suavizar los bordes. Este tutorial muestra exactamente *how to render docx* archivos, *how to use hinting*, y *apply antialiasing to image* para que puedas *export word page png* sin problemas.
@@ -198,8 +194,3 @@ Acabas de aprender una forma completa y lista para producción de **convertir Wo
 Pruébalo en tu próximo proyecto—ya sea que estés construyendo un sistema de gestión de documentos, un servicio de vistas previas o un panel de informes, este patrón te ahorrará incontables horas de trabajo de UI. ¿Tienes preguntas o quieres compartir cómo personalizaste la canalización? Deja un comentario abajo; estaré encantado de ayudar.
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

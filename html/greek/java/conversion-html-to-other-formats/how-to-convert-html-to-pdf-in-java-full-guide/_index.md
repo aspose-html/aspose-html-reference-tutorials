@@ -22,10 +22,6 @@ title: Πώς να μετατρέψετε HTML σε PDF στη Java – Πλήρ
 url: /el/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε HTML σε PDF σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε html σε pdf** χωρίς να ψάχνετε ατελείωτες συζητήσεις σε φόρουμ; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν εμπόδια όταν χρειάζονται έναν αξιόπιστο τρόπο για να μετατρέψουν μια ιστοσελίδα σε εκτυπώσιμο PDF, ειδικά όταν θέλουν επίσης **να προσθέσουν αριθμούς σελίδων pdf** και να διατηρήσουν το σχέδιο αμετάβλητο.  
@@ -173,8 +169,3 @@ HTMLDocument htmlDoc = new HTMLDocument(rawHtml);
 Δοκιμάστε τον κώδικα, τροποποιήστε το HTML της κεφαλίδας/υποσέλιδου, και πειραματιστείτε με διαφορετικά μεγέθη σελίδας. Όσο περισσότερο πειραματίζεστε, τόσο πιο άνετα θα νιώσετε με τη δημιουργία PDF σε Java.  
 
 Αν αντιμετωπίσατε δυσκολίες ή έχετε ιδέες για περαιτέρω βελτιώσεις, αφήστε ένα σχόλιο παρακάτω. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

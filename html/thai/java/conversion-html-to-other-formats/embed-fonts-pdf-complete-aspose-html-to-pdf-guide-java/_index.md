@@ -23,10 +23,6 @@ title: ฝังฟอนต์ใน PDF – คู่มือ Aspose HTML ไ
 url: /th/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – คู่มือเต็ม Aspose HTML to PDF (Java)
 
 เคยต้องการ **embed fonts pdf** เพื่อให้เอกสารของคุณดูเหมือนกันบนทุกอุปกรณ์หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะส่งสัญญากฎหมาย, เก็บรักษาจดหมายข่าวที่ออกแบบหนัก, หรือเก็บสำเนารายงานระยะยาว, การขาดฟอนต์เป็นปัญหานรก  
@@ -248,8 +244,3 @@ public class ConvertWithAdvancedOptions {
 ลองใช้งาน ปรับระดับ compliance หรือใส่สแนปป์นี้เข้าในบริการสร้างเอกสารขนาดใหญ่ ความเป็นไปได้ไม่มีขีดจำกัดเมื่อคุณเชี่ยวชาญการ embed ฟอนต์และการควบคุมผลลัพธ์ PDF  
 
 มีคำถามหรือกรณีการใช้งานที่น่าสนใจ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

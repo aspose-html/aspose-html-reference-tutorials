@@ -54,10 +54,6 @@ title: How to save HTML as PDF in Python using Aspose
 url: /python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save HTML as PDF in Python using Aspose
 
 If you need to **save HTML as PDF** quickly, Aspose.HTML for Python provides a clean, single‑line API. Whether you are building a reporting service or need to archive web pages, this guide shows you exactly how to convert HTML to PDF Python‑style and handle large documents without running out of memory.
@@ -254,17 +250,10 @@ You now know how to **save HTML as PDF** with Aspose.HTML for Python, how to **c
 
 Happy coding, and enjoy the reliable PDF output your Python scripts now produce!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

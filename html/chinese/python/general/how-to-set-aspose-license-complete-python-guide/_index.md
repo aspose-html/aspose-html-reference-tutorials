@@ -67,10 +67,6 @@ title: 如何设置 Aspose 许可证——完整 Python 指南
 url: /zh/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置 Aspose 许可证 – 完整 Python 指南
 
 是否曾经想过 **如何为你的 Python 项目设置 Aspose 许可证** 而不触及评估限制？你并不是唯一遇到这种情况的人。许多开发者在看到第一条评估信息时会卡住，而一旦了解正确的步骤，解决方法其实非常简单。
@@ -196,8 +192,3 @@ A: 每个产品都有各自的环境变量（`ASPOSE_PDF_LICENSE_PATH`、`ASPOSE
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何在 Aspose.HTML 的 Java 运行时服务中设置超时](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

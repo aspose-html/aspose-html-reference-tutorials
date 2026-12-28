@@ -22,10 +22,6 @@ title: เรียกใช้ JavaScript จาก Java – ตั้งค่
 url: /th/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run JavaScript from Java – ตั้งค่า Custom User-Agent ด้วย Aspose.HTML
 
 เคยต้องการ **run JavaScript from Java** ขณะทำตัวเป็นเบราว์เซอร์จริงหรือไม่? บางทีคุณอาจกำลังดึงข้อมูลจากเว็บไซต์ที่บล็อกเอเจนต์ที่ไม่รู้จัก, หรือคุณแค่ต้องการทดสอบสคริปต์โดยไม่ต้องเปิด Chrome. ในบทแนะนำนี้เราจะแสดงให้คุณเห็นวิธีทำอย่างละเอียด, และเรายังจะครอบคลุม **how to set user-agent** เพื่อให้เซิร์ฟเวอร์ระยะไกลคิดว่าคุณเป็นเบราว์เซอร์เดสก์ท็อปปกติ.
@@ -256,8 +252,3 @@ Each of these topics builds on the foundation we’ve laid here: **run javascrip
 ## ## สรุป
 
 We’ve walked through a complete, runnable example that shows you how to **run JavaScript from Java**, set a custom user‑agent, and fully **configure window settings** to **simulate browser java** behavior. The approach is lightweight
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

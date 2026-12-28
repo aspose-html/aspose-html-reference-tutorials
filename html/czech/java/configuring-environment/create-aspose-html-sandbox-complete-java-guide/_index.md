@@ -48,10 +48,6 @@ title: Jak vytvořit sandbox Aspose java – kompletní průvodce
 url: /cs/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Aspose sandbox java – kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit Aspose HTML sandbox**, ale nebyli jste si jisti, jak udržet načtenou stránku izolovanou od vašeho hlavního JVM? Možná stavíte web‑scraper, testovací prostředí, nebo jen chcete experimentovat se vzdálenými stránkami bez rizika vedlejších efektů. V tomto tutoriálu vás provedeme přesně tímto a také vám ukážeme **jak získat název stránky java** ze sandboxu.  
@@ -243,8 +239,6 @@ A: Můžete přizpůsobit řetězec `User-Agent` v `SandboxOptions` nebo dodat c
 **Q: Is there a way to capture a screenshot of the loaded page?**  
 A: Ano. Po načtení dokumentu zavolejte `document.save("snapshot.png", SaveFormat.Png);` pro export PNG obrázku renderované stránky.
 
-
-
 **Poslední aktualizace:** 2026-09-03  
 **Testováno s:** Aspose.HTML for Java 23.1  
 **Autor:** Aspose
@@ -254,11 +248,3 @@ A: Ano. Po načtení dokumentu zavolejte `document.save("snapshot.png", SaveForm
 - [Jak použít sandbox pro Html do Pdf Java krok za krokem průvodce](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Vytvořit PDF z HTML pomocí Aspose.HTML pro Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Povolit spouštění skriptů v Java kompletní průvodce Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

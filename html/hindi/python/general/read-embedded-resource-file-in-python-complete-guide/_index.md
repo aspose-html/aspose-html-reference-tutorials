@@ -74,10 +74,6 @@ title: Python में एम्बेडेड रिसोर्स फ़ा
 url: /hi/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Embedded Resource फ़ाइल पढ़ें – पूर्ण गाइड
 
 क्या आपको कभी Python में **embedded resource file** पढ़ने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा मॉड्यूल इस्तेमाल करें? आप अकेले नहीं हैं। चाहे आप लाइसेंस, इमेज, या कोई छोटा डेटा फ़ाइल अपने wheel में पैकेज कर रहे हों, रन‑टाइम पर उस रिसोर्स को निकालना एक पहेली सुलझाने जैसा लग सकता है।  
@@ -309,14 +305,8 @@ A: Aspose दस्तावेज़ कहता है कि लाइसे
 
 ![Embedded resource फ़ाइल उदाहरण आरेख](read-embedded-resource.png "Python में embedded resource फ़ाइल पढ़ने की प्रक्रिया का प्रवाह दिखाता आरेख")
 
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java के लिए Aspose.HTML में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Как пройти учебник по лицензированию Aspo
 url: /ru/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пройти обучение лицензированию Aspose.HTML в Python
 
 Если вы ищете **учебник по лицензированию Aspose.HTML**, это руководство проведёт вас через каждый шаг, необходимый для разблокировки полной мощности Aspose.HTML в среде Python. Вы узнаете, как импортировать нужный класс, указать ваш **файл лицензии Aspose.HTML .NET**, и проверить, что библиотека правильно лицензирована.
@@ -196,17 +192,10 @@ print("License active:", lic.is_license_set)  # Should output True
 
 **Готовы к работе?** Примените лицензию, запустите конвертацию и позвольте Aspose.HTML выполнить тяжёлую работу. Если возникнут проблемы, вернитесь к таблице устранения неполадок или обратитесь к официальной документации Aspose.HTML для получения последних рекомендаций по интеграции с .NET. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Using HTML Templates in .NET with Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
