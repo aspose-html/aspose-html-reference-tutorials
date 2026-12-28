@@ -249,6 +249,7 @@ A: 예, 상업용 Aspose.HTML 라이선스를 사용하면 평가 제한이 해�
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## 관련 튜토리얼
 

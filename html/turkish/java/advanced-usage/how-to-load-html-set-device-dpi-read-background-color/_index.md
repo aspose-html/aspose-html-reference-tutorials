@@ -258,6 +258,7 @@ C: Evet, ticari bir Aspose.HTML lisansı değerlendirme sınırlamalarını kald
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## İlgili Öğreticiler
 

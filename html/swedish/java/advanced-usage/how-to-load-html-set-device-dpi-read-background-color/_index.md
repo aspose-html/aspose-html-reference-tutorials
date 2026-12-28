@@ -258,6 +258,7 @@ A: Ja, en kommersiell Aspose.HTML‑licens tar bort utvärderingsgränser och m�
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## Relaterade handledningar
 

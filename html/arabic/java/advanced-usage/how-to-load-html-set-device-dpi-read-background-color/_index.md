@@ -249,6 +249,7 @@ public class SandboxDemo {
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## دروس ذات صلة
 - [كيفية تحويل HTML إلى PDF Java - تعيين هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)

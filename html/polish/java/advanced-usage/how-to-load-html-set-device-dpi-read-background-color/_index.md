@@ -263,6 +263,7 @@ O: Tak, komercyjna licencja Aspose.HTML usuwa ograniczenia wersji próbnej i umo
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## Powiązane samouczki
 

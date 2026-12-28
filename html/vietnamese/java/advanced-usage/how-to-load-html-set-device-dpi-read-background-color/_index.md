@@ -263,6 +263,7 @@ A: Có, giấy phép thương mại của Aspose.HTML loại bỏ giới hạn �
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## Các hướng dẫn liên quan
 

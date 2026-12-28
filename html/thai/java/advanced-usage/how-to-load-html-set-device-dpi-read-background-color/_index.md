@@ -261,6 +261,7 @@ A: Yes, a commercial Aspose.HTML license removes evaluation limits and enables f
 
 ```
 Computed background color: rgba(255,255,255,1)
+```
 
 ## บทแนะนำที่เกี่ยวข้อง
 
