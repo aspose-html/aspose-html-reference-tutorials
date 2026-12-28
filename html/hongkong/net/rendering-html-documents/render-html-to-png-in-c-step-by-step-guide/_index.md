@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 執行程式後，你會在工作目錄看到名為 `output.png` 的檔案。裡面包含以粗斜體樣式渲染的 `<h1>` 標題。
 
-### 預期輸出
-
-| Description | Screenshot |
-|-------------|------------|
-| 渲染的 PNG，顯示 “Aspose.HTML demo – render html to png” 以粗斜體呈現 | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png example output* – 這符合 alt 屬性的 SEO 要求。
-
 ---
 
 ## 步驟 5：完整範例程式  

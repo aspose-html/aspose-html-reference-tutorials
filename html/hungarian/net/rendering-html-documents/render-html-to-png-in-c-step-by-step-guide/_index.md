@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Ha futtatod a programot, a munkakönyvtárban megjelenik egy `output.png` nevű fájl. Ebben a `<h1>` címsor jelenik meg félkövér‑dőlt stílusban.
 
-### Várt kimenet
-
-| Leírás | Képernyőkép |
-|--------|-------------|
-| Renderelt PNG, amely a “Aspose.HTML demo – render html to png” feliratot mutatja félkövér‑dőlt stílusban | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Kép alt szöveg:** *render html to png example output* – ez teljesíti az SEO‑követelményt az alt attribútumokra vonatkozóan.
-
 ---
 
 ## 5. lépés: Teljes működő példa  

@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 إذا شغلت البرنامج، سترى ملفًا باسم `output.png` في دليل العمل. يحتوي على عنوان `<h1>` معروض بنمط غامق مائل.
 
-### الإخراج المتوقع
-
-| الوصف | لقطة الشاشة |
-|-------------|------------|
-| Rendered PNG showing “Aspose.HTML demo – render html to png” in bold italic | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **نص بديل للصورة:** *render html to png example output* – هذا يفي بمتطلبات SEO لسمات alt.
-
 ---
 
 ## الخطوة 5: مثال كامل يعمل  

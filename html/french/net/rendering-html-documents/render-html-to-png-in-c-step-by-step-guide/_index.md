@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Si vous exécutez le programme, vous verrez un fichier nommé `output.png` dans le répertoire de travail. Il contient le titre `<h1>` rendu avec le style gras‑italique.
 
-### Résultat attendu
-
-| Description | Screenshot |
-|-------------|------------|
-| PNG rendu affichant « Aspose.HTML demo – render html to png » en gras italique | ![exemple de sortie render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Texte alternatif de l’image :** *exemple de sortie render html to png* – cela satisfait l’exigence SEO pour les attributs alt.
-
 ---
 
 ## Étape 5 : Exemple complet fonctionnel  

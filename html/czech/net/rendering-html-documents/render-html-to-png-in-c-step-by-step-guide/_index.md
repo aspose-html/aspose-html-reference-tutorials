@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 Pokud spustíte program, uvidíte soubor pojmenovaný `output.png` v pracovním adresáři. Obsahuje nadpis `<h1>` vykreslený s tučným kurzívním stylem.
 
-### Očekávaný výstup
-
-| Description | Screenshot |
-|-------------|------------|
-| Vygenerovaný PNG zobrazující „Aspose.HTML demo – render html to png“ tučným kurzívou | ![příklad výstupu render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Alt text obrázku:** *příklad výstupu render html to png* – to splňuje požadavek SEO na atribut alt.
-
 ---
 
 ## Krok 5: Kompletní funkční příklad  

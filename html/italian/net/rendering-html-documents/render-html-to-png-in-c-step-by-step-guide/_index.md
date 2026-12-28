@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Se esegui il programma, vedrai un file chiamato `output.png` nella directory di lavoro. Contiene l'intestazione `<h1>` renderizzata con stile grassetto‑corsivo.
 
-### Output previsto
-
-| Description | Screenshot |
-|-------------|------------|
-| PNG renderizzato che mostra “Aspose.HTML demo – render html to png” in grassetto corsivo | ![output di esempio render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Testo alternativo dell'immagine:** *output di esempio render html to png* – questo soddisfa il requisito SEO per gli attributi alt.
-
 ---
 
 ## Passo 5: Esempio completo funzionante  

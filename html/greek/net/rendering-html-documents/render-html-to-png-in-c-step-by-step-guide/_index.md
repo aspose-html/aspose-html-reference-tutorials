@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Αν τρέξεις το πρόγραμμα, θα δεις ένα αρχείο με όνομα `output.png` στον τρέχοντα φάκελο εργασίας. Περιέχει την ετικέτα `<h1>` αποδομένη με στυλ bold‑italic.
 
-### Αναμενόμενο Αποτέλεσμα
-
-| Περιγραφή | Στιγμιότυπο |
-|-----------|-------------|
-| PNG που εμφανίζει “Aspose.HTML demo – render html to png” με bold italic | ![παράδειγμα εξόδου render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png example output* – αυτό ικανοποιεί την απαίτηση SEO για εναλλακτικά κείμενα.
-
 ---
 
 ## Βήμα 5: Πλήρες Παράδειγμα Λειτουργίας  

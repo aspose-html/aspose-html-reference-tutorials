@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 프로그램을 실행하면 작업 디렉터리에 `output.png` 파일이 생성됩니다. 이 파일에는 볼드‑이탤릭 스타일이 적용된 `<h1>` 헤딩이 포함됩니다.
 
-### 예상 출력
-
-| 설명 | 스크린샷 |
-|------|----------|
-| 볼드 이탤릭으로 렌더링된 “Aspose.HTML demo – render html to png” 텍스트가 표시된 PNG | ![render html to png 예시 출력](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **이미지 대체 텍스트:** *render html to png 예시 출력* – SEO를 위한 alt 속성 요구사항을 만족합니다.
-
 ---
 
 ## 5단계: 전체 작업 예제  

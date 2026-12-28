@@ -127,14 +127,6 @@ Console.WriteLine("Rendered image saved.");
 
 Programı çalıştırırsanız, çalışma dizininde `output.png` adlı bir dosya göreceksiniz. Bu dosya, kalın‑italik stilinde render edilmiş `<h1>` başlığını içerir.
 
-### Beklenen Çıktı
-
-| Description | Screenshot |
-|-------------|------------|
-| Kalın italik olarak “Aspose.HTML demo – render html to png” gösteren render edilmiş PNG | ![render html to png örnek çıktısı](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png örnek çıktısı* – bu, alt öznitelikleri için SEO gereksinimini karşılar.
-
 ## Adım 5: Tam Çalışan Örnek  
 
 Her şeyi bir araya getirdiğinizde tek bir, bağımsız konsol uygulaması elde edersiniz. Aşağıdaki kodu yeni bir `Program.cs` dosyasına kopyalayıp **Run** (Çalıştır) tuşuna basın.

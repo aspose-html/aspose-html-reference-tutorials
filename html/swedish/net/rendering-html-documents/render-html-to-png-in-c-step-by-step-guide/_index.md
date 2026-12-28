@@ -127,14 +127,6 @@ Console.WriteLine("Rendered image saved.");
 
 Om du kör programmet kommer du att se en fil som heter `output.png` i arbetskatalogen. Den innehåller `<h1>`‑rubriken renderad med fet‑kursiv stil.
 
-### Förväntat resultat
-
-| Beskrivning | Skärmbild |
-|-------------|------------|
-| Renderad PNG som visar “Aspose.HTML demo – render html to png” i fet kursiv | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Bild‑alt‑text:** *rendera html till png exempelutdata* – detta uppfyller SEO‑kravet för alt‑attribut.
-
 ## Steg 5: Fullt fungerande exempel  
 
 Genom att sätta ihop allt får du en enda, självständig konsolapp. Kopiera‑klistra in koden nedan i en ny `Program.cs`‑fil och tryck på **Run**.

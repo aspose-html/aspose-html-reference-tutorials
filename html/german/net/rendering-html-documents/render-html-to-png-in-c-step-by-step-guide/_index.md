@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Wenn Sie das Programm ausführen, sehen Sie eine Datei namens `output.png` im Arbeitsverzeichnis. Sie enthält die `<h1>`‑Überschrift, gerendert mit fettem kursivem Stil.
 
-### Erwartete Ausgabe
-
-| Beschreibung | Screenshot |
-|--------------|------------|
-| Gerendertes PNG, das “Aspose.HTML demo – render html to png” in fetter Kursivschrift zeigt | ![Beispielausgabe render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Bild‑Alt‑Text:** *Beispielausgabe render html to png* – dies erfüllt die SEO‑Anforderung für Alt‑Attribute.
-
 ---
 
 ## Schritt 5: Vollständiges funktionierendes Beispiel  

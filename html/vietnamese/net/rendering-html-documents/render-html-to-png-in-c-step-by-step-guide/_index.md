@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 Nếu bạn chạy chương trình, sẽ thấy một file có tên `output.png` trong thư mục làm việc. Nó chứa thẻ `<h1>` được render với kiểu bold‑italic.
 
-### Expected Output
-
-| Description | Screenshot |
-|-------------|------------|
-| Rendered PNG showing “Aspose.HTML demo – render html to png” in bold italic | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png example output* – this satisfies the SEO requirement for alt attributes.
-
 ---
 
 ## Step 5: Full Working Example  

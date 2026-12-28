@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 プログラムを実行すると、作業ディレクトリに `output.png` というファイルが生成されます。そこには `<h1>` 見出しがボールドイタリックスタイルでレンダリングされています。
 
-### 期待される出力
-
-| Description | Screenshot |
-|-------------|------------|
-| ボールドイタリックで “Aspose.HTML demo – render html to png” を表示するレンダリングされた PNG | ![render html to png の例出力](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png の例出力* – これは alt 属性の SEO 要件を満たします。
-
 ---
 
 ## ステップ 5: 完全な動作例

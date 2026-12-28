@@ -135,14 +135,6 @@ Console.WriteLine("Rendered image saved.");
 
 Se você executar o programa, verá um arquivo chamado `output.png` no diretório de trabalho. Ele contém o cabeçalho `<h1>` renderizado com estilo negrito‑itálico.
 
-### Saída Esperada
-
-| Descrição | Captura de Tela |
-|-----------|-----------------|
-| PNG renderizado mostrando “Aspose.HTML demo – render html to png” em negrito itálico | ![exemplo de saída render html para png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Texto alternativo da imagem:** *exemplo de saída render html para png* – isso satisfaz o requisito de SEO para atributos alt.
-
 ---
 
 ## Etapa 5: Exemplo Completo Funcional  

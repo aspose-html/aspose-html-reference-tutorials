@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Si ejecutas el programa, verás un archivo llamado `output.png` en el directorio de trabajo. Contiene el encabezado `<h1>` renderizado con estilo negrita‑cursiva.
 
-### Expected Output
-
-| Description | Screenshot |
-|-------------|------------|
-| PNG renderizado que muestra “Aspose.HTML demo – render html to png” en negrita cursiva | ![render html to png ejemplo de salida](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Texto alternativo de la imagen:** *render html to png ejemplo de salida* – esto satisface el requisito SEO para atributos alt.
-
 ---
 
 ## Step 5: Full Working Example  

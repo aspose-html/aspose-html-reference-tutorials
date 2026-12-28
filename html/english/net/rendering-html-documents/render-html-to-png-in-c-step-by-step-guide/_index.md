@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 If you run the program, you’ll see a file called `output.png` in the working directory. It contains the `<h1>` heading rendered with bold‑italic styling.
 
-### Expected Output
-
-| Description | Screenshot |
-|-------------|------------|
-| Rendered PNG showing “Aspose.HTML demo – render html to png” in bold italic | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png example output* – this satisfies the SEO requirement for alt attributes.
-
 ---
 
 ## Step 5: Full Working Example  

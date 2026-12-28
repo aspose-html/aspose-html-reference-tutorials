@@ -134,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 Jeśli uruchomisz program, zobaczysz plik o nazwie `output.png` w katalogu roboczym. Zawiera on nagłówek `<h1>` wyrenderowany w stylu pogrubiona‑kursywa.
 
-### Oczekiwany wynik
-
-| Description | Screenshot |
-|-------------|------------|
-| Renderowany PNG pokazujący „Aspose.HTML demo – render html to png” w pogrubionej kursywie | ![przykładowy wynik render html do png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Tekst alternatywny obrazu:** *przykładowy wynik render html do png* – spełnia wymóg SEO dla atrybutów alt.
-
 ---
 
 ## Krok 5: Pełny działający przykład  

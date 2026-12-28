@@ -135,14 +135,6 @@ Console.WriteLine("Rendered image saved.");
 
 Als je het programma uitvoert, zie je een bestand genaamd `output.png` in de werkmap. Het bevat de `<h1>`‑kop die is gerenderd met vet‑cursieve opmaak.
 
-### Verwachte output
-
-| Description | Screenshot |
-|-------------|------------|
-| Rendered PNG showing “Aspose.HTML demo – render html to png” in bold italic | ![render html naar png voorbeeldoutput](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Afbeeldings‑alt‑tekst:** *render html naar png voorbeeldoutput* – dit voldoet aan de SEO‑vereiste voor alt‑attributen.
-
 ---
 
 ## Stap 5: Volledig werkend voorbeeld  

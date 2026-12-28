@@ -136,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Jika Anda menjalankan program, Anda akan melihat file bernama `output.png` di direktori kerja. File tersebut berisi heading `<h1>` yang dirender dengan gaya bold‑italic.
 
-### Output yang Diharapkan
-
-| Description | Screenshot |
-|-------------|------------|
-| PNG yang dirender menampilkan “Aspose.HTML demo – render html to png” dalam bold italic | ![contoh output render html ke png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *contoh output render html ke png* – ini memenuhi persyaratan SEO untuk atribut alt.
-
 ---
 
 ## Langkah 5: Contoh Kerja Lengkap  
