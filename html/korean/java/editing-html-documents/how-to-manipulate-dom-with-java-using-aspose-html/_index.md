@@ -306,18 +306,7 @@ DOM manipulation completed. Check afterScript.html.
 </body>
 ```
 
-## Frequently asked questions
-
 ## 자주 묻는 질문
-
-* **Can I run multiple scripts sequentially?**  
-  Yes. Call `engine.eval` repeatedly; each call works against the current DOM state.
-
-* **Do I need a full browser engine?**  
-  No. Aspose.HTML’s `ScriptEngine` implements the ECMAScript 5.1 standard and core DOM APIs, which is sufficient for most server‑side transformations.
-
-* **What about CSS manipulation?**  
-  You can modify `document.styleSheets` or element `style` attributes via JavaScript, and the changes will be saved with the document.
 
 * **여러 스크립트를 순차적으로 실행할 수 있나요?**  
   예. `engine.eval`을 반복 호출하면 각 호출이 현재 DOM 상태에 적용됩니다.
