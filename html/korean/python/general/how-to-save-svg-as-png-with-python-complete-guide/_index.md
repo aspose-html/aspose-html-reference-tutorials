@@ -72,7 +72,7 @@ SVG 파일을 PNG로 저장하는 것은 웹 페이지에 그래픽을 삽입하
 * `aspose.svg` 패키지 (공식 Aspose SVG for Python via .NET). 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * 디스크에 유효한 SVG 파일이 있어야 합니다 (예: `vector.svg`)

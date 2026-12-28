@@ -77,7 +77,7 @@ url: /ru/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 Установите библиотеку с помощью pip перед началом:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Если вы предпочитаете более лёгкую зависимость, `cairosvg` также предлагает `svg2png`, но показанное здесь API соответствует оригинальному фрагменту и работает как с простыми, так и со сложными SVG.

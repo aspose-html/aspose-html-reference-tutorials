@@ -70,7 +70,7 @@ Zapisywanie plików SVG jako PNG jest powszechne, gdy chcesz osadzać grafiki na
 * Pakiet `aspose.svg` (oficjalny Aspose SVG dla Pythona poprzez .NET). Zainstaluj go za pomocą:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Prawidłowy plik SVG na dysku (np. `vector.svg`)

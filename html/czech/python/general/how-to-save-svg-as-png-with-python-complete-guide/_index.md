@@ -70,7 +70,7 @@ Ukládání SVG souborů jako PNG je běžné, když chcete vložit grafiku do w
 * Balíček `aspose.svg` (oficiální Aspose SVG pro Python přes .NET). Nainstalujte jej pomocí:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Platný SVG soubor na disku (např. `vector.svg`)

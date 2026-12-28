@@ -61,14 +61,14 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 | Yêu cầu | Lý do |
 |-------------|--------|
 | Python 3.8+ | Thư viện nhắm tới các môi trường Python hiện đại. |
-| `aspose.svg` package | Cung cấp `SVGDocument`, `PdfSaveOptions`, và `Converter`. Cài đặt bằng `pip install aspose-svg`. |
+| `aspose.svg` package | Cung cấp `SVGDocument`, `PdfSaveOptions`, và `Converter`. Cài đặt bằng `pip install aspose-svg-net`. |
 | An SVG file (`vector.svg`) | Tệp vector SVG nguồn mà bạn muốn chuyển đổi. |
 | Write permission to the output folder | Cần thiết để **save SVG as PDF**. |
 
 Bạn có thể cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc.

@@ -72,7 +72,7 @@ url: /ar/python/general/how-to-create-png-from-svg-in-python-complete-step-by-st
 - حزمة `aspose.svg` (مجانية للتطوير). ثبّتها باستخدام:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - ملف SVG تجريبي (مثال: `vector.svg`) موجود في دليل معروف.  

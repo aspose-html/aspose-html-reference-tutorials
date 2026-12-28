@@ -70,7 +70,7 @@ url: /zh-hant/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 * `aspose.svg` 套件（官方的 Aspose SVG for Python via .NET）。使用以下指令安裝：
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * 磁碟上有效的 SVG 檔案（例如 `vector.svg`）

@@ -72,7 +72,7 @@ url: /ru/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 * Пакет `aspose.svg` (официальный Aspose SVG for Python via .NET). Установите его с помощью:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Действительный SVG‑файл на диске (например, `vector.svg`)

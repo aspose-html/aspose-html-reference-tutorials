@@ -59,14 +59,14 @@ Tek bir, tekrarlanabilir betik ile **convert SVG to PDF**, ölçeklendirmeyi yö
 | Gereksinim | Sebep |
 |-------------|--------|
 | Python 3.8+ | Kütüphane modern Python çalışma zamanlarını hedefler. |
-| `aspose.svg` paketi | `SVGDocument`, `PdfSaveOptions` ve `Converter` sağlar. `pip install aspose-svg` ile kurun. |
+| `aspose.svg` paketi | `SVGDocument`, `PdfSaveOptions` ve `Converter` sağlar. `pip install aspose-svg-net` ile kurun. |
 | Bir SVG dosyası (`vector.svg`) | Dönüştürmek istediğiniz kaynak vektör grafiği. |
 | Çıktı klasörüne yazma izni | **save SVG as PDF** için gerekir. |
 
 Kütüphaneyi şu komutla kurabilirsiniz:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın.

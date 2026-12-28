@@ -74,7 +74,7 @@ url: /el/python/general/how-to-create-png-from-svg-in-python-complete-step-by-st
 - `aspose.svg` πακέτο (δωρεάν για ανάπτυξη). Εγκαταστήστε το με:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Ένα δείγμα αρχείου SVG (π.χ., `vector.svg`) τοποθετημένο σε γνωστό φάκελο.  

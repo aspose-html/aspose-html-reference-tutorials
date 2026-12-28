@@ -76,7 +76,7 @@ Tutorialen täcker allt från att installera det nödvändiga biblioteket till a
 Installera biblioteket med pip innan du börjar:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Proffstips:** Om du föredrar ett lättare beroende, erbjuder `cairosvg` också `svg2png`, men API‑et som visas här matchar originalsnutten och fungerar för både enkla och komplexa SVG‑filer.

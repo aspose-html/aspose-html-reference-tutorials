@@ -74,7 +74,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 * Az `aspose.svg` csomaggal (az hivatalos Aspose SVG for Python via .NET). Telepítse a következővel:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Egy érvényes SVG fájllal a lemezen (például `vector.svg`)

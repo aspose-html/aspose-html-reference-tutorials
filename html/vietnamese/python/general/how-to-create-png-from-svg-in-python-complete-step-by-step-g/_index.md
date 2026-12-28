@@ -73,7 +73,7 @@ Bạn cũng sẽ thấy các lỗi thường gặp khi **chuyển đổi SVG san
 - Gói `aspose.svg` (miễn phí cho phát triển). Cài đặt bằng:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Một tệp SVG mẫu (ví dụ, `vector.svg`) được đặt trong một thư mục đã biết.  

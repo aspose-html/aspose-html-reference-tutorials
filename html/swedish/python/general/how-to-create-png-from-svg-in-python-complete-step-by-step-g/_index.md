@@ -76,7 +76,7 @@ Du får också se vanliga fallgropar när du **konverterar SVG till PNG** och hu
 - `aspose.svg`‑paketet (gratis för utveckling). Installera det med:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - En exempel‑SVG‑fil (t.ex. `vector.svg`) placerad i en känd katalog.  

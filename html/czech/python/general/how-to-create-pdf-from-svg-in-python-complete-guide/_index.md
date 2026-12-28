@@ -58,14 +58,14 @@ Naučíte se, jak **convert SVG to PDF**, spravovat škálování, zachovat font
 | Požadavek | Důvod |
 |-------------|--------|
 | Python 3.8+ | Knihovna cílí na moderní runtime Pythonu. |
-| `aspose.svg` package | Poskytuje `SVGDocument`, `PdfSaveOptions` a `Converter`. Nainstalujte pomocí `pip install aspose-svg`. |
+| `aspose.svg` package | Poskytuje `SVGDocument`, `PdfSaveOptions` a `Converter`. Nainstalujte pomocí `pip install aspose-svg-net`. |
 | SVG soubor (`vector.svg`) | Zdrojová vektorová grafika, kterou chcete převést. |
 | Oprávnění k zápisu do výstupní složky | Potřebné pro **save SVG as PDF**. |
 
 Knihovnu můžete nainstalovat pomocí:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolované.

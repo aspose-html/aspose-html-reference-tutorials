@@ -57,14 +57,14 @@ You’ll learn how to **convert SVG to PDF**, manage scaling, preserve fonts, an
 | 요구 사항 | 이유 |
 |-------------|--------|
 | Python 3.8+ | 라이브러리는 최신 Python 런타임을 대상으로 합니다. |
-| `aspose.svg` 패키지 | `SVGDocument`, `PdfSaveOptions`, `Converter`를 제공합니다. `pip install aspose-svg` 로 설치합니다. |
+| `aspose.svg` 패키지 | `SVGDocument`, `PdfSaveOptions`, `Converter`를 제공합니다. `pip install aspose-svg-net` 로 설치합니다. |
 | SVG 파일 (`vector.svg`) | 변환하려는 원본 벡터 그래픽입니다. |
 | 출력 폴더에 대한 쓰기 권한 | **SVG를 PDF로 저장**에 필요합니다. |
 
 You can install the library with:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **프로 팁:** 가상 환경(`python -m venv venv`)을 사용하여 종속성을 격리하세요.

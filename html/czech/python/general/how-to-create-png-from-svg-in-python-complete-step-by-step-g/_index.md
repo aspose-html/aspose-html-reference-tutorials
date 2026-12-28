@@ -73,7 +73,7 @@ Také uvidíte běžné úskalí při **převodu SVG na PNG** a jak se jim vyhno
 - `aspose.svg` balíček (zdarma pro vývoj). Nainstalujte jej pomocí:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Ukázkový SVG soubor (např. `vector.svg`) umístěný v známém adresáři.  

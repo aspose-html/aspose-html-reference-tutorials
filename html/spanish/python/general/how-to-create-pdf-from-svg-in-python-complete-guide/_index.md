@@ -60,14 +60,14 @@ Antes de comenzar, asegúrate de tener:
 | Requisito | Razón |
 |-------------|--------|
 | Python 3.8+ | La biblioteca está dirigida a entornos modernos de Python. |
-| `aspose.svg` package | Proporciona `SVGDocument`, `PdfSaveOptions` y `Converter`. Instálalo con `pip install aspose-svg`. |
+| `aspose.svg` package | Proporciona `SVGDocument`, `PdfSaveOptions` y `Converter`. Instálalo con `pip install aspose-svg-net`. |
 | Un archivo SVG (`vector.svg`) | El gráfico vectorial fuente que deseas convertir. |
 | Permiso de escritura en la carpeta de salida | Necesario para **guardar SVG como PDF**. |
 
 Puedes instalar la biblioteca con:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Consejo:** Usa un entorno virtual (`python -m venv venv`) para mantener las dependencias aisladas.

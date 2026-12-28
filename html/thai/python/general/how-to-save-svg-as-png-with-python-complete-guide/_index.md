@@ -72,7 +72,7 @@ url: /th/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 * แพ็กเกจ `aspose.svg` (Aspose SVG สำหรับ Python ผ่าน .NET อย่างเป็นทางการ) ติดตั้งด้วย:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * ไฟล์ SVG ที่ใช้งานได้บนดิสก์ (เช่น `vector.svg`)

@@ -75,7 +75,7 @@ SVGをすばやく **PNGとして保存** したい場合、このガイドは�
 開始する前に pip でライブラリをインストールしてください:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** 軽量な依存関係を好む場合、`cairosvg` でも `svg2png` が提供されていますが、ここで示す API は元のスニペットと一致し、シンプルな SVG と複雑な SVG の両方で動作します。

@@ -76,7 +76,7 @@ Tutoriál pokrývá vše od instalace potřebné knihovny až po ověření vyge
 Nainstalujte knihovnu pomocí pip před zahájením:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Tip:** Pokud preferujete lehčí závislost, `cairosvg` také nabízí `svg2png`, ale zde ukázané API odpovídá původnímu úryvku a funguje jak pro jednoduché, tak pro složité SVG.

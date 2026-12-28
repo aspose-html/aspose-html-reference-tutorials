@@ -70,7 +70,7 @@ Het opslaan van SVG‑bestanden als PNG is gebruikelijk wanneer je graphics in w
 * Het `aspose.svg`‑pakket (de officiële Aspose SVG voor Python via .NET). Installeer het met:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Een geldig SVG‑bestand op schijf (bijv. `vector.svg`)

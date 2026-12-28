@@ -74,7 +74,7 @@ url: /zh/python/general/how-to-create-png-from-svg-in-python-complete-step-by-st
 - `aspose.svg` 包（开发免费）。使用以下方式安装：
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - 一个示例 SVG 文件（例如 `vector.svg`），放置在已知目录中。  

@@ -76,7 +76,7 @@ Je ziet ook veelvoorkomende valkuilen bij het **converteren van SVG naar PNG** e
 - `aspose.svg`‑pakket (gratis voor ontwikkeling). Installeer het met:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Een voorbeeld‑SVG‑bestand (bijv. `vector.svg`) geplaatst in een bekende map.  

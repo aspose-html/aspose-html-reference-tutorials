@@ -74,7 +74,7 @@ url: /ko/python/general/how-to-create-png-from-svg-in-python-complete-step-by-st
 - `aspose.svg` 패키지(개발용 무료). 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - 알려진 디렉터리에 위치한 샘플 SVG 파일(예: `vector.svg`)  

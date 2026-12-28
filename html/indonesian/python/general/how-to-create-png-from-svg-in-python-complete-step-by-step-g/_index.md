@@ -75,7 +75,7 @@ Anda juga akan melihat jebakan umum saat **mengonversi SVG ke PNG** dan cara men
 - Paket `aspose.svg` (gratis untuk pengembangan). Instal dengan:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Sebuah file SVG contoh (misalnya `vector.svg`) ditempatkan di direktori yang diketahui.  

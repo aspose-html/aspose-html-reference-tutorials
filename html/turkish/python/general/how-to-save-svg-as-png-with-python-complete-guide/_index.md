@@ -70,7 +70,7 @@ SVG dosyalarını PNG olarak kaydetmek, web sayfalarına grafik eklemek, küçü
 * `aspose.svg` paketi (Aspose SVG for Python via .NET’in resmi sürümü). Şu komutla kurun:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Diskte geçerli bir SVG dosyası (ör. `vector.svg`)

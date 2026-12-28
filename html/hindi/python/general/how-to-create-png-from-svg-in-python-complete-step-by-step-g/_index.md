@@ -76,7 +76,7 @@ url: /hi/python/general/how-to-create-png-from-svg-in-python-complete-step-by-st
 - `aspose.svg` पैकेज (विकास के लिए मुफ्त)। इसे स्थापित करें:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - एक नमूना SVG फ़ाइल (उदा., `vector.svg`) जिसे ज्ञात डायरेक्टरी में रखा गया हो।  

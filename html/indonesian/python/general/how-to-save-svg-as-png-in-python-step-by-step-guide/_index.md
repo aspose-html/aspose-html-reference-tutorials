@@ -77,7 +77,7 @@ Tutorial ini mencakup semua hal mulai dari menginstal pustaka yang diperlukan hi
 Instal pustaka dengan pip sebelum Anda memulai:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Jika Anda lebih suka dependensi yang lebih ringan, `cairosvg` juga menyediakan `svg2png`, tetapi API yang ditampilkan di sini cocok dengan potongan kode asli dan berfungsi untuk SVG sederhana maupun kompleks.

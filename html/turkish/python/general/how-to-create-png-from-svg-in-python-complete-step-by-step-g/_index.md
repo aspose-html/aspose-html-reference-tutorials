@@ -74,7 +74,7 @@ Ayrıca **SVG’yi PNG’ye dönüştürürken** karşılaşabileceğiniz yaygı
 - `aspose.svg` paketi (geliştirme için ücretsiz). Şu komutla kurun:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Bilinen bir dizinde bulunan örnek bir SVG dosyası (ör. `vector.svg`).  

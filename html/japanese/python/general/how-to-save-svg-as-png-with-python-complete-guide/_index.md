@@ -70,7 +70,7 @@ SVGファイルをPNGとして保存することは、ウェブページにグ�
 * `aspose.svg` パッケージ（公式 Aspose SVG for Python via .NET）。以下でインストールします：
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * ディスク上に有効な SVG ファイルがあること（例: `vector.svg`）

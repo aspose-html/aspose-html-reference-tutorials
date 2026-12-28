@@ -60,14 +60,14 @@ Voordat je begint, zorg dat je het volgende hebt:
 | Vereiste | Reden |
 |----------|-------|
 | Python 3.8+ | De bibliotheek richt zich op moderne Python‑runtime‑omgevingen. |
-| `aspose.svg`‑pakket | Biedt `SVGDocument`, `PdfSaveOptions` en `Converter`. Installeer met `pip install aspose-svg`. |
+| `aspose.svg`‑pakket | Biedt `SVGDocument`, `PdfSaveOptions` en `Converter`. Installeer met `pip install aspose-svg-net`. |
 | Een SVG‑bestand (`vector.svg`) | De bron‑vectorafbeelding die je wilt converteren. |
 | Schrijfrechten voor de doelmap | Nodig voor **SVG opslaan als PDF**. |
 
 Je kunt de bibliotheek installeren met:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden.

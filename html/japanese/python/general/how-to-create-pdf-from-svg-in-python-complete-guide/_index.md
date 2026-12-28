@@ -56,14 +56,14 @@ You’ll learn how to **convert SVG to PDF**, manage scaling, preserve fonts, an
 | 要件 | 理由 |
 |------|------|
 | Python 3.8+ | ライブラリは最新のPythonランタイムを対象としています。 |
-| `aspose.svg` package | `SVGDocument`、`PdfSaveOptions`、`Converter` を提供します。`pip install aspose-svg` でインストールしてください。 |
+| `aspose.svg` package | `SVGDocument`、`PdfSaveOptions`、`Converter` を提供します。`pip install aspose-svg-net` でインストールしてください。 |
 | An SVG file (`vector.svg`) | 変換したい元のベクターグラフィックです。 |
 | Write permission to the output folder | **save SVG as PDF** に必要です。 |
 
 以下のコマンドでライブラリをインストールできます:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して依存関係を分離しましょう。

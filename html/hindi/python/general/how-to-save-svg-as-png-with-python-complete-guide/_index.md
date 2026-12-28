@@ -73,7 +73,7 @@ SVG फ़ाइलों को PNG के रूप में सहेजन�
 * `aspose.svg` पैकेज (Python के लिए आधिकारिक Aspose SVG via .NET)। इसे इस प्रकार इंस्टॉल करें:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * डिस्क पर एक वैध SVG फ़ाइल (जैसे, `vector.svg`)

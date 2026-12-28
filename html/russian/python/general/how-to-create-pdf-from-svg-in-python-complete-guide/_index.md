@@ -61,14 +61,14 @@ url: /ru/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 | Требование | Причина |
 |------------|---------|
 | Python 3.8+ | Библиотека ориентирована на современные среды выполнения Python. |
-| `aspose.svg` package | Предоставляет `SVGDocument`, `PdfSaveOptions` и `Converter`. Установите с помощью `pip install aspose-svg`. |
+| `aspose.svg` package | Предоставляет `SVGDocument`, `PdfSaveOptions` и `Converter`. Установите с помощью `pip install aspose-svg-net`. |
 | SVG‑файл (`vector.svg`) | Исходный векторный графический файл, который вы хотите конвертировать. |
 | Права записи в папку вывода | Необходимо для **save SVG as PDF**. |
 
 Библиотеку можно установить так:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Совет:** Используйте виртуальное окружение (`python -m venv venv`), чтобы изолировать зависимости.

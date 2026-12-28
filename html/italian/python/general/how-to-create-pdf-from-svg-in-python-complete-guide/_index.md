@@ -58,14 +58,14 @@ Imparerai come **convertire SVG in PDF**, gestire il ridimensionamento, preserva
 | Requisito | Motivo |
 |-------------|--------|
 | Python 3.8+ | La libreria è destinata a runtime Python moderni. |
-| `aspose.svg` package | Fornisce `SVGDocument`, `PdfSaveOptions` e `Converter`. Installalo con `pip install aspose-svg`. |
+| `aspose.svg` package | Fornisce `SVGDocument`, `PdfSaveOptions` e `Converter`. Installalo con `pip install aspose-svg-net`. |
 | An SVG file (`vector.svg`) | Il grafico vettoriale sorgente che desideri convertire. |
 | Write permission to the output folder | Necessario per **salvare SVG come PDF**. |
 
 Puoi installare la libreria con:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate.

@@ -60,14 +60,14 @@ Innan du börjar, se till att du har:
 | Krav | Orsak |
 |------|-------|
 | Python 3.8+ | Biblioteket riktar sig mot moderna Python‑miljöer. |
-| `aspose.svg` package | Tillhandahåller `SVGDocument`, `PdfSaveOptions` och `Converter`. Installera med `pip install aspose-svg`. |
+| `aspose.svg` package | Tillhandahåller `SVGDocument`, `PdfSaveOptions` och `Converter`. Installera med `pip install aspose-svg-net`. |
 | En SVG‑fil (`vector.svg`) | Den källvektorgrafik du vill konvertera. |
 | Skrivbehörighet till mål‑mappen | Behövs för **save SVG as PDF**. |
 
 Du kan installera biblioteket med:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Använd en virtuell miljö (`python -m venv venv`) för att hålla beroenden isolerade.

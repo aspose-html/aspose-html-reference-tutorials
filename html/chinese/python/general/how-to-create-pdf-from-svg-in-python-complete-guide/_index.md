@@ -57,14 +57,14 @@ url: /zh/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 | 需求 | 原因 |
 |-------------|--------|
 | Python 3.8+ | 该库面向现代 Python 运行时。 |
-| `aspose.svg` package | 提供 `SVGDocument`、`PdfSaveOptions` 和 `Converter`。使用 `pip install aspose-svg` 安装。 |
+| `aspose.svg` package | 提供 `SVGDocument`、`PdfSaveOptions` 和 `Converter`。使用 `pip install aspose-svg-net` 安装。 |
 | An SVG file (`vector.svg`) | SVG 文件 (`vector.svg`) 您想要转换的源矢量图形。 |
 | Write permission to the output folder | 对输出文件夹的写入权限，用于 **save SVG as PDF** 所必需的。 |
 
 您可以使用以下方式安装库：
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **专业提示：** 使用虚拟环境（`python -m venv venv`）以保持依赖隔离。

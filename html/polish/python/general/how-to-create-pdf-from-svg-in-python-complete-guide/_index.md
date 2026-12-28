@@ -58,14 +58,14 @@ Nauczysz się, jak **convert SVG to PDF**, zarządzać skalowaniem, zachować cz
 | Wymaganie | Powód |
 |-------------|--------|
 | Python 3.8+ | Biblioteka jest przeznaczona dla nowoczesnych środowisk Python. |
-| `aspose.svg` package | Udostępnia `SVGDocument`, `PdfSaveOptions` oraz `Converter`. Instaluj za pomocą `pip install aspose-svg`. |
+| `aspose.svg` package | Udostępnia `SVGDocument`, `PdfSaveOptions` oraz `Converter`. Instaluj za pomocą `pip install aspose-svg-net`. |
 | An SVG file (`vector.svg`) | Źródłowa grafika wektorowa, którą chcesz przekonwertować. |
 | Write permission to the output folder | Wymagane do **save SVG as PDF**. |
 
 Możesz zainstalować bibliotekę za pomocą:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv venv`), aby utrzymać zależności w izolacji.

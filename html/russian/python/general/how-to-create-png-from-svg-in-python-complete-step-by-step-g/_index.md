@@ -77,7 +77,7 @@ url: /ru/python/general/how-to-create-png-from-svg-in-python-complete-step-by-st
 - Пакет `aspose.svg` (бесплатный для разработки). Установите его командой:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Пример SVG‑файла (например, `vector.svg`) в известной директории.  

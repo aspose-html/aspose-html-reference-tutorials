@@ -75,7 +75,7 @@ También verás problemas comunes al **convertir SVG a PNG** y cómo evitarlos.
 - Paquete `aspose.svg` (gratis para desarrollo). Instálalo con:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Un archivo SVG de ejemplo (p.ej., `vector.svg`) colocado en un directorio conocido.  

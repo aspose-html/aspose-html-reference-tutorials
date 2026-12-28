@@ -76,7 +76,7 @@ Emellett megismered a gyakori buktatókat, amikor **SVG‑t PNG‑re konvertáls
 - `aspose.svg` csomag (fejlesztéshez ingyenes). Telepítsd a következővel:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Egy minta SVG‑fájl (pl. `vector.svg`) egy ismert könyvtárban.  

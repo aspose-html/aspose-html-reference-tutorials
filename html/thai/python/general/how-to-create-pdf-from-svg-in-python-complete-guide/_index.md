@@ -59,14 +59,14 @@ url: /th/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.8+ | ไลบรารีนี้ออกแบบมาสำหรับรันไทม์ Python รุ่นใหม่ |
-| `aspose.svg` package | ให้บริการ `SVGDocument`, `PdfSaveOptions` และ `Converter` ติดตั้งด้วย `pip install aspose-svg` |
+| `aspose.svg` package | ให้บริการ `SVGDocument`, `PdfSaveOptions` และ `Converter` ติดตั้งด้วย `pip install aspose-svg-net` |
 | ไฟล์ SVG (`vector.svg`) | กราฟิกเวกเตอร์ต้นฉบับที่คุณต้องการแปลง |
 | สิทธิ์การเขียนในโฟลเดอร์ผลลัพธ์ | จำเป็นสำหรับ **บันทึก SVG เป็น PDF** |
 
 คุณสามารถติดตั้งไลบรารีได้ด้วย:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากระบบ

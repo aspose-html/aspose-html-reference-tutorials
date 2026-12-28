@@ -72,7 +72,7 @@ SVGからPNGを**すぐに作成**する必要がある場合、このガイド�
 - `aspose.svg` パッケージ（開発用途は無料）。以下でインストールします。
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - 既知のディレクトリに配置したサンプル SVG ファイル（例：`vector.svg`）。  

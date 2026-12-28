@@ -61,14 +61,14 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 | Persyaratan | Alasan |
 |-------------|--------|
 | Python 3.8+ | Pustaka ini menargetkan runtime Python modern. |
-| `aspose.svg` package | Menyediakan `SVGDocument`, `PdfSaveOptions`, dan `Converter`. Instal dengan `pip install aspose-svg`. |
+| `aspose.svg` package | Menyediakan `SVGDocument`, `PdfSaveOptions`, dan `Converter`. Instal dengan `pip install aspose-svg-net`. |
 | Sebuah file SVG (`vector.svg`) | Grafik vektor sumber yang ingin Anda konversi. |
 | Izin menulis ke folder output | Diperlukan untuk **save SVG as PDF**. |
 
 Anda dapat menginstal pustaka dengan:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga ketergantungan terisolasi.

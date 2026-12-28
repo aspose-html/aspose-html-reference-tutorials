@@ -72,7 +72,7 @@ Prima di iniziare, assicurati di avere:
 * Il pacchetto `aspose.svg` (l'Aspose SVG ufficiale per Python via .NET). Installalo con:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Un file SVG valido sul disco (ad esempio `vector.svg`)

@@ -59,14 +59,14 @@ Megtanulod, hogyan **konvertálj SVG-t PDF-re**, kezeld a méretezést, őrizd m
 | Követelmény | Indok |
 |-------------|--------|
 | Python 3.8+ | A könyvtár a modern Python futtatókörnyezeteket célozza. |
-| `aspose.svg` package | Biztosítja a `SVGDocument`, `PdfSaveOptions` és `Converter` osztályokat. Telepítés: `pip install aspose-svg`. |
+| `aspose.svg` package | Biztosítja a `SVGDocument`, `PdfSaveOptions` és `Converter` osztályokat. Telepítés: `pip install aspose-svg-net`. |
 | An SVG file (`vector.svg`) | Egy SVG fájl (`vector.svg`) |
 | Write permission to the output folder | **save SVG as PDF** művelethez szükséges. |
 
 A könyvtár a következővel telepíthető:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak maradjanak.

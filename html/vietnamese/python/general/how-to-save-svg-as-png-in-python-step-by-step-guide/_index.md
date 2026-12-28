@@ -76,7 +76,7 @@ Bài hướng dẫn bao gồm mọi thứ từ cài đặt thư viện cần thi
 Cài đặt thư viện bằng pip trước khi bắt đầu:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn muốn một phụ thuộc nhẹ hơn, `cairosvg` cũng cung cấp `svg2png`, nhưng API được trình bày ở đây phù hợp với đoạn mã gốc và hoạt động cho cả SVG đơn giản và phức tạp.
