@@ -48,6 +48,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "วิธีรัน JavaScript ใน Java ด้วย CompletableFuture"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

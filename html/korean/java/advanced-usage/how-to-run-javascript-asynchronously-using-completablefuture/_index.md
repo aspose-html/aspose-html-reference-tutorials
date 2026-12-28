@@ -47,6 +47,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "CompletableFuture로 Java에서 JavaScript 실행하는 방법"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

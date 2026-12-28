@@ -58,6 +58,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Cách gọi Java từ JavaScript async fetch và JS engine"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

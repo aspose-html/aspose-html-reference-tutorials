@@ -58,6 +58,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Hur du anropar Java från JavaScript async fetch och JS engine"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

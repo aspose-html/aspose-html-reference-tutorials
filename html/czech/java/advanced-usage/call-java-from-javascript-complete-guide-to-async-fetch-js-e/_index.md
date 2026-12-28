@@ -59,6 +59,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Jak volat Java z JavaScriptu, asynchronní fetch a JS engine"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

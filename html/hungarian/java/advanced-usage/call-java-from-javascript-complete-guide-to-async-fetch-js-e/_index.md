@@ -59,6 +59,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Hogyan hívjunk Java-t JavaScript-ből async fetch és JS motor segítségével"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

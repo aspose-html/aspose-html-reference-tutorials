@@ -58,6 +58,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Como chamar Java a partir de JavaScript async fetch e engine JS"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

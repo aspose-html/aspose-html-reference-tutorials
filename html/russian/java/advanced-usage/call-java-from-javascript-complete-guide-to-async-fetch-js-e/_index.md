@@ -59,6 +59,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Как вызвать Java из JavaScript, async fetch и движок JS"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

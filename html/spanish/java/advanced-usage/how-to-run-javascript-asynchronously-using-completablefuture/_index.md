@@ -49,6 +49,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Cómo ejecutar javascript en java con CompletableFuture"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

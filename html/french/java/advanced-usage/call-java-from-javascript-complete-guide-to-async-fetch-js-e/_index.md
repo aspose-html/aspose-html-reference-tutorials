@@ -60,6 +60,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Comment appeler Java depuis JavaScript avec fetch asynchrone et le moteur JS"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

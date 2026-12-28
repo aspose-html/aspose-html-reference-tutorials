@@ -49,6 +49,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Cách chạy javascript trong java với CompletableFuture"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

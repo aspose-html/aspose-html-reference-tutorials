@@ -49,6 +49,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Java में CompletableFuture के साथ JavaScript कैसे चलाएँ"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

@@ -50,6 +50,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Hogyan futtassunk JavaScript-et Java-ban a CompletableFuture használatával"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

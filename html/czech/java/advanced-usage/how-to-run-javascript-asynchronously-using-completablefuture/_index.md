@@ -49,6 +49,7 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Jak spustit JavaScript v Javě pomocí CompletableFuture"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

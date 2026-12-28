@@ -58,6 +58,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "كيفية استدعاء Java من JavaScript باستخدام fetch غير المتزامن ومحرك JS"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}

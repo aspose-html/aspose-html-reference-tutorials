@@ -57,6 +57,7 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "JavaScript から Java を呼び出す方法（非同期 fetch と JS エンジン）"
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
