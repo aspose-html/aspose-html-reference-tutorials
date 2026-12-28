@@ -138,9 +138,7 @@ A sandbox által kiadott `document` objektum a szabványos W3C DOM API‑t köve
 Tipikus kimenet:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Ha az oldal más elemeket módosít, azokat a `document.getElementById`, `document.querySelectorAll` stb. segítségével járhatod be, mindezt biztonságosan a sandbox keretein belül.
@@ -173,10 +171,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Két konzolos sor jelenik meg:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Nyisd meg az `output.html`‑t bármely szövegszerkesztőben; a `<title>` cím frissült, és a DOM‑manipulációk (például a beillesztett `<div>`‑ek) jelen vannak.

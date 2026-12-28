@@ -136,9 +136,7 @@ public class SandboxJsDemo {
 Ожидаемый вывод:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Если ваша страница изменяет другие элементы, вы можете обходить их через `document.getElementById`, `document.querySelectorAll` и т.д., всё это безопасно ограничено песочницей.
@@ -171,10 +169,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Вы должны увидеть две строки в консоли:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Откройте `output.html` в любом текстовом редакторе; вы заметите обновлённый тег `<title>` и любые DOM‑модификации (например, вставленные `<div>`).

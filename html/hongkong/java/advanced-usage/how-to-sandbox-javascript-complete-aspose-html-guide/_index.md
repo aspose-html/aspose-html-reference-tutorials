@@ -132,9 +132,7 @@ public class SandboxJsDemo {
 典型輸出：
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 如果你的頁面修改其他元素，你可以使用 `document.getElementById`、`document.querySelectorAll` 等方法遍歷它們，所有操作皆安全地受限於沙盒內。
@@ -167,10 +165,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 你應該會看到兩行主控台輸出：
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 在任何文字編輯器中開啟 `output.html`；你會發現 `<title>` 標籤已更新，且所有 DOM 操作（如注入的 `<div>`）皆已存在。

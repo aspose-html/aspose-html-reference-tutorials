@@ -137,9 +137,7 @@ L'objet `document` exposé par le sandbox suit l'API DOM standard du W3C, permet
 Sortie typique:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Si votre page modifie d'autres éléments, vous pouvez les parcourir avec `document.getElementById`, `document.querySelectorAll`, etc., le tout en toute sécurité dans le sandbox.
@@ -172,10 +170,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Vous devriez voir deux lignes dans la console :
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Ouvrez `output.html` dans n'importe quel éditeur de texte ; vous remarquerez que la balise `<title>` a été mise à jour, ainsi que toutes les manipulations du DOM (comme les `<div>` injectés) présentes.

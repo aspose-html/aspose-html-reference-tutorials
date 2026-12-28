@@ -139,9 +139,7 @@ Das vom Sandbox‑Container bereitgestellte `document`‑Objekt folgt der standa
 Typische Ausgabe:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Wenn Ihre Seite andere Elemente verändert, können Sie sie mit `document.getElementById`, `document.querySelectorAll` usw. traversieren – alles sicher innerhalb der Sandbox.
@@ -174,10 +172,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Sie sollten zwei Konsolenzeilen sehen:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Öffnen Sie `output.html` in einem beliebigen Texteditor; Sie werden feststellen, dass das `<title>`‑Tag aktualisiert wurde und alle DOM‑Manipulationen (wie eingefügte `<div>`‑Elemente) vorhanden sind.

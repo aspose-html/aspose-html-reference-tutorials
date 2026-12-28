@@ -134,9 +134,7 @@ Efter att skripten har körts reflekterar DOM eventuella förändringar som sida
 Typisk utskrift:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Om din sida modifierar andra element kan du traversera dem med `document.getElementById`, `document.querySelectorAll` osv., allt säkert inneslutet i sandboxen.
@@ -169,10 +167,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Du bör se två konsolrader:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Öppna `output.html` i någon textredigerare; du kommer att märka att `<title>`‑taggen är uppdaterad, och eventuella DOM‑manipulationer (som injicerade `<div>`‑ar) finns.

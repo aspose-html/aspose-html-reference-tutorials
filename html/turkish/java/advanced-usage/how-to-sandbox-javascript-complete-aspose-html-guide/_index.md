@@ -135,9 +135,7 @@ Sandbox tarafından sunulan `document` nesnesi standart W3C DOM API'sini izler; 
 Tipik çıktı:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Sayfanız diğer öğeleri değiştiriyorsa, `document.getElementById`, `document.querySelectorAll` vb. yöntemlerle güvenli bir şekilde dolaşabilirsiniz; tüm bunlar sandbox içinde izole kalır.
@@ -170,10 +168,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 İki konsol satırı görmelisiniz:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 `output.html` dosyasını herhangi bir metin düzenleyicide açın; `<title>` etiketinin güncellendiğini ve eklenen `<div>` gibi DOM manipülasyonlarını göreceksiniz.

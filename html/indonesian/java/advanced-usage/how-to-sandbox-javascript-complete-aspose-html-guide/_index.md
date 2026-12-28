@@ -137,9 +137,7 @@ Objek `document` yang diekspos oleh sandbox mengikuti API DOM W3C standar, memun
 Typical output:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Jika halaman Anda memodifikasi elemen lain, Anda dapat menelusurnya menggunakan `document.getElementById`, `document.querySelectorAll`, dll., semuanya tetap aman dalam sandbox.
@@ -172,10 +170,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Anda akan melihat dua baris konsol:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Buka `output.html` di editor teks apa pun; Anda akan memperhatikan tag `<title>` telah diperbarui, dan setiap manipulasi DOM (seperti `<div>` yang disisipkan) hadir.

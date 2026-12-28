@@ -137,9 +137,7 @@ Sau khi các script chạy xong, DOM phản ánh mọi thay đổi mà trang đ�
 Kết quả mẫu:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Nếu trang của bạn thay đổi các phần tử khác, bạn có thể duyệt chúng bằng `document.getElementById`, `document.querySelectorAll`, v.v., tất cả đều được bảo vệ an toàn trong sandbox.
@@ -172,10 +170,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Bạn sẽ thấy hai dòng trên console:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Mở `output.html` trong bất kỳ trình soạn thảo văn bản nào; bạn sẽ thấy thẻ `<title>` đã được cập nhật, và mọi thao tác DOM (như các `<div>` được chèn) đều có mặt.

@@ -136,9 +136,7 @@ public class SandboxJsDemo {
 الناتج النموذجي:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 إذا عدّلت صفحتك عناصر أخرى، يمكنك استعراضها باستخدام `document.getElementById`، `document.querySelectorAll`، إلخ، كل ذلك بأمان داخل العزل.
@@ -171,10 +169,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 يجب أن ترى سطرين في وحدة التحكم:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 افتح `output.html` في أي محرر نصوص؛ ستلاحظ أن وسم `<title>` تم تحديثه، وأي تعديلات على الـ DOM (مثل `<div>` المضافة) موجودة.

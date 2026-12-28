@@ -136,9 +136,7 @@ public class SandboxJsDemo {
 Τυπική έξοδος:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Αν η σελίδα σας τροποποιεί άλλα στοιχεία, μπορείτε να τα διασχίσετε χρησιμοποιώντας `document.getElementById`, `document.querySelectorAll` κ.λπ., όλα με ασφάλεια εντός του sandbox.
@@ -171,10 +169,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Θα πρέπει να δείτε δύο γραμμές στην κονσόλα:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Ανοίξτε το `output.html` σε οποιονδήποτε επεξεργαστή κειμένου· θα παρατηρήσετε ότι η ετικέτα `<title>` έχει ενημερωθεί και ότι τυχόν DOM μετατροπές (όπως εισαγόμενα `<div>`) είναι παρούσες.

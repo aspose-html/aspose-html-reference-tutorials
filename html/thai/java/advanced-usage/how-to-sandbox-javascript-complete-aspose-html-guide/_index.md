@@ -136,9 +136,7 @@ public class SandboxJsDemo {
 ผลลัพธ์ทั่วไป:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 หากหน้าของคุณแก้ไของค์ประกอบอื่น ๆ, คุณสามารถเดินทางผ่านพวกมันด้วย `document.getElementById`, `document.querySelectorAll` ฯลฯ ทั้งหมดอยู่ใน sandbox อย่างปลอดภัย
@@ -171,10 +169,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 คุณควรเห็นสองบรรทัดในคอนโซล:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 เปิด `output.html` ด้วย text editor ใดก็ได้; คุณจะสังเกตว่าแท็ก `<title>` ถูกอัปเดต, และการปรับเปลี่ยน DOM (เช่น `<div>` ที่ถูกแทรก) ปรากฏอยู่แล้ว

@@ -136,9 +136,7 @@ Het `document`‑object dat door de sandbox wordt blootgesteld volgt de standaar
 Typische output:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Als je pagina andere elementen wijzigt, kun je ze traverseren met `document.getElementById`, `document.querySelectorAll`, enz., allemaal veilig binnen de sandbox.
@@ -171,10 +169,8 @@ java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 Je zou twee console‑regels moeten zien:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Open `output.html` in een teksteditor; je zult merken dat het `<title>`‑element is bijgewerkt, en eventuele DOM‑manipulaties (zoals geïnjecteerde `<div>`‑s) aanwezig zijn.
