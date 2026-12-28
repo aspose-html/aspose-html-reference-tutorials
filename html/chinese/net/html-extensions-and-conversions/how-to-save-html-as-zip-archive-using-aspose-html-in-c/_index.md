@@ -44,10 +44,8 @@ schemas:
       the generated ZIP with a library like `System.IO.Compression.ZipFile` and set
       a password.'
     question: Can I encrypt the ZIP archive?
-  - answer: 'Aspose.HTML 23.12 and later support .NET 6, .NET 7, and .NET Framework
-      4.6.2+. Check the NuGet package page for the exact matrix. --- ## Conclusion
-      You now have a complete, production‑ready method to **save HTML as ZIP** using
-      Aspose.HTML in C#. By creating a custom `ResourceHandler` you control exa'
+  - answer: Aspose.HTML 23.12 and later support .NET 6, .NET 7, and .NET Framework
+      4.6.2+. Check the NuGet package page for the exact matrix.
     question: What .NET versions are supported?
   type: FAQPage
 tags:

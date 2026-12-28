@@ -37,10 +37,8 @@ schemas:
       extra copy, which matters for very large HTML payloads.
     question: Can I stream the bytes directly without loading the whole array into
       memory?
-  - answer: 'Absolutely. The same classes exist in the full framework assembly; just
-      reference the appropriate NuGet version. ## Best Practices & Tips - **Dispose
-      wisely:** `MemoryStream` implements `IDisposable`. In a high‑throughput API
-      you may want to wrap the handler in a `using` block or pool streams to red'
+  - answer: Absolutely. The same classes exist in the full framework assembly; just
+      reference the appropriate NuGet version.
     question: Does this work in .NET Framework?
   type: FAQPage
 tags:

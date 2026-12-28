@@ -61,10 +61,8 @@ schemas:
   - answer: Aspose.HTML abstracts that detail. The `UseAntialiasing` flag toggles
       the built‑in high‑quality renderer; you don’t need to pick a specific algorithm.
     question: Can I control the antialiasing algorithm?
-  - answer: 'PNG supports transparency by default. Just ensure your HTML has no background
-      color set, or set `BackgroundColor = Color.Transparent` in the options. ## Next
-      Steps & Related Topics Now that you know **how to enable antialiasing** and
-      **render HTML to PNG**, you might want to explore: - **Batch conve'
+  - answer: PNG supports transparency by default. Just ensure your HTML has no background
+      color set, or set `BackgroundColor = Color.Transparent` in the options.
     question: What if I need a transparent background?
   type: FAQPage
 tags:

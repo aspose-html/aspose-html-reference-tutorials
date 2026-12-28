@@ -49,10 +49,8 @@ schemas:
   - answer: Absolutely. Wrap the `convert_html_to_markdown` call in a loop that iterates
       over `os.listdir()` and filters for `.html` extensions.
     question: Can I convert a whole folder of HTML files at once?
-  - answer: 'Set `resource_opts.embed_images = False`. The converter will emit standard
-      markdown image links pointing to the original files. ## Wrap‑Up We’ve just covered
-      **how to convert HTML to markdown** using Aspose.HTML for Python, and we’ve
-      shown the exact steps to **embed images in markdown** so your docu'
+  - answer: Set `resource_opts.embed_images = False`. The converter will emit standard
+      markdown image links pointing to the original files.
     question: What if I need to keep the original image files instead of embedding
       them?
   type: FAQPage

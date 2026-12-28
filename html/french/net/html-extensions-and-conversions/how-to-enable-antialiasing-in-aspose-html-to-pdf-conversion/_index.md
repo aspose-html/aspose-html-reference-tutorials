@@ -60,10 +60,8 @@ schemas:
   - answer: Replace the first argument with the URL string, e.g., `HtmlConverter.ConvertHtmlToPdf("https://example.com",
       outputPath, pdfOptions);`. The **how to convert html** process stays unchanged.
     question: What if I need to convert a remote URL instead of a local file?
-  - answer: 'Wrap the conversion call in a `foreach` loop. Keep a single `PdfSaveOptions`
-      instance to avoid recreating objects—this improves performance. ## Full Working
-      Example Recap Putting everything together, here’s the complete program you can
-      copy straight into a new console project: ```csharp using System'
+  - answer: Wrap the conversion call in a `foreach` loop. Keep a single `PdfSaveOptions`
+      instance to avoid recreating objects—this improves performance.
     question: Can I convert multiple HTML files in a batch?
   type: FAQPage
 tags:

@@ -48,10 +48,8 @@ schemas:
   - answer: Absolutely. Wrap the conversion call in a loop, or use `multiprocessing`
       for parallelism. Just remember to respect licensing limits.
     question: Can I convert multiple files in a batch?
-  - answer: 'Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
-      into the PDF automatically, provided the font files are accessible. ## Conclusion
-      We’ve covered everything you need to know to **aspose html pdf** conversion
-      in Python—from installing the library, loading a license, and invokin'
+  - answer: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
+      into the PDF automatically, provided the font files are accessible.
     question: What about fonts that aren’t installed on the server?
   type: FAQPage
 tags:

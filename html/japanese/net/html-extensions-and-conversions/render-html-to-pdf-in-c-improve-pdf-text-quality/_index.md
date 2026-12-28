@@ -52,10 +52,9 @@ schemas:
       font files are accessible to the renderer. The `TextOptions` will respect the
       font’s own hinting tables.
     question: Can I embed custom fonts?
-  - answer: 'For multi‑page HTML, the library automatically paginates. However, you
+  - answer: For multi‑page HTML, the library automatically paginates. However, you
       may want to increase the `DPI` or tweak page margins in `PdfRenderingOptions`
-      to avoid content overflow. ## Next Steps & Related Topics - **Add Images & Vector
-      Graphics:** Explore `PdfImage` and `PdfGraphics` for richer PDFs. {{<'
+      to avoid content overflow.
     question: What about large documents?
   type: FAQPage
 tags:

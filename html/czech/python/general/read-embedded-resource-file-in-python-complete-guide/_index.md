@@ -58,10 +58,9 @@ schemas:
   - answer: Loading it as bytes is fine; just be mindful of memory constraints. For
       massive assets, consider streaming via `pkgutil.get_data` + `io.BytesIO`.
     question: What if the license file is large (several MBs)?
-  - answer: 'The Aspose documentation states that licensing is a one‑time global operation.
+  - answer: The Aspose documentation states that licensing is a one‑time global operation.
       Call it early in your program (e.g., in the `if __name__ == "__main__"` block)
-      before spawning worker threads. --- ## Conclusion We’ve covered everything you
-      need to **read embedded resource file** in Python, from packagi'
+      before spawning worker threads.
     question: Is `set_license` thread‑safe?
   type: FAQPage
 tags:

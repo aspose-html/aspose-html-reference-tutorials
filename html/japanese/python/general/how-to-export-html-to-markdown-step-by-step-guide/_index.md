@@ -48,10 +48,9 @@ schemas:
   - answer: 'Add `MarkdownFeatures.HEADING` to the feature list. Example: `include_features=[MarkdownFeatures.LINK,
       MarkdownFeatures.PARAGRAPH, MarkdownFeatures.HEADING]`.'
     question: What if I need to keep headings (`<h1>`, `<h2>`) as well?
-  - answer: 'No. Inline styles are stripped because Markdown has no native styling.
+  - answer: No. Inline styles are stripped because Markdown has no native styling.
       If you need to preserve styling, consider converting to HTML first, then using
       a CSS‑in‑Markdown approach, but that goes beyond simple **html to markdown conversion**.
-      --- ## Conclusion We’ve just walked through **how to export h'
     question: Does the converter handle inline CSS?
   type: FAQPage
 tags:

@@ -47,10 +47,8 @@ schemas:
       = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | MarkdownFeatures.IMAGES
       ```'
     question: Can I keep images as Markdown image syntax?
-  - answer: 'Wrap `convert_html_to_markdown` in a loop that walks the directory with
-      `os.listdir` or `pathlib.Path.rglob("*.html")`. --- ## Conclusion You now know
-      how to **convert HTML to Markdown** in Python while selectively **extracting
-      links from HTML** and **extracting paragraphs from HTML**. The script de'
+  - answer: Wrap `convert_html_to_markdown` in a loop that walks the directory with
+      `os.listdir` or `pathlib.Path.rglob("*.html")`.
     question: How do I convert many files in a directory?
   type: FAQPage
 tags:

@@ -33,10 +33,10 @@ schemas:
   - answer: Yes, but it’s unnecessary. The first successful call registers the license
       globally; subsequent calls simply overwrite the existing registration.
     question: Can I use `set_license` multiple times in the same process?
-  - answer: 'Include the license file in the deployment package and reference it with
+  - answer: Include the license file in the deployment package and reference it with
       an absolute path derived from the function’s temporary directory (`/tmp` on
       Lambda). Ensure the runtime has write permissions if you extract the file at
-      startup. ## Next steps Now that you’ve mastered the **set_license method a'
+      startup.
     question: What if I’m deploying to Azure Functions or AWS Lambda?
   type: FAQPage
 tags:

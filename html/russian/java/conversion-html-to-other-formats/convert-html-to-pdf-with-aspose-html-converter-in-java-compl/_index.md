@@ -53,22 +53,8 @@ schemas:
   - answer: It executes a limited subset of JavaScript necessary for DOM manipulation.
       For complex scripts, pre‑process the HTML or use a headless browser before conversion.
     question: Does the Aspose HTML Converter support JavaScript?
-  - answer: 'Yes. Create a `Document` object, load each HTML as a `Page`, then save
-      once. The ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-      - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-      - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-       {{< /blocks/products/pf/main-container
-      >}}  {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Yes. Create a `Document` object, load each HTML as a `Page`, then save
+      once.
     question: Can I convert multiple HTML files into a single PDF?
   type: FAQPage
 tags:

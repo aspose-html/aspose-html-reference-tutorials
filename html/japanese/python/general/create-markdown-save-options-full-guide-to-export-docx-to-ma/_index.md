@@ -43,10 +43,8 @@ schemas:
   - answer: Markdown has limited styling, but you can map Word styles to Markdown
       headings by adjusting `markdown_options.heading_styles`.
     question: Can I preserve custom styles?
-  - answer: 'They are rendered as inline references (`[^1]`) followed by a footnote
-      section at the end of the file. ## Conclusion We’ve covered everything you need
-      to **create markdown save options**, configure them for Git‑friendly line breaks,
-      and finally **save document as markdown**. The full script demonstr'
+  - answer: They are rendered as inline references (`[^1]`) followed by a footnote
+      section at the end of the file.
     question: What about footnotes?
   type: FAQPage
 tags:

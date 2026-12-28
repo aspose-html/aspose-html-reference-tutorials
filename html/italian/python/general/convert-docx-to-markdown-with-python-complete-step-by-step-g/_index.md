@@ -34,10 +34,9 @@ schemas:
   - answer: Set `md_options.git = False` and optionally adjust `md_options.export_images_as_base64`
       or `md_options.table_style` to match GitHub’s expectations.
     question: I need a GitHub‑style markdown instead of GitLab.
-  - answer: 'Wrap the `convert_docx_to_markdown` call in a `for` loop that iterates
-      over `Path.glob(''*.docx'')`. The function already prints a concise success
-      message, making it easy to spot failures. ## Conclusion You now have a solid,
-      production‑ready method to **convert docx to markdown** using Python. By leve'
+  - answer: Wrap the `convert_docx_to_markdown` call in a `for` loop that iterates
+      over `Path.glob('*.docx')`. The function already prints a concise success message,
+      making it easy to spot failures.
     question: How do I handle multiple Word files in a folder?
   type: FAQPage
 tags:

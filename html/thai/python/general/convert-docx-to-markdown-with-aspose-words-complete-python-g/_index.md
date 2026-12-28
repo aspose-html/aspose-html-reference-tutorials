@@ -58,10 +58,9 @@ schemas:
       on Linux, macOS, and Windows. Just install the Python package and you’re good
       to go.
     question: Does this approach work on Linux servers without a GUI?
-  - answer: 'The GFM renderer automatically translates Word character styles into
-      `**bold**` and `_italic_` syntax. For custom styles, you might need to post‑process
-      the Markdown with a regex or a tool like `pandoc`. ## Wrap‑Up We’ve just covered
-      how to **convert docx to markdown** using Aspose.Words for Python,'
+  - answer: The GFM renderer automatically translates Word character styles into `**bold**`
+      and `_italic_` syntax. For custom styles, you might need to post‑process the
+      Markdown with a regex or a tool like `pandoc`.
     question: What if I need to keep Word styles (like bold or italic) in the Markdown?
   type: FAQPage
 tags:

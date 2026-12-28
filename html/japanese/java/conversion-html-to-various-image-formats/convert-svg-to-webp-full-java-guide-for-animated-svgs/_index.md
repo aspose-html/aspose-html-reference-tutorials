@@ -45,10 +45,8 @@ schemas:
   - answer: WebP supports alpha channel out of the box, so any transparent regions
       in the SVG will stay transparent in the WebP output.
     question: What if I need a transparent background?
-  - answer: 'Wrap the conversion logic in a loop that iterates over a directory of
-      `.svg` files. Remember to change the output filename for each iteration. ##
-      Wrap‑Up We’ve just **convert svg to webp** using a clean, end‑to‑end Java solution.
-      By following the steps above you can also **convert animated svg to we'
+  - answer: Wrap the conversion logic in a loop that iterates over a directory of
+      `.svg` files. Remember to change the output filename for each iteration.
     question: How do I batch‑convert multiple SVGs?
   type: FAQPage
 tags:

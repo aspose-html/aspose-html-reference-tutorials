@@ -31,15 +31,7 @@ schemas:
       → `*italic*`. If you only want links and paragraphs, those lines will be stripped
       by our filter, but you can relax the filter to keep them.'
   - name: 3. Is the conversion Unicode‑safe?
-    text: ' ## Related Tutorials
-
-      - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-      - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-      - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-       {{< /blocks/products/pf/main-container
-      >}}  {{< blocks/products/products-backtop-button
-      >}}'
+    text: Related Tutorials
   type: HowTo
 tags:
 - HTML

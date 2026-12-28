@@ -57,10 +57,9 @@ schemas:
       function inside the promise’s `.then()` handler. The table updates once the
       data arrives.
     question: What if my data source is an API that returns data asynchronously?
-  - answer: 'Pagination is a separate concern. Render only the slice of the collection
+  - answer: Pagination is a separate concern. Render only the slice of the collection
       you want to show, then re‑render the table when the user navigates to another
-      page. ## Conclusion You now have a complete guide to **html table data binding**
-      that shows **how to merge data**, **loop through collection**, and '
+      page.
     question: Does this method support pagination?
   type: FAQPage
 tags:

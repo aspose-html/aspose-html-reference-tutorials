@@ -32,10 +32,9 @@ schemas:
   - answer: Absolutely. Aspose.HTML is a pure‑Java library; it does not require a
       display server or browser engine.
     question: Does this approach work on headless servers?
-  - answer: 'Selenium drives a real browser, which is heavyweight and harder to sandbox.
+  - answer: Selenium drives a real browser, which is heavyweight and harder to sandbox.
       Aspose.HTML renders HTML directly in memory, giving you deterministic performance
-      and easier security controls like **disable external images**. --- ## Conclusion
-      You now have a solid, end‑to‑end recipe for **disabling exter'
+      and easier security controls like **disable external images**.
     question: How does this differ from using Selenium or Puppeteer?
   type: FAQPage
 tags:

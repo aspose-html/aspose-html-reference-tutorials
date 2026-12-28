@@ -52,10 +52,8 @@ schemas:
   - answer: Wrap the conversion call in a loop, reusing the same `TemplateData` if
       the XML is identical, or create separate `TemplateData` instances for each source.
     question: Can I convert multiple templates in a batch?
-  - answer: 'After the **convert html template** step, feed the resulting HTML into
+  - answer: After the **convert html template** step, feed the resulting HTML into
       a PDF converter (e.g., `HtmlToPdfConverter`)—the same data source can be reused.
-      ## Conclusion You now know how to **convert html template** by loading an XML
-      data source, configuring conversion options, and executing a reliable '
     question: What if I need to generate PDF instead of HTML?
   type: FAQPage
 tags:

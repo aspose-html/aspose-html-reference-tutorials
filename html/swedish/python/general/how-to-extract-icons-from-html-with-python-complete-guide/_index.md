@@ -30,10 +30,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
