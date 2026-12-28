@@ -227,6 +227,7 @@ class Program
         using var bitmap = new Bitmap(outputPath);
         Console.WriteLine($"Width: {bitmap.Width}px, Height: {bitmap.Height}px");
         Console.Write
+```
 
 
 ## Bạn Nên Học Gì Tiếp Theo?

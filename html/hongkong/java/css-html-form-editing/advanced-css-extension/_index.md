@@ -93,10 +93,8 @@ Configuration 儲存渲染選項；UserAgent 管理 CSS 注入；HTMLDocument �
 
 `Configuration` 類別是 Aspose.HTML 的核心物件，負責儲存資源載入與 CSS 注入等渲染設定。  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## 步驟 1：設定 Configuration
@@ -106,11 +104,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration 是保存渲染選項（如 JavaScript 與 CSS 啟用）的核心物件。  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## 步驟 2：存取 User Agent 服務
@@ -120,11 +116,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent 是控制資源載入並啟用自訂樣式表注入的服務。  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## 步驟 3：為頁面邊距定義自訂 CSS
@@ -132,7 +126,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 CSS 字串會傳遞給 `setUserStyleSheet`，確保在文件渲染前套用這些規則。  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -153,18 +146,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## 步驟 4：初始化 HTML Document
 **直接回答：** 使用簡單的 HTML 片段與已準備好的 `Configuration` 例項化 `HTMLDocument`；這會將自訂 CSS 與文件內容結合。  
 
 `HTMLDocument` 代表記憶體中的單一 HTML 檔案；它會解析標記、套用注入的樣式表，並為渲染準備 DOM。  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## 步驟 5：設定輸出裝置
@@ -172,11 +162,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 此裝置抽象化輸出格式，會自動處理分頁、字型嵌入與影像光柵化。  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## 步驟 6：渲染文件
@@ -184,11 +172,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` 直接將渲染的頁面串流至裝置，降低記憶體使用，並確保即使是大型文件也能快速產生。  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## 常見問題與解決方案

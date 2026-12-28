@@ -86,6 +86,7 @@ In this tutorial we’ll walk through a complete, ready‑to‑run example that 
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## 고정 스레드 풀이 변환 속도를 어떻게 향상시키나요?
 고정 스레드 풀은 활성 스레드 수를 알려진 수로 제한하여 운영체제가 CPU 시간을 효율적으로 스케줄링하도록 합니다. 각 스레드는 하나의 변환을 처리하므로 여러 파일이 동시에 실행되면서 CPU에 과부하를 주지 않습니다. 8코어 서버에서는 풀 크기를 8로 설정하면 단일 스레드 루프에 비해 전체 처리 시간을 최대 80 %까지 단축할 수 있습니다.

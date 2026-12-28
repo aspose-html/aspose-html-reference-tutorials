@@ -93,7 +93,6 @@ url: /el/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guid
 `HtmlLoadOptions` είναι μια κλάση που αποθηκεύει ρυθμίσεις που χρησιμοποιούνται κατά τη φόρτωση ενός εγγράφου HTML.  
 Οι μέθοδοι `setScreenWidth` και `setScreenHeight` ορίζουν τις διαστάσεις της περιοχής προβολής για τη σελίδα στο sandbox.  
 Η κλάση `Sandbox` είναι το δοχείο ασφαλείας της Aspose.HTML που απομονώνει τη JavaScript, περιορίζει χρονομετρητές και μπλοκάρει εξωτερικούς πόρους.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -115,19 +114,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Βήμα 2: φορτώστε το έγγραφο HTML μέσα στο sandbox
 
 Τώρα που το sandbox είναι έτοιμο, μπορείτε να φορτώσετε το αρχείο HTML σας. Η Aspose.HTML θα αναλύσει το markup, θα εκκινήσει μια ελαφριά μηχανή JavaScript και θα εκτελέσει τα σενάρια σεβόμενη τους κανόνες του sandbox.
 
 `HTMLDocument` αντιπροσωπεύει ένα HTML έγγραφο στη μνήμη που μπορεί να τροποποιηθεί μέσω του DOM API.  
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Βήμα 3: αλληλεπιδράστε με το επεξεργασμένο DOM
@@ -135,12 +131,10 @@ public class SandboxJsDemo {
 Μετά την εκτέλεση των σεναρίων, το DOM αντικατοπτρίζει τυχόν αλλαγές που έκανε η σελίδα — ενημερώσεις τίτλου, μεταβολές DOM ή ακόμη και παραγόμενο markup. Μπορείτε τώρα να ερωτήσετε το έγγραφο όπως θα κάνατε σε έναν περιηγητή.
 
 Το αντικείμενο `document` που εκτίθεται από το sandbox ακολουθεί το πρότυπο W3C DOM API, επιτρέποντας `getElementById`, `querySelectorAll` και άλλες γνωστές μεθόδους.  
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
-```
 ```
 
 Τυπική έξοδος:
@@ -158,7 +152,6 @@ Title after script execution: Welcome to My Dynamic Page
 Συχνά θέλετε να αποθηκεύσετε το μετασχηματισμένο markup για επόμενη επεξεργασία — ίσως για μετατροπή σε PDF ή ανάλυση SEO. Η Aspose.HTML το κάνει με μία γραμμή κώδικα.
 
 Η μέθοδος `save` γράφει το DOM στη μνήμη πίσω σε αρχείο διατηρώντας την αρχική κωδικοποίηση και τα line endings.  
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -167,7 +160,6 @@ Title after script execution: Welcome to My Dynamic Page
     }
 }
 ```
-```
 
 Όταν ανοίξετε το `output.html` θα δείτε την ίδια δομή με το `input.html`, αλλά με όλες τις αλλαγές που προκάλεσε η JavaScript ήδη ενσωματωμένες. Δεν χρειάζεται ζωντανός περιηγητής.
 
@@ -175,11 +167,9 @@ Title after script execution: Welcome to My Dynamic Page
 
 Συγκεντρώστε και εκτελέστε την κλάση:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 Θα πρέπει να δείτε δύο γραμμές στην κονσόλα:
@@ -202,10 +192,8 @@ Processed HTML saved to: YOUR_DIRECTORY/output.html
 Σενάρια που τρέχουν πολύ χρόνο μπορούν να μπλοκάρουν το pipeline σας. Το `Sandbox` της Aspose.HTML επιτρέπει επίσης ορισμό χρονικού ορίου:
 
 `setExecutionTimeout` ορίζει το μέγιστο χρόνο (σε χιλιοστά του δευτερολέπτου) που ένα σενάριο μπορεί να τρέξει πριν τερματιστεί.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 Όταν λήξει το χρονικό όριο, η μηχανή διακόπτει το σενάριο και ρίχνει `TimeoutException`. Πιάστε το για να το καταγράψετε ή να κάνετε fallback με ασφάλεια.

@@ -73,63 +73,51 @@ weight: 13
 ### นำเข้าแพ็กเกจ
 
 `HTMLDocument`, `ImageSaveOptions`, และ `ImageFormat` เป็นคลาสหลักของ API การแปลง. `HTMLDocument` เป็นอ็อบเจ็กต์ระดับบนของ Aspose.HTML ที่แทนไฟล์ HTML เดียวในหน่วยความจำ. `ImageSaveOptions` กำหนดพารามิเตอร์สำหรับการบันทึกภาพที่เรนเดอร์, เช่น รูปแบบและความละเอียด. `ImageFormat` แสดงรายการรูปแบบภาพที่รองรับเช่น PNG และ JPEG. `Converter` มีเมธอดแบบ static เพื่อทำการแปลง HTML‑to‑image จริง  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### เตรียมเนื้อหา HTML
 
 คุณสามารถให้ HTML ดิบ, อ่านจากไฟล์, หรือชี้ไปยัง URL ที่ใช้งานได้. ในตัวอย่างนี้เราจะเขียนสตริง HTML ง่าย ๆ ไปยัง `document.html` เพื่อความชัดเจน  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### บันทึก HTML ลงไฟล์ (ทางเลือก)
 
 `java.io.FileWriter` เขียนข้อมูลอักขระลงไฟล์โดยใช้สตรีม. การบันทึก HTML ลงไฟล์ทำให้การดีบักปัญหาเรนเดรงง่ายขึ้น  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
 ```
-```
 
 ### เริ่มต้น HTML Document
 
 `HTMLDocument` โหลดและพาร์สไฟล์ HTML เพื่อเรนเดอร์. สร้างอินสแตนซ์ `HTMLDocument` จากไฟล์ที่คุณบันทึกไว้. อ็อบเจ็กต์นี้จะพาร์สมาร์กอัป, สร้าง DOM, และเตรียมทรัพยากรสำหรับการเรนเดอร์  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### แปลง HTML เป็น PNG
 
 `ImageSaveOptions` กำหนดคุณสมบัติของภาพผลลัพธ์เช่น รูปแบบและ DPI. `Converter` ทำการแปลงจาก `HTMLDocument` ไปยังไฟล์ภาพที่ระบุ. ตั้งค่า `ImageSaveOptions` – คุณสามารถกำหนด DPI, สีพื้นหลัง, และรูปแบบผลลัพธ์. จากนั้นเรียก `document.save` ด้วยตัวเลือก PNG  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### ทำความสะอาด
 
 `dispose()` ปล่อยทรัพยากรเนทีฟที่ `HTMLDocument` ถืออยู่. ทำการ dispose `HTMLDocument` เพื่อคืนทรัพยากรเนทีฟและปิดสตรีมที่เปิดอยู่  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 ยินดีด้วย! ตอนนี้คุณได้ทำการแปลง **java html to image** ทำงานในแอปพลิเคชัน Java ของคุณแล้ว. PNG ที่สร้างขึ้นสามารถเก็บไว้, ส่งผ่าน HTTP, หรือฝังในรายงานได้

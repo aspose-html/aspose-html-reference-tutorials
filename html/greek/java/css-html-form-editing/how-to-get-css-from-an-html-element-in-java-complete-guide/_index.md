@@ -249,6 +249,7 @@ public class CssInspector {
                             return style.getPropertyValue('color');
                         })()
                         """;
+```
 
 
 ## Τι Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική Σας Διαδρομή;

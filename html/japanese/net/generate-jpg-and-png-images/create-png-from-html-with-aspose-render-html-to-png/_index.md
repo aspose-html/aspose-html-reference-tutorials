@@ -220,6 +220,7 @@ class Program
 
         // Step 2: Set rendering options (font, DPI, etc.).
         var renderingOptions =
+```
 
 
 ## 関連チュートリアル

@@ -85,14 +85,12 @@ Aspose.HTML bearbetar dokument **server‑side**, vilket eliminerar behovet av e
 2. **Maven** – för beroendehantering. Hämta den [här](https://maven.apache.org/download.cgi).  
 3. **Aspose.HTML Library** – lägg till biblioteket via Maven (eller ladda ner från [release‑sidan](https://releases.aspose.com/html/java/)):  
 
-```java
 ```xml
 <dependency>
    <groupId>com.aspose</groupId>
    <artifactId>aspose-html</artifactId>
    <version>23.10.0</version> <!-- Check for the latest version -->
 </dependency>
-```
 ```
 
 4. **Grundläggande kunskaper i HTML och Java** – underlättar att följa exemplen.
@@ -103,9 +101,7 @@ När förutsättningarna är på plats är du redo att börja konvertera HTML ti
 `HTMLDocument` är Aspose.HTML:s primära klass som representerar en enskild HTML‑fil i minnet. Importera kärnklassen innan du arbetar med DOM:
 
 ```java
-```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 Denna import ger dig åtkomst till `HTMLDocument`‑klassen, som är startpunkten för all HTML‑manipulation.
@@ -117,26 +113,20 @@ Att skapa ett nytt `HTMLDocument` ger dig en tom canvas som du kan fylla program
 Att skapa ett nytt `HTMLDocument` ger dig en tom canvas som du kan fylla programatiskt.
 
 ```java
-```java
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument();
-```
 ```
 
 ### Steg 2: Skriv ut den initiala HTML‑strukturen (Get Outer HTML Java)
 Att anropa `getOuterHTML()` på det nyskapade dokumentet returnerar hela markupen som en sträng.
 
 ```java
-```java
 System.out.println(document.getDocumentElement().getOuterHTML());
-```
 ```
 
 Körning av detta skriver ut hela dokumentets markup:
 
-```java
 ```html
 <html><head></head><body></body></html>
-```
 ```
 
 Du har just **konverterat HTML till sträng** med `getOuterHTML()`.
@@ -145,26 +135,20 @@ Du har just **konverterat HTML till sträng** med `getOuterHTML()`.
 `setInnerHTML` ersätter body‑elementets inre innehåll med det angivna HTML‑fragmentet, så att du kan injicera vilken markup du behöver.
 
 ```java
-```java
 document.getBody().setInnerHTML("<p>HTML is the standard markup language for Web pages.</p>");
-```
 ```
 
 ### Steg 4: Skriv ut den modifierade HTML‑strukturen (Get Outer HTML Java igen)
 Efter ändringen reflekterar `getOuterHTML()` den uppdaterade markupen.
 
 ```java
-```java
 System.out.println(document.getDocumentElement().getOuterHTML());
-```
 ```
 
 Konsolen visar nu:
 
-```java
 ```html
 <html><head></head><body><p>HTML is the standard markup language for Web pages.</p></body></html>
-```
 ```
 
 Du har framgångsrikt **konverterat den uppdaterade HTML‑en till sträng** och sett hur inre förändringar påverkar den yttre markupen.
@@ -224,12 +208,10 @@ Du har lärt dig hur du **konverterar HTML till sträng**, hanterar inre HTML me
 **Testad med:** Aspose.HTML 23.10.0 för Java  
 **Författare:** Aspose
 
-```java
 ```xml
 <dependency>
    <groupId>com.aspose</groupId>
    <artifactId>aspose-html</artifactId>
    <version>23.10.0</version> <!-- Check for the latest version -->
 </dependency>
-```
 ```

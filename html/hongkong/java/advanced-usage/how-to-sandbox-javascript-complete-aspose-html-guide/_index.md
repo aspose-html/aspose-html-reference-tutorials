@@ -89,7 +89,6 @@ Aspose.HTML 支援 **50+** 種輸入與輸出格式——包括 HTML、SVG、PDF
 `HtmlLoadOptions` 是用於載入 HTML 文件時儲存設定的類別。  
 `setScreenWidth` 與 `setScreenHeight` 方法定義沙盒頁面的視口尺寸。  
 `Sandbox` 類別是 Aspose.HTML 的安全容器，會隔離 JavaScript、限制計時器，並阻止外部資源。  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -111,19 +110,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## 步驟 2：在沙盒中載入 HTML 文件
 
 沙盒已就緒後，即可載入 HTML 檔案。Aspose.HTML 會解析標記、啟動輕量級 JavaScript 引擎，並依照沙盒規則執行腳本。
 
 `HTMLDocument` 代表一個可在記憶體中操作的 HTML 文件，並可透過 DOM API 進行操作。  
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## 步驟 3：與處理後的 DOM 互動
@@ -131,12 +127,10 @@ public class SandboxJsDemo {
 腳本執行完畢後，DOM 會反映頁面所做的任何變更——標題更新、DOM 變異，甚至產生的標記。現在你可以像在瀏覽器中一樣查詢文件。
 
 沙盒所提供的 `document` 物件遵循標準的 W3C DOM API，支援 `getElementById`、`querySelectorAll` 等常用方法。  
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
-```
 ```
 
 典型輸出：
@@ -154,7 +148,6 @@ Title after script execution: Welcome to My Dynamic Page
 通常你會想將轉換後的標記保存起來以供後續處理——例如 PDF 轉換或 SEO 分析。Aspose.HTML 只需一行程式碼即可完成。
 
 `save` 方法會將記憶體中的 DOM 寫回檔案，同時保留原始編碼與換行符號。  
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -163,7 +156,6 @@ Title after script execution: Welcome to My Dynamic Page
     }
 }
 ```
-```
 
 當你開啟 `output.html` 時，會看到與 `input.html` 相同的結構，但已包含所有 JavaScript 所驅動的變更。無需使用即時瀏覽器。
 
@@ -171,11 +163,9 @@ Title after script execution: Welcome to My Dynamic Page
 
 編譯並執行此類別：
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 你應該會看到兩行主控台輸出：
@@ -199,10 +189,8 @@ Processed HTML saved to: YOUR_DIRECTORY/output.html
 
 長時間執行的腳本會阻塞你的流程。Aspose.HTML 的 `Sandbox` 也允許設定逾時時間：`setExecutionTimeout` 設定腳本在被終止前可執行的最長時間（毫秒）。
 
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 當逾時發生時，引擎會中止腳本並拋出 `TimeoutException`。你可以捕捉它以記錄或優雅地回退。

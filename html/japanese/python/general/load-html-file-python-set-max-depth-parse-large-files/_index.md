@@ -217,6 +217,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
+```
 
 
 ## What Should You Learn Next?

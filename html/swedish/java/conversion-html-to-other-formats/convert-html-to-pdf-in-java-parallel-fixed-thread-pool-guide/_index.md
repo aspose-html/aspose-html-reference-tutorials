@@ -88,6 +88,7 @@ En **fixed thread pool java** skapar ett bestämt antal arbetstrådar som återa
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Hur förbättrar en fast trådpool konverteringshastigheten?
 En fast trådpool begränsar antalet aktiva trådar till ett känt antal, vilket låter operativsystemet schemalägga CPU‑tid effektivt. Varje tråd bearbetar en konvertering, så flera filer körs samtidigt utan att överbelasta CPU:n. På en 8‑kärnig server kan en pool på åtta trådar minska total behandlingstid med upp till 80 % jämfört med en enkeltrådad loop.

@@ -267,6 +267,7 @@ class HTMLDocument {
             PdfRendererBuilder builder = new PdfRendererBuilder();
             builder.withHtmlContent(new String(is.readAllBytes()), null);
             builder.toStream(os
+```
 
 
 ## O que você deve aprender a seguir?

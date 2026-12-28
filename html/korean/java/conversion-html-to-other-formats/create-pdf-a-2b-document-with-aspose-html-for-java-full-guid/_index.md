@@ -248,6 +248,7 @@ public class HtmlToPdfA2b {
         html.save("YOUR_DIRECTORY/invoice_pdfa2b.pdf", pdfaOpts);
 
         System.out.println("PDF/A‑2b
+```
 
 
 ## 다음에 배워야 할 내용은?

@@ -233,6 +233,7 @@ print("Hello, world!")
 Merk op dat het fenced code block en de vetgedrukte syntaxis precies zijn wat GitLab verwacht.
 
 ---
+```
 
 ## Veelvoorkomende valkuilen en hoe ze te vermijden
 

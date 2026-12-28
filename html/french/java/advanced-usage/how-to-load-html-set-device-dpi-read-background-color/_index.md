@@ -270,7 +270,6 @@ R : Oui, une licence commerciale Aspose.HTML supprime les limites d’évaluat
 
 ```
 Computed background color: rgba(255,255,255,1)
-```
 
 ## Tutoriels associés
 

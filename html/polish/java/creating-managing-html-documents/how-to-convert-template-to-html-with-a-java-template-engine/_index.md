@@ -331,6 +331,7 @@ class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
                                        Template
+```
 
 
 ## Co powinieneś nauczyć się dalej?

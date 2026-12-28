@@ -95,10 +95,8 @@ Aspose.HTML для Java — это высокопроизводительна�
 
 Класс `Configuration` является центральным объектом Aspose.HTML, в котором хранятся настройки рендеринга, такие как загрузка ресурсов и внедрение CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Шаг 1: Настройка Configuration
@@ -108,11 +106,9 @@ import com.aspose.html.HTMLDocument;
 
 `Configuration` — центральный объект, содержащий параметры рендеринга, такие как включение JavaScript и CSS.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Шаг 2: Доступ к сервису User Agent
@@ -122,11 +118,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 `UserAgent` — сервис, контролирующий загрузку ресурсов и позволяющий внедрять пользовательские таблицы стилей.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Шаг 3: Определение пользовательского CSS для полей страницы
@@ -134,7 +128,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 Строка CSS передаётся в `setUserStyleSheet`, что гарантирует применение правил до рендеринга документа.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +148,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Шаг 4: Инициализация HTML‑документа
 **Direct answer:** Instantiate `HTMLDocument` with a simple HTML snippet and the prepared `Configuration`; this ties your custom CSS to the document content.  
 
 `HTMLDocument` представляет один HTML‑файл в памяти; он парсит разметку, применяет внедрённую таблицу стилей и готовит DOM к рендерингу.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Шаг 5: Настройка устройства вывода
@@ -174,11 +164,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Устройство абстрагирует формат вывода, автоматически обрабатывая пагинацию, встраивание шрифтов и растеризацию изображений.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Шаг 6: Рендеринг документа
@@ -186,11 +174,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` передаёт отрендеренные страницы напрямую в устройство, минимизируя использование памяти и обеспечивая быструю генерацию даже больших документов.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Распространённые проблемы и решения

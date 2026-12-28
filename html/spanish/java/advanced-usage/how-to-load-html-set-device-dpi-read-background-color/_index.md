@@ -273,7 +273,6 @@ R: Sí, una licencia comercial de Aspose.HTML elimina los límites de evaluació
 
 ```
 Computed background color: rgba(255,255,255,1)
-```
 
 ## Tutoriales relacionados
 

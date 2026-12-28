@@ -311,6 +311,7 @@ Se desideri distribuire questo come un unico JAR eseguibile (senza Maven sulla m
                 <transformers>
                     <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                         <mainClass>com.example.EpubToPdf</
+```
 
 
 ## Tutorial Correlati

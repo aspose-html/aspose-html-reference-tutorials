@@ -273,7 +273,6 @@ public class SandboxDemo {
 
 ```
 Computed background color: rgba(255,255,255,1)
-```
 
 ## Σχετικά μαθήματα
 

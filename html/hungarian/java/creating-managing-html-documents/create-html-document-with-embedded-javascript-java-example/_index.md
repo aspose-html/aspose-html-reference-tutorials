@@ -297,6 +297,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
+```
 
 
 ## Mit érdemes még tanulni?

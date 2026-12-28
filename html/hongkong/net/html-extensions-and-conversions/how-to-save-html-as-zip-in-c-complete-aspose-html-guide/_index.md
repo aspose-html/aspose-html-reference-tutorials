@@ -269,6 +269,7 @@ class Program
             string htmlFileName = "document.html";
             ZipArchiveEntry htmlEntry = zip.CreateEntry(htmlFileName, CompressionLevel.Optimal);
             using (Stream htmlStream =
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

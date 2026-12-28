@@ -74,63 +74,51 @@ HTML を `HTMLDocument` で読み込み、`document.save("output.png", ImageSave
 ### パッケージのインポート
 
 `HTMLDocument`、`ImageSaveOptions`、`ImageFormat` クラスは変換 API のコアです。`HTMLDocument` はメモリ内の単一 HTML ファイルを表す Aspose.HTML のトップレベルオブジェクトです。`ImageSaveOptions` はレンダリングされた画像を保存する際のフォーマットや解像度などのパラメータを定義します。`ImageFormat` は PNG や JPEG などのサポートされている画像形式を列挙します。`Converter` は実際の HTML から画像への変換を実行する静的メソッドを提供します。  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### HTML コンテンツの準備
 
 生の HTML を直接提供したり、ファイルから読み込んだり、ライブ URL を指定したりできます。この例では、分かりやすさのためにシンプルな HTML 文字列を `document.html` に書き込みます。  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### HTML をファイルに保存（オプション）
 
 `java.io.FileWriter` はストリームを使用して文字データをファイルに書き込みます。HTML をファイルに永続化すると、レンダリングの問題をデバッグしやすくなります。  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
 ```
-```
 
 ### HTML ドキュメントの初期化
 
 `HTMLDocument` はレンダリング用に HTML ファイルを読み込み、解析します。先ほど保存したファイルから `HTMLDocument` インスタンスを作成します。このオブジェクトはマークアップを解析し、DOM を構築し、レンダリングのためのリソースを準備します。  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### HTML を PNG に変換
 
 `ImageSaveOptions` はフォーマットや DPI などの出力画像プロパティを設定します。`Converter` は `HTMLDocument` から指定された画像ファイルへの変換を実行します。`ImageSaveOptions` を構成し、DPI、背景色、出力フォーマットを設定できます。その後、PNG オプションで `document.save` を呼び出します。  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### クリーンアップ
 
 `dispose()` は `HTMLDocument` インスタンスが保持するネイティブリソースを解放します。`HTMLDocument` を破棄してネイティブリソースを解放し、開いているストリームを閉じます。  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 おめでとうございます！これで Java アプリケーションで **java html to image** 変換が動作するようになりました。生成された PNG は保存したり、HTTP で送信したり、レポートに埋め込んだりできます。

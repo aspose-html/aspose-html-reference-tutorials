@@ -193,6 +193,7 @@ You can combine any of these options in a single call:
 ```python
 options = ConversionOptions()
 options.page_width = 595  # points (≈8.27 in)
+```
 
 
 ## What Should You Learn Next?

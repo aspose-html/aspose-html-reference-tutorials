@@ -270,7 +270,6 @@ A: Igen, egy kereskedelmi Aspose.HTML licenc eltávolítja a kiértékelési kor
 
 ```
 Computed background color: rgba(255,255,255,1)
-```
 
 ## Kapcsolódó oktatóanyagok
 

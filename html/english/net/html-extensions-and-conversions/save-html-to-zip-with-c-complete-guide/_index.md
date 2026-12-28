@@ -278,6 +278,7 @@ Adjust the `Graphics` constructor:
 
 ```csharp
 using var graphics = new Graphics(new Size(1024, 768), ImageFormat.J
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

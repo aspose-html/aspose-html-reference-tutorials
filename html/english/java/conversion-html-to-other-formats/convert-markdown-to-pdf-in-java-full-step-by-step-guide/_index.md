@@ -265,6 +265,7 @@ String headerFooterHtml = """
             @page {
                 margin: 1in;
                 @bottom-center { content: "Page " counter(page)
+```
 
 
 ## What Should You Learn Next?

@@ -251,6 +251,7 @@ public class HtmlToPdfAExample {
 
         // ---- Étape 3 : Effectuer la conversion ----
         Converter.convertDocument(sourceHtml, destination
+```
 
 
 ## Tutoriels associés

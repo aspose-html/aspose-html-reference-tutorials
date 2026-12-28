@@ -254,6 +254,7 @@ class Program
         {
             ImageFormat = ImageFormat.Png,
             Resolution =
+```
 
 
 ## 다음에 배울 내용은?

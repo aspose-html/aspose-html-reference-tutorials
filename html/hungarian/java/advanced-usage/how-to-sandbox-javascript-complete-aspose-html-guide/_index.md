@@ -95,7 +95,6 @@ A **load‑opciók** objektumban adod meg az Aspose.HTML‑nek, hogyan kezelje a
 `HtmlLoadOptions` egy osztály, amely a HTML‑dokumentum betöltésekor használt beállításokat tárolja.  
 A `setScreenWidth` és `setScreenHeight` metódusok határozzák meg a sandboxolt oldal nézetablakának méretét.  
 A `Sandbox` osztály az Aspose.HTML biztonsági konténere, amely izolálja a JavaScript‑et, korlátozza az időzítőket, és blokkolja a külső erőforrásokat.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -117,19 +116,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## 2. lépés: a HTML‑dokumentum betöltése a sandboxban
 
 Miután a sandbox készen áll, betöltheted a HTML‑fájlt. Az Aspose.HTML értelmezi a markup‑ot, elindít egy könnyű JavaScript‑motort, és a szkripteket a sandbox szabályai szerint hajtja végre.
 
 `HTMLDocument` egy memóriában lévő HTML‑dokumentumot képvisel, amely a DOM API‑val manipulálható.  
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## 3. lépés: a feldolgozott DOM‑mal való interakció
@@ -137,12 +133,10 @@ Miután a sandbox készen áll, betöltheted a HTML‑fájlt. Az Aspose.HTML ér
 Miután a szkriptek lefutottak, a DOM tükrözi az oldal által végrehajtott módosításokat – címfrissítések, DOM‑mutációk vagy akár generált markup. Most már úgy kérdezheted le a dokumentumot, mintha egy böngészőben lennél.
 
 A sandbox által kiadott `document` objektum a szabványos W3C DOM API‑t követi, lehetővé téve a `getElementById`, `querySelectorAll` és más ismerős metódusok használatát.  
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
-```
 ```
 
 Tipikus kimenet:
@@ -160,7 +154,6 @@ Ha az oldal más elemeket módosít, azokat a `document.getElementById`, `docume
 Gyakran szükség van a transzformált markup későbbi feldolgozásra – például PDF‑konverzióra vagy SEO‑elemzésre. Az Aspose.HTML ezt egyetlen sorral megoldja.
 
 A `save` metódus visszaírja a memóriában lévő DOM‑ot egy fájlba, megőrizve az eredeti kódolást és sortöréseket.  
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -169,7 +162,6 @@ A `save` metódus visszaírja a memóriában lévő DOM‑ot egy fájlba, megőr
     }
 }
 ```
-```
 
 Amikor megnyitod az `output.html`‑t, ugyanazt a struktúrát fogod látni, mint az `input.html`‑ben, de a JavaScript‑ből származó változások már be vannak égetve. Élő böngészőre nincs szükség.
 
@@ -177,11 +169,9 @@ Amikor megnyitod az `output.html`‑t, ugyanazt a struktúrát fogod látni, min
 
 Fordítsd le és indítsd el az osztályt:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 Két konzolos sor jelenik meg:
@@ -206,10 +196,8 @@ Ha helyi erőforrásokat (pl. ugyanazon szerveren tárolt képeket) kell lekérn
 A hosszú futású szkriptek leállíthatják a csővezetékedet. Az Aspose.HTML `Sandbox` lehetővé teszi egy időkorlát beállítását:
 
 `setExecutionTimeout` meghatározza a maximális időt (ezredmásodpercben), ameddig egy szkript futtatható, mielőtt megszakadna.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 Amikor az időkorlát lejár, a motor megszakítja a szkriptet, és `TimeoutException`‑t dob. Ezt elkapva naplózhatsz vagy elegánsan visszaléphetsz.

@@ -164,7 +164,6 @@ md_options.features = link_only_features
 
 Ejecutar la conversión con esta configuración produce un archivo Markdown donde cada enlace aparece en su propia línea, por ejemplo:
 
-```markdown
 
 
 ## ¿Qué deberías aprender a continuación?

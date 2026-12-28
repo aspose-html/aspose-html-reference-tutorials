@@ -272,6 +272,7 @@ doc.base_url = f"file:///{os.path.abspath('YOUR_DIRECTORY')}/"
 # 3. Configure PDF options (optional but recommended)
 # --------------------------------------------------------------
 pdf_options
+```
 
 
 ## 接下来您应该学习什么？

@@ -92,10 +92,8 @@ Aspose.HTML for Java는 프로그래밍 방식으로 HTML 문서를 생성, 편�
 Configuration은 렌더링 옵션을 저장하고, UserAgent는 CSS 주입을 관리하며, HTMLDocument는 DOM을 나타내고, XpsDevice는 XPS 출력을 씁니다.  
 `Configuration` 클래스는 리소스 로드 및 CSS 주입과 같은 렌더링 설정을 저장하는 Aspose.HTML의 핵심 객체입니다.
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## 단계 1: Configuration 설정
@@ -103,11 +101,9 @@ import com.aspose.html.HTMLDocument;
 `Configuration` 객체를 사용하면 문서를 파싱하기 전에 `setEnableJavaScript` 및 `setEnableCss`와 같은 기능을 토글할 수 있습니다.  
 Configuration은 JavaScript와 CSS 활성화와 같은 렌더링 옵션을 보유하는 중앙 객체입니다.
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## 단계 2: User Agent 서비스 접근
@@ -115,18 +111,15 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 `UserAgent` 서비스는 Aspose.HTML에서 CSS 처리를 연결하는 다리 역할을 하며, 실행 중에 스타일시트를 추가하거나 재정의할 수 있게 합니다.  
 UserAgent는 리소스 로드를 제어하고 맞춤 스타일시트 주입을 가능하게 하는 서비스입니다.
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## 단계 3: 페이지 여백을 위한 맞춤 CSS 정의
 **직접 답변:** `@page` 규칙을 사용해 `margin-top`, `margin-bottom`, `margin-left`, `margin-right`를 설정하고, 동적 페이지 번호와 제목을 위해 `@bottom-right`와 `@top-center` 의사 요소를 추가합니다.  
 CSS 문자열은 `setUserStyleSheet`에 전달되어 문서가 렌더링되기 전에 규칙이 적용되도록 합니다.
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -147,39 +140,32 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## 단계 4: HTML 문서 초기화
 **직접 답변:** 간단한 HTML 스니펫과 준비된 `Configuration`을 사용해 `HTMLDocument`를 인스턴스화합니다; 이렇게 하면 맞춤 CSS가 문서 내용에 연결됩니다.  
 `HTMLDocument`는 메모리 내 단일 HTML 파일을 나타내며, 마크업을 파싱하고 주입된 스타일시트를 적용한 뒤 렌더링을 위해 DOM을 준비합니다.
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## 단계 5: 출력 장치 설정
 **직접 답변:** 대상 파일 경로를 지정하는 `XpsDevice`(PDF 출력의 경우 `PdfDevice`)를 생성합니다; 이 장치는 Aspose.HTML에서 렌더링된 페이지를 받습니다.  
 이 장치는 출력 형식을 추상화하여 페이지 매김, 글꼴 포함 및 이미지 래스터화를 자동으로 처리합니다.
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## 단계 6: 문서 렌더링
 **직접 답변:** `document.renderTo(device)`를 호출하여 HTML을 처리하고 맞춤 CSS를 적용한 뒤 최종 XPS(또는 PDF) 파일을 한 번에 디스크에 기록합니다.  
 `renderTo`는 렌더링된 페이지를 장치에 직접 스트리밍하여 메모리 사용을 최소화하고 대용량 문서에서도 빠른 생성이 가능하도록 합니다.
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## 일반적인 문제 및 해결책

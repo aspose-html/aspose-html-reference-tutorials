@@ -93,10 +93,8 @@ Aspose.HTML for Java एक उच्च‑प्रदर्शन लाइब
 Configuration रेंडरिंग विकल्पों को संग्रहीत करता है; UserAgent CSS इंजेक्शन को मैनेज करता है; HTMLDocument DOM का प्रतिनिधित्व करता है; XpsDevice XPS आउटपुट लिखता है।  
 `Configuration` क्लास Aspose.HTML का केंद्रीय ऑब्जेक्ट है जो रिसोर्स लोडिंग और CSS इंजेक्शन जैसे रेंडरिंग सेटिंग्स को संग्रहीत करता है।  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## चरण 1: कॉन्फ़िगरेशन सेट अप करना
@@ -104,11 +102,9 @@ import com.aspose.html.HTMLDocument;
 `Configuration` ऑब्जेक्ट आपको `setEnableJavaScript` और `setEnableCss` जैसी सुविधाओं को किसी भी दस्तावेज़ के पार्स होने से पहले टॉगल करने देता है।  
 Configuration वह केंद्रीय ऑब्जेक्ट है जो जावास्क्रिप्ट और CSS सक्षम करने जैसे रेंडरिंग विकल्पों को रखता है।  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## चरण 2: यूज़र एजेंट सर्विस तक पहुंचना
@@ -116,18 +112,15 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 `UserAgent` सर्विस Aspose.HTML का CSS प्रोसेसिंग के लिए ब्रिज है, जो आपको रन‑टाइम पर स्टाइल शीट्स जोड़ने या ओवरराइड करने की अनुमति देता है।  
 UserAgent वह सर्विस है जो रिसोर्स लोडिंग को नियंत्रित करती है और कस्टम स्टाइलशीट इंजेक्शन को सक्षम करती है।  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## चरण 3: पेज मार्जिन के लिए कस्टम CSS परिभाषित करना
 **सीधा उत्तर:** `@page` नियम का उपयोग करके `margin-top`, `margin-bottom`, `margin-left`, और `margin-right` सेट करें, फिर डायनेमिक पेज नंबर और शीर्षक के लिए `@bottom-right` और `@top-center` प्स्यूडो‑एलिमेंट जोड़ें।  
 CSS स्ट्रिंग को `setUserStyleSheet` को पास किया जाता है, जो सुनिश्चित करता है कि नियम दस्तावेज़ रेंडर होने से पहले लागू हो जाएँ।  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -148,39 +141,32 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## चरण 4: HTML दस्तावेज़ को इनिशियलाइज़ करना
 **सीधा उत्तर:** एक साधारण HTML स्निपेट और तैयार `Configuration` के साथ `HTMLDocument` का इंस्टेंस बनाएं; यह आपके कस्टम CSS को दस्तावेज़ कंटेंट से जोड़ता है।  
 `HTMLDocument` मेमोरी में एकल HTML फ़ाइल का प्रतिनिधित्व करता है; यह मार्कअप को पार्स करता है, इंजेक्टेड स्टाइलशीट लागू करता है, और रेंडरिंग के लिए DOM तैयार करता है।  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## चरण 5: आउटपुट डिवाइस सेट अप करना
 **सीधा उत्तर:** लक्ष्य फ़ाइल पाथ की ओर इशारा करने वाला `XpsDevice` (या PDF आउटपुट के लिए `PdfDevice`) बनाएं; यह डिवाइस Aspose.HTML से रेंडर किए गए पेज प्राप्त करता है।  
 डिवाइस आउटपुट फ़ॉर्मेट को एब्स्ट्रैक्ट करता है, पेजिनेशन, फ़ॉन्ट एम्बेडिंग, और इमेज रास्टराइज़ेशन को स्वचालित रूप से संभालता है।  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## चरण 6: दस्तावेज़ को रेंडर करना
 **सीधा उत्तर:** `document.renderTo(device)` को कॉल करें ताकि HTML प्रोसेस हो, कस्टम CSS लागू हो, और अंतिम XPS (या PDF) फ़ाइल एक ही ऑपरेशन में डिस्क पर लिखी जाए।  
 `renderTo` रेंडर किए गए पेजों को सीधे डिवाइस पर स्ट्रीम करता है, मेमोरी उपयोग को कम करता है और बड़े दस्तावेज़ों के लिए भी तेज़ जनरेशन सुनिश्चित करता है।  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## सामान्य समस्याएँ और समाधान

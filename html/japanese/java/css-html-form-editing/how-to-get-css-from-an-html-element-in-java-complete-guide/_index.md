@@ -233,6 +233,7 @@ public class CssInspector {
                             return style.getPropertyValue('color');
                         })()
                         """;
+```
 
 
 ## 次に学ぶべきことは？

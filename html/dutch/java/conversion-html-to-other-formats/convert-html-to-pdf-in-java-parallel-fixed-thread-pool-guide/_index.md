@@ -88,6 +88,7 @@ Een **fixed thread pool java** maakt een vast aantal werkthread‑s die worden h
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Hoe verbetert een fixed thread pool de conversiesnelheid?
 Een vaste thread‑pool beperkt het aantal actieve threads tot een bekend aantal, waardoor het OS CPU‑tijd efficiënt kan plannen. Elke thread verwerkt één conversie, zodat meerdere bestanden gelijktijdig kunnen draaien zonder de CPU te overbelasten. Op een 8‑core server kan het instellen van de poolgrootte op acht de totale verwerkingstijd met tot 80 % verkorten ten opzichte van een single‑threaded loop.

@@ -231,6 +231,7 @@ print("Hello, world!")
 Fenced code block ve kalın sözdizimini fark edin—tam da GitLab'ın beklediği şekilde.
 
 ---
+```
 
 ## Yaygın Tuzaklar ve Nasıl Önlenir
 

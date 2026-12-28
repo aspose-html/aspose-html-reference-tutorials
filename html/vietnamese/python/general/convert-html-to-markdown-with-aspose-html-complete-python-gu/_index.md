@@ -229,6 +229,7 @@ print("Hello, world!")
 ```
 
 Lưu ý khối mã được bao quanh và cú pháp in đậm — chính xác những gì GitLab mong đợi.
+```
 
 ## Các lỗi thường gặp và cách tránh chúng
 

@@ -268,6 +268,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
+```
 
 
 ## Que devriez‑vous apprendre ensuite ?

@@ -231,6 +231,7 @@ print("Hello, world!")
 Remarquez le bloc de code entouré et la syntaxe en gras—exactement ce que GitLab attend.
 
 ---
+```
 
 ## Pièges courants et comment les éviter
 

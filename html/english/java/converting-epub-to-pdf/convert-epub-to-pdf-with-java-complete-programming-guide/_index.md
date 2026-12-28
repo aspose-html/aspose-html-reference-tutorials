@@ -309,6 +309,7 @@ If you want to ship this as a single runnable JAR (no Maven on the target machin
                 <transformers>
                     <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                         <mainClass>com.example.EpubToPdf</
+```
 
 
 ## Related Tutorials

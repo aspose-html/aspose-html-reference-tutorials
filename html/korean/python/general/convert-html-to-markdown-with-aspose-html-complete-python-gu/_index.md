@@ -231,6 +231,7 @@ print("Hello, world!")
 fenced code block과 굵은 텍스트 구문이 정확히 GitLab이 기대하는 형태임을 확인할 수 있습니다.
 
 ---
+```
 
 ## 일반적인 함정 및 회피 방법
 

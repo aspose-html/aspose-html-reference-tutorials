@@ -95,10 +95,8 @@ Configuration speichert Rendering‑Optionen; UserAgent verwaltet die CSS‑Inje
 
 Die Klasse `Configuration` ist das zentrale Objekt von Aspose.HTML, das Rendering‑Einstellungen wie Ressourcen‑Laden und CSS‑Injection speichert.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Schritt 1: Konfiguration einrichten
@@ -108,11 +106,9 @@ Das `Configuration`‑Objekt ermöglicht das Umschalten von Features wie `setEna
 
 Configuration ist das zentrale Objekt, das Rendering‑Optionen wie JavaScript‑ und CSS‑Aktivierung enthält.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Schritt 2: Zugriff auf den User‑Agent‑Service
@@ -122,11 +118,9 @@ Der `UserAgent`‑Service ist die Brücke von Aspose.HTML zur CSS‑Verarbeitung
 
 UserAgent ist der Service, der das Laden von Ressourcen steuert und benutzerdefinierte Stylesheet‑Injection ermöglicht.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Schritt 3: Benutzerdefiniertes CSS für Seitenränder definieren
@@ -134,7 +128,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 Der CSS‑String wird an `setUserStyleSheet` übergeben, wodurch sichergestellt wird, dass die Regeln vor dem Rendern des Dokuments angewendet werden.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +148,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Schritt 4: HTML‑Dokument initialisieren
 **Direkte Antwort:** Instanziieren Sie `HTMLDocument` mit einem einfachen HTML‑Snippet und der vorbereiteten `Configuration`; dadurch wird Ihr benutzerdefiniertes CSS mit dem Dokumentinhalt verknüpft.  
 
 `HTMLDocument` repräsentiert eine einzelne HTML‑Datei im Speicher; es parsed das Markup, wendet das injizierte Stylesheet an und bereitet das DOM für das Rendering vor.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Schritt 5: Ausgabegerät einrichten
@@ -174,11 +164,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Das Gerät abstrahiert das Ausgabeformat und übernimmt automatisch Paginierung, Schriftart‑Einbettung und Bild‑Rasterisierung.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Schritt 6: Dokument rendern
@@ -186,11 +174,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` streamt die gerenderten Seiten direkt zum Gerät, reduziert den Speicherverbrauch und sorgt für schnelle Erzeugung selbst bei großen Dokumenten.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Häufige Probleme und Lösungen

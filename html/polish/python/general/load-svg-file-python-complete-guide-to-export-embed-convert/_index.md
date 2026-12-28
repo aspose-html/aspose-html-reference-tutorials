@@ -139,6 +139,7 @@ svg_doc.save("YOUR_DIRECTORY/logo_out.png")
 > opts.height = 500
 > svg_doc.save("YOUR_DIRECTORY/logo_resized.png", opts)
 > ```
+```
 
 ## Krok 6 (Opcjonalnie): Konwertuj całą stronę HTML do SVG
 

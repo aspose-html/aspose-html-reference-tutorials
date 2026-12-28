@@ -225,6 +225,7 @@ class Program
 
         // Paso 2: Establecer opciones de renderizado (fuente, DPI, etc.).
         var renderingOptions =
+```
 
 
 ## Tutoriales relacionados

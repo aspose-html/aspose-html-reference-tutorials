@@ -233,6 +233,7 @@ print("Hello, world!")
 Nota il blocco di codice delimitato e la sintassi in grassetto—esattamente ciò che GitLab si aspetta.
 
 ---
+```
 
 ## Problemi Comuni e Come Evitarli
 

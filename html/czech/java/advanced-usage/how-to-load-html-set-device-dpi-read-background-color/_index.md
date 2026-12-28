@@ -275,7 +275,6 @@ A: Ano, komerční licence Aspose.HTML odstraňuje evaluační limity a umožňu
 
 ```
 Computed background color: rgba(255,255,255,1)
-```
 
 ## Související tutoriály
 

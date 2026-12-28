@@ -88,6 +88,7 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem, který **gen
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Jak fixed thread pool zrychluje konverzi?
 Pevný thread pool omezuje počet aktivních vláken na známou hodnotu, což umožňuje operačnímu systému efektivně plánovat čas CPU. Každé vlákno zpracovává jednu konverzi, takže několik souborů běží současně, aniž by došlo k přetížení CPU. Na 8‑jádrovém serveru nastavení poolu na osm může zkrátit celkový čas zpracování až o 80 % ve srovnání s jednovláknovým cyklem.

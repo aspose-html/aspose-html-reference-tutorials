@@ -230,6 +230,7 @@ print("Hello, world!")
 ```
 
 Vedd észre a keretezett kódrészt és a félkövér szintaxist – pontosan azt, amit a GitLab elvár.
+```
 
 ## Gyakori buktatók és hogyan kerüld el őket
 

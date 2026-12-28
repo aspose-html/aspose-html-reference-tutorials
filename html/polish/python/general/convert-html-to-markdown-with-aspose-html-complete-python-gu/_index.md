@@ -233,6 +233,7 @@ print("Hello, world!")
 Zauważ blok kodu otoczony potrójnymi backticks oraz składnię pogrubienia — dokładnie to, czego oczekuje GitLab.
 
 ---
+```
 
 ## Typowe pułapki i jak ich unikać
 

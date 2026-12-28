@@ -74,67 +74,55 @@ weight: 13
 ### 导入包
 
 `HTMLDocument`、`ImageSaveOptions` 和 `ImageFormat` 类是转换 API 的核心。`HTMLDocument` 是 Aspose.HTML 表示内存中单个 HTML 文件的顶层对象。`ImageSaveOptions` 定义保存渲染图像的参数，如格式和分辨率。`ImageFormat` 列举了支持的图像格式，如 PNG 和 JPEG。`Converter` 提供静态方法执行实际的 HTML‑to‑image 转换。  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### 准备 HTML 内容
 
 可以提供原始 HTML、从文件读取，或指向在线 URL。此示例为清晰起见，将一个简单的 HTML 字符串写入 `document.html`。  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### 将 HTML 保存到文件（可选）
 
 `java.io.FileWriter` 使用流将字符数据写入文件。  
 将 HTML 持久化到文件可以更方便地调试渲染问题。  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
-```
 ```
 
 ### 初始化 HTML 文档
 
 `HTMLDocument` 加载并解析 HTML 文件以供渲染。  
 从刚才保存的文件创建 `HTMLDocument` 实例。该对象解析标记，构建 DOM，并准备渲染所需的资源。  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### 将 HTML 转换为 PNG
 
 `ImageSaveOptions` 配置输出图像属性，如格式和 DPI。`Converter` 执行从 `HTMLDocument` 到指定图像文件的转换。  
 配置 `ImageSaveOptions`——可以设置 DPI、背景颜色和输出格式。然后使用 PNG 选项调用 `document.save`。  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### 清理
 
 `dispose()` 释放 `HTMLDocument` 实例持有的本地资源。  
 在完成后释放 `HTMLDocument`，以释放本地资源并关闭任何打开的流。  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 恭喜！你已经在 Java 应用中实现了 **java html to image** 转换。生成的 PNG 可以存储、通过 HTTP 发送，或嵌入报告中。

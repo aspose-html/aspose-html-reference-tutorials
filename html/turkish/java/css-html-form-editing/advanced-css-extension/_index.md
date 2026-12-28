@@ -95,10 +95,8 @@ Configuration render seçeneklerini saklar; UserAgent CSS enjeksiyonunu yönetir
 
 `Configuration` sınıfı, kaynak yükleme ve CSS enjeksiyonu gibi render ayarlarını depolayan Aspose.HTML'nin merkezi nesnesidir.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Adım 1: Yapılandırmayı Ayarlama
@@ -108,11 +106,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration, JavaScript ve CSS etkinleştirme gibi render seçeneklerini tutan merkezi nesnedir.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Adım 2: User Agent Servisine Erişme
@@ -122,11 +118,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent, kaynak yüklemeyi kontrol eden ve özel stil sayfası enjeksiyonunu etkinleştiren hizmettir.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Adım 3: Sayfa Kenar Boşlukları için Özel CSS Tanımlama
@@ -134,7 +128,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 CSS dizesi `setUserStyleSheet`'e geçirilir, böylece kurallar belge render edilmeden önce uygulanır.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +148,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Adım 4: HTML Belgesini Başlatma
 **Doğrudan cevap:** Basit bir HTML snippet'i ve hazırladığınız `Configuration` ile bir `HTMLDocument` örneği oluşturun; bu, özel CSS'nizi belge içeriğine bağlar.  
 
 `HTMLDocument`, bellekte tek bir HTML dosyasını temsil eder; işaretlemi ayrıştırır, enjekte edilen stil sayfasını uygular ve render için DOM'u hazırlar.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Adım 5: Çıktı Aygıtını Ayarlama
@@ -174,11 +164,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Aygıt, çıktı formatını soyutlayarak sayfalama, yazı tipi gömme ve görüntü rasterleştirmeyi otomatik olarak yönetir.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Adım 6: Belgeyi Render Etme
@@ -186,11 +174,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo`, render edilmiş sayfaları doğrudan aygıta akıtarak bellek kullanımını minimize eder ve büyük belgelerde bile hızlı üretim sağlar.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Yaygın Sorunlar ve Çözümler

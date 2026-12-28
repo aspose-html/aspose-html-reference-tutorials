@@ -88,6 +88,7 @@ Một **fixed thread pool java** tạo ra một số lượng cố định các 
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Pool luồng cố định cải thiện tốc độ chuyển đổi như thế nào?
 Một pool luồng cố định giới hạn số luồng hoạt động ở mức đã biết, cho phép hệ điều hành lên lịch thời gian CPU một cách hiệu quả. Mỗi luồng xử lý một chuyển đổi, vì vậy nhiều tệp chạy đồng thời mà không làm quá tải CPU. Trên máy chủ 8‑core, đặt kích thước pool thành tám có thể giảm thời gian xử lý tổng cộng lên tới 80 % so với vòng lặp đơn luồng.

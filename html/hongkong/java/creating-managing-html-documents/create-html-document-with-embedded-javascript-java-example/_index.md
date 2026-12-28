@@ -290,6 +290,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
+```
 
 
 ## 接下來您可以學習什麼？

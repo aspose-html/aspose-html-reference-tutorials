@@ -257,6 +257,7 @@ public class MarkdownMhtmlConverter {
         // Optional security tweak – disable JavaScript execution
         mhtmlOptions.setEnableJavaScript(false);
         try {
+```
 
 
 ## Was sollten Sie als Nächstes lernen?

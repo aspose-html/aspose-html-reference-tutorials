@@ -88,6 +88,7 @@ Bu öğreticide, Aspose.HTML kullanarak **HTML'den PDF oluşturma** işlemini ya
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Sabit iş parçacığı havuzu dönüşüm hızını nasıl artırır?
 Sabit bir iş parçacığı havuzu, aktif iş parçacıklarını bilinen bir sayıya sınırlar ve işletim sisteminin CPU zamanını verimli bir şekilde planlamasını sağlar. Her iş parçacığı bir dönüşüm işlemini yürütür, böylece birkaç dosya aynı anda çalışır ve CPU aşırı yüklenmez. 8‑çekirdekli bir sunucuda, havuz boyutunu sekize ayarlamak toplam işleme süresini tek‑iş parçacıklı döngüye göre %80'e kadar azaltabilir.

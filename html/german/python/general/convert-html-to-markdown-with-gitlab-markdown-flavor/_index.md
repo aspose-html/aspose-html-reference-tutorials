@@ -237,6 +237,7 @@ if __name__ == "__main__":
 ```)
 
 Das Ausführen des Skripts erzeugt `README.md`, das die **GitLab‑Markdown‑Features** berücksichtigt und direkt in ein GitLab‑Repository eingecheckt werden kann.
+```
 
 ## Fazit
 

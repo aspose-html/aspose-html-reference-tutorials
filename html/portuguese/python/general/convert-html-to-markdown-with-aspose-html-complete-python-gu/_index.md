@@ -229,6 +229,7 @@ print("Hello, world!")
 ``` 
 
 Observe o bloco de código delimitado e a sintaxe em negrito — exatamente o que o GitLab espera.
+```
 
 ## Armadilhas Comuns e Como Evitá‑las
 

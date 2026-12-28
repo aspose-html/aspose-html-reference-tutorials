@@ -233,6 +233,7 @@ print("Hello, world!")
 Observa el bloque de código con cercado y la sintaxis en negrita—exactamente lo que GitLab espera.
 
 ---
+```
 
 ## Problemas comunes y cómo evitarlos
 

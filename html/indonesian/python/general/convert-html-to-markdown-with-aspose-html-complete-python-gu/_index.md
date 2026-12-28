@@ -227,6 +227,7 @@ print("Hello, world!")
 ```
 
 Perhatikan blok kode berkeliling dan sintaks tebal—tepat seperti yang diharapkan GitLab.
+```
 
 ## Kesalahan Umum dan Cara Menghindarinya
 

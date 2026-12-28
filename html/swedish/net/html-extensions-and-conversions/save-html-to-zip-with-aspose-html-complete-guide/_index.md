@@ -302,6 +302,7 @@ class Program
         // 3️⃣ Configure the custom handler and save options
         var handler = new MyHandler("assets");
         HTMLSaveOptions
+```
 
 
 ## Vad bör du lära dig härnäst?

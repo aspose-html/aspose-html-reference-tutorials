@@ -71,62 +71,50 @@ Load your HTML with `HTMLDocument` and call `document.save("output.png", ImageSa
 
 ### 패키지 가져오기
 `HTMLDocument`, `ImageSaveOptions`, `ImageFormat` 클래스는 변환 API의 핵심입니다. `HTMLDocument`는 메모리 내에서 단일 HTML 파일을 나타내는 Aspose.HTML의 최상위 객체입니다. `ImageSaveOptions`는 형식 및 해상도와 같은 렌더링된 이미지를 저장하기 위한 매개변수를 정의합니다. `ImageFormat`은 PNG 및 JPEG와 같은 지원되는 이미지 포맷을 열거합니다. `Converter`는 실제 HTML‑to‑image 변환을 수행하는 정적 메서드를 제공합니다.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### HTML 콘텐츠 준비
 원시 HTML을 제공하거나 파일에서 읽거나 실시간 URL을 지정할 수 있습니다. 이 예제에서는 명확성을 위해 간단한 HTML 문자열을 `document.html`에 기록합니다.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### HTML을 파일에 저장 (선택 사항)
 `java.io.FileWriter`는 스트림을 사용하여 문자 데이터를 파일에 씁니다.  
 HTML을 파일에 지속하면 렌더링 문제를 디버깅하기가 더 쉬워집니다.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
 ```
-```
 
 ### HTML 문서 초기화
 `HTMLDocument`는 렌더링을 위해 HTML 파일을 로드하고 구문 분석합니다.  
 방금 저장한 파일에서 `HTMLDocument` 인스턴스를 생성합니다. 이 객체는 마크업을 파싱하고 DOM을 구축하며 렌더링을 위한 리소스를 준비합니다.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### HTML을 PNG로 변환
 `ImageSaveOptions`는 형식 및 DPI와 같은 출력 이미지 속성을 구성합니다. `Converter`는 `HTMLDocument`를 지정된 이미지 파일로 변환합니다.  
 `ImageSaveOptions`를 구성하십시오 – DPI, 배경 색상 및 출력 형식을 설정할 수 있습니다. 그런 다음 PNG 옵션으로 `document.save`를 호출합니다.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### 정리
 `dispose()`는 `HTMLDocument` 인스턴스가 보유한 네이티브 리소스를 해제합니다.  
 `HTMLDocument`를 폐기하여 네이티브 리소스를 해제하고 열린 스트림을 닫습니다.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 축하합니다! 이제 **java html to image** 변환이 Java 애플리케이션에서 작동합니다. 생성된 PNG는 저장하거나 HTTP를 통해 전송하거나 보고서에 삽입할 수 있습니다.

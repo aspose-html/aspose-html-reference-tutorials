@@ -89,6 +89,7 @@ Egy **fixed thread pool java** egy előre meghatározott számú munkás szálat
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Hogyan javítja a konverziós sebességet egy fix szálkészlet?
 Egy fix szálkészlet korlátozza az aktív szálak számát egy ismert értékre, lehetővé téve az operációs rendszer számára, hogy hatékonyan ütemezze a CPU‑időt. Minden szál egy konverziót dolgoz fel, így több fájl fut egyszerre anélkül, hogy a CPU túlterhelődne. Egy 8‑magos szerveren a pool méretének nyolcra állítása akár 80 %-kal is csökkentheti a teljes feldolgozási időt egy egy‑szálas ciklushoz képest.

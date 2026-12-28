@@ -214,7 +214,7 @@ Ha egy éles termelési pipeline‑t építesz – például egy tudásbázist, 
 
 3. **Open `output/converted.md` in any Markdown viewer (VS Code, Typora, GitHub preview). You should see clean headings, clickable links, and properly rendered images—exactly what you’d expect from a **convert html to markdown** operation.**
 
-   ```markdown
+```markdown
 # Example Page Title
 
 Welcome to our example page. This paragraph was extracted from the original HTML.

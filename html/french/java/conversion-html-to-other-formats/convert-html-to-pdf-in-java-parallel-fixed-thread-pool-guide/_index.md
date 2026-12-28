@@ -89,6 +89,7 @@ Un **fixed thread pool java** crée un nombre défini de threads de travail qui 
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Comment un pool de threads fixe améliore-t-il la vitesse de conversion ?
 Un pool de threads fixe limite le nombre de threads actifs à un nombre connu, permettant au système d'exploitation de planifier le temps CPU efficacement. Chaque thread traite une conversion, de sorte que plusieurs fichiers s'exécutent simultanément sans surcharger le CPU. Sur un serveur à 8 cœurs, régler la taille du pool à huit peut réduire le temps de traitement total jusqu'à 80 % par rapport à une boucle monothread.

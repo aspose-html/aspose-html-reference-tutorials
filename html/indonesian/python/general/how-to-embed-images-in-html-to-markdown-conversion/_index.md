@@ -178,6 +178,7 @@ Prerequisites:
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
+```
 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

@@ -306,6 +306,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
+```
 
 
 ## 다음에 배울 내용은?

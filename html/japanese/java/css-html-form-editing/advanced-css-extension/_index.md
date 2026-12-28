@@ -94,10 +94,8 @@ Configuration はレンダリングオプションを保持し、UserAgent は C
 
 `Configuration` クラスは、リソースロードや CSS 注入などのレンダリング設定を保持する Aspose.HTML の中心オブジェクトです。
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## 手順1: Configurationの設定
@@ -107,11 +105,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration は JavaScript と CSS の有効化など、レンダリングオプションを保持する中心オブジェクトです。
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## 手順2: User Agentサービスへのアクセス
@@ -121,11 +117,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent はリソースロードを制御し、カスタムスタイルシート注入を可能にするサービスです。
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## 手順3: ページ余白のカスタムCSS定義
@@ -133,7 +127,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 CSS 文字列は `setUserStyleSheet` に渡され、ドキュメントがレンダリングされる前にルールが適用されます。
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -154,18 +147,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## 手順4: HTMLドキュメントの初期化
 **Direct answer:** カスタム HTML スニペットと準備した `Configuration` を使用して `HTMLDocument` をインスタンス化します—これによりカスタム CSS がドキュメント内容に結び付けられます。
 
 `HTMLDocument` はメモリ内の単一 HTML ファイルを表し、マークアップを解析し、注入されたスタイルシートを適用し、レンダリング用の DOM を準備します。
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## 手順5: 出力デバイスの設定
@@ -173,11 +163,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 デバイスは出力形式を抽象化し、ページング、フォント埋め込み、画像ラスタライズを自動的に処理します。
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## 手順6: ドキュメントのレンダリング
@@ -185,11 +173,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` はレンダリングされたページを直接デバイスにストリームし、メモリ使用量を最小化しながら大規模ドキュメントでも高速に生成できます。
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## よくある問題と解決策

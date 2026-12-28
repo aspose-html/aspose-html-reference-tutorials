@@ -233,6 +233,7 @@ print("Hello, world!")
 Notice the fenced code block and bold syntax—exactly what GitLab expects.
 
 ---
+```
 
 ## Common Pitfalls and How to Avoid Them
 

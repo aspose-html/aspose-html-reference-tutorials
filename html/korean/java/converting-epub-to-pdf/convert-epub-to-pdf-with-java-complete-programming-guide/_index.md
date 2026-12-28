@@ -309,6 +309,7 @@ Maven Shade 플러그인을 사용하면 대상 머신에 Maven이 없어도 단
                 <transformers>
                     <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                         <mainClass>com.example.EpubToPdf</
+```
 
 
 ## 관련 튜토리얼

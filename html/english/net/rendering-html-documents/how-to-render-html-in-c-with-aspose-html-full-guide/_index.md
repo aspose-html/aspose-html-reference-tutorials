@@ -291,6 +291,7 @@ Requested: style.css (type: text/css)
 Requested: image.png (type: image/png)
 
 === Rendered HTML (first 500 chars
+```
 
 
 ## What Should You Learn Next?

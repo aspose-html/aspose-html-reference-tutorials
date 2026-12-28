@@ -198,6 +198,7 @@ var outputPath = File("YOUR_DIRECTORY/extracted.svg");
 svgDoc.save(outputPath, svgOptions);
 
 // 🎉 Done! The file "extracted.svg" now contains
+```
 
 
 ## What Should You Learn Next?

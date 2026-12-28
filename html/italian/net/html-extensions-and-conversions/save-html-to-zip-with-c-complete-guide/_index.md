@@ -277,6 +277,7 @@ Questo mantiene l'intera pipeline **save html to zip** in memoria, perfetta per 
 
 ```csharp
 using var graphics = new Graphics(new Size(1024, 768), ImageFormat.J
+```
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}

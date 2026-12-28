@@ -180,6 +180,7 @@ if __name__ == "__main__":
     # Example usage: python html_to_md.py input.html output.md
     if len(sys.argv) != 3:
         print
+```
 
 
 ## What Should You Learn Next?

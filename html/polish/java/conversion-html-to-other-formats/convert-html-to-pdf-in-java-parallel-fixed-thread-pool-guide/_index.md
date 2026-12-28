@@ -88,6 +88,7 @@ A **fixed thread pool java** tworzy określoną liczbę wątków roboczych, któ
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Jak stała pula wątków poprawia szybkość konwersji?
 Stała pula wątków ogranicza liczbę aktywnych wątków do znanej wartości, pozwalając systemowi operacyjnemu efektywnie przydzielać czas CPU. Każdy wątek przetwarza jedną konwersję, więc kilka plików działa równocześnie bez przeciążania procesora. Na serwerze 8‑rdzeniowym ustawienie rozmiaru puli na osiem może skrócić całkowity czas przetwarzania nawet o 80 % w porównaniu do pętli jednowątkowej.

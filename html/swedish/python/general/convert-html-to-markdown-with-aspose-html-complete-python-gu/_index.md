@@ -231,6 +231,7 @@ print("Hello, world!")
 Observera kodblocket med avgränsare och den fetstilta syntaxen—precis vad GitLab förväntar sig.
 
 ---
+```
 
 ## Vanliga fallgropar och hur du undviker dem
 

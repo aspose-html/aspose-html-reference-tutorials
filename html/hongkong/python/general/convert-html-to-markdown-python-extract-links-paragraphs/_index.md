@@ -162,7 +162,6 @@ md_options.features = link_only_features
 
 使用此配置執行轉換後，產生的 Markdown 檔案會將每個連結各自放在獨立的一行，例如：
 
-```markdown
 
 
 ## What Should You Learn Next?

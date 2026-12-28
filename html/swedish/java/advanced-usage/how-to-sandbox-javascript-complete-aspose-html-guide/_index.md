@@ -91,7 +91,6 @@ Ladda din HTML i en sandbox genom att konfigurera `LoadOptions` med en `Sandbox`
 `HtmlLoadOptions` är en klass som lagrar inställningar som används vid laddning av ett HTML‑dokument.  
 Metoderna `setScreenWidth` och `setScreenHeight` definierar viewport‑dimensionerna för den sandboxade sidan.  
 `Sandbox`‑klassen är Aspose.HTML:s säkerhetsbehållare som isolerar JavaScript, begränsar timers och blockerar externa resurser.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -113,19 +112,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Steg 2: ladda HTML‑dokumentet i sandboxen
 
 Nu när sandboxen är klar kan du ladda din HTML‑fil. Aspose.HTML kommer att parsra markupen, starta en lättviktig JavaScript‑motor och exekvera skript enligt sandbox‑reglerna.
 
 `HTMLDocument` representerar ett HTML‑dokument i minnet som kan manipuleras via DOM‑API:et.  
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Steg 3: interagera med den bearbetade DOM‑en
@@ -133,12 +129,10 @@ Nu när sandboxen är klar kan du ladda din HTML‑fil. Aspose.HTML kommer att p
 Efter att skripten har körts reflekterar DOM eventuella förändringar som sidan gjort—uppdateringar av titel, DOM‑mutationer eller till och med genererad markup. Du kan nu fråga dokumentet precis som du skulle i en webbläsare.
 
 `document`‑objektet som exponeras av sandboxen följer den standardiserade W3C DOM‑API:n, vilket möjliggör `getElementById`, `querySelectorAll` och andra välkända metoder.  
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
-```
 ```
 
 Typisk utskrift:
@@ -156,7 +150,6 @@ Om din sida modifierar andra element kan du traversera dem med `document.getElem
 Ofta vill du spara den transformerade markupen för senare bearbetning—kanske för PDF‑konvertering eller SEO‑analys. Aspose.HTML gör det till en enkel rad.
 
 `save`‑metoden skriver den minnes‑DOM‑en tillbaka till en fil samtidigt som den bevarar originalkodning och radslut.  
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -165,7 +158,6 @@ Ofta vill du spara den transformerade markupen för senare bearbetning—kanske 
     }
 }
 ```
-```
 
 När du öppnar `output.html` ser du samma struktur som `input.html`, men med alla JavaScript‑drivna förändringar redan inbäddade. Ingen live‑webbläsare behövs.
 
@@ -173,11 +165,9 @@ När du öppnar `output.html` ser du samma struktur som `input.html`, men med al
 
 Kompilera och kör klassen:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 Du bör se två konsolrader:
@@ -202,10 +192,8 @@ Om du behöver hämta lokala resurser (t.ex. bilder lagrade på samma server) me
 Långkörande skript kan stoppa din pipeline. Aspose.HTML:s `Sandbox` låter dig också sätta en timeout:
 
 `setExecutionTimeout` anger den maximala tiden (i millisekunder) ett skript får köra innan det avbryts.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 När timeouten löper ut avbryter motorn skriptet och kastar ett `TimeoutException`. Fånga det för att logga eller falla tillbaka på ett smidigt sätt.

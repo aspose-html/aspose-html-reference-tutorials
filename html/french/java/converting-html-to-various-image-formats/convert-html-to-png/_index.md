@@ -74,67 +74,55 @@ Le processus de conversion se compose de trois étapes principales : charger l
 ### Importer les packages
 
 Les classes `HTMLDocument`, `ImageSaveOptions` et `ImageFormat` constituent le cœur de l’API de conversion. `HTMLDocument` est l’objet de haut niveau d’Aspose.HTML qui représente un fichier HTML en mémoire. `ImageSaveOptions` définit les paramètres d’enregistrement de l’image rendue, tels que le format et la résolution. `ImageFormat` énumère les formats d’image pris en charge comme PNG et JPEG. `Converter` fournit des méthodes statiques pour effectuer la conversion HTML‑vers‑image.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### Préparer le contenu HTML
 
 Vous pouvez fournir du HTML brut, le lire depuis un fichier ou pointer vers une URL active. Dans cet exemple nous écrivons une simple chaîne HTML dans `document.html` pour plus de clarté.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### Enregistrer le HTML dans un fichier (optionnel)
 
 `java.io.FileWriter` écrit des données caractères dans un fichier via un flux.  
 Persisting the HTML to a file makes it easier to debug rendering issues.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
-```
 ```
 
 ### Initialiser un document HTML
 
 `HTMLDocument` charge et analyse un fichier HTML pour le rendu.  
 Créez une instance `HTMLDocument` à partir du fichier que vous venez d’enregistrer. Cet objet analyse le balisage, construit le DOM et prépare les ressources pour le rendu.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### Convertir HTML en PNG
 
 `ImageSaveOptions` configure les propriétés de l’image de sortie telles que le format et le DPI. `Converter` effectue la conversion d’un `HTMLDocument` vers le fichier image spécifié.  
 Configurez `ImageSaveOptions` – vous pouvez définir le DPI, la couleur de fond et le format de sortie. Puis appelez `document.save` avec l’option PNG.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### Nettoyage
 
 `dispose()` libère les ressources natives détenues par l’instance `HTMLDocument`.  
 Disposez du `HTMLDocument` pour libérer les ressources natives et fermer les flux ouverts.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 Félicitations ! Vous avez maintenant la conversion **java html to image** fonctionnelle dans votre application Java. Le PNG généré peut être stocké, envoyé via HTTP ou intégré dans des rapports.

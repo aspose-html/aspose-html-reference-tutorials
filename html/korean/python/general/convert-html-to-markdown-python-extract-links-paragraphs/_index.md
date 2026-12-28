@@ -161,7 +161,6 @@ md_options.features = link_only_features
 
 이 설정으로 변환을 실행하면 각 링크가 별도의 줄에 나타나는 Markdown 파일이 생성됩니다. 예시:
 
-```markdown
 
 
 ## What Should You Learn Next?

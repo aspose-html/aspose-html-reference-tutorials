@@ -233,6 +233,7 @@ print("Hello, world!")
 Beachten Sie den Fence‑Code‑Block und die fette Syntax – genau das, was GitLab erwartet.
 
 ---
+```
 
 ## Häufige Fallstricke und wie man sie vermeidet
 

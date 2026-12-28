@@ -307,6 +307,7 @@ Maven Shade プラグインを使って単一の実行可能 JAR（ターゲッ�
                 <transformers>
                     <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                         <mainClass>com.example.EpubToPdf</
+```
 
 
 ## 関連チュートリアル

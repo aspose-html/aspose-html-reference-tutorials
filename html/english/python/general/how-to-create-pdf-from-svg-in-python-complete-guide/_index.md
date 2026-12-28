@@ -267,6 +267,7 @@ Running the script produces a **save SVG as PDF** operation that you can embed i
 
 ```
 ✅ /path/to/vector.svg → /
+```
 
 
 ## What Should You Learn Next?

@@ -233,6 +233,7 @@ print("Hello, world!")
 Všimněte si ohraničeného bloku kódu a syntaxi tučného písma — právě to, co GitLab očekává.
 
 ---
+```
 
 ## Časté problémy a jak se jim vyhnout
 

@@ -74,67 +74,55 @@ Proces převodu se skládá ze tří hlavních kroků: načíst HTML do `HTMLDoc
 ### Import balíčků
 
 `HTMLDocument`, `ImageSaveOptions` a `ImageFormat` třídy jsou jádrem konverzního API. `HTMLDocument` je hlavní objekt Aspose.HTML, který představuje jeden HTML soubor v paměti. `ImageSaveOptions` definuje parametry pro uložení vykresleného obrázku, jako je formát a rozlišení. `ImageFormat` vyjmenovává podporované formáty obrázků, jako PNG a JPEG. `Converter` poskytuje statické metody pro provedení skutečného převodu HTML‑na‑obrázek.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### Připravte HTML obsah
 
 Můžete poskytnout surové HTML, načíst jej ze souboru nebo ukázat na živou URL. V tomto příkladu zapíšeme jednoduchý HTML řetězec do `document.html` pro přehlednost.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### Uložení HTML do souboru (volitelné)
 
 `java.io.FileWriter` zapisuje znaková data do souboru pomocí streamu.  
 Uložení HTML do souboru usnadňuje ladění problémů s vykreslováním.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
-```
 ```
 
 ### Inicializace HTML dokumentu
 
 `HTMLDocument` načte a parsuje HTML soubor pro vykreslení.  
 Vytvořte instanci `HTMLDocument` ze souboru, který jste právě uložili. Tento objekt parsuje značkování, vytváří DOM a připravuje zdroje pro vykreslení.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### Převod HTML na PNG
 
 `ImageSaveOptions` konfiguruje vlastnosti výstupního obrázku, jako je formát a DPI. `Converter` provádí převod z `HTMLDocument` do určeného souboru obrázku.  
 Nakonfigurujte `ImageSaveOptions` – můžete nastavit DPI, barvu pozadí a výstupní formát. Poté zavolejte `document.save` s PNG volbou.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### Úklid
 
 `dispose()` uvolní nativní zdroje držené instancí `HTMLDocument`.  
 Uvolněte `HTMLDocument`, aby se uvolnily nativní zdroje a zavřely všechny otevřené streamy.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 Gratulujeme! Nyní máte **java html to image** převod fungující ve vaší Java aplikaci. Vygenerovaný PNG lze uložit, odeslat přes HTTP nebo vložit do reportů.

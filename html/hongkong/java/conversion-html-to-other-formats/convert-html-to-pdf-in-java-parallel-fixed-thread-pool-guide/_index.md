@@ -86,6 +86,7 @@ url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## 固定執行緒池如何提升轉換速度？
 固定執行緒池將活躍執行緒數限制在已知的上限，讓作業系統能有效排程 CPU 時間。每個執行緒負責一個轉換，因此多個檔案可同時處理而不會過度佔用 CPU。於 8 核伺服器上，將池大小設定為八，可將總處理時間縮短最高 80 %，相較於單執行緒迴圈。

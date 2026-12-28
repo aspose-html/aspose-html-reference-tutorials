@@ -305,6 +305,7 @@ Date: 2026‑07‑18
 from pathlib import Path
 import uuid
 import mimetypes
+```
 
 
 ## What Should You Learn Next?

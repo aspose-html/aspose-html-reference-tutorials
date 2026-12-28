@@ -247,6 +247,7 @@ Ci‑dessous le programme final, autonome, que vous pouvez copier‑coller dans 
 ```csharp
 using System;
 using Aspose.Html
+```
 
 
 ## Que devriez‑vous apprendre ensuite ?

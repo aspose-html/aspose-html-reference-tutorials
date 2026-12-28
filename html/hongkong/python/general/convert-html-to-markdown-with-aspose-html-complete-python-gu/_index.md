@@ -229,6 +229,7 @@ print("Hello, world!")
 請注意程式碼區塊與粗體語法——正是 GitLab 所期待的格式。
 
 ---
+```
 
 ## Common Pitfalls and How to Avoid Them
 

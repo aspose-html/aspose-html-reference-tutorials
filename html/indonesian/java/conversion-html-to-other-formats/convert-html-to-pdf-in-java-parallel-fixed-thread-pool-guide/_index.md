@@ -88,6 +88,7 @@ Sebuah **fixed thread pool java** membuat sejumlah thread pekerja yang ditetapka
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Bagaimana pool thread tetap meningkatkan kecepatan konversi?
 Pool thread tetap membatasi thread aktif ke jumlah yang diketahui, memungkinkan OS menjadwalkan waktu CPU secara efisien. Setiap thread memproses satu konversi, sehingga beberapa file berjalan bersamaan tanpa membebani CPU. Pada server 8‑core, mengatur ukuran pool menjadi delapan dapat memotong total waktu pemrosesan hingga 80 % dibandingkan loop satu‑thread.

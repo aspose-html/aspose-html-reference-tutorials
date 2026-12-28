@@ -268,7 +268,6 @@ A: Ja, eine kommerzielle Aspose.HTML‑Lizenz entfernt Evaluationsbeschränkunge
 
 ```
 Computed background color: rgba(255,255,255,1)
-```
 
 ## Verwandte Tutorials
 

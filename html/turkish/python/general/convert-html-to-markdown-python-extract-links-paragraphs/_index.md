@@ -164,7 +164,6 @@ md_options.features = link_only_features
 
 Bu yapılandırma ile dönüşümü çalıştırdığınızda her bağlantı kendi satırında yer alan bir Markdown dosyası elde edersiniz, örneğin:
 
-```markdown
 
 
 ## Sonra Ne Öğrenmelisiniz?

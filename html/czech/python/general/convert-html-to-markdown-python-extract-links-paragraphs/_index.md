@@ -164,7 +164,6 @@ md_options.features = link_only_features
 
 Spuštěním převodu s touto konfigurací získáte Markdown soubor, kde se každý odkaz objeví na samostatném řádku, např.:
 
-```markdown
 
 
 ## Co byste se měli naučit dál?
